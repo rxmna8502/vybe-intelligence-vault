@@ -13,13 +13,14 @@ collected_at: '2026-11-28T13:31:53.070539+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: github:skeeto/prospero
 first_seen: '2026-11-28T05:39:41.279832+05:30'
 last_seen: '2026-11-28T13:31:53.070539+05:30'
 last_checked: '2026-11-28T13:31:53.070539+05:30'
 health_score: 100
 ---
+
 
 # Prospero: Bloat-free, native AI coding harness with ImGui
 

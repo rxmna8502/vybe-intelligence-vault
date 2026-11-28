@@ -4,14 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ProjectRecon/awesome-ai-agents-security
-collected_at: '2026-10-11T20:33:17.548953+05:30'
-published_at: '2026-10-09T21:11:08Z'
+collected_at: '2026-11-28T22:33:51.462745+05:30'
+published_at: '2026-11-19T12:37:19Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - unknown
-stars: 75
+stars: 81
 language: Unknown
 status: active
 license: NOASSERTION
@@ -19,9 +18,9 @@ archived: false
 created_at: '2025-12-08T07:58:57Z'
 pushed_at: '2026-06-12T10:52:03Z'
 resource_id: github:projectrecon/awesome-ai-agents-security
-first_seen: '2026-10-11T20:33:17.548953+05:30'
-last_seen: '2026-10-11T20:33:17.548953+05:30'
-last_checked: '2026-10-11T20:33:17.548953+05:30'
+first_seen: '2026-11-28T22:33:51.462745+05:30'
+last_seen: '2026-11-28T22:33:51.462745+05:30'
+last_checked: '2026-11-28T22:33:51.462745+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-*   Curates a technical resource map for securing AI agents, autonomous systems, and generative LLMs.
-*   Addresses critical AI agent vulnerabilities, including prompt injection and jailbreaking.
-*   Covers mitigation strategies such as guardrails, sandboxing, runtime protection, static analysis, and red-teaming for LLM-centric security.
+*   Curates resources mapping the AI agent and autonomous system security ecosystem, specifically addressing LLM-centric vulnerabilities.
+*   Covers critical attack vectors such as prompt injection, jailbreaking, and general LLM security exploits.
+*   Encompasses defensive strategies including guardrails, red-teaming, runtime protection, sand
 
 ## Why It Matters
 
@@ -40,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ProjectRecon
-- Stars: 75
-- Forks: 119
+- Stars: 81
+- Forks: 168
 - Language: Unknown
 - Topics: ai-agents, ai-security, autonomous-agents, awesome, awesome-list, cybersecurity, generative-ai, guardrails, jailbreak, large-language-models, llm, llm-ops, llm-security, prompt-injection, red-teaming, runtime-protection, sandboxing, secure-ai, static-analysis, vulnerability-scanners
-- Last Updated: 2026-10-09T21:11:08Z
+- Last Updated: 2026-11-19T12:37:19Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-12-08T07:58:57Z

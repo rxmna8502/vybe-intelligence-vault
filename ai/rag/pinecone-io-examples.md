@@ -4,25 +4,23 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pinecone-io/examples
-collected_at: '2026-09-03T04:16:06.037657+05:30'
-published_at: '2026-09-01T15:41:16Z'
+collected_at: '2026-11-28T22:31:31.348113+05:30'
+published_at: '2026-11-28T15:17:01Z'
 tags:
 - github-repo
-- hackernews
 - jupyter notebook
 - rag
-- workflows
-stars: 3040
+stars: 3046
 language: Jupyter Notebook
 status: active
 license: MIT
 archived: false
 created_at: '2021-03-09T19:42:10Z'
-pushed_at: '2026-09-01T22:02:24Z'
+pushed_at: '2026-10-23T00:01:31Z'
 resource_id: github:pinecone-io/examples
-first_seen: '2026-09-03T04:16:06.037657+05:30'
-last_seen: '2026-09-03T04:16:06.037657+05:30'
-last_checked: '2026-09-03T04:16:06.037657+05:30'
+first_seen: '2026-11-28T22:31:31.348113+05:30'
+last_seen: '2026-11-28T22:31:31.348113+05:30'
+last_checked: '2026-11-28T22:31:31.348113+05:30'
 health_score: 100
 ---
 
@@ -30,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-- **Repository Overview**: Provides Jupyter Notebooks for hands-on experimentation with Pinecone vector databases, covering topics like AI, LLM, RAG, semantic search, and vector search.
-- **Technical Stack**: Implemented in Python with Jupyter Notebooks, leveraging Pinecone’s vector database for scalable similarity search and retrieval-augmented generation (RAG) workflows.
-- **Metadata**: 3,040 stars, 1,071 forks, last updated 2026-09-01, and includes topics such as `ai`, `llm`, `semantic-search`, and `vector-database`.
+*   Offers Jupyter Notebook examples for practical application of Pinecone vector databases.
+*   Demonstrates LLM-centric use cases, specifically RAG, semantic search, and vector search implementations.
+*   Provides hands-on Python resources for integrating and leveraging vector database functionalities.
 
 ## Why It Matters
 
@@ -41,15 +39,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: pinecone-io
-- Stars: 3040
-- Forks: 1071
+- Stars: 3046
+- Forks: 1063
 - Language: Jupyter Notebook
 - Topics: ai, jupyter-notebook, llm, pinecone, python, rag, semantic-search, vector-database, vector-search
-- Last Updated: 2026-09-01T15:41:16Z
+- Last Updated: 2026-11-28T15:17:01Z
 - License: MIT
 - Archived: No
 - Created At: 2021-03-09T19:42:10Z
-- Pushed At: 2026-09-01T22:02:24Z
+- Pushed At: 2026-10-23T00:01:31Z
 
 ## Possible Use Cases
 

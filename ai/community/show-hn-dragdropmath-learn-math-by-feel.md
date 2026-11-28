@@ -13,13 +13,14 @@ collected_at: '2026-11-28T13:31:55.147953+05:30'
 tags:
 - hackernews
 - rag
-status: active
+status: inactive
 resource_id: hackernews:show-hn-dragdropmath-learn-math-by-feel
 first_seen: '2026-11-28T05:39:41.174101+05:30'
 last_seen: '2026-11-28T13:31:55.147953+05:30'
 last_checked: '2026-11-28T13:31:55.147953+05:30'
 health_score: 100
 ---
+
 
 # Show HN: DragDropMath – Learn math by feel
 
