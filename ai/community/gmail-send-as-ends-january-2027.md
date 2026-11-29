@@ -13,13 +13,14 @@ collected_at: '2026-11-29T19:03:25.452801+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:gmail-send-as-ends-january-2027
 first_seen: '2026-11-29T06:57:37.463396+05:30'
 last_seen: '2026-11-29T19:03:25.452801+05:30'
 last_checked: '2026-11-29T19:03:25.452801+05:30'
 health_score: 100
 ---
+
 
 # Gmail "Send as" ends January 2027
 

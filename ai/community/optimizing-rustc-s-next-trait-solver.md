@@ -13,13 +13,14 @@ collected_at: '2026-11-29T19:03:24.593654+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:optimizing-rustc-s-next-trait-solver
 first_seen: '2026-11-29T19:03:24.593654+05:30'
 last_seen: '2026-11-29T19:03:24.593654+05:30'
 last_checked: '2026-11-29T19:03:24.593654+05:30'
 health_score: 100
 ---
+
 
 # Optimizing Rustc's next trait solver
 

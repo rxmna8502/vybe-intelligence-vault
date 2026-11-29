@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - paper
-status: active
+status: inactive
 resource_id: hackernews:enormous-fear-scientist-shares-arrest-by-ice-despi
 first_seen: '2026-11-29T19:03:24.097545+05:30'
 last_seen: '2026-11-29T19:03:24.097545+05:30'
 last_checked: '2026-11-29T19:03:24.097545+05:30'
 health_score: 100
 ---
+
 
 # 'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail
 

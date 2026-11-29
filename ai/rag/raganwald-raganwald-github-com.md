@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/raganwald/raganwald.github.com
-collected_at: '2026-11-29T19:04:04.628353+05:30'
+collected_at: '2026-11-30T04:17:31.188316+05:30'
 published_at: '2026-07-08T15:07:53Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2012-02-19T03:15:00Z'
 pushed_at: '2026-07-08T15:06:30Z'
 resource_id: github:raganwald/raganwald.github.com
-first_seen: '2026-11-29T19:04:04.628353+05:30'
-last_seen: '2026-11-29T19:04:04.628353+05:30'
-last_checked: '2026-11-29T19:04:04.628353+05:30'
+first_seen: '2026-11-30T04:17:31.188316+05:30'
+last_seen: '2026-11-30T04:17:31.188316+05:30'
+last_checked: '2026-11-30T04:17:31.188316+05:30'
 health_score: 100
 ---
 
@@ -27,8 +27,9 @@ health_score: 100
 
 ## Summary
 
-*   Jekyll static site generator source for `raganwald.com`.
-*   Repository
+*   Jekyll source repository for the raganwald.com static website.
+*   Primary content is HTML, managed via the Jekyll static site generator framework.
+*   Repository metadata indicates 30 stars, 59 forks, and a last update timestamp of 2026-07-
 
 ## Why It Matters
 

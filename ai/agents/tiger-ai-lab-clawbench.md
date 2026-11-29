@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TIGER-AI-Lab/ClawBench
-collected_at: '2026-10-21T19:32:04.576693+05:30'
-published_at: '2026-10-21T06:03:25Z'
+collected_at: '2026-11-30T04:20:16.202505+05:30'
+published_at: '2026-11-29T11:50:29Z'
 tags:
 - agents
 - benchmark
@@ -13,17 +13,17 @@ tags:
 - github-repo
 - python
 - scripts
-stars: 1092
+stars: 1379
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-04-10T01:59:17Z'
-pushed_at: '2026-10-17T00:44:41Z'
+pushed_at: '2026-11-05T13:07:41Z'
 resource_id: github:tiger-ai-lab/clawbench
-first_seen: '2026-10-21T19:32:04.576693+05:30'
-last_seen: '2026-10-21T19:32:04.576693+05:30'
-last_checked: '2026-10-21T19:32:04.576693+05:30'
+first_seen: '2026-11-30T04:20:16.202505+05:30'
+last_seen: '2026-11-30T04:20:16.202505+05:30'
+last_checked: '2026-11-30T04:20:16.202505+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,7 @@ health_score: 100
 
 ## Summary
 
-*   Open-source Python benchmark for evaluating AI agents on real-world, daily browser tasks.
-*   Focuses on web agent performance via browser automation (e.g., Chrome) across diverse online scenarios.
-*   Provides a dataset and evaluation framework specifically for LLM-powered agents interacting with web environments.
+*   Open-source, Python-based benchmark for evaluating browser AI agents.
 
 ## Why It Matters
 
@@ -42,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: TIGER-AI-Lab
-- Stars: 1092
-- Forks: 66
+- Stars: 1379
+- Forks: 80
 - Language: Python
 - Topics: agent-evaluation, agentic-ai, ai-agent-benchmark, ai-agents, benchmark, browser-agent, browser-automation, browser-use, chrome-agent, chrome-extension, computer-use, dataset, evaluation, everyday-tasks, llm, llm-evaluation, online-tasks, real-world-benchmark, web-agent, web-agents
-- Last Updated: 2026-10-21T06:03:25Z
+- Last Updated: 2026-11-29T11:50:29Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-10T01:59:17Z
-- Pushed At: 2026-10-17T00:44:41Z
+- Pushed At: 2026-11-05T13:07:41Z
 
 ## Possible Use Cases
 

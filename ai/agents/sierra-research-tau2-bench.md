@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/sierra-research/tau2-bench
-collected_at: '2026-11-25T20:10:16.245843+05:30'
-published_at: '2026-11-25T12:44:09Z'
+collected_at: '2026-11-30T04:20:16.233640+05:30'
+published_at: '2026-11-29T15:33:07Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - python
-stars: 2518
+stars: 2536
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-06-09T23:46:17Z'
 pushed_at: '2026-11-21T07:12:57Z'
 resource_id: github:sierra-research/tau2-bench
-first_seen: '2026-11-25T20:10:16.245843+05:30'
-last_seen: '2026-11-25T20:10:16.245843+05:30'
-last_checked: '2026-11-25T20:10:16.245843+05:30'
+first_seen: '2026-11-30T04:20:16.233640+05:30'
+last_seen: '2026-11-30T04:20:16.233640+05:30'
+last_checked: '2026-11-30T04:20:16.233640+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Introduces τ-Bench, a benchmark for evaluating tool-augmented AI agents.
-*   Assesses LLM-driven agent performance in complex, real-world human-agent-tool interaction scenarios.
-*   Designed for comprehensive evaluation of conversational agents' capabilities in practical domains.
+*   `τ-Bench` is a benchmark for evaluating tool-agent-user interaction.
+*   It assesses LLM-based conversational agents within real-world domain scenarios.
+*   The repository provides a Python-based framework for this evaluation.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: sierra-research
-- Stars: 2518
-- Forks: 673
+- Stars: 2536
+- Forks: 677
 - Language: Python
 - Topics: ai, benchmark, conversational-agents, language-model-agent, llm
-- Last Updated: 2026-11-25T12:44:09Z
+- Last Updated: 2026-11-29T15:33:07Z
 - License: MIT
 - Archived: No
 - Created At: 2025-06-09T23:46:17Z
