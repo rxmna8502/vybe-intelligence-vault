@@ -1,19 +1,29 @@
 ---
-title: "memoryplugin/mcp-server"
-content_type: "repo"
-engine: "v2"
-category: "Tooling"
-tech_stack: ["JavaScript", "Node.js", "MCP (Model Context Protocol)", "REST API", "TypeScript (implied by modern JS practices)"]
+title: memoryplugin/mcp-server
+content_type: repo
+engine: v2
+category: daily-digests/2026-11-29
+tech_stack:
+- JavaScript
+- Node.js
+- MCP (Model Context Protocol)
+- REST API
+- TypeScript (implied by modern JS practices)
 quality_score: 8
 rag_relevance: 9
-deployment_complexity: "Medium"
-tags: ["MCP server", "long-term memory", "AI assistant integration", "hybrid search", "chat history"]
-source: "https://github.com/memoryplugin/mcp-server"
+deployment_complexity: Medium
+tags:
+- MCP server
+- long-term memory
+- AI assistant integration
+- hybrid search
+- chat history
+source: https://github.com/memoryplugin/mcp-server
 stars: 0
-language: "JavaScript"
-last_updated: "2026-08-05T05:46:38Z"
-discovered_at: "2026-08-05T05:49:06Z"
-evaluated_by: "mistral-small-latest"
+language: JavaScript
+last_updated: '2026-08-05T05:46:38Z'
+discovered_at: '2026-08-05T05:49:06Z'
+evaluated_by: mistral-small-latest
 ---
 
 ## Summary

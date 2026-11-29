@@ -530,4 +530,4 @@ This index groups curated resources by target developer skills.
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) (Tier: `essential` | [`Local File`](../../ai/rag/fetchai-innovation-lab-examples.md))
 
 ---
-*Last updated: 2026-11-28 22:49 IST*
+*Last updated: 2026-11-29 07:18 IST*

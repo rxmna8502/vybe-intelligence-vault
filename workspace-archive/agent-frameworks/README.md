@@ -44,4 +44,4 @@ https://github.com/pydantic/pydantic-ai (Pydantic AI)
 
 ---
 
-*Last updated: 2026-11-28 22:47 IST*
+*Last updated: 2026-11-29 07:16 IST*

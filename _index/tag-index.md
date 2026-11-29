@@ -8552,6 +8552,7 @@ Resources organized by keyword tags.
   - [Shortcuts and Boundaries: Verifiable RL Misalignment and Contextual Safety Learning](../ai/agents/arxiv-2611-12865.md)
   - [Should SLMs be in the Driver's Seat? A Study of Local Models as Interpreters in Cloud-Written Agent Programs](../ai/agents/arxiv-2610-14209.md)
   - [Should We Type or Talk to LLM Agents? A Comprehensive Study of Voice and Keyboard Input Perturbations](../ai/agents/arxiv-2608-03970.md)
+  - [Show HN: Pippin – Message your agents from any device](../ai/community/show-hn-pippin-message-your-agents-from-any-device.md)
   - [Show-Harness: Just a VLM Agent Can Play Robots](../ai/agents/arxiv-2609-10522.md)
   - [Shubhamsaboo/awesome-llm-apps](../ai/rag/shubhamsaboo-awesome-llm-apps.md)
   - [Shutdown Sabotage Propensities in Multi-Agent Systems](../ai/agents/arxiv-2609-28274.md)
@@ -11012,7 +11013,10 @@ Resources organized by keyword tags.
 
 ## ai
 
-  - [Loom seamlessly combines weaving, knitting and braiding](../ai/community/loom-seamlessly-combines-weaving-knitting-and-brai.md)
+  - [Conductive Dyes Could Turn Hair into EEG Electrodes](../ai/community/conductive-dyes-could-turn-hair-into-eeg-electrode.md)
+  - [Gmail "Send as" ends January 2027](../ai/community/gmail-send-as-ends-january-2027.md)
+  - [Nightmare mode: simulating disk failures](../ai/community/nightmare-mode-simulating-disk-failures.md)
+  - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](../ai/community/show-hn-venndetta-daily-venn-diagram-puzzles-about.md)
   - [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](../ai/community/riccardosottini-affrescoui.md)
 
 ## animation
@@ -43996,6 +44000,7 @@ Resources organized by keyword tags.
   - [Conditional Local Importance by Quantile Expectations](../ai/research/arxiv-2411-08821.md)
   - [Conditional Neural Optimal Transport for Predicting Cellular Phenotypes from Molecular Structure](../ai/research/arxiv-2608-14293.md)
   - [Conditioned Direct Feedback Alignment via Activity and Error Geometry](../ai/rag/arxiv-2607-18574.md)
+  - [Conductive Dyes Could Turn Hair into EEG Electrodes](../ai/community/conductive-dyes-could-turn-hair-into-eeg-electrode.md)
   - [Confidence Calibration in Vision-Language-Action Models](../ai/research/arxiv-2507-17383.md)
   - [Configuration-Dependent Lower Bounds for Approximation by Shallow ReLU$^k$ Networks on the Sphere](../ai/research/arxiv-2510-04060.md)
   - [Configure imaging](../ai/rag/configure-imaging.md)
@@ -44914,6 +44919,7 @@ Resources organized by keyword tags.
   - [Global drivers and barriers to the public acceptance of autonomous vehicles: Evidence from 17 countries](../ai/agents/arxiv-2607-14436.md)
   - [Glossary](../ai/rag/glossary.md)
   - [Glucose-ML: A collection of longitudinal diabetes datasets for development of robust AI solutions](../ai/research/arxiv-2507-14077.md)
+  - [Gmail "Send as" ends January 2027](../ai/community/gmail-send-as-ends-january-2027.md)
   - [GnuTLS](../ai/resources/gnutls.md)
   - [Go Wiki: Go Modules - The Go Programming Language](../ai/rag/go-wiki-go-modules-the-go-programming-language.md)
   - [GoLand - YouTube](../ai/resources/goland-youtube.md)
@@ -45587,7 +45593,6 @@ Resources organized by keyword tags.
   - [LongCat-DeepResearch Technical Report](../ai/rag/arxiv-2609-36071.md)
   - [Longhorn Alert | Security and Emergency Management](../ai/resources/longhorn-alert-security-and-emergency-management.md)
   - [Look Before You Lift: Visual and Quantitative Diagnostics for Topological Deep Learning](../ai/rag/arxiv-2608-15388.md)
-  - [Loom seamlessly combines weaving, knitting and braiding](../ai/community/loom-seamlessly-combines-weaving-knitting-and-brai.md)
   - [Lose the Order, Keep the Hierarchy: Deordering HTN Plans](../ai/research/arxiv-2609-03912.md)
   - [Loss Landscape Geometry of Partial Differential Equation Emulators: Or, Symmetry Learning via Gradient Alignment](../ai/research/arxiv-2601-20172.md)
   - [Loss-Aware Feature-Map Pruning in Convolutional Neural Networks Using Multi-Armed Bandits](../ai/rag/arxiv-2607-22564.md)
@@ -45918,6 +45923,7 @@ Resources organized by keyword tags.
   - [News | Android Developers](../ai/resources/news-android-developers.md)
   - [Newton-Schulz Retraction-Based Inference Enables Hidden Quantum Markov Models to Outperform Classical HMMs](../ai/rag/arxiv-2608-06554.md)
   - [Next generation medical image interpretation with MedGemma 1.5 and medical speech to text with MedASR](../ai/rag/next-generation-medical-image-interpretation-with.md)
+  - [Nightmare mode: simulating disk failures](../ai/community/nightmare-mode-simulating-disk-failures.md)
   - [NirDiamant/GenAI_Agents](../ai/rag/nirdiamant-genai-agents.md)
   - [NirDiamant/RAG_Techniques](../ai/rag/nirdiamant-rag-techniques.md)
   - [No One to Blame: A Framework of Constitutive AI Unaccountability](../ai/agents/arxiv-2608-12104.md)
@@ -46799,6 +46805,8 @@ Resources organized by keyword tags.
   - [ShielDroid: A Hybrid Approach Integrating Machine and Deep Learning for Android Malware Detection](../ai/research/arxiv-2608-03250.md)
   - [Shielding for Higher-Order Safety](../ai/research/arxiv-2608-03662.md)
   - [Short-circuit evaluation - Wikipedia](../ai/resources/short-circuit-evaluation-wikipedia.md)
+  - [Show HN: Pippin – Message your agents from any device](../ai/community/show-hn-pippin-message-your-agents-from-any-device.md)
+  - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](../ai/community/show-hn-venndetta-daily-venn-diagram-puzzles-about.md)
   - [Show Me How You Reason and I'll Tell You Who You Are: Reasoning Graphs for Robust LLM Authorship Attribution](../ai/rag/arxiv-2607-14905.md)
   - [Showing versus Doing: Teaching by Demonstration](../ai/research/arxiv-2610-14004.md)
   - [Shows | web.dev](../ai/resources/shows-web-dev.md)
@@ -95906,4 +95914,4 @@ Resources organized by keyword tags.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-11-28T22:46:38.475200+05:30*
+*Index generated on 2026-11-29T07:14:34.497544+05:30*

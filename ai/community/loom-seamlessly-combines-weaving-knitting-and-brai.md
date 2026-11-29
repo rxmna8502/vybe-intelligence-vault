@@ -13,13 +13,14 @@ collected_at: '2026-11-28T22:30:06.009467+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:loom-seamlessly-combines-weaving-knitting-and-brai
 first_seen: '2026-11-28T13:31:42.883364+05:30'
 last_seen: '2026-11-28T22:30:06.009467+05:30'
 last_checked: '2026-11-28T22:30:06.009467+05:30'
 health_score: 100
 ---
+
 
 # Loom seamlessly combines weaving, knitting and braiding
 

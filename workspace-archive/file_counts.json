@@ -1,12 +1,12 @@
 {
-  "total_files": 189502,
+  "total_files": 189506,
   "categories": {
     "agent-frameworks": 8256,
     "agent-instructions": 20,
     "ai-browser-computer-use": 9343,
     "ai-coding-agents": 8206,
     "ai-tools-products": 217,
-    "automation-workflows": 2734,
+    "automation-workflows": 2738,
     "datasets": 28115,
     "evals-and-benchmarks": 42153,
     "frontend-ai-ui": 266,
@@ -26,5 +26,5 @@
     "vector-databases": 14139,
     "webdev-3d-creative": 212
   },
-  "last_updated": "2026-11-28T22:49:04.583283+05:30"
+  "last_updated": "2026-11-29T07:18:50.546671+05:30"
 }

@@ -1,19 +1,31 @@
 ---
-title: "agentskillexchange/skills"
-content_type: "repo"
-engine: "v2"
-category: "Tooling"
-tech_stack: ["Python", "JavaScript/TypeScript", "MCP (Model Context Protocol)", "OpenAPI", "GitHub Actions", "npm", "Docker"]
+title: agentskillexchange/skills
+content_type: repo
+engine: v2
+category: world/public/vault/daily-digests/2026-11-29
+tech_stack:
+- Python
+- JavaScript/TypeScript
+- MCP (Model Context Protocol)
+- OpenAPI
+- GitHub Actions
+- npm
+- Docker
 quality_score: 9
 rag_relevance: 8
-deployment_complexity: "Low"
-tags: ["AI agent skills", "curated catalog", "reusable workflows", "agent integration", "MCP"]
-source: "https://github.com/agentskillexchange/skills"
+deployment_complexity: Low
+tags:
+- AI agent skills
+- curated catalog
+- reusable workflows
+- agent integration
+- MCP
+source: https://github.com/agentskillexchange/skills
 stars: 19
-language: "Python"
-last_updated: "2026-07-19T07:27:03Z"
-discovered_at: "2026-07-19T07:29:43Z"
-evaluated_by: "mistral-small-latest"
+language: Python
+last_updated: '2026-07-19T07:27:03Z'
+discovered_at: '2026-07-19T07:29:43Z'
+evaluated_by: mistral-small-latest
 ---
 
 ## Summary

@@ -43503,8 +43503,12 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
+  - [Conductive Dyes Could Turn Hair into EEG Electrodes](../ai/community/conductive-dyes-could-turn-hair-into-eeg-electrode.md)
   - [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](../ai/community/gguf-llm-models-with-hidden-malware-on-hugging-fac.md)
-  - [Loom seamlessly combines weaving, knitting and braiding](../ai/community/loom-seamlessly-combines-weaving-knitting-and-brai.md)
+  - [Gmail "Send as" ends January 2027](../ai/community/gmail-send-as-ends-january-2027.md)
+  - [Nightmare mode: simulating disk failures](../ai/community/nightmare-mode-simulating-disk-failures.md)
+  - [Show HN: Pippin – Message your agents from any device](../ai/community/show-hn-pippin-message-your-agents-from-any-device.md)
+  - [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](../ai/community/show-hn-venndetta-daily-venn-diagram-puzzles-about.md)
   - [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](../ai/community/riccardosottini-affrescoui.md)
 
 ## Unknown Source (type: huggingface)
@@ -47436,4 +47440,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-11-28T22:46:38.873919+05:30*
+*Index generated on 2026-11-29T07:14:35.097058+05:30*
