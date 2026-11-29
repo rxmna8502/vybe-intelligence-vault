@@ -5,19 +5,19 @@ source_type: hackernews
 source_name: Hacker News AI
 source_url: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
 hn_url: https://news.ycombinator.com/item?id=50681509
-score: 269
+score: 491
 author: tombakerbuilds
-comments_count: 181
+comments_count: 268
 published_at: '2026-11-29T01:37:37+05:30'
-collected_at: '2026-11-29T06:57:37.463396+05:30'
+collected_at: '2026-11-29T19:03:25.452801+05:30'
 tags:
 - ai
 - hackernews
 status: active
 resource_id: hackernews:gmail-send-as-ends-january-2027
 first_seen: '2026-11-29T06:57:37.463396+05:30'
-last_seen: '2026-11-29T06:57:37.463396+05:30'
-last_checked: '2026-11-29T06:57:37.463396+05:30'
+last_seen: '2026-11-29T19:03:25.452801+05:30'
+last_checked: '2026-11-29T19:03:25.452801+05:30'
 health_score: 100
 ---
 
@@ -25,7 +25,7 @@ health_score: 100
 
 ## Summary
 
-Hacker News story by tombakerbuilds. Score: 269, Comments: 181.
+Hacker News story by tombakerbuilds. Score: 491, Comments: 268.
 Original Link: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
 
 ## Why It Matters
@@ -35,8 +35,8 @@ This is a trending discussion or resource collected from the Hacker News communi
 ## Discussion Details
 
 - Author: tombakerbuilds
-- Score: 269 Upvotes
-- Comments: 181 Discussions
+- Score: 491 Upvotes
+- Comments: 268 Discussions
 - Hacker News Link: https://news.ycombinator.com/item?id=50681509
 - Original Article: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
 

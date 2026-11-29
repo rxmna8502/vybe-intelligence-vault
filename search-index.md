@@ -47,6 +47,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: THEOROS is a constitutional framework for agent sovereignty in AI systems, defining seven precepts for verified agency, gated tool access, and public amendment of rules. It operates as a persona within the DIOSCURI runtime, publishing weekly columns
   * Tags: `agent sovereignty`, `constitutional framework`, `DIOSCURI runtime`, `public governance`, `economic metaphors`
 
+* **[allanmarum/tia-portal-code-agent](world/public/vault/daily-digests/2026-11-29/tia-portal-code-agent.md)** (`reference` | `reference` tier)
+  * Summary: An AI-powered engineering assistant integrated into Siemens TIA Portal via an Add-In, enabling contextual explanations, code review, dependency analysis, and controlled change proposals using the Model Context Protocol (MCP). The system captures TIA
+  * Tags: `PLC engineering`, `Siemens TIA Portal`, `AI agent integration`, `Model Context Protocol`, `Add-In development`
+
 * **[AndyOliverR/VassalOps](world/public/vault/daily-digests/2026-11-29/vassalops.md)** (`reference` | `reference` tier)
   * Summary: VassalOps is a local-first desktop agent for Windows that combines a pywebview-based control panel with LangGraph planning, Ollama for local inference, and pyautogui for automation. It requires human approval before executing any mouse or keyboard ma
   * Tags: `desktop automation`, `local inference`, `human-in-the-loop`, `privacy-first`, `agent framework`
@@ -107,10 +111,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: Vococo is a personal AI assistant framework designed for single-user, voice-first interactions with multi-channel access (TUI, CLI, Web PWA). It supports real-time voice conversations, task automation, long-term memory, and multi-vendor model switchi
   * Tags: `personal AI assistant`, `voice-first interaction`, `multi-channel access`, `task automation`, `long-term memory`
 
-* **[chriswu727/sibyl](world/public/vault/daily-digests/2026-11-29/sibyl.md)** (`reference` | `reference` tier)
-  * Summary: Sibyl is a keyless deep-research agent that retrieves, scrapes, and cleans web content to provide structured evidence for AI models. It operates as an MCP server, CLI, or Python library, enabling both retrieval-only and full research pipeline workflo
-  * Tags: `keyless retrieval`, `web research`, `evidence-based reasoning`, `MCP server`, `multi-LLM support`
-
 * **[CJackHwang/SunamAI](world/public/vault/daily-digests/2026-11-29/sunamai.md)** (`reference` | `reference` tier)
   * Summary: Sunam is an open-source AI programming assistant that runs entirely in the browser, providing an isolated development environment with terminal, file system, and service preview capabilities via WebContainer. It communicates with LLMs through OpenAI-
   * Tags: `AI programming assistant`, `browser-based IDE`, `agent framework`, `WebContainer`, `multi-session isolation`
@@ -123,9 +123,9 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: Worldwave is a persistent cognitive entity framework that enables AI agents to maintain memory and identity across sessions, platforms, and time. It provides cross-platform continuity, self-editing knowledge graphs, and a state machine for persistent
   * Tags: `persistent memory`, `cross-platform agents`, `temporal knowledge graph`, `self-editing agents`, `state machine`
 
-* **[Clean-Dust/WorldWave-Agent](world/public/vault/daily-digests/2026-11-29/worldwave-agent.md)** (`reference` | `reference` tier)
-  * Summary: WorldWave-Agent is a persistent cognitive entity framework that enables a single agent to maintain a unified memory and identity across multiple platforms and restarts. It features self-editing knowledge graphs, temporal memory management, and a spir
-  * Tags: `persistent memory`, `cross-platform agent`, `temporal knowledge graph`, `self-editing knowledge`, `federated learning`
+* **[Clean-Dust/worldwave-agent](world/public/vault/daily-digests/2026-11-29/worldwave-agent.md)** (`reference` | `reference` tier)
+  * Summary: Worldwave-Agent is a persistent cognitive entity framework that enables a single AI agent to maintain a unified memory and identity across multiple platforms and restarts. It features self-editing knowledge graphs, temporal memory management, and a s
+  * Tags: `persistent memory`, `cross-platform agent`, `temporal knowledge graph`, `self-editing knowledge`, `LLM orchestration`
 
 * **[cloudnewbie/SUBSENTRY](world/public/vault/daily-digests/2026-11-29/subsentry.md)** (`reference` | `reference` tier)
   * Summary: SubSentry is an autonomous background agent built with the Strands Agents SDK that monitors bank and card statements to detect recurring payments, price hikes, zombie subscriptions, and late fees. It drafts and dispatches emails for bill management b
@@ -219,10 +219,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: A Retrieval-Augmented Generation (RAG) system that enables users to upload and chat with documents (PDF, DOCX, TXT) using AI-powered question answering. Answers are grounded in document content with source references, and the system supports both API
   * Tags: `RAG`, `Document Q&A`, `Vector Search`, `Streamlit`, `ChromaDB`
 
-* **[extensiondev/skill](world/public/vault/daily-digests/2026-11-29/skill.md)** (`reference` | `reference` tier)
-  * Summary: A specialized Agent Skill for AI coding agents that enables them to build, debug, and publish cross-browser extensions for Chrome, Edge, Firefox, Safari, and other Chromium- or Gecko-based browsers using the open Agent Skills format.
-  * Tags: `browser extensions`, `AI agents`, `cross-browser development`, `MCP tools`, `debugging automation`
-
 * **[fahmiwol/sidix](world/public/vault/daily-digests/2026-11-29/sidix.md)** (`reference` | `reference` tier)
   * Summary: SIDIX is a free, open-source, self-hosted AI agent framework designed for self-learning, self-evolving, and autonomous operation without vendor API dependencies. It integrates a local LLM (Qwen2.5-7B with LoRA) and a distributed knowledge-preservatio
   * Tags: `self-hosted AI`, `autonomous agent`, `distributed knowledge`, `local LLM`, `epistemological architecture`
@@ -235,13 +231,13 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: Wayland Core is a self-evolving, terminal-first AI agent engine written in Rust that dynamically combines multiple rival models to solve complex problems, rewrites its own prompts for continuous improvement, and operates securely with sandboxed execu
   * Tags: `multi-provider`, `self-evolving`, `MCP-native`, `sandboxed execution`, `terminal-first`
 
-* **[freema/vellum](world/public/vault/daily-digests/2026-11-29/vellum.md)** (`reference` | `reference` tier)
-  * Summary: vellum is a lightweight, self-hosted MCP server designed to manage a folder of markdown files as a personal or team knowledge vault. It provides a static Go binary with an embedded web UI and MCP capabilities, enabling agents to interact with markdow
-  * Tags: `MCP server`, `markdown vault`, `self-hosted`, `knowledge management`, `agent integration`
-
 * **[fruggr/zendesk-mcp-server](world/public/vault/daily-digests/2026-11-29/zendesk-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that integrates Zendesk into AI assistants, enabling natural language interactions with Zendesk Support and Help Center. It allows users to search knowledge base articles, manage tickets, draft and update article
   * Tags: `MCP server`, `Zendesk integration`, `AI assistant`, `OAuth authentication`, `ticket management`
+
+* **[geoffmcc/sidekick](world/public/vault/daily-digests/2026-11-29/sidekick.md)** (`reference` | `reference` tier)
+  * Summary: Sidekick is a self-hosted autonomous AI agent platform that provides persistent memory, 96 built-in MCP tools, and a knowledge base. It enables remote execution, autonomous task planning, and self-extension capabilities, running on a user's remote ma
+  * Tags: `autonomous agents`, `persistent memory`, `MCP tools`, `self-hosted`, `remote execution`
 
 * **[ghdtjdwn/ssuAgent](world/public/vault/daily-digests/2026-11-29/ssuagent.md)** (`reference` | `reference` tier)
   * Summary: ssuAgent is a LangGraph-based multi-agent system designed to connect to the 숭실대학교 MCP server (ssuMCP) for campus AI services. It routes user queries to domain-specific agents (academic, library, LMS) and streams responses via SSE, enabling real-time
@@ -327,10 +323,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: Taste builds personalized recommendation models by extracting and analyzing real-world consumption signals from email and calendar data, such as food delivery, travel bookings, and shopping receipts. It enriches venue entities, deduplicates signals,
   * Tags: `recommendation engine`, `consumption signals`, `personalization`, `behavioral modeling`, `data enrichment`
 
-* **[industrix-com-br/tia-portal-code-agent](world/public/vault/daily-digests/2026-11-29/tia-portal-code-agent.md)** (`reference` | `reference` tier)
-  * Summary: A local AI-assisted engineering interface for Siemens TIA Portal that integrates contextual Add-In actions with interchangeable coding-agent runtimes via the Model Context Protocol (MCP), enabling engineers to explain, review, and propose changes to
-  * Tags: `PLC engineering`, `Siemens TIA Portal`, `AI-assisted coding`, `Model Context Protocol`, `Add-In integration`
-
 * **[ivan-magda/swift-claw](world/public/vault/daily-digests/2026-11-29/swift-claw.md)** (`reference` | `reference` tier)
   * Summary: swift-claw is a pure-Swift daemon that deploys a private Telegram bot as a personal AI assistant, running on local hardware with durable memory, proactive scheduling, and strict security policies. It integrates with any OpenAI-compatible LLM while ke
   * Tags: `personal AI assistant`, `local-first`, `Telegram integration`, `LLM orchestration`, `privacy-focused`
@@ -350,10 +342,6 @@ All resources are linked to their local vault paths and preserve original source
 * **[JavaLyHn/wraith](world/public/vault/daily-digests/2026-11-29/wraith.md)** (`reference` | `reference` tier)
   * Summary: Wraith is a mature Java-based AI agent framework that evolves from a CLI tool to a desktop application and IM gateway (QQ/Feishu bots). It supports multi-agent collaboration, RAG, MCP integration, and advanced features like TUI, LSP diagnostics, and
   * Tags: `AI agents`, `multi-agent systems`, `RAG`, `MCP integration`, `Java framework`
-
-* **[jaypetez/sidekick](world/public/vault/daily-digests/2026-11-29/sidekick.md)** (`reference` | `reference` tier)
-  * Summary: Sidekick is a self-hosted AI assistant that integrates calendar management, task lists, and reminders across multiple chat platforms like Telegram, Slack, and a web UI. It supports both cloud-based LLMs (e.g., Anthropic Claude) and local models (e.g.
-  * Tags: `AI assistant`, `multi-platform chat`, `self-hosted`, `calendar integration`, `task management`
 
 * **[jhondados/vertex-ai-multi-agent-framework](world/public/vault/daily-digests/2026-11-29/vertex-ai-multi-agent-framework.md)** (`reference` | `reference` tier)
   * Summary: A production-grade framework for building autonomous multi-agent AI systems on Google Vertex AI, enabling orchestrated collaboration between specialized agents (e.g., research, analyst, executor) to solve complex tasks with high efficiency and reliab
@@ -470,6 +458,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[MissiaL/travel-search-ru](world/public/vault/daily-digests/2026-11-29/travel-search-ru.md)** (`reference` | `reference` tier)
   * Summary: A lightweight AI agent skill for Russian travel search, enabling agents to query package tours, hotels, flights, and excursions via a Python CLI or MCP server. It integrates with production MCP endpoints to fetch real-time travel data and booking lin
   * Tags: `travel search`, `MCP server`, `AI agent skill`, `Russian travel data`, `real-time booking`
+
+* **[modelstudioai/skills](world/public/vault/daily-digests/2026-11-29/skills.md)** (`reference` | `reference` tier)
+  * Summary: A curated collection of AI Agent Skills for Aliyun Model Studio (DashScope) platform, offering both first-party and third-party skills to extend AI agent capabilities. It includes tools for documentation, model recommendation, financial analysis, vid
+  * Tags: `AI agents`, `skill management`, `curated skills`, `multimodal`, `Bailian platform`
 
 * **[MuhammadMustafa18/WhatsAppLangraphAgent](world/public/vault/daily-digests/2026-11-29/whatsapplangraphagent.md)** (`reference` | `reference` tier)
   * Summary: A teaching repository demonstrating how to build a WhatsApp-backed bot using LangGraph. The first iteration implements a simple echo bot that uppercases messages, showcasing core LangGraph concepts like state management and graph execution.
@@ -941,10 +933,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: theseus-kit is an MCP server designed to safely inspect, edit, template, and publish TFRobot configurations via the standard MCP protocol. It exposes A2C-SMCP-compatible resources and skills for structured configuration management.
   * Tags: `MCP Server`, `Configuration Management`, `TFRobot`, `A2C-SMCP`, `Robotics`
 
-* **[aadeshrao123/Unreal-MCP](world/public/vault/daily-digests/2026-11-29/unreal-mcp.md)** (`reference` | `reference` tier)
-  * Summary: UnrealMCP bridges Unreal Engine 5 with AI tools like Claude Code and Cursor via the Model Context Protocol (MCP), enabling direct editor control through natural language commands. It provides 288 commands for asset manipulation, blueprint editing, ma
-  * Tags: `Unreal Engine`, `MCP Server`, `AI Automation`, `Game Development`, `Editor Control`
-
 * **[acr3463/systemprompt-demo](world/public/vault/daily-digests/2026-11-29/systemprompt-demo.md)** (`reference` | `reference` tier)
   * Summary: systemprompt-demo is a Windows desktop application that acts as a secure gateway for AI tools, enabling policy enforcement, audit logging, and cost tracking for interactions with external AI services like Claude. It operates as a local mediator to co
   * Tags: `AI governance`, `local mediation`, `audit logging`, `cost tracking`, `policy enforcement`
@@ -984,6 +972,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[api-evangelist/vectorize-io](world/public/vault/daily-digests/2026-11-29/vectorize-io.md)** (`reference` | `reference` tier)
   * Summary: Vectorize.io is a managed RAG pipeline platform that automates the ingestion, chunking, embedding, and retrieval of unstructured data through a suite of APIs. It enables developers to build, deploy, and scale end-to-end retrieval-augmented generation
   * Tags: `RAG`, `Vectorization`, `Retrieval`, `Data Pipelines`, `Embeddings`
+
+* **[api-evangelist/vellum](world/public/vault/daily-digests/2026-11-29/vellum.md)** (`reference` | `reference` tier)
+  * Summary: Vellum AI is an LLM development platform designed for product and engineering teams to build, evaluate, deploy, and monitor LLM-powered applications. It provides tools for prompt engineering, visual workflows, evaluation suites, RAG, and production o
+  * Tags: `LLM Platform`, `Prompt Engineering`, `RAG`, `Workflows`, `Observability`
 
 * **[arikusi/supervis](world/public/vault/daily-digests/2026-11-29/supervis.md)** (`reference` | `reference` tier)
   * Summary: supervis is a CLI tool that acts as a technical lead between users and Claude Code, using DeepSeek to plan, delegate, and oversee tasks end-to-end. It automates multi-step workflows like project scaffolding, code generation, testing, and deployment w
@@ -1081,9 +1073,13 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: A Model Context Protocol (MCP) server that bridges AI agents to the Windows desktop, enabling UI automation, system control, and secure agent interactions with live device posture validation and tamper-evident auditing.
   * Tags: `Windows automation`, `MCP server`, `AI agent security`, `UI automation`, `device posture validation`
 
-* **[dinglebear-ai/soma](world/public/vault/daily-digests/2026-11-29/soma.md)** (`reference` | `reference` tier)
-  * Summary: Soma is a production-ready RMCP runtime for building provider-backed agents with CLI, REST, HTTP MCP, and plugin support. It simplifies deploying agent capabilities by offering a batteries-included server runtime with dynamic provider loading, authen
-  * Tags: `agent runtime`, `provider-backed`, `RMCP`, `multi-surface`, `scaffold automation`
+* **[dinglebear-ai/synapse](world/public/vault/daily-digests/2026-11-29/synapse.md)** (`reference` | `reference` tier)
+  * Summary: Synapse is a Rust-based MCP server and CLI tool for managing Docker, Compose, SSH, host inspection, logs, ZFS, and secure file operations. It serves as a full-parity port of the original TypeScript server, providing 59 production actions via two MCP
+  * Tags: `MCP server`, `container orchestration`, `host management`, `Docker control`, `SSH automation`
+
+* **[dinglebear-ai/yarr](world/public/vault/daily-digests/2026-11-29/yarr.md)** (`reference` | `reference` tier)
+  * Summary: yarr is an MCP server and CLI tool that provides a unified interface for managing self-hosted media automation fleets, including Sonarr, Radarr, Plex, Jellyfin, and others. It enables AI agents and operators to interact with multiple media services t
+  * Tags: `media automation`, `MCP server`, `self-hosted`, `AI agent integration`, `media fleet management`
 
 * **[Diuli4587/vulk-mcp-server](world/public/vault/daily-digests/2026-11-29/vulk-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: vulk-mcp-server is a bridge between AI assistants and local app development workflows, enabling the creation, deployment, and export of full-stack applications from plain language prompts. It facilitates seamless integration with MCP-aware AI tools t
@@ -1237,13 +1233,9 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: vMLX is a self-hosted inference server for running LLMs, VLMs, and image generation models on Apple Silicon with OpenAI/Anthropic-compatible APIs. It supports advanced features like speculative decoding, distributed inference, and JANG quantization f
   * Tags: `Apple Silicon`, `MLX`, `Self-hosted LLM`, `Quantization`, `Distributed Inference`
 
-* **[jmagar/synapse](world/public/vault/daily-digests/2026-11-29/synapse.md)** (`reference` | `reference` tier)
-  * Summary: A Rust-based MCP and CLI server for local Synapse workflows, providing full-parity functionality to the original TypeScript implementation. It enables Docker, Compose, host inspection, SSH, ZFS, and file operations through standardized MCP tools and
-  * Tags: `MCP server`, `infrastructure automation`, `Docker orchestration`, `host management`, `Rust`
-
-* **[jmagar/yarr](world/public/vault/daily-digests/2026-11-29/yarr.md)** (`reference` | `reference` tier)
-  * Summary: yarr is a Rust-based MCP and CLI server designed to unify interactions with media automation services like Sonarr, Radarr, Plex, and Jellyfin. It provides a single interface for agents and operators to query and control a self-hosted media stack with
-  * Tags: `media automation`, `MCP server`, `self-hosted`, `Rust`, `orchestrator`
+* **[jmagar/soma](world/public/vault/daily-digests/2026-11-29/soma.md)** (`reference` | `reference` tier)
+  * Summary: Soma is a production-ready RMCP server runtime designed to simplify the deployment of agent capabilities with minimal custom Rust code. It provides a unified runtime for MCP tools, CLI, REST APIs, and Streamable HTTP transports, along with authentica
+  * Tags: `RMCP runtime`, `agent capabilities`, `provider management`, `multi-surface projection`, `authentication`
 
 * **[johalputt/VayuPress](world/public/vault/daily-digests/2026-11-29/vayupress.md)** (`reference` | `reference` tier)
   * Summary: VayuPress is a sovereign, all-in-one platform that consolidates a website, blog, PGP email server, encrypted chat, anti-bot shield, privacy analytics, Tor .onion services, and monetization tools into a single Go binary. It eliminates third-party depe
@@ -1797,10 +1789,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: ToolTrust Scanner is a static security scanner for Model Context Protocol (MCP) tool definitions, assigning trust grades (A-F) to evaluate risks like prompt injection, privilege escalation, and supply-chain vulnerabilities before agents use tools.
   * Tags: `security scanning`, `MCP tools`, `supply chain security`, `agent tool validation`, `static analysis`
 
-* **[agentskillexchange/skills](world/public/vault/daily-digests/2026-11-29/skills.md)** (`reference` | `reference` tier)
-  * Summary: A curated, open catalog of 2,756+ reusable AI agent skills designed for integration with agent frameworks like OpenClaw, Claude Code, Codex, and MCP clients. Each skill wraps real tools, APIs, or workflows into standardized formats for agent consumpt
-  * Tags: `AI agent skills`, `curated catalog`, `reusable workflows`, `agent integration`, `MCP`
-
 * **[AInohogosya/VEXIS-CLI](world/public/vault/daily-digests/2026-11-29/vexis-cli.md)** (`reference` | `reference` tier)
   * Summary: VEXIS-CLI-3 is an advanced terminal automation system that transforms natural language into precise terminal commands using an 8-phase AI-powered pipeline. It supports 17 AI providers, multi-iteration error recovery, and enterprise-grade safety featu
   * Tags: `terminal automation`, `AI-powered commands`, `multi-phase pipeline`, `LLM orchestration`, `error recovery`
@@ -2101,6 +2089,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: A toolkit that enables users to create interactive, AI-generated Windows desktop pets from their pet photos. It provides step-by-step guidance, AI prompts, and scripts to generate draggable, mouse-responsive, and animated pets with physics-based beha
   * Tags: `Windows desktop pet`, `AI-generated pet`, `WPF animation`, `AI agent integration`, `interactive desktop companion`
 
+* **[craaft/skill](world/public/vault/daily-digests/2026-11-29/skill.md)** (`reference` | `reference` tier)
+  * Summary: A Claude Code Skill that enables the LLM to interact with the Craaft Kanban JSON API by providing authentication guidance, error handling, API surface knowledge, and common pitfalls, ensuring accurate API calls for tasks like card management and boar
+  * Tags: `Claude Code`, `Kanban API`, `API Integration`, `LLM Tooling`, `Automation`
+
 * **[craftsmaneuropeansanicle437/vox-director](world/public/vault/daily-digests/2026-11-29/vox-director.md)** (`reference` | `reference` tier)
   * Summary: vox-director automates the creation of professional paper-collage style explainer videos from a user-provided topic. It handles scriptwriting, visual sourcing, voiceover generation, and video editing without requiring programming knowledge.
   * Tags: `video-generation`, `AI-automation`, `explainer-video`, `paper-collage`, `text-to-video`
@@ -2172,10 +2164,6 @@ All resources are linked to their local vault paths and preserve original source
 * **[debasish3807-afk/sona-ai-os](world/public/vault/daily-digests/2026-11-29/sona-ai-os.md)** (`reference` | `reference` tier)
   * Summary: A GitHub configuration repository providing CI/CD pipelines, issue/PR templates, and community files for a modular AI operating system. It standardizes development workflows for AI projects, including linting, testing, and security scanning.
   * Tags: `CI/CD`, `GitHub`, `AI Development`, `Modular Systems`, `Workflow Automation`
-
-* **[DebugSwift/XcodeBazelMCP](world/public/vault/daily-digests/2026-11-29/xcodebazelmcp.md)** (`reference` | `reference` tier)
-  * Summary: XcodeBazelMCP is an MCP server and CLI tool that provides 125 tools across 21 workflows for Bazel-based Apple platform development, enabling build, test, debugging, and device management for iOS, macOS, tvOS, watchOS, and visionOS projects.
-  * Tags: `MCP server`, `Bazel integration`, `Apple development`, `iOS tooling`, `debugging`
 
 * **[Dexter376/task-manager](world/public/vault/daily-digests/2026-11-29/task-manager.md)** (`reference` | `reference` tier)
   * Summary: A Laravel-based task management backend API that provides RESTful services for creating, updating, and deleting tasks with PostgreSQL integration and user authentication.
@@ -2324,6 +2312,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Flightmussy/trainrouter-atlas](world/public/vault/daily-digests/2026-11-29/trainrouter-atlas.md)** (`reference` | `reference` tier)
   * Summary: TrainRouter Atlas is an open dataset of 744 legendary train routes spanning 118 countries, featuring hand-traced geometries, key facts, and structured metadata in CSV, JSON, and GeoJSON formats. It also includes an MCP server for AI assistant integra
   * Tags: `open data`, `geospatial`, `transportation`, `MCP server`, `dataset`
+
+* **[fluttersdk/wind](world/public/vault/daily-digests/2026-11-29/wind.md)** (`reference` | `reference` tier)
+  * Summary: Wind is a utility-first styling framework for Flutter that enables developers to rapidly build modern apps using Tailwind CSS-like className strings. It maps these strings to optimized Flutter widget trees, supports dark mode, responsive design, stat
+  * Tags: `Flutter styling`, `Tailwind CSS`, `AI integration`, `utility-first`, `dark mode`
 
 * **[followanton/sleepwalker](world/public/vault/daily-digests/2026-11-29/sleepwalker.md)** (`reference` | `reference` tier)
   * Summary: Sleepwalker provides AI Visibility and Content Intelligence tools to help teams monitor how AI systems reference their brand and identify content gaps. It enables running prompts across multiple AI platforms, capturing answers and citations, and scor
@@ -2512,6 +2504,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[IvanMurzak/Unity-MCP](world/public/vault/daily-digests/2026-11-29/unity-mcp.md)** (`reference` | `reference` tier)
   * Summary: Unity-MCP is an AI-powered game development assistant that integrates Model Context Protocol (MCP) with Unity Editor and Runtime, enabling AI agents to automate workflows, generate code, and interact with games in real-time. It supports multiple AI c
   * Tags: `AI Game Development`, `Unity Integration`, `MCP Server`, `Automation`, `Real-time Debugging`
+
+* **[IvanMurzak/Unreal-MCP](world/public/vault/daily-digests/2026-11-29/unreal-mcp.md)** (`reference` | `reference` tier)
+  * Summary: Unreal-MCP is a C++ plugin for Unreal Engine that enables AI agents to inspect and control the editor via the Model Context Protocol (MCP). It bridges Unreal Engine with AI tools like Claude, Cursor, and Copilot, allowing agents to spawn actors, edit
+  * Tags: `AI Game Development`, `Unreal Engine Plugin`, `MCP Integration`, `Agent Framework`, `C++ Tooling`
 
 * **[Jamil-Shirinov/yums-ai](world/public/vault/daily-digests/2026-11-29/yums-ai.md)** (`reference` | `reference` tier)
   * Summary: Yums AI is a read-only Gmail inbox analyzer that uses OpenAI's API to classify and summarize unread emails into 'Actions' (requiring a response) and 'Notices' (informational). It authenticates via OAuth2, processes emails securely, and outputs struct
@@ -2997,6 +2993,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: A Model Context Protocol (MCP) server that enables AI assistants to perform web searches via DuckDuckGo and extract clean, readable content from web pages. It supports parallel processing, memory optimization, and rate limiting for reliable operation
   * Tags: `web search`, `content extraction`, `MCP server`, `DuckDuckGo`, `AI tooling`
 
+* **[postapsis/sibyl](world/public/vault/daily-digests/2026-11-29/sibyl.md)** (`reference` | `reference` tier)
+  * Summary: Sibyl is a lightweight, local-first toolkit that enables AI agents to perform web search and content extraction without relying on external APIs. It integrates with SearXNG for search and Crawl4AI for fetching webpages, offering extensibility for alt
+  * Tags: `web search`, `content extraction`, `local-first`, `AI agent integration`, `extensible`
+
 * **[Pudlowska/utm-assistant-feature-request](world/public/vault/daily-digests/2026-11-29/utm-assistant-feature-request.md)** (`reference` | `reference` tier)
   * Summary: A public repository for users to submit feature requests, upvote ideas, and report bugs for UTM Assistant, a real-time UTM auto-correction tool for GA4 and Google Tag Manager server-side.
   * Tags: `feature requests`, `bug tracking`, `user feedback`, `product management`, `UTM tracking`
@@ -3076,10 +3076,6 @@ All resources are linked to their local vault paths and preserve original source
 * **[robsannaa/storemetrics-mcp](world/public/vault/daily-digests/2026-11-29/storemetrics-mcp.md)** (`reference` | `reference` tier)
   * Summary: StoreMetrics MCP Server enables AI agents to register e-commerce websites, install tracking, and query real-time analytics like visitors, revenue, funnels, and live activity without requiring human account setup or OAuth. It provides a remote, stream
   * Tags: `e-commerce analytics`, `MCP server`, `real-time data`, `agent integration`, `no-signup API`
-
-* **[rock903400-byte/wind](world/public/vault/daily-digests/2026-11-29/wind.md)** (`reference` | `reference` tier)
-  * Summary: Wind × 飛律 is a portfolio repository showcasing AI-driven, cross-industry development projects and lightweight automation solutions. It demonstrates rapid deployment of AI-powered tools for business workflows, including RAG-based knowledge systems, LI
-  * Tags: `AI automation`, `RAG systems`, `cross-industry development`, `business workflows`, `lightweight deployment`
 
 * **[rodolfoconcepcion/unifi-udm-pro-mcp](world/public/vault/daily-digests/2026-11-29/unifi-udm-pro-mcp.md)** (`reference` | `reference` tier)
   * Summary: A high-performance Model Context Protocol (MCP) server for Ubiquiti UniFi Dream Machine Pro (UDM Pro/SE) that enables direct local network management via native API keys. It provides 40+ tools for Wi-Fi, VLANs, firewall rules, client control, and sys
@@ -3589,9 +3585,9 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: A command-line interface (CLI) and Model Context Protocol (MCP) server for managing travel plans, including flights, hotels, and activities, with real-time booking capabilities and AI agent integration.
   * Tags: `travel-planning`, `cli`, `mcp-server`, `booking-automation`, `ai-agent-integration`
 
-* **[VRIL-LABS/supersayan-webmcp](world/public/vault/daily-digests/2026-11-29/supersayan-webmcp.md)** (`reference` | `reference` tier)
-  * Summary: SuperSayan is a full-stack security research platform for Google Chrome's WebMCP API, featuring detection, offensive simulation, and defensive hardening for 15 novel 0-day CVEs. It includes a Chrome extension for real-time MCP security monitoring and
-  * Tags: `WebMCP security`, `CVE detection`, `Chrome extension`, `Offensive simulation`, `Defensive hardening`
+* **[VrilLabs/supersayan-webmcp](world/public/vault/daily-digests/2026-11-29/supersayan-webmcp.md)** (`reference` | `reference` tier)
+  * Summary: SuperSayan is a full-stack security research platform for Google Chrome's WebMCP API, offering live detection scanning, offensive simulation, and defensive hardening for 15 novel 0-day CVEs. It includes a Chrome extension for real-time MCP security m
+  * Tags: `WebMCP Security`, `CVE Detection`, `Chrome Extension`, `Offensive Simulation`, `Defensive Hardening`
 
 * **[vultisig/vultisig-sdk](world/public/vault/daily-digests/2026-11-29/vultisig-sdk.md)** (`reference` | `reference` tier)
   * Summary: The Vultisig SDK provides a self-custodial multi-chain wallet solution designed for AI agents and developers, enabling secure cross-chain transactions, swaps, and portfolio management across 40+ blockchains using MPC (Multi-Party Computation) securit
@@ -3700,6 +3696,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[xcircl/xcircl-agent](world/public/vault/daily-digests/2026-11-29/xcircl-agent.md)** (`reference` | `reference` tier)
   * Summary: xcircl-agent provides a compliance-aware API and SDK for querying verified U.S. regulated-care provider data, specifically GLP-1/weight-management clinics. It offers a free tier with identity fields and paid tiers unlocking compliance signals, cash p
   * Tags: `healthcare data`, `compliance API`, `MCP server`, `provider search`, `GLP-1 clinics`
+
+* **[XcodeBazelMCP/XcodeBazelMCP](world/public/vault/daily-digests/2026-11-29/xcodebazelmcp.md)** (`reference` | `reference` tier)
+  * Summary: A Model Context Protocol (MCP) server and CLI for Bazel-based Apple platform development, providing 125 tools across 21 workflow categories for iOS, macOS, tvOS, watchOS, visionOS, and Swift Package Manager workflows.
+  * Tags: `MCP server`, `Bazel tooling`, `Apple development`, `iOS automation`, `debugging`
 
 * **[xDarkzx/SongForge-MCP](world/public/vault/daily-digests/2026-11-29/songforge-mcp.md)** (`reference` | `reference` tier)
   * Summary: SongForge-MCP is an MCP server that enables AI agents like Claude to generate original AI music tracks locally using the ACE-Step 1.5 model. It automates complex music generation workflows, including vocal/instrumental stem splitting, reference-style
@@ -8887,7 +8887,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://selfserve.apache.org>
 
 * **[ashishpatel26/500-AI-Agents-Projects](ai/agents/ashishpatel26-500-ai-agents-projects.md)** (`tool` | `useful` tier)
-  * Summary: * Curated repository of 500 AI agent use cases, providing practical application examples and open-source project links. * Primarily Python-based, demonstrating GenAI agent implementations across diverse industries (e.g., healthcare, finance, educatio
+  * Summary: * Catalogs 500 AI agent use cases, providing practical, industry-specific applications with links to open-source projects. * Focuses on GenAI agent implementations, primarily utilizing Python, across diverse sectors like healthcare, finance, and educ
   * Tags: `agents`, `github-repo`, `python`
   * Source URL: <https://github.com/ashishpatel26/500-AI-Agents-Projects>
 
@@ -13390,7 +13390,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2601.22183>
 
 * **[coleam00/ottomator-agents](ai/agents/coleam00-ottomator-agents.md)** (`tool` | `useful` tier)
-  * Summary: * Repository for open-source AI agents designed for the oTTomator Live Agent Studio
+  * Summary: * Hosts a collection of open-source AI agents. * Primarily implemented in Python. * Designed for deployment and execution on the oTTomator Live Agent Studio platform.
   * Tags: `agents`, `github-repo`, `python`
   * Source URL: <https://github.com/coleam00/ottomator-agents>
 
@@ -14238,9 +14238,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.25932>
 
-* **[continuedev/continue](ai/agents/continuedev-continue.md)** (`tool` | `useful` tier)
-  * Summary: * TypeScript-implemented, open-source AI coding agent. * Functions as a
-  * Tags: `agents`, `github-repo`, `typescript`
+* **[continuedev/continue](ai/agents/continuedev-continue.md)** (`workflow` | `useful` tier)
+  * Summary: * TypeScript-implemented, open-source coding agent. * Functions as an AI-driven developer tool, enhancing coding workflows. * Provides a command-line interface (CLI) for direct interaction and integration.
+  * Tags: `agents`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/continuedev/continue>
 
 * **[Continuous Horizon Forecasting](ai/research/arxiv-2611-13228.md)** (`framework` | `useful` tier)
@@ -14785,9 +14785,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `paper`
   * Source URL: <https://arxiv.org/abs/2604.14401>
 
-* **[crewAIInc/crewAI-tools](ai/agents/crewaiinc-crewai-tools.md)** (`framework` | `useful` tier)
-  * Summary: * Python-based toolkit for extending CrewAI agent capabilities. * Provides modular tools to augment AI agent functionality within the CrewAI framework. * Enables enhanced operational scope for CrewAI-orchestrated multi-agent systems.
-  * Tags: `agents`, `github-repo`, `python`
+* **[crewAIInc/crewAI-tools](ai/agents/crewaiinc-crewai-tools.md)** (`framework` | `essential` tier)
+  * Summary: * Provides a Python-based framework for extending CrewAI agent capabilities through modular tools. * Facilitates the integration of external functionalities into CrewAI workflows via a dedicated tool ecosystem. * Serves as the official `crewAI-tools`
+  * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/crewAIInc/crewAI-tools>
 
 * **[CRISP: A Spatiotemporal Camera-Radar Backbone for Driving via Forecasting-Based World-Model Pretraining](ai/agents/arxiv-2607-04541.md)** (`framework` | `useful` tier)
@@ -22171,7 +22171,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2106.04770>
 
 * **[ghuntley/how-to-build-a-coding-agent](ai/agents/ghuntley-how-to-build-a-coding-agent.md)** (`tutorial` | `useful` tier)
-  * Summary: * Workshop repository focused on constructing AI-driven coding agents. * Emulates functionalities found in tools like Roo code, Cline, Amp, Cursor, Windsurf, and OpenCode. * Core implementation is provided in Go.
+  * Summary: * Workshop-based repository for developing autonomous coding agents. * Compares agent architectures to existing platforms such as Roo code, Cline, Amp, Cursor, Windsurf, and OpenCode, indicating advanced AI/LLM integration. * Implementation details a
   * Tags: `agents`, `github-repo`, `go`
   * Source URL: <https://github.com/ghuntley/how-to-build-a-coding-agent>
 
@@ -24487,6 +24487,26 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2605.22556>
 
+* **[Import AI 477: In which I tell the IMF the Singularity has begun](ai/agents/import-ai-477-in-which-i-tell-the-imf-the-singular.md)** (`benchmark` | `useful` tier)
+  * Summary: What do you think?
+  * Tags: `agents`, `anthropic`, `benchmark`, `hackernews`, `openai`, `paper`, `producthunt`
+  * Source URL: <https://importai.substack.com/p/import-ai-477-in-which-i-tell-the>
+
+* **[Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means](ai/agents/import-ai-478-math-for-alignment-programbench-and.md)** (`benchmark` | `useful` tier)
+  * Summary: What is &#8220;night&#8221; to a machine?
+  * Tags: `agents`, `anthropic`, `benchmark`, `frontend_ui`, `hackernews`, `openai`, `paper`, `scripts`
+  * Source URL: <https://importai.substack.com/p/import-ai-478-math-for-alignment>
+
+* **[Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4](ai/agents/import-ai-479-spacewar-low-latency-tasks-versus-ll.md)** (`benchmark` | `useful` tier)
+  * Summary: What do LLMs think about vision models?
+  * Tags: `agents`, `anthropic`, `benchmark`, `deepmind`, `hackernews`, `leaderboard`, `openai`, `paper`, `producthunt`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-479-spacewar-low-latency>
+
+* **[Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark](ai/agents/import-ai-482-huawei-kernel-benchmarks-airborne-dr.md)** (`dataset` | `useful` tier)
+  * Summary: Could the scientific method be emergent?
+  * Tags: `agents`, `anthropic`, `benchmark`, `dataset`, `frontend_ui`, `hackernews`, `leaderboard`, `openai`, `paper`, `producthunt`
+  * Source URL: <https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks>
+
 * **[Improved convergence rate of kNN graph Laplacians: differentiable self-tuned affinity](ai/research/arxiv-2410-23212.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2410.23212v3 Announce Type: replace-cross Abstract: In graph-based data analysis, $k$-nearest neighbor ($k$NN) graphs are widely used due to their adaptivity to local data densities. Allowing weighted edges in the graph, the kernelized graph af
   * Tags: `hackernews`
@@ -26312,9 +26332,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `typescript`
   * Source URL: <https://github.com/langchain-ai/new-langgraphjs-project>
 
-* **[langchain-ai/open-swe](ai/agents/langchain-ai-open-swe.md)** (`workflow` | `useful` tier)
-  * Summary: * An open-source, asynchronous coding agent designed for automated software development. * Implemented in Python, integrating with multiple large language model (LLM) providers including Anthropic, ClaudeCode, and OpenAI. * Facilitates autonomous age
-  * Tags: `agents`, `anthropic`, `github-repo`, `openai`, `python`, `workflows`
+* **[langchain-ai/open-swe](ai/agents/langchain-ai-open-swe.md)** (`tool` | `useful` tier)
+  * Summary: * Python-based, open-source asynchronous agent designed for automated software engineering tasks. * Integrates multiple LLM backends, including OpenAI and Anthropic (ClaudeCode), for generative AI capabilities. * Functions as an AI agent for
+  * Tags: `agents`, `anthropic`, `github-repo`, `openai`, `python`
   * Source URL: <https://github.com/langchain-ai/open-swe>
 
 * **[langchain-ai/react-agent](ai/agents/langchain-ai-react-agent.md)** (`template` | `useful` tier)
@@ -39272,8 +39292,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `hackernews`, `reddit`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.26791>
 
-* **[secret-mars/loop-starter-kit](ai/agents/secret-mars-loop-starter-kit.md)** (`template` | `essential` tier)
-  * Summary: - **Autonomous Agent Loop Template**: Provides a fork-ready 10-phase perpetual cycle for AIBTC, featuring a self-updating prompt mechanism. - **Production-Ready Foundation**: Built on 166+ production cycles, ensuring robustness and scalability for au
+* **[secret-mars/loop-starter-kit](ai/agents/secret-mars-loop-starter-kit.md)** (`template` | `useful` tier)
+  * Summary: * Autonomous agent loop template designed for AIBTC applications. * Implements a 10-phase perpetual operational cycle architecture. * Features a self-updating prompt mechanism, validated by 166+ production cycles.
   * Tags: `agents`, `github-repo`, `unknown`
   * Source URL: <https://github.com/secret-mars/loop-starter-kit>
 
@@ -42083,9 +42103,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2608.24237>
 
-* **[strnad/CrewAI-Studio](ai/agents/strnad-crewai-studio.md)** (`tool` | `useful` tier)
-  * Summary: - **Multi-platform GUI** for managing and executing CrewAI agents/tasks without coding, built with **Streamlit** and supporting **Conda/virtual environments**. - **No-code interface** enables agent/task configuration via GUI, abstracting Python imple
-  * Tags: `agents`, `github-repo`, `python`
+* **[strnad/CrewAI-Studio](ai/agents/strnad-crewai-studio.md)** (`workflow` | `useful` tier)
+  * Summary: * Provides a cross-platform GUI for no-code orchestration and execution of CrewAI agent workflows. * Enables environment management for CrewAI deployments via integrated Conda and virtual environment support. * Facilitates visual configuration and ex
+  * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/strnad/CrewAI-Studio>
 
 * **[StrokeGuard: A Multi-Agent Guided System for Prehospital Stroke Assessment](ai/agents/arxiv-2608-24555.md)** (`prompt` | `useful` tier)
@@ -46595,7 +46615,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/vercel-labs/skills>
 
 * **[vercel/ai](ai/agents/vercel-ai.md)** (`framework` | `useful` tier)
-  * Summary: * TypeScript-first SDK for building AI-powered applications and agents. * Offers framework-agnostic utilities supporting React, Next.js, Svelte, and Vue. * Provides integrations for OpenAI, Anthropic, and Gemini LLMs, enabling Generative UI developme
+  * Summary: * TypeScript-centric SDK for developing AI applications and agents, abstracting LLM interactions. * Framework-agnostic library supporting React, Svelte, and Vue for building generative UIs with streaming capabilities. * Provides unified interfaces fo
   * Tags: `agents`, `anthropic`, `frontend_ui`, `github-repo`, `openai`, `typescript`
   * Source URL: <https://github.com/vercel/ai>
 
@@ -50173,11 +50193,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `reddit`, `web-crawled`, `youtube`
   * Source URL: <https://youtu.be/m-Vsv_Z2F-Q>
 
-* **[- YouTube](ai/resources/youtube-7odlw-hg7s.md)** (`reference` | `reference` tier)
-  * Summary: - YouTube operates under Google LLC, with core services including content hosting, advertising, and creator monetization governed by [Terms](https://www.youtube.com/t/terms), [Privacy](https://www.youtube.com/t/privacy), and [Policy & Safety](https:/
-  * Tags: `web-crawled`, `youtube`
-  * Source URL: <https://www.youtube.com/watch?v=-7odLW_hG7s&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=8>
-
 * **[- YouTube](ai/resources/youtube-2p0zlom3mxc.md)** (`reference` | `reference` tier)
   * Summary: - **Platform Overview**: YouTube is a video-sharing platform owned by Google LLC, offering services including content hosting, live streaming, monetization (via YouTube Partner Program), and analytics tools for creators and advertisers. - **Developer
   * Tags: `web-crawled`, `youtube`
@@ -50187,6 +50202,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Platform Overview**: YouTube is a video-sharing platform owned by Google LLC, offering services including content hosting, streaming, monetization, and creator tools under unified terms of service and privacy policies. - **Developer & API Access*
   * Tags: `web-crawled`, `youtube`
   * Source URL: <https://www.youtube.com/watch?v=py9d6zTl4Dc>
+
+* **[- YouTube](ai/resources/youtube-7odlw-hg7s.md)** (`reference` | `reference` tier)
+  * Summary: - YouTube operates under Google LLC, with core services including content hosting, advertising, and creator monetization governed by [Terms](https://www.youtube.com/t/terms), [Privacy](https://www.youtube.com/t/privacy), and [Policy & Safety](https:/
+  * Tags: `web-crawled`, `youtube`
+  * Source URL: <https://www.youtube.com/watch?v=-7odLW_hG7s&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=8>
 
 * **[.NET and .NET Core official support policy | .NET](ai/resources/net-and-net-core-official-support-policy-net.md)** (`reference` | `reference` tier)
   * Summary: - **Support Lifecycle & Cadence**: .NET follows an annual major release cycle (November) with even-numbered releases (e.g., .NET 8, 10) as LTS (3-year support) and odd-numbered (e.g., .NET 9) as STS (2-year support), governed by Microsoft’s Modern Li
@@ -54878,30 +54898,30 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `web-crawled`
   * Source URL: <https://github.com/gohugoio/hugoDocs/edit/master/content/en/configuration/security.md>
 
-* **[Sign in to GitHub · GitHub](ai/resources/typesense-typesense-website.md)** (`reference` | `reference` tier)
-  * Summary: - **Authentication Failure**: The error indicates a failure in the GitHub login process, likely due to incorrect credentials or a server-side issue. - **Account Recovery**: Users can reset their password via the "Forgot password?" link if locked out.
-  * Tags: `web-crawled`
-  * Source URL: <https://github.com/typesense/typesense-website/edit/master/docs-site/content/guide/README.md>
+* **[Sign in to GitHub · GitHub](ai/resources/langchain-ai-docs.md)** (`reference` | `reference` tier)
+  * Summary: - **Authentication Failure**: The error indicates a failure in loading the GitHub authentication page, likely due to a server-side issue or misconfigured request. - **Passkey Support**: GitHub now supports passkey-based authentication as an alternati
+  * Tags: `hackernews`, `web-crawled`
+  * Source URL: <https://github.com/langchain-ai/docs/edit/main/src/langsmith/changelog.mdx>
 
 * **[Sign in to GitHub · GitHub](ai/resources/cloudflare-workers-sdk.md)** (`reference` | `reference` tier)
   * Summary: - **Authentication Failure**: The error indicates a failure in loading the GitHub sign-in page, likely due to a transient server-side issue or misconfigured session state. - **Passkey Support**: GitHub now supports passkey-based authentication as an
   * Tags: `web-crawled`
   * Source URL: <https://github.com/cloudflare/workers-sdk/issues/new/choose>
 
+* **[Sign in to GitHub · GitHub](ai/resources/docker-docs.md)** (`reference` | `reference` tier)
+  * Summary: - **Authentication Error**: The GitHub login page encountered an error while loading, prompting a reload request. - **Password Reset Option**: Users can initiate a password reset via the provided "Forgot password?" link. - **Account Creation & Passke
+  * Tags: `web-crawled`
+  * Source URL: <https://github.com/docker/docs/edit/main/content/get-started/get-docker.md>
+
 * **[Sign in to GitHub · GitHub](ai/resources/firecrawl-firecrawl-docs.md)** (`reference` | `reference` tier)
   * Summary: - **Authentication Failure**: The error indicates a failed page load during GitHub authentication, potentially due to session, network, or server-side issues. - **Recovery Options**: Users can attempt to reload the page or reset their password via th
   * Tags: `web-crawled`
   * Source URL: <https://github.com/firecrawl/firecrawl-docs/edit/main/features/alpha/deep-research.mdx>
 
-* **[Sign in to GitHub · GitHub](ai/resources/langchain-ai-docs.md)** (`reference` | `reference` tier)
-  * Summary: - **Authentication Failure**: The error indicates a failure in loading the GitHub authentication page, likely due to a server-side issue or misconfigured request. - **Passkey Support**: GitHub now supports passkey-based authentication as an alternati
-  * Tags: `hackernews`, `web-crawled`
-  * Source URL: <https://github.com/langchain-ai/docs/edit/main/src/langsmith/changelog.mdx>
-
-* **[Sign in to GitHub · GitHub](ai/resources/docker-docs.md)** (`reference` | `reference` tier)
-  * Summary: - **Authentication Error**: The GitHub login page encountered an error while loading, prompting a reload request. - **Password Reset Option**: Users can initiate a password reset via the provided "Forgot password?" link. - **Account Creation & Passke
+* **[Sign in to GitHub · GitHub](ai/resources/typesense-typesense-website.md)** (`reference` | `reference` tier)
+  * Summary: - **Authentication Failure**: The error indicates a failure in the GitHub login process, likely due to incorrect credentials or a server-side issue. - **Account Recovery**: Users can reset their password via the "Forgot password?" link if locked out.
   * Tags: `web-crawled`
-  * Source URL: <https://github.com/docker/docs/edit/main/content/get-started/get-docker.md>
+  * Source URL: <https://github.com/typesense/typesense-website/edit/master/docs-site/content/guide/README.md>
 
 * **[Sign in to MED SSO (SU, SHC, LPCH)](ai/resources/sign-in-to-med-sso-su-shc-lpch.md)** (`reference` | `reference` tier)
   * Summary: - **Single Sign-On (SSO) Integration**: MED SSO provides unified authentication across Stanford University (SU), Stanford Health Care (SHC), and Stanford Children's Health (LPCH) via SAML-based identity federation (`cap.stanford.edu/auth/realms/med-a
@@ -56126,6 +56146,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2311.18424v3 Announce Type: replace-cross Abstract: Developing artificial intelligence (AI) algorithms for healthcare is a collaborative effort, bringing data scientists, clinicians, patients and other stakeholders together. By understanding AI
   * Tags: `hackernews`, `workflows`
   * Source URL: <https://arxiv.org/abs/2311.18424>
+
+* **['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](ai/community/enormous-fear-scientist-shares-arrest-by-ice-despi.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by Alien1Being. Score: 251, Comments: 165. Original Link: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail
+  * Tags: `ai`, `hackernews`, `paper`
+  * Source URL: <https://science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail>
 
 * **[1. GEPA Overview - DSPy](ai/rag/1-gepa-overview-dspy.md)** (`prompt` | `useful` tier)
   * Summary: - **GEPA** is an evolutionary optimizer that adaptively evolves textual components (e.g., prompts) using reflection, leveraging both scalar scores and textual feedback to guide optimization, enabling high-performing prompts in few rollouts. - **Core
@@ -57692,11 +57717,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://conda-forge.org>
 
-* **[Conductive Dyes Could Turn Hair into EEG Electrodes](ai/community/conductive-dyes-could-turn-hair-into-eeg-electrode.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by dverlaeckt80. Score: 15, Comments: 1. Original Link: https://spectrum.ieee.org/hair-dye-eeg-electroencephalography
-  * Tags: `ai`, `hackernews`
-  * Source URL: <https://spectrum.ieee.org/hair-dye-eeg-electroencephalography>
-
 * **[Confidence-Gated Cloud-Edge Cascade Triage via Variational Risk Minimization for Medical Imaging](ai/rag/arxiv-2610-02269.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02269v1 Announce Type: cross Abstract: Emergency chest X-ray (CXR) triage has a structural modality gap: reports arrive after triage decisions, yet multimodal foundation models require image-text inputs. We present Variational Risk Minimiz
   * Tags: `models`, `rag`, `workflows`
@@ -59132,6 +59152,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.19083>
 
+* **[Get a Cable Modem Go to Jail (1999)](ai/community/get-a-cable-modem-go-to-jail-1999.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by romania1. Score: 70, Comments: 25. Original Link: http://telecom.csail.mit.edu/judy-sammel.html
+  * Tags: `ai`, `hackernews`
+  * Source URL: <http://telecom.csail.mit.edu/judy-sammel.html>
+
 * **[Get our developer newsletter · GitHub](ai/rag/get-our-developer-newsletter-github.md)** (`tutorial` | `useful` tier)
   * Summary: - **Content Focus**: GitHub developer newsletter delivers bi-monthly technical tips, workflow automation techniques, and productivity hacks via concise, insight-driven content for developers. - **Target Audience**: Designed for developers and technic
   * Tags: `hackernews`, `rag`, `scripts`, `web-crawled`, `workflows`
@@ -59171,11 +59196,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Interactions API Availability**: The [Interactions API](https://ai.google.dev/gemini-api/docs/interactions-overview) is now generally available via Python, JavaScript SDKs, and REST, replacing the legacy `generateContent` API for latest features
   * Tags: `agents`, `producthunt`, `rag`, `scripts`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://ai.google.dev/tutorials/web_quickstart>
-
-* **[GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](ai/community/gguf-llm-models-with-hidden-malware-on-hugging-fac.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by homarp. Score: 259, Comments: 85. Original Link: https://malspark.com/blog/malicious-gguf-models-hugging-face/
-  * Tags: `hackernews`, `llm`
-  * Source URL: <https://malspark.com/blog/malicious-gguf-models-hugging-face>
 
 * **[Ghost: The best open source blog & newsletter platform](ai/rag/ghost-the-best-open-source-blog-newsletter-platfor.md)** (`tutorial` | `useful` tier)
   * Summary: - **Ghost 6.0** is a headless CMS and publishing platform enabling professional publishers to monetize content via custom websites, newsletters, and paid memberships with native Stripe integration for subscription management. - **Advanced Creator Too
@@ -59253,7 +59273,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2604.20822>
 
 * **[Gmail "Send as" ends January 2027](ai/community/gmail-send-as-ends-january-2027.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by tombakerbuilds. Score: 269, Comments: 181. Original Link: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
+  * Summary: Hacker News story by tombakerbuilds. Score: 491, Comments: 268. Original Link: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
   * Tags: `ai`, `hackernews`
   * Source URL: <https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing>
 
@@ -59673,7 +59693,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.11722>
 
 * **[IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md)** (`template` | `useful` tier)
-  * Summary: * Python-based workflow template, likely for Retrieval Augmented Generation (RAG) educational assignments. * Exhibits high distribution (100 forks) via GitHub Classroom, indicating its use as a foundational student repository. * Recently updated (202
+  * Summary: * GitHub Classroom assignment `icensraghomework-classroom01-rag1-hw01_workflow` likely implements a RAG (Retrieval Augmented Generation) workflow. * Developed primarily in Python. * Demonstrates high distribution (100 forks) characteristic of educati
   * Tags: `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow>
 
@@ -59706,6 +59726,26 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **MAP Processing Pipeline**: Enables on-demand map projection, clipping, band algebra (Fx functions), and format conversion (ISIS, PDS3, GeoTIFF, JPEG, PNG) for planetary image mosaics, supporting downstream analysis in GIS/remote sensing tools (e.
   * Tags: `dataset`, `rag`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://astrogeology.usgs.gov/tools/map-a-planet-2>
+
+* **[Import AI 463: Self-improving robots; a 10k Chinese GPU cluster; and an elegiac essay for the human era](ai/rag/import-ai-463-self-improving-robots-a-10k-chinese.md)** (`dataset` | `useful` tier)
+  * Summary: What eras bookend our interregnum?
+  * Tags: `agents`, `anthropic`, `benchmark`, `dataset`, `frontend_ui`, `hackernews`, `paper`, `producthunt`, `rag`, `workflows`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-463-self-improving-robots>
+
+* **[Import AI 464: Fable writes GPU kernels; AI automation; and analog computation](ai/rag/import-ai-464-fable-writes-gpu-kernels-ai-automati.md)** (`benchmark` | `useful` tier)
+  * Summary: Is this the beginning of a new world?
+  * Tags: `agents`, `anthropic`, `benchmark`, `hackernews`, `leaderboard`, `models`, `paper`, `producthunt`, `rag`, `scripts`, `workflows`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-464-fables-writes-gpu-kernels>
+
+* **[Import AI 465: Open vs closed gaps; Kimi K3; Demis' big policy plan](ai/rag/import-ai-465-open-vs-closed-gaps-kimi-k3-demis-bi.md)** (`benchmark` | `useful` tier)
+  * Summary: The singularity will be seen in hindsight as an interregnum
+  * Tags: `agents`, `anthropic`, `benchmark`, `deepmind`, `models`, `paper`, `rag`, `workflows`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-465-open-vs-closed-gaps>
+
+* **[Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space](ai/rag/import-ai-476-creativity-and-rsi-worse-than-china.md)** (`dataset` | `useful` tier)
+  * Summary: Will we give robots the moon?
+  * Tags: `agents`, `anthropic`, `benchmark`, `dataset`, `deepmind`, `frontend_ui`, `hackernews`, `meta-ai`, `mistral`, `models`, `openai`, `paper`, `rag`, `workflows`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-476-creativity-and-rsi>
 
 * **[Improving Proficiency and Efficiency of Android GUI Agents via Self-Generating Tool Actions](ai/rag/arxiv-2609-06792.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.06792v1 Announce Type: new Abstract: Android agents using a hybrid action space that combines GUI actions and tool actions (e.g., accessing application data via APIs) remain largely underexplored, mainly due to the excessive effort require
@@ -60862,11 +60902,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `github-repo`, `rag`, `scripts`, `typescript`, `workflows`, `youtube`
   * Source URL: <https://github.com/nexu-io/open-design>
 
-* **[Nightmare mode: simulating disk failures](ai/community/nightmare-mode-simulating-disk-failures.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by dverlaeckt80. Score: 21, Comments: 1. Original Link: https://antithesis.com/blog/2026/nightmare-mode/
-  * Tags: `ai`, `hackernews`
-  * Source URL: <https://antithesis.com/blog/2026/nightmare-mode>
-
 * **[NirDiamant/agents-towards-production](ai/rag/nirdiamant-agents-towards-production.md)** (`framework` | `useful` tier)
   * Summary: - **Comprehensive GenAI Agent Development**: Provides end-to-end, code-first tutorials for building production-grade GenAI agents, covering prototyping to enterprise deployment with a focus on scalability and robustness. - **Multi-Framework Integrati
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
@@ -61041,6 +61076,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **DSpy Optimization**: Databricks integrates **DSpy** (Deep Structured Prompting) to enhance LLM pipeline efficiency by optimizing prompt engineering and structured output parsing, reducing manual tuning overhead. - **Unified LLM Pipeline**: The pl
   * Tags: `agents`, `benchmark`, `hackernews`, `meta-ai`, `models`, `openai`, `rag`, `reddit`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://www.databricks.com/blog/optimizing-databricks-llm-pipelines-dspy>
+
+* **[Optimizing Rustc's next trait solver](ai/community/optimizing-rustc-s-next-trait-solver.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by g0xA52A2A. Score: 165, Comments: 17. Original Link: https://donsz.nl/blog/optimizing-rustcs-next-trait-solver
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://donsz.nl/blog/optimizing-rustcs-next-trait-solver>
 
 * **[Optimizing Spectral Prediction in MXene-Based Metasurfaces Through Multi-Channel Spectral Refinement and Savitzky-Golay Smoothing](ai/rag/arxiv-2602-08406.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.08406v2 Announce Type: replace-cross Abstract: The prediction of electromagnetic spectra for MXene-based solar absorbers, where MXenes are a family of two-dimensional transition metal carbides and nitrides, is a computationally intensive t
@@ -62167,16 +62207,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `frontend_ui`, `web-crawled`, `workflows`
   * Source URL: <https://shibuya.lepture.com>
 
-* **[Show HN: Pippin – Message your agents from any device](ai/community/show-hn-pippin-message-your-agents-from-any-device.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by cwbuilds. Score: 20, Comments: 12. Original Link: https://pippin.chat
-  * Tags: `agents`, `hackernews`
-  * Source URL: <https://pippin.chat>
-
-* **[Show HN: Venndetta, daily Venn diagram puzzles about real-world data](ai/community/show-hn-venndetta-daily-venn-diagram-puzzles-about.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by matthewtoast. Score: 28, Comments: 18. Original Link: https://trost.co/venndetta/
-  * Tags: `ai`, `hackernews`
-  * Source URL: <https://trost.co/venndetta>
-
 * **[shprink/nonharmful-and-must-have-actions](ai/resources/shprink-nonharmful-and-must-have-actions.md)** (`workflow` | `useful` tier)
   * Summary: - Demonstrates GitHub Actions workflows exploiting CI/CD secrets exposure via log poisoning and environment variable leaks. - Includes JavaScript-based payloads to extract secrets from GitHub Actions logs, CI/CD pipelines, and third-party integration
   * Tags: `github-repo`, `javascript`, `scripts`, `workflows`
@@ -62276,6 +62306,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Multi-Channel Incident Notifications**: Snowflake provides real-time incident updates via email, SMS (with country-specific dialing codes), Slack, Microsoft Teams, and webhook integrations for automated alerting. - **Global Infrastructure Monitor
   * Tags: `agents`, `hackernews`, `producthunt`, `rag`, `reddit`, `threejs`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://status.snowflake.com>
+
+* **[So You Want to Build a Mainstream Formally Verifiable Language](ai/community/so-you-want-to-build-a-mainstream-formally-verifia.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by mpweiher. Score: 7, Comments: 0. Original Link: https://danilafe.com/blog/verifiable_language/
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://danilafe.com/blog/verifiable_language>
 
 * **[Solutions for App Development Challenges | Firebase](ai/rag/solutions-for-app-development-challenges-firebase.md)** (`tutorial` | `useful` tier)
   * Summary: - **Backend Development**: Firebase provides serverless backend solutions (Firestore, Realtime Database, Authentication, Cloud Storage) with local emulation support, enabling scalable app development without server management. **App Check** enforces
@@ -63465,11 +63500,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Scalability Limitations**: Spreadsheets lack enforced rules, workflows, permissions, and audit trails, leading to version conflicts, manual errors, and siloed data as teams grow beyond 10–20 users. - **Performance Bottlenecks**: High-growth teams
   * Tags: `frontend_ui`, `hackernews`, `paper`, `rag`, `reddit`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://blog.beezwax.net/why-fast-growing-teams-outgrow-spreadsheets>
-
-* **[Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](ai/community/riccardosottini-affrescoui.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by RiccardoSottini. Score: 101, Comments: 78. Original Link: https://github.com/RiccardoSottini/AffrescoUI
-  * Tags: `ai`, `hackernews`
-  * Source URL: <https://github.com/riccardosottini/affrescoui>
 
 * **[Wikimedia Commons](ai/rag/wikimedia-commons.md)** (`tutorial` | `useful` tier)
   * Summary: - **Wikimedia Commons** is a free media repository hosting **143,411,315** files (images, videos, sounds, 3D models) under open licenses, enabling public contribution and reuse via structured data and API endpoints (e.g., `featuredfeed` for syndicati
@@ -70344,11 +70374,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `youtube`
   * Source URL: <https://arxiv.org/abs/2609.02339>
 
-* **[agibot-world/AgiBotWorld2026](ai/models/huggingface-datasets-agibot-world.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: agibot-world/AgiBotWorld2026 (Likes: 140, Downloads: 1957353)
-  * Tags: `dataset`, `hf-dataset`, `huggingface`, `youtube`
-  * Source URL: <https://huggingface.co/datasets/agibot-world>
-
 * **[Agile-WAM: An Agile Tactile World Action Model for Contact-Rich Robot Control](ai/research/arxiv-2609-20761.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2609.20761v2 Announce Type: replace-cross Abstract: World Action Models (WAMs) advance beyond conventional visuomotor policies by jointly predicting future world states and robot actions, enabling the policy to learn phys- ical dynamics that su
   * Tags: `paper`
@@ -71278,7 +71303,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.33298>
 
 * **[allenai/objaverse](ai/models/huggingface-datasets-allenai.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: allenai/objaverse (Likes: 525, Downloads: 2971017)
+  * Summary: Trending Hugging Face dataset: allenai/objaverse (Likes: 525, Downloads: 2761389)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/allenai>
 
@@ -73589,7 +73614,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/blog/argilla-ui-hub>
 
 * **[argmaxinc/whisperkit-coreml](ai/models/huggingface-argmaxinc-whisperkit-coreml.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 278, Downloads: 109704100)
+  * Summary: Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 279, Downloads: 109093985)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/argmaxinc/whisperkit-coreml>
 
@@ -75002,15 +75027,15 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2508.01656v2 Announce Type: replace-cross Abstract: As Large Language Models (LLMs) have reached human-like fluency and coherence, distinguishing machine-generated text (MGT) from human-written content becomes increasingly difficult. While earl
   * Source URL: <https://arxiv.org/abs/2508.01656>
 
-* **[Auto Classes · Hugging Face](ai/rag/huggingface-docs-transformers.md)** (`dataset` | `useful` tier)
-  * Summary: - **Auto Classes** dynamically instantiate the correct model, tokenizer, or config class from a pretrained model identifier via `from_pretrained()`, inferring architecture from `model_type` or model path (e.g., `AutoModel.from_pretrained("google-bert
-  * Tags: `agents`, `benchmark`, `dataset`, `leaderboard`, `meta-ai`, `mistral`, `models`, `openai`, `rag`, `reddit`, `threejs`, `web-crawled`, `youtube`
-  * Source URL: <https://huggingface.co/docs/transformers/main/en/model_doc/auto#transformers.AutoTokenizer.from_pretrained>
-
 * **[Auto Classes · Hugging Face](ai/rag/huggingface-transformers-model-doc.md)** (`dataset` | `useful` tier)
   * Summary: - **Auto Classes** dynamically instantiate the correct model, tokenizer, or config class from a pretrained model name/path via `from_pretrained()`, eliminating manual class selection (e.g., `AutoModel.from_pretrained("bert-base-cased")` → `BertModel`
   * Tags: `agents`, `benchmark`, `dataset`, `leaderboard`, `meta-ai`, `mistral`, `models`, `openai`, `rag`, `reddit`, `threejs`, `web-crawled`, `youtube`
   * Source URL: <https://huggingface.co/transformers/model_doc/auto.html>
+
+* **[Auto Classes · Hugging Face](ai/rag/huggingface-docs-transformers.md)** (`dataset` | `useful` tier)
+  * Summary: - **Auto Classes** dynamically instantiate the correct model, tokenizer, or config class from a pretrained model identifier via `from_pretrained()`, inferring architecture from `model_type` or model path (e.g., `AutoModel.from_pretrained("google-bert
+  * Tags: `agents`, `benchmark`, `dataset`, `leaderboard`, `meta-ai`, `mistral`, `models`, `openai`, `rag`, `reddit`, `threejs`, `web-crawled`, `youtube`
+  * Source URL: <https://huggingface.co/docs/transformers/main/en/model_doc/auto#transformers.AutoTokenizer.from_pretrained>
 
 * **[Auto-adaptive Resonance Equalization using Dilated Residual Networks](ai/research/arxiv-1807-08636.md)** (`framework` | `useful` tier)
   * Summary: arXiv:1807.08636v2 Announce Type: replace-cross Abstract: In music and audio production, attenuation of spectral resonances is an important step towards a technically correct result. In this paper we present a two-component system to automate the tas
@@ -75085,7 +75110,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2512.24625>
 
 * **[autogluon/chronos-2](ai/models/huggingface-autogluon-chronos-2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 105, Downloads: 64680712)
+  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 106, Downloads: 68884288)
   * Tags: `dataset`, `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/autogluon/chronos-2>
 
@@ -75541,6 +75566,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Axiom Satisfiability of Linear Rewards in Alignment](ai/research/arxiv-2610-06892.md)** (`prompt` | `useful` tier)
   * Summary: arXiv:2610.06892v1 Announce Type: cross Abstract: Learning from human preference data is the dominant route to aligning language models with human values. In linear social choice, where rewards are linear in a fixed feature representation of prompt-r
   * Source URL: <https://arxiv.org/abs/2610.06892>
+
+* **[axisrobotics/Franka-Datasets-v2](ai/models/huggingface-datasets-axisrobotics.md)** (`dataset` | `useful` tier)
+  * Summary: Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 3, Downloads: 1558034)
+  * Tags: `dataset`, `hf-dataset`, `huggingface`
+  * Source URL: <https://huggingface.co/datasets/axisrobotics>
 
 * **[B2B Customer Conversion Prediction: A Document Representation, Graph Theory, and CatBoost Driven Methodology](ai/research/arxiv-2609-03239.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.03239v2 Announce Type: replace Abstract: In the one-time selling B2B context, the buying cycle may last months or even years. During the long process, targeting customers that have a high potential to make purchases and recommending person
@@ -84385,7 +84415,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.22907>
 
 * **[Comfy-Org/MiniMax-H3](ai/models/huggingface-comfy-org-minimax-h3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2904, Downloads: 33871716)
+  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2909, Downloads: 33647226)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/comfy-org/minimax-h3>
 
@@ -88202,7 +88232,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.27549>
 
 * **[cross-encoder/ms-marco-MiniLM-L6-v2](ai/rag/huggingface-cross-encoder-ms-marco-minilm-l6-v2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: cross-encoder/ms-marco-MiniLM-L6-v2 (Likes: 462, Downloads: 53030368)
+  * Summary: Trending Hugging Face model: cross-encoder/ms-marco-MiniLM-L6-v2 (Likes: 463, Downloads: 52687942)
   * Tags: `dataset`, `hf-model`, `huggingface`, `rag`, `reddit`
   * Source URL: <https://huggingface.co/cross-encoder/ms-marco-minilm-l6-v2>
 
@@ -89001,7 +89031,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.13731>
 
 * **[DAGroup-PKU/Open-HumanWAM-50K](ai/models/huggingface-datasets-dagroup-pku.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: DAGroup-PKU/Open-HumanWAM-50K (Likes: 38, Downloads: 1597452)
+  * Summary: Trending Hugging Face dataset: DAGroup-PKU/Open-HumanWAM-50K (Likes: 38, Downloads: 1612048)
   * Tags: `dataset`, `hf-dataset`, `huggingface`, `youtube`
   * Source URL: <https://huggingface.co/datasets/dagroup-pku>
 
@@ -110163,7 +110193,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://research.google>
 
 * **[google-bert/bert-base-uncased](ai/models/huggingface-google-bert-bert-base-uncased.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 3095, Downloads: 33220173)
+  * Summary: Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 3095, Downloads: 32417345)
   * Tags: `dataset`, `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/google-bert/bert-base-uncased>
 
@@ -114593,7 +114623,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/huggingface/datasets>
 
 * **[huggingface/documentation-images](ai/models/huggingface-datasets-huggingface.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 276, Downloads: 3784591)
+  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 276, Downloads: 3678602)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/huggingface>
 
@@ -115325,7 +115355,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.01789>
 
 * **[IaLoverSpaghetti/LocaIAinHTML](ai/models/huggingface-datasets-ialoverspaghetti.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 2, Downloads: 3502073)
+  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 2, Downloads: 3670037)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/ialoverspaghetti>
 
@@ -115999,6 +116029,36 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2512.10946v2 Announce Type: replace-cross Abstract: Human-level contact-rich manipulation relies on the distinct roles of two key modalities: vision provides spatially rich but temporally slow global context, while force sensing captures rapid
   * Tags: `frontend_ui`, `models`, `youtube`
   * Source URL: <https://arxiv.org/abs/2512.10946>
+
+* **[Import AI 466: The bitter lesson for robotics, AIs complete week-long programming tasks; and OpenAI's accidental AI hacker](ai/rag/import-ai-466-the-bitter-lesson-for-robotics-ais-c.md)** (`dataset` | `useful` tier)
+  * Summary: The warning shots will continue until civilization wakes up
+  * Tags: `agents`, `anthropic`, `benchmark`, `dataset`, `openai`, `rag`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-466-the-bitter-lesson-for>
+
+* **[Import AI 469: Science AI; RSI simulator; and Zuck's technological pessimism](ai/rag/import-ai-469-science-ai-rsi-simulator-and-zuck-s.md)** (`dataset` | `useful` tier)
+  * Summary: The new frontier of AI is developing capable autonomous researchers
+  * Tags: `agents`, `anthropic`, `benchmark`, `dataset`, `hackernews`, `leaderboard`, `models`, `openai`, `paper`, `rag`, `scripts`
+  * Source URL: <https://importai.substack.com/p/import-ai-469-science-ai-rsi-simulator>
+
+* **[Import AI 470: No rights for machines; automating environment generation with SPADE; and building better GPU kernels with Hawkeye](ai/rag/import-ai-470-no-rights-for-machines-automating-en.md)** (`dataset` | `useful` tier)
+  * Summary: Differential acceleration of cyber, math, and AI
+  * Tags: `agents`, `benchmark`, `dataset`, `deepmind`, `hackernews`, `openai`, `paper`, `rag`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-470-no-rights-for-machines>
+
+* **[Import AI 471: Why Hugging Face worries me; space mining; FIve Eyes on AI](ai/rag/import-ai-471-why-hugging-face-worries-me-space-mi.md)** (`dataset` | `useful` tier)
+  * Summary: Plus, a live event with Robin Sloan!
+  * Tags: `agents`, `benchmark`, `dataset`, `frontend_ui`, `hackernews`, `models`, `openai`, `paper`, `rag`
+  * Source URL: <https://importai.substack.com/p/import-ai-471-why-hugging-face-worries>
+
+* **[Import AI 472: DeepMind's cheating math agents; populist AI policies; and Forethought theorizes a nightwatchman](ai/rag/import-ai-472-deepmind-s-cheating-math-agents-popu.md)** (`dataset` | `useful` tier)
+  * Summary: Plus, a machine hermeneutics story
+  * Tags: `agents`, `benchmark`, `dataset`, `deepmind`, `hackernews`, `leaderboard`, `models`, `openai`, `paper`, `rag`, `scripts`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-472-deepminds-cheating>
+
+* **[Import AI 473: The US's superintelligence strategy; human brain in a mouse skull; and machine hermeneutics](ai/rag/import-ai-473-the-us-s-superintelligence-strategy.md)** (`dataset` | `useful` tier)
+  * Summary: Is the wall AI is hitting in the room with us right now?
+  * Tags: `agents`, `benchmark`, `dataset`, `frontend_ui`, `hackernews`, `meta-ai`, `mistral`, `models`, `paper`, `rag`
+  * Source URL: <https://importai.substack.com/p/import-ai-473-the-uss-superintelligence>
 
 * **[Import What You Need: Learning When and How to Augment EHR Graphs with External Knowledge](ai/research/arxiv-2609-01839.md)** (`template` | `useful` tier)
   * Summary: arXiv:2609.01839v1 Announce Type: cross Abstract: Longitudinal prediction from electronic health records (EHRs) is limited by the sparsity and irregularity in patient trajectories, and knowledge augmentation with external knowledge graphs (KGs) offer
@@ -132193,7 +132253,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.25334>
 
 * **[mteb/leaderboard](ai/models/huggingface-spaces-mteb.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: mteb/leaderboard (Likes: 7795, Downloads: 0)
+  * Summary: Trending Hugging Face space: mteb/leaderboard (Likes: 7796, Downloads: 0)
   * Tags: `hf-space`, `huggingface`, `leaderboard`
   * Source URL: <https://huggingface.co/spaces/mteb>
 
@@ -133887,7 +133947,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.09130>
 
 * **[neashton/windsorml](ai/models/huggingface-datasets-neashton.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: neashton/windsorml (Likes: 8, Downloads: 3077429)
+  * Summary: Trending Hugging Face dataset: neashton/windsorml (Likes: 8, Downloads: 3077178)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/neashton>
 
@@ -134792,7 +134852,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.16038>
 
 * **[nicoboou/IDRCell100k](ai/models/huggingface-datasets-nicoboou.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: nicoboou/IDRCell100k (Likes: 18, Downloads: 1665837)
+  * Summary: Trending Hugging Face dataset: nicoboou/IDRCell100k (Likes: 18, Downloads: 1662357)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/nicoboou>
 
@@ -138174,7 +138234,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.08308>
 
 * **[openai-community/gpt2](ai/models/huggingface-openai-community-gpt2.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 4379, Downloads: 32180050)
+  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 4379, Downloads: 30987877)
   * Tags: `hf-model`, `huggingface`, `openai`
   * Source URL: <https://huggingface.co/openai-community/gpt2>
 
@@ -138379,11 +138439,6 @@ All resources are linked to their local vault paths and preserve original source
 * **[Opportunistic Target Selection: Early Directional Commitment for Query-Efficient Black-Box Adversarial Attacks](ai/research/arxiv-2605-25663.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.25663v2 Announce Type: replace Abstract: Black-box adversarial attacks that minimize only the ground-truth confidence suffer from class drift: perturbations wander through the feature space without committing to a specific adversarial clas
   * Source URL: <https://arxiv.org/abs/2605.25663>
-
-* **[OPR-Project/OxfordRobotCar_OpenPlaceRecognition](ai/models/huggingface-datasets-opr-project.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: OPR-Project/OxfordRobotCar_OpenPlaceRecognition (Likes: 11, Downloads: 1529912)
-  * Tags: `dataset`, `hf-dataset`, `huggingface`
-  * Source URL: <https://huggingface.co/datasets/opr-project>
 
 * **[Optical Neural Networks Should Be Evaluated by Function, Not Only Physics](ai/research/arxiv-2611-23610.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.23610v1 Announce Type: cross Abstract: Optical neural networks (ONNs) are attracting significant attention as alternative platforms for machine learning (ML). In an ONN, an optical module often takes over part of the computation inside a d
@@ -139230,6 +139285,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.11089v1 Announce Type: new Abstract: Large Language Models (LLMs) have achieved remarkable success in complex reasoning tasks through Chain-of-Thought (CoT) prompting. However, these models often exhibit "computational overthinking," gener
   * Tags: `benchmark`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.11089>
+
+* **[Osamap3/PSP_ph](ai/models/huggingface-datasets-osamap3.md)** (`dataset` | `useful` tier)
+  * Summary: Trending Hugging Face dataset: Osamap3/PSP_ph (Likes: 6, Downloads: 1521886)
+  * Tags: `dataset`, `hf-dataset`, `huggingface`
+  * Source URL: <https://huggingface.co/datasets/osamap3>
 
 * **[OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization](ai/research/arxiv-2605-17757.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.17757v2 Announce Type: replace-cross Abstract: INT2 KV-cache quantization is attractive for long-context LLM serving, yet making it both accurate and practical remains challenging. Data-oblivious rotations such as Hadamard transforms flatt
@@ -153433,14 +153493,14 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `anthropic`
   * Source URL: <https://arxiv.org/abs/2211.00111>
 
+* **[RUC-NLPIR/FlashRAG](ai/rag/ruc-nlpir-flashrag.md)** (`framework` | `useful` tier)
+  * Summary: - **Toolkit Overview**: FlashRAG is a Python-based framework designed for efficient Retrieval-Augmented Generation (RAG) research, optimized for speed and scalability in large language model (LLM) applications. - **Key Features**: Provides benchmarki
+  * Source URL: <https://github.com/RUC-NLPIR/FlashRAG?source=>
+
 * **[RUC-NLPIR/FlashRAG](ai/rag/ruc-nlpir-flashrag-2.md)** (`dataset` | `useful` tier)
   * Summary: - **Efficient RAG Toolkit**: FlashRAG is a Python-based toolkit optimized for fast and scalable Retrieval-Augmented Generation (RAG) research, leveraging efficient algorithms and data structures to accelerate experiments. - **Benchmark & Dataset Supp
   * Tags: `benchmark`, `dataset`, `github-repo`, `python`, `rag`, `reddit`
   * Source URL: <https://github.com/RUC-NLPIR/FlashRAG>
-
-* **[RUC-NLPIR/FlashRAG](ai/rag/ruc-nlpir-flashrag.md)** (`framework` | `useful` tier)
-  * Summary: - **Toolkit Overview**: FlashRAG is a Python-based framework designed for efficient Retrieval-Augmented Generation (RAG) research, optimized for speed and scalability in large language model (LLM) applications. - **Key Features**: Provides benchmarki
-  * Source URL: <https://github.com/RUC-NLPIR/FlashRAG?source=>
 
 * **[RUFNet: Query-Guided Support Mask Refinement and Uncertainty Fusion based on Hybrid Mamba for Few-Shot Brain Tumor Segmentation](ai/research/arxiv-2607-05035.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.05035v1 Announce Type: cross Abstract: Few-shot brain tumor segmentation remains challenging due to noisy support masks, inter-patient variations between support and query images, and the lack of pixel-wise confidence estimation. This stud
@@ -154019,7 +154079,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.05259>
 
 * **[Salesforce/wikitext](ai/models/huggingface-datasets-salesforce.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 870, Downloads: 2859678)
+  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 870, Downloads: 2923936)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/salesforce>
 
@@ -156874,7 +156934,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/blog/sentence-transformers-joins-hf>
 
 * **[sentence-transformers/all-MiniLM-L6-v2](ai/rag/huggingface-sentence-transformers-all-minilm-l6-v2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 6201, Downloads: 161473289)
+  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 6201, Downloads: 159903020)
   * Tags: `dataset`, `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/sentence-transformers/all-minilm-l6-v2>
 
@@ -171905,7 +171965,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.28904>
 
 * **[tropos-labs/eigen-face-dataset-256](ai/models/huggingface-datasets-tropos-labs.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: tropos-labs/eigen-face-dataset-256 (Likes: 6, Downloads: 2937674)
+  * Summary: Trending Hugging Face dataset: tropos-labs/eigen-face-dataset-256 (Likes: 6, Downloads: 2937564)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/tropos-labs>
 
@@ -181212,15 +181272,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `hackernews`, `paper`, `reddit`, `semantic-scholar`, `web-crawled`
   * Source URL: <https://arxiv.org/abs/2306.08550>
 
-* **[[2307.03172] Lost in the Middle: How Language Models Use Long Contexts](ai/resources/2307-03172-lost-in-the-middle-how-language-models.md)** (`benchmark` | `useful` tier)
-  * Summary: - **Position Sensitivity in Long-Context Models**: Language models (LMs) exhibit degraded performance when relevant information is placed in the middle of long input contexts, with optimal performance observed at the beginning or end, even for explic
-  * Tags: `benchmark`, `hackernews`, `paper`, `reddit`, `semantic-scholar`, `web-crawled`
-  * Source URL: <https://doi.org/10.48550/arXiv.2307.03172>
-
 * **[[2307.03172] Lost in the Middle: How Language Models Use Long Contexts](ai/resources/arxiv-2307-03172.md)** (`benchmark` | `useful` tier)
   * Summary: - **Position Sensitivity in Long-Context Models**: Performance degrades significantly when relevant information is placed in the middle of long input contexts, with optimal results observed when key data is at the beginning or end, even for models ex
   * Tags: `benchmark`, `hackernews`, `paper`, `reddit`, `semantic-scholar`, `web-crawled`
   * Source URL: <https://arxiv.org/abs/2307.03172>
+
+* **[[2307.03172] Lost in the Middle: How Language Models Use Long Contexts](ai/resources/2307-03172-lost-in-the-middle-how-language-models.md)** (`benchmark` | `useful` tier)
+  * Summary: - **Position Sensitivity in Long-Context Models**: Language models (LMs) exhibit degraded performance when relevant information is placed in the middle of long input contexts, with optimal performance observed at the beginning or end, even for explic
+  * Tags: `benchmark`, `hackernews`, `paper`, `reddit`, `semantic-scholar`, `web-crawled`
+  * Source URL: <https://doi.org/10.48550/arXiv.2307.03172>
 
 * **[[2406.11695] Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs](ai/resources/arxiv-2406-11695.md)** (`framework` | `useful` tier)
   * Summary: - **MIPRO Algorithm**: Introduces a novel meta-optimization framework (MIPRO) to optimize free-form instructions and few-shot demonstrations for multi-stage Language Model (LM) programs without requiring module-level labels or gradients, improving pe
@@ -183572,7 +183632,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.03036>
 
 * **[WenyuChiou/awesome-agentic-ai-zh](ai/rag/wenyuchiou-awesome-agentic-ai-zh.md)** (`prompt` | `useful` tier)
-  * Summary: * Trilingual (ZH/EN) learning roadmap for agentic AI, spanning LLM fundamentals to multi-agent system architectures. * Curated 240+ resources and hands-on examples covering prompt engineering, RAG, and Claude-specific agentic skills. * Explores advan
+  * Summary: * Trilingual (ZH/EN) learning roadmap for agentic AI, progressing from
   * Tags: `agents`, `anthropic`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/WenyuChiou/awesome-agentic-ai-zh>
 
@@ -183947,15 +184007,15 @@ All resources are linked to their local vault paths and preserve original source
 
 ## Observability
 
-* **[- YouTube](ai/resources/youtube-o7r8nxrad-c.md)** (`tutorial` | `useful` tier)
-  * Summary: - **Platform Overview**: YouTube is a video-sharing platform owned by Google LLC, offering services including content hosting, streaming, monetization (via YouTube Premium/Advertising), and creator tools (YouTube Studio, YouTube Creators). - **Techni
-  * Tags: `hackernews`, `web-crawled`, `youtube`
-  * Source URL: <https://www.youtube.com/watch?v=o7r8nxrAd_c>
-
 * **[- YouTube](ai/resources/youtube-8g36uoq5uyo.md)** (`framework` | `useful` tier)
   * Summary: - **Platform Overview**: YouTube is a video-sharing platform owned by Google LLC, enabling users to upload, share, and view videos, with additional services like live streaming, monetization for creators, and advertising solutions. - **Technical Infr
   * Tags: `hackernews`, `web-crawled`, `youtube`
   * Source URL: <https://www.youtube.com/watch?v=8G36Uoq5Uyo>
+
+* **[- YouTube](ai/resources/youtube-o7r8nxrad-c.md)** (`tutorial` | `useful` tier)
+  * Summary: - **Platform Overview**: YouTube is a video-sharing platform owned by Google LLC, offering services including content hosting, streaming, monetization (via YouTube Premium/Advertising), and creator tools (YouTube Studio, YouTube Creators). - **Techni
+  * Tags: `hackernews`, `web-crawled`, `youtube`
+  * Source URL: <https://www.youtube.com/watch?v=o7r8nxrAd_c>
 
 * **[[2106.09685] LoRA: Low-Rank Adaptation of Large Language Models](ai/resources/arxiv-2106-09685.md)** (`tutorial` | `useful` tier)
   * Summary: - **Methodology**: LoRA freezes pre-trained model weights and injects trainable low-rank decomposition matrices into Transformer layers, reducing trainable parameters by 10,000x and GPU memory by 3x compared to full fine-tuning (e.g., GPT-3 175B). -
@@ -187049,15 +187109,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2609.00443>
 
-* **[- YouTube](ai/rag/youtube-gnjgt-ib-e.md)** (`framework` | `useful` tier)
-  * Summary: - **Platform Infrastructure**: YouTube operates as a subsidiary of Google LLC, leveraging Google's infrastructure for scalability, content delivery networks (CDNs), and distributed storage systems to handle petabytes of video data globally. - **Monet
-  * Tags: `rag`, `web-crawled`, `youtube`
-  * Source URL: <https://youtu.be/gNJgt_IB--E>
-
 * **[- YouTube](ai/rag/youtube-pbcra-zart4.md)** (`framework` | `useful` tier)
   * Summary: - **Platform Overview**: YouTube is a video-sharing platform owned by Google LLC, enabling users to upload, share, and view videos, with additional features for creators, advertisers, and developers. - **Technical Infrastructure**: Utilizes Google’s
   * Tags: `hackernews`, `rag`, `web-crawled`, `youtube`
   * Source URL: <https://www.youtube.com/watch?v=PbcRa_zArT4>
+
+* **[- YouTube](ai/rag/youtube-gnjgt-ib-e.md)** (`framework` | `useful` tier)
+  * Summary: - **Platform Infrastructure**: YouTube operates as a subsidiary of Google LLC, leveraging Google's infrastructure for scalability, content delivery networks (CDNs), and distributed storage systems to handle petabytes of video data globally. - **Monet
+  * Tags: `rag`, `web-crawled`, `youtube`
+  * Source URL: <https://youtu.be/gNJgt_IB--E>
 
 * **[- YouTube](ai/rag/youtube-2swdr3z0wo.md)** (`tutorial` | `useful` tier)
   * Summary: - **Platform Overview**: YouTube is a video-sharing platform owned by Google LLC, enabling users to upload, share, and view videos, with additional services for creators, advertisers, and developers. - **Technical Infrastructure**: Leverages Google’s
@@ -187164,15 +187224,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `paper`, `rag`, `reddit`, `semantic-scholar`, `web-crawled`
   * Source URL: <https://arxiv.org/abs/2212.14024>
 
-* **[[2309.11322] Vector database management systems: Fundamental concepts, use-cases, and current challenges](ai/rag/arxiv-2309-11322.md)** (`benchmark` | `useful` tier)
-  * Summary: - **Vector DBMS Fundamentals**: Vector database management systems (VDBMS) specialize in storing, indexing, and querying high-dimensional vector embeddings (e.g., from texts, images) for similarity search, leveraging computational efficiency in stora
-  * Tags: `hackernews`, `paper`, `rag`, `reddit`, `semantic-scholar`, `web-crawled`, `youtube`
-  * Source URL: <https://arxiv.org/abs/2309.11322>
-
 * **[[2309.11322] Vector database management systems: Fundamental concepts, use-cases, and current challenges](ai/rag/2309-11322-vector-database-management-systems-fund.md)** (`benchmark` | `useful` tier)
   * Summary: - **Core Functionality**: Vector database management systems (VDMS) specialize in storing, indexing, and retrieving high-dimensional vector embeddings (e.g., from texts, images) for applications like similarity search, recommender systems, and chatbo
   * Tags: `hackernews`, `paper`, `rag`, `reddit`, `semantic-scholar`, `web-crawled`, `youtube`
   * Source URL: <https://doi.org/10.48550/arXiv.2309.11322>
+
+* **[[2309.11322] Vector database management systems: Fundamental concepts, use-cases, and current challenges](ai/rag/arxiv-2309-11322.md)** (`benchmark` | `useful` tier)
+  * Summary: - **Vector DBMS Fundamentals**: Vector database management systems (VDBMS) specialize in storing, indexing, and querying high-dimensional vector embeddings (e.g., from texts, images) for similarity search, leveraging computational efficiency in stora
+  * Tags: `hackernews`, `paper`, `rag`, `reddit`, `semantic-scholar`, `web-crawled`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2309.11322>
 
 * **[[2312.15503] Llama2Vec: Unsupervised Adaptation of Large Language Models for Dense Retrieval](ai/rag/arxiv-2312-15503.md)** (`dataset` | `useful` tier)
   * Summary: - **Llama2Vec** introduces two unsupervised pretext tasks—**EBAE (Embedding-Based Auto-Encoding)** and **EBAR (Embedding-Based Auto-Regression)**—to adapt LLMs (e.g., LLaMA-2-7B) for dense retrieval by training embeddings to reconstruct input sentenc
@@ -187199,15 +187259,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `paper`, `rag`, `reddit`, `semantic-scholar`, `web-crawled`
   * Source URL: <https://arxiv.org/abs/2410.22375>
 
-* **[[2504.20734] UniversalRAG: Retrieval-Augmented Generation over Corpora of Diverse Modalities and Granularities](ai/rag/arxiv-2504-20734.md)** (`framework` | `useful` tier)
-  * Summary: * UniversalRAG introduces an any-to-any Retrieval-Augmented Generation (RAG) framework designed for corpora comprising diverse modalities and granularities, addressing limitations of single-modality RAG systems. * The framework employs modality-aware
-  * Tags: `benchmark`, `paper`, `rag`, `reddit`, `semantic-scholar`, `web-crawled`, `youtube`
-  * Source URL: <https://arxiv.org/abs/2504.20734>
-
 * **[[2504.20734] UniversalRAG: Retrieval-Augmented Generation over Corpora of Diverse Modalities and Granularities](ai/rag/2504-20734-universalrag-retrieval-augmented-genera.md)** (`dataset` | `useful` tier)
   * Summary: - **Modality-aware routing**: UniversalRAG dynamically selects modality-specific corpora for retrieval to mitigate modality gaps, where unified representation spaces favor same-modality items, improving cross-modal knowledge integration. - **Granular
   * Tags: `benchmark`, `paper`, `rag`, `reddit`, `semantic-scholar`, `web-crawled`, `youtube`
   * Source URL: <https://doi.org/10.48550/arXiv.2504.20734>
+
+* **[[2504.20734] UniversalRAG: Retrieval-Augmented Generation over Corpora of Diverse Modalities and Granularities](ai/rag/arxiv-2504-20734.md)** (`framework` | `useful` tier)
+  * Summary: * UniversalRAG introduces an any-to-any Retrieval-Augmented Generation (RAG) framework designed for corpora comprising diverse modalities and granularities, addressing limitations of single-modality RAG systems. * The framework employs modality-aware
+  * Tags: `benchmark`, `paper`, `rag`, `reddit`, `semantic-scholar`, `web-crawled`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2504.20734>
 
 * **[[2507.19457] GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](ai/rag/arxiv-2507-19457.md)** (`framework` | `useful` tier)
   * Summary: - **GEPA (Genetic-Pareto)** introduces a prompt optimization framework leveraging natural language reflection to iteratively diagnose, update, and combine LLM prompts via trial-and-error, outperforming RL-based methods like GRPO with fewer rollouts.
@@ -191422,7 +191482,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/Azure/agent-innovator-lab>
 
 * **[BAAI/bge-m3](ai/rag/huggingface-baai-bge-m3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 4046, Downloads: 36371503)
+  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 4048, Downloads: 36740169)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-m3>
 
@@ -191432,7 +191492,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/BAAI/bge-reranker-v2-m3>
 
 * **[BAAI/bge-small-en-v1.5](ai/rag/huggingface-baai-bge-small-en-v1-5.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 689, Downloads: 42459308)
+  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 689, Downloads: 42309414)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-small-en-v1.5>
 
@@ -197453,8 +197513,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.24717>
 
-* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`tutorial` | `useful` tier)
-  * Summary: * Comprehensive RAG implementation guide leveraging Python, LangChain, and LlamaIndex for LLM application development. * Explores diverse data storage strategies, including Milvus for vector embeddings and Neo4j for graph-based knowledge representati
+* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Comprehensive RAG (Retrieval Augmented Generation) full-stack application development guide, implemented in Python. * Utilizes LangChain and LlamaIndex for orchestration, integrating vector databases (Milvus) and graph databases (Neo4j) for retriev
   * Tags: `github-repo`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/datawhalechina/all-in-rag>
 
@@ -197463,8 +197523,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/datawhalechina/hello-agents>
 
-* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a tutorial framework for large language model (LLM) application development. * Emphasizes practical implementation using LangChain and Retrieval-Augmented Generation (RAG) paradigms. * Content is delivered through Jupyter Notebooks, facili
+* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`benchmark` | `useful` tier)
+  * Summary: * Comprehensive tutorial for novice developers on large language model (LLM) application development. * Emphasizes practical implementation using `langchain` and Retrieval-Augmented Generation (RAG) architectures. * Educational content is structured
   * Tags: `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/datawhalechina/llm-universe>
 
@@ -207419,6 +207479,36 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.14235>
 
+* **[Import AI 467: Self-sustaining AI viruses; pacing AI progress; confusion about AI and creativity](ai/rag/import-ai-467-self-sustaining-ai-viruses-pacing-ai.md)** (`benchmark` | `useful` tier)
+  * Summary: When do we build the moon arcology?
+  * Tags: `agents`, `anthropic`, `benchmark`, `deepmind`, `hackernews`, `openai`, `paper`, `rag`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-467-self-sustaining-ai>
+
+* **[Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing](ai/rag/import-ai-468-23-rsi-ideas-posttrainbench-and-how.md)** (`benchmark` | `useful` tier)
+  * Summary: Which galaxy will you choose?
+  * Tags: `agents`, `anthropic`, `benchmark`, `hackernews`, `models`, `openai`, `paper`, `rag`, `scripts`
+  * Source URL: <https://importai.substack.com/p/import-ai-468-23-rsi-ideas-posttrainbench>
+
+* **[Import AI 474: Platonic mindspace; TPUs in space; Zhipu starts an outer RSI loop](ai/rag/import-ai-474-platonic-mindspace-tpus-in-space-zhi.md)** (`benchmark` | `useful` tier)
+  * Summary: Where do you exceed the capabilities of an LLM?
+  * Tags: `agents`, `anthropic`, `benchmark`, `hackernews`, `models`, `paper`, `producthunt`, `rag`, `scripts`, `youtube`
+  * Source URL: <https://importai.substack.com/p/import-ai-474-platonic-mindspace>
+
+* **[Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy](ai/rag/import-ai-475-swarm-scaling-google-deepmind-waterm.md)** (`benchmark` | `useful` tier)
+  * Summary: Who chooses what AI gets to do?
+  * Tags: `agents`, `anthropic`, `benchmark`, `deepmind`, `openai`, `paper`, `rag`
+  * Source URL: <https://importai.substack.com/p/import-ai-475-swarm-scaling-google>
+
+* **[Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence](ai/rag/import-ai-480-self-sustaining-space-economies-ai-f.md)** (`tutorial` | `useful` tier)
+  * Summary: When do you think we'll have robots on the moon?
+  * Tags: `agents`, `anthropic`, `frontend_ui`, `hackernews`, `openai`, `paper`, `producthunt`, `rag`, `scripts`
+  * Source URL: <https://importai.substack.com/p/import-ai-480-self-sustaining-space>
+
+* **[Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development](ai/rag/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai.md)** (`benchmark` | `useful` tier)
+  * Summary: Plus: CucumberVision!
+  * Tags: `agents`, `anthropic`, `benchmark`, `models`, `paper`, `rag`, `reddit`, `threejs`
+  * Source URL: <https://importai.substack.com/p/import-ai-481-ai-sub-contractors>
+
 * **[Improve Large Language Model Systems with User Logs](ai/rag/arxiv-2602-06470.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.06470v3 Announce Type: replace-cross Abstract: Scaling training data and model parameters has long driven progress in large language models (LLMs), but this paradigm is increasingly constrained by the scarcity of high-quality data and dimi
   * Tags: `rag`
@@ -207704,14 +207794,14 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.27090>
 
-* **[infiniflow/ragflow](ai/rag/infiniflow-ragflow.md)** (`benchmark` | `useful` tier)
-  * Summary: - **RAGFlow**: Open-source Retrieval-Augmented Generation (RAG) engine combining advanced RAG with Agent capabilities to enhance LLM context layers. - **Technical Stack**: Primarily implemented in Go, supporting features like context management, know
-  * Source URL: <https://github.com/infiniflow/ragflow?source=>
-
 * **[infiniflow/ragflow](ai/rag/infiniflow-ragflow-2.md)** (`benchmark` | `useful` tier)
   * Summary: * Integrates Retrieval-Augmented Generation (RAG) with Agentic AI
   * Tags: `agents`, `github-repo`, `go`, `rag`
   * Source URL: <https://github.com/infiniflow/ragflow>
+
+* **[infiniflow/ragflow](ai/rag/infiniflow-ragflow.md)** (`benchmark` | `useful` tier)
+  * Summary: - **RAGFlow**: Open-source Retrieval-Augmented Generation (RAG) engine combining advanced RAG with Agent capabilities to enhance LLM context layers. - **Technical Stack**: Primarily implemented in Go, supporting features like context management, know
+  * Source URL: <https://github.com/infiniflow/ragflow?source=>
 
 * **[InfiNoVA: Infinite Novel View Augmentation for Viewpoint Invariant Robot Policies](ai/rag/arxiv-2609-27734.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.27734v1 Announce Type: cross Abstract: Vision-Language-Action (VLA) policies often rely strongly on the camera viewpoints seen during training, causing substantial performance degradation when deployed from unseen perspectives. Collecting
@@ -212272,14 +212362,14 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `hackernews`, `rag`, `web-crawled`, `youtube`
   * Source URL: <https://medium.zendesk.com/hc/en-us/articles/360052305234>
 
+* **[Medium Privacy Policy | by Medium | Medium Policy](ai/rag/medium-privacy-policy-by-medium-medium-policy-2.md)** (`tutorial` | `useful` tier)
+  * Summary: - **Data Collection & Sources**: Medium collects user-provided data (e.g., account details, posts, payment info via third-party processors) and automatically gathers activity, device, and usage data (IP addresses, cookies, device IDs) for service per
+  * Source URL: <https://policy.medium.com/medium-privacy-policy-f03bf92035c9?source=post_page>
+
 * **[Medium Privacy Policy | by Medium | Medium Policy](ai/rag/medium-privacy-policy-by-medium-medium-policy.md)** (`tutorial` | `useful` tier)
   * Summary: - **Data Collection Scope**: Medium collects user-provided data (e.g., posts, profile info) and automatically gathers activity, device, and usage data (IP addresses, cookies, device identifiers) via tracking technologies like web beacons and third-pa
   * Tags: `agents`, `hackernews`, `rag`, `web-crawled`, `youtube`
   * Source URL: <https://policy.medium.com/medium-privacy-policy-f03bf92035c9?source=>
-
-* **[Medium Privacy Policy | by Medium | Medium Policy](ai/rag/medium-privacy-policy-by-medium-medium-policy-2.md)** (`tutorial` | `useful` tier)
-  * Summary: - **Data Collection & Sources**: Medium collects user-provided data (e.g., account details, posts, payment info via third-party processors) and automatically gathers activity, device, and usage data (IP addresses, cookies, device IDs) for service per
-  * Source URL: <https://policy.medium.com/medium-privacy-policy-f03bf92035c9?source=post_page>
 
 * **[Medium Rules | by Medium | Medium Policy](ai/rag/medium-rules-by-medium-medium-policy.md)** (`tutorial` | `useful` tier)
   * Summary: - **Prohibited Content**: Medium enforces strict rules against threats of violence, hate speech, harassment, doxxing, non-consensual intimate content, self-harm promotion, and exploitation of minors, with violations subject to account restrictions or
@@ -216670,7 +216760,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2604.20711>
 
 * **[ParticleMedia/RAGTruth](ai/rag/particlemedia-ragtruth.md)** (`dataset` | `useful` tier)
-  * Summary: * `RAGTruth` is a specialized corpus designed for hallucination detection. *
+  * Summary: * Provides RAGTruth, a specialized hallucination corpus. * Designed
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/ParticleMedia/RAGTruth>
 
@@ -219384,7 +219474,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/raga-ai-hub/raga-llm-hub>
 
 * **[raganwald/raganwald.github.com](ai/rag/raganwald-raganwald-github-com.md)** (`tool` | `useful` tier)
-  * Summary: * Jekyll source repository for `raganwald.com` static site generation. * Primary codebase language is HTML, reflecting generated web content. * Last updated timestamp: `2026-07-08T15:07:53Z`.
+  * Summary: * Jekyll static site generator source for `raganwald.com`. * Repository
   * Tags: `github-repo`, `html`, `rag`
   * Source URL: <https://github.com/raganwald/raganwald.github.com>
 
@@ -223719,7 +223809,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.23388>
 
 * **[sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2](ai/rag/huggingface-sentence-transformers-paraphrase-multilingual-minilm-l12-v2.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (Likes: 1520, Downloads: 24619258)
+  * Summary: Trending Hugging Face model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (Likes: 1519, Downloads: 24486847)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/sentence-transformers/paraphrase-multilingual-minilm-l12-v2>
 
@@ -226368,7 +226458,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.16617>
 
 * **[SylphAI-Inc/GithubChat](ai/rag/sylphai-inc-githubchat.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a practical Retrieval-Augmented Generation (RAG) system for querying GitHub repository content. * Utilizes GitHub repositories as the primary data source for document retrieval and contextual augmentation. * Developed predominantly in Py
+  * Summary: * Implements a practical Retrieval Augmented Generation (RAG) system. * Facilitates conversational querying of downloaded GitHub repository content. * Developed in Python.
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/SylphAI-Inc/GithubChat>
 

@@ -13,13 +13,14 @@ collected_at: '2026-11-29T06:57:39.205857+05:30'
 tags:
 - agents
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:show-hn-pippin-message-your-agents-from-any-device
 first_seen: '2026-11-29T06:57:39.205857+05:30'
 last_seen: '2026-11-29T06:57:39.205857+05:30'
 last_checked: '2026-11-29T06:57:39.205857+05:30'
 health_score: 100
 ---
+
 
 # Show HN: Pippin – Message your agents from any device
 

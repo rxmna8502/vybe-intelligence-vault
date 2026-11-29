@@ -14,13 +14,14 @@ collected_at: '2026-11-29T06:57:39.560411+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: github:riccardosottini/affrescoui
 first_seen: '2026-11-28T22:30:06.653731+05:30'
 last_seen: '2026-11-29T06:57:39.560411+05:30'
 last_checked: '2026-11-29T06:57:39.560411+05:30'
 health_score: 100
 ---
+
 
 # Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run
 

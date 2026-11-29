@@ -13,13 +13,14 @@ collected_at: '2026-11-29T06:57:38.919840+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:show-hn-venndetta-daily-venn-diagram-puzzles-about
 first_seen: '2026-11-29T06:57:38.919840+05:30'
 last_seen: '2026-11-29T06:57:38.919840+05:30'
 last_checked: '2026-11-29T06:57:38.919840+05:30'
 health_score: 100
 ---
+
 
 # Show HN: Venndetta, daily Venn diagram puzzles about real-world data
 

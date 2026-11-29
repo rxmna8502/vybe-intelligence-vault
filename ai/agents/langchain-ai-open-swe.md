@@ -4,26 +4,25 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/open-swe
-collected_at: '2026-11-08T20:57:21.638389+05:30'
-published_at: '2026-11-08T09:51:11Z'
+collected_at: '2026-11-29T19:06:19.939306+05:30'
+published_at: '2026-11-29T10:43:17Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - openai
 - python
-- workflows
-stars: 11179
+stars: 11272
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2025-05-21T21:44:24Z'
-pushed_at: '2026-11-08T08:25:19Z'
+pushed_at: '2026-11-29T12:23:31Z'
 resource_id: github:langchain-ai/open-swe
-first_seen: '2026-11-08T20:57:21.638389+05:30'
-last_seen: '2026-11-08T20:57:21.638389+05:30'
-last_checked: '2026-11-08T20:57:21.638389+05:30'
+first_seen: '2026-11-29T19:06:19.939306+05:30'
+last_seen: '2026-11-29T19:06:19.939306+05:30'
+last_checked: '2026-11-29T19:06:19.939306+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-*   An open-source, asynchronous coding agent designed for automated software development.
-*   Implemented in Python, integrating with multiple large language model (LLM) providers including Anthropic, ClaudeCode, and OpenAI.
-*   Facilitates autonomous agentic workflows for code generation, modification, and execution.
+*   Python-based, open-source asynchronous agent designed for automated software engineering tasks.
+*   Integrates multiple LLM backends, including OpenAI and Anthropic (ClaudeCode), for generative AI capabilities.
+*   Functions as an AI agent for
 
 ## Why It Matters
 
@@ -42,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 11179
-- Forks: 1316
+- Stars: 11272
+- Forks: 1331
 - Language: Python
 - Topics: agent, agents, ai, anthropic, claudecode, llm, llms, openai
-- Last Updated: 2026-11-08T09:51:11Z
+- Last Updated: 2026-11-29T10:43:17Z
 - License: MIT
 - Archived: No
 - Created At: 2025-05-21T21:44:24Z
-- Pushed At: 2026-11-08T08:25:19Z
+- Pushed At: 2026-11-29T12:23:31Z
 
 ## Possible Use Cases
 

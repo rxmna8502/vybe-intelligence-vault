@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: tropos-labs/eigen-face-dataset-256 (Likes: 6, Downloads: 2937674)
+Trending Hugging Face dataset: tropos-labs/eigen-face-dataset-256 (Likes: 6, Downloads: 2937564)
 
 ## Use Cases
 

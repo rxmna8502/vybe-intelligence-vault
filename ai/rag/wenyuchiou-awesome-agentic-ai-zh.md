@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/WenyuChiou/awesome-agentic-ai-zh
-collected_at: '2026-11-26T19:42:22.639823+05:30'
-published_at: '2026-11-26T12:57:18Z'
+collected_at: '2026-11-29T19:06:29.893725+05:30'
+published_at: '2026-11-29T10:02:39Z'
 tags:
 - agents
 - anthropic
@@ -13,7 +13,7 @@ tags:
 - python
 - rag
 - workflows
-stars: 8901
+stars: 8965
 language: Python
 status: active
 license: MIT
@@ -21,9 +21,9 @@ archived: false
 created_at: '2026-05-04T22:18:51Z'
 pushed_at: '2026-11-25T05:40:14Z'
 resource_id: github:wenyuchiou/awesome-agentic-ai-zh
-first_seen: '2026-11-26T19:42:22.639823+05:30'
-last_seen: '2026-11-26T19:42:22.639823+05:30'
-last_checked: '2026-11-26T19:42:22.639823+05:30'
+first_seen: '2026-11-29T19:06:29.893725+05:30'
+last_seen: '2026-11-29T19:06:29.893725+05:30'
+last_checked: '2026-11-29T19:06:29.893725+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,7 @@ health_score: 100
 
 ## Summary
 
-*   Trilingual (ZH/EN) learning roadmap for agentic AI, spanning LLM fundamentals to multi-agent system architectures.
-*   Curated 240+ resources and hands-on examples covering prompt engineering, RAG, and Claude-specific agentic skills.
-*   Explores advanced agentic workflows, including Model Context Protocol (MCP) and multi-agent system design patterns.
+*   Trilingual (ZH/EN) learning roadmap for agentic AI, progressing from
 
 ## Why It Matters
 
@@ -42,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: WenyuChiou
-- Stars: 8901
-- Forks: 1095
+- Stars: 8965
+- Forks: 1099
 - Language: Python
 - Topics: agentic-ai, agentic-workflows, ai-agent, ai-agents, awesome-list, chinese-llm, claude-code, claude-skills, cli, learning-roadmap, llm, llm-agents, mcp, model-context-protocol, multi-agent-systems, prompt-engineering, rag, trilingual, tutorial
-- Last Updated: 2026-11-26T12:57:18Z
+- Last Updated: 2026-11-29T10:02:39Z
 - License: MIT
 - Archived: No
 - Created At: 2026-05-04T22:18:51Z
