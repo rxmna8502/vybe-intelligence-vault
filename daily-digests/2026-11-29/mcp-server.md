@@ -1,59 +1,55 @@
 ---
-title: memoryplugin/mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-11-29
-tech_stack:
-- JavaScript
-- Node.js
-- MCP (Model Context Protocol)
-- REST API
-- TypeScript (implied by modern JS practices)
-quality_score: 8
-rag_relevance: 9
-deployment_complexity: Medium
-tags:
-- MCP server
-- long-term memory
-- AI assistant integration
-- hybrid search
-- chat history
-source: https://github.com/memoryplugin/mcp-server
-stars: 0
-language: JavaScript
-last_updated: '2026-08-05T05:46:38Z'
-discovered_at: '2026-08-05T05:49:06Z'
-evaluated_by: mistral-small-latest
+title: "extentos/mcp-server"
+content_type: "repo"
+engine: "v2"
+category: "Tooling"
+tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "Android SDK", "iOS SDK", "WebSocket", "npm"]
+quality_score: 9
+rag_relevance: 8
+deployment_complexity: "Medium"
+tags: ["smart-glasses", "MCP server", "AI agent tools", "mobile SDK", "simulation"]
+source: "https://github.com/extentos/mcp-server"
+stars: 1
+language: "None"
+last_updated: "2026-08-01T08:47:23Z"
+discovered_at: "2026-08-01T09:06:47Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-An MCP (Model Context Protocol) server for MemoryPlugin that enables AI assistants like Claude to store, retrieve, and manage long-term memories and chat history. It acts as a bridge between AI tools and a user's MemoryPlugin account, supporting hybrid search, bucket organization, and conversation recall.
+Extentos MCP Server enables AI coding agents to integrate smart-glasses capabilities (camera capture, voice triggers, live transcription, audio playback) into Android and iOS apps via the Model Context Protocol (MCP). It provides deterministic tools for discovery, scaffolding, validation, simulation, and production deployment.
 
 ## Key Features
-- Hybrid semantic + keyword search for memories and documents
-- Store, organize, and retrieve memories in customizable buckets
-- Recall and analyze past conversations across AI tools (ChatGPT, Claude, etc.)
-- Support for Smart Memory categories and summaries
-- Export conversations as structured JSON for deeper analysis
+- Deterministic MCP tools for smart-glasses integration (discovery, scaffolding, validation, simulation)
+- Browser-based simulator for end-to-end testing without hardware dependencies
+- Multi-platform support (Android, iOS) with Meta smart glasses compatibility
+- Automated scaffolding of connection modules and configuration files
+- Production checklist and credential guidance for real-world deployment
 
 ## Why It Matters for RAG Builders
-This MCP server is essential for AI assistants to maintain persistent, searchable long-term memory and context across sessions, enabling more coherent and personalized interactions.
+It empowers AI agents to autonomously build and validate smart-glasses integrations, reducing manual effort and accelerating development cycles for wearable tech applications.
 
 ## Tech Stack Deep Dive
-### JavaScript
-Automated review identified **JavaScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### TypeScript
+Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### Node.js
 Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### MCP (Model Context Protocol)
-Automated review identified **MCP (Model Context Protocol)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Model Context Protocol (MCP)
+Automated review identified **Model Context Protocol (MCP)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### REST API
-Automated review identified **REST API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Android SDK
+Automated review identified **Android SDK** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### TypeScript (implied by modern JS practices)
-Automated review identified **TypeScript (implied by modern JS practices)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### iOS SDK
+Automated review identified **iOS SDK** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### WebSocket
+Automated review identified **WebSocket** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### npm
+Automated review identified **npm** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

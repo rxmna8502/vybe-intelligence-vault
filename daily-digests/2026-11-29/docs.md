@@ -1,71 +1,46 @@
 ---
-title: weaviate/docs
-content_type: repo
-engine: v2
-category: daily-digests/2026-11-29
-tech_stack:
-- Docusaurus 3
-- React
-- Node.js
-- Yarn
-- MDX
-- Python
-- Docker
-- Netlify
-quality_score: 9
+title: "mcp-auth/docs"
+content_type: "repo"
+engine: "v2"
+category: "Tooling"
+tech_stack: ["OAuth 2.1", "OpenID Connect", "MDX", "JavaScript/TypeScript"]
+quality_score: 7
 rag_relevance: 8
-deployment_complexity: Medium
-tags:
-- documentation
-- vector-database
-- weaviate
-- static-site-generator
-- developer-tools
-source: https://github.com/weaviate/docs
-stars: 20
-language: Python
-last_updated: '2026-08-07T11:22:54Z'
-discovered_at: '2026-08-07T11:57:19Z'
-evaluated_by: mistral-small-latest
+deployment_complexity: "Low"
+tags: ["authentication", "MCP", "OAuth", "OpenID Connect", "security"]
+source: "https://github.com/mcp-auth/docs"
+stars: 5
+language: "MDX"
+last_updated: "2026-09-01T02:45:08Z"
+discovered_at: "2026-09-01T02:53:34Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-This repository hosts the official documentation for Weaviate, including its vector database, cloud services, and query agent. It is built using Docusaurus 3, a modern static site generator for documentation, and provides comprehensive guides, API references, and deployment instructions.
+MCP Auth provides a plug-and-play authentication solution for MCP servers, eliminating the need to manually implement OAuth 2.1 or OpenID Connect compliance. It simplifies adding production-ready auth with minimal code and supports any compliant provider.
 
 ## Key Features
-- Comprehensive documentation for Weaviate vector database, cloud services, and query agent
-- Built with Docusaurus 3 for a modern, interactive documentation experience
-- Supports reusable code snippets with validation to ensure accuracy
-- Multi-level navigation system with dynamic version management
-- Automated link validation and testing for code examples
+- Provider-agnostic OAuth 2.1 and OpenID Connect integration
+- Reduces implementation time from weeks to hours
+- Follows MCP specification and security best practices
+- Verified provider compatibility checks
+- Minimal boilerplate code required
 
 ## Why It Matters for RAG Builders
-This repository is essential for RAG builders as it provides the authoritative documentation for Weaviate, a leading vector database, enabling developers to integrate and optimize their RAG pipelines effectively.
+MCP Auth accelerates secure MCP server deployment by abstracting complex authentication workflows, enabling developers to focus on core functionality.
 
 ## Tech Stack Deep Dive
-### Docusaurus 3
-Automated review identified **Docusaurus 3** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### OAuth 2.1
+Automated review identified **OAuth 2.1** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### React
-Automated review identified **React** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Node.js
-Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Yarn
-Automated review identified **Yarn** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### OpenID Connect
+Automated review identified **OpenID Connect** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### MDX
 Automated review identified **MDX** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Python
-Automated review identified **Python** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Docker
-Automated review identified **Docker** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Netlify
-Automated review identified **Netlify** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### JavaScript/TypeScript
+Automated review identified **JavaScript/TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

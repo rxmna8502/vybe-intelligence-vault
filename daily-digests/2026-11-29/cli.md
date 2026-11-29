@@ -1,67 +1,58 @@
 ---
-title: DojoGenesis/cli
-content_type: repo
-engine: v2
-category: daily-digests/2026-11-29
-tech_stack:
-- Go
-- Bubble Tea (TUI framework)
-- MCP (Model Context Protocol)
-- JSON configuration
-- Shell scripting
-- SSE (Server-Sent Events)
-- Wails (desktop app layer, hibernated)
-quality_score: 9
-rag_relevance: 8
-deployment_complexity: Medium
-tags:
-- terminal agent
-- self-hosted AI
-- REPL
-- slash commands
-- session management
-source: https://github.com/DojoGenesis/cli
+title: "flurryport/cli"
+content_type: "repo"
+engine: "v2"
+category: "Tooling"
+tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "CLI", "Webhook", "HTTP", "HMAC", "JSONata"]
+quality_score: 8
+rag_relevance: 9
+deployment_complexity: "Low"
+tags: ["webhook capture", "MCP server", "replay", "AI agent integration", "deterministic testing"]
+source: "https://github.com/flurryport/cli"
 stars: 0
-language: Go
-last_updated: '2026-07-18T15:54:30Z'
-discovered_at: '2026-07-18T15:55:06Z'
-evaluated_by: mistral-small-latest
+language: "TypeScript"
+last_updated: "2026-09-01T02:42:28Z"
+discovered_at: "2026-09-01T02:53:29Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-Dojo CLI is a terminal-based interface for the Dojo Genesis agentic AI platform, enabling self-hosted AI workflows directly from the command line. It provides a REPL with slash commands, session management, and integration with the AgenticGateway for multi-provider model routing and semantic memory.
+FlurryPORT CLI is a webhook capture, inspection, and replay tool designed for AI agents and developers. It allows users to capture webhooks from providers like Stripe or GitHub, inspect them, and replay them deterministically into local applications without requiring tunnels or signups.
 
 ## Key Features
-- Interactive REPL with 30+ slash commands for structured operations (e.g., /agent, /skill, /project)
-- Integration with AgenticGateway for multi-provider model routing, semantic memory, and MCP tool execution
-- Session continuity with persistent IDs and resumable workflows across REPL invocations
-- Plugin system and hook runner for extensibility (PreCommand, PostCommand, etc.)
-- TUI dashboards for live event streaming (/pilot) and workspace overview (/home)
+- Capture and inspect webhooks from any provider (Stripe, GitHub, Shopify) with signatures intact
+- Replay captured webhooks into local applications for deterministic testing
+- MCP server integration for AI editors (Claude, Cursor, Codex) to enable seamless agent workflows
+- Anonymous sessions with 250 captures (no account required) and optional account-based extended features
+- Signed multi-agent collaboration via 'rooms' for task dispatch, code review, and durable team conventions
 
 ## Why It Matters for RAG Builders
-It provides a terminal-native interface for managing agentic AI workflows, enabling developers to integrate AI into scripts, CI pipelines, and local development without a browser.
+FlurryPORT CLI streamlines webhook testing and debugging for AI agents, enabling deterministic replay of real-world payloads into local applications without tunnels or complex setups.
 
 ## Tech Stack Deep Dive
-### Go
-Automated review identified **Go** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### TypeScript
+Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Bubble Tea (TUI framework)
-Automated review identified **Bubble Tea (TUI framework)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Node.js
+Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### MCP (Model Context Protocol)
 Automated review identified **MCP (Model Context Protocol)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### JSON configuration
-Automated review identified **JSON configuration** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### CLI
+Automated review identified **CLI** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Shell scripting
-Automated review identified **Shell scripting** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Webhook
+Automated review identified **Webhook** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### SSE (Server-Sent Events)
-Automated review identified **SSE (Server-Sent Events)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### HTTP
+Automated review identified **HTTP** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Wails (desktop app layer, hibernated)
-Automated review identified **Wails (desktop app layer, hibernated)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### HMAC
+Automated review identified **HMAC** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### JSONata
+Automated review identified **JSONata** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 
