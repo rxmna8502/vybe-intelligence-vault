@@ -4,13 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/kylestratis/ai_agents_mcp_examples
-collected_at: '2026-11-26T19:42:27.642881+05:30'
-published_at: '2026-11-24T12:33:21Z'
+collected_at: '2026-11-30T14:11:49.294992+05:30'
+published_at: '2026-11-30T02:37:13Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 63
+stars: 64
 language: Python
 status: active
 license: MIT
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-04-26T13:16:14Z'
 pushed_at: '2026-11-24T04:12:23Z'
 resource_id: github:kylestratis/ai_agents_mcp_examples
-first_seen: '2026-11-26T19:42:27.642881+05:30'
-last_seen: '2026-11-26T19:42:27.642881+05:30'
-last_checked: '2026-11-26T19:42:27.642881+05:30'
+first_seen: '2026-11-30T14:11:49.294992+05:30'
+last_seen: '2026-11-30T14:11:49.294992+05:30'
+last_checked: '2026-11-30T14:11:49.294992+05:30'
 health_score: 100
 ---
 
@@ -28,7 +28,7 @@ health_score: 100
 
 ## Summary
 
-*   Provides Python-based examples for AI agents, specifically targeting Multi-Agent Control/
+*   Repository `kylestratis/ai_agents_mcp_examples` provides
 
 ## Why It Matters
 
@@ -37,11 +37,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: kylestratis
-- Stars: 63
-- Forks: 35
+- Stars: 64
+- Forks: 36
 - Language: Python
 - Topics: None
-- Last Updated: 2026-11-24T12:33:21Z
+- Last Updated: 2026-11-30T02:37:13Z
 - License: MIT
 - Archived: No
 - Created At: 2025-04-26T13:16:14Z

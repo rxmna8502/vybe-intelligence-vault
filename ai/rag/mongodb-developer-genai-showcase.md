@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mongodb-developer/GenAI-Showcase
-collected_at: '2026-11-26T19:42:27.734373+05:30'
-published_at: '2026-11-25T12:09:50Z'
+collected_at: '2026-11-30T14:11:49.280084+05:30'
+published_at: '2026-11-30T07:30:45Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - rag
 - reddit
-- workflows
-stars: 4263
+stars: 4262
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2024-01-30T14:20:36Z'
 pushed_at: '2026-11-20T21:00:33Z'
 resource_id: github:mongodb-developer/genai-showcase
-first_seen: '2026-11-26T19:42:27.734373+05:30'
-last_seen: '2026-11-26T19:42:27.734373+05:30'
-last_checked: '2026-11-26T19:42:27.734373+05:30'
+first_seen: '2026-11-30T14:11:49.280084+05:30'
+last_seen: '2026-11-30T14:11:49.280084+05:30'
+last_checked: '2026-11-30T14:11:49.280084+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-*   Showcases comprehensive Generative AI applications, emphasizing Retrieval-Augmented Generation (RAG) and AI agent architectures.
-*   Utilizes MongoDB Atlas for data management and vector search within LLM-driven workflows.
-*   Provides industry-specific GenAI examples, implemented in Python via Jupyter Notebooks.
+*   Showcases extensive Generative AI patterns, including Retrieval-Augmented Generation (RAG), AI agents, and industry-specific applications.
+*   Utilizes MongoDB Atlas for data persistence and vector search capabilities, integrating with Large Language Models (LLMs).
+*   Implemented primarily in Python within Jupyter Notebooks, demonstrating practical GenAI architectures with MongoDB as the data layer.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: mongodb-developer
-- Stars: 4263
-- Forks: 743
+- Stars: 4262
+- Forks: 744
 - Language: Jupyter Notebook
 - Topics: agents, artificial-intelligence, atlas, generative-ai, jupyter-notebook, llms, mongodb, python, rag
-- Last Updated: 2026-11-25T12:09:50Z
+- Last Updated: 2026-11-30T07:30:45Z
 - License: MIT
 - Archived: No
 - Created At: 2024-01-30T14:20:36Z

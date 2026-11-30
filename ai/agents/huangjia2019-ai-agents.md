@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/huangjia2019/ai-agents
-collected_at: '2026-11-26T19:42:27.659242+05:30'
+collected_at: '2026-11-30T14:11:49.255599+05:30'
 published_at: '2026-11-25T10:57:38Z'
 tags:
 - agents
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-05-10T10:40:28Z'
 pushed_at: '2025-11-05T04:12:34Z'
 resource_id: github:huangjia2019/ai-agents
-first_seen: '2026-11-26T19:42:27.659242+05:30'
-last_seen: '2026-11-26T19:42:27.659242+05:30'
-last_checked: '2026-11-26T19:42:27.659242+05:30'
+first_seen: '2026-11-30T14:11:49.255599+05:30'
+last_seen: '2026-11-30T14:11:49.255599+05:30'
+last_checked: '2026-11-30T14:11:49.255599+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,8 @@ health_score: 100
 
 ## Summary
 
-*   Provides foundational, beginner-level examples for constructing LLM-driven AI agents.
-*   Implemented primarily via Jupyter Notebooks, demonstrating core agentic patterns for LLM application development.
-*   Aims to introduce newcomers to the rapidly evolving field of large language model application development, specifically agent architectures.
+*   Provides introductory Jupyter Notebook examples for LLM-based AI agent development.
+*   A
 
 ## Why It Matters
 

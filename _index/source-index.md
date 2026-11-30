@@ -43503,11 +43503,9 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [Get a Cable Modem Go to Jail (1999)](../ai/community/get-a-cable-modem-go-to-jail-1999.md)
+  - [Anthropic has made a major breakthrough in theoretical cryptanalysis](../ai/community/anthropic-has-made-a-major-breakthrough-in-theoret.md)
   - [If you want failover to work well, use it often](../ai/community/if-you-want-failover-to-work-well-use-it-often.md)
-  - [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](../ai/community/zkpstandard-latticefrontier.md)
-  - [So you want to build a mainstream formally verifiable language](../ai/community/so-you-want-to-build-a-mainstream-formally-verifia.md)
-  - [Study explains why radiation-triggered failures occur in electronics](../ai/community/study-explains-why-radiation-triggered-failures-oc.md)
+  - [New York Ban AI Chatbot Toys for 5 Years](../ai/community/new-york-ban-ai-chatbot-toys-for-5-years.md)
   - [Why I can't sell you a €1 email inbox](../ai/community/why-i-can-t-sell-you-a-eur1-email-inbox.md)
 
 ## Unknown Source (type: huggingface)
@@ -47439,4 +47437,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-11-30T04:33:12.645880+05:30*
+*Index generated on 2026-11-30T14:25:20.439056+05:30*

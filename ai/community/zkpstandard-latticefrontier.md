@@ -14,13 +14,14 @@ tags:
 - anthropic
 - hackernews
 - reddit
-status: active
+status: inactive
 resource_id: github:zkpstandard/latticefrontier
 first_seen: '2026-11-30T04:16:45.571640+05:30'
 last_seen: '2026-11-30T04:16:45.571640+05:30'
 last_checked: '2026-11-30T04:16:45.571640+05:30'
 health_score: 100
 ---
+
 
 # MIT cryptography workshop had a panel on "Understanding the Anthropic results"
 
