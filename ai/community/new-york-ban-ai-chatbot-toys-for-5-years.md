@@ -13,13 +13,14 @@ collected_at: '2026-11-30T14:08:33.092860+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:new-york-ban-ai-chatbot-toys-for-5-years
 first_seen: '2026-11-30T14:08:33.092860+05:30'
 last_seen: '2026-11-30T14:08:33.092860+05:30'
 last_checked: '2026-11-30T14:08:33.092860+05:30'
 health_score: 100
 ---
+
 
 # New York Ban AI Chatbot Toys for 5 Years
 

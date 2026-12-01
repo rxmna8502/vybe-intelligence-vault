@@ -10480,7 +10480,6 @@ Resources organized by keyword tags.
   - [Where Structure Enters a World Model: From Predictive Fit to Physical Rollout](../ai/agents/arxiv-2611-27149.md)
   - [Where You Inject Matters: The Trust Region Effect in LLM Agents](../ai/rag/arxiv-2610-38867.md)
   - [Where is the Interface for the AI Harness?](../ai/agents/arxiv-2611-31739.md)
-  - [Where scientists draw the line on AI agents](../ai/agents/huggingface-blog-allenai-where-scientists-draw-the-line-on-ai-agents.md)
   - [Where the Evidence Lives: Auditing AI Companions' Self-Descriptions](../ai/agents/arxiv-2609-38753.md)
   - [Where the Model Changes Its Mind: Hindsight-Divergence Localization for Efficient Reinforcement Learning with Verifiable Rewards](../ai/agents/arxiv-2609-36864.md)
   - [Where the Tokens Go: Heat, Entropy and Error in Agentic Coding](../ai/agents/arxiv-2611-23375.md)
@@ -11012,9 +11011,11 @@ Resources organized by keyword tags.
 
 ## ai
 
-  - [If you want failover to work well, use it often](../ai/community/if-you-want-failover-to-work-well-use-it-often.md)
-  - [New York Ban AI Chatbot Toys for 5 Years](../ai/community/new-york-ban-ai-chatbot-toys-for-5-years.md)
-  - [Why I can't sell you a €1 email inbox](../ai/community/why-i-can-t-sell-you-a-eur1-email-inbox.md)
+  - [Best Buy will officially sell physical media in stores again](../ai/community/best-buy-will-officially-sell-physical-media-in-st.md)
+  - [CrowdGPT – A Collaboratively Trained AI](../ai/community/crowdgpt-a-collaboratively-trained-ai.md)
+  - [People must remain in control of the future](../ai/community/people-must-remain-in-control-of-the-future.md)
+  - [Rail Cube in Prolog](../ai/community/rail-cube-in-prolog.md)
+  - [Show HN: Understanding FAT16 – an interactive filesystem explainer](../ai/community/show-hn-understanding-fat16-an-interactive-filesys.md)
 
 ## animation
 
@@ -11139,7 +11140,6 @@ Resources organized by keyword tags.
   - [Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents](../ai/agents/arxiv-2609-30725.md)
   - [Announcements](../ai/companies/anthropic/announcements.md)
   - [Another Blueprint In The Wall: How to Ask Frontier AI Like a Kid?](../ai/research/arxiv-2609-14803.md)
-  - [Anthropic has made a major breakthrough in theoretical cryptanalysis](../ai/community/anthropic-has-made-a-major-breakthrough-in-theoret.md)
   - [Anthropic launches roadshow for proposed initial public offering](../ai/companies/anthropic/anthropic-launches-roadshow-for-proposed-initial-p.md)
   - [Anthropic prices initial public offering](../ai/companies/anthropic/anthropic-prices-initial-public-offering.md)
   - [AnyPoC: Universal Proof-of-Concept Test Generation for Scalable LLM-Based Bug Detection](../ai/agents/arxiv-2604-11950.md)
@@ -11300,6 +11300,7 @@ Resources organized by keyword tags.
   - [Creating Your First QA Pipeline with Retrieval-Augmentation | Haystack](../ai/rag/creating-your-first-qa-pipeline-with-retrieval-aug.md)
   - [Creating and Evaluating K-12 GenAI Assessment Graders Through Context Engineering](../ai/research/arxiv-2606-12422.md)
   - [Critical Acclaim Orientation in Large Language Models: Evidence from Film Preference Elicitation](../ai/research/arxiv-2608-06955.md)
+  - [Cryptanalytic result from Anthropic: paper title leaked](../ai/community/cryptanalytic-result-from-anthropic-paper-title-le.md)
   - [Crystal-structure design by agentic AI in a language of motifs](../ai/agents/arxiv-2608-15900.md)
   - [CueClash: Frontier Vision-Language Models Judge 3-D Relations Close to the Picture Plane](../ai/research/arxiv-2611-22180.md)
   - [Curriculum proof repair with learned counterexamples](../ai/rag/arxiv-2611-13627.md)
@@ -11547,6 +11548,7 @@ Resources organized by keyword tags.
   - [Index - Roboflow Inference](../ai/rag/index-roboflow-inference.md)
   - [Inducing Process Supervision from Outcome-Only Reinforcement Learning](../ai/agents/arxiv-2609-36641.md)
   - [Information Limits and Attractor Dynamics in Economies of Frontier LLM Agents: A Pre-Registered Test](../ai/agents/arxiv-2607-06001.md)
+  - [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](../ai/community/initial-assessment-of-anthropic-s-findings-on-latt.md)
   - [Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents](../ai/rag/arxiv-2605-08442.md)
   - [Instruction Stacking Collapse: A Benchmark and the Capability-Dependent Value of Prompt Compilation](../ai/research/arxiv-2608-02639.md)
   - [IntLawNER: A Named Entity Recognition Dataset and Benchmark in International Law](../ai/agents/arxiv-2609-22529.md)
@@ -43442,7 +43444,6 @@ Resources organized by keyword tags.
   - [Anomaly Detection and Root Cause Analysis for Microservice Systems](../ai/research/arxiv-2606-09942.md)
   - [Another Blueprint In The Wall: How to Ask Frontier AI Like a Kid?](../ai/research/arxiv-2609-14803.md)
   - [Ansari: A Retrieval-Grounded Islamic AI Assistant -- Architecture, Deployment, and Lessons from 140,000 Conversations](../ai/agents/arxiv-2608-20390.md)
-  - [Anthropic has made a major breakthrough in theoretical cryptanalysis](../ai/community/anthropic-has-made-a-major-breakthrough-in-theoret.md)
   - [Anticipating or Speculating? Making Futures Pay in AI Ethics](../ai/research/arxiv-2611-22268.md)
   - [Any-Order GPT as Masked Diffusion Model: Decoupling Formulation and Architecture](../ai/research/arxiv-2506-19935.md)
   - [AnyJev Technical Report](../ai/rag/arxiv-2610-00831.md)
@@ -43608,6 +43609,7 @@ Resources organized by keyword tags.
   - [Bergson: An Open Source Library for Data Attribution](../ai/research/arxiv-2606-11660.md)
   - [Bernstein-Schur Kernels: Random Features by Sketched Modulation and Radial Randomization](../ai/rag/arxiv-2606-11255.md)
   - [Best Arm Identification with Minimal Regret](../ai/rag/arxiv-2409-18909.md)
+  - [Best Buy will officially sell physical media in stores again](../ai/community/best-buy-will-officially-sell-physical-media-in-st.md)
   - [Best Practices for LLM Evaluation | Databricks Blog](../ai/rag/best-practices-for-llm-evaluation-databricks-blog.md)
   - [Better Adherence, Richer Context: A Field Evaluation of LLM-Powered Conversational Voice Diaries for Sleep](../ai/research/arxiv-2606-18596.md)
   - [Better Convergence Guarantees for Sign-Based Momentum Methods](../ai/research/arxiv-2507-12091.md)
@@ -44085,6 +44087,8 @@ Resources organized by keyword tags.
   - [Cross-Lingual Gaps in Visual STEM Reasoning: Auditing VLMs Across Six Indian Languages](../ai/research/arxiv-2603-26742.md)
   - [Cross-Modality Investigation on WESAD Stress Classification](../ai/research/arxiv-2502-18733.md)
   - [Cross-Relational Preference Learning for Better LLM Instruction Following](../ai/research/arxiv-2608-29352.md)
+  - [CrowdGPT – A Collaboratively Trained AI](../ai/community/crowdgpt-a-collaboratively-trained-ai.md)
+  - [Cryptanalytic result from Anthropic: paper title leaked](../ai/community/cryptanalytic-result-from-anthropic-paper-title-le.md)
   - [Crypto x AI, AI x Crypto: A Survey](../ai/research/arxiv-2606-13892.md)
   - [Ctrl-A: Control-Driven Machine Learning using Adaptive Online Data Augmentation](../ai/research/arxiv-2603-21819.md)
   - [Ctrl-F-Resist. Practices, Challenges, and Technical Needs of Civil Society Organizations Monitoring the Far-Right Online](../ai/research/arxiv-2609-00808.md)
@@ -45151,6 +45155,7 @@ Resources organized by keyword tags.
   - [Hyperbolic Inverse Reinforcement Learning](../ai/research/arxiv-2610-42104.md)
   - [Hyperspherical Semantic Trajectory Analysis: Mapping Technological Diffusion across Academic Preprints, Patent Signals, and Compute Scaling](../ai/rag/arxiv-2609-35845.md)
   - [Hypothesis-guided discovery of cognitive algorithms via program refinement](../ai/agents/arxiv-2610-02523.md)
+  - [I built an LLM where Gemini 4 wrote the initial weights as code](../ai/community/i-built-an-llm-where-gemini-4-wrote-the-initial-we.md)
   - [I'm Sorry Driver, I'm Afraid I Can't Do That: Appraising the Safety of LLMs within Automotive Contexts](../ai/research/arxiv-2606-14327.md)
   - [I-SplineFlow: Learning Monotone Spline Stochastic Interpolant Schedulers for Few-Step Generation](../ai/research/arxiv-2609-27963.md)
   - [I2I Backdoor: Backdoor Attacks against Image-to-Image Tasks](../ai/research/arxiv-2407-10445.md)
@@ -45175,7 +45180,6 @@ Resources organized by keyword tags.
   - [Identifying Implicit Bias in LLM-based Chat AI Toward People with Intellectual Disabilities](../ai/research/arxiv-2607-26062.md)
   - [Idiobionics: The Unification of Privacy and Intelligent Robotic Prostheses](../ai/agents/arxiv-2607-07775.md)
   - [If LLM Is the Wizard, Then Code Is the Wand: A Survey on How Code Empowers Large Language Models to Serve as Intelligent Agents](../ai/research/if-llm-is-the-wizard-then-code-is-the-wand-a-surve.md)
-  - [If you want failover to work well, use it often](../ai/community/if-you-want-failover-to-work-well-use-it-often.md)
   - [Image Clustering with Vision-Language Model Embeddings](../ai/rag/arxiv-2610-33265.md)
   - [Imagine Intel: Creative Purpose at the Dawn of AI - Mozilla Foundation](../ai/resources/imagine-intel-creative-purpose-at-the-dawn-of-ai-m.md)
   - [Immigrants Belong Toolkit - Define American](../ai/rag/immigrants-belong-toolkit-define-american.md)
@@ -45236,6 +45240,7 @@ Resources organized by keyword tags.
   - [Information-Theoretically Secure Aggregation for Lightweight Federated Learning: Resilient to Dropouts and Adversaries](../ai/rag/arxiv-2607-20890.md)
   - [Informatix, portail du service informatique de l'IPGP](../ai/resources/informatix-portail-du-service-informatique-de-l-ip.md)
   - [Infra Standard](../ai/rag/infra-standard.md)
+  - [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](../ai/community/initial-assessment-of-anthropic-s-findings-on-latt.md)
   - [Initial Evaluation of Potential Bias in Coverage of Humans in Wikidata](../ai/rag/arxiv-2609-22375.md)
   - [Initial condition recovery in nonlinear damped viscous photoacoustic tomography using a convolutional neural network-guided gradient-free optimization framework](../ai/research/arxiv-2610-01015.md)
   - [Initialization Is Critical: Advancing Federated Short-Term Load Forecasting under Load Heterogeneity via Model Initialization](../ai/research/arxiv-2608-27791.md)
@@ -45911,7 +45916,6 @@ Resources organized by keyword tags.
   - [New AWS skills initiatives help APAC get AI-ready | AWS Training and Certification Blog](../ai/agents/new-aws-skills-initiatives-help-apac-get-ai-ready.md)
   - [New Conditions for Philosophers to Catch the Wave of Citizen Deliberation in the Age of Artificial Intelligence in advance](../ai/research/arxiv-2609-15707.md)
   - [New Post - DEV Community](../ai/resources/new-post-dev-community.md)
-  - [New York Ban AI Chatbot Toys for 5 Years](../ai/community/new-york-ban-ai-chatbot-toys-for-5-years.md)
   - [New York City](../ai/rag/new-york-city.md)
   - [New frontiers in artificial intelligence for biodiversity research and conservation with multimodal language models](../ai/research/new-frontiers-in-artificial-intelligence-for-biodi.md)
   - [Newest 'android-source' Questions - Stack Overflow](../ai/rag/newest-android-source-questions-stack-overflow.md)
@@ -46150,6 +46154,7 @@ Resources organized by keyword tags.
   - [PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models](../ai/agents/arxiv-2611-33966.md)
   - [Pedagogical AI in Mental Health: A Tri-Stream Fine-Tuned LLM Framework for Automated Clinical Supervision and Risk Triage](../ai/rag/arxiv-2608-18438.md)
   - [Penalized Fair Regression for Multiple Groups in Chronic Kidney Disease](../ai/research/arxiv-2512-17340.md)
+  - [People must remain in control of the future](../ai/community/people-must-remain-in-control-of-the-future.md)
   - [Perception Tokens Enhance Visual Reasoning in Multimodal Language Models](../ai/research/perception-tokens-enhance-visual-reasoning-in-mult.md)
   - [Perception-Aligned AI Outputs: End-to-End Visual Prediction for Uncertainty Communication in Clinical Decision-Making](../ai/research/arxiv-2205-04599.md)
   - [Performance Foundations of Parallel & Distributed Reasoning Language Models](../ai/research/arxiv-2608-27046.md)
@@ -46439,6 +46444,7 @@ Resources organized by keyword tags.
   - [Radiomics and artificial Intelligence for thyroid cancer diagnosis: Concepts, challenges, and solutions](../ai/research/arxiv-2404-07239.md)
   - [RadonBench: A Benchmark of Classical and Learning-Guided Search Techniques for Problems in Combinatorial Geometry](../ai/research/arxiv-2610-33259.md)
   - [Ragas](../ai/rag/ragas.md)
+  - [Rail Cube in Prolog](../ai/community/rail-cube-in-prolog.md)
   - [RamanBench: A Large-Scale Benchmark for Machine Learning on Raman Spectroscopy](../ai/rag/arxiv-2605-02003.md)
   - [Ramanujan Graph Rewiring with Non Negative Resistance Curvature](../ai/rag/arxiv-2606-21333.md)
   - [Random Erasing vs. Model Inversion: A Promising Defense or a False Hope?](../ai/research/arxiv-2409-01062.md)
@@ -46804,6 +46810,7 @@ Resources organized by keyword tags.
   - [ShielDroid: A Hybrid Approach Integrating Machine and Deep Learning for Android Malware Detection](../ai/research/arxiv-2608-03250.md)
   - [Shielding for Higher-Order Safety](../ai/research/arxiv-2608-03662.md)
   - [Short-circuit evaluation - Wikipedia](../ai/resources/short-circuit-evaluation-wikipedia.md)
+  - [Show HN: Understanding FAT16 – an interactive filesystem explainer](../ai/community/show-hn-understanding-fat16-an-interactive-filesys.md)
   - [Show Me How You Reason and I'll Tell You Who You Are: Reasoning Graphs for Robust LLM Authorship Attribution](../ai/rag/arxiv-2607-14905.md)
   - [Showing versus Doing: Teaching by Demonstration](../ai/research/arxiv-2610-14004.md)
   - [Shows | web.dev](../ai/resources/shows-web-dev.md)
@@ -47646,7 +47653,6 @@ Resources organized by keyword tags.
   - [Why Does Self-Distillation (Sometimes) Degrade the Reasoning Capability of LLMs?](../ai/rag/arxiv-2603-24472.md)
   - [Why Fast-Growing Teams Outgrow Spreadsheets | beezwax blog](../ai/rag/why-fast-growing-teams-outgrow-spreadsheets-beezwa.md)
   - [Why Git Is the Memory Solution for the Agentic Development Lifecycle](../ai/agents/arxiv-2607-14390.md)
-  - [Why I can't sell you a €1 email inbox](../ai/community/why-i-can-t-sell-you-a-eur1-email-inbox.md)
   - [Why Public Service AI Governance Frameworks Risk Failing in the Age of General-Purpose AI: Lessons from Policing](../ai/research/arxiv-2607-25648.md)
   - [Why did My Robot Just Change Personality? Prompting Guidelines for a Grounded Robot Persona in LLM-Based HRI](../ai/research/arxiv-2608-26182.md)
   - [Why does AI unlock new possibilities in STEM education? A Bibliometric Analysis of Trends and Future Agenda](../ai/research/arxiv-2607-05412.md)
@@ -47771,7 +47777,6 @@ Resources organized by keyword tags.
   - [data.gouv.fr : Plateforme ouverte des données publiques françaises](../ai/rag/data-gouv-fr-plateforme-ouverte-des-donnees-publiq.md)
   - [databrickslabs/doc-qa](../ai/resources/databrickslabs-doc-qa.md)
   - [datacamp/rdocumentation-2.0](../ai/resources/datacamp-rdocumentation-2-0.md)
-  - [datawhalechina/all-in-rag](../ai/rag/datawhalechina-all-in-rag.md)
   - [datawhalechina/wow-rag](../ai/rag/datawhalechina-wow-rag.md)
   - [daveebbelaar/ai-cookbook](../ai/agents/daveebbelaar-ai-cookbook.md)
   - [db-SP: Accelerating Sparse Attention for Visual Generative Models with Dual-Balanced Sequence Parallelism](../ai/rag/arxiv-2511-23113.md)
@@ -48668,6 +48673,10 @@ Resources organized by keyword tags.
 ## lean
 
   - [mistralai/LeanstralSafeVerify](../ai/agents/mistralai-leanstralsafeverify.md)
+
+## llm
+
+  - [I built an LLM where Gemini 4 wrote the initial weights as code](../ai/community/i-built-an-llm-where-gemini-4-wrote-the-initial-we.md)
 
 ## mdx
 
@@ -51497,7 +51506,6 @@ Resources organized by keyword tags.
   - [Building a Nested LADDER for LLM Unstructured Post-Training Pruning](../ai/research/arxiv-2610-28773.md)
   - [Building a Neural Network from Scratch: Implementation, Evaluation, and Optimization](../ai/research/arxiv-2607-16682.md)
   - [Building a Production Greek-English Speech Recognizer](../ai/rag/arxiv-2609-13498.md)
-  - [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](../ai/models/huggingface-blog-nvidia-building-on-nemotron-35-parse-open-data-fine-tunin.md)
   - [Buried in Textual Debt: Context Pruning with Visual Evidence Preservation for MLLM Agents](../ai/rag/arxiv-2608-22963.md)
   - [ButterflyMoE: Compression-Scalable Ternary Experts via Structured Butterfly Orbits](../ai/rag/arxiv-2601-13563.md)
   - [Bypassing Prompt Guards in Production with Controlled-Release Prompting](../ai/research/arxiv-2510-01529.md)
@@ -54225,6 +54233,7 @@ Resources organized by keyword tags.
   - [Hypothesis-and-Refinement Learning of Organic Structures from Multimodal Spectroscopic Data](../ai/research/arxiv-2607-19816.md)
   - [Hypothesize, Evaluate, Refine: A Scientific Agent for PDE Discovery with Unknown Spatial Coefficient Fields](../ai/agents/arxiv-2608-27475.md)
   - [Hyrax: An Extensible Framework for Rapid ML Experimentation and Unsupervised Discovery in the Era of Rubin, Roman, and Euclid](../ai/rag/arxiv-2605-18959.md)
+  - [I built an LLM where Gemini 4 wrote the initial weights as code](../ai/community/i-built-an-llm-where-gemini-4-wrote-the-initial-we.md)
   - [I-CARE: Analysis of interference-related phenomena in a controllable, diverse and representative unlearning setting for text-to-image models](../ai/research/arxiv-2609-00003.md)
   - [I-SplineFlow: Learning Monotone Spline Stochastic Interpolant Schedulers for Few-Step Generation](../ai/research/arxiv-2609-27963.md)
   - [IA générative : LUCIE remisée, Linagora s'attaque au RAG](../ai/rag/ia-generative-lucie-remisee-linagora-s-attaque-au.md)
@@ -60253,6 +60262,7 @@ Resources organized by keyword tags.
   - [ParA-LLM: A Unified Approach to Paralinguistic and Acoustic Speech Understanding](../ai/research/arxiv-2609-22771.md)
   - [Paritok-4B: Intent-Conditioned Context Compression for Coding Agents](../ai/agents/arxiv-2608-24188.md)
   - [PentestChain: A Cost-Aware, MCP-Orchestrated Framework for Automated Penetration Testing with Free-Tier LLMs](../ai/agents/arxiv-2609-18120.md)
+  - [People must remain in control of the future](../ai/community/people-must-remain-in-control-of-the-future.md)
   - [Persuasion Attacks Can Decrease Effectiveness of CoT Monitoring](../ai/rag/arxiv-2607-08066.md)
   - [Phala-Network/ai-agent-template-openai](../ai/rag/phala-network-ai-agent-template-openai.md)
   - [Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences](../ai/research/arxiv-2607-00738.md)
@@ -62372,6 +62382,7 @@ Resources organized by keyword tags.
   - [Crossing the Cyber Divide: Sim-to-Sim and Sim-to-Real Transfer for RL Agents](../ai/agents/arxiv-2610-00759.md)
   - [CruiseBench: A Real-Flight-Aligned N-CMAPSS Benchmark for Engine RUL Prediction](../ai/rag/arxiv-2607-19380.md)
   - [Crushing the Evidence: A Dual-Penalty Evasion Framework for Fooling White-Box Explainable AI Auditors](../ai/research/arxiv-2608-00566.md)
+  - [Cryptanalytic result from Anthropic: paper title leaked](../ai/community/cryptanalytic-result-from-anthropic-paper-title-le.md)
   - [Crypto x AI, AI x Crypto: A Survey](../ai/research/arxiv-2606-13892.md)
   - [Cryptographically verifiable authorization for autonomous AI agents: A falsifiable hypothesis and proof-of-concept](../ai/agents/arxiv-2607-21325.md)
   - [Ctrl-F-Resist. Practices, Challenges, and Technical Needs of Civil Society Organizations Monitoring the Far-Right Online](../ai/research/arxiv-2609-00808.md)
@@ -95909,4 +95920,4 @@ Resources organized by keyword tags.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-11-30T14:25:19.948012+05:30*
+*Index generated on 2026-12-01T08:12:51.866129+05:30*

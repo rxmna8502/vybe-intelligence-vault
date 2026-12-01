@@ -13,13 +13,14 @@ collected_at: '2026-11-30T14:08:33.787170+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:why-i-can-t-sell-you-a-eur1-email-inbox
 first_seen: '2026-11-30T04:16:45.759447+05:30'
 last_seen: '2026-11-30T14:08:33.787170+05:30'
 last_checked: '2026-11-30T14:08:33.787170+05:30'
 health_score: 100
 ---
+
 
 # Why I can't sell you a €1 email inbox
 

@@ -4,22 +4,22 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/llm-universe
-collected_at: '2026-11-30T14:09:29.264759+05:30'
-published_at: '2026-11-30T06:24:23Z'
+collected_at: '2026-12-01T07:57:00.853036+05:30'
+published_at: '2026-11-30T16:56:22Z'
 tags:
 - github-repo
 - jupyter notebook
 - rag
-stars: 14356
+stars: 14358
 language: Jupyter Notebook
 status: active
 archived: false
 created_at: '2023-10-29T16:01:22Z'
 pushed_at: '2026-11-25T02:03:27Z'
 resource_id: github:datawhalechina/llm-universe
-first_seen: '2026-11-30T14:09:29.264759+05:30'
-last_seen: '2026-11-30T14:09:29.264759+05:30'
-last_checked: '2026-11-30T14:09:29.264759+05:30'
+first_seen: '2026-12-01T07:57:00.853036+05:30'
+last_seen: '2026-12-01T07:57:00.853036+05:30'
+last_checked: '2026-12-01T07:57:00.853036+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,8 @@ health_score: 100
 
 ## Summary
 
-*   Offers beginner-focused tutorials for large language model (LLM) application development.
-*   Emphasizes Retrieval-Augmented Generation (RAG) implementations, primarily leveraging the LangChain framework.
-*   Delivers practical examples and educational content within Jupyter Notebook environments.
+*   Provides foundational instruction for LLM application development.
+*   Leverages the Lang
 
 ## Why It Matters
 
@@ -38,11 +37,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: datawhalechina
-- Stars: 14356
+- Stars: 14358
 - Forks: 1453
 - Language: Jupyter Notebook
 - Topics: langchain, rag
-- Last Updated: 2026-11-30T06:24:23Z
+- Last Updated: 2026-11-30T16:56:22Z
 - Archived: No
 - Created At: 2023-10-29T16:01:22Z
 - Pushed At: 2026-11-25T02:03:27Z

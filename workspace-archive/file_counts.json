@@ -1,22 +1,22 @@
 {
-  "total_files": 189506,
+  "total_files": 189521,
   "categories": {
-    "agent-frameworks": 8256,
+    "agent-frameworks": 8255,
     "agent-instructions": 20,
-    "ai-browser-computer-use": 9343,
-    "ai-coding-agents": 8206,
+    "ai-browser-computer-use": 9342,
+    "ai-coding-agents": 8205,
     "ai-tools-products": 217,
-    "automation-workflows": 2736,
-    "datasets": 28116,
-    "evals-and-benchmarks": 42155,
+    "automation-workflows": 2740,
+    "datasets": 28120,
+    "evals-and-benchmarks": 42154,
     "frontend-ai-ui": 266,
     "guardrails-security": 23405,
-    "inference-local-llm": 1942,
+    "inference-local-llm": 1946,
     "jobs-market": 19,
     "learning-paths": 152,
     "llm-app-templates": 521,
     "mcp-registry": 386,
-    "model-providers": 3854,
+    "model-providers": 3861,
     "observability": 2255,
     "project-ideas": 111,
     "prompt-libraries": 314,
@@ -26,5 +26,5 @@
     "vector-databases": 14139,
     "webdev-3d-creative": 212
   },
-  "last_updated": "2026-11-30T14:28:20.328353+05:30"
+  "last_updated": "2026-12-01T08:15:52.596784+05:30"
 }

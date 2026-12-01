@@ -43503,10 +43503,14 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [Anthropic has made a major breakthrough in theoretical cryptanalysis](../ai/community/anthropic-has-made-a-major-breakthrough-in-theoret.md)
-  - [If you want failover to work well, use it often](../ai/community/if-you-want-failover-to-work-well-use-it-often.md)
-  - [New York Ban AI Chatbot Toys for 5 Years](../ai/community/new-york-ban-ai-chatbot-toys-for-5-years.md)
-  - [Why I can't sell you a €1 email inbox](../ai/community/why-i-can-t-sell-you-a-eur1-email-inbox.md)
+  - [Best Buy will officially sell physical media in stores again](../ai/community/best-buy-will-officially-sell-physical-media-in-st.md)
+  - [CrowdGPT – A Collaboratively Trained AI](../ai/community/crowdgpt-a-collaboratively-trained-ai.md)
+  - [Cryptanalytic result from Anthropic: paper title leaked](../ai/community/cryptanalytic-result-from-anthropic-paper-title-le.md)
+  - [I built an LLM where Gemini 4 wrote the initial weights as code](../ai/community/i-built-an-llm-where-gemini-4-wrote-the-initial-we.md)
+  - [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](../ai/community/initial-assessment-of-anthropic-s-findings-on-latt.md)
+  - [People must remain in control of the future](../ai/community/people-must-remain-in-control-of-the-future.md)
+  - [Rail Cube in Prolog](../ai/community/rail-cube-in-prolog.md)
+  - [Show HN: Understanding FAT16 – an interactive filesystem explainer](../ai/community/show-hn-understanding-fat16-an-interactive-filesys.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -43606,6 +43610,7 @@ Resources organized by publisher feed and query sources.
   - [Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL](../ai/models/huggingface-blog-asyncgrpo-lora-hfjobs.md)
   - [Asynchronous Robot Inference: Decoupling Action Prediction and Execution](../ai/models/huggingface-blog-async-robot-inference.md)
   - [AudioLDM 2, but faster ⚡️](../ai/models/huggingface-blog-audioldm2.md)
+  - [AutoFA: Towards Targeted AI Improvement](../ai/models/huggingface-blog-nvidia-autofa.md)
   - [AutoSynthData: Generating Training Data for Enterprise Agents](../ai/agents/huggingface-blog-servicenow-ai-autosynthdata.md)
   - [BERT 101 - State Of The Art NLP Model Explained](../ai/models/huggingface-blog-bert-101.md)
   - [Back to The Future: Evaluating AI Agents on Predicting Future Events](../ai/agents/huggingface-blog-futurebench.md)
@@ -43641,7 +43646,6 @@ Resources organized by publisher feed and query sources.
   - [Building a Playlist Generator with Sentence Transformers](../ai/models/huggingface-blog-playlist-generator.md)
   - [Building an AI WebTV](../ai/models/huggingface-blog-ai-webtv.md)
   - [Building for an Open Future - our new partnership with Google Cloud](../ai/models/huggingface-blog-google-cloud.md)
-  - [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](../ai/models/huggingface-blog-nvidia-building-on-nemotron-35-parse-open-data-fine-tunin.md)
   - [Building the Hugging Face MCP Server](../ai/models/huggingface-blog-building-hf-mcp.md)
   - [Building the Open Agent Ecosystem Together: Introducing OpenEnv](../ai/agents/huggingface-blog-openenv.md)
   - [CO2 Emissions and the 🤗 Hub: Leading the Charge](../ai/models/huggingface-blog-carbon-emissions-on-the-hub.md)
@@ -43725,6 +43729,7 @@ Resources organized by publisher feed and query sources.
   - [Easily Build and Share ROCm Kernels with Hugging Face](../ai/models/huggingface-blog-build-rocm-kernels.md)
   - [Easily Train Models with H100 GPUs on NVIDIA DGX Cloud](../ai/models/huggingface-blog-train-dgx-cloud.md)
   - [Ecom-RLVE: Adaptive Verifiable Environments for E-Commerce Conversational Agents](../ai/agents/huggingface-blog-ecom-rlve.md)
+  - [Edge AI in wonderland](../ai/models/huggingface-blog-arm-edge-ai-in-wonderland.md)
   - [Efficient Controllable Generation for SDXL with T2I-Adapters](../ai/models/huggingface-blog-t2i-sdxl-adapters.md)
   - [Efficient MultiModal Data Pipeline](../ai/models/huggingface-blog-mmdp.md)
   - [Efficient Request Queueing – Optimizing LLM Performance](../ai/models/huggingface-blog-tngtech-llm-performance-request-queueing.md)
@@ -43832,6 +43837,7 @@ Resources organized by publisher feed and query sources.
   - [Granite 4.0 Nano: Just how small can you go?](../ai/models/huggingface-blog-ibm-granite-granite-4-nano.md)
   - [Granite 4.1 LLMs: How They’re Built](../ai/models/huggingface-blog-ibm-granite-granite-4-1.md)
   - [Granite 4.2 LLMs: How They're Built](../ai/models/huggingface-blog-ibm-granite-granite-4-2.md)
+  - [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](../ai/models/huggingface-blog-ibm-granite-granite-docling-v2-compact-vision-language-models.md)
   - [Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality](../ai/rag/huggingface-blog-ibm-granite-granite-embedding-multilingual-r2.md)
   - [Granite Switch 4.1.1 — Update models like you update software](../ai/models/huggingface-blog-ibm-granite-granite-switch-4-1-1.md)
   - [Graph Classification with Transformers](../ai/models/huggingface-blog-graphml-classification.md)
@@ -43947,6 +43953,7 @@ Resources organized by publisher feed and query sources.
   - [Introducing Modular Diffusers - Composable Building Blocks for Diffusion Pipelines](../ai/models/huggingface-blog-modular-diffusers.md)
   - [Introducing NPC-Playground, a 3D playground to interact with LLM-powered NPCs](../ai/models/huggingface-blog-npc-gigax-cubzh.md)
   - [Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents](../ai/agents/huggingface-blog-nvidia-nemotron-3-nano-omni-multimodal-intelligence.md)
+  - [Introducing Olmicro: Small, efficient hybrid models built in the open](../ai/models/huggingface-blog-allenai-olmicro.md)
   - [Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis](../ai/rag/huggingface-blog-allenai-olmoearth-embeddings.md)
   - [Introducing Optimum: The Optimization Toolkit for Transformers at Scale](../ai/models/huggingface-blog-hardware-partners-program.md)
   - [Introducing Prodigy-HF: a direct integration with Hugging Face](../ai/models/huggingface-blog-prodigy-hf.md)
@@ -44239,6 +44246,7 @@ Resources organized by publisher feed and query sources.
   - [StarCoder2-Instruct: Fully Transparent and Permissive Self-Alignment for Code Generation](../ai/models/huggingface-blog-sc2-instruct.md)
   - [StarCoder: A State-of-the-Art LLM for Code](../ai/models/huggingface-blog-starcoder.md)
   - [State of Open Models: Summer 2026 Observations](../ai/models/huggingface-blog-state-of-open-models-summer-2026.md)
+  - [State of Open Source on Hugging Face: Fall 2026](../ai/models/huggingface-blog-huggingface-state-of-os-hf-fall-2026.md)
   - [State of Open Source on Hugging Face: Spring 2026](../ai/models/huggingface-blog-huggingface-state-of-os-hf-spring-2026.md)
   - [State of open video generation models in Diffusers](../ai/models/huggingface-blog-video-gen.md)
   - [Streaming datasets: 100x More Efficient](../ai/models/huggingface-blog-streaming-datasets.md)
@@ -44392,7 +44400,6 @@ Resources organized by publisher feed and query sources.
   - [What We Learned by Reproducing 2,200 papers from ICML](../ai/models/huggingface-blog-icml-2026-open-reproductions.md)
   - [What's going on with the Open LLM Leaderboard?](../ai/models/huggingface-blog-open-llm-leaderboard-mmlu.md)
   - [What's new in Diffusers? 🎨](../ai/models/huggingface-blog-diffusers-2nd-month.md)
-  - [Where scientists draw the line on AI agents](../ai/agents/huggingface-blog-allenai-where-scientists-draw-the-line-on-ai-agents.md)
   - [Why Specialization Is Inevitable](../ai/models/huggingface-blog-dharma-ai-why-specialization-is-inevitable.md)
   - [Why we’re switching to Hugging Face Inference Endpoints, and maybe you should too](../ai/models/huggingface-blog-mantis-case-study.md)
   - [Why your fine-tuning job takes longer than the FLOPs say](../ai/models/huggingface-blog-dharma-ai-predicting-fine-tuning-time.md)
@@ -47437,4 +47444,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-11-30T14:25:20.439056+05:30*
+*Index generated on 2026-12-01T08:12:52.328289+05:30*

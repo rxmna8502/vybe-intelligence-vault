@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face model: autogluon/chronos-2 (Likes: 106, Downloads: 68884288)
+Trending Hugging Face model: autogluon/chronos-2 (Likes: 106, Downloads: 72600589)
 
 ## Use Cases
 

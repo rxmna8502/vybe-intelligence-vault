@@ -48516,11 +48516,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `paper`
   * Source URL: <https://arxiv.org/abs/2609.38670>
 
-* **[Where scientists draw the line on AI agents](ai/agents/huggingface-blog-allenai-where-scientists-draw-the-line-on-ai-agents.md)** (`tutorial` | `useful` tier)
-  * Summary: No summary provided. Reference resource: Where scientists draw the line on AI agents
-  * Tags: `agents`
-  * Source URL: <https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents>
-
 * **[Where Search Agents Go Off the Rails: Graph-Grounded Step-Level Verification](ai/agents/arxiv-2611-06662.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.06662v1 Announce Type: new Abstract: Search-augmented reasoning systems can reach correct answers while making errors in intermediate steps. Reliable auditing must check whether evidence $D$ covers the question $Q$, reasoning $T$ addresses
   * Tags: `agents`, `benchmark`
@@ -56792,11 +56787,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2603.07053>
 
-* **[Anthropic has made a major breakthrough in theoretical cryptanalysis](ai/community/anthropic-has-made-a-major-breakthrough-in-theoret.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by bifftastic. Score: 414, Comments: 367. Original Link: https://twitter.com/AndrewCurran_/status/2127127873802911864
-  * Tags: `anthropic`, `hackernews`
-  * Source URL: <https://twitter.com/andrewcurran_/status/2127127873802911864>
-
 * **[Antora](ai/resources/antora.md)** (`tutorial` | `useful` tier)
   * Summary: - **Multi-repository aggregation**: Antora retrieves and aggregates AsciiDoc documentation from one or more Git repositories (local, remote, private, or public), supporting versioning via branches and ignoring non-published branches, enabling decentr
   * Tags: `reddit`, `web-crawled`, `workflows`, `youtube`
@@ -57116,6 +57106,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.22115v2 Announce Type: replace-cross Abstract: Given a database S and a natural language question Q, text-to-SQL systems aim to generate an SQL query that correctly answers Q when executed against S. Currently, popular text-to-SQL benchmar
   * Tags: `benchmark`, `dataset`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.22115>
+
+* **[Best Buy will officially sell physical media in stores again](ai/community/best-buy-will-officially-sell-physical-media-in-st.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by kartik147. Score: 172, Comments: 110. Original Link: https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again>
 
 * **[BEST-KAG: Enhancing Question Answering of Building Engineering Standards with Multimodal Knowledge Graph Modeling and Large Language Model](ai/research/arxiv-2608-11244.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.11244v1 Announce Type: new Abstract: Construction standards are critical for building safety and sustainability. Existing standard application workflows rely on keyword-based document retrieval and manual cross-clause interpretation, which
@@ -57816,6 +57811,16 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.11450v1 Announce Type: cross Abstract: Background: To determine whether cross-lingual clinical annotation projection can be formulated as a text-preserving, document-level generative task that produces verifiable character-level annotation
   * Tags: `benchmark`, `dataset`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.11450>
+
+* **[CrowdGPT – A Collaboratively Trained AI](ai/community/crowdgpt-a-collaboratively-trained-ai.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by Vxtzq. Score: 315, Comments: 120. Original Link: https://www.crowdgpt.net/
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://crowdgpt.net>
+
+* **[Cryptanalytic result from Anthropic: paper title leaked](ai/community/cryptanalytic-result-from-anthropic-paper-title-le.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by aklein. Score: 523, Comments: 710. Original Link: https://twitter.com/justalexoki/status/2127397764250456277
+  * Tags: `anthropic`, `hackernews`, `paper`
+  * Source URL: <https://twitter.com/justalexoki/status/2127397764250456277>
 
 * **[Ctrl-F-Resist. Practices, Challenges, and Technical Needs of Civil Society Organizations Monitoring the Far-Right Online](ai/research/arxiv-2609-00808.md)** (`workflow` | `useful` tier)
   * Summary: arXiv:2609.00808v1 Announce Type: cross Abstract: As far-right actors increasingly exploit online platforms to disseminate ideology and mobilize supporters, civil society organizations (CSOs) play a vital yet underrecognized role in monitoring antide
@@ -59652,13 +59657,18 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `workflows`
   * Source URL: <https://arxiv.org/abs/2610.02954>
 
+* **[I built an LLM where Gemini 4 wrote the initial weights as code](ai/community/i-built-an-llm-where-gemini-4-wrote-the-initial-we.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by umjunsik132. Score: 484, Comments: 160. Original Link: https://weights-as-code.pages.dev/
+  * Tags: `hackernews`, `llm`, `models`
+  * Source URL: <https://weights-as-code.pages.dev>
+
 * **[ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models](ai/research/arxiv-2606-11722.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2606.11722v3 Announce Type: replace-cross Abstract: Finding human-interpretable directions in language-model activations is important for understanding and controlling model behavior. These directions are usually discovered through indirect lea
   * Tags: `benchmark`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2606.11722>
 
-* **[IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md)** (`benchmark` | `useful` tier)
-  * Summary: * Python-based workflow repository (`icensraghomework-classroom01-rag1-hw01_workflow`) designed for a Retrieval Augmented Generation (RAG) homework assignment. * Exhibits significant educational distribution with 100 forks, indicating active deployme
+* **[IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md)** (`template` | `useful` tier)
+  * Summary: * Python-based workflow repository (`icensraghomework-classroom01-rag1-hw01_workflow`) designed for Retrieval Augmented Generation (RAG) coursework. * Exhibits a high fork-to-star ratio (100 forks, 0 stars), characteristic of a GitHub Classroom templ
   * Tags: `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow>
 
@@ -59676,11 +59686,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.26075v1 Announce Type: cross Abstract: We present IDP AutoOpt, an autonomous LLM agent that discovers high-performing configurations for intelligent document processing (IDP) pipelines. Tuning IDP prompts, models, OCR settings, and schemas
   * Tags: `agents`, `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.26075>
-
-* **[If you want failover to work well, use it often](ai/community/if-you-want-failover-to-work-well-use-it-often.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by madflojo. Score: 397, Comments: 90. Original Link: https://bencane.com/posts/2026-11-25-failover-often/
-  * Tags: `ai`, `hackernews`
-  * Source URL: <https://bencane.com/posts/2026-11-25-failover-often>
 
 * **[IFCMemoryBench: Evaluating Long-Term Memory of LLM-Based Agents in BIM Information Retrieval](ai/rag/arxiv-2607-26072.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.26072v1 Announce Type: cross Abstract: Long-term memory is becoming a core capability of LLM-based agents, but existing evaluations largely test conversational recall in open-domain or persona-grounded settings. We argue that a stronger te
@@ -59756,6 +59761,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Ingestion Configuration**: Enabled via **Admin settings > INGESTION > Enable Ingestion**, allowing file uploads (manual/API) and AI-driven content transformation into Q&A pairs (knowledge objects), with a default quota of **100 objects/month** (e
   * Tags: `rag`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://support.stackenterprise.co/support/solutions/articles/22000294803-ingestion-admin-guide#confluence-cloud-connector>
+
+* **[Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](ai/community/initial-assessment-of-anthropic-s-findings-on-latt.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by nwcs. Score: 326, Comments: 213. Original Link: https://cirg.org/statements/1/?dedupe
+  * Tags: `anthropic`, `hackernews`
+  * Source URL: <https://cirg.org/statements/1>
 
 * **[Install a Zulip server — Zulip 12.0 documentation](ai/rag/install-a-zulip-server-zulip-12-0-documentation.md)** (`template` | `useful` tier)
   * Summary: - **Architecture**: Zulip is a real-time chat platform built on **Django (backend)**, **Tornado (async event handling)**, **PostgreSQL (database)**, and **Redis (pub/sub/caching)**, with **RabbitMQ** for async task queues; frontend utilizes **TypeScr
@@ -60837,11 +60847,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.30296>
 
-* **[New York Ban AI Chatbot Toys for 5 Years](ai/community/new-york-ban-ai-chatbot-toys-for-5-years.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by DeepLogin. Score: 136, Comments: 92. Original Link: https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot
-  * Tags: `ai`, `hackernews`
-  * Source URL: <https://governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot>
-
 * **[Next generation medical image interpretation with MedGemma 1.5 and medical speech to text with MedASR](ai/rag/next-generation-medical-image-interpretation-with.md)** (`dataset` | `useful` tier)
   * Summary: - **MedGemma 1.5 4B** introduces expanded support for high-dimensional medical imaging (CT, MRI, histopathology) and longitudinal imaging (e.g., chest X-ray time series), with benchmark improvements of **3% (CT), 14% (MRI), 35% (anatomy localization)
   * Tags: `benchmark`, `dataset`, `deepmind`, `hackernews`, `models`, `openai`, `paper`, `producthunt`, `rag`, `reddit`, `web-crawled`, `workflows`
@@ -61161,6 +61166,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.33555v1 Announce Type: new Abstract: Can we distinguish fully AI-generated reviews from those using AI only to rewrite human judgement? Furthermore, can we do so reliably when reviews are generated from diverse AI models and workflows acro
   * Tags: `benchmark`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2611.33555>
+
+* **[People must remain in control of the future](ai/community/people-must-remain-in-control-of-the-future.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by j4mie. Score: 152, Comments: 240. Original Link: https://openai.com/index/people-must-remain-in-control-of-the-future/
+  * Tags: `ai`, `hackernews`, `openai`
+  * Source URL: <https://openai.com/index/people-must-remain-in-control-of-the-future>
 
 * **[PEP 0 – Index of Python Enhancement Proposals (PEPs) | peps.python.org](ai/rag/pep-0-index-of-python-enhancement-proposals-peps-p.md)** (`framework` | `useful` tier)
   * Summary: - **PEP Indexing System**: PEPs are assigned immutable numbers by editors, with version-controlled historical records stored in GitHub; includes a JSON API (`peps.json`) for metadata access. - **Categorization Framework**: PEPs are classified by stat
@@ -61611,6 +61621,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Philosophy & Design**: RAGatouille aims to bridge the gap between Information Retrieval (IR) research and practical applications by leveraging late interaction retrievers like ColBERT, offering Pythonic, modular, and reusable components (e.g., `R
   * Tags: `benchmark`, `dataset`, `meta-ai`, `mistral`, `models`, `openai`, `paper`, `rag`, `web-crawled`, `workflows`
   * Source URL: <https://ben.clavie.eu/ragatouille/>
+
+* **[Rail Cube in Prolog](ai/community/rail-cube-in-prolog.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by triska. Score: 31, Comments: 0. Original Link: https://chen.cat/prolog/railcube/
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://chen.cat/prolog/railcube>
 
 * **[Ranking Competing geologic interpretations via foundation-model-assisted generative hydrologic inversion](ai/research/arxiv-2609-20978.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.20978v2 Announce Type: replace Abstract: High-consequence subsurface decisions often rely on sparse data that permit competing geological interpretations. Determining consistency of these interpretations with the available observations rem
@@ -62156,6 +62171,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Modern Sphinx Theme**: Shibuya is a responsive, visually appealing theme for Sphinx documentation, supporting Jupyter extensions like `nbsphinx` for enhanced AI/ML documentation workflows. - **Multi-Mode Customization**: Features light/dark mode
   * Tags: `frontend_ui`, `web-crawled`, `workflows`
   * Source URL: <https://shibuya.lepture.com>
+
+* **[Show HN: Understanding FAT16 – an interactive filesystem explainer](ai/community/show-hn-understanding-fat16-an-interactive-filesys.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by giant_fern. Score: 22, Comments: 1. Original Link: https://fat16.asciitweezers.com/
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://fat16.asciitweezers.com>
 
 * **[shprink/nonharmful-and-must-have-actions](ai/resources/shprink-nonharmful-and-must-have-actions.md)** (`workflow` | `useful` tier)
   * Summary: - Demonstrates GitHub Actions workflows exploiting CI/CD secrets exposure via log poisoning and environment variable leaks. - Includes JavaScript-based payloads to extract secrets from GitHub Actions logs, CI/CD pipelines, and third-party integration
@@ -63445,11 +63465,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Scalability Limitations**: Spreadsheets lack enforced rules, workflows, permissions, and audit trails, leading to version conflicts, manual errors, and siloed data as teams grow beyond 10–20 users. - **Performance Bottlenecks**: High-growth teams
   * Tags: `frontend_ui`, `hackernews`, `paper`, `rag`, `reddit`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://blog.beezwax.net/why-fast-growing-teams-outgrow-spreadsheets>
-
-* **[Why I can't sell you a €1 email inbox](ai/community/why-i-can-t-sell-you-a-eur1-email-inbox.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by amaccuish. Score: 812, Comments: 347. Original Link: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
-  * Tags: `ai`, `hackernews`
-  * Source URL: <https://jannis.io/why-i-cant-sell-you-a-eur1-email-inbox>
 
 * **[Wikimedia Commons](ai/rag/wikimedia-commons.md)** (`tutorial` | `useful` tier)
   * Summary: - **Wikimedia Commons** is a free media repository hosting **143,411,315** files (images, videos, sounds, 3D models) under open licenses, enabling public contribution and reuse via structured data and API endpoints (e.g., `featuredfeed` for syndicati
@@ -71253,7 +71268,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.33298>
 
 * **[allenai/objaverse](ai/models/huggingface-datasets-allenai.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: allenai/objaverse (Likes: 525, Downloads: 2761389)
+  * Summary: Trending Hugging Face dataset: allenai/objaverse (Likes: 525, Downloads: 2711483)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/allenai>
 
@@ -75054,13 +75069,17 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2607.17913>
 
+* **[AutoFA: Towards Targeted AI Improvement](ai/models/huggingface-blog-nvidia-autofa.md)** (`tutorial` | `useful` tier)
+  * Summary: No summary provided. Reference resource: AutoFA: Towards Targeted AI Improvement
+  * Source URL: <https://huggingface.co/blog/nvidia/autofa>
+
 * **[AutoFed: Personalized Federated Traffic Prediction via Adaptive Prompt](ai/research/arxiv-2512-24625.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2512.24625v3 Announce Type: replace Abstract: Accurate traffic prediction is essential for Intelligent Transportation Systems, including ride-hailing, urban road planning, and vehicle fleet management. However, due to significant privacy concer
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2512.24625>
 
 * **[autogluon/chronos-2](ai/models/huggingface-autogluon-chronos-2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 106, Downloads: 68884288)
+  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 106, Downloads: 72600589)
   * Tags: `dataset`, `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/autogluon/chronos-2>
 
@@ -75518,7 +75537,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.06892>
 
 * **[axisrobotics/Franka-Datasets-v2](ai/models/huggingface-datasets-axisrobotics.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 3, Downloads: 1558034)
+  * Summary: Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 3, Downloads: 1789390)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/axisrobotics>
 
@@ -80182,11 +80201,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.14739>
 
-* **[Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](ai/models/huggingface-blog-nvidia-building-on-nemotron-35-parse-open-data-fine-tunin.md)** (`tutorial` | `useful` tier)
-  * Summary: No summary provided. Reference resource: Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference
-  * Tags: `models`
-  * Source URL: <https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin>
-
 * **[Building Production-Ready RAG Systems from Scratch | Md. Zahid Hasan](ai/rag/building-rag-systems-from-scratch-a-practical-guid.md)** (`prompt` | `useful` tier)
   * Summary: - **RAG Pipeline Architecture**: Indexing phase converts raw documents into embeddings via chunking (800 tokens, 200 overlap) and stores them in a vector DB (Chroma/Pinecone/Qdrant); querying phase embeds user input, retrieves top-K chunks (hybrid BM
   * Tags: `agents`, `anthropic`, `benchmark`, `dataset`, `hackernews`, `models`, `openai`, `paper`, `rag`, `web-crawled`
@@ -84365,7 +84379,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.22907>
 
 * **[Comfy-Org/MiniMax-H3](ai/models/huggingface-comfy-org-minimax-h3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2912, Downloads: 33647226)
+  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2915, Downloads: 33366602)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/comfy-org/minimax-h3>
 
@@ -88981,7 +88995,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.13731>
 
 * **[DAGroup-PKU/Open-HumanWAM-50K](ai/models/huggingface-datasets-dagroup-pku.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: DAGroup-PKU/Open-HumanWAM-50K (Likes: 39, Downloads: 1612048)
+  * Summary: Trending Hugging Face dataset: DAGroup-PKU/Open-HumanWAM-50K (Likes: 39, Downloads: 1632555)
   * Tags: `dataset`, `hf-dataset`, `huggingface`, `youtube`
   * Source URL: <https://huggingface.co/datasets/dagroup-pku>
 
@@ -96467,6 +96481,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Edge Accuracy Is Not Enough: Why Dynamics-Learned Structure Fails to Transfer to Inverse Problems](ai/research/arxiv-2610-10213.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2610.10213v1 Announce Type: new Abstract: A natural strategy for inverse problems with scarce labelled data is to transfer relational structure learned from abundant forward-simulation data. We show this strategy fails systematically, even when
   * Source URL: <https://arxiv.org/abs/2610.10213>
+
+* **[Edge AI in wonderland](ai/models/huggingface-blog-arm-edge-ai-in-wonderland.md)** (`tutorial` | `useful` tier)
+  * Summary: No summary provided. Reference resource: Edge AI in wonderland
+  * Source URL: <https://huggingface.co/blog/arm/edge-ai-in-wonderland>
 
 * **[Edge Case Detection in Automated Driving: Methods, Challenges, and Future Directions](ai/rag/arxiv-2410-08491.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2410.08491v3 Announce Type: replace-cross Abstract: Automated vehicles (AVs) promise to enhance transportation safety and efficiency. However, ensuring their reliability in real-world conditions remains challenging, particularly due to rare and
@@ -110615,6 +110633,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: No summary provided. Reference resource: Granite 4.2 LLMs: How They're Built
   * Source URL: <https://huggingface.co/blog/ibm-granite/granite-4-2>
 
+* **[Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](ai/models/huggingface-blog-ibm-granite-granite-docling-v2-compact-vision-language-models.md)** (`tutorial` | `useful` tier)
+  * Summary: No summary provided. Reference resource: Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion
+  * Source URL: <https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models>
+
 * **[Granite Switch 4.1.1 — Update models like you update software](ai/models/huggingface-blog-ibm-granite-granite-switch-4-1-1.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: Granite Switch 4.1.1 — Update models like you update software
   * Source URL: <https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1>
@@ -114573,7 +114595,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/huggingface/datasets>
 
 * **[huggingface/documentation-images](ai/models/huggingface-datasets-huggingface.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 276, Downloads: 3678602)
+  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 276, Downloads: 3624901)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/huggingface>
 
@@ -115305,7 +115327,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.01789>
 
 * **[IaLoverSpaghetti/LocaIAinHTML](ai/models/huggingface-datasets-ialoverspaghetti.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 2, Downloads: 3670037)
+  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 2, Downloads: 3831863)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/ialoverspaghetti>
 
@@ -118333,6 +118355,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: No summary provided. Reference resource: Introducing NPC-Playground, a 3D playground to interact with LLM-powered NPCs
   * Source URL: <https://huggingface.co/blog/npc-gigax-cubzh>
 
+* **[Introducing Olmicro: Small, efficient hybrid models built in the open](ai/models/huggingface-blog-allenai-olmicro.md)** (`tutorial` | `useful` tier)
+  * Summary: No summary provided. Reference resource: Introducing Olmicro: Small, efficient hybrid models built in the open
+  * Source URL: <https://huggingface.co/blog/allenai/olmicro>
+
 * **[Introducing Optimum: The Optimization Toolkit for Transformers at Scale](ai/models/huggingface-blog-hardware-partners-program.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: Introducing Optimum: The Optimization Toolkit for Transformers at Scale
   * Source URL: <https://huggingface.co/blog/hardware-partners-program>
@@ -119373,7 +119399,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.13826>
 
 * **[jbilcke-hf/ai-comic-factory](ai/models/huggingface-spaces-jbilcke-hf.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: jbilcke-hf/ai-comic-factory (Likes: 11342, Downloads: 0)
+  * Summary: Trending Hugging Face space: jbilcke-hf/ai-comic-factory (Likes: 11343, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/jbilcke-hf>
 
@@ -133867,7 +133893,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.09130>
 
 * **[neashton/windsorml](ai/models/huggingface-datasets-neashton.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: neashton/windsorml (Likes: 9, Downloads: 3077178)
+  * Summary: Trending Hugging Face dataset: neashton/windsorml (Likes: 9, Downloads: 3077904)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/neashton>
 
@@ -134772,7 +134798,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.16038>
 
 * **[nicoboou/IDRCell100k](ai/models/huggingface-datasets-nicoboou.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: nicoboou/IDRCell100k (Likes: 18, Downloads: 1662357)
+  * Summary: Trending Hugging Face dataset: nicoboou/IDRCell100k (Likes: 18, Downloads: 1661766)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/nicoboou>
 
@@ -138086,7 +138112,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.06625>
 
 * **[open-llm-leaderboard/open_llm_leaderboard](ai/models/huggingface-spaces-open-llm-leaderboard.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: open-llm-leaderboard/open_llm_leaderboard (Likes: 14176, Downloads: 0)
+  * Summary: Trending Hugging Face space: open-llm-leaderboard/open_llm_leaderboard (Likes: 14179, Downloads: 0)
   * Tags: `hf-space`, `huggingface`, `leaderboard`
   * Source URL: <https://huggingface.co/spaces/open-llm-leaderboard>
 
@@ -138154,7 +138180,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.08308>
 
 * **[openai-community/gpt2](ai/models/huggingface-openai-community-gpt2.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 4380, Downloads: 30186258)
+  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 4381, Downloads: 30186258)
   * Tags: `hf-model`, `huggingface`, `openai`
   * Source URL: <https://huggingface.co/openai-community/gpt2>
 
@@ -139207,7 +139233,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.11089>
 
 * **[Osamap3/PSP_ph](ai/models/huggingface-datasets-osamap3.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: Osamap3/PSP_ph (Likes: 6, Downloads: 1521886)
+  * Summary: Trending Hugging Face dataset: Osamap3/PSP_ph (Likes: 6, Downloads: 1581441)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/osamap3>
 
@@ -154004,7 +154030,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.05259>
 
 * **[Salesforce/wikitext](ai/models/huggingface-datasets-salesforce.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 870, Downloads: 2923936)
+  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 870, Downloads: 2962764)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/salesforce>
 
@@ -156859,7 +156885,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/blog/sentence-transformers-joins-hf>
 
 * **[sentence-transformers/all-MiniLM-L6-v2](ai/rag/huggingface-sentence-transformers-all-minilm-l6-v2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 6225, Downloads: 158921445)
+  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 6232, Downloads: 158921445)
   * Tags: `dataset`, `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/sentence-transformers/all-minilm-l6-v2>
 
@@ -161302,6 +161328,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[State of Open Models: Summer 2026 Observations](ai/models/huggingface-blog-state-of-open-models-summer-2026.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: State of Open Models: Summer 2026 Observations
   * Source URL: <https://huggingface.co/blog/state-of-open-models-summer-2026>
+
+* **[State of Open Source on Hugging Face: Fall 2026](ai/models/huggingface-blog-huggingface-state-of-os-hf-fall-2026.md)** (`tutorial` | `useful` tier)
+  * Summary: No summary provided. Reference resource: State of Open Source on Hugging Face: Fall 2026
+  * Source URL: <https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026>
 
 * **[State of Open Source on Hugging Face: Spring 2026](ai/models/huggingface-blog-huggingface-state-of-os-hf-spring-2026.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: State of Open Source on Hugging Face: Spring 2026
@@ -171890,7 +171920,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.28904>
 
 * **[tropos-labs/eigen-face-dataset-256](ai/models/huggingface-datasets-tropos-labs.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: tropos-labs/eigen-face-dataset-256 (Likes: 6, Downloads: 2937564)
+  * Summary: Trending Hugging Face dataset: tropos-labs/eigen-face-dataset-256 (Likes: 6, Downloads: 2938156)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/tropos-labs>
 
@@ -191407,7 +191437,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/Azure/agent-innovator-lab>
 
 * **[BAAI/bge-m3](ai/rag/huggingface-baai-bge-m3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 4048, Downloads: 37143960)
+  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 4052, Downloads: 37143960)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-m3>
 
@@ -191417,7 +191447,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/BAAI/bge-reranker-v2-m3>
 
 * **[BAAI/bge-small-en-v1.5](ai/rag/huggingface-baai-bge-small-en-v1-5.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 689, Downloads: 42139523)
+  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 690, Downloads: 42139523)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-small-en-v1.5>
 
@@ -197438,9 +197468,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.24717>
 
-* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive RAG implementation guide utilizing frameworks like LangChain and LlamaIndex for LLM integration. * Explores diverse knowledge base architectures, including vector databases (Milvus) and graph databases (Neo4j), for enhanced
-  * Tags: `github-repo`, `hackernews`, `meta-ai`, `models`, `python`, `rag`
+* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides a full-stack RAG implementation guide utilizing LangChain/LlamaIndex for LLM application development. * Integrates vector databases (Milvus) and knowledge graphs (Neo4j) to enhance retrieval strategies. * Explores multimodal RAG, leveragin
+  * Tags: `github-repo`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/datawhalechina/all-in-rag>
 
 * **[datawhalechina/hello-agents](ai/rag/datawhalechina-hello-agents.md)** (`benchmark` | `useful` tier)
@@ -197448,8 +197478,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/datawhalechina/hello-agents>
 
-* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`framework` | `useful` tier)
-  * Summary: * Offers beginner-focused tutorials for large language model (LLM) application development. * Emphasizes Retrieval-Augmented Generation (RAG) implementations, primarily leveraging the LangChain framework. * Delivers practical examples and educational
+* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`tool` | `useful` tier)
+  * Summary: * Provides foundational instruction for LLM application development. * Leverages the Lang
   * Tags: `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/datawhalechina/llm-universe>
 
@@ -197944,7 +197974,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.15931>
 
 * **[deepseek-ai/dsh-superagent-prototype](ai/rag/deepseek-ai-dsh-superagent-prototype.md)** (`tool` | `useful` tier)
-  * Summary: * Prototype for autonomous agent systems. * Implemented in TypeScript. * DeepSeek
+  * Summary: * Prototype repository for autonomous agent system development. * Implemented using TypeScript. *
   * Tags: `agents`, `github-repo`, `rag`, `typescript`
   * Source URL: <https://github.com/deepseek-ai/dsh-superagent-prototype>
 
@@ -223704,7 +223734,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.23388>
 
 * **[sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2](ai/rag/huggingface-sentence-transformers-paraphrase-multilingual-minilm-l12-v2.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (Likes: 1519, Downloads: 24449390)
+  * Summary: Trending Hugging Face model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (Likes: 1521, Downloads: 24449390)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/sentence-transformers/paraphrase-multilingual-minilm-l12-v2>
 
