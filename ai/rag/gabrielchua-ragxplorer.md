@@ -4,15 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-09-03T04:16:00.999826+05:30'
-published_at: '2026-09-01T22:16:09Z'
+collected_at: '2026-12-03T03:16:08.956706+05:30'
+published_at: '2026-12-01T18:50:43Z'
 tags:
 - github-repo
-- hackernews
 - jupyter notebook
-- models
 - rag
-- workflows
 stars: 1221
 language: Jupyter Notebook
 status: active
@@ -21,9 +18,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-09-03T04:16:00.999826+05:30'
-last_seen: '2026-09-03T04:16:00.999826+05:30'
-last_checked: '2026-09-03T04:16:00.999826+05:30'
+first_seen: '2026-12-03T03:16:08.956706+05:30'
+last_seen: '2026-12-03T03:16:08.956706+05:30'
+last_checked: '2026-12-03T03:16:08.956706+05:30'
 health_score: 100
 ---
 
@@ -31,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-- **Purpose**: Open-source interactive visualization tool for analyzing and debugging Retrieval-Augmented Generation (RAG) pipelines using Python and Streamlit.
-- **Key Features**: Supports real-time exploration of RAG components (retrievers, LLMs) with Jupyter Notebook integration and dynamic UI for debugging.
-- **Technical Stack**: Built with Python, Streamlit for interactivity, and designed for LLM/RAG workflows (last updated 2026-09-01).
+* Implements interactive visualization for Retrieval-Augmented Generation (RAG) pipelines by projecting high-dimensional vector embeddings into lower-dimensional space using Streamlit and Jupyter Notebooks.
+* Facilitates semantic analysis and debugging of vector databases by mapping document chunks alongside query embeddings to evaluate retrieval precision and contextual relevance.
+* Integrates with Python-based LLM orchestration ecosystems to inspect, audit, and optimize vector search boundaries in real-time.
 
 ## Why It Matters
 
@@ -43,10 +40,10 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: gabrielchua
 - Stars: 1221
-- Forks: 112
+- Forks: 111
 - Language: Jupyter Notebook
 - Topics: interactive, llm, python, rag, streamlit, visualization
-- Last Updated: 2026-09-01T22:16:09Z
+- Last Updated: 2026-12-01T18:50:43Z
 - License: MIT
 - Archived: No
 - Created At: 2024-01-11T15:31:36Z

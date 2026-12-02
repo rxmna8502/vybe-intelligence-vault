@@ -4,25 +4,25 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vstorm-co/full-stack-ai-agent-template
-collected_at: '2026-11-25T20:07:30.915131+05:30'
-published_at: '2026-11-25T14:33:09Z'
+collected_at: '2026-12-03T03:15:53.969885+05:30'
+published_at: '2026-12-02T13:28:15Z'
 tags:
 - agents
 - frontend_ui
 - github-repo
 - python
 - rag
-stars: 2008
+stars: 2015
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2025-12-19T12:23:15Z'
-pushed_at: '2026-11-23T22:00:47Z'
+pushed_at: '2026-12-01T22:00:19Z'
 resource_id: github:vstorm-co/full-stack-ai-agent-template
-first_seen: '2026-11-25T20:07:30.915131+05:30'
-last_seen: '2026-11-25T20:07:30.915131+05:30'
-last_checked: '2026-11-25T20:07:30.915131+05:30'
+first_seen: '2026-12-03T03:15:53.969885+05:30'
+last_seen: '2026-12-03T03:15:53.969885+05:30'
+last_checked: '2026-12-03T03:15:53.969885+05:30'
 health_score: 100
 ---
 
@@ -30,7 +30,9 @@ health_score: 100
 
 ## Summary
 
-*   Full-stack AI application generator integrating LangChain, LangGraph, and CrewAI for agent
+* Combines a Python FastAPI backend utilizing agentic frameworks (CrewAI, LangGraph, Pydantic-AI, LangChain) with a Next.js and TypeScript frontend supporting real-time WebSocket streaming.
+* Implements built-in Retrieval-Augmented Generation (RAG) pipelines backed by PostgreSQL for state management and context retrieval.
+* Ships with over 20 pre-configured third-party integrations, authentication modules, and Docker containerization out of the box.
 
 ## Why It Matters
 
@@ -39,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vstorm-co
-- Stars: 2008
-- Forks: 395
+- Stars: 2015
+- Forks: 402
 - Language: Python
 - Topics: agent-framework, ai-agent-template, ai-agents, crewai, docker, fastapi, full-stack, langchain, langgraph, llm, nextjs, postgresql, pydantic-ai, pydantic-deep, python, rag, react, typescript, vstorm, websocket
-- Last Updated: 2026-11-25T14:33:09Z
+- Last Updated: 2026-12-02T13:28:15Z
 - License: MIT
 - Archived: No
 - Created At: 2025-12-19T12:23:15Z
-- Pushed At: 2026-11-23T22:00:47Z
+- Pushed At: 2026-12-01T22:00:19Z
 
 ## Possible Use Cases
 

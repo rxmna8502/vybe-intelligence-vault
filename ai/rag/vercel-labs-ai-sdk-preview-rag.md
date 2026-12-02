@@ -4,15 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/ai-sdk-preview-rag
-collected_at: '2026-11-25T20:07:30.920119+05:30'
-published_at: '2026-10-26T21:56:10Z'
+collected_at: '2026-12-03T03:15:54.034035+05:30'
+published_at: '2026-12-01T14:13:50Z'
 tags:
 - frontend_ui
 - github-repo
 - rag
 - typescript
-- workflows
-stars: 408
+stars: 407
 language: TypeScript
 status: active
 license: MIT
@@ -20,9 +19,9 @@ archived: true
 created_at: '2024-07-10T16:28:52Z'
 pushed_at: '2026-04-19T20:34:23Z'
 resource_id: github:vercel-labs/ai-sdk-preview-rag
-first_seen: '2026-11-25T20:07:30.920119+05:30'
-last_seen: '2026-11-25T20:07:30.920119+05:30'
-last_checked: '2026-11-25T20:07:30.920119+05:30'
+first_seen: '2026-12-03T03:15:54.034035+05:30'
+last_seen: '2026-12-03T03:15:54.034035+05:30'
+last_checked: '2026-12-03T03:15:54.034035+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Implements Retrieval-Augmented Generation (RAG) leveraging the AI SDK.
-*   Developed with TypeScript and Next.js, indicating a full-stack web application architecture.
-*   Serves as a Vercel Labs template for integrating RAG workflows with the AI SDK.
+* Implements a retrieval-augmented generation (RAG) architecture natively integrated with the Vercel AI SDK using TypeScript and Next.js.
+* Utilizes vector similarity search to dynamically inject relevant contextual data into LLM prompts for grounded generation.
+* Designed as a template for rapidly bootstrapping context-aware AI applications with minimal boilerplate.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel-labs
-- Stars: 408
-- Forks: 85
+- Stars: 407
+- Forks: 83
 - Language: TypeScript
 - Topics: ai-sdk, nextjs, rag
-- Last Updated: 2026-10-26T21:56:10Z
+- Last Updated: 2026-12-01T14:13:50Z
 - License: MIT
 - Archived: Yes
 - Created At: 2024-07-10T16:28:52Z

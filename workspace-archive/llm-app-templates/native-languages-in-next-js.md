@@ -1,0 +1,45 @@
+---
+title: Native Languages in Next.js
+archive_category: llm-app-templates
+source_category: web-development/nextjs
+source_url: https://nextjs.org/blog/native-languages-in-nextjs
+resource_id: blog:native-languages-in-next-js
+local_vault_path: web-development/nextjs/native-languages-in-next-js.md
+quality_score: 70
+archive_score: 70
+archive_tier: useful
+resource_kind: tutorial
+importance: medium
+tags:
+- frontend_ui
+selection_reason:
+- Valuable developer reference
+---
+
+# Native Languages in Next.js
+
+## Why This Is In The Archive
+
+- Matched archive category: `LLM App Templates`
+- Quality score: 70 | Archive score: 70 (useful)
+- Resource kind: tutorial
+- Selection reasons:
+  - Valuable developer reference
+
+## Summary
+
+Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go.
+
+## Use Cases
+
+- Rapid project starts
+- Boilerplate reference
+- FastAPI/Next.js architectures
+
+## Source
+
+Original source URL: https://nextjs.org/blog/native-languages-in-nextjs
+
+## Local Vault File
+
+Path: [native-languages-in-next-js.md](../../web-development/nextjs/native-languages-in-next-js.md)

@@ -13,13 +13,14 @@ collected_at: '2026-12-01T07:56:03.420337+05:30'
 tags:
 - anthropic
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:initial-assessment-of-anthropic-s-findings-on-latt
 first_seen: '2026-12-01T07:56:03.420337+05:30'
 last_seen: '2026-12-01T07:56:03.420337+05:30'
 last_checked: '2026-12-01T07:56:03.420337+05:30'
 health_score: 100
 ---
+
 
 # Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)
 

@@ -14,13 +14,14 @@ tags:
 - hackernews
 - llm
 - models
-status: active
+status: inactive
 resource_id: hackernews:i-built-an-llm-where-gemini-4-wrote-the-initial-we
 first_seen: '2026-12-01T07:56:04.826807+05:30'
 last_seen: '2026-12-01T07:56:04.826807+05:30'
 last_checked: '2026-12-01T07:56:04.826807+05:30'
 health_score: 100
 ---
+
 
 # I built an LLM where Gemini 4 wrote the initial weights as code
 

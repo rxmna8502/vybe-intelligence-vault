@@ -4,16 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/MiniRAG
-collected_at: '2026-09-03T00:59:21.341217+05:30'
-published_at: '2026-08-31T16:57:28Z'
+collected_at: '2026-12-03T03:16:03.995742+05:30'
+published_at: '2026-12-01T11:25:06Z'
 tags:
-- benchmark
 - github-repo
-- hackernews
-- models
 - python
 - rag
-stars: 2008
+stars: 2040
 language: Python
 status: active
 license: MIT
@@ -21,9 +18,9 @@ archived: false
 created_at: '2025-01-11T13:24:14Z'
 pushed_at: '2025-10-16T07:43:16Z'
 resource_id: github:hkuds/minirag
-first_seen: '2026-09-03T00:59:21.341217+05:30'
-last_seen: '2026-09-03T00:59:21.341217+05:30'
-last_checked: '2026-09-03T00:59:21.341217+05:30'
+first_seen: '2026-12-03T03:16:03.995742+05:30'
+last_seen: '2026-12-03T03:16:03.995742+05:30'
+last_checked: '2026-12-03T03:16:03.995742+05:30'
 health_score: 100
 ---
 
@@ -31,11 +28,9 @@ health_score: 100
 
 ## Summary
 
-- **MiniRAG Architecture**: Introduces a simplified RAG framework leveraging small, open-sourced language models (SLMs) to reduce computational overhead while maintaining competitive performance in retrieval-augmented generation tasks.
-
-- **Efficiency Optimizations**: Implements lightweight retrieval mechanisms and model compression techniques (e.g., quantization, distillation) to enable deployment on resource-constrained hardware without sacrificing accuracy.
-
-- **Benchmark Performance**: Demonstrates state-of-the-art results on standard RAG benchmarks (e.g., MMLU, TriviaQA) with models under 1B parameters, highlighting the trade-off between model size and task performance.
+* Implements a streamlined Retrieval-Augmented Generation (RAG) framework optimized specifically for small-scale, open-source Large Language Models.
+* Reduces architectural and pipeline complexity compared to traditional RAG systems to lower computational overhead and latency.
+* Integrates modular retrieval and generation components to facilitate efficient domain adaptation and deployment on resource-constrained hardware.
 
 ## Why It Matters
 
@@ -44,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: HKUDS
-- Stars: 2008
-- Forks: 255
+- Stars: 2040
+- Forks: 259
 - Language: Python
 - Topics: large-language-models, rag, retrieval-augmented-generation
-- Last Updated: 2026-08-31T16:57:28Z
+- Last Updated: 2026-12-01T11:25:06Z
 - License: MIT
 - Archived: No
 - Created At: 2025-01-11T13:24:14Z

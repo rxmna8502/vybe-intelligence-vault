@@ -14,13 +14,14 @@ tags:
 - anthropic
 - hackernews
 - paper
-status: active
+status: inactive
 resource_id: hackernews:cryptanalytic-result-from-anthropic-paper-title-le
 first_seen: '2026-12-01T07:56:03.893556+05:30'
 last_seen: '2026-12-01T07:56:03.893556+05:30'
 last_checked: '2026-12-01T07:56:03.893556+05:30'
 health_score: 100
 ---
+
 
 # Cryptanalytic result from Anthropic: paper title leaked
 

@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: hackernews:people-must-remain-in-control-of-the-future
 first_seen: '2026-12-01T07:56:04.906748+05:30'
 last_seen: '2026-12-01T07:56:04.906748+05:30'
 last_checked: '2026-12-01T07:56:04.906748+05:30'
 health_score: 100
 ---
+
 
 # People must remain in control of the future
 

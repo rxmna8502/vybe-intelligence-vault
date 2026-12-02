@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: allenai/objaverse (Likes: 525, Downloads: 2711483)
+Trending Hugging Face dataset: allenai/objaverse (Likes: 472, Downloads: 2712771)
 
 ## Use Cases
 

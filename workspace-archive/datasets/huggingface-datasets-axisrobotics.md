@@ -14,6 +14,7 @@ tags:
 - dataset
 - hf-dataset
 - huggingface
+- youtube
 selection_reason:
 - Strong keyword match
 - Valuable developer reference
@@ -32,7 +33,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 3, Downloads: 1789390)
+Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 2, Downloads: 1985939)
 
 ## Use Cases
 

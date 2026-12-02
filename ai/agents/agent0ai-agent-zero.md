@@ -4,23 +4,23 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/agent0ai/agent-zero
-collected_at: '2026-11-26T19:43:32.800466+05:30'
-published_at: '2026-11-26T12:52:17Z'
+collected_at: '2026-12-03T03:18:59.077529+05:30'
+published_at: '2026-12-02T19:28:33Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 19998
+stars: 20043
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2024-06-10T09:10:45Z'
-pushed_at: '2026-11-25T17:50:34Z'
+pushed_at: '2026-12-02T19:45:59Z'
 resource_id: github:agent0ai/agent-zero
-first_seen: '2026-11-26T19:43:32.800466+05:30'
-last_seen: '2026-11-26T19:43:32.800466+05:30'
-last_checked: '2026-11-26T19:43:32.800466+05:30'
+first_seen: '2026-12-03T03:18:59.077529+05:30'
+last_seen: '2026-12-03T03:18:59.077529+05:30'
+last_checked: '2026-12-03T03:18:59.077529+05:30'
 health_score: 100
 ---
 
@@ -28,8 +28,9 @@ health_score: 100
 
 ## Summary
 
-*   Python-based framework for autonomous AI agent development.
-*   Designed for intelligent assistant applications
+* Implements a modular, general-purpose AI agent framework designed for autonomous execution and complex problem-solving in Linux environments.
+* Utilizes a multi-agent architecture capable of dynamic tool invocation, system-level interaction, and self-directed task decomposition.
+* Provides extensible Python-based APIs for integrating custom tools, memory systems, and localized LLM backends.
 
 ## Why It Matters
 
@@ -38,15 +39,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: agent0ai
-- Stars: 19998
-- Forks: 3904
+- Stars: 20043
+- Forks: 3908
 - Language: Python
 - Topics: agent, ai, assistant, autonomous, linux, zero
-- Last Updated: 2026-11-26T12:52:17Z
+- Last Updated: 2026-12-02T19:28:33Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-06-10T09:10:45Z
-- Pushed At: 2026-11-25T17:50:34Z
+- Pushed At: 2026-12-02T19:45:59Z
 
 ## Possible Use Cases
 

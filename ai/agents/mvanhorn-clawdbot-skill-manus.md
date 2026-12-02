@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mvanhorn/clawdbot-skill-manus
-collected_at: '2026-11-20T22:40:22.570975+05:30'
+collected_at: '2026-12-03T03:18:53.990678+05:30'
 published_at: '2026-10-22T19:39:43Z'
 tags:
 - agents
 - github-repo
 - scripts
 - shell
+- workflows
 stars: 27
 language: Shell
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2026-01-22T01:48:25Z'
 pushed_at: '2026-03-16T05:09:31Z'
 resource_id: github:mvanhorn/clawdbot-skill-manus
-first_seen: '2026-11-20T22:40:22.570975+05:30'
-last_seen: '2026-11-20T22:40:22.570975+05:30'
-last_checked: '2026-11-20T22:40:22.570975+05:30'
+first_seen: '2026-12-03T03:18:53.990678+05:30'
+last_seen: '2026-12-03T03:18:53.990678+05:30'
+last_checked: '2026-12-03T03:18:53.990678+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Facilitates complex task delegation (web research, report generation, code building, data scraping) to Manus AI.
-*   Integrates task templating, monitoring, and cost tracking for autonomous AI agent operations.
-*   Functions as an OpenClaw skill, extending the ClawHub ecosystem for advanced automation.
+* Implements an OpenClaw AI skill to delegate complex, autonomous multi-step tasks—including web research, data scraping, code generation, and report building—directly to Manus AI.
+* Provides built-in operational tooling for task template management, real-time execution monitoring, and fine-grained resource/cost tracking.
+* Designed as a shell-based integration targeting automated workflow orchestration and external agent handoffs within the OpenClaw ecosystem.
 
 ## Why It Matters
 

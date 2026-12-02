@@ -13,13 +13,14 @@ collected_at: '2026-12-01T07:56:05.345335+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:rail-cube-in-prolog
 first_seen: '2026-12-01T07:56:05.345335+05:30'
 last_seen: '2026-12-01T07:56:05.345335+05:30'
 last_checked: '2026-12-01T07:56:05.345335+05:30'
 health_score: 100
 ---
+
 
 # Rail Cube in Prolog
 
