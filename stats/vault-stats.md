@@ -2,11 +2,11 @@
 
 | Metric               | Count |
 | -------------------- | ----: |
-| Active resources     | 47423 |
+| Active resources     | 46322 |
 | Inactive resources   |  1679 |
-| Markdown files       | 963197 |
-| Archive files        | 191864 |
-| Archive categories   |    27 |
+| Markdown files       | 778557 |
+| Archive files        |  2566 |
+| Archive categories   |    26 |
 | Skill files          |    19 |
 | Intelligence files   |     8 |
 | Builder maps         |     8 |
@@ -16,16 +16,16 @@
 | Examples             |     8 |
 | Search index entries | 48427 |
 
-Last Generated: 2026-12-03 03:34 IST
+Last Generated: 2026-12-04 00:28 IST
 
 ## Top Categories
 - **Ai/Research**: 22963 files
-- **Ai/Rag**: 14116 files
-- **Ai/Agents**: 7660 files
+- **Ai/Rag**: 14070 files
+- **Ai/Agents**: 7581 files
 - **Ai/Resources**: 1537 files
-- **Ai/Models**: 857 files
-- **Web Development/Nextjs**: 86 files
-- **Web Development**: 40 files
+- **Web Development**: 39 files
 - **Web Development/Shadcn Ui**: 26 files
 - **Web Development/Webgpu**: 25 files
 - **Web Development/Threejs**: 24 files
+- **Web Development/React Three Fiber**: 22 files
+- **Ai/Community**: 9 files
