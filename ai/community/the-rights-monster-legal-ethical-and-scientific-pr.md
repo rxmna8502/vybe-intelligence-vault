@@ -13,13 +13,14 @@ collected_at: '2026-12-03T03:14:43.667067+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:the-rights-monster-legal-ethical-and-scientific-pr
 first_seen: '2026-12-03T03:14:43.667067+05:30'
 last_seen: '2026-12-03T03:14:43.667067+05:30'
 last_checked: '2026-12-03T03:14:43.667067+05:30'
 health_score: 100
 ---
+
 
 # The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood
 

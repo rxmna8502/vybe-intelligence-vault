@@ -4,25 +4,26 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/didilili/ai-agents-from-zero
-collected_at: '2026-10-18T18:23:36.080556+05:30'
-published_at: '2026-10-18T12:38:36Z'
+collected_at: '2026-12-04T19:37:33.048629+05:30'
+published_at: '2026-12-04T13:40:04Z'
 tags:
 - agents
 - github-repo
 - models
 - python
 - rag
-stars: 5398
+- workflows
+stars: 6281
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2026-01-29T02:49:11Z'
-pushed_at: '2026-10-14T10:20:22Z'
+pushed_at: '2026-11-06T09:59:44Z'
 resource_id: github:didilili/ai-agents-from-zero
-first_seen: '2026-10-18T18:23:36.080556+05:30'
-last_seen: '2026-10-18T18:23:36.080556+05:30'
-last_checked: '2026-10-18T18:23:36.080556+05:30'
+first_seen: '2026-12-04T19:37:33.048629+05:30'
+last_seen: '2026-12-04T19:37:33.048629+05:30'
+last_checked: '2026-12-04T19:37:33.048629+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,8 @@ health_score: 100
 
 ## Summary
 
-*   Comprehensive AI Agent curriculum covering LangChain, LangGraph, Coze, Dify, MCP, LLM, RAG, and prompt engineering for enterprise-grade deployment and fine-tuning.
-*   Practical, project-based learning path from foundational AI Agent concepts to production-level implementation and system integration.
-*   Targets AI Agent/LLM application development roles, including project deployment, fine-tuning, and interview preparation.
+* Provides a comprehensive, production-oriented learning path for LLM application development, covering enterprise deployment, fine-tuning, and end-to-end agentic workflows.
+* Incorporates modern agent orchestration frameworks and standards including LangChain, LangGraph, Coze, Dify
 
 ## Why It Matters
 
@@ -41,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: didilili
-- Stars: 5398
-- Forks: 741
+- Stars: 6281
+- Forks: 859
 - Language: Python
 - Topics: agent, agent-framework, agentic-ai, ai-agent, aigc, coze, cursor, deepagents, dify, gpt, langchain, langgraph, llm, mcp, rag, skills, tutorial
-- Last Updated: 2026-10-18T12:38:36Z
+- Last Updated: 2026-12-04T13:40:04Z
 - License: MIT
 - Archived: No
 - Created At: 2026-01-29T02:49:11Z
-- Pushed At: 2026-10-14T10:20:22Z
+- Pushed At: 2026-11-06T09:59:44Z
 
 ## Possible Use Cases
 

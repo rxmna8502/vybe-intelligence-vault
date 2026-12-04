@@ -4,23 +4,23 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IAAR-Shanghai/CRUD_RAG
-collected_at: '2026-09-10T18:32:57.222633+05:30'
-published_at: '2026-09-08T07:00:20Z'
+collected_at: '2026-12-04T19:36:47.925489+05:30'
+published_at: '2026-11-27T07:27:15Z'
 tags:
 - benchmark
 - github-repo
 - python
 - rag
-stars: 410
+stars: 420
 language: Python
 status: active
 archived: false
 created_at: '2024-01-26T08:37:25Z'
 pushed_at: '2025-05-20T08:38:28Z'
 resource_id: github:iaar-shanghai/crud_rag
-first_seen: '2026-09-10T18:32:57.222633+05:30'
-last_seen: '2026-09-10T18:32:57.222633+05:30'
-last_checked: '2026-09-10T18:32:57.222633+05:30'
+first_seen: '2026-12-04T19:36:47.925489+05:30'
+last_seen: '2026-12-04T19:36:47.925489+05:30'
+last_checked: '2026-12-04T19:36:47.925489+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-*   **CRUD-RAG** is a comprehensive Chinese benchmark for evaluating Retrieval-Augmented Generation (RAG) capabilities of Large Language Models (LLMs).
-*   It specifically assesses LLM performance across "Create, Retrieve, Update, Delete" (CRUD) operations within a RAG framework.
-*   The benchmark provides a standardized evaluation suite for RAG systems operating in a Chinese language context.
+* Introduces CRUD-RAG, a comprehensive Chinese benchmark designed to evaluate Retrieval-Augmented Generation (RAG) pipelines across Create, Read, Update, and Delete operations for Large Language Models.
+* Evaluates LLM performance on dynamic knowledge integration, testing the model's ability to handle document modifications, entity state changes, and factual updates within retrieval contexts.
+* Implements standardized evaluation metrics and modular Python pipelines to assess both retrieval accuracy and generation fidelity in complex Chinese-language QA scenarios.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: IAAR-Shanghai
-- Stars: 410
+- Stars: 420
 - Forks: 33
 - Language: Python
 - Topics: benchmark, large-language-models, retrieval-augmented-generation
-- Last Updated: 2026-09-08T07:00:20Z
+- Last Updated: 2026-11-27T07:27:15Z
 - Archived: No
 - Created At: 2024-01-26T08:37:25Z
 - Pushed At: 2025-05-20T08:38:28Z

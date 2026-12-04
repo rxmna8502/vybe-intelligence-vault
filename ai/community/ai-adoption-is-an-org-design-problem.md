@@ -13,13 +13,14 @@ collected_at: '2026-12-03T03:14:43.278987+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:ai-adoption-is-an-org-design-problem
 first_seen: '2026-12-03T03:14:43.278987+05:30'
 last_seen: '2026-12-03T03:14:43.278987+05:30'
 last_checked: '2026-12-03T03:14:43.278987+05:30'
 health_score: 100
 ---
+
 
 # AI Adoption Is an Org Design Problem
 

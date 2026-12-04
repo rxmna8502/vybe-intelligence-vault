@@ -13,13 +13,14 @@ collected_at: '2026-12-03T03:14:45.650982+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:fortnite-is-now-available-on-linux-through-proton
 first_seen: '2026-12-03T03:14:45.650982+05:30'
 last_seen: '2026-12-03T03:14:45.650982+05:30'
 last_checked: '2026-12-03T03:14:45.650982+05:30'
 health_score: 100
 ---
+
 
 # Fortnite is now available on Linux through Proton
 

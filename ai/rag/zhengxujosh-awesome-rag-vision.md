@@ -4,23 +4,23 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/zhengxuJosh/Awesome-RAG-Vision
-collected_at: '2026-09-03T00:59:51.322307+05:30'
-published_at: '2026-08-27T18:10:50Z'
+collected_at: '2026-12-04T19:36:37.967659+05:30'
+published_at: '2026-12-01T16:25:49Z'
 tags:
 - github-repo
-- hackernews
+- paper
 - rag
-- unknown
-stars: 343
-language: Unknown
+- tex
+stars: 339
+language: TeX
 status: active
 archived: false
 created_at: '2024-11-21T07:35:07Z'
-pushed_at: '2026-01-25T12:29:49Z'
+pushed_at: '2026-11-16T02:25:14Z'
 resource_id: github:zhengxujosh/awesome-rag-vision
-first_seen: '2026-09-03T00:59:51.322307+05:30'
-last_seen: '2026-09-03T00:59:51.322307+05:30'
-last_checked: '2026-09-03T00:59:51.322307+05:30'
+first_seen: '2026-12-04T19:36:37.967659+05:30'
+last_seen: '2026-12-04T19:36:37.967659+05:30'
+last_checked: '2026-12-04T19:36:37.967659+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-- **Curated Resource**: A GitHub repository (`zhengxuJosh/Awesome-RAG-Vision`) compiling advanced **Retrieval-Augmented Generation (RAG)** techniques specifically tailored for **Computer Vision (CV)** applications.
-- **Metadata**: 343 stars, 11 forks, last updated **2026-08-27T18:10:50Z**; language unspecified (likely multi-language given RAG/CV context).
-- **Focus**: Aggregates cutting-edge RAG methodologies bridging **vision-language models (VLMs)**, multimodal retrieval, and generative AI for enhanced CV tasks (e.g., image captioning, visual question answering).
+* Curated repository indexing advanced Retrieval-Augmented Generation (RAG) methodologies specifically tailored for Computer Vision tasks.
+* Aggregates state-of-the-art research papers, architectures, and frameworks that integrate multimodal retrieval with visual data generation and understanding.
+* Serves as a centralized resource for tracking developments in cross-modal retrieval, visual indexing, and large vision-language model grounding.
 
 ## Why It Matters
 
@@ -39,14 +39,14 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: zhengxuJosh
-- Stars: 343
-- Forks: 11
-- Language: Unknown
+- Stars: 339
+- Forks: 14
+- Language: TeX
 - Topics: None
-- Last Updated: 2026-08-27T18:10:50Z
+- Last Updated: 2026-12-01T16:25:49Z
 - Archived: No
 - Created At: 2024-11-21T07:35:07Z
-- Pushed At: 2026-01-25T12:29:49Z
+- Pushed At: 2026-11-16T02:25:14Z
 
 ## Possible Use Cases
 

@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Panniantong/Agent-Reach
-collected_at: '2026-09-01T10:56:23.829064+05:30'
-published_at: '2026-09-01T05:25:01Z'
+collected_at: '2026-12-04T19:37:27.926716+05:30'
+published_at: '2026-12-04T14:04:16Z'
 tags:
 - agents
 - anthropic
@@ -13,18 +13,19 @@ tags:
 - python
 - reddit
 - scripts
+- workflows
 - youtube
-stars: 77167
+stars: 117109
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2026-02-24T02:10:24Z'
-pushed_at: '2026-08-25T05:36:18Z'
+pushed_at: '2026-12-04T13:06:06Z'
 resource_id: github:panniantong/agent-reach
-first_seen: '2026-09-01T10:56:23.829064+05:30'
-last_seen: '2026-09-01T10:56:23.829064+05:30'
-last_checked: '2026-09-01T10:56:23.829064+05:30'
+first_seen: '2026-12-04T19:37:27.926716+05:30'
+last_seen: '2026-12-04T19:37:27.926716+05:30'
+last_checked: '2026-12-04T19:37:27.926716+05:30'
 health_score: 100
 ---
 
@@ -32,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-- **Multi-Platform Web Scraper**: CLI tool (`Agent-Reach`) in Python enabling AI agents to extract data from Twitter, Reddit, YouTube (transcripts), GitHub, Bilibili, and XiaoHongShu without API fees.
-- **Zero-Cost Architecture**: Uses open-source scrapers and direct HTML parsing to bypass paid APIs, reducing operational costs for LLM-based agents.
-- **MCP/CLI Integration**: Designed for seamless integration with AI agent frameworks (e.g., Claude Code, Cursor) via CLI commands for real-time web data retrieval.
+* Provides a unified CLI framework enabling AI agents to query and extract data across major platforms—including Twitter, Reddit, YouTube, GitHub, Bilibili, and Xiaohongshu—without requiring paid API keys.
+* Functions as an infrastructure layer and Model Context Protocol (MCP) tool integration, designed to equip LLM coding assistants and autonomous agents with real-time internet search and web-scraping capabilities.
+* Implements direct multi-platform data extraction pipelines optimized for zero-cost agent workflows, supporting automated information retrieval directly within developer environments like Claude Code and Cursor.
 
 ## Why It Matters
 
@@ -43,15 +44,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Panniantong
-- Stars: 77167
-- Forks: 6612
+- Stars: 117109
+- Forks: 10568
 - Language: Python
 - Topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code, cli, cursor, free-api, llm-tools, mcp, python, reddit-scraper, twitter-scraper, web-scraper, xiaohongshu, youtube-transcript
-- Last Updated: 2026-09-01T05:25:01Z
+- Last Updated: 2026-12-04T14:04:16Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-24T02:10:24Z
-- Pushed At: 2026-08-25T05:36:18Z
+- Pushed At: 2026-12-04T13:06:06Z
 
 ## Possible Use Cases
 

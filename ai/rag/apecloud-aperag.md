@@ -4,24 +4,25 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/apecloud/ApeRAG
-collected_at: '2026-10-28T20:50:14.185210+05:30'
-published_at: '2026-10-26T03:26:33Z'
+collected_at: '2026-12-04T19:37:08.013009+05:30'
+published_at: '2026-12-04T12:39:06Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
-stars: 1320
+- workflows
+stars: 1325
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2023-06-20T12:18:12Z'
-pushed_at: '2026-09-12T19:19:24Z'
+pushed_at: '2026-10-29T06:58:46Z'
 resource_id: github:apecloud/aperag
-first_seen: '2026-10-28T20:50:14.185210+05:30'
-last_seen: '2026-10-28T20:50:14.185210+05:30'
-last_checked: '2026-10-28T20:50:14.185210+05:30'
+first_seen: '2026-12-04T19:37:08.013009+05:30'
+last_seen: '2026-12-04T19:37:08.013009+05:30'
+last_checked: '2026-12-04T19:37:08.013009+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-*   Production-ready GraphRAG system featuring multi-modal indexing capabilities.
-*   Integrates AI agents and supports MCP (Multi-Cloud Platform) environments.
-*   Designed for scalable deployment and orchestration via Kubernetes (K8s).
+* Implements a production-ready GraphRAG architecture featuring multi-modal data indexing and hybrid search capabilities for enterprise knowledge bases.
+* Integrates autonomous AI agents and Model Context Protocol (MCP) support to enhance context engineering and retrieval workflows.
+* Designed for scalable deployments using Kubernetes, supported by native vector and graph database backends.
 
 ## Why It Matters
 
@@ -40,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: apecloud
-- Stars: 1320
-- Forks: 147
+- Stars: 1325
+- Forks: 148
 - Language: Python
-- Topics: agents, context-engineering, graphrag, knowledge-graph, mcp
-- Last Updated: 2026-10-26T03:26:33Z
+- Topics: agents, ai-agents, apemind, context-engineering, enterprise-rag, graphrag, hybrid-search, knowledge-base, knowledge-graph, llm, mcp, rag
+- Last Updated: 2026-12-04T12:39:06Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2023-06-20T12:18:12Z
-- Pushed At: 2026-09-12T19:19:24Z
+- Pushed At: 2026-10-29T06:58:46Z
 
 ## Possible Use Cases
 

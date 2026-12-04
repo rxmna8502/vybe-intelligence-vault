@@ -4,30 +4,30 @@ Academic preprints, benchmark publications, and evaluation frameworks for large 
 
 | Research / Paper | Vault Folder | Score |
 | :--- | :--- | :--- |
-| [MUSE: Multi-Level Memory with Selective Runtime Injection for Scientific Coding Agents](https://arxiv.org/abs/2610.38332) | `ai-coding-agents/` | 70 |
-| [FilmBench: A Film-Grade Benchmark for Cinematic Video Generation](https://arxiv.org/abs/2607.24241) | `ai-coding-agents/` | 70 |
-| [AgentDrift: A Step-Labeled Benchmark of Injection-Hijacked LLM Agent Trajectories](https://arxiv.org/abs/2609.06972) | `ai-coding-agents/` | 70 |
-| [ECHO: Prune To Act, Trace To Learn With Selective Turn Memory In Agentic RL](https://arxiv.org/abs/2606.31650) | `ai-coding-agents/` | 70 |
-| [Safe Actions Alone Do Not Ensure Safe Agents: Identifying Unfulfilled Obligations with Guard Models](https://arxiv.org/abs/2610.11773) | `ai-coding-agents/` | 70 |
-| [Elastic Horizon: Discovering the Effective Interaction Frontier in Agentic Reinforcement Learning](https://arxiv.org/abs/2609.07247) | `ai-coding-agents/` | 70 |
-| [Trustworthy Agent Network: Trust in Agent Networks Must Be Baked In, Not Bolted On](https://arxiv.org/abs/2605.19035) | `ai-coding-agents/` | 70 |
-| [EIO-Agents: The Missing Semantic Layer for AI Agent Evaluation](https://arxiv.org/abs/2610.07675) | `ai-coding-agents/` | 70 |
-| [MoMoVL: Modality-Aware Adaptive Compression for On-Device Sparsely-Activated Vision-Language Models](https://arxiv.org/abs/2611.23695) | `ai-coding-agents/` | 70 |
-| [Marginal-Contribution Policy Gradients under Filtered Feedback for Multi-Agent LLMs](https://arxiv.org/abs/2604.22785) | `ai-coding-agents/` | 70 |
-| [The belief-action gap in language model agents](https://arxiv.org/abs/2610.17444) | `ai-coding-agents/` | 70 |
-| [PC-Diffuser: Path-Consistent Capsule CBF Safety Filtering for Diffusion-Based Trajectory Planner](https://arxiv.org/abs/2603.10330) | `ai-coding-agents/` | 70 |
-| [Strong and Compact Policies for Submodular Markov Decision Processes via LP-Based Submodular Orienteering](https://arxiv.org/abs/2609.15539) | `ai-coding-agents/` | 70 |
-| [FRAC-MAS: A Safe and Explainable Multi-Agent System for Fracture Diagnosis](https://arxiv.org/abs/2608.28662) | `ai-coding-agents/` | 70 |
-| [ProdPilot: A Layered Model Context Protocol System for Automated Production Readiness and Deployment of Vibe-Coded Projects](https://arxiv.org/abs/2611.17381) | `ai-coding-agents/` | 70 |
-| [LabFactory: Building and Evaluating Executable AI Labs](https://arxiv.org/abs/2609.28697) | `ai-coding-agents/` | 70 |
-| [ReMMD: Realistic Multilingual Multi-Image Agentic Verification for Multimodal Misinformation Detection](https://arxiv.org/abs/2606.24112) | `ai-coding-agents/` | 70 |
-| [Agentic Symbolic Search: Approximating Solutions of PDEs Beyond Hand-crafted Expressions, Meshes, and Neural Networks](https://arxiv.org/abs/2606.20467) | `ai-coding-agents/` | 70 |
-| [Assessing mentalization in humans and large language models](https://arxiv.org/abs/2608.26291) | `ai-coding-agents/` | 70 |
-| [Networked Intelligence: Active Shared Context Graphs for Human-AI Team Science](https://arxiv.org/abs/2607.13220) | `ai-coding-agents/` | 70 |
-| [A Low-Cost, Open Platform for End-to-End Autonomous Driving on a Miniature Ackermann Vehicle](https://arxiv.org/abs/2609.04147) | `ai-coding-agents/` | 70 |
-| [Agentic Cloud Decoys: A Deception-Driven Framework for Autonomous Intrusion Investigation](https://arxiv.org/abs/2607.24006) | `ai-coding-agents/` | 70 |
-| [Racing the Clock: Teaching VLNs Budget-Conditioned Object Search](https://arxiv.org/abs/2611.17442) | `ai-coding-agents/` | 70 |
-| [Improving Language Agents through BREW: Bootstrapping expeRientially-learned Environmental knoWledge](https://arxiv.org/abs/2511.20297) | `ai-coding-agents/` | 70 |
-| [ProcReverser: Multi-Agent Black-Box Microarchitectural Reverse Engineering for Processor Vulnerability Analysis](https://arxiv.org/abs/2611.20827) | `ai-coding-agents/` | 70 |
+| [Curriculum-Adapted Robust Reinforcement Learning for UAV Deconfliction in Adversarial Environments](https://arxiv.org/abs/2506.21129) | `ai-coding-agents/` | 70 |
+| [Autonomous Droplet Navigation via Model-Based Reinforcement Learning: Zero-Shot Transfer and Emergent Dynamics](https://arxiv.org/abs/2610.08852) | `ai-coding-agents/` | 70 |
+| [Can LLMs Imagine Moral Alternatives Beyond Binary Dilemmas?](https://arxiv.org/abs/2606.31213) | `ai-coding-agents/` | 70 |
+| [Audit the Scaffold, Not the Checkpoint: A Stationarity Dichotomy for Recursive Self-Improvement in Agentic Coding](https://arxiv.org/abs/2609.34924) | `ai-coding-agents/` | 70 |
+| [The Language of Bargaining: Linguistic Effects in LLM Negotiations](https://arxiv.org/abs/2601.04387) | `ai-coding-agents/` | 70 |
+| [Sensory Precision Inference for Multimodal Arbitration under Uncertainty](https://arxiv.org/abs/2609.15065) | `ai-coding-agents/` | 70 |
+| [Evaluating Agentic Code Repair Capabilities in Distributed Systems](https://arxiv.org/abs/2608.14863) | `ai-coding-agents/` | 70 |
+| [Governing the Edge: Automating Commercial Property and Casualty Insurance Underwriting via a Hybrid Local-Cloud Multi-Agent Framework](https://arxiv.org/abs/2609.37454) | `ai-coding-agents/` | 70 |
+| [Object-Centric World Models for Causality-Aware Reinforcement Learning](https://arxiv.org/abs/2511.14262) | `ai-coding-agents/` | 70 |
+| [Fundamental limits of distributed multiclass classification from simple binary decisions](https://arxiv.org/abs/2607.19334) | `ai-coding-agents/` | 70 |
+| [CastFlow: Bridging Evidence Acquisition and Accurate Prediction in Agentic Time Series Forecasting](https://arxiv.org/abs/2604.27840) | `ai-coding-agents/` | 70 |
+| [Towards Hierarchical Cyber Defense with Large Language Models: From Planning to Execution](https://arxiv.org/abs/2610.00590) | `ai-coding-agents/` | 70 |
+| [TRAP: Tool-result Replay Attack for Probing Misbinding in LLM Agents](https://arxiv.org/abs/2610.16333) | `ai-coding-agents/` | 70 |
+| [Scale and Selection: What Makes Automatic Harness Evolution Work for Visual-Interface Robot Agents](https://arxiv.org/abs/2609.39304) | `ai-coding-agents/` | 70 |
+| [Pairit: A Platform for Live Experiments on Human-AI Collaboration](https://arxiv.org/abs/2609.09789) | `ai-coding-agents/` | 70 |
+| [Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning](https://arxiv.org/abs/2612.05599) | `ai-coding-agents/` | 70 |
+| [Adversarial Detection for Pre-trained Classifiers via Lipschitz-Margin Analysis with Certification](https://arxiv.org/abs/2610.15359) | `ai-coding-agents/` | 70 |
+| [LabOSBench: Benchmarking Computer Use Agents for Scientific Instrument Control](https://arxiv.org/abs/2606.16802) | `ai-coding-agents/` | 70 |
+| [Turnover-Orthogonal Credit Assignment for Open-Team Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2610.02847) | `ai-coding-agents/` | 70 |
+| [Inadvertent Context Leakage in Language Models](https://arxiv.org/abs/2608.19857) | `ai-coding-agents/` | 70 |
+| [TAPO: Transition-Aware Policy Optimization for LLM Agents](https://arxiv.org/abs/2607.27973) | `ai-coding-agents/` | 70 |
+| [Cybersecurity in Edge Computing: A Trust-Aware Federated Hybrid Intrusion Detection Framework](https://arxiv.org/abs/2609.39584) | `ai-coding-agents/` | 70 |
+| [Visual Verification Enables Inference-time Steering and Autonomous Policy Improvement](https://arxiv.org/abs/2606.18247) | `ai-coding-agents/` | 70 |
+| [WhatWorkedBench: Benchmarking Experimental Understanding in AI Agents](https://arxiv.org/abs/2609.27490) | `ai-coding-agents/` | 70 |
+| [How Should Planning Agents ReSHAPE Their Search Space?](https://arxiv.org/abs/2611.16466) | `ai-coding-agents/` | 70 |
 
 More resources will appear as the harvester collects them.

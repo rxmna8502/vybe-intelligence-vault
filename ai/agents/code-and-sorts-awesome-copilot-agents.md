@@ -4,13 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Code-and-Sorts/awesome-copilot-agents
-collected_at: '2026-11-24T20:35:00.956069+05:30'
-published_at: '2026-11-23T05:43:32Z'
+collected_at: '2026-12-04T19:37:27.996404+05:30'
+published_at: '2026-11-30T00:45:07Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - typescript
-stars: 599
+- workflows
+stars: 602
 language: TypeScript
 status: active
 license: CC0-1.0
@@ -18,9 +20,9 @@ archived: false
 created_at: '2025-04-19T17:37:01Z'
 pushed_at: '2026-04-29T06:42:59Z'
 resource_id: github:code-and-sorts/awesome-copilot-agents
-first_seen: '2026-11-24T20:35:00.956069+05:30'
-last_seen: '2026-11-24T20:35:00.956069+05:30'
-last_checked: '2026-11-24T20:35:00.956069+05:30'
+first_seen: '2026-12-04T19:37:27.996404+05:30'
+last_seen: '2026-12-04T19:37:27.996404+05:30'
+last_checked: '2026-12-04T19:37:27.996404+05:30'
 health_score: 100
 ---
 
@@ -28,7 +30,9 @@ health_score: 100
 
 ## Summary
 
-*   Aggregates GitHub Copilot AI instructions, prompts, skills, MCPs, and
+* Curated resource repository dedicated to enhancing GitHub Copilot via custom instructions, prompts, and agent configurations.
+* Integrates Model Context Protocol (MCP) implementations and agent markdown files for advanced AI-driven workflows.
+* Extends VS Code Copilot Chat capabilities through specialized agent skills and prompt engineering techniques.
 
 ## Why It Matters
 
@@ -37,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Code-and-Sorts
-- Stars: 599
-- Forks: 105
+- Stars: 602
+- Forks: 106
 - Language: TypeScript
 - Topics: agent-skills, ai-agents, awesome, awesome-list, copilot-instructions, copilot-prompting, custom-agents, github-copilot, mcp, prompt-engineering, vscode-copilot-chat
-- Last Updated: 2026-11-23T05:43:32Z
+- Last Updated: 2026-11-30T00:45:07Z
 - License: CC0-1.0
 - Archived: No
 - Created At: 2025-04-19T17:37:01Z

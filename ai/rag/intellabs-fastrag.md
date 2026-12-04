@@ -4,14 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IntelLabs/fastRAG
-collected_at: '2026-11-23T20:28:05.765269+05:30'
-published_at: '2026-11-19T22:48:14Z'
+collected_at: '2026-12-04T19:36:52.943911+05:30'
+published_at: '2026-12-01T18:48:31Z'
 tags:
 - benchmark
 - github-repo
 - python
 - rag
-stars: 1780
+- workflows
+stars: 1782
 language: Python
 status: active
 license: Apache-2.0
@@ -19,9 +20,9 @@ archived: true
 created_at: '2023-01-23T16:25:35Z'
 pushed_at: '2026-01-12T19:58:22Z'
 resource_id: github:intellabs/fastrag
-first_seen: '2026-11-23T20:28:05.765269+05:30'
-last_seen: '2026-11-23T20:28:05.765269+05:30'
-last_checked: '2026-11-23T20:28:05.765269+05:30'
+first_seen: '2026-12-04T19:36:52.943911+05:30'
+last_seen: '2026-12-04T19:36:52.943911+05:30'
+last_checked: '2026-12-04T19:36:52.943911+05:30'
 health_score: 100
 ---
 
@@ -29,8 +30,9 @@ health_score: 100
 
 ## Summary
 
-*   Efficient Retrieval Augmented Generation (RAG) framework optimized for performance benchmarking.
-*
+* Provides an optimized Python framework for efficient Retrieval-Augmented Generation (RAG) pipelines leveraging Intel hardware architectures and software stacks.
+* Integrates advanced information retrieval and semantic search components, including ColBERTRetriever and sentence-transformers, for high-throughput document indexing and ranking.
+* Supports diverse generative AI modalities, knowledge graphs, and diffusion models to facilitate scalable question-answering and summarization workflows.
 
 ## Why It Matters
 
@@ -39,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: IntelLabs
-- Stars: 1780
+- Stars: 1782
 - Forks: 166
 - Language: Python
 - Topics: benchmark, colbert, diffusion, generative-ai, information-retrieval, knowledge-graph, llm, multi-modal, nlp, question-answering, semantic-search, sentence-transformers, summarization, transformers
-- Last Updated: 2026-11-19T22:48:14Z
+- Last Updated: 2026-12-01T18:48:31Z
 - License: Apache-2.0
 - Archived: Yes
 - Created At: 2023-01-23T16:25:35Z

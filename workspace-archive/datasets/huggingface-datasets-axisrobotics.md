@@ -33,7 +33,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 2, Downloads: 1985939)
+Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 2, Downloads: 1986232)
 
 ## Use Cases
 

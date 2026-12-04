@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/duanyytop/agents-radar
-collected_at: '2026-10-15T19:06:45.517328+05:30'
-published_at: '2026-10-15T11:58:14Z'
+collected_at: '2026-12-04T19:37:22.910953+05:30'
+published_at: '2026-12-04T13:16:53Z'
 tags:
 - agents
 - github-repo
@@ -13,18 +13,17 @@ tags:
 - producthunt
 - scripts
 - typescript
-- workflows
-stars: 1129
+stars: 1168
 language: TypeScript
 status: active
 license: MIT
 archived: false
 created_at: '2026-02-23T03:22:26Z'
-pushed_at: '2026-10-15T00:53:50Z'
+pushed_at: '2026-12-03T21:50:20Z'
 resource_id: github:duanyytop/agents-radar
-first_seen: '2026-10-15T19:06:45.517328+05:30'
-last_seen: '2026-10-15T19:06:45.517328+05:30'
-last_checked: '2026-10-15T19:06:45.517328+05:30'
+first_seen: '2026-12-04T19:37:22.910953+05:30'
+last_seen: '2026-12-04T19:37:22.910953+05:30'
+last_checked: '2026-12-04T19:37:22.910953+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-*   Aggregates daily AI ecosystem digests from 10 distinct sources including GitHub, ArXiv, HN, and HuggingFace.
-*   Automates report generation and publication workflows using GitHub Actions.
-*   Generates bilingual (ZH/EN) reports.
+* Automated daily AI ecosystem aggregation pipeline collecting real-time metadata across ten authoritative developer and research sources including GitHub, ArXiv, and HuggingFace.
+* Bilingual (ZH/EN) report generation engine orchestrated via GitHub Actions for continuous localization and synchronization.
+* TypeScript-based implementation designed for modular data harvesting, filtering, and structured digest publishing.
 
 ## Why It Matters
 
@@ -43,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: duanyytop
-- Stars: 1129
-- Forks: 221
+- Stars: 1168
+- Forks: 227
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-10-15T11:58:14Z
+- Last Updated: 2026-12-04T13:16:53Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-23T03:22:26Z
-- Pushed At: 2026-10-15T00:53:50Z
+- Pushed At: 2026-12-03T21:50:20Z
 
 ## Possible Use Cases
 

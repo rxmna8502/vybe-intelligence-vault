@@ -4,25 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IBM/mt-rag-benchmark
-collected_at: '2026-09-03T01:00:01.366196+05:30'
-published_at: '2026-08-23T22:35:57Z'
+collected_at: '2026-12-04T19:36:47.986249+05:30'
+published_at: '2026-11-26T07:33:41Z'
 tags:
 - benchmark
-- dataset
 - github-repo
 - python
 - rag
-stars: 152
+stars: 161
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2024-12-17T19:26:10Z'
-pushed_at: '2026-09-02T16:32:15Z'
+pushed_at: '2026-10-29T02:15:06Z'
 resource_id: github:ibm/mt-rag-benchmark
-first_seen: '2026-09-03T01:00:01.366196+05:30'
-last_seen: '2026-09-03T01:00:01.366196+05:30'
-last_checked: '2026-09-03T01:00:01.366196+05:30'
+first_seen: '2026-12-04T19:36:47.986249+05:30'
+last_seen: '2026-12-04T19:36:47.986249+05:30'
+last_checked: '2026-12-04T19:36:47.986249+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-- **Benchmark Design**: Multi-Turn RAG (Retrieval-Augmented Generation) benchmark evaluating conversational retrieval performance across sequential queries with context retention.
-- **Evaluation Metrics**: Includes standard RAG metrics (e.g., answer correctness, context relevance) and multi-turn-specific metrics (e.g., coherence, consistency across turns).
-- **Implementation**: Python-based framework with modular components for retrievers, LLMs, and evaluation pipelines; supports custom datasets and metrics.
+* Evaluates Retrieval-Augmented Generation (RAG) systems specifically across complex, multi-turn conversational interactions.
+* Implements programmatic benchmarks in Python to measure conversational context retention, retrieval precision, and generation fidelity.
+* Provides standardized metrics and test harnesses for assessing state-of-the-art LLM pipelines in multi-step dialogue scenarios.
 
 ## Why It Matters
 
@@ -41,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: IBM
-- Stars: 152
-- Forks: 29
+- Stars: 161
+- Forks: 31
 - Language: Python
 - Topics: None
-- Last Updated: 2026-08-23T22:35:57Z
+- Last Updated: 2026-11-26T07:33:41Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-12-17T19:26:10Z
-- Pushed At: 2026-09-02T16:32:15Z
+- Pushed At: 2026-10-29T02:15:06Z
 
 ## Possible Use Cases
 

@@ -4,24 +4,23 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/felladrin/awesome-ai-web-search
-collected_at: '2026-10-18T18:22:46.043938+05:30'
-published_at: '2026-10-18T08:42:29Z'
+collected_at: '2026-12-04T19:36:42.912926+05:30'
+published_at: '2026-12-04T12:14:29Z'
 tags:
 - github-repo
-- hackernews
 - html
 - rag
-stars: 1485
+stars: 1535
 language: HTML
 status: active
 license: CC0-1.0
 archived: false
 created_at: '2024-11-09T19:13:37Z'
-pushed_at: '2026-10-05T14:32:12Z'
+pushed_at: '2026-12-03T18:07:15Z'
 resource_id: github:felladrin/awesome-ai-web-search
-first_seen: '2026-10-18T18:22:46.043938+05:30'
-last_seen: '2026-10-18T18:22:46.043938+05:30'
-last_checked: '2026-10-18T18:22:46.043938+05:30'
+first_seen: '2026-12-04T19:36:42.912926+05:30'
+last_seen: '2026-12-04T19:36:42.912926+05:30'
+last_checked: '2026-12-04T19:36:42.912926+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-*   Curates a list of software leveraging AI for web search and information retrieval, focusing on generative AI and LLM inference applications.
-*   Catalogs tools employing RAG, question-answering, and metasearch paradigms to augment web content discovery.
-*   Functions as a technical resource for projects integrating artificial intelligence to enhance traditional web search capabilities.
+* Curated repository cataloging software and projects that integrate AI assistance with web search capabilities.
+* Focuses on domains including information retrieval, question-answering systems, and Retrieval-Augmented Generation (RAG).
+* Provides a structured directory for open-source generative AI tools and LLM inference engines designed for metasearch functionality.
 
 ## Why It Matters
 
@@ -40,15 +39,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: felladrin
-- Stars: 1485
-- Forks: 136
+- Stars: 1535
+- Forks: 161
 - Language: HTML
 - Topics: ai, ai-search-engine, artificial-intelligence, artificial-intelligence-projects, awesome, awesome-list, generative-ai, generative-ai-projects, generative-ai-tools, information-retrieval, llm-inference, metasearch, question-answering, rag, retrieval-augmented-generation, web-search
-- Last Updated: 2026-10-18T08:42:29Z
+- Last Updated: 2026-12-04T12:14:29Z
 - License: CC0-1.0
 - Archived: No
 - Created At: 2024-11-09T19:13:37Z
-- Pushed At: 2026-10-05T14:32:12Z
+- Pushed At: 2026-12-03T18:07:15Z
 
 ## Possible Use Cases
 

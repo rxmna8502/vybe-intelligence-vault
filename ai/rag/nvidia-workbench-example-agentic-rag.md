@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NVIDIA/workbench-example-agentic-rag
-collected_at: '2026-09-03T00:59:31.332014+05:30'
-published_at: '2026-08-19T08:34:59Z'
+collected_at: '2026-12-04T19:36:17.985229+05:30'
+published_at: '2026-11-01T21:37:46Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - rag
 - workflows
-stars: 166
+stars: 177
 language: Jupyter Notebook
 status: active
 license: Apache-2.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-08-14T17:08:04Z'
 pushed_at: '2026-06-11T22:51:59Z'
 resource_id: github:nvidia/workbench-example-agentic-rag
-first_seen: '2026-09-03T00:59:31.332014+05:30'
-last_seen: '2026-09-03T00:59:31.332014+05:30'
-last_checked: '2026-09-03T00:59:31.332014+05:30'
+first_seen: '2026-12-04T19:36:17.985229+05:30'
+last_seen: '2026-12-04T19:36:17.985229+05:30'
+last_checked: '2026-12-04T19:36:17.985229+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-- **Agentic RAG Implementation**: Demonstrates an agentic RAG system leveraging NVIDIA AI Workbench, integrating retrieval and generative AI workflows for dynamic, multi-step reasoning.
-- **Jupyter Notebook-Based**: Entire project structured as a Jupyter Notebook, facilitating interactive development, experimentation, and visualization of agentic RAG pipelines.
-- **NVIDIA-Optimized**: Utilizes NVIDIA's stack (e.g., GPUs, CUDA, or NeMo frameworks) for accelerated retrieval and LLM inference, optimized for performance and scalability.
+* Implements an Agentic Retrieval-Augmented Generation (RAG) architecture using NVIDIA AI Workbench for scalable deployment.
+* Utilizes Jupyter Notebooks to orchestrate advanced agent workflows and retrieval pipelines.
+* Designed for reproducible AI development, leveraging NVIDIA's ecosystem for accelerated model execution and data processing.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: NVIDIA
-- Stars: 166
-- Forks: 234
+- Stars: 177
+- Forks: 232
 - Language: Jupyter Notebook
 - Topics: None
-- Last Updated: 2026-08-19T08:34:59Z
+- Last Updated: 2026-11-01T21:37:46Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-08-14T17:08:04Z

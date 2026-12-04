@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ajac-zero/example-rag-app
-collected_at: '2026-09-30T20:33:57.872831+05:30'
+collected_at: '2026-12-04T19:36:22.910671+05:30'
 published_at: '2026-08-04T10:08:15Z'
 tags:
+- benchmark
 - github-repo
 - rag
 - typescript
@@ -18,9 +19,9 @@ archived: false
 created_at: '2025-02-18T16:15:24Z'
 pushed_at: '2026-01-15T20:18:12Z'
 resource_id: github:ajac-zero/example-rag-app
-first_seen: '2026-09-30T20:33:57.872831+05:30'
-last_seen: '2026-09-30T20:33:57.872831+05:30'
-last_checked: '2026-09-30T20:33:57.872831+05:30'
+first_seen: '2026-12-04T19:36:22.910671+05:30'
+last_seen: '2026-12-04T19:36:22.910671+05:30'
+last_checked: '2026-12-04T19:36:22.910671+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   TypeScript-based RAG application featuring integrated Langfuse for LLM observability.
-*   Utilizes LiteLLM for compatibility with 100+ LLM providers and is Dockerized for portable deployment.
-*   Maintains high code quality via full type-checking and 100% test coverage.
+* Implements a containerized Retrieval-Augmented Generation (RAG) architecture in TypeScript featuring comprehensive type-checking and 100% test coverage.
+* Integrates LiteLLM to abstract inference across over 100 distinct LLM providers.
+* Incorporates Langfuse for native LLM observability, tracking, and evaluation.
 
 ## Why It Matters
 
@@ -40,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: ajac-zero
 - Stars: 165
-- Forks: 24
+- Forks: 26
 - Language: TypeScript
 - Topics: ai, llm, rag
 - Last Updated: 2026-08-04T10:08:15Z

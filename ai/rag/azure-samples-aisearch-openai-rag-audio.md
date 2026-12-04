@@ -4,25 +4,25 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/aisearch-openai-rag-audio
-collected_at: '2026-09-03T00:59:36.339245+05:30'
-published_at: '2026-08-23T13:14:32Z'
+collected_at: '2026-12-04T19:36:22.989864+05:30'
+published_at: '2026-12-01T00:02:22Z'
 tags:
 - github-repo
 - models
 - openai
 - python
 - rag
-stars: 564
+stars: 567
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2024-09-19T22:36:40Z'
-pushed_at: '2025-11-19T20:13:53Z'
+pushed_at: '2026-12-04T00:14:18Z'
 resource_id: github:azure-samples/aisearch-openai-rag-audio
-first_seen: '2026-09-03T00:59:36.339245+05:30'
-last_seen: '2026-09-03T00:59:36.339245+05:30'
-last_checked: '2026-09-03T00:59:36.339245+05:30'
+first_seen: '2026-12-04T19:36:22.989864+05:30'
+last_seen: '2026-12-04T19:36:22.989864+05:30'
+last_checked: '2026-12-04T19:36:22.989864+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-- Implements **VoiceRAG pattern** using **Azure AI Search** and **Azure OpenAI's gpt-4o-realtime-preview** model for interactive voice generative AI experiences.
-- Utilizes **RAG (Retrieval-Augmented Generation)** with a **vector database** for enhanced contextual retrieval and response generation.
-- Developed in **Python** with **AZD templates**, leveraging **Azure AI Search** for scalable vector search and **OpenAI** for real-time audio processing.
+* Implements the VoiceRAG architectural pattern combining Azure AI Search retrieval with Azure OpenAI's `gpt-4o-realtime-preview` model for bidirectional, low-latency audio generative AI experiences.
+* Utilizes vector database indexing and retrieval-augmented generation to ground real-time voice model outputs in proprietary enterprise data.
+* Provisioned as an Azure Developer CLI (`azd`) template leveraging Python for rapid deployment of scalable cloud-based voice-enabled RAG applications.
 
 ## Why It Matters
 
@@ -41,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Azure-Samples
-- Stars: 564
-- Forks: 354
+- Stars: 567
+- Forks: 356
 - Language: Python
 - Topics: ai-azd-templates, azd-templates, azure, azure-ai-search, generative-ai, gpt, language-model, openai, rag, retrieval-augmented-generation, search, vector-database
-- Last Updated: 2026-08-23T13:14:32Z
+- Last Updated: 2026-12-01T00:02:22Z
 - License: MIT
 - Archived: No
 - Created At: 2024-09-19T22:36:40Z
-- Pushed At: 2025-11-19T20:13:53Z
+- Pushed At: 2026-12-04T00:14:18Z
 
 ## Possible Use Cases
 

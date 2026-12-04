@@ -4,23 +4,23 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Chaelsoo/Zetsu
-collected_at: '2026-09-03T01:00:16.357268+05:30'
-published_at: '2026-08-31T14:25:03Z'
+collected_at: '2026-12-04T19:36:57.927487+05:30'
+published_at: '2026-11-18T19:07:16Z'
 tags:
 - github-repo
 - hackernews
 - python
 - rag
-stars: 177
+stars: 180
 language: Python
 status: active
 archived: false
 created_at: '2026-07-13T01:44:01Z'
 pushed_at: '2026-08-11T16:24:07Z'
 resource_id: github:chaelsoo/zetsu
-first_seen: '2026-09-03T01:00:16.357268+05:30'
-last_seen: '2026-09-03T01:00:16.357268+05:30'
-last_checked: '2026-09-03T01:00:16.357268+05:30'
+first_seen: '2026-12-04T19:36:57.927487+05:30'
+last_seen: '2026-12-04T19:36:57.927487+05:30'
+last_checked: '2026-12-04T19:36:57.927487+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-- **Purpose**: Personal Retrieval-Augmented Generation (RAG) system designed for offensive security knowledge aggregation and retrieval.
-- **Technical Stack**: Implemented in Python, leveraging RAG architecture for enhanced contextual data processing.
-- **Metadata**: 177 stars, 10 forks, last updated on 2026-08-31.
+* Implements a domain-specific Retrieval-Augmented Generation (RAG) architecture tailored specifically for offensive security knowledge retrieval and analysis.
+* Built entirely in Python to process, index, and query unstructured penetration testing and vulnerability research data.
+* Leverages vector search and local/remote LLM integrations to provide context-aware technical answers for security operations and exploit development.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Chaelsoo
-- Stars: 177
-- Forks: 10
+- Stars: 180
+- Forks: 12
 - Language: Python
 - Topics: None
-- Last Updated: 2026-08-31T14:25:03Z
+- Last Updated: 2026-11-18T19:07:16Z
 - Archived: No
 - Created At: 2026-07-13T01:44:01Z
 - Pushed At: 2026-08-11T16:24:07Z

@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vivy-yi/rag-tutorial
-collected_at: '2026-11-25T20:07:25.856459+05:30'
-published_at: '2026-11-24T03:29:48Z'
+collected_at: '2026-12-04T19:35:52.848968+05:30'
+published_at: '2026-12-01T06:55:54Z'
 tags:
 - github-repo
+- hackernews
 - jupyter notebook
 - rag
-stars: 125
+stars: 127
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -18,9 +19,9 @@ archived: false
 created_at: '2026-02-10T16:43:21Z'
 pushed_at: '2026-02-11T01:29:17Z'
 resource_id: github:vivy-yi/rag-tutorial
-first_seen: '2026-11-25T20:07:25.856459+05:30'
-last_seen: '2026-11-25T20:07:25.856459+05:30'
-last_checked: '2026-11-25T20:07:25.856459+05:30'
+first_seen: '2026-12-04T19:35:52.848968+05:30'
+last_seen: '2026-12-04T19:35:52.848968+05:30'
+last_checked: '2026-12-04T19:35:52.848968+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Comprehensive RAG curriculum spanning foundational theory to production-grade deployment strategies.
-*   Practical implementation via 17 Jupyter Notebooks, integrating LangChain, LLMs, and vector databases.
-*   Structured into 4 modules and 20 chapters, featuring 6 enterprise-level RAG application case studies.
+* Comprehensive 20-chapter technical curriculum spanning foundational Retrieval-Augmented Generation (RAG) concepts to enterprise-grade production deployment across 4 distinct modules.
+* Includes 17 hands-on Jupyter Notebooks demonstrating practical implementations utilizing frameworks like LangChain and various vector database integrations.
+* Features 6 real-world enterprise case studies focused on system optimization, scalability, and domain-specific LLM deployment strategies.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vivy-yi
-- Stars: 125
-- Forks: 22
+- Stars: 127
+- Forks: 23
 - Language: Jupyter Notebook
 - Topics: chinese, langchain, llm, rag, retrieval-augmented-generation, tutorial, vector-database
-- Last Updated: 2026-11-24T03:29:48Z
+- Last Updated: 2026-12-01T06:55:54Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-10T16:43:21Z

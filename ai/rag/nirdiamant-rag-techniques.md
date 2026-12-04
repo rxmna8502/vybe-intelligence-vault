@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NirDiamant/RAG_Techniques
-collected_at: '2026-12-03T03:15:43.934008+05:30'
-published_at: '2026-12-02T19:28:53Z'
+collected_at: '2026-12-04T19:35:47.840041+05:30'
+published_at: '2026-12-04T13:13:20Z'
 tags:
 - agents
 - github-repo
@@ -15,8 +15,7 @@ tags:
 - models
 - openai
 - rag
-- workflows
-stars: 30622
+stars: 30655
 language: Jupyter Notebook
 status: active
 license: NOASSERTION
@@ -24,9 +23,9 @@ archived: false
 created_at: '2024-07-13T16:08:36Z'
 pushed_at: '2026-11-02T00:36:15Z'
 resource_id: github:nirdiamant/rag_techniques
-first_seen: '2026-12-03T03:15:43.934008+05:30'
-last_seen: '2026-12-03T03:15:43.934008+05:30'
-last_checked: '2026-12-03T03:15:43.934008+05:30'
+first_seen: '2026-12-04T19:35:47.840041+05:30'
+last_seen: '2026-12-04T19:35:47.840041+05:30'
+last_checked: '2026-12-04T19:35:47.840041+05:30'
 health_score: 100
 ---
 
@@ -34,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Implements comprehensive Jupyter Notebook tutorials covering state-of-the-art Retrieval-Augmented Generation (RAG) architectures and optimization strategies.
-* Integrates core ecosystem tooling including LangChain and LlamaIndex for advanced vector database management and semantic search workflows.
-* Demonstrates specialized methodologies such as agentic RAG workflows to enhance LLM reasoning and information retrieval accuracy.
+* Provides hands-on Jupyter Notebook tutorials implementing advanced Retrieval-Augmented Generation (RAG) paradigms such as agentic RAG and semantic search.
+* Integrates prominent LLM orchestration frameworks, including LangChain and LlamaIndex, alongside various vector database backends.
+* Focuses on optimizing embedding strategies, retrieval pipelines, and generation quality for machine learning and natural language processing applications.
 
 ## Why It Matters
 
@@ -45,11 +44,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: NirDiamant
-- Stars: 30622
-- Forks: 3732
+- Stars: 30655
+- Forks: 3734
 - Language: Jupyter Notebook
 - Topics: agentic-rag, ai, embeddings, generative-ai, gpt, langchain, llama-index, llm, llms, machine-learning, nlp, openai, python, rag, retrieval-augmented-generation, semantic-search, tutorials, vector-database
-- Last Updated: 2026-12-02T19:28:53Z
+- Last Updated: 2026-12-04T13:13:20Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-07-13T16:08:36Z

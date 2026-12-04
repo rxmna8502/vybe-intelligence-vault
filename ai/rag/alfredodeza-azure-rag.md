@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/alfredodeza/azure-rag
-collected_at: '2026-09-03T00:59:31.305421+05:30'
-published_at: '2026-08-12T11:21:39Z'
+collected_at: '2026-12-04T19:36:17.942371+05:30'
+published_at: '2026-11-03T07:39:56Z'
 tags:
+- dataset
 - github-repo
-- openai
 - python
 - rag
-stars: 54
+stars: 56
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-12-26T16:03:29Z'
 pushed_at: '2024-01-03T12:16:36Z'
 resource_id: github:alfredodeza/azure-rag
-first_seen: '2026-09-03T00:59:31.305421+05:30'
-last_seen: '2026-09-03T00:59:31.305421+05:30'
-last_checked: '2026-09-03T00:59:31.305421+05:30'
+first_seen: '2026-12-04T19:36:17.942371+05:30'
+last_seen: '2026-12-04T19:36:17.942371+05:30'
+last_checked: '2026-12-04T19:36:17.942371+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-- **Purpose**: Demonstrates Retrieval Augmented Generation (RAG) implementation using Azure services (e.g., Azure Cognitive Search, Azure OpenAI) in Python.
-- **Key Components**: Likely integrates Azure SDKs for document retrieval, vector embeddings, and LLM prompting to enhance generative AI outputs with external knowledge.
-- **Structure**: Repository includes example pipelines for indexing, querying, and generating responses, with modular Python code for extensibility.
+* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Python within the Azure ecosystem.
+* Integrates Azure-based cloud services for scalable document processing, vector storage, and large language model inference.
+* Provides a modular reference architecture for querying external datasets and augmenting LLM context dynamically.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: alfredodeza
-- Stars: 54
-- Forks: 234
+- Stars: 56
+- Forks: 235
 - Language: Python
 - Topics: None
-- Last Updated: 2026-08-12T11:21:39Z
+- Last Updated: 2026-11-03T07:39:56Z
 - License: MIT
 - Archived: No
 - Created At: 2023-12-26T16:03:29Z

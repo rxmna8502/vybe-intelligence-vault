@@ -7,6 +7,7 @@ Update cycle: Refreshed every 3 hours.
 | Date | Resource | Category | Quality Score |
 | :--- | :--- | :--- | :--- |
 | 2026-10-31 | [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | `rag-systems/` | 70 |
+| 2026-10-29 | [pwnedlabs/ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | `rag-systems/` | 70 |
 | 2026-08-12 | [vercel-labs/eve-software-factory-template](https://github.com/vercel-labs/eve-software-factory-template) | `rag-systems/` | 70 |
 | 2026-08-04 | [AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) | `ai-coding-agents/` | 70 |
 | 2026-07-30 | [scaleapi/rsi-benchmark](https://github.com/scaleapi/rsi-benchmark) | `ai-coding-agents/` | 70 |
@@ -35,6 +36,5 @@ Update cycle: Refreshed every 3 hours.
 | 2026-05-18 | [Doorman11991/smallcode](https://github.com/Doorman11991/smallcode) | `ai-coding-agents/` | 70 |
 | 2026-05-15 | [wxmb01/codex-app-autonomous-runs](https://github.com/wxmb01/codex-app-autonomous-runs) | `ai-coding-agents/` | 70 |
 | 2026-05-09 | [akihirookuda95/openai-agents-sdk-tutorial](https://github.com/akihirookuda95/openai-agents-sdk-tutorial) | `ai-coding-agents/` | 70 |
-| 2026-05-08 | [CALLE-AI/awesome-phone-call-agents](https://github.com/CALLE-AI/awesome-phone-call-agents) | `ai-coding-agents/` | 70 |
 
 More resources will appear as the harvester collects them.

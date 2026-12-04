@@ -15,13 +15,14 @@ tags:
 - anthropic
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: hackernews:anthropic-and-openai-should-release-their-secret-i
 first_seen: '2026-12-03T03:14:42.071513+05:30'
 last_seen: '2026-12-03T03:14:42.071513+05:30'
 last_checked: '2026-12-03T03:14:42.071513+05:30'
 health_score: 100
 ---
+
 
 # Anthropic and OpenAI should release their secret internal models
 

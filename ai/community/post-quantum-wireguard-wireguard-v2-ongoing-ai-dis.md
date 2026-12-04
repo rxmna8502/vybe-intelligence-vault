@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - reddit
-status: active
+status: inactive
 resource_id: hackernews:post-quantum-wireguard-wireguard-v2-ongoing-ai-dis
 first_seen: '2026-12-03T03:14:42.343216+05:30'
 last_seen: '2026-12-03T03:14:42.343216+05:30'
 last_checked: '2026-12-03T03:14:42.343216+05:30'
 health_score: 100
 ---
+
 
 # Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
 

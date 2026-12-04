@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/rag-from-scratch
-collected_at: '2026-11-25T20:07:25.852186+05:30'
-published_at: '2026-11-25T03:22:24Z'
+collected_at: '2026-12-04T19:35:52.870739+05:30'
+published_at: '2026-12-03T20:29:52Z'
 tags:
 - agents
 - github-repo
@@ -13,7 +13,8 @@ tags:
 - meta-ai
 - models
 - rag
-stars: 1662
+- workflows
+stars: 1665
 language: JavaScript
 status: active
 license: MIT
@@ -21,9 +22,9 @@ archived: false
 created_at: '2025-10-27T16:19:58Z'
 pushed_at: '2026-03-11T11:44:33Z'
 resource_id: github:pguso/rag-from-scratch
-first_seen: '2026-11-25T20:07:25.852186+05:30'
-last_seen: '2026-11-25T20:07:25.852186+05:30'
-last_checked: '2026-11-25T20:07:25.852186+05:30'
+first_seen: '2026-12-04T19:35:52.870739+05:30'
+last_seen: '2026-12-04T19:35:52.870739+05:30'
+last_checked: '2026-12-04T19:35:52.870739+05:30'
 health_score: 100
 ---
 
@@ -31,7 +32,9 @@ health_score: 100
 
 ## Summary
 
-*   Constructs a RAG pipeline from first principles, emphasizing transparent understanding of embeddings, vector
+* Implements a complete Retrieval-Augmented Generation (RAG) pipeline from scratch in Node.js without utilizing high-level abstraction frameworks or black-box libraries.
+* Utilizes `node-llama-cpp` to run local Large Language Models and generate embeddings directly on local hardware for context-augmented generation.
+* Demonstrates foundational mechanics including vector search algorithms, document chunking, retrieval strategies, and agentic workflows.
 
 ## Why It Matters
 
@@ -40,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: pguso
-- Stars: 1662
-- Forks: 197
+- Stars: 1665
+- Forks: 199
 - Language: JavaScript
 - Topics: agents, ai-agents, educational, llm, node-llama-cpp, nodejs, rag, rag-chatbot, rag-pipeline, tutorial
-- Last Updated: 2026-11-25T03:22:24Z
+- Last Updated: 2026-12-03T20:29:52Z
 - License: MIT
 - Archived: No
 - Created At: 2025-10-27T16:19:58Z

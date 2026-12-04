@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bakrianoo/mini-rag
-collected_at: '2026-10-18T18:23:11.106752+05:30'
-published_at: '2026-10-15T21:58:37Z'
+collected_at: '2026-12-04T19:37:02.922838+05:30'
+published_at: '2026-12-02T10:19:55Z'
 tags:
 - github-repo
 - python
 - rag
-stars: 741
+stars: 773
 language: Python
 status: active
 license: Apache-2.0
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-02-27T13:39:48Z'
 pushed_at: '2025-08-15T05:41:12Z'
 resource_id: github:bakrianoo/mini-rag
-first_seen: '2026-10-18T18:23:11.106752+05:30'
-last_seen: '2026-10-18T18:23:11.106752+05:30'
-last_checked: '2026-10-18T18:23:11.106752+05:30'
+first_seen: '2026-12-04T19:37:02.922838+05:30'
+last_seen: '2026-12-04T19:37:02.922838+05:30'
+last_checked: '2026-12-04T19:37:02.922838+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-*   Implements a production-ready RAG application using Python, FastAPI for API exposure, and Docker for containerization.
-*   Provides a step-by-step educational framework for building GenAI-powered RAG systems.
-*   Focuses on practical deployment strategies for Retrieval Augmented Generation architectures.
+* Implements an educational, step-by-step pipeline for building production-ready Retrieval-Augmented Generation (RAG) applications in Python.
+* Exposes system functionality via a FastAPI backend service designed for scalable GenAI integration.
+* Containerizes the entire architecture using Docker to ensure reproducible deployments and standardized execution environments.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: bakrianoo
-- Stars: 741
-- Forks: 341
+- Stars: 773
+- Forks: 353
 - Language: Python
 - Topics: docker, education, fastapi, genai, python, rag
-- Last Updated: 2026-10-15T21:58:37Z
+- Last Updated: 2026-12-02T10:19:55Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-02-27T13:39:48Z

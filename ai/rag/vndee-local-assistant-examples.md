@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vndee/local-assistant-examples
-collected_at: '2026-09-03T04:16:11.011817+05:30'
-published_at: '2026-08-17T03:21:46Z'
+collected_at: '2026-12-04T19:36:22.879930+05:30'
+published_at: '2026-11-29T04:50:49Z'
 tags:
 - github-repo
 - meta-ai
 - models
 - python
 - rag
-stars: 409
+stars: 410
 language: Python
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2023-11-30T15:51:33Z'
 pushed_at: '2025-10-20T09:08:40Z'
 resource_id: github:vndee/local-assistant-examples
-first_seen: '2026-09-03T04:16:11.011817+05:30'
-last_seen: '2026-09-03T04:16:11.011817+05:30'
-last_checked: '2026-09-03T04:16:11.011817+05:30'
+first_seen: '2026-12-04T19:36:22.879930+05:30'
+last_seen: '2026-12-04T19:36:22.879930+05:30'
+last_checked: '2026-12-04T19:36:22.879930+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-- **Implementation**: Demonstrates a local ChatPDF system using Python, LangChain for LLM orchestration, and Ollama for model inference.
-- **RAG Integration**: Implements Retrieval-Augmented Generation (RAG) to process and query PDF documents locally without external API dependencies.
-- **Deployment**: Provides examples for running the system offline with lightweight, locally hosted LLMs (e.g., via Ollama).
+* Implements a local Retrieval-Augmented Generation (RAG) ChatPDF pipeline utilizing LangChain and Ollama for execution entirely on-device.
+* Leverages open-source Large Language Models (LLMs) and local embedding models to process and query documents without external API dependencies.
+* Provides reference architectures for deploying privacy-first, offline-capable conversational AI assistants over custom document stores.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vndee
-- Stars: 409
-- Forks: 119
+- Stars: 410
+- Forks: 118
 - Language: Python
 - Topics: langchain, llm, ollama, rag
-- Last Updated: 2026-08-17T03:21:46Z
+- Last Updated: 2026-11-29T04:50:49Z
 - License: MIT
 - Archived: No
 - Created At: 2023-11-30T15:51:33Z

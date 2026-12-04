@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-09-03T00:59:56.374006+05:30'
-published_at: '2026-08-30T14:52:10Z'
+collected_at: '2026-12-04T19:36:42.974440+05:30'
+published_at: '2026-12-03T14:24:58Z'
 tags:
 - benchmark
 - dataset
 - github-repo
 - jupyter notebook
 - rag
-stars: 301
+stars: 318
 language: Jupyter Notebook
 status: active
 license: NOASSERTION
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-09-03T00:59:56.374006+05:30'
-last_seen: '2026-09-03T00:59:56.374006+05:30'
-last_checked: '2026-09-03T00:59:56.374006+05:30'
+first_seen: '2026-12-04T19:36:42.974440+05:30'
+last_seen: '2026-12-04T19:36:42.974440+05:30'
+last_checked: '2026-12-04T19:36:42.974440+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-- **CRAG**: A comprehensive benchmarking framework for Retrieval-Augmented Generation (RAG) systems, designed to evaluate performance across diverse tasks and datasets.
-- **Implementation**: Developed in Jupyter Notebooks, enabling modular evaluation of RAG components (retrievers, generators, and pipelines) with standardized metrics.
-- **Scope**: Covers multiple dimensions (e.g., factuality, robustness, latency) to assess RAG systems under real-world conditions, last updated August 2026.
+* Implements a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems to measure performance on diverse, knowledge-intensive tasks.
+* Features standardized evaluation datasets and metrics to rigorously assess the retrieval accuracy, hallucination rates, and answer generation quality of LLM architectures.
+* Provides reproducible Jupyter Notebook implementations and testing pipelines for benchmarking external knowledge integration in generative models.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: facebookresearch
-- Stars: 301
-- Forks: 38
+- Stars: 318
+- Forks: 42
 - Language: Jupyter Notebook
 - Topics: None
-- Last Updated: 2026-08-30T14:52:10Z
+- Last Updated: 2026-12-03T14:24:58Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-03-08T00:05:15Z

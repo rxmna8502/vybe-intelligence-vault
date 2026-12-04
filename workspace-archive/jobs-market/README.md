@@ -14,8 +14,8 @@ Aligning skill development with current hiring signals helps developers optimize
 - [Prompt Engineer: Analyzing Hard and Soft Skill Requirements in the AI Job Market](https://arxiv.org/abs/2506.00058) (framework - USEFUL Tier)
 - [Counterfactual Bias Testing for Application Tracking System](https://arxiv.org/abs/2608.26899) (prompt - USEFUL Tier)
 - [AI evaluators favor job applications written by certain AI models, independent of candidate quality](https://arxiv.org/abs/2610.41866) (framework - USEFUL Tier)
-- [Bias in the Tails: How Name-conditioned Evaluative Framing in Resume Summaries Destabilizes LLM-based Hiring](https://arxiv.org/abs/2604.19984) (framework - USEFUL Tier)
-- [PUID: A Personalized Deconfounding Framework for Recommender Systems under Hidden Confounding](https://arxiv.org/abs/2605.21066) (framework - USEFUL Tier)
+- [SAREF-based Ontology for Distributed AI Workflows across the Edge-Fog-Cloud Continuum](https://arxiv.org/abs/2608.26160) (framework - USEFUL Tier)
+- [Generative Ontology Induction: Domain-Agnostic Schema Discovery from Document Corpora Using Large Language Models](https://arxiv.org/abs/2607.16201) (template - USEFUL Tier)
 
 ## Best GitHub Repositories
 
@@ -35,4 +35,4 @@ Aligning skill development with current hiring signals helps developers optimize
 
 ---
 
-*Last updated: 2026-12-03 03:33 IST*
+*Last updated: 2026-12-04 19:55 IST*

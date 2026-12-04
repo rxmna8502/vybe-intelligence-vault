@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository
-collected_at: '2026-12-03T03:15:59.087922+05:30'
+collected_at: '2026-12-04T19:36:03.083906+05:30'
 published_at: '2026-09-17T08:39:20Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-02-16T23:07:29Z'
 pushed_at: '2026-02-16T23:07:31Z'
 resource_id: github:community-dreams-foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-template-repository
-first_seen: '2026-12-03T03:15:59.087922+05:30'
-last_seen: '2026-12-03T03:15:59.087922+05:30'
-last_checked: '2026-12-03T03:15:59.087922+05:30'
+first_seen: '2026-12-04T19:36:03.083906+05:30'
+last_seen: '2026-12-04T19:36:03.083906+05:30'
+last_checked: '2026-12-04T19:36:03.083906+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a Python-based template repository structured specifically for building agentic Retrieval-Augmented Generation (RAG) chatbots within a hackathon environment.
-* Utilizes a modular architecture to support advanced orchestration workflows, multi-agent coordination, and dynamic external knowledge retrieval.
-* Serves as a standardized baseline repository for participants to rapidly prototype, deploy, and scale LLM-driven conversational agents.
+* Implements an agentic Retrieval-Augmented Generation (RAG) chatbot architecture utilizing Python for hackathon deployment workflows.
+* Provides a standardized GitHub Classroom template repository configured for collaborative multi-agent LLM application development.
+* Integrates modular components designed for dynamic context retrieval, query routing, and iterative generation pipelines.
 
 ## Why It Matters
 

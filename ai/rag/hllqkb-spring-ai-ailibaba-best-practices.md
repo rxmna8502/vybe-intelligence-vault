@@ -4,24 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/hllqkb/Spring-AI-Ailibaba-Best-Practices
-collected_at: '2026-09-03T00:59:46.324868+05:30'
-published_at: '2026-09-01T09:14:45Z'
+collected_at: '2026-12-04T19:36:32.914988+05:30'
+published_at: '2026-11-18T16:08:31Z'
 tags:
 - agents
 - github-repo
 - java
 - rag
 - workflows
-stars: 39
+stars: 41
 language: Java
 status: active
 archived: false
 created_at: '2025-04-17T11:50:47Z'
 pushed_at: '2025-09-07T10:50:31Z'
 resource_id: github:hllqkb/spring-ai-ailibaba-best-practices
-first_seen: '2026-09-03T00:59:46.324868+05:30'
-last_seen: '2026-09-03T00:59:46.324868+05:30'
-last_checked: '2026-09-03T00:59:46.324868+05:30'
+first_seen: '2026-12-04T19:36:32.914988+05:30'
+last_seen: '2026-12-04T19:36:32.914988+05:30'
+last_checked: '2026-12-04T19:36:32.914988+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-- **Implements SSE streaming, Agent-based workflows, and Knowledge Graph RAG** for AI Q&A systems using Spring AI and Alibaba Cloud services.
-- **Integrates Function Call, historical message handling, and multimodal capabilities** (image generation/understanding) with Embedding and Vector Database (RAG).
-- **Built in Java** with last update in 2026, focusing on enterprise-grade AI best practices.
+* Implements an AI Q&A system leveraging Spring AI Alibaba with Server-Sent Events (SSE) streaming and historical chat persistence.
+* Integrates advanced retrieval-augmented generation (RAG) workflows utilizing vector databases combined with knowledge graphs.
+* Features multi-modal and agentic capabilities including image generation, image understanding, Function Calling, and custom AI agents.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: hllqkb
-- Stars: 39
-- Forks: 10
+- Stars: 41
+- Forks: 12
 - Language: Java
 - Topics: None
-- Last Updated: 2026-09-01T09:14:45Z
+- Last Updated: 2026-11-18T16:08:31Z
 - Archived: No
 - Created At: 2025-04-17T11:50:47Z
 - Pushed At: 2025-09-07T10:50:31Z

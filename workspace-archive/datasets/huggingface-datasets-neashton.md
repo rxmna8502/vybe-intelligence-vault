@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: neashton/windsorml (Likes: 5, Downloads: 2537649)
+Trending Hugging Face dataset: neashton/windsorml (Likes: 5, Downloads: 1956066)
 
 ## Use Cases
 
