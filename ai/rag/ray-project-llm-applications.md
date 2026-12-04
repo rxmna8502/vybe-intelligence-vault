@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ray-project/llm-applications
-collected_at: '2026-12-04T19:37:07.999227+05:30'
+collected_at: '2026-12-05T04:56:03.073391+05:30'
 published_at: '2026-12-01T23:53:25Z'
 tags:
 - github-repo
@@ -21,9 +21,9 @@ archived: false
 created_at: '2023-08-16T04:41:26Z'
 pushed_at: '2026-08-15T00:14:04Z'
 resource_id: github:ray-project/llm-applications
-first_seen: '2026-12-04T19:37:07.999227+05:30'
-last_seen: '2026-12-04T19:37:07.999227+05:30'
-last_checked: '2026-12-04T19:37:07.999227+05:30'
+first_seen: '2026-12-05T04:56:03.073391+05:30'
+last_seen: '2026-12-05T04:56:03.073391+05:30'
+last_checked: '2026-12-05T04:56:03.073391+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, production-oriented implementation guide for Retrieval-Augmented Generation (RAG) and Large Language Model (LLM) applications using Ray.
-* Features end-to-end architectures leveraging distributed machine learning pipelines for scalable LLM inference, serving, and fine-tuning.
-* Incorporates integration examples for open-source models like Llama 2 alongside commercial APIs like OpenAI within the Anyscale/Ray ecosystem.
+* Provides an end-to-end production guide for implementing Retrieval-Augmented Generation (RAG) and Large Language Model applications at scale.
+* Utilizes Ray and Anyscale infrastructure to distribute and orchestrate machine learning workloads, fine-tuning, and LLM serving.
+* Implements architectures incorporating models like Llama 2 and OpenAI integrations within Jupyter Notebook environments.
 
 ## Why It Matters
 

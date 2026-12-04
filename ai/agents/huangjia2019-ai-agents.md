@@ -4,23 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/huangjia2019/ai-agents
-collected_at: '2026-11-30T14:11:49.255599+05:30'
-published_at: '2026-11-25T10:57:38Z'
+collected_at: '2026-12-05T04:56:53.099343+05:30'
+published_at: '2026-12-04T01:59:29Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - openai
-stars: 534
+- workflows
+stars: 536
 language: Jupyter Notebook
 status: active
 archived: false
 created_at: '2024-05-10T10:40:28Z'
 pushed_at: '2025-11-05T04:12:34Z'
 resource_id: github:huangjia2019/ai-agents
-first_seen: '2026-11-30T14:11:49.255599+05:30'
-last_seen: '2026-11-30T14:11:49.255599+05:30'
-last_checked: '2026-11-30T14:11:49.255599+05:30'
+first_seen: '2026-12-05T04:56:53.099343+05:30'
+last_seen: '2026-12-05T04:56:53.099343+05:30'
+last_checked: '2026-12-05T04:56:53.099343+05:30'
 health_score: 100
 ---
 
@@ -28,8 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Provides introductory Jupyter Notebook examples for LLM-based AI agent development.
-*   A
+* Provides foundational, introductory Jupyter Notebook examples for building Large Language Model (LLM)-based AI agents.
+* Serves as companion code for the asynchronous book "大模型应用开发 动手做AI Agent" (Hands-on LLM Application Development: Building AI Agents).
+* Designed for developers entering the NLP and agentic workflow space, complementing advanced resources like OpenAI Cookbook and LangChain examples.
 
 ## Why It Matters
 
@@ -38,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: huangjia2019
-- Stars: 534
+- Stars: 536
 - Forks: 134
 - Language: Jupyter Notebook
 - Topics: agent, ai, llm, nlp
-- Last Updated: 2026-11-25T10:57:38Z
+- Last Updated: 2026-12-04T01:59:29Z
 - Archived: No
 - Created At: 2024-05-10T10:40:28Z
 - Pushed At: 2025-11-05T04:12:34Z

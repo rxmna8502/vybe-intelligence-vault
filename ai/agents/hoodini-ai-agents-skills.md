@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/hoodini/ai-agents-skills
-collected_at: '2026-12-04T19:37:22.999406+05:30'
+collected_at: '2026-12-05T04:56:18.048188+05:30'
 published_at: '2026-12-04T09:32:31Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - python
+- scripts
 - workflows
 stars: 306
 language: Python
@@ -19,9 +20,9 @@ archived: false
 created_at: '2026-01-07T15:25:35Z'
 pushed_at: '2026-11-29T06:46:18Z'
 resource_id: github:hoodini/ai-agents-skills
-first_seen: '2026-12-04T19:37:22.999406+05:30'
-last_seen: '2026-12-04T19:37:22.999406+05:30'
-last_checked: '2026-12-04T19:37:22.999406+05:30'
+first_seen: '2026-12-05T04:56:18.048188+05:30'
+last_seen: '2026-12-05T04:56:18.048188+05:30'
+last_checked: '2026-12-05T04:56:18.048188+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a curated collection of specialized capability definitions and execution skills tailored for AI coding assistants like Claude Code, GitHub Copilot, Cursor, and Windsurf.
-* Implemented primarily in Python to extend agentic workflows, automate complex development tasks, and enhance context-driven code generation.
-* Serves as an open-source framework for standardizing and sharing reusable functional extensions across multiple AI-powered integrated development environments.
+* Provides a curated collection of specialized skills designed to extend the capabilities of AI coding agents including Claude Code, GitHub Copilot, Cursor, and Windsurf.
+* Implemented primarily in Python to support advanced tool use, context management, and workflow automation for software development tasks.
+* Serves as an extensible framework for developers to integrate custom functional modules and operational heuristics into LLM-driven coding environments.
 
 ## Why It Matters
 

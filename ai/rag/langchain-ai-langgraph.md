@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/langgraph
-collected_at: '2026-09-03T10:17:37.840855+05:30'
-published_at: '2026-09-03T04:34:39Z'
+collected_at: '2026-12-05T04:58:23.179547+05:30'
+published_at: '2026-12-04T23:12:31Z'
 tags:
 - agents
 - github-repo
@@ -13,17 +13,17 @@ tags:
 - python
 - rag
 - workflows
-stars: 40960
+stars: 45833
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2023-08-09T18:33:12Z'
-pushed_at: '2026-09-03T00:38:34Z'
+pushed_at: '2026-12-04T22:46:06Z'
 resource_id: github:langchain-ai/langgraph
-first_seen: '2026-09-03T10:17:37.840855+05:30'
-last_seen: '2026-09-03T10:17:37.840855+05:30'
-last_checked: '2026-09-03T10:17:37.840855+05:30'
+first_seen: '2026-12-05T04:58:23.179547+05:30'
+last_seen: '2026-12-05T04:58:23.179547+05:30'
+last_checked: '2026-12-05T04:58:23.179547+05:30'
 health_score: 100
 ---
 
@@ -31,11 +31,9 @@ health_score: 100
 
 ## Summary
 
-- **Framework Purpose**: LangGraph is a Python-based open-source framework designed for building resilient, multi-agent AI systems with support for LLMs (OpenAI, Gemini), enterprise integrations, and RAG workflows.
-
-- **Key Features**: Implements stateful, graph-based agent orchestration using Pydantic for structured data handling, enabling complex multi-agent collaboration and resilient agent execution.
-
-- **Ecosystem Integration**: Part of the LangChain ecosystem, compatible with deepagents, enterprise tools, and generative AI models, with active development (last updated 2026-09-03).
+* Provides an orchestration framework specifically designed for building stateful, multi-agent LLM applications with cyclic graph topologies.
+* Features native persistence and checkpointing mechanisms to ensure fault tolerance, human-in-the-loop workflows, and agent execution resilience.
+* Integrates directly with Pydantic for strict state schema validation and seamlessly interfaces with the broader LangChain ecosystem.
 
 ## Why It Matters
 
@@ -44,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 40960
-- Forks: 6912
+- Stars: 45833
+- Forks: 7941
 - Language: Python
 - Topics: agents, ai, ai-agents, chatgpt, deepagents, enterprise, framework, gemini, generative-ai, langchain, langgraph, llm, multiagent, open-source, openai, pydantic, python, rag
-- Last Updated: 2026-09-03T04:34:39Z
+- Last Updated: 2026-12-04T23:12:31Z
 - License: MIT
 - Archived: No
 - Created At: 2023-08-09T18:33:12Z
-- Pushed At: 2026-09-03T00:38:34Z
+- Pushed At: 2026-12-04T22:46:06Z
 
 ## Possible Use Cases
 

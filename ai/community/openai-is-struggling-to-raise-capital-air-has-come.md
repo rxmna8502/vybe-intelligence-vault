@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: hackernews:openai-is-struggling-to-raise-capital-air-has-come
 first_seen: '2026-12-04T19:31:22.895902+05:30'
 last_seen: '2026-12-04T19:31:22.895902+05:30'
 last_checked: '2026-12-04T19:31:22.895902+05:30'
 health_score: 100
 ---
+
 
 # OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"
 

@@ -4,23 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/new-langgraphjs-project
-collected_at: '2026-11-14T01:33:39.319112+05:30'
-published_at: '2026-11-09T15:00:22Z'
+collected_at: '2026-12-05T04:58:18.224847+05:30'
+published_at: '2026-12-03T09:55:22Z'
 tags:
 - agents
 - github-repo
 - typescript
-stars: 78
+- workflows
+stars: 77
 language: TypeScript
 status: active
 license: MIT
 archived: false
 created_at: '2024-09-17T00:58:59Z'
-pushed_at: '2026-11-02T00:06:19Z'
+pushed_at: '2026-12-03T10:46:28Z'
 resource_id: github:langchain-ai/new-langgraphjs-project
-first_seen: '2026-11-14T01:33:39.319112+05:30'
-last_seen: '2026-11-14T01:33:39.319112+05:30'
-last_checked: '2026-11-14T01:33:39.319112+05:30'
+first_seen: '2026-12-05T04:58:18.224847+05:30'
+last_seen: '2026-12-05T04:58:18.224847+05:30'
+last_checked: '2026-12-05T04:58:18.224847+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Provides an empty project template for `langgraph.js` development.
-*   Implemented entirely in TypeScript, facilitating type-safe graph state management.
-*   Designed for rapid scaffolding of `langgraph` applications.
+* Provides a standardized TypeScript template for initializing new LangGraph.js applications and agentic workflows.
+* Configures structural foundations for building stateful, multi-actor applications using graph-based orchestration.
+* Includes baseline configuration and dependency setups tailored for LangGraph development in JavaScript/TypeScript environments.
 
 ## Why It Matters
 
@@ -39,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 78
-- Forks: 84
+- Stars: 77
+- Forks: 83
 - Language: TypeScript
 - Topics: langgraph, langgraph-js, langgraph-template
-- Last Updated: 2026-11-09T15:00:22Z
+- Last Updated: 2026-12-03T09:55:22Z
 - License: MIT
 - Archived: No
 - Created At: 2024-09-17T00:58:59Z
-- Pushed At: 2026-11-02T00:06:19Z
+- Pushed At: 2026-12-03T10:46:28Z
 
 ## Possible Use Cases
 

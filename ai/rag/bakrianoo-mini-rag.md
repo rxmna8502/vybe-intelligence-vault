@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bakrianoo/mini-rag
-collected_at: '2026-12-04T19:37:02.922838+05:30'
-published_at: '2026-12-02T10:19:55Z'
+collected_at: '2026-12-05T04:55:58.035694+05:30'
+published_at: '2026-12-04T15:51:56Z'
 tags:
 - github-repo
 - python
 - rag
-stars: 773
+stars: 774
 language: Python
 status: active
 license: Apache-2.0
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-02-27T13:39:48Z'
 pushed_at: '2025-08-15T05:41:12Z'
 resource_id: github:bakrianoo/mini-rag
-first_seen: '2026-12-04T19:37:02.922838+05:30'
-last_seen: '2026-12-04T19:37:02.922838+05:30'
-last_checked: '2026-12-04T19:37:02.922838+05:30'
+first_seen: '2026-12-05T04:55:58.035694+05:30'
+last_seen: '2026-12-05T04:55:58.035694+05:30'
+last_checked: '2026-12-05T04:55:58.035694+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an educational, step-by-step pipeline for building production-ready Retrieval-Augmented Generation (RAG) applications in Python.
-* Exposes system functionality via a FastAPI backend service designed for scalable GenAI integration.
-* Containerizes the entire architecture using Docker to ensure reproducible deployments and standardized execution environments.
+* Implements a modular, step-by-step educational architecture designed to teach production-ready Retrieval-Augmented Generation (RAG) system development in Python.
+* Integrates FastAPI to serve backend inference pipelines and orchestration endpoints for the generative AI models.
+* Containerizes the application stack utilizing Docker to ensure reproducible deployments and seamless environment parity.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: bakrianoo
-- Stars: 773
+- Stars: 774
 - Forks: 353
 - Language: Python
 - Topics: docker, education, fastapi, genai, python, rag
-- Last Updated: 2026-12-02T10:19:55Z
+- Last Updated: 2026-12-04T15:51:56Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-02-27T13:39:48Z

@@ -21,8 +21,10 @@ Hands-on projects are the only way to build real competency in agent orchestrati
 
 - [scotthavird/crewai-template](https://github.com/scotthavird/crewai-template)
 - [Tencent/AI-Infra-Guard](https://github.com/tencent/ai-infra-guard)
+- [vstorm-co/full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template)
 - [Azure/GenAIOps-project-template](https://github.com/Azure/GenAIOps-project-template)
-- [alvinreal/awesome-opensource-ai](https://github.com/alvinreal/awesome-opensource-ai)
+- [crewAIInc/awesome-crewai](https://github.com/crewAIInc/awesome-crewai)
+- [tonyzedginidze/awesome-opensource-ai](https://github.com/tonyzedginidze/awesome-opensource-ai)
 
 ## Best Learning Resources
 
@@ -38,4 +40,4 @@ Hands-on projects are the only way to build real competency in agent orchestrati
 
 ---
 
-*Last updated: 2026-12-04 19:55 IST*
+*Last updated: 2026-12-05 05:13 IST*

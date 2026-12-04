@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/malonge/RaGOO
-collected_at: '2026-12-04T19:35:37.815074+05:30'
+collected_at: '2026-12-05T04:54:32.962980+05:30'
 published_at: '2026-06-18T17:12:07Z'
 tags:
 - github-repo
 - python
 - rag
-- workflows
 stars: 173
 language: Python
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2018-02-01T16:24:07Z'
 pushed_at: '2021-05-30T18:18:23Z'
 resource_id: github:malonge/ragoo
-first_seen: '2026-12-04T19:35:37.815074+05:30'
-last_seen: '2026-12-04T19:35:37.815074+05:30'
-last_checked: '2026-12-04T19:35:37.815074+05:30'
+first_seen: '2026-12-05T04:54:32.962980+05:30'
+last_seen: '2026-12-05T04:54:32.962980+05:30'
+last_checked: '2026-12-05T04:54:32.962980+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Legacy bioinformatics tool designed for genome assembly scaffolding using a high-quality reference genome.
-* Implemented in Python for comparative genomics workflows to order and orient contigs.
-* Deprecated in favor of its successor, RagTag, for ongoing maintenance and support.
+* Employs Minimap2 for fast and accurate alignment of target genome assemblies against high-quality reference genomes to facilitate chromosome-level scaffolding.
+* Utilizes ordering and orientation information derived from structural alignments to order unplaced contigs and reconstruct pseudo-molecules.
+* Officially deprecated by the author in favor of its successor, RagTag, for ongoing genomic assembly and scaffolding tasks.
 
 ## Why It Matters
 

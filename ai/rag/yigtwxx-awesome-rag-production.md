@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Yigtwxx/awesome-rag-production
-collected_at: '2026-12-04T19:36:27.888098+05:30'
+collected_at: '2026-12-05T04:55:23.024058+05:30'
 published_at: '2026-12-02T19:30:08Z'
 tags:
 - github-repo
 - python
 - rag
-- workflows
 stars: 302
 language: Python
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2025-12-19T08:13:33Z'
 pushed_at: '2026-12-03T12:51:36Z'
 resource_id: github:yigtwxx/awesome-rag-production
-first_seen: '2026-12-04T19:36:27.888098+05:30'
-last_seen: '2026-12-04T19:36:27.888098+05:30'
-last_checked: '2026-12-04T19:36:27.888098+05:30'
+first_seen: '2026-12-05T04:55:23.024058+05:30'
+last_seen: '2026-12-05T04:55:23.024058+05:30'
+last_checked: '2026-12-05T04:55:23.024058+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of battle-tested tools, frameworks, and architectural patterns designed specifically for scaling Retrieval-Augmented Generation (RAG) systems to production.
-* Focuses on production-grade infrastructure components including enterprise vector databases, advanced embedding pipelines, and robust LLMOps orchestration.
-* Aggregates best practices for latency optimization, retrieval accuracy enhancement, and monitoring of large language model workflows in Python environments.
+* Provides a curated collection of production-grade tools, frameworks, and architectural best practices specifically for scaling Retrieval-Augmented Generation (RAG) systems.
+* Covers critical components of the RAG lifecycle including vector databases, embedding generation, orchestration frameworks (e.g., LangChain), and LLMOps monitoring.
+* Focuses on battle-tested Python ecosystems and machine learning pipelines designed for robust, enterprise-level generative AI deployments.
 
 ## Why It Matters
 

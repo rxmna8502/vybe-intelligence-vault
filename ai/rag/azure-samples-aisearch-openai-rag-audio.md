@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/aisearch-openai-rag-audio
-collected_at: '2026-12-04T19:36:22.989864+05:30'
+collected_at: '2026-12-05T04:55:18.127877+05:30'
 published_at: '2026-12-01T00:02:22Z'
 tags:
 - github-repo
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-09-19T22:36:40Z'
 pushed_at: '2026-12-04T00:14:18Z'
 resource_id: github:azure-samples/aisearch-openai-rag-audio
-first_seen: '2026-12-04T19:36:22.989864+05:30'
-last_seen: '2026-12-04T19:36:22.989864+05:30'
-last_checked: '2026-12-04T19:36:22.989864+05:30'
+first_seen: '2026-12-05T04:55:18.127877+05:30'
+last_seen: '2026-12-05T04:55:18.127877+05:30'
+last_checked: '2026-12-05T04:55:18.127877+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the VoiceRAG architectural pattern combining Azure AI Search retrieval with Azure OpenAI's `gpt-4o-realtime-preview` model for bidirectional, low-latency audio generative AI experiences.
-* Utilizes vector database indexing and retrieval-augmented generation to ground real-time voice model outputs in proprietary enterprise data.
-* Provisioned as an Azure Developer CLI (`azd`) template leveraging Python for rapid deployment of scalable cloud-based voice-enabled RAG applications.
+* Implements the VoiceRAG architectural pattern to facilitate low-latency, interactive voice-based generative AI experiences.
+* Integrates Azure AI Search as a vector database for Retrieval-Augmented Generation (RAG) pipelines.
+* Leverages the `gpt-4o-realtime-preview` model via Azure OpenAI for real-time audio processing and response generation.
 
 ## Why It Matters
 
@@ -42,7 +42,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Azure-Samples
 - Stars: 567
-- Forks: 356
+- Forks: 355
 - Language: Python
 - Topics: ai-azd-templates, azd-templates, azure, azure-ai-search, generative-ai, gpt, language-model, openai, rag, retrieval-augmented-generation, search, vector-database
 - Last Updated: 2026-12-01T00:02:22Z

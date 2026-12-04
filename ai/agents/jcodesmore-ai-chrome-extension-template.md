@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/JCodesMore/ai-chrome-extension-template
-collected_at: '2026-11-22T21:59:10.116467+05:30'
-published_at: '2026-11-20T04:25:44Z'
+collected_at: '2026-12-05T04:57:53.126092+05:30'
+published_at: '2026-12-04T22:58:29Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - javascript
-stars: 15
+stars: 16
 language: JavaScript
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-07-12T09:46:45Z'
 pushed_at: '2026-08-15T00:48:02Z'
 resource_id: github:jcodesmore/ai-chrome-extension-template
-first_seen: '2026-11-22T21:59:10.116467+05:30'
-last_seen: '2026-11-22T21:59:10.116467+05:30'
-last_checked: '2026-11-22T21:59:10.116467+05:30'
+first_seen: '2026-12-05T04:57:53.126092+05:30'
+last_seen: '2026-12-05T04:57:53.126092+05:30'
+last_checked: '2026-12-05T04:57:53.126092+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Autonomous AI agents orchestrate the complete Chrome extension development lifecycle, from planning and in-browser testing to iteration, packaging, and release.
-*   Utilizes AI models (e.g., Claude Code, Codex) to facilitate the generation and management of JavaScript-based Chrome extensions, targeting Manifest V3 (MV3).
-*   Offers a templated framework for automated, iterative development and deployment of browser extensions via an AI-driven dev loop.
+* Implements an autonomous development loop utilizing AI agents for planning, building, iterative testing in real browser environments, packaging, and release processes.
+* Designed specifically as a Manifest V3 (MV3) compliant Chrome extension development framework integrated with AI coding assistants like Claude Code and Codex.
+* Utilizes specialized agent skills and templated JavaScript architecture to streamline the end-to-end creation and deployment of AI-powered browser extensions.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: JCodesMore
-- Stars: 15
+- Stars: 16
 - Forks: 5
 - Language: JavaScript
 - Topics: ai-agents, chrome-extension, claude-code, codex, mv3, skills, template
-- Last Updated: 2026-11-20T04:25:44Z
+- Last Updated: 2026-12-04T22:58:29Z
 - License: MIT
 - Archived: No
 - Created At: 2026-07-12T09:46:45Z

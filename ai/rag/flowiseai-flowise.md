@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FlowiseAI/Flowise
-collected_at: '2026-09-04T04:14:33.372048+05:30'
-published_at: '2026-09-03T22:16:00Z'
+collected_at: '2026-12-05T04:57:48.159682+05:30'
+published_at: '2026-12-04T21:34:41Z'
 tags:
 - agents
 - frontend_ui
@@ -15,7 +15,7 @@ tags:
 - scripts
 - typescript
 - workflows
-stars: 55408
+stars: 55599
 language: TypeScript
 status: active
 license: NOASSERTION
@@ -23,9 +23,9 @@ archived: true
 created_at: '2023-03-31T12:23:09Z'
 pushed_at: '2026-08-13T12:38:19Z'
 resource_id: github:flowiseai/flowise
-first_seen: '2026-09-04T04:14:33.372048+05:30'
-last_seen: '2026-09-04T04:14:33.372048+05:30'
-last_checked: '2026-09-04T04:14:33.372048+05:30'
+first_seen: '2026-12-05T04:57:48.159682+05:30'
+last_seen: '2026-12-05T04:57:48.159682+05:30'
+last_checked: '2026-12-05T04:57:48.159682+05:30'
 health_score: 100
 ---
 
@@ -33,11 +33,9 @@ health_score: 100
 
 ## Summary
 
-- **Visual AI Agent Builder**: Open-source, low/no-code TypeScript framework for constructing AI agents and multi-agent systems with drag-and-drop workflows, leveraging LangChain and large language models (LLMs) like OpenAI.
-
-- **Multi-Model & RAG Integration**: Supports retrieval-augmented generation (RAG), multi-agent collaboration, and seamless integration with various LLMs, APIs, and vector databases for dynamic workflow automation.
-
-- **React-Based UI & Extensible**: Built with React and TypeScript, enabling custom node development, plugin support, and deployment flexibility across environments (e.g., Docker, cloud).
+* Provides a low-code, visual drag-and-drop interface built with React and TypeScript for orchestrating LLM workflows, Retrieval-Augmented Generation (RAG) pipelines, and multi-agent systems.
+* Integrates directly with LangChain to abstract complex programmatic agentic interactions, chains, and memory management into modular, visual components.
+* Facilitates rapid prototyping and deployment of customized AI chatbots and automated agentic workflows using various LLM providers and vector databases.
 
 ## Why It Matters
 
@@ -46,11 +44,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: FlowiseAI
-- Stars: 55408
-- Forks: 24972
+- Stars: 55599
+- Forks: 25085
 - Language: TypeScript
 - Topics: agentic-ai, agentic-workflow, agents, artificial-intelligence, chatbot, chatgpt, javascript, langchain, large-language-models, low-code, multiagent-systems, no-code, openai, rag, react, typescript, workflow-automation
-- Last Updated: 2026-09-03T22:16:00Z
+- Last Updated: 2026-12-04T21:34:41Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2023-03-31T12:23:09Z

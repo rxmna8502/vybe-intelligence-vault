@@ -14,16 +14,16 @@ authors:
 - Yikai Guo
 - Qi-Ka Lin
 - Yu Feng
-- Ze-min Kuang
+- Ze-Min Kuang
 - Mei-Na Song
 - Yifan Zhu
 - A. Lưu
 year: 2025
-citation_count: 109
+citation_count: 118
 code_url: None
 stars: N/A
 published_at: '2025-01-01T00:00:00Z'
-collected_at: '2026-11-16T12:13:42.617105+05:30'
+collected_at: '2026-12-05T04:53:33.346946+05:30'
 tags:
 - augmented
 - generation
@@ -34,8 +34,8 @@ tags:
 status: active
 resource_id: blog:hypergraphrag-retrieval-augmented-generation-via-h
 first_seen: '2026-07-19T16:15:03.004015+05:30'
-last_seen: '2026-11-16T12:13:42.617105+05:30'
-last_checked: '2026-11-16T12:13:42.617105+05:30'
+last_seen: '2026-12-05T04:53:33.346946+05:30'
+last_checked: '2026-12-05T04:53:33.346946+05:30'
 health_score: 100
 ---
 
@@ -51,9 +51,9 @@ Academic research paper tracking. Focuses on breakthroughs, frameworks, evaluati
 
 ## Paper Metadata
 
-- Authors: Hao-Ran Luo, E. Haihong, Guan-Ting Chen, Yan-Dan Zheng, Xiao-Bao Wu, Yikai Guo, Qi-Ka Lin, Yu Feng, Ze-min Kuang, Mei-Na Song, Yifan Zhu, A. Lưu
+- Authors: Hao-Ran Luo, E. Haihong, Guan-Ting Chen, Yan-Dan Zheng, Xiao-Bao Wu, Yikai Guo, Qi-Ka Lin, Yu Feng, Ze-Min Kuang, Mei-Na Song, Yifan Zhu, A. Lưu
 - Publication Year: 2025
-- Citation Count: 109
+- Citation Count: 118
 - Paper Link: https://semanticscholar.org/paper/f9aae0a851d4c58eebad0f48d4324f1bdb7232d4
 - Code Link: None
 - Code Stars: N/A

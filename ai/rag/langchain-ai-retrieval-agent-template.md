@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/retrieval-agent-template
-collected_at: '2026-11-27T19:39:45.054440+05:30'
+collected_at: '2026-12-05T04:58:23.256585+05:30'
 published_at: '2026-11-15T13:07:32Z'
 tags:
 - agents
@@ -18,11 +18,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2024-08-21T20:47:35Z'
-pushed_at: '2026-11-25T08:46:29Z'
+pushed_at: '2026-11-27T17:25:28Z'
 resource_id: github:langchain-ai/retrieval-agent-template
-first_seen: '2026-11-27T19:39:45.054440+05:30'
-last_seen: '2026-11-27T19:39:45.054440+05:30'
-last_checked: '2026-11-27T19:39:45.054440+05:30'
+first_seen: '2026-12-05T04:58:23.256585+05:30'
+last_seen: '2026-12-05T04:58:23.256585+05:30'
+last_checked: '2026-12-05T04:58:23.256585+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-*   Python-based template for `langgraph`-driven retrieval agents.
-*   Leverages `langgraph` for orchestrating complex agentic workflows.
-*   Provides a foundational `langgraph-template` for rapid development of LLM-powered retrieval systems.
+* Implements a stateful retrieval agent architecture utilizing Python and the LangGraph framework for orchestrating complex LLM workflows.
+* Provides a standardized project structure optimized for retrieval-augmented generation (RAG) applications using LangGraph templates.
+* Facilitates cyclical graph execution models for agentic search, document grading, and iterative answer synthesis.
 
 ## Why It Matters
 
@@ -42,14 +42,14 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: langchain-ai
 - Stars: 183
-- Forks: 56
+- Forks: 57
 - Language: Python
 - Topics: langgraph, langgraph-python, langgraph-template
 - Last Updated: 2026-11-15T13:07:32Z
 - License: MIT
 - Archived: No
 - Created At: 2024-08-21T20:47:35Z
-- Pushed At: 2026-11-25T08:46:29Z
+- Pushed At: 2026-11-27T17:25:28Z
 
 ## Possible Use Cases
 

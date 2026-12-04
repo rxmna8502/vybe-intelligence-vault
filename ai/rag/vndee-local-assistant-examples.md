@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vndee/local-assistant-examples
-collected_at: '2026-12-04T19:36:22.879930+05:30'
+collected_at: '2026-12-05T04:55:18.009766+05:30'
 published_at: '2026-11-29T04:50:49Z'
 tags:
 - github-repo
@@ -12,6 +12,7 @@ tags:
 - models
 - python
 - rag
+- workflows
 stars: 410
 language: Python
 status: active
@@ -20,9 +21,9 @@ archived: false
 created_at: '2023-11-30T15:51:33Z'
 pushed_at: '2025-10-20T09:08:40Z'
 resource_id: github:vndee/local-assistant-examples
-first_seen: '2026-12-04T19:36:22.879930+05:30'
-last_seen: '2026-12-04T19:36:22.879930+05:30'
-last_checked: '2026-12-04T19:36:22.879930+05:30'
+first_seen: '2026-12-05T04:55:18.009766+05:30'
+last_seen: '2026-12-05T04:55:18.009766+05:30'
+last_checked: '2026-12-05T04:55:18.009766+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a local Retrieval-Augmented Generation (RAG) ChatPDF pipeline utilizing LangChain and Ollama for execution entirely on-device.
-* Leverages open-source Large Language Models (LLMs) and local embedding models to process and query documents without external API dependencies.
-* Provides reference architectures for deploying privacy-first, offline-capable conversational AI assistants over custom document stores.
+* Implements a local Retrieval-Augmented Generation (RAG) pipeline to process and query PDF documents privately without external API dependencies.
+* Utilizes LangChain for orchestrating document loading, text splitting, vector embeddings, and context retrieval workflows.
+* Integrates with Ollama to execute open-source Large Language Models (LLMs) locally for inference and response generation.
 
 ## Why It Matters
 

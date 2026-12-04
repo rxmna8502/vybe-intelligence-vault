@@ -4,14 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TheAgentCompany/TheAgentCompany
-collected_at: '2026-10-21T19:32:04.506496+05:30'
-published_at: '2026-10-21T06:32:06Z'
+collected_at: '2026-12-05T04:57:23.093135+05:30'
+published_at: '2026-12-04T21:10:42Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - python
-stars: 800
+- workflows
+stars: 832
 language: Python
 status: active
 license: MIT
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-03-11T09:08:11Z'
 pushed_at: '2025-11-17T20:31:16Z'
 resource_id: github:theagentcompany/theagentcompany
-first_seen: '2026-10-21T19:32:04.506496+05:30'
-last_seen: '2026-10-21T19:32:04.506496+05:30'
-last_checked: '2026-10-21T19:32:04.506496+05:30'
+first_seen: '2026-12-05T04:57:23.093135+05:30'
+last_seen: '2026-12-05T04:57:23.093135+05:30'
+last_checked: '2026-12-05T04:57:23.093135+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-*   Provides an AI agent benchmark within a simulated software company environment.
-*   Implemented in Python, focusing on evaluating LLM-driven agent performance.
-*   Serves as a research benchmark for agentic AI systems in complex, interactive tasks.
+* Provides a comprehensive evaluation benchmark for AI agents operating within a fully simulated enterprise software company environment.
+* Features end-to-end tasks designed to measure autonomous agent performance across complex, multi-step software development and business workflows.
+* Implements a Python-based infrastructure tailored for analyzing large language model capabilities in realistic organizational scenarios.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: TheAgentCompany
-- Stars: 800
-- Forks: 127
+- Stars: 832
+- Forks: 133
 - Language: Python
 - Topics: agent, ai, ai-benchmark, ai-research, benchmark, llm
-- Last Updated: 2026-10-21T06:32:06Z
+- Last Updated: 2026-12-04T21:10:42Z
 - License: MIT
 - Archived: No
 - Created At: 2024-03-11T09:08:11Z

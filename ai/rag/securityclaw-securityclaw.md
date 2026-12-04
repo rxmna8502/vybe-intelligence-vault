@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/SecurityClaw/SecurityClaw
-collected_at: '2026-12-04T19:36:52.968055+05:30'
+collected_at: '2026-12-05T04:55:48.063284+05:30'
 published_at: '2026-12-02T14:45:40Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-03-03T04:38:03Z'
 pushed_at: '2026-10-19T15:39:16Z'
 resource_id: github:securityclaw/securityclaw
-first_seen: '2026-12-04T19:36:52.968055+05:30'
-last_seen: '2026-12-04T19:36:52.968055+05:30'
-last_checked: '2026-12-04T19:36:52.968055+05:30'
+first_seen: '2026-12-05T04:55:48.063284+05:30'
+last_seen: '2026-12-05T04:55:48.063284+05:30'
+last_checked: '2026-12-05T04:55:48.063284+05:30'
 health_score: 100
 ---
 
@@ -30,8 +30,8 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular, skill-based autonomous SOC agent architecture that ingests security telemetry from OpenSearch and Elasticsearch data stores.
-* Utilizes Retrieval-Augmented Generation (RAG) to maintain a persistent behavioral memory for contextualizing historical threat data.
+* Implements a modular, skill-based autonomous SOC agent architecture that continuously monitors and ingests telemetry data from OpenSearch and Elasticsearch clusters.
+* Utilizes a Retrieval-Augmented Generation (RAG) pipeline to construct and query long-term behavioral memory for contextual threat intelligence.
 * Employs Large Language Models (LLMs) to perform real-time anomaly validation, threat detection, and automated threat hunting.
 
 ## Why It Matters

@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/olegnazarov/rag-security-scanner
-collected_at: '2026-12-04T19:36:52.944204+05:30'
+collected_at: '2026-12-05T04:55:48.050452+05:30'
 published_at: '2026-11-29T17:11:49Z'
 tags:
+- benchmark
 - github-repo
 - openai
 - python
@@ -19,9 +20,9 @@ archived: false
 created_at: '2025-07-15T14:16:25Z'
 pushed_at: '2025-09-14T06:39:55Z'
 resource_id: github:olegnazarov/rag-security-scanner
-first_seen: '2026-12-04T19:36:52.944204+05:30'
-last_seen: '2026-12-04T19:36:52.944204+05:30'
-last_checked: '2026-12-04T19:36:52.944204+05:30'
+first_seen: '2026-12-05T04:55:48.050452+05:30'
+last_seen: '2026-12-05T04:55:48.050452+05:30'
+last_checked: '2026-12-05T04:55:48.050452+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Automated vulnerability scanner specifically designed to detect critical security flaws in Retrieval-Augmented Generation (RAG) pipelines, LLM-powered applications, and AI chat systems.
-* Integrates standardized security testing frameworks (such as OWASP top vulnerabilities for LLMs) to execute automated penetration testing and red-teaming scenarios.
-* Evaluates AI components against prompt injection, unauthorized data retrieval, and contextual security boundary bypasses using Python-based audit routines.
+* Automated penetration testing and security auditing tool specifically designed to identify critical vulnerabilities in Retrieval-Augmented Generation (RAG) and LLM-powered applications.
+* Evaluates artificial intelligence architectures against established security benchmarks, including the OWASP Top 10 for Large Language Models.
+* Detects and assesses specialized threat vectors such as prompt injection, data exfiltration, and unauthorized knowledge retrieval bypasses.
 
 ## Why It Matters
 

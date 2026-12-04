@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/DEEP-PolyU/Awesome-GraphRAG
-collected_at: '2026-12-04T19:36:37.993895+05:30'
+collected_at: '2026-12-05T04:55:33.064727+05:30'
 published_at: '2026-12-03T09:18:25Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-10-21T08:29:58Z'
 pushed_at: '2026-06-02T12:52:38Z'
 resource_id: github:deep-polyu/awesome-graphrag
-first_seen: '2026-12-04T19:36:37.993895+05:30'
-last_seen: '2026-12-04T19:36:37.993895+05:30'
-last_checked: '2026-12-04T19:36:37.993895+05:30'
+first_seen: '2026-12-05T04:55:33.064727+05:30'
+last_seen: '2026-12-05T04:55:33.064727+05:30'
+last_checked: '2026-12-05T04:55:33.064727+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating comprehensive research papers, architectural surveys, and academic literature on graph-based retrieval-augmented generation (GraphRAG).
-* Compilation of standardized evaluation benchmarks designed to assess the performance of knowledge graph-enhanced large language models.
-* Directory of open-source projects and implementations leveraging structured graph topologies to optimize context retrieval for LLMs.
+* Curated repository aggregating academic surveys, research papers, evaluation benchmarks, and open-source implementations for graph-based retrieval-augmented generation (GraphRAG).
+* Focuses on integrating knowledge graphs with large language models to enhance contextual retrieval, reasoning, and factual accuracy beyond traditional vector-based RAG methods.
+* Actively maintained resource tracking cutting-edge developments in structured knowledge integration for LLM architectures.
 
 ## Why It Matters
 

@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Tencent/WeKnora
-collected_at: '2026-12-04T19:36:12.934571+05:30'
-published_at: '2026-12-04T14:00:08Z'
+collected_at: '2026-12-05T04:55:08.084868+05:30'
+published_at: '2026-12-04T22:54:24Z'
 tags:
 - agents
 - benchmark
@@ -15,18 +15,17 @@ tags:
 - models
 - openai
 - rag
-- workflows
-stars: 38849
+stars: 38861
 language: Go
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2025-07-22T08:01:23Z'
-pushed_at: '2026-12-04T13:13:22Z'
+pushed_at: '2026-12-04T19:21:57Z'
 resource_id: github:tencent/weknora
-first_seen: '2026-12-04T19:36:12.934571+05:30'
-last_seen: '2026-12-04T19:36:12.934571+05:30'
-last_checked: '2026-12-04T19:36:12.934571+05:30'
+first_seen: '2026-12-05T04:55:08.084868+05:30'
+last_seen: '2026-12-05T04:55:08.084868+05:30'
+last_checked: '2026-12-05T04:55:08.084868+05:30'
 health_score: 100
 ---
 
@@ -34,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source, multi-tenant knowledge platform in Go that converts raw documents into queryable RAG systems, autonomous reasoning agents, and self-maintaining wikis.
-* Features integrated vector search, semantic search, and reranking capabilities supporting multiple LLM and embedding backends including Ollama and OpenAI.
-* Provides extensible architecture with support for DSH plugins, automated evaluation pipelines, and advanced chatbot question-answering workflows.
+* Implements an open-source Retrieval-Augmented Generation (RAG) and knowledge platform that converts unstructured raw documents into queryable vector spaces, supporting semantic search and reranking.
+* Features autonomous reasoning agent capabilities combined with a self-maintaining Wiki architecture to dynamically update and manage knowledge bases.
+* Built using Go with a multi-tenant design, integrating native support for popular LLM backends (such as OpenAI and Ollama) and extensible vector-search mechanisms.
 
 ## Why It Matters
 
@@ -45,15 +44,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Tencent
-- Stars: 38849
+- Stars: 38861
 - Forks: 5502
 - Language: Go
 - Topics: agent, agentic, ai, chatbot, dsh-plugin, embeddings, evaluation, generative-ai, golang, knowledge-base, llm, multi-tenant, ollama, openai, question-answering, rag, reranking, semantic-search, vector-search, wiki
-- Last Updated: 2026-12-04T14:00:08Z
+- Last Updated: 2026-12-04T22:54:24Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-07-22T08:01:23Z
-- Pushed At: 2026-12-04T13:13:22Z
+- Pushed At: 2026-12-04T19:21:57Z
 
 ## Possible Use Cases
 

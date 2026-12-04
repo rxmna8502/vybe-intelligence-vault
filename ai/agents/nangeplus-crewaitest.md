@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NanGePlus/CrewAITest
-collected_at: '2026-11-30T14:13:44.283926+05:30'
-published_at: '2026-11-30T02:17:49Z'
+collected_at: '2026-12-05T04:58:48.175459+05:30'
+published_at: '2026-12-04T08:54:52Z'
 tags:
 - agents
 - github-repo
@@ -14,16 +14,16 @@ tags:
 - openai
 - python
 - workflows
-stars: 408
+stars: 409
 language: Python
 status: active
 archived: false
 created_at: '2024-09-11T02:58:44Z'
 pushed_at: '2024-10-20T14:37:28Z'
 resource_id: github:nangeplus/crewaitest
-first_seen: '2026-11-30T14:13:44.283926+05:30'
-last_seen: '2026-11-30T14:13:44.283926+05:30'
-last_checked: '2026-11-30T14:13:44.283926+05:30'
+first_seen: '2026-12-05T04:58:48.175459+05:30'
+last_seen: '2026-12-05T04:58:48.175459+05:30'
+last_checked: '2026-12-05T04:58:48.175459+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-*   Implements a multi-agent collaboration application using CrewAI, exposed as an API service via FastAPI.
-*   Supports heterogeneous LLM backends, including OpenAI GPT, domestic Chinese large models, and local Ollama instances.
-*   Provides an API gateway for orchestrated multi-agent workflows, facilitating external service integration and consumption.
+* Integrates CrewAI multi-agent orchestration frameworks with FastAPI to expose automated agent workflows as external RESTful APIs.
+* Implements a flexible LLM backend abstraction layer supporting OpenAI GPT models, domestic Chinese large language models, and local deployments via Ollama.
+* Provides a Python-based production template for orchestrating collaborative AI agent tasks within microservice architectures.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: NanGePlus
-- Stars: 408
+- Stars: 409
 - Forks: 93
 - Language: Python
 - Topics: None
-- Last Updated: 2026-11-30T02:17:49Z
+- Last Updated: 2026-12-04T08:54:52Z
 - Archived: No
 - Created At: 2024-09-11T02:58:44Z
 - Pushed At: 2024-10-20T14:37:28Z

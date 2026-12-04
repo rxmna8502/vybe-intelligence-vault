@@ -8,16 +8,16 @@ authors:
 - Satyapriya Krishna
 - Kalpesh Krishna
 - An-had Mohananey
-- S. Schwarcz
+- Steven Schwarcz
 - Adam Stambler
 - Shyam Upadhyay
 - Manaal Faruqui
 year: 2024
-citation_count: 221
+citation_count: 230
 code_url: None
 stars: N/A
 published_at: '2024-01-01T00:00:00Z'
-collected_at: '2026-11-16T12:13:42.617089+05:30'
+collected_at: '2026-12-05T04:53:33.346921+05:30'
 tags:
 - augmented
 - benchmark
@@ -31,8 +31,8 @@ tags:
 status: active
 resource_id: blog:fact-fetch-and-reason-a-unified-evaluation-of-retr
 first_seen: '2026-11-13T17:53:24.367529+05:30'
-last_seen: '2026-11-16T12:13:42.617089+05:30'
-last_checked: '2026-11-16T12:13:42.617089+05:30'
+last_seen: '2026-12-05T04:53:33.346921+05:30'
+last_checked: '2026-12-05T04:53:33.346921+05:30'
 health_score: 100
 ---
 
@@ -48,9 +48,9 @@ Academic research paper tracking. Focuses on breakthroughs, frameworks, evaluati
 
 ## Paper Metadata
 
-- Authors: Satyapriya Krishna, Kalpesh Krishna, An-had Mohananey, S. Schwarcz, Adam Stambler, Shyam Upadhyay, Manaal Faruqui
+- Authors: Satyapriya Krishna, Kalpesh Krishna, An-had Mohananey, Steven Schwarcz, Adam Stambler, Shyam Upadhyay, Manaal Faruqui
 - Publication Year: 2024
-- Citation Count: 221
+- Citation Count: 230
 - Paper Link: https://semanticscholar.org/paper/46ff7e02fd4ff5fdfb9f85bc7071725b8089061f
 - Code Link: None
 - Code Stars: N/A

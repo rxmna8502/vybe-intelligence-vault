@@ -4,10 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gomate-community/awesome-papers-for-rag
-collected_at: '2026-12-04T19:36:42.956372+05:30'
+collected_at: '2026-12-05T04:55:38.136148+05:30'
 published_at: '2026-11-21T17:27:02Z'
 tags:
 - github-repo
+- hackernews
 - paper
 - python
 - rag
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-02-23T08:38:47Z'
 pushed_at: '2025-10-31T14:16:08Z'
 resource_id: github:gomate-community/awesome-papers-for-rag
-first_seen: '2026-12-04T19:36:42.956372+05:30'
-last_seen: '2026-12-04T19:36:42.956372+05:30'
-last_checked: '2026-12-04T19:36:42.956372+05:30'
+first_seen: '2026-12-05T04:55:38.136148+05:30'
+last_seen: '2026-12-05T04:55:38.136148+05:30'
+last_checked: '2026-12-05T04:55:38.136148+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive research repository focused exclusively on Retrieval-Augmented Generation (RAG) methodologies and architectures.
-* Serves as an academic reference guide tracking state-of-the-art advancements in information retrieval and generative AI paradigms.
-* Maintained via the gomate-community to support practitioners and researchers in implementing and optimizing RAG pipelines.
+* Curated collection of academic literature and advanced technical resources focused specifically on Retrieval-Augmented Generation (RAG) paradigms.
+* Provides structured categorization of research papers covering core retrieval mechanisms, generation strategies, and optimization techniques.
+* Serves as an open-source reference repository maintained via Python ecosystem standards for researchers and engineers building knowledge-intensive LLM systems.
 
 ## Why It Matters
 

@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/crewAIInc/crewAI-tools
-collected_at: '2026-11-29T19:08:20.064565+05:30'
-published_at: '2026-11-27T17:56:26Z'
+collected_at: '2026-12-05T04:58:43.217990+05:30'
+published_at: '2026-12-04T08:53:05Z'
 tags:
 - agents
 - github-repo
@@ -19,9 +19,9 @@ archived: true
 created_at: '2024-01-11T17:29:13Z'
 pushed_at: '2025-10-23T18:08:34Z'
 resource_id: github:crewaiinc/crewai-tools
-first_seen: '2026-11-29T19:08:20.064565+05:30'
-last_seen: '2026-11-29T19:08:20.064565+05:30'
-last_checked: '2026-11-29T19:08:20.064565+05:30'
+first_seen: '2026-12-05T04:58:43.217990+05:30'
+last_seen: '2026-12-05T04:58:43.217990+05:30'
+last_checked: '2026-12-05T04:58:43.217990+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Provides a Python-based framework for extending CrewAI agent capabilities through modular tools.
-*   Facilitates the integration of external functionalities into CrewAI workflows via a dedicated tool ecosystem.
-*   Serves as the official `crewAI-tools` repository, enabling capability augmentation for AI agents within the CrewAI framework.
+* Provides modular Python toolsets designed to natively extend the execution and operational capabilities of CrewAI autonomous agents.
+* Integrates diverse external data sources, APIs, and computational workflows to enhance agentic task completion.
+* Implements standardized interfaces for seamless orchestration and dependency management within multi-agent architectures.
 
 ## Why It Matters
 
@@ -41,10 +41,10 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: crewAIInc
 - Stars: 1486
-- Forks: 558
+- Forks: 557
 - Language: Python
 - Topics: ai, aiagents, crewai, crewai-tools
-- Last Updated: 2026-11-27T17:56:26Z
+- Last Updated: 2026-12-04T08:53:05Z
 - License: MIT
 - Archived: Yes
 - Created At: 2024-01-11T17:29:13Z

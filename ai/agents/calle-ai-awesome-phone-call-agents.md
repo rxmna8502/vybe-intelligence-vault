@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/CALLE-AI/awesome-phone-call-agents
-collected_at: '2026-11-26T19:42:22.689531+05:30'
+collected_at: '2026-12-05T04:56:48.090666+05:30'
 published_at: '2026-11-26T10:59:59Z'
 tags:
 - agents
@@ -16,11 +16,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2026-05-08T06:45:28Z'
-pushed_at: '2026-11-14T09:36:27Z'
+pushed_at: '2026-11-28T02:14:38Z'
 resource_id: github:calle-ai/awesome-phone-call-agents
-first_seen: '2026-11-26T19:42:22.689531+05:30'
-last_seen: '2026-11-26T19:42:22.689531+05:30'
-last_checked: '2026-11-26T19:42:22.689531+05:30'
+first_seen: '2026-12-05T04:56:48.090666+05:30'
+last_seen: '2026-12-05T04:56:48.090666+05:30'
+last_checked: '2026-12-05T04:56:48.090666+05:30'
 health_score: 100
 ---
 
@@ -28,7 +28,7 @@ health_score: 100
 
 ## Summary
 
-*   Offers portable AI agent skills, applications, and examples specifically for phone call interactions.
+* Provides portable phone-call agent skills, applications, examples, adapters, and scheduler recipes implemented in
 
 ## Why It Matters
 
@@ -38,14 +38,14 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: CALLE-AI
 - Stars: 118
-- Forks: 506
+- Forks: 509
 - Language: TypeScript
 - Topics: None
 - Last Updated: 2026-11-26T10:59:59Z
 - License: MIT
 - Archived: No
 - Created At: 2026-05-08T06:45:28Z
-- Pushed At: 2026-11-14T09:36:27Z
+- Pushed At: 2026-11-28T02:14:38Z
 
 ## Possible Use Cases
 

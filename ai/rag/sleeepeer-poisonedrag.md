@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/sleeepeer/PoisonedRAG
-collected_at: '2026-12-04T19:36:52.925848+05:30'
+collected_at: '2026-12-05T04:55:48.018932+05:30'
 published_at: '2026-12-04T03:32:04Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-02-09T04:25:56Z'
 pushed_at: '2026-01-27T15:29:32Z'
 resource_id: github:sleeepeer/poisonedrag
-first_seen: '2026-12-04T19:36:52.925848+05:30'
-last_seen: '2026-12-04T19:36:52.925848+05:30'
-last_checked: '2026-12-04T19:36:52.925848+05:30'
+first_seen: '2026-12-05T04:55:48.018932+05:30'
+last_seen: '2026-12-05T04:55:48.018932+05:30'
+last_checked: '2026-12-05T04:55:48.018932+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Demonstrates knowledge corruption attacks targeting Retrieval-Augmented Generation (RAG) pipelines in Large Language Models.
-* Evaluates vulnerabilities where malicious text injected into retrieved documents manipulates the LLM's downstream generation.
-* Provides an empirical framework (accepted at USENIX Security 2025) for assessing the security limits of trustworthy AI architectures.
+* Implements PoisonedRAG, a knowledge corruption attack framework targeting Retrieval-Augmented Generation (RAG) systems presented at USENIX Security 2025.
+* Evaluates vulnerabilities in Large Language Model (LLM) pipelines by injecting malicious documents into retrieval corpora to manipulate downstream generation outputs.
+* Explores adversarial robustness and security risks in trustworthy AI architectures using Python-based machine learning components.
 
 ## Why It Matters
 

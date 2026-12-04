@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/PacktPublishing/LLM-Engineers-Handbook
-collected_at: '2026-12-04T19:36:27.940976+05:30'
-published_at: '2026-12-03T17:41:43Z'
+collected_at: '2026-12-05T04:55:23.054521+05:30'
+published_at: '2026-12-04T22:04:26Z'
 tags:
 - benchmark
 - github-repo
 - models
 - python
 - rag
-stars: 5459
+stars: 5460
 language: Python
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-04-09T10:56:03Z'
 pushed_at: '2026-04-22T08:25:03Z'
 resource_id: github:packtpublishing/llm-engineers-handbook
-first_seen: '2026-12-04T19:36:27.940976+05:30'
-last_seen: '2026-12-04T19:36:27.940976+05:30'
-last_checked: '2026-12-04T19:36:27.940976+05:30'
+first_seen: '2026-12-05T04:55:23.054521+05:30'
+last_seen: '2026-12-05T04:55:23.054521+05:30'
+last_checked: '2026-12-05T04:55:23.054521+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an end-to-end Python implementation framework covering foundational Large Language Model concepts, advanced Retrieval-Augmented Generation (RAG) architectures, and domain-specific fine-tuning pipelines.
-* Implements rigorous LLM evaluation methodologies and MLOps best practices for monitoring, managing, and governing generative AI systems in production.
-* Details scalable deployment strategies for pushing advanced LLM and RAG applications directly to Amazon Web Services (AWS) using modern infrastructure tooling.
+* Comprehensive Python-based guide covering the end-to-end lifecycle of large language models, from fundamental concepts to advanced Retrieval-Augmented Generation (RAG) architectures.
+* Implements robust LLMOps and MLOps best practices for systematic model evaluation, distributed fine-tuning, and scalable machine learning system design.
+* Details production-grade deployment strategies for migrating generative AI applications to AWS infrastructure.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: PacktPublishing
-- Stars: 5459
+- Stars: 5460
 - Forks: 1350
 - Language: Python
 - Topics: aws, fine-tuning-llm, genai, llm, llm-evaluation, llmops, ml-system-design, mlops, rag
-- Last Updated: 2026-12-03T17:41:43Z
+- Last Updated: 2026-12-04T22:04:26Z
 - License: MIT
 - Archived: No
 - Created At: 2024-04-09T10:56:03Z

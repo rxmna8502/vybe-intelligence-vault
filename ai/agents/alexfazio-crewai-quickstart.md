@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/alexfazio/crewAI-quickstart
-collected_at: '2026-11-17T19:11:26.534046+05:30'
-published_at: '2026-11-17T03:25:41Z'
+collected_at: '2026-12-05T04:58:48.146852+05:30'
+published_at: '2026-11-30T09:14:35Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - workflows
-stars: 427
+stars: 426
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-04-23T16:55:59Z'
 pushed_at: '2024-09-25T16:24:38Z'
 resource_id: github:alexfazio/crewai-quickstart
-first_seen: '2026-11-17T19:11:26.534046+05:30'
-last_seen: '2026-11-17T19:11:26.534046+05:30'
-last_checked: '2026-11-17T19:11:26.534046+05:30'
+first_seen: '2026-12-05T04:58:48.146852+05:30'
+last_seen: '2026-12-05T04:58:48.146852+05:30'
+last_checked: '2026-12-05T04:58:48.146852+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Provides practical implementations of CrewAI's agentic workflows.
-*   Showcases effective integration and utilization of CrewAI tools within multi-agent systems.
-*   Offers Jupyter Notebook-based cookbooks and recipes for rapid prototyping and learning of agentic patterns.
+* Provides a collection of Jupyter Notebooks, cookbooks, and recipes demonstrating agentic workflow implementations using the CrewAI framework.
+* Showcases practical applications and integrations of custom tools for multi-agent orchestration.
+* Serves as an educational quickstart resource for developing autonomous AI agent crews.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: alexfazio
-- Stars: 427
-- Forks: 75
+- Stars: 426
+- Forks: 76
 - Language: Jupyter Notebook
 - Topics: agents, cookbook, crewai
-- Last Updated: 2026-11-17T03:25:41Z
+- Last Updated: 2026-11-30T09:14:35Z
 - License: MIT
 - Archived: No
 - Created At: 2024-04-23T16:55:59Z

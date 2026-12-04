@@ -15,13 +15,14 @@ tags:
 - ai
 - hackernews
 - reddit
-status: active
+status: inactive
 resource_id: hackernews:google-sent-me-to-collections-gcp-s-20-min-ai-aler
 first_seen: '2026-12-04T19:31:19.181323+05:30'
 last_seen: '2026-12-04T19:31:19.181323+05:30'
 last_checked: '2026-12-04T19:31:19.181323+05:30'
 health_score: 100
 ---
+
 
 # Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)
 

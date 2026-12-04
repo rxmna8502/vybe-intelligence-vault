@@ -4,13 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/lgesuellip/langgraph-whatsapp-agent
-collected_at: '2026-09-03T01:02:36.471058+05:30'
-published_at: '2026-08-16T03:40:13Z'
+collected_at: '2026-12-05T04:58:23.130652+05:30'
+published_at: '2026-11-18T09:49:18Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 240
+stars: 243
 language: Python
 status: active
 license: Apache-2.0
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-04-11T15:05:10Z'
 pushed_at: '2025-06-10T19:14:06Z'
 resource_id: github:lgesuellip/langgraph-whatsapp-agent
-first_seen: '2026-09-03T01:02:36.471058+05:30'
-last_seen: '2026-09-03T01:02:36.471058+05:30'
-last_checked: '2026-09-03T01:02:36.471058+05:30'
+first_seen: '2026-12-05T04:58:23.130652+05:30'
+last_seen: '2026-12-05T04:58:23.130652+05:30'
+last_checked: '2026-12-05T04:58:23.130652+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-- **WhatsApp Agent Framework**: Template for deploying AI agents on WhatsApp using LangGraph and Twilio, enabling message/image processing and graph-based agent invocation.
-- **Integration & Deployment**: Supports MCP integration and runs on the LangGraph Platform with Twilio for WhatsApp communication.
-- **Tech Stack**: Python-based, last updated August 2026, with 240 stars and 97 forks.
+* Implements a stateful WhatsApp agent template utilizing LangGraph for graph-based execution flows and Twilio for messaging integration.
+* Supports multimodal input processing, handling both incoming text and images within the agent pipeline.
+* Integrates with the Model Context Protocol (MCP) and is engineered for native deployment on the LangGraph Platform.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: lgesuellip
-- Stars: 240
-- Forks: 97
+- Stars: 243
+- Forks: 98
 - Language: Python
 - Topics: None
-- Last Updated: 2026-08-16T03:40:13Z
+- Last Updated: 2026-11-18T09:49:18Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-04-11T15:05:10Z

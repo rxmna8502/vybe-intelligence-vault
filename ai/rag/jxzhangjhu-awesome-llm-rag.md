@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/jxzhangjhu/Awesome-LLM-RAG
-collected_at: '2026-12-04T19:36:37.999245+05:30'
+collected_at: '2026-12-05T04:55:33.161772+05:30'
 published_at: '2026-12-01T18:50:24Z'
 tags:
 - github-repo
 - hackernews
-- paper
 - rag
 - unknown
 stars: 1375
@@ -19,9 +18,9 @@ archived: false
 created_at: '2023-10-26T17:47:05Z'
 pushed_at: '2026-11-26T19:19:39Z'
 resource_id: github:jxzhangjhu/awesome-llm-rag
-first_seen: '2026-12-04T19:36:37.999245+05:30'
-last_seen: '2026-12-04T19:36:37.999245+05:30'
-last_checked: '2026-12-04T19:36:37.999245+05:30'
+first_seen: '2026-12-05T04:55:33.161772+05:30'
+last_seen: '2026-12-05T04:55:33.161772+05:30'
+last_checked: '2026-12-05T04:55:33.161772+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating resources, papers, and implementations specifically focused on advanced Retrieval-Augmented Generation (RAG) paradigms for Large Language Models.
-* Encompasses research and tools targeting foundational vector representations, embedding optimization, and hybrid information retrieval strategies.
-* Serves as a technical index for state-of-the-art architectures improving context grounding, factual accuracy, and knowledge integration in LLM pipelines.
+* Curated collection of advanced Retrieval-Augmented Generation (RAG) techniques, architectures, and methodologies for Large Language Models.
+* Comprehensive resource covering vector embeddings, information retrieval strategies, and semantic search optimizations.
+* Regularly updated repository tracking state-of-the-art developments in LLM-based knowledge integration and context augmentation.
 
 ## Why It Matters
 

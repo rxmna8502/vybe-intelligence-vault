@@ -42954,7 +42954,6 @@ Resources organized by publisher feed and query sources.
   - [Intelligence Age](../ai/companies/openai/intelligence-age.md)
   - [Joint statement on transition to post-quantum cryptography](../ai/companies/anthropic/joint-statement-on-transition-to-post-quantum-cryp.md)
   - [Learn more](../ai/companies/deepmind/learn-more.md)
-  - [Learn more](../ai/community/finding-faster-quantum-algorithms-with-agents-and.md)
   - [NewsDiscover our latest AI breakthroughs, projects, and updates](../ai/companies/deepmind/newsdiscover-our-latest-ai-breakthroughs-projects.md)
   - [Open call for guest investigators in the life sciences](../ai/companies/anthropic/open-call-for-guest-investigators-in-the-life-scie.md)
   - [Partnerships](../ai/companies/anthropic/partnerships.md)
@@ -43353,6 +43352,7 @@ Resources organized by publisher feed and query sources.
   - [electron/fiddle](../ai/resources/electron-fiddle.md)
   - [electron/forge](../ai/rag/electron-forge.md)
   - [elizaOS/eliza](../ai/rag/elizaos-eliza.md)
+  - [emarco177/langgraph-course](../ai/rag/emarco177-langgraph-course.md)
   - [embeddings-benchmark/mteb](../ai/rag/embeddings-benchmark-mteb.md)
   - [emmelleppi/codrops-r3f-mirrors](../web-development/react-three-fiber/emmelleppi-codrops-r3f-mirrors.md)
   - [emmelleppi/r3f-cheers](../web-development/react-three-fiber/emmelleppi-r3f-cheers.md)
@@ -43617,6 +43617,7 @@ Resources organized by publisher feed and query sources.
   - [openai/simple-evals](../ai/resources/openai-simple-evals.md)
   - [openai/tiktoken](../ai/rag/openai-tiktoken.md)
   - [opendataloader-project/opendataloader-pdf](../ai/rag/opendataloader-project-opendataloader-pdf.md)
+  - [oracle-devrel/oracle-ai-developer-hub](../ai/rag/oracle-devrel-oracle-ai-developer-hub.md)
   - [our-never-ending-job/awesome-rag-debugging](../ai/rag/our-never-ending-job-awesome-rag-debugging.md)
   - [owasp/www-project-ai-maturity-assessment](../ai/resources/owasp-www-project-ai-maturity-assessment.md)
   - [oxbshw/LLM-Agents-Ecosystem-Handbook](../ai/rag/oxbshw-llm-agents-ecosystem-handbook.md)
@@ -43878,13 +43879,11 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](../ai/community/google-sent-me-to-collections-gcp-s-20-min-ai-aler.md)
-  - [I quit big tech to build with AI](../ai/community/i-quit-big-tech-to-build-with-ai.md)
+  - [C64 3D first person game written in assembly by an LLM](../ai/community/needlestack-lest-c64.md)
+  - [Claude still falls for old jailbreak exploits](../ai/community/claude-still-falls-for-old-jailbreak-exploits.md)
+  - [Did AI rediscover a cryptographic attack NSA had known since 2015?](../ai/community/did-ai-rediscover-a-cryptographic-attack-nsa-had-k.md)
   - [Intellectual Debt After Generative AI](../ai/community/intellectual-debt-after-generative-ai.md)
-  - [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](../ai/community/openai-is-struggling-to-raise-capital-air-has-come.md)
-  - [Plain Text Accounting](../ai/community/plain-text-accounting.md)
-  - [Post-quantum key exchange in Tailscale v1.106](../ai/community/post-quantum-key-exchange-in-tailscale-v1-106.md)
-  - [Rex is now available to everyone](../ai/community/rex-is-now-available-to-everyone.md)
+  - [Show HN: AI tools that run in browser via WebGPU with no uploads](../ai/community/show-hn-ai-tools-that-run-in-browser-via-webgpu-wi.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -43978,6 +43977,7 @@ Resources organized by publisher feed and query sources.
   - [Argilla 2.4: Easily Build Fine-Tuning and Evaluation Datasets on the Hub — No Code Required](../ai/models/huggingface-blog-argilla-ui-hub.md)
   - [Arm & ExecuTorch 0.7: Bringing Generative AI to the masses](../ai/models/huggingface-blog-arm-executorch-0-dot-7.md)
   - [Arm will be @ PyTorch Conference, Join Us!](../ai/models/huggingface-blog-arm-arm-at-pytorch-conference.md)
+  - [Ash: a leading Physical AI model built for the edge](../ai/models/huggingface-blog-multiversecomputingcai-ash-a-compact-robot-model.md)
   - [AssetOpsBench: Bridging the Gap Between AI Agent Benchmarks and Industrial Reality](../ai/agents/huggingface-blog-ibm-research-assetopsbench-playground-on-hugging-face.md)
   - [Assisted Generation: a new direction toward low-latency text generation](../ai/models/huggingface-blog-assisted-generation.md)
   - [Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL](../ai/models/huggingface-blog-asyncgrpo-lora-hfjobs.md)
@@ -47826,4 +47826,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-04T19:51:46.223254+05:30*
+*Index generated on 2026-12-05T05:10:25.621239+05:30*

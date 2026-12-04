@@ -4,16 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/affaan-m/agentshield
-collected_at: '2026-12-04T19:37:22.929480+05:30'
-published_at: '2026-12-04T13:45:35Z'
+collected_at: '2026-12-05T04:56:18.030039+05:30'
+published_at: '2026-12-04T22:03:39Z'
 tags:
 - agents
 - anthropic
 - github-repo
-- scripts
 - typescript
 - workflows
-stars: 1473
+stars: 1480
 language: TypeScript
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-02-11T06:31:44Z'
 pushed_at: '2026-10-18T02:39:18Z'
 resource_id: github:affaan-m/agentshield
-first_seen: '2026-12-04T19:37:22.929480+05:30'
-last_seen: '2026-12-04T19:37:22.929480+05:30'
-last_checked: '2026-12-04T19:37:22.929480+05:30'
+first_seen: '2026-12-05T04:56:18.030039+05:30'
+last_seen: '2026-12-05T04:56:18.030039+05:30'
+last_checked: '2026-12-05T04:56:18.030039+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Scans AI agent configurations, Model Context Protocol (MCP) servers, and tool permission matrices for security vulnerabilities.
-* Implemented in TypeScript with extensibility across multiple deployment vectors, including CLI, GitHub Actions, ECC plugins, and native GitHub App integrations.
-* Targets modern agentic workflows (such as Anthropic Claude ecosystems) to prevent unauthorized privilege escalation and insecure tool execution.
+* Performs static analysis and security scanning specifically tailored for AI agent configurations, Model Context Protocol (MCP) servers, and tool permission boundaries.
+* Integrates directly into developer workflows via a TypeScript-based CLI, GitHub Action, ECC plugin, and native GitHub App integration.
+* Identifies potential privilege escalation vectors and misconfigurations in autonomous agent deployments across multi-model environments.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: affaan-m
-- Stars: 1473
+- Stars: 1480
 - Forks: 323
 - Language: TypeScript
 - Topics: ai-agent, anthropic, claude-code, hackathon, mcp, opus, security
-- Last Updated: 2026-12-04T13:45:35Z
+- Last Updated: 2026-12-04T22:03:39Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-11T06:31:44Z

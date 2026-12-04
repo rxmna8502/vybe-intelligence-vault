@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/kylestratis/ai_agents_mcp_examples
-collected_at: '2026-11-30T14:11:49.294992+05:30'
-published_at: '2026-11-30T02:37:13Z'
+collected_at: '2026-12-05T04:56:53.089229+05:30'
+published_at: '2026-12-04T22:53:44Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 64
+- workflows
+stars: 66
 language: Python
 status: active
 license: MIT
@@ -18,9 +19,9 @@ archived: false
 created_at: '2025-04-26T13:16:14Z'
 pushed_at: '2026-11-24T04:12:23Z'
 resource_id: github:kylestratis/ai_agents_mcp_examples
-first_seen: '2026-11-30T14:11:49.294992+05:30'
-last_seen: '2026-11-30T14:11:49.294992+05:30'
-last_checked: '2026-11-30T14:11:49.294992+05:30'
+first_seen: '2026-12-05T04:56:53.089229+05:30'
+last_seen: '2026-12-05T04:56:53.089229+05:30'
+last_checked: '2026-12-05T04:56:53.089229+05:30'
 health_score: 100
 ---
 
@@ -28,7 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Repository `kylestratis/ai_agents_mcp_examples` provides
+* Implements Python-based examples demonstrating the integration of AI agents with the Model Context Protocol (MCP).
+* Showcases practical patterns for extending agent capabilities and tool usage via standardized MCP server-client architectures.
+* Serves as an educational codebase for building context-aware, tool-augmented autonomous agent workflows.
 
 ## Why It Matters
 
@@ -37,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: kylestratis
-- Stars: 64
+- Stars: 66
 - Forks: 36
 - Language: Python
 - Topics: None
-- Last Updated: 2026-11-30T02:37:13Z
+- Last Updated: 2026-12-04T22:53:44Z
 - License: MIT
 - Archived: No
 - Created At: 2025-04-26T13:16:14Z

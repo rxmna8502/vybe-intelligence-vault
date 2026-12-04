@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel/ai
-collected_at: '2026-11-29T19:06:19.940607+05:30'
-published_at: '2026-11-29T11:26:10Z'
+collected_at: '2026-12-05T04:56:43.115886+05:30'
+published_at: '2026-12-04T23:01:35Z'
 tags:
 - agents
 - anthropic
@@ -13,17 +13,17 @@ tags:
 - github-repo
 - openai
 - typescript
-stars: 28280
+stars: 28375
 language: TypeScript
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2023-05-23T15:04:08Z'
-pushed_at: '2026-11-29T09:58:04Z'
+pushed_at: '2026-12-04T22:58:16Z'
 resource_id: github:vercel/ai
-first_seen: '2026-11-29T19:06:19.940607+05:30'
-last_seen: '2026-11-29T19:06:19.940607+05:30'
-last_checked: '2026-11-29T19:06:19.940607+05:30'
+first_seen: '2026-12-05T04:56:43.115886+05:30'
+last_seen: '2026-12-05T04:56:43.115886+05:30'
+last_checked: '2026-12-05T04:56:43.115886+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-*   TypeScript-centric SDK for developing AI applications and agents, abstracting LLM interactions.
-*   Framework-agnostic library supporting React, Svelte, and Vue for building generative UIs with streaming capabilities.
-*   Provides unified interfaces for integrating with major LLM providers, including OpenAI, Anthropic, and Google Gemini.
+* Provides a unified TypeScript/JavaScript interface for interacting with diverse Large Language Models (LLMs) including OpenAI, Anthropic, and Google Gemini.
+* Implements robust abstractions for building autonomous AI agents and streaming generative user interfaces in React, Next.js, Svelte, and Vue applications.
+* Features integrated tool-calling, multi-step agent execution loops, and structured output generation natively within the AI SDK runtime.
 
 ## Why It Matters
 
@@ -42,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel
-- Stars: 28280
-- Forks: 5752
+- Stars: 28375
+- Forks: 5817
 - Language: TypeScript
 - Topics: anthropic, artificial-intelligence, gemini, generative-ai, generative-ui, javascript, language-model, llm, nextjs, openai, react, svelte, typescript, vercel, vue
-- Last Updated: 2026-11-29T11:26:10Z
+- Last Updated: 2026-12-04T23:01:35Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2023-05-23T15:04:08Z
-- Pushed At: 2026-11-29T09:58:04Z
+- Pushed At: 2026-12-04T22:58:16Z
 
 ## Possible Use Cases
 

@@ -5,19 +5,19 @@ source_type: hackernews
 source_name: Hacker News AI
 source_url: https://noemamag.com/intellectual-debt-after-generative-ai
 hn_url: https://news.ycombinator.com/item?id=50757517
-score: 258
+score: 444
 author: theanonymousone
-comments_count: 219
+comments_count: 327
 published_at: '2026-12-04T12:54:44+05:30'
-collected_at: '2026-12-04T19:31:19.926239+05:30'
+collected_at: '2026-12-05T04:53:35.590102+05:30'
 tags:
 - ai
 - hackernews
 status: active
 resource_id: hackernews:intellectual-debt-after-generative-ai
 first_seen: '2026-12-04T19:31:19.926239+05:30'
-last_seen: '2026-12-04T19:31:19.926239+05:30'
-last_checked: '2026-12-04T19:31:19.926239+05:30'
+last_seen: '2026-12-05T04:53:35.590102+05:30'
+last_checked: '2026-12-05T04:53:35.590102+05:30'
 health_score: 100
 ---
 
@@ -25,7 +25,7 @@ health_score: 100
 
 ## Summary
 
-Hacker News story by theanonymousone. Score: 258, Comments: 219.
+Hacker News story by theanonymousone. Score: 444, Comments: 327.
 Original Link: https://www.noemamag.com/intellectual-debt-after-generative-ai/
 
 ## Why It Matters
@@ -35,8 +35,8 @@ This is a trending discussion or resource collected from the Hacker News communi
 ## Discussion Details
 
 - Author: theanonymousone
-- Score: 258 Upvotes
-- Comments: 219 Discussions
+- Score: 444 Upvotes
+- Comments: 327 Discussions
 - Hacker News Link: https://news.ycombinator.com/item?id=50757517
 - Original Article: https://noemamag.com/intellectual-debt-after-generative-ai
 

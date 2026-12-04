@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IAAR-Shanghai/CRUD_RAG
-collected_at: '2026-12-04T19:36:47.925489+05:30'
+collected_at: '2026-12-05T04:55:43.048436+05:30'
 published_at: '2026-11-27T07:27:15Z'
 tags:
 - benchmark
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-01-26T08:37:25Z'
 pushed_at: '2025-05-20T08:38:28Z'
 resource_id: github:iaar-shanghai/crud_rag
-first_seen: '2026-12-04T19:36:47.925489+05:30'
-last_seen: '2026-12-04T19:36:47.925489+05:30'
-last_checked: '2026-12-04T19:36:47.925489+05:30'
+first_seen: '2026-12-05T04:55:43.048436+05:30'
+last_seen: '2026-12-05T04:55:43.048436+05:30'
+last_checked: '2026-12-05T04:55:43.048436+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Introduces CRUD-RAG, a comprehensive Chinese benchmark designed to evaluate Retrieval-Augmented Generation (RAG) pipelines across Create, Read, Update, and Delete operations for Large Language Models.
-* Evaluates LLM performance on dynamic knowledge integration, testing the model's ability to handle document modifications, entity state changes, and factual updates within retrieval contexts.
-* Implements standardized evaluation metrics and modular Python pipelines to assess both retrieval accuracy and generation fidelity in complex Chinese-language QA scenarios.
+* Introduces a comprehensive Chinese benchmark specifically designed to evaluate Retrieval-Augmented Generation (RAG) pipelines in Large Language Models (LLMs).
+* Evaluates foundational LLM capabilities across Create, Read, Update, and Delete (CRUD) operations within knowledge-intensive retrieval contexts.
+* Implements structured Python-based evaluation frameworks to measure retrieval accuracy, hallucination rates, and dynamic knowledge modification handling.
 
 ## Why It Matters
 

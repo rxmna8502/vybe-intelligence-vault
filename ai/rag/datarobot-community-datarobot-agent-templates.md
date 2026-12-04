@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datarobot-community/datarobot-agent-templates
-collected_at: '2026-09-04T00:57:16.077704+05:30'
-published_at: '2026-07-31T15:53:17Z'
+collected_at: '2026-12-05T04:58:33.204366+05:30'
+published_at: '2026-09-16T01:06:46Z'
 tags:
 - agents
 - github-repo
@@ -13,9 +13,8 @@ tags:
 - models
 - python
 - rag
-- scripts
 - workflows
-stars: 20
+stars: 19
 language: Python
 status: active
 license: Apache-2.0
@@ -23,9 +22,9 @@ archived: false
 created_at: '2025-05-14T14:40:53Z'
 pushed_at: '2026-07-31T15:56:17Z'
 resource_id: github:datarobot-community/datarobot-agent-templates
-first_seen: '2026-09-04T00:57:16.077704+05:30'
-last_seen: '2026-09-04T00:57:16.077704+05:30'
-last_checked: '2026-09-04T00:57:16.077704+05:30'
+first_seen: '2026-12-05T04:58:33.204366+05:30'
+last_seen: '2026-12-05T04:58:33.204366+05:30'
+last_checked: '2026-12-05T04:58:33.204366+05:30'
 health_score: 100
 ---
 
@@ -33,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-- **Purpose**: Provides reusable templates for building agentic workflows integrating DataRobot with frameworks like CrewAI, LangGraph, and LlamaIndex for LLM-driven automation.
-- **Key Components**: Includes Python-based templates leveraging DataRobot’s API for model deployment, monitoring, and agent orchestration in agentic AI pipelines.
-- **Integration Focus**: Designed to streamline LLM-agent interactions with DataRobot’s MLops tools, enabling scalable, modular workflows for enterprise AI solutions.
+* Provides multi-agent workflow templates integrating the DataRobot platform with orchestration frameworks including CrewAI, LangGraph, and LlamaIndex.
+* Utilizes Python for implementing domain-specific Large Language Model (LLM) agents and automated decision-making pipelines.
+* Designed for building, testing, and deploying modular agentic AI architectures within enterprise environments.
 
 ## Why It Matters
 
@@ -44,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: datarobot-community
-- Stars: 20
+- Stars: 19
 - Forks: 11
 - Language: Python
 - Topics: agentic-ai, crewai, datarobot, langgraph, llamaindex, llm
-- Last Updated: 2026-07-31T15:53:17Z
+- Last Updated: 2026-09-16T01:06:46Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-05-14T14:40:53Z

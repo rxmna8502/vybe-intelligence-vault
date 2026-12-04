@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/naver/bergen
-collected_at: '2026-12-04T19:36:47.951384+05:30'
+collected_at: '2026-12-05T04:55:43.080092+05:30'
 published_at: '2026-11-30T08:25:02Z'
 tags:
 - benchmark
-- dataset
 - github-repo
 - jupyter notebook
 - rag
@@ -22,9 +21,9 @@ archived: false
 created_at: '2024-05-09T14:13:44Z'
 pushed_at: '2026-07-14T11:04:39Z'
 resource_id: github:naver/bergen
-first_seen: '2026-12-04T19:36:47.951384+05:30'
-last_seen: '2026-12-04T19:36:47.951384+05:30'
-last_checked: '2026-12-04T19:36:47.951384+05:30'
+first_seen: '2026-12-05T04:55:43.080092+05:30'
+last_seen: '2026-12-05T04:55:43.080092+05:30'
+last_checked: '2026-12-05T04:55:43.080092+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized benchmarking framework for evaluating Retrieval-Augmented Generation (RAG) pipelines and LLM integration performance.
-* Implements modular evaluation metrics to independently assess both the retrieval phase (relevance, precision) and the generation phase (faithfulness, answer correctness).
-* Utilizes Jupyter Notebook-based workflows for executing reproducible evaluation experiments across diverse LLM backbones and corpus datasets.
+* Implements an evaluation framework and benchmarking suite specifically designed for Retrieval-Augmented Generation (RAG) pipelines.
+* Assesses LLM performance across both retrieval accuracy and generation quality metrics using standardized Jupyter Notebook workflows.
+* Facilitates comparative analysis of different augmentation strategies, retriever models, and LLM backbones within RAG architectures.
 
 ## Why It Matters
 

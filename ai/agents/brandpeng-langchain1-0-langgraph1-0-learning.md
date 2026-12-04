@@ -4,24 +4,23 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning
-collected_at: '2026-09-03T10:17:42.795268+05:30'
-published_at: '2026-09-01T11:13:21Z'
+collected_at: '2026-12-05T04:58:28.144640+05:30'
+published_at: '2026-12-03T02:07:13Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - python
-stars: 642
+stars: 707
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2025-12-13T13:19:40Z'
-pushed_at: '2026-01-11T10:47:01Z'
+pushed_at: '2026-10-07T13:16:41Z'
 resource_id: github:brandpeng/langchain1.0-langgraph1.0-learning
-first_seen: '2026-09-03T10:17:42.795268+05:30'
-last_seen: '2026-09-03T10:17:42.795268+05:30'
-last_checked: '2026-09-03T10:17:42.795268+05:30'
+first_seen: '2026-12-05T04:58:28.144640+05:30'
+last_seen: '2026-12-05T04:58:28.144640+05:30'
+last_checked: '2026-12-05T04:58:28.144640+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-- **Repository Purpose**: Dedicated learning repository for **LangChain 1.0** and **LangGraph 1.0**, covering foundational concepts to practical agent development with hands-on projects.
-- **Technical Scope**: Focuses on **agent-based systems**, utilizing Python for implementation, with structured progression from theory to real-world applications.
-- **Metadata**: **642 stars**, **124 forks**, last updated **2026-09-01**; categorized under `agent`, `langchain`, and `langgraph`.
+* Provides a comprehensive learning curriculum for developing AI agents utilizing LangChain 1.0 and LangGraph 1.0.
+* Covers the complete development lifecycle, bridging foundational architectural concepts with practical, production-ready projects.
+* Implements multi-agent orchestration and state management patterns entirely in Python.
 
 ## Why It Matters
 
@@ -40,15 +39,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: BrandPeng
-- Stars: 642
-- Forks: 124
+- Stars: 707
+- Forks: 128
 - Language: Python
 - Topics: agent, langchain, langgraph
-- Last Updated: 2026-09-01T11:13:21Z
+- Last Updated: 2026-12-03T02:07:13Z
 - License: MIT
 - Archived: No
 - Created At: 2025-12-13T13:19:40Z
-- Pushed At: 2026-01-11T10:47:01Z
+- Pushed At: 2026-10-07T13:16:41Z
 
 ## Possible Use Cases
 

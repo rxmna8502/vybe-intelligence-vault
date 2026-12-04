@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AvdLee/SwiftUI-Agent-Skill
-collected_at: '2026-11-22T12:37:18.826923+05:30'
-published_at: '2026-11-21T20:27:08Z'
+collected_at: '2026-12-05T04:56:58.062660+05:30'
+published_at: '2026-12-04T08:55:06Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 3937
+- workflows
+stars: 3955
 language: Python
 status: active
 license: MIT
@@ -18,9 +19,9 @@ archived: false
 created_at: '2026-01-21T14:42:30Z'
 pushed_at: '2026-11-06T08:39:49Z'
 resource_id: github:avdlee/swiftui-agent-skill
-first_seen: '2026-11-22T12:37:18.826923+05:30'
-last_seen: '2026-11-22T12:37:18.826923+05:30'
-last_checked: '2026-11-22T12:37:18.826923+05:30'
+first_seen: '2026-12-05T04:56:58.062660+05:30'
+last_seen: '2026-12-05T04:56:58.062660+05:30'
+last_checked: '2026-12-05T04:56:58.062660+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Delivers expert SwiftUI best practices guidance for AI coding tools.
-*   Utilizes the "Agent Skills open format" for integration with AI systems.
-*   Implemented in Python, serving as a skill for AI agents.
+* Integrates expert SwiftUI architectural guidelines and best practices into AI coding assistants using the open Agent Skills format.
+* Provides structured domain knowledge to prevent common SwiftUI anti-patterns and state management errors during code generation.
+* Utilizes a Python-based implementation framework to seamlessly inject contextual UI development heuristics into LLM agent workflows.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: AvdLee
-- Stars: 3937
-- Forks: 184
+- Stars: 3955
+- Forks: 190
 - Language: Python
 - Topics: None
-- Last Updated: 2026-11-21T20:27:08Z
+- Last Updated: 2026-12-04T08:55:06Z
 - License: MIT
 - Archived: No
 - Created At: 2026-01-21T14:42:30Z

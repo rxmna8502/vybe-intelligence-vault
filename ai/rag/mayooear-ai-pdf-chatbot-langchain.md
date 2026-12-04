@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mayooear/ai-pdf-chatbot-langchain
-collected_at: '2026-09-03T10:17:42.839063+05:30'
-published_at: '2026-09-02T06:35:08Z'
+collected_at: '2026-12-05T04:58:28.132425+05:30'
+published_at: '2026-12-03T21:09:09Z'
 tags:
 - agents
 - frontend_ui
@@ -14,8 +14,7 @@ tags:
 - rag
 - reddit
 - typescript
-- workflows
-stars: 16596
+stars: 16569
 language: TypeScript
 status: active
 license: MIT
@@ -23,9 +22,9 @@ archived: true
 created_at: '2023-03-17T01:23:26Z'
 pushed_at: '2026-03-27T16:04:05Z'
 resource_id: github:mayooear/ai-pdf-chatbot-langchain
-first_seen: '2026-09-03T10:17:42.839063+05:30'
-last_seen: '2026-09-03T10:17:42.839063+05:30'
-last_checked: '2026-09-03T10:17:42.839063+05:30'
+first_seen: '2026-12-05T04:58:28.132425+05:30'
+last_seen: '2026-12-05T04:58:28.132425+05:30'
+last_checked: '2026-12-05T04:58:28.132425+05:30'
 health_score: 100
 ---
 
@@ -33,11 +32,9 @@ health_score: 100
 
 ## Summary
 
-- **Tech Stack**: TypeScript-based AI PDF chatbot leveraging LangChain for LLM orchestration and LangGraph for agent workflows, integrated with Next.js for frontend and OpenAI for LLM inference.
-
-- **Core Functionality**: Enables conversational querying over PDF documents via a retrieval-augmented generation (RAG) pipeline, parsing and indexing PDF content for dynamic, context-aware responses.
-
-- **Deployment**: Open-source repository with 16.5K+ stars, supporting modular agent architecture for extensibility, and last updated in September 2026.
+* Implements an AI-powered PDF chatbot agent leveraging LangChain and LangGraph for advanced conversational orchestration and stateful multi-step reasoning.
+* Built as a full-stack Next.js application utilizing TypeScript and OpenAI models for seamless document querying and context retrieval.
+* Utilizes a modular architecture to process, embed, and interact with PDF documents via modern vector search and retrieval-augmented generation (RAG) pipelines.
 
 ## Why It Matters
 
@@ -46,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: mayooear
-- Stars: 16596
-- Forks: 3230
+- Stars: 16569
+- Forks: 3220
 - Language: TypeScript
 - Topics: agents, ai, chatbot, langchain, langgraph, nextjs, openai, pdf, typescript
-- Last Updated: 2026-09-02T06:35:08Z
+- Last Updated: 2026-12-03T21:09:09Z
 - License: MIT
 - Archived: Yes
 - Created At: 2023-03-17T01:23:26Z
