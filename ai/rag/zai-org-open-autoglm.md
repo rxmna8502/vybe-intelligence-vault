@@ -4,15 +4,16 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/zai-org/Open-AutoGLM
-collected_at: '2026-09-03T04:18:31.134807+05:30'
-published_at: '2026-09-02T16:18:48Z'
+collected_at: '2026-12-05T22:56:52.870528+05:30'
+published_at: '2026-12-05T14:22:04Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
 - scripts
-stars: 26146
+- workflows
+stars: 26721
 language: Python
 status: active
 license: Apache-2.0
@@ -20,9 +21,9 @@ archived: false
 created_at: '2025-12-08T09:23:44Z'
 pushed_at: '2026-03-06T08:38:39Z'
 resource_id: github:zai-org/open-autoglm
-first_seen: '2026-09-03T04:18:31.134807+05:30'
-last_seen: '2026-09-03T04:18:31.134807+05:30'
-last_checked: '2026-09-03T04:18:31.134807+05:30'
+first_seen: '2026-12-05T22:56:52.870528+05:30'
+last_seen: '2026-12-05T22:56:52.870528+05:30'
+last_checked: '2026-12-05T22:56:52.870528+05:30'
 health_score: 100
 ---
 
@@ -30,11 +31,9 @@ health_score: 100
 
 ## Summary
 
-- **Open-AutoGLM Framework**: A Python-based open-source framework designed to deploy autonomous phone agents capable of executing tasks via natural language commands, enabling hands-free device interaction.
-
-- **Agent Architecture**: Implements a modular agent system with tools for call handling, SMS processing, and UI automation, leveraging large language models (LLMs) for decision-making and task execution.
-
-- **Scalability & Integration**: Supports extensibility via APIs and custom tool integrations, with active community contributions and frequent updates (last commit: 2026-09-02).
+* Implements an open-source phone agent framework designed for autonomous mobile device interaction and automation.
+* Leverages advanced vision-language and large language models to interpret graphical user interfaces (GUIs) and execute mobile tasks.
+* Provides a complete Python-based pipeline for device control, action planning, and cross-application workflow execution.
 
 ## Why It Matters
 
@@ -43,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: zai-org
-- Stars: 26146
-- Forks: 4023
+- Stars: 26721
+- Forks: 4065
 - Language: Python
 - Topics: agent, phone-use-agent
-- Last Updated: 2026-09-02T16:18:48Z
+- Last Updated: 2026-12-05T14:22:04Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-12-08T09:23:44Z

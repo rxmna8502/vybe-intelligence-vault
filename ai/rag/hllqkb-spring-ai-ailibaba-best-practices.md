@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/hllqkb/Spring-AI-Ailibaba-Best-Practices
-collected_at: '2026-12-05T13:35:23.402425+05:30'
+collected_at: '2026-12-05T22:54:42.749639+05:30'
 published_at: '2026-11-18T16:08:31Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-04-17T11:50:47Z'
 pushed_at: '2025-09-07T10:50:31Z'
 resource_id: github:hllqkb/spring-ai-ailibaba-best-practices
-first_seen: '2026-12-05T13:35:23.402425+05:30'
-last_seen: '2026-12-05T13:35:23.402425+05:30'
-last_checked: '2026-12-05T13:35:23.402425+05:30'
+first_seen: '2026-12-05T22:54:42.749639+05:30'
+last_seen: '2026-12-05T22:54:42.749639+05:30'
+last_checked: '2026-12-05T22:54:42.749639+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a personal knowledge-base AI Q&A system leveraging Spring AI Alibaba with Server-Sent Events (SSE) streaming and historical message management.
-* Integrates advanced RAG workflows combining vector databases, embeddings, and knowledge graphs for enhanced context retrieval.
-* Features comprehensive capabilities including Agent orchestration, Function Calling, image generation, and multi-modal image understanding.
+* Implements a personal knowledge base AI QA system using Spring AI Alibaba, featuring Server-Sent Events (SSE) streaming and historical message management.
+* Integrates advanced retrieval-augmented generation (RAG) pipelines leveraging vector databases alongside knowledge graph architectures.
+* Incorporates multimodal capabilities and agentic workflows, including image generation, image understanding, Function Calling, and embedding generation.
 
 ## Why It Matters
 

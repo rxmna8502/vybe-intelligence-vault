@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Chaelsoo/Zetsu
-collected_at: '2026-12-05T13:35:48.417839+05:30'
+collected_at: '2026-12-05T22:55:07.820714+05:30'
 published_at: '2026-11-18T19:07:16Z'
 tags:
 - github-repo
 - hackernews
 - python
 - rag
-- workflows
 stars: 180
 language: Python
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2026-07-13T01:44:01Z'
 pushed_at: '2026-08-11T16:24:07Z'
 resource_id: github:chaelsoo/zetsu
-first_seen: '2026-12-05T13:35:48.417839+05:30'
-last_seen: '2026-12-05T13:35:48.417839+05:30'
-last_checked: '2026-12-05T13:35:48.417839+05:30'
+first_seen: '2026-12-05T22:55:07.820714+05:30'
+last_seen: '2026-12-05T22:55:07.820714+05:30'
+last_checked: '2026-12-05T22:55:07.820714+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a specialized Retrieval-Augmented Generation (RAG) pipeline tailored specifically for offensive security data ingestion and query processing.
-* Built entirely in Python to ingest, embed, and index technical exploit documentation, penetration testing reports, and vulnerability databases.
-* Provides context-aware LLM retrieval capabilities optimized for cybersecurity research, adversary simulation, and red-teaming workflows.
+* Implements a specialized Retrieval-Augmented Generation (RAG) pipeline tailored specifically for offensive security methodologies, vulnerabilities, and exploitation techniques.
+* Leverages Python to ingest, embed, and query security documentation, payloads, and technical references to provide context-aware LLM responses.
+* Designed as a personal knowledge base to assist penetration testers and security researchers in querying complex adversarial tactics and techniques efficiently.
 
 ## Why It Matters
 

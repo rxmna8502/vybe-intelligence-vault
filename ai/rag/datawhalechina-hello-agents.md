@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/hello-agents
-collected_at: '2026-12-05T13:34:33.307347+05:30'
-published_at: '2026-12-05T08:01:12Z'
+collected_at: '2026-12-05T22:53:52.724709+05:30'
+published_at: '2026-12-05T17:20:02Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
-stars: 88751
+stars: 88776
 language: Python
 status: active
 license: NOASSERTION
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-09-07T09:50:24Z'
 pushed_at: '2026-12-03T05:36:25Z'
 resource_id: github:datawhalechina/hello-agents
-first_seen: '2026-12-05T13:34:33.307347+05:30'
-last_seen: '2026-12-05T13:34:33.307347+05:30'
-last_checked: '2026-12-05T13:34:33.307347+05:30'
+first_seen: '2026-12-05T22:53:52.724709+05:30'
+last_seen: '2026-12-05T22:53:52.724709+05:30'
+last_checked: '2026-12-05T22:53:52.724709+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a comprehensive, from-scratch Python tutorial for designing and building Large Language Model (LLM) agents and orchestration pipelines.
-* Covers foundational autonomous agent architectures, including perception, memory management, planning modules, and tool-use execution loops.
-* Integrates Retrieval-Augmented Generation (RAG) paradigms to enhance agentic reasoning, knowledge retrieval, and contextual generation capabilities.
+* Provides a comprehensive, from-scratch Python tutorial and architectural guide for understanding and building Large Language Model (LLM) agents.
+* Covers foundational autonomous agent design patterns, including core reasoning loops, planning, and memory management.
+* Integrates advanced retrieval-augmented generation (RAG) paradigms and tool-use capabilities for practical multi-agent implementations.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: datawhalechina
-- Stars: 88751
+- Stars: 88776
 - Forks: 11097
 - Language: Python
 - Topics: agent, llm, rag, tutorial
-- Last Updated: 2026-12-05T08:01:12Z
+- Last Updated: 2026-12-05T17:20:02Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-09-07T09:50:24Z

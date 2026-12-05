@@ -4,24 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/scaleapi/rsi-benchmark
-collected_at: '2026-10-29T20:55:33.899496+05:30'
-published_at: '2026-10-28T23:44:48Z'
+collected_at: '2026-12-05T22:56:37.910307+05:30'
+published_at: '2026-12-04T10:21:27Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - python
-stars: 107
+stars: 159
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2026-07-30T14:53:49Z'
-pushed_at: '2026-10-28T22:29:44Z'
+pushed_at: '2026-12-01T21:48:53Z'
 resource_id: github:scaleapi/rsi-benchmark
-first_seen: '2026-10-29T20:55:33.899496+05:30'
-last_seen: '2026-10-29T20:55:33.899496+05:30'
-last_checked: '2026-10-29T20:55:33.899496+05:30'
+first_seen: '2026-12-05T22:56:37.910307+05:30'
+last_seen: '2026-12-05T22:56:37.910307+05:30'
+last_checked: '2026-12-05T22:56:37.910307+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Evaluates AI agent capabilities for advancing AI R&D.
-*   Serves as a benchmark for assessing AI agent research proficiency.
-*   Implemented as a Python-based repository for ongoing assessment.
+* Evaluates AI agent capabilities for advancing recursive self-improvement (RSI) and automated AI research and development (R&D).
+* Provides a standardized benchmarking framework implemented in Python to measure progress in agentic autonomy.
+* Tracks performance metrics targeted at assessing whether models can independently design, execute, and iterate on ML engineering tasks.
 
 ## Why It Matters
 
@@ -40,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: scaleapi
-- Stars: 107
-- Forks: 58
+- Stars: 159
+- Forks: 68
 - Language: Python
 - Topics: None
-- Last Updated: 2026-10-28T23:44:48Z
+- Last Updated: 2026-12-04T10:21:27Z
 - License: MIT
 - Archived: No
 - Created At: 2026-07-30T14:53:49Z
-- Pushed At: 2026-10-28T22:29:44Z
+- Pushed At: 2026-12-01T21:48:53Z
 
 ## Possible Use Cases
 

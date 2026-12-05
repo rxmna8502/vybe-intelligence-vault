@@ -4,10 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/RaguTeam/RAGU
-collected_at: '2026-12-05T13:36:03.500617+05:30'
+collected_at: '2026-12-05T22:55:22.876827+05:30'
 published_at: '2026-12-01T12:02:27Z'
 tags:
 - github-repo
+- hackernews
 - python
 - rag
 stars: 151
@@ -18,9 +19,9 @@ archived: false
 created_at: '2025-02-04T16:52:42Z'
 pushed_at: '2026-11-21T20:17:04Z'
 resource_id: github:raguteam/ragu
-first_seen: '2026-12-05T13:36:03.500617+05:30'
-last_seen: '2026-12-05T13:36:03.500617+05:30'
-last_checked: '2026-12-05T13:36:03.500617+05:30'
+first_seen: '2026-12-05T22:55:22.876827+05:30'
+last_seen: '2026-12-05T22:55:22.876827+05:30'
+last_checked: '2026-12-05T22:55:22.876827+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular GraphRAG framework designed for advanced knowledge-graph-enhanced Large Language Model reasoning.
-* Integrates graph-based data structures with natural language processing pipelines to improve retrieval-augmented generation accuracy.
-* Published as part of EMNLP 2026 proceedings, focusing on scalable and structured retrieval mechanisms.
+* Implements a modular GraphRAG framework designed for advanced knowledge graph construction and retrieval-augmented generation pipelines using large language models.
+* Integrates structured graph representations with natural language processing techniques to enhance contextual understanding and reduce hallucinations in LLM outputs.
+* Provides extensible Python-based components for customizable entity extraction, relationship mapping, and graph-guided context retrieval.
 
 ## Why It Matters
 

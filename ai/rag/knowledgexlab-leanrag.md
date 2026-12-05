@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/KnowledgeXLab/LeanRAG
-collected_at: '2026-12-05T13:36:08.440195+05:30'
+collected_at: '2026-12-05T22:55:27.837338+05:30'
 published_at: '2026-12-01T23:59:58Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2025-05-19T09:31:30Z'
 pushed_at: '2026-07-07T06:10:59Z'
 resource_id: github:knowledgexlab/leanrag
-first_seen: '2026-12-05T13:36:08.440195+05:30'
-last_seen: '2026-12-05T13:36:08.440195+05:30'
-last_checked: '2026-12-05T13:36:08.440195+05:30'
+first_seen: '2026-12-05T22:55:27.837338+05:30'
+last_seen: '2026-12-05T22:55:27.837338+05:30'
+last_checked: '2026-12-05T22:55:27.837338+05:30'
 health_score: 100
 ---
 
@@ -28,8 +28,8 @@ health_score: 100
 ## Summary
 
 * Implements a knowledge-graph-based retrieval-augmented generation (RAG) framework utilizing semantic aggregation to capture complex relational context.
-* Features a hierarchical retrieval mechanism designed to optimize multi-hop reasoning and reduce noise in large-scale knowledge bases.
-* Built with Python as an advanced research prototype targeting efficient, structured data grounding for large language models.
+* Features a hierarchical retrieval mechanism designed to improve precision and scalability across multi-hop knowledge structures.
+* Optimized for downstream generation tasks by reducing redundancy and noise inherent in standard vector-based retrieval approaches.
 
 ## Why It Matters
 

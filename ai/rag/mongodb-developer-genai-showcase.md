@@ -4,14 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mongodb-developer/GenAI-Showcase
-collected_at: '2026-12-05T04:56:53.135841+05:30'
-published_at: '2026-12-04T08:14:07Z'
+collected_at: '2026-12-05T22:56:07.866461+05:30'
+published_at: '2026-12-05T04:32:49Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - rag
 - reddit
+- workflows
 stars: 4263
 language: Jupyter Notebook
 status: active
@@ -20,9 +21,9 @@ archived: false
 created_at: '2024-01-30T14:20:36Z'
 pushed_at: '2026-11-20T21:00:33Z'
 resource_id: github:mongodb-developer/genai-showcase
-first_seen: '2026-12-05T04:56:53.135841+05:30'
-last_seen: '2026-12-05T04:56:53.135841+05:30'
-last_checked: '2026-12-05T04:56:53.135841+05:30'
+first_seen: '2026-12-05T22:56:07.866461+05:30'
+last_seen: '2026-12-05T22:56:07.866461+05:30'
+last_checked: '2026-12-05T22:56:07.866461+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive repository of reference architectures and code examples for implementing Retrieval-Augmented Generation (RAG) and autonomous AI agents using MongoDB Atlas.
-* Features modular Python implementations and Jupyter Notebooks demonstrating vector search integration, semantic caching, and memory management for Large Language Models.
-* Covers specialized, industry-specific Generative AI use cases leveraging MongoDB's operational database capabilities to handle unstructured and multimodal data.
+* Implements comprehensive sample applications and patterns for Retrieval-Augmented Generation (RAG) and autonomous AI agents using MongoDB Atlas as the underlying data layer.
+* Features end-to-end industry-specific use cases demonstrating vector search, semantic caching, and memory management for Large Language Models (LLMs).
+* Provides executable Python code and workflows via Jupyter Notebooks to streamline integration with modern generative AI ecosystems.
 
 ## Why It Matters
 
@@ -45,7 +46,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 743
 - Language: Jupyter Notebook
 - Topics: agents, artificial-intelligence, atlas, generative-ai, jupyter-notebook, llms, mongodb, python, rag
-- Last Updated: 2026-12-04T08:14:07Z
+- Last Updated: 2026-12-05T04:32:49Z
 - License: MIT
 - Archived: No
 - Created At: 2024-01-30T14:20:36Z

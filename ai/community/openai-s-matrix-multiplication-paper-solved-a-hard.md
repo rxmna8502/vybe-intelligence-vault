@@ -15,13 +15,14 @@ tags:
 - hackernews
 - openai
 - paper
-status: active
+status: inactive
 resource_id: hackernews:openai-s-matrix-multiplication-paper-solved-a-hard
 first_seen: '2026-12-05T13:33:24.514408+05:30'
 last_seen: '2026-12-05T13:33:24.514408+05:30'
 last_checked: '2026-12-05T13:33:24.514408+05:30'
 health_score: 100
 ---
+
 
 # OpenAI's matrix multiplication paper solved a harder problem in computer science
 

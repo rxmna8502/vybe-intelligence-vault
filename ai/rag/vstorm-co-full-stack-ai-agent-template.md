@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vstorm-co/full-stack-ai-agent-template
-collected_at: '2026-12-05T13:34:48.356071+05:30'
+collected_at: '2026-12-05T22:54:07.755852+05:30'
 published_at: '2026-12-04T15:30:02Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-12-19T12:23:15Z'
 pushed_at: '2026-12-03T20:01:27Z'
 resource_id: github:vstorm-co/full-stack-ai-agent-template
-first_seen: '2026-12-05T13:34:48.356071+05:30'
-last_seen: '2026-12-05T13:34:48.356071+05:30'
-last_checked: '2026-12-05T13:34:48.356071+05:30'
+first_seen: '2026-12-05T22:54:07.755852+05:30'
+last_seen: '2026-12-05T22:54:07.755852+05:30'
+last_checked: '2026-12-05T22:54:07.755852+05:30'
 health_score: 100
 ---
 
@@ -30,7 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Im
+* Implements a full-stack architecture pairing a FastAPI Python backend with a Next.js and TypeScript frontend, supporting real-time communication via WebSockets and SSE streaming.
+* Integrates modular AI orchestration frameworks including LangChain, LangGraph, CrewAI, and Pydantic-AI to execute autonomous agents and RAG pipelines.
+* Provides production-ready infrastructure featuring PostgreSQL persistence, Docker containerization, built-in authentication, and over 20 pre-configured third-party integrations.
 
 ## Why It Matters
 

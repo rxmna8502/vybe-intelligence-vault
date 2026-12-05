@@ -43850,6 +43850,7 @@ Resources organized by publisher feed and query sources.
   - [z2586300277/three-cesium-examples](../web-development/threejs/z2586300277-three-cesium-examples.md)
   - [zahere-dev/openai-agents-sdk-tutorial](../ai/agents/zahere-dev-openai-agents-sdk-tutorial.md)
   - [zai-org/Open-AutoGLM](../ai/rag/zai-org-open-autoglm.md)
+  - [zapier/AutomationBench](../ai/agents/zapier-automationbench.md)
   - [zerostaticthemes/square-ui](../web-development/shadcn-ui/zerostaticthemes-square-ui.md)
   - [zhadyz/AI_SOC](../ai/rag/zhadyz-ai-soc.md)
   - [zhengxuJosh/Awesome-RAG-Vision](../ai/rag/zhengxujosh-awesome-rag-vision.md)
@@ -43877,12 +43878,13 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [Claude still falls for old jailbreak exploits](../ai/community/claude-still-falls-for-old-jailbreak-exploits.md)
-  - [Did AI rediscover a cryptographic attack NSA had known since 2015?](../ai/community/did-ai-rediscover-a-cryptographic-attack-nsa-had-k.md)
+  - [AI Cyberattack on the Government of Canada has left defence vulnerable](../ai/community/ai-cyberattack-on-the-government-of-canada-has-lef.md)
+  - [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](../ai/community/ai-driven-scam-economy-persuasion-knowledge-consum.md)
   - [Intellectual Debt After Generative AI](../ai/community/intellectual-debt-after-generative-ai.md)
+  - [Just know stuff. (Or, how to achieve success in a machine learning PhD)](../ai/community/just-know-stuff-or-how-to-achieve-success-in-a-mac.md)
   - [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](../ai/community/make-me-a-million-bench-a-benchmark-where-ais-buil.md)
   - [My OpenAI Dot made a discovery without me asking](../ai/community/my-openai-dot-made-a-discovery-without-me-asking.md)
-  - [OpenAI's matrix multiplication paper solved a harder problem in computer science](../ai/community/openai-s-matrix-multiplication-paper-solved-a-hard.md)
+  - [OpenAI mcpfs: MCP Filesystem Tools](../ai/community/openai-mcpfs.md)
   - [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](../ai/community/openai-math.md)
 
 ## Unknown Source (type: huggingface)
@@ -47826,4 +47828,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-05T13:50:34.711626+05:30*
+*Index generated on 2026-12-05T23:09:59.463484+05:30*

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/sleeepeer/PoisonedRAG
-collected_at: '2026-12-05T13:35:43.445412+05:30'
+collected_at: '2026-12-05T22:55:02.852414+05:30'
 published_at: '2026-12-04T03:32:04Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-02-09T04:25:56Z'
 pushed_at: '2026-01-27T15:29:32Z'
 resource_id: github:sleeepeer/poisonedrag
-first_seen: '2026-12-05T13:35:43.445412+05:30'
-last_seen: '2026-12-05T13:35:43.445412+05:30'
-last_checked: '2026-12-05T13:35:43.445412+05:30'
+first_seen: '2026-12-05T22:55:02.852414+05:30'
+last_seen: '2026-12-05T22:55:02.852414+05:30'
+last_checked: '2026-12-05T22:55:02.852414+05:30'
 health_score: 100
 ---
 
@@ -29,7 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements Knowledge Corruption Attacks targeting Retrieval-Augmented Generation (R
+* Implements knowledge corruption attacks targeting Retrieval-Augmented Generation (RAG) pipelines in Large Language Models, as presented at USENIX Security 2025.
+* Demonstrates vulnerabilities where malicious documents injected into external knowledge bases manipulate downstream LLM generation and reasoning.
+* Evaluates security risks and failure modes associated with untrusted retrieval sources in trustworthy AI deployments.
 
 ## Why It Matters
 

@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TencentCloudADP/youtu-graphrag
-collected_at: '2026-12-05T13:36:03.456545+05:30'
+collected_at: '2026-12-05T22:55:22.800340+05:30'
 published_at: '2026-12-02T08:26:00Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
-- workflows
 stars: 1278
 language: Python
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2025-09-01T02:52:13Z'
 pushed_at: '2026-02-26T12:57:55Z'
 resource_id: github:tencentcloudadp/youtu-graphrag
-first_seen: '2026-12-05T13:36:03.456545+05:30'
-last_seen: '2026-12-05T13:36:03.456545+05:30'
-last_checked: '2026-12-05T13:36:03.456545+05:30'
+first_seen: '2026-12-05T22:55:22.800340+05:30'
+last_seen: '2026-12-05T22:55:22.800340+05:30'
+last_checked: '2026-12-05T22:55:22.800340+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a vertically unified agentic architecture specifically designed for graph-based Retrieval-Augmented Generation (GraphRAG) and complex multi-hop reasoning tasks.
-* Optimizes Large Language Model (LLM) workflows by synergizing parametric knowledge with structured topological graph representations.
-* Targeted at addressing complex reasoning bottlenecks in dense relational data domains through end-to-end agentic coordination.
+* Implements a vertically unified agentic architecture designed specifically for Graph Retrieval-Augmented Generation (GraphRAG) to handle complex reasoning tasks.
+* Integrates Large Language Models (LLMs) with graph-based structured data retrieval to optimize multi-hop reasoning and contextual information synthesis.
+* Provides a Python-based framework optimized for scalable graph querying and agent orchestration in complex information retrieval scenarios.
 
 ## Why It Matters
 

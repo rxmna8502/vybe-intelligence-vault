@@ -1,4 +1,5 @@
 {
+<<<<<<< Updated upstream
   "generated_at": "2026-12-05T23:28:55.708068+05:30",
   "trending_resources": [
     {
@@ -11,10 +12,25 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+  "generated_at": "2026-12-05T23:15:58.287684+05:30",
+  "trending_resources": [
+    {
+      "id": "hackernews:my-openai-dot-made-a-discovery-without-me-asking",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://echo.ls/dots-cwc",
+      "file_path": "ai/community/my-openai-dot-made-a-discovery-without-me-asking.md",
+      "score": 762,
+      "score_change": 260,
+      "rank_change": 2,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:deep-polyu/awesome-graphrag",
       "title": "DEEP-PolyU/Awesome-GraphRAG",
       "category": "ai/rag",
@@ -24,10 +40,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "hackernews:make-me-a-million-bench-a-benchmark-where-ais-buil",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "file_path": "ai/community/make-me-a-million-bench-a-benchmark-where-ais-buil.md",
+      "score": 226,
+      "score_change": 155,
+      "rank_change": 3,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:jxzhangjhu/awesome-llm-rag",
       "title": "jxzhangjhu/Awesome-LLM-RAG",
       "category": "ai/rag",
@@ -37,10 +65,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "hackernews:intellectual-debt-after-generative-ai",
+      "title": "Intellectual Debt After Generative AI",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
+      "file_path": "ai/community/intellectual-debt-after-generative-ai.md",
+      "score": 651,
+      "score_change": 93,
+      "rank_change": 0,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:coree/awesome-rag",
       "title": "coree/awesome-rag",
       "category": "ai/rag",
@@ -50,10 +90,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:openai/math",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://github.com/openai/math",
+      "file_path": "ai/community/openai-math.md",
+      "score": 241,
+      "score_change": 66,
+      "rank_change": 2,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:zhengxujosh/awesome-rag-vision",
       "title": "zhengxuJosh/Awesome-RAG-Vision",
       "category": "ai/rag",
@@ -63,10 +115,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:google-gemini/gemini-fullstack-langgraph-quickstart",
+      "title": "google-gemini/gemini-fullstack-langgraph-quickstart",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart",
+      "file_path": "ai/rag/google-gemini-gemini-fullstack-langgraph-quickstart.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 5573,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:azure/agent-innovator-lab",
       "title": "Azure/agent-innovator-lab",
       "category": "ai/rag",
@@ -76,10 +140,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:vercel-labs/eve-software-factory-template",
+      "title": "vercel-labs/eve-software-factory-template",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/vercel-labs/eve-software-factory-template",
+      "file_path": "ai/rag/vercel-labs-eve-software-factory-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 6584,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:azure-samples/chat-with-your-data-solution-accelerator",
       "title": "Azure-Samples/chat-with-your-data-solution-accelerator",
       "category": "ai/rag",
@@ -89,10 +165,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:pentesterflow/agent",
+      "title": "PentesterFlow/agent",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/pentesterflow/agent",
+      "file_path": "ai/agents/pentesterflow-agent.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 4531,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:itsdecodingai/llm-twin-course",
       "title": "itsdecodingai/llm-twin-course",
       "category": "ai/rag",
@@ -102,10 +190,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:zai-org/open-autoglm",
+      "title": "zai-org/Open-AutoGLM",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/zai-org/open-autoglm",
+      "file_path": "ai/rag/zai-org-open-autoglm.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 23451,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:danielskry/awesome-rag",
       "title": "Danielskry/Awesome-RAG",
       "category": "ai/rag",
@@ -115,10 +215,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:cisco-ai-defense/mcp-scanner",
+      "title": "cisco-ai-defense/mcp-scanner",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/cisco-ai-defense/mcp-scanner",
+      "file_path": "ai/agents/cisco-ai-defense-mcp-scanner.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 47543,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:hllqkb/spring-ai-ailibaba-best-practices",
       "title": "hllqkb/Spring-AI-Ailibaba-Best-Practices",
       "category": "ai/rag",
@@ -128,12 +240,24 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:snyk/agent-scan",
+      "title": "snyk/agent-scan",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/snyk/agent-scan",
+      "file_path": "ai/agents/snyk-agent-scan.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 2530,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     }
   ],
   "fastest_rising_tools": [
     {
+<<<<<<< Updated upstream
       "id": "github:infiniflow/ragflow",
       "title": "infiniflow/ragflow",
       "category": "ai/rag",
@@ -195,10 +319,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1087,
+=======
+      "id": "github:cisco-ai-defense/mcp-scanner",
+      "title": "cisco-ai-defense/mcp-scanner",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/cisco-ai-defense/mcp-scanner",
+      "file_path": "ai/agents/cisco-ai-defense-mcp-scanner.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 47543,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:muhammad-uzair-yasin/crewai_starter_template",
       "title": "muhammad-uzair-yasin/CrewAi_starter_template",
       "category": "ai/agents",
@@ -221,10 +357,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1087,
+=======
+      "id": "github:zai-org/open-autoglm",
+      "title": "zai-org/Open-AutoGLM",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/zai-org/open-autoglm",
+      "file_path": "ai/rag/zai-org-open-autoglm.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 23451,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:masumi-network/crewai-masumi-quickstart-template",
       "title": "masumi-network/crewai-masumi-quickstart-template",
       "category": "ai/agents",
@@ -234,10 +382,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1087,
+=======
+      "id": "github:msoedov/agentic_security",
+      "title": "msoedov/agentic_security",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/msoedov/agentic_security",
+      "file_path": "ai/agents/msoedov-agentic-security.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 23446,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:vin67/crewai_docker",
       "title": "vin67/crewai_docker",
       "category": "ai/agents",
@@ -247,10 +407,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1087,
+=======
+      "id": "github:slavakurilyak/awesome-ai-agents",
+      "title": "slavakurilyak/awesome-ai-agents",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents",
+      "file_path": "ai/agents/slavakurilyak-awesome-ai-agents.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 21409,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:brandpeng/langchain1.0-langgraph1.0-learning",
       "title": "BrandPeng/Langchain1.0-Langgraph1.0-Learning",
       "category": "ai/agents",
@@ -260,18 +432,155 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1087,
+=======
+      "id": "github:elder-plinius/t3mp3st",
+      "title": "elder-plinius/T3MP3ST",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/elder-plinius/t3mp3st",
+      "file_path": "ai/rag/elder-plinius-t3mp3st.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 17991,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:openai/mle-bench",
+      "title": "openai/mle-bench",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/openai/mle-bench",
+      "file_path": "ai/agents/openai-mle-bench.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 8815,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:uber/adr",
+      "title": "uber/ADR",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/uber/adr",
+      "file_path": "ai/agents/uber-adr.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 8815,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:run-llama/parsebench",
+      "title": "run-llama/ParseBench",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/run-llama/parsebench",
+      "file_path": "ai/rag/run-llama-parsebench.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 8812,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:scaleapi/rsi-benchmark",
+      "title": "scaleapi/rsi-benchmark",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/scaleapi/rsi-benchmark",
+      "file_path": "ai/agents/scaleapi-rsi-benchmark.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 7081,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:caramaschihg/awesome-ai-agents-2026",
+      "title": "caramaschiHG/awesome-ai-agents-2026",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/caramaschihg/awesome-ai-agents-2026",
+      "file_path": "ai/agents/caramaschihg-awesome-ai-agents-2026.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 7069,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     }
   ],
   "new_discoveries": [
     {
+<<<<<<< Updated upstream
       "id": "blog:category",
       "title": "[CATEGORY] - ",
       "category": "",
       "source_type": "",
       "url": "",
       "file_path": ".github/ISSUE_TEMPLATE/category-request.md",
+=======
+      "id": "github:openai/mcpfs",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://github.com/openai/mcpfs",
+      "file_path": "ai/community/openai-mcpfs.md",
+      "score": 58,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "hackernews:ai-cyberattack-on-the-government-of-canada-has-lef",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "file_path": "ai/community/ai-cyberattack-on-the-government-of-canada-has-lef.md",
+      "score": 40,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "hackernews:ai-driven-scam-economy-persuasion-knowledge-consum",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "file_path": "ai/community/ai-driven-scam-economy-persuasion-knowledge-consum.md",
+      "score": 17,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "hackernews:just-know-stuff-or-how-to-achieve-success-in-a-mac",
+      "title": "Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "file_path": "ai/community/just-know-stuff-or-how-to-achieve-success-in-a-mac.md",
+      "score": 15,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:zapier/automationbench",
+      "title": "zapier/AutomationBench",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/zapier/automationbench",
+      "file_path": "ai/agents/zapier-automationbench.md",
+>>>>>>> Stashed changes
       "score": 0,
       "score_change": 0,
       "rank_change": 0,
@@ -279,7 +588,36 @@
       "tier": "tier-3"
     }
   ],
+<<<<<<< Updated upstream
   "recently_inactive_resources": [],
+=======
+  "recently_inactive_resources": [
+    {
+      "id": "hackernews:did-ai-rediscover-a-cryptographic-attack-nsa-had-k",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://an.dywa.ng/ecc.html",
+      "file_path": "ai/community/did-ai-rediscover-a-cryptographic-attack-nsa-had-k.md"
+    },
+    {
+      "id": "hackernews:claude-still-falls-for-old-jailbreak-exploits",
+      "title": "Claude still falls for old jailbreak exploits",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "file_path": "ai/community/claude-still-falls-for-old-jailbreak-exploits.md"
+    },
+    {
+      "id": "hackernews:openai-s-matrix-multiplication-paper-solved-a-hard",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "file_path": "ai/community/openai-s-matrix-multiplication-paper-solved-a-hard.md"
+    }
+  ],
+>>>>>>> Stashed changes
   "entered_essential": [],
   "left_essential": []
 }

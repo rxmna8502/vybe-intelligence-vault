@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel/ai
-collected_at: '2026-12-05T13:36:38.522898+05:30'
-published_at: '2026-12-05T07:46:40Z'
+collected_at: '2026-12-05T22:55:57.976503+05:30'
+published_at: '2026-12-05T15:29:22Z'
 tags:
 - agents
 - anthropic
@@ -13,17 +13,17 @@ tags:
 - github-repo
 - openai
 - typescript
-stars: 28378
+stars: 28389
 language: TypeScript
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2023-05-23T15:04:08Z'
-pushed_at: '2026-12-04T22:58:16Z'
+pushed_at: '2026-12-05T16:42:15Z'
 resource_id: github:vercel/ai
-first_seen: '2026-12-05T13:36:38.522898+05:30'
-last_seen: '2026-12-05T13:36:38.522898+05:30'
-last_checked: '2026-12-05T13:36:38.522898+05:30'
+first_seen: '2026-12-05T22:55:57.976503+05:30'
+last_seen: '2026-12-05T22:55:57.976503+05:30'
+last_checked: '2026-12-05T22:55:57.976503+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,7 @@ health_score: 100
 
 ## Summary
 
-* Provides a unified TypeScript abstraction layer for interfacing with multiple LLM providers, including OpenAI, Anthropic, and Gemini.
-* Implements robust primitives and hooks for streaming AI responses and rendering generative UI in React, Svelte, and Vue applications.
-* Features specialized orchestration tools for constructing, managing, and executing complex autonomous AI agents within Next.js and Node.js environments.
+* Provides
 
 ## Why It Matters
 
@@ -42,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel
-- Stars: 28378
-- Forks: 5822
+- Stars: 28389
+- Forks: 5821
 - Language: TypeScript
 - Topics: anthropic, artificial-intelligence, gemini, generative-ai, generative-ui, javascript, language-model, llm, nextjs, openai, react, svelte, typescript, vercel, vue
-- Last Updated: 2026-12-05T07:46:40Z
+- Last Updated: 2026-12-05T15:29:22Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2023-05-23T15:04:08Z
-- Pushed At: 2026-12-04T22:58:16Z
+- Pushed At: 2026-12-05T16:42:15Z
 
 ## Possible Use Cases
 

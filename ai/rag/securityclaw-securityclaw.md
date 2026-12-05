@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/SecurityClaw/SecurityClaw
-collected_at: '2026-12-05T13:35:43.449587+05:30'
+collected_at: '2026-12-05T22:55:02.805751+05:30'
 published_at: '2026-12-02T14:45:40Z'
 tags:
 - agents
@@ -12,7 +12,6 @@ tags:
 - python
 - rag
 - scripts
-- workflows
 stars: 281
 language: Python
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-03-03T04:38:03Z'
 pushed_at: '2026-10-19T15:39:16Z'
 resource_id: github:securityclaw/securityclaw
-first_seen: '2026-12-05T13:35:43.449587+05:30'
-last_seen: '2026-12-05T13:35:43.449587+05:30'
-last_checked: '2026-12-05T13:35:43.449587+05:30'
+first_seen: '2026-12-05T22:55:02.805751+05:30'
+last_seen: '2026-12-05T22:55:02.805751+05:30'
+last_checked: '2026-12-05T22:55:02.805751+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular, skill-based autonomous SOC agent architecture that continuously monitors and ingests telemetry from OpenSearch and Elasticsearch data sources.
-* Utilizes Retrieval-Augmented Generation (RAG) to construct and query a historical behavioral memory store for contextual threat analysis.
-* Employs Large Language Models (LLMs) to perform real-time anomaly validation and automate threat detection workflows.
+* Implements a modular, skill-based autonomous SOC agent architecture that continuously monitors and ingests telemetry data from OpenSearch and Elasticsearch backends.
+* Utilizes Retrieval-Augmented Generation (RAG) to construct dynamic behavioral memory profiles for context-aware threat intelligence and historical correlation.
+* Employs Large Language Models (LLMs) to perform real-time validation and reduction of false positives for detected system anomalies.
 
 ## Why It Matters
 

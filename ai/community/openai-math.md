@@ -5,11 +5,11 @@ source_type: hackernews
 source_name: Hacker News AI
 source_url: https://github.com/openai/math
 hn_url: https://news.ycombinator.com/item?id=50769342
-score: 175
+score: 241
 author: xhevahir
-comments_count: 100
+comments_count: 151
 published_at: '2026-12-05T07:26:13+05:30'
-collected_at: '2026-12-05T13:33:24.306437+05:30'
+collected_at: '2026-12-05T22:53:01.884994+05:30'
 tags:
 - ai
 - hackernews
@@ -18,8 +18,8 @@ tags:
 status: active
 resource_id: github:openai/math
 first_seen: '2026-10-07T05:26:27.198543+05:30'
-last_seen: '2026-12-05T13:33:24.306437+05:30'
-last_checked: '2026-12-05T13:33:24.306437+05:30'
+last_seen: '2026-12-05T22:53:01.884994+05:30'
+last_checked: '2026-12-05T22:53:01.884994+05:30'
 health_score: 100
 ---
 
@@ -27,7 +27,7 @@ health_score: 100
 
 ## Summary
 
-Hacker News story by xhevahir. Score: 175, Comments: 100.
+Hacker News story by xhevahir. Score: 241, Comments: 151.
 Original Link: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
 
 ## Why It Matters
@@ -37,8 +37,8 @@ This is a trending discussion or resource collected from the Hacker News communi
 ## Discussion Details
 
 - Author: xhevahir
-- Score: 175 Upvotes
-- Comments: 100 Discussions
+- Score: 241 Upvotes
+- Comments: 151 Discussions
 - Hacker News Link: https://news.ycombinator.com/item?id=50769342
 - Original Article: https://github.com/openai/math
 

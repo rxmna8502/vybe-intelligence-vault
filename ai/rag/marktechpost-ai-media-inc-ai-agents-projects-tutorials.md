@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials
-collected_at: '2026-12-05T04:56:28.094890+05:30'
-published_at: '2026-12-02T07:14:59Z'
+collected_at: '2026-12-05T22:55:42.869176+05:30'
+published_at: '2026-12-05T05:11:01Z'
 tags:
 - agents
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-05-15T09:00:54Z'
 pushed_at: '2026-11-06T23:04:28Z'
 resource_id: github:marktechpost-ai-media-inc/ai-agents-projects-tutorials
-first_seen: '2026-12-05T04:56:28.094890+05:30'
-last_seen: '2026-12-05T04:56:28.094890+05:30'
-last_checked: '2026-12-05T04:56:28.094890+05:30'
+first_seen: '2026-12-05T22:55:42.869176+05:30'
+last_seen: '2026-12-05T22:55:42.869176+05:30'
+last_checked: '2026-12-05T22:55:42.869176+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements decentralized and hierarchical multi-agent architectures utilizing iterative reasoning loops and stateful memory management.
-* Features advanced agentic workflows including automated agent-skills execution, context-aware planning, and dynamic tool invocation.
-* Integrates agentic Retrieval-Augmented Generation (RAG) pipelines for autonomous code generation, validation, and error correction.
+* Implements architectures for multi-agent systems incorporating persistent memory, dynamic planning, and iterative reasoning loops.
+* Focuses on advanced agentic engineering patterns, including agent skills, automated coding workflows, and agentic Retrieval-Augmented Generation (RAG).
+* Provides hands-on Jupyter Notebook tutorials for developing and orchestrating autonomous AI agent frameworks.
 
 ## Why It Matters
 
@@ -44,7 +44,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 616
 - Language: Jupyter Notebook
 - Topics: agent-skills, agentic-ai, agentic-ai-development, agentic-coding, agentic-engineering, agentic-framework, agentic-rag, agentic-workflow, ai, aiagent, aiagents
-- Last Updated: 2026-12-02T07:14:59Z
+- Last Updated: 2026-12-05T05:11:01Z
 - Archived: No
 - Created At: 2025-05-15T09:00:54Z
 - Pushed At: 2026-11-06T23:04:28Z

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/itsdecodingai/llm-twin-course
-collected_at: '2026-12-05T13:35:23.422902+05:30'
+collected_at: '2026-12-05T22:54:42.784118+05:30'
 published_at: '2026-12-04T18:39:47Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-03-08T09:21:28Z'
 pushed_at: '2026-04-20T10:53:45Z'
 resource_id: github:itsdecodingai/llm-twin-course
-first_seen: '2026-12-05T13:35:23.422902+05:30'
-last_seen: '2026-12-05T13:35:23.422902+05:30'
-last_checked: '2026-12-05T13:35:23.422902+05:30'
+first_seen: '2026-12-05T22:54:42.784118+05:30'
+last_seen: '2026-12-05T22:54:42.784118+05:30'
+last_checked: '2026-12-05T22:54:42.784118+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an end-to-end production-ready LLM and RAG system architecture following MLOps best practices across 12 hands-on Python lessons.
-* Leverages streaming data processing and vector search infrastructure utilizing Bytewax, Qdrant, and Superlinked.
-* Integrates cloud infrastructure-as-code and experiment tracking via Pulumi, AWS, Docker, Comet ML, and Qwak.
+* Implements an end-to-end LLM and RAG system architecture utilizing MLOps best practices across 12 hands-on Python lessons.
+* Integrates streaming data pipelines and vector databases (such as Qdrant) for scalable context retrieval.
+* Leverages production infrastructure tooling—including Docker, AWS, Pulumi, Bytewax, and Qwak—for automated ML system deployment.
 
 ## Why It Matters
 

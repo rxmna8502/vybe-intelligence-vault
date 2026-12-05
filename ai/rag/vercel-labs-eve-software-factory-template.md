@@ -4,25 +4,25 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/eve-software-factory-template
-collected_at: '2026-10-31T11:34:41.170169+05:30'
-published_at: '2026-10-29T07:55:10Z'
+collected_at: '2026-12-05T22:56:52.957119+05:30'
+published_at: '2026-12-05T17:16:46Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
 - workflows
-stars: 1185
+stars: 1209
 language: TypeScript
 status: active
 license: MIT
 archived: false
 created_at: '2026-08-12T12:34:43Z'
-pushed_at: '2026-10-30T21:22:46Z'
+pushed_at: '2026-11-25T02:24:54Z'
 resource_id: github:vercel-labs/eve-software-factory-template
-first_seen: '2026-10-31T11:34:41.170169+05:30'
-last_seen: '2026-10-31T11:34:41.170169+05:30'
-last_checked: '2026-10-31T11:34:41.170169+05:30'
+first_seen: '2026-12-05T22:56:52.957119+05:30'
+last_seen: '2026-12-05T22:56:52.957119+05:30'
+last_checked: '2026-12-05T22:56:52.957119+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-*   Implements Foreman, an "eve Software Factory" leveraging AI agents for automated software generation and management.
-*   Developed in TypeScript, indicating a modern, type-safe codebase for its agentic workflows.
-*   Utilizes the "eve" AI agent framework, likely integrating with Vercel's platform for deployment and operational infrastructure.
+* Implements an AI agent-driven software factory architecture using TypeScript and the Vercel ecosystem.
+* Provides a template for "Foreman," orchestrating automated development workflows and autonomous software engineering tasks.
+* Leverages advanced agentic patterns designed for rapid prototyping and deployment within cloud environments.
 
 ## Why It Matters
 
@@ -41,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel-labs
-- Stars: 1185
-- Forks: 81
+- Stars: 1209
+- Forks: 88
 - Language: TypeScript
 - Topics: agent, ai, eve, vercel
-- Last Updated: 2026-10-29T07:55:10Z
+- Last Updated: 2026-12-05T17:16:46Z
 - License: MIT
 - Archived: No
 - Created At: 2026-08-12T12:34:43Z
-- Pushed At: 2026-10-30T21:22:46Z
+- Pushed At: 2026-11-25T02:24:54Z
 
 ## Possible Use Cases
 

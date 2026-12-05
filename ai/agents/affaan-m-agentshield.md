@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/affaan-m/agentshield
-collected_at: '2026-12-05T13:36:13.429392+05:30'
+collected_at: '2026-12-05T22:55:32.797611+05:30'
 published_at: '2026-12-05T07:18:48Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2026-02-11T06:31:44Z'
 pushed_at: '2026-10-18T02:39:18Z'
 resource_id: github:affaan-m/agentshield
-first_seen: '2026-12-05T13:36:13.429392+05:30'
-last_seen: '2026-12-05T13:36:13.429392+05:30'
-last_checked: '2026-12-05T13:36:13.429392+05:30'
+first_seen: '2026-12-05T22:55:32.797611+05:30'
+last_seen: '2026-12-05T22:55:32.797611+05:30'
+last_checked: '2026-12-05T22:55:32.797611+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides automated security scanning for AI agent configurations, Model Context Protocol (MCP) servers, and tool execution permissions.
-* Implements vulnerability detection engines specifically targeting complex autonomous agent architectures and runtime behaviors.
-* Integrates across multiple deployment workflows including CLI, GitHub Actions, IDE plugins (ECC), and native GitHub App integrations.
+* Performs automated static security analysis of AI agent configurations, Model Context Protocol (MCP) servers, and tool permissions to detect vulnerabilities.
+* Integrates directly into developer workflows via a TypeScript-based CLI, GitHub Actions, IDE plugins, and GitHub App integrations.
+* Specifically targets emerging AI security vectors related to autonomous agent frameworks like Claude Code and Anthropic-based architectures.
 
 ## Why It Matters
 

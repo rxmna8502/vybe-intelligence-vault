@@ -4,11 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/chaoql/rag-best-practices
-collected_at: '2026-12-05T13:35:18.432265+05:30'
+collected_at: '2026-12-05T22:54:37.806882+05:30'
 published_at: '2026-11-25T08:47:36Z'
 tags:
 - benchmark
 - github-repo
+- hackernews
 - python
 - rag
 stars: 98
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-07-23T09:37:21Z'
 pushed_at: '2024-09-04T09:54:21Z'
 resource_id: github:chaoql/rag-best-practices
-first_seen: '2026-12-05T13:35:18.432265+05:30'
-last_seen: '2026-12-05T13:35:18.432265+05:30'
-last_checked: '2026-12-05T13:35:18.432265+05:30'
+first_seen: '2026-12-05T22:54:37.806882+05:30'
+last_seen: '2026-12-05T22:54:37.806882+05:30'
+last_checked: '2026-12-05T22:54:37.806882+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Compiles architectural patterns and engineering best practices for Retrieval-Augmented Generation (RAG) systems powered by Large Language Models.
-* Provides modular Python implementations addressing core RAG components including data ingestion, chunking strategies, retrieval optimization, and generation.
-* Focuses on mitigating hallucination and improving contextual relevance through advanced retrieval pipelines and evaluation methodologies.
+* Provides architectural blueprints and production-ready implementation patterns for optimizing Retrieval-Augmented Generation (RAG) pipelines with Large Language Models.
+* Incorporates advanced data preprocessing, hybrid search indexing, and re-ranking strategies to maximize retrieval precision and contextual relevance.
+* Implements evaluation frameworks and latency reduction techniques to benchmark and scale enterprise-grade RAG deployments in Python.
 
 ## Why It Matters
 

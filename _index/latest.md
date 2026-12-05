@@ -2,255 +2,255 @@
 
 The 50 newest resources collected across the intelligence vault.
 
-### 1. [NanGePlus/CrewAITest](../ai/agents/nangeplus-crewaitest.md) ([Source URL](https://github.com/nangeplus/crewaitest))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:38:43.563557+05:30
-- **Local Path**: `ai/agents/nangeplus-crewaitest.md`
-
-### 2. [alexfazio/crewAI-quickstart](../ai/agents/alexfazio-crewai-quickstart.md) ([Source URL](https://github.com/alexfazio/crewai-quickstart))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:38:43.534601+05:30
-- **Local Path**: `ai/agents/alexfazio-crewai-quickstart.md`
-
-### 3. [crewAIInc/crewAI-tools](../ai/agents/crewaiinc-crewai-tools.md) ([Source URL](https://github.com/crewaiinc/crewai-tools))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:38:38.605197+05:30
-- **Local Path**: `ai/agents/crewaiinc-crewai-tools.md`
-
-### 4. [AgentOps-AI/agentops](../ai/agents/agentops-ai-agentops.md) ([Source URL](https://github.com/agentops-ai/agentops))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:38:38.568806+05:30
-- **Local Path**: `ai/agents/agentops-ai-agentops.md`
-
-### 5. [adongwanai/AgentGuide](../ai/rag/adongwanai-agentguide.md) ([Source URL](https://github.com/adongwanai/agentguide))
+### 1. [google-gemini/gemini-fullstack-langgraph-quickstart](../ai/rag/google-gemini-gemini-fullstack-langgraph-quickstart.md) ([Source URL](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart))
 - **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:38:38.536397+05:30
-- **Local Path**: `ai/rag/adongwanai-agentguide.md`
+- **Collected At**: 2026-12-05T22:57:37.984168+05:30
+- **Local Path**: `ai/rag/google-gemini-gemini-fullstack-langgraph-quickstart.md`
 
-### 6. [sickn33/agentic-awesome-skills](../ai/agents/sickn33-agentic-awesome-skills.md) ([Source URL](https://github.com/sickn33/agentic-awesome-skills))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:38:08.537528+05:30
-- **Local Path**: `ai/agents/sickn33-agentic-awesome-skills.md`
-
-### 7. [odsc2015/agentic-hackathon-template](../ai/agents/odsc2015-agentic-hackathon-template.md) ([Source URL](https://github.com/odsc2015/agentic-hackathon-template))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:38:03.532183+05:30
-- **Local Path**: `ai/agents/odsc2015-agentic-hackathon-template.md`
-
-### 8. [deepseek-ai/dsh-superagent-prototype](../ai/rag/deepseek-ai-dsh-superagent-prototype.md) ([Source URL](https://github.com/deepseek-ai/dsh-superagent-prototype))
+### 2. [vercel-labs/eve-software-factory-template](../ai/rag/vercel-labs-eve-software-factory-template.md) ([Source URL](https://github.com/vercel-labs/eve-software-factory-template))
 - **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:37:58.578392+05:30
-- **Local Path**: `ai/rag/deepseek-ai-dsh-superagent-prototype.md`
+- **Collected At**: 2026-12-05T22:56:52.957119+05:30
+- **Local Path**: `ai/rag/vercel-labs-eve-software-factory-template.md`
 
-### 9. [Polymarket/agents](../ai/rag/polymarket-agents.md) ([Source URL](https://github.com/polymarket/agents))
+### 3. [PentesterFlow/agent](../ai/agents/pentesterflow-agent.md) ([Source URL](https://github.com/pentesterflow/agent))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:52.880389+05:30
+- **Local Path**: `ai/agents/pentesterflow-agent.md`
+
+### 4. [zai-org/Open-AutoGLM](../ai/rag/zai-org-open-autoglm.md) ([Source URL](https://github.com/zai-org/open-autoglm))
 - **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:37:58.527787+05:30
-- **Local Path**: `ai/rag/polymarket-agents.md`
+- **Collected At**: 2026-12-05T22:56:52.870528+05:30
+- **Local Path**: `ai/rag/zai-org-open-autoglm.md`
 
-### 10. [secret-mars/loop-starter-kit](../ai/agents/secret-mars-loop-starter-kit.md) ([Source URL](https://github.com/secret-mars/loop-starter-kit))
+### 5. [cisco-ai-defense/mcp-scanner](../ai/agents/cisco-ai-defense-mcp-scanner.md) ([Source URL](https://github.com/cisco-ai-defense/mcp-scanner))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:37:53.552462+05:30
-- **Local Path**: `ai/agents/secret-mars-loop-starter-kit.md`
+- **Collected At**: 2026-12-05T22:56:47.902169+05:30
+- **Local Path**: `ai/agents/cisco-ai-defense-mcp-scanner.md`
 
-### 11. [mvanhorn/clawdbot-skill-manus](../ai/agents/mvanhorn-clawdbot-skill-manus.md) ([Source URL](https://github.com/mvanhorn/clawdbot-skill-manus))
+### 6. [snyk/agent-scan](../ai/agents/snyk-agent-scan.md) ([Source URL](https://github.com/snyk/agent-scan))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:37:48.520459+05:30
-- **Local Path**: `ai/agents/mvanhorn-clawdbot-skill-manus.md`
+- **Collected At**: 2026-12-05T22:56:47.898398+05:30
+- **Local Path**: `ai/agents/snyk-agent-scan.md`
 
-### 12. [NousResearch/hermes-agent](../ai/agents/nousresearch-hermes-agent.md) ([Source URL](https://github.com/nousresearch/hermes-agent))
+### 7. [Nicolepcx/ai-agents-the-definitive-guide](../ai/agents/nicolepcx-ai-agents-the-definitive-guide.md) ([Source URL](https://github.com/nicolepcx/ai-agents-the-definitive-guide))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:37:38.541601+05:30
-- **Local Path**: `ai/agents/nousresearch-hermes-agent.md`
+- **Collected At**: 2026-12-05T22:56:47.845268+05:30
+- **Local Path**: `ai/agents/nicolepcx-ai-agents-the-definitive-guide.md`
 
-### 13. [HoangNguyen0403/agent-skills-standard](../ai/agents/hoangnguyen0403-agent-skills-standard.md) ([Source URL](https://github.com/hoangnguyen0403/agent-skills-standard))
+### 8. [ProjectRecon/awesome-ai-agents-security](../ai/agents/projectrecon-awesome-ai-agents-security.md) ([Source URL](https://github.com/projectrecon/awesome-ai-agents-security))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:58.464813+05:30
+- **Collected At**: 2026-12-05T22:56:42.921349+05:30
+- **Local Path**: `ai/agents/projectrecon-awesome-ai-agents-security.md`
+
+### 9. [0xSteph/pentest-ai-agents](../ai/agents/0xsteph-pentest-ai-agents.md) ([Source URL](https://github.com/0xsteph/pentest-ai-agents))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:42.861251+05:30
+- **Local Path**: `ai/agents/0xsteph-pentest-ai-agents.md`
+
+### 10. [msoedov/agentic_security](../ai/agents/msoedov-agentic-security.md) ([Source URL](https://github.com/msoedov/agentic_security))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:42.860997+05:30
+- **Local Path**: `ai/agents/msoedov-agentic-security.md`
+
+### 11. [0x4m4/hexstrike-ai](../ai/agents/0x4m4-hexstrike-ai.md) ([Source URL](https://github.com/0x4m4/hexstrike-ai))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:42.846836+05:30
+- **Local Path**: `ai/agents/0x4m4-hexstrike-ai.md`
+
+### 12. [zapier/AutomationBench](../ai/agents/zapier-automationbench.md) ([Source URL](https://github.com/zapier/automationbench))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:37.930079+05:30
+- **Local Path**: `ai/agents/zapier-automationbench.md`
+
+### 13. [scaleapi/rsi-benchmark](../ai/agents/scaleapi-rsi-benchmark.md) ([Source URL](https://github.com/scaleapi/rsi-benchmark))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:37.910307+05:30
+- **Local Path**: `ai/agents/scaleapi-rsi-benchmark.md`
+
+### 14. [TheAgentCompany/TheAgentCompany](../ai/agents/theagentcompany-theagentcompany.md) ([Source URL](https://github.com/theagentcompany/theagentcompany))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:37.904853+05:30
+- **Local Path**: `ai/agents/theagentcompany-theagentcompany.md`
+
+### 15. [openai/mle-bench](../ai/agents/openai-mle-bench.md) ([Source URL](https://github.com/openai/mle-bench))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:37.902497+05:30
+- **Local Path**: `ai/agents/openai-mle-bench.md`
+
+### 16. [elder-plinius/T3MP3ST](../ai/rag/elder-plinius-t3mp3st.md) ([Source URL](https://github.com/elder-plinius/t3mp3st))
+- **Category**: ai/rag
+- **Collected At**: 2026-12-05T22:56:37.871690+05:30
+- **Local Path**: `ai/rag/elder-plinius-t3mp3st.md`
+
+### 17. [uber/ADR](../ai/agents/uber-adr.md) ([Source URL](https://github.com/uber/adr))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:32.929219+05:30
+- **Local Path**: `ai/agents/uber-adr.md`
+
+### 18. [sierra-research/tau2-bench](../ai/agents/sierra-research-tau2-bench.md) ([Source URL](https://github.com/sierra-research/tau2-bench))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:32.915978+05:30
+- **Local Path**: `ai/agents/sierra-research-tau2-bench.md`
+
+### 19. [run-llama/ParseBench](../ai/rag/run-llama-parsebench.md) ([Source URL](https://github.com/run-llama/parsebench))
+- **Category**: ai/rag
+- **Collected At**: 2026-12-05T22:56:32.914596+05:30
+- **Local Path**: `ai/rag/run-llama-parsebench.md`
+
+### 20. [TIGER-AI-Lab/ClawBench](../ai/agents/tiger-ai-lab-clawbench.md) ([Source URL](https://github.com/tiger-ai-lab/clawbench))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:32.909506+05:30
+- **Local Path**: `ai/agents/tiger-ai-lab-clawbench.md`
+
+### 21. [ai-boost/awesome-harness-engineering](../ai/agents/ai-boost-awesome-harness-engineering.md) ([Source URL](https://github.com/ai-boost/awesome-harness-engineering))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:27.875656+05:30
+- **Local Path**: `ai/agents/ai-boost-awesome-harness-engineering.md`
+
+### 22. [e2b-dev/awesome-ai-agents](../ai/agents/e2b-dev-awesome-ai-agents.md) ([Source URL](https://github.com/e2b-dev/awesome-ai-agents))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:22.899487+05:30
+- **Local Path**: `ai/agents/e2b-dev-awesome-ai-agents.md`
+
+### 23. [caramaschiHG/awesome-ai-agents-2026](../ai/agents/caramaschihg-awesome-ai-agents-2026.md) ([Source URL](https://github.com/caramaschihg/awesome-ai-agents-2026))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:22.857003+05:30
+- **Local Path**: `ai/agents/caramaschihg-awesome-ai-agents-2026.md`
+
+### 24. [slavakurilyak/awesome-ai-agents](../ai/agents/slavakurilyak-awesome-ai-agents.md) ([Source URL](https://github.com/slavakurilyak/awesome-ai-agents))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:22.821624+05:30
+- **Local Path**: `ai/agents/slavakurilyak-awesome-ai-agents.md`
+
+### 25. [MuhammadUsmanGM/claude-code-best-practices](../ai/agents/muhammadusmangm-claude-code-best-practices.md) ([Source URL](https://github.com/muhammadusmangm/claude-code-best-practices))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:17.872303+05:30
+- **Local Path**: `ai/agents/muhammadusmangm-claude-code-best-practices.md`
+
+### 26. [shanraisshan/codex-cli-best-practice](../ai/agents/shanraisshan-codex-cli-best-practice.md) ([Source URL](https://github.com/shanraisshan/codex-cli-best-practice))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:17.869514+05:30
+- **Local Path**: `ai/agents/shanraisshan-codex-cli-best-practice.md`
+
+### 27. [HoangNguyen0403/agent-skills-standard](../ai/agents/hoangnguyen0403-agent-skills-standard.md) ([Source URL](https://github.com/hoangnguyen0403/agent-skills-standard))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:17.839508+05:30
 - **Local Path**: `ai/agents/hoangnguyen0403-agent-skills-standard.md`
 
-### 14. [viktoriasemaan/multi-agent](../ai/agents/viktoriasemaan-multi-agent.md) ([Source URL](https://github.com/viktoriasemaan/multi-agent))
+### 28. [greensock/gsap-skills](../ai/agents/greensock-gsap-skills.md) ([Source URL](https://github.com/greensock/gsap-skills))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:53.438598+05:30
+- **Collected At**: 2026-12-05T22:56:12.876756+05:30
+- **Local Path**: `ai/agents/greensock-gsap-skills.md`
+
+### 29. [viktoriasemaan/multi-agent](../ai/agents/viktoriasemaan-multi-agent.md) ([Source URL](https://github.com/viktoriasemaan/multi-agent))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:12.857522+05:30
 - **Local Path**: `ai/agents/viktoriasemaan-multi-agent.md`
 
-### 15. [huangjia2019/ai-agents](../ai/agents/huangjia2019-ai-agents.md) ([Source URL](https://github.com/huangjia2019/ai-agents))
+### 30. [shanraisshan/claude-code-best-practice](../ai/agents/shanraisshan-claude-code-best-practice.md) ([Source URL](https://github.com/shanraisshan/claude-code-best-practice))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:48.463758+05:30
+- **Collected At**: 2026-12-05T22:56:12.815102+05:30
+- **Local Path**: `ai/agents/shanraisshan-claude-code-best-practice.md`
+
+### 31. [mongodb-developer/GenAI-Showcase](../ai/rag/mongodb-developer-genai-showcase.md) ([Source URL](https://github.com/mongodb-developer/genai-showcase))
+- **Category**: ai/rag
+- **Collected At**: 2026-12-05T22:56:07.866461+05:30
+- **Local Path**: `ai/rag/mongodb-developer-genai-showcase.md`
+
+### 32. [kylestratis/ai_agents_mcp_examples](../ai/agents/kylestratis-ai-agents-mcp-examples.md) ([Source URL](https://github.com/kylestratis/ai_agents_mcp_examples))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:07.860011+05:30
+- **Local Path**: `ai/agents/kylestratis-ai-agents-mcp-examples.md`
+
+### 33. [WenyuChiou/awesome-agentic-ai-zh](../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) ([Source URL](https://github.com/wenyuchiou/awesome-agentic-ai-zh))
+- **Category**: ai/rag
+- **Collected At**: 2026-12-05T22:56:07.851967+05:30
+- **Local Path**: `ai/rag/wenyuchiou-awesome-agentic-ai-zh.md`
+
+### 34. [huangjia2019/ai-agents](../ai/agents/huangjia2019-ai-agents.md) ([Source URL](https://github.com/huangjia2019/ai-agents))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:56:07.822263+05:30
 - **Local Path**: `ai/agents/huangjia2019-ai-agents.md`
 
-### 16. [coleam00/ottomator-agents](../ai/agents/coleam00-ottomator-agents.md) ([Source URL](https://github.com/coleam00/ottomator-agents))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:43.617555+05:30
-- **Local Path**: `ai/agents/coleam00-ottomator-agents.md`
-
-### 17. [oracle-devrel/oracle-ai-developer-hub](../ai/rag/oracle-devrel-oracle-ai-developer-hub.md) ([Source URL](https://github.com/oracle-devrel/oracle-ai-developer-hub))
+### 35. [oracle-devrel/oracle-ai-developer-hub](../ai/rag/oracle-devrel-oracle-ai-developer-hub.md) ([Source URL](https://github.com/oracle-devrel/oracle-ai-developer-hub))
 - **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:43.584823+05:30
+- **Collected At**: 2026-12-05T22:56:02.974858+05:30
 - **Local Path**: `ai/rag/oracle-devrel-oracle-ai-developer-hub.md`
 
-### 18. [OpenMontageInc/OpenMontage](../ai/agents/openmontageinc-openmontage.md) ([Source URL](https://github.com/openmontageinc/openmontage))
+### 36. [CALLE-AI/awesome-phone-call-agents](../ai/agents/calle-ai-awesome-phone-call-agents.md) ([Source URL](https://github.com/calle-ai/awesome-phone-call-agents))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:43.474094+05:30
-- **Local Path**: `ai/agents/openmontageinc-openmontage.md`
-
-### 19. [CALLE-AI/awesome-phone-call-agents](../ai/agents/calle-ai-awesome-phone-call-agents.md) ([Source URL](https://github.com/calle-ai/awesome-phone-call-agents))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:43.469860+05:30
+- **Collected At**: 2026-12-05T22:56:02.864133+05:30
 - **Local Path**: `ai/agents/calle-ai-awesome-phone-call-agents.md`
 
-### 20. [vercel/ai](../ai/agents/vercel-ai.md) ([Source URL](https://github.com/vercel/ai))
+### 37. [vercel/ai](../ai/agents/vercel-ai.md) ([Source URL](https://github.com/vercel/ai))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:38.522898+05:30
+- **Collected At**: 2026-12-05T22:55:57.976503+05:30
 - **Local Path**: `ai/agents/vercel-ai.md`
 
-### 21. [langchain-ai/open-swe](../ai/agents/langchain-ai-open-swe.md) ([Source URL](https://github.com/langchain-ai/open-swe))
+### 38. [continuedev/continue](../ai/agents/continuedev-continue.md) ([Source URL](https://github.com/continuedev/continue))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:38.463039+05:30
-- **Local Path**: `ai/agents/langchain-ai-open-swe.md`
+- **Collected At**: 2026-12-05T22:55:57.850947+05:30
+- **Local Path**: `ai/agents/continuedev-continue.md`
 
-### 22. [ashishpatel26/500-AI-Agents-Projects](../ai/agents/ashishpatel26-500-ai-agents-projects.md) ([Source URL](https://github.com/ashishpatel26/500-ai-agents-projects))
+### 39. [ashishpatel26/500-AI-Agents-Projects](../ai/agents/ashishpatel26-500-ai-agents-projects.md) ([Source URL](https://github.com/ashishpatel26/500-ai-agents-projects))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:38.424522+05:30
+- **Collected At**: 2026-12-05T22:55:57.841989+05:30
 - **Local Path**: `ai/agents/ashishpatel26-500-ai-agents-projects.md`
 
-### 23. [mergisi/awesome-openclaw-agents](../ai/agents/mergisi-awesome-openclaw-agents.md) ([Source URL](https://github.com/mergisi/awesome-openclaw-agents))
+### 40. [AlexPEClub/ai-coding-starter-kit](../ai/agents/alexpeclub-ai-coding-starter-kit.md) ([Source URL](https://github.com/alexpeclub/ai-coding-starter-kit))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:33.472438+05:30
-- **Local Path**: `ai/agents/mergisi-awesome-openclaw-agents.md`
-
-### 24. [AlexPEClub/ai-coding-starter-kit](../ai/agents/alexpeclub-ai-coding-starter-kit.md) ([Source URL](https://github.com/alexpeclub/ai-coding-starter-kit))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:33.457738+05:30
+- **Collected At**: 2026-12-05T22:55:52.832975+05:30
 - **Local Path**: `ai/agents/alexpeclub-ai-coding-starter-kit.md`
 
-### 25. [wassim249/fastapi-langgraph-agent-production-ready-template](../ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md) ([Source URL](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template))
+### 41. [vercel-labs/coding-agent-template](../ai/rag/vercel-labs-coding-agent-template.md) ([Source URL](https://github.com/vercel-labs/coding-agent-template))
+- **Category**: ai/rag
+- **Collected At**: 2026-12-05T22:55:52.822061+05:30
+- **Local Path**: `ai/rag/vercel-labs-coding-agent-template.md`
+
+### 42. [mergisi/awesome-openclaw-agents](../ai/agents/mergisi-awesome-openclaw-agents.md) ([Source URL](https://github.com/mergisi/awesome-openclaw-agents))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:33.417374+05:30
+- **Collected At**: 2026-12-05T22:55:52.819635+05:30
+- **Local Path**: `ai/agents/mergisi-awesome-openclaw-agents.md`
+
+### 43. [wassim249/fastapi-langgraph-agent-production-ready-template](../ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md) ([Source URL](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:55:52.819404+05:30
 - **Local Path**: `ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md`
 
-### 26. [amitshekhariitbhu/ai-agents-tutorial](../ai/agents/amitshekhariitbhu-ai-agents-tutorial.md) ([Source URL](https://github.com/amitshekhariitbhu/ai-agents-tutorial))
+### 44. [ghuntley/how-to-build-a-coding-agent](../ai/agents/ghuntley-how-to-build-a-coding-agent.md) ([Source URL](https://github.com/ghuntley/how-to-build-a-coding-agent))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:28.500147+05:30
-- **Local Path**: `ai/agents/amitshekhariitbhu-ai-agents-tutorial.md`
-
-### 27. [vercel-labs/workflow-builder-template](../ai/rag/vercel-labs-workflow-builder-template.md) ([Source URL](https://github.com/vercel-labs/workflow-builder-template))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:28.488185+05:30
-- **Local Path**: `ai/rag/vercel-labs-workflow-builder-template.md`
-
-### 28. [ghuntley/how-to-build-a-coding-agent](../ai/agents/ghuntley-how-to-build-a-coding-agent.md) ([Source URL](https://github.com/ghuntley/how-to-build-a-coding-agent))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:28.436230+05:30
+- **Collected At**: 2026-12-05T22:55:47.859798+05:30
 - **Local Path**: `ai/agents/ghuntley-how-to-build-a-coding-agent.md`
 
-### 29. [pguso/ai-agents-from-scratch](../ai/agents/pguso-ai-agents-from-scratch.md) ([Source URL](https://github.com/pguso/ai-agents-from-scratch))
+### 45. [amitshekhariitbhu/ai-agents-tutorial](../ai/agents/amitshekhariitbhu-ai-agents-tutorial.md) ([Source URL](https://github.com/amitshekhariitbhu/ai-agents-tutorial))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:23.418513+05:30
-- **Local Path**: `ai/agents/pguso-ai-agents-from-scratch.md`
+- **Collected At**: 2026-12-05T22:55:47.822417+05:30
+- **Local Path**: `ai/agents/amitshekhariitbhu-ai-agents-tutorial.md`
 
-### 30. [didilili/ai-agents-from-zero](../ai/rag/didilili-ai-agents-from-zero.md) ([Source URL](https://github.com/didilili/ai-agents-from-zero))
+### 46. [MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials](../ai/rag/marktechpost-ai-media-inc-ai-agents-projects-tutorials.md) ([Source URL](https://github.com/marktechpost-ai-media-inc/ai-agents-projects-tutorials))
 - **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:23.416967+05:30
+- **Collected At**: 2026-12-05T22:55:42.869176+05:30
+- **Local Path**: `ai/rag/marktechpost-ai-media-inc-ai-agents-projects-tutorials.md`
+
+### 47. [didilili/ai-agents-from-zero](../ai/rag/didilili-ai-agents-from-zero.md) ([Source URL](https://github.com/didilili/ai-agents-from-zero))
+- **Category**: ai/rag
+- **Collected At**: 2026-12-05T22:55:42.816675+05:30
 - **Local Path**: `ai/rag/didilili-ai-agents-from-zero.md`
 
-### 31. [microsoft/agentsleague](../ai/agents/microsoft-agentsleague.md) ([Source URL](https://github.com/microsoft/agentsleague))
+### 48. [pguso/ai-agents-from-scratch](../ai/agents/pguso-ai-agents-from-scratch.md) ([Source URL](https://github.com/pguso/ai-agents-from-scratch))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:18.524782+05:30
+- **Collected At**: 2026-12-05T22:55:42.807827+05:30
+- **Local Path**: `ai/agents/pguso-ai-agents-from-scratch.md`
+
+### 49. [microsoft/agentsleague](../ai/agents/microsoft-agentsleague.md) ([Source URL](https://github.com/microsoft/agentsleague))
+- **Category**: ai/agents
+- **Collected At**: 2026-12-05T22:55:37.876840+05:30
 - **Local Path**: `ai/agents/microsoft-agentsleague.md`
 
-### 32. [Code-and-Sorts/awesome-copilot-agents](../ai/agents/code-and-sorts-awesome-copilot-agents.md) ([Source URL](https://github.com/code-and-sorts/awesome-copilot-agents))
+### 50. [Code-and-Sorts/awesome-copilot-agents](../ai/agents/code-and-sorts-awesome-copilot-agents.md) ([Source URL](https://github.com/code-and-sorts/awesome-copilot-agents))
 - **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:18.485532+05:30
+- **Collected At**: 2026-12-05T22:55:37.862648+05:30
 - **Local Path**: `ai/agents/code-and-sorts-awesome-copilot-agents.md`
 
-### 33. [idosal/git-mcp](../ai/agents/idosal-git-mcp.md) ([Source URL](https://github.com/idosal/git-mcp))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:18.455340+05:30
-- **Local Path**: `ai/agents/idosal-git-mcp.md`
-
-### 34. [Panniantong/Agent-Reach](../ai/agents/panniantong-agent-reach.md) ([Source URL](https://github.com/panniantong/agent-reach))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:18.445201+05:30
-- **Local Path**: `ai/agents/panniantong-agent-reach.md`
-
-### 35. [pipeshub-ai/pipeshub-ai](../ai/rag/pipeshub-ai-pipeshub-ai.md) ([Source URL](https://github.com/pipeshub-ai/pipeshub-ai))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:13.484470+05:30
-- **Local Path**: `ai/rag/pipeshub-ai-pipeshub-ai.md`
-
-### 36. [labring/sealos](../ai/rag/labring-sealos.md) ([Source URL](https://github.com/labring/sealos))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:13.439418+05:30
-- **Local Path**: `ai/rag/labring-sealos.md`
-
-### 37. [affaan-m/agentshield](../ai/agents/affaan-m-agentshield.md) ([Source URL](https://github.com/affaan-m/agentshield))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:13.429392+05:30
-- **Local Path**: `ai/agents/affaan-m-agentshield.md`
-
-### 38. [hoodini/ai-agents-skills](../ai/agents/hoodini-ai-agents-skills.md) ([Source URL](https://github.com/hoodini/ai-agents-skills))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:13.426127+05:30
-- **Local Path**: `ai/agents/hoodini-ai-agents-skills.md`
-
-### 39. [duanyytop/agents-radar](../ai/agents/duanyytop-agents-radar.md) ([Source URL](https://github.com/duanyytop/agents-radar))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:13.424601+05:30
-- **Local Path**: `ai/agents/duanyytop-agents-radar.md`
-
-### 40. [AI-Application-and-Integration-Lab/MegaRAG](../ai/rag/ai-application-and-integration-lab-megarag.md) ([Source URL](https://github.com/ai-application-and-integration-lab/megarag))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:08.500181+05:30
-- **Local Path**: `ai/rag/ai-application-and-integration-lab-megarag.md`
-
-### 41. [github/awesome-copilot](../ai/agents/github-awesome-copilot.md) ([Source URL](https://github.com/github/awesome-copilot))
-- **Category**: ai/agents
-- **Collected At**: 2026-12-05T13:36:08.478809+05:30
-- **Local Path**: `ai/agents/github-awesome-copilot.md`
-
-### 42. [KnowledgeXLab/LeanRAG](../ai/rag/knowledgexlab-leanrag.md) ([Source URL](https://github.com/knowledgexlab/leanrag))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:08.440195+05:30
-- **Local Path**: `ai/rag/knowledgexlab-leanrag.md`
-
-### 43. [wgcyeo/UniversalRAG](../ai/rag/wgcyeo-universalrag.md) ([Source URL](https://github.com/wgcyeo/universalrag))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:08.421435+05:30
-- **Local Path**: `ai/rag/wgcyeo-universalrag.md`
-
-### 44. [DavidZWZ/Awesome-Deep-Research](../ai/rag/davidzwz-awesome-deep-research.md) ([Source URL](https://github.com/davidzwz/awesome-deep-research))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:08.409555+05:30
-- **Local Path**: `ai/rag/davidzwz-awesome-deep-research.md`
-
-### 45. [RaguTeam/RAGU](../ai/rag/raguteam-ragu.md) ([Source URL](https://github.com/raguteam/ragu))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:03.500617+05:30
-- **Local Path**: `ai/rag/raguteam-ragu.md`
-
-### 46. [XMUDeepLIT/MemGraphRAG](../ai/rag/xmudeeplit-memgraphrag.md) ([Source URL](https://github.com/xmudeeplit/memgraphrag))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:03.472573+05:30
-- **Local Path**: `ai/rag/xmudeeplit-memgraphrag.md`
-
-### 47. [DEEP-PolyU/LinearRAG](../ai/rag/deep-polyu-linearrag.md) ([Source URL](https://github.com/deep-polyu/linearrag))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:03.468592+05:30
-- **Local Path**: `ai/rag/deep-polyu-linearrag.md`
-
-### 48. [TencentCloudADP/youtu-graphrag](../ai/rag/tencentcloudadp-youtu-graphrag.md) ([Source URL](https://github.com/tencentcloudadp/youtu-graphrag))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:03.456545+05:30
-- **Local Path**: `ai/rag/tencentcloudadp-youtu-graphrag.md`
-
-### 49. [EternityJune25/ComoRAG](../ai/rag/eternityjune25-comorag.md) ([Source URL](https://github.com/eternityjune25/comorag))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:36:03.384056+05:30
-- **Local Path**: `ai/rag/eternityjune25-comorag.md`
-
-### 50. [apecloud/ApeRAG](../ai/rag/apecloud-aperag.md) ([Source URL](https://github.com/apecloud/aperag))
-- **Category**: ai/rag
-- **Collected At**: 2026-12-05T13:35:58.470737+05:30
-- **Local Path**: `ai/rag/apecloud-aperag.md`
-
 ---
-*Index generated on 2026-12-05T13:50:34.769836+05:30*
+*Index generated on 2026-12-05T23:09:59.519479+05:30*

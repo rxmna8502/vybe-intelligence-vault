@@ -22,10 +22,10 @@ High quality data determines the effectiveness of evaluations, fine-tuning, and 
 https://github.com/huggingface/datasets (Hugging Face Datasets)
 - [microsoft/TREC-2019-Deep-Learning](https://github.com/microsoft/TREC-2019-Deep-Learning)
 - [steel-dev/awesome-web-agents](https://github.com/steel-dev/awesome-web-agents)
+- [onyx-dot-app/EnterpriseRAG-Bench](https://github.com/onyx-dot-app/EnterpriseRAG-Bench)
+- [GraphRAG-Bench/GraphRAG-Benchmark](https://github.com/GraphRAG-Bench/GraphRAG-Benchmark)
 - [langwatch/langwatch](https://github.com/langwatch/langwatch)
-- [bigscience-workshop/promptsource](https://github.com/bigscience-workshop/promptsource)
-- [brmson/dataset-sts](https://github.com/brmson/dataset-sts)
-- [HKUDS/VideoRAG](https://github.com/HKUDS/VideoRAG)
+- [openai/mle-bench](https://github.com/openai/mle-bench)
 
 ## Best Learning Resources
 
@@ -43,4 +43,4 @@ https://github.com/huggingface/datasets (Hugging Face Datasets)
 
 ---
 
-*Last updated: 2026-12-05 13:54 IST*
+*Last updated: 2026-12-05 23:14 IST*

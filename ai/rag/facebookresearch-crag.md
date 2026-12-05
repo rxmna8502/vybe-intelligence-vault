@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-05T13:35:33.469545+05:30'
+collected_at: '2026-12-05T22:54:52.832532+05:30'
 published_at: '2026-12-03T14:24:58Z'
 tags:
 - benchmark
-- dataset
 - github-repo
 - jupyter notebook
 - rag
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-05T13:35:33.469545+05:30'
-last_seen: '2026-12-05T13:35:33.469545+05:30'
-last_checked: '2026-12-05T13:35:33.469545+05:30'
+first_seen: '2026-12-05T22:54:52.832532+05:30'
+last_seen: '2026-12-05T22:54:52.832532+05:30'
+last_checked: '2026-12-05T22:54:52.832532+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates Retrieval-Augmented Generation (RAG) models using the Comprehensive RAG (CRAG) benchmark dataset, spanning diverse knowledge-intensive question-answering tasks.
-* Implements rigorous evaluation metrics to assess retrieval relevance, factuality, and generation robustness across multiple static and dynamic web sources.
-* Provides reproducible Jupyter Notebook scripts for benchmarking state-of-the-art language models and search integration pipelines.
+* Implements a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems to test factual accuracy and robustness across diverse knowledge domains.
+* Evaluates end-to-end RAG pipeline performance by simulating realistic web search scenarios, noisy retrieval results, and complex factual reasoning tasks.
+* Utilizes standardized metrics to assess the interaction between retriever relevance and generator hallucination mitigation in large language models.
 
 ## Why It Matters
 

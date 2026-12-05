@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/kylestratis/ai_agents_mcp_examples
-collected_at: '2026-12-05T04:56:53.089229+05:30'
+collected_at: '2026-12-05T22:56:07.860011+05:30'
 published_at: '2026-12-04T22:53:44Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-04-26T13:16:14Z'
 pushed_at: '2026-11-24T04:12:23Z'
 resource_id: github:kylestratis/ai_agents_mcp_examples
-first_seen: '2026-12-05T04:56:53.089229+05:30'
-last_seen: '2026-12-05T04:56:53.089229+05:30'
-last_checked: '2026-12-05T04:56:53.089229+05:30'
+first_seen: '2026-12-05T22:56:07.860011+05:30'
+last_seen: '2026-12-05T22:56:07.860011+05:30'
+last_checked: '2026-12-05T22:56:07.860011+05:30'
 health_score: 100
 ---
 
@@ -30,8 +30,8 @@ health_score: 100
 ## Summary
 
 * Implements Python-based examples demonstrating the integration of AI agents with the Model Context Protocol (MCP).
-* Showcases practical patterns for extending agent capabilities and tool usage via standardized MCP server-client architectures.
-* Serves as an educational codebase for building context-aware, tool-augmented autonomous agent workflows.
+* Showcases practical patterns for extending large language model capabilities and tool use via standardized context providers.
+* Serves as an architectural reference for bridging autonomous agent workflows with local or remote data sources through MCP interfaces.
 
 ## Why It Matters
 

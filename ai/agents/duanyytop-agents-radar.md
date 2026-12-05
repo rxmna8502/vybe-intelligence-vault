@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/duanyytop/agents-radar
-collected_at: '2026-12-05T13:36:13.424601+05:30'
+collected_at: '2026-12-05T22:55:32.776300+05:30'
 published_at: '2026-12-04T17:29:00Z'
 tags:
 - agents
@@ -22,9 +22,9 @@ archived: false
 created_at: '2026-02-23T03:22:26Z'
 pushed_at: '2026-12-05T01:14:35Z'
 resource_id: github:duanyytop/agents-radar
-first_seen: '2026-12-05T13:36:13.424601+05:30'
-last_seen: '2026-12-05T13:36:13.424601+05:30'
-last_checked: '2026-12-05T13:36:13.424601+05:30'
+first_seen: '2026-12-05T22:55:32.776300+05:30'
+last_seen: '2026-12-05T22:55:32.776300+05:30'
+last_checked: '2026-12-05T22:55:32.776300+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Aggregates daily AI ecosystem intelligence from ten distinct technical sources including GitHub, ArXiv, Hacker News, HuggingFace, Product Hunt, Dev.to, and Lobste.rs.
-* Implements automated bilingual (ZH/EN) report generation and publishing workflows orchestrated via GitHub Actions.
-* Built entirely in TypeScript to parse, process, and syndicate cross-platform AI development updates.
+* Aggregates daily AI ecosystem digests across 10 distinct developer and research platforms, including GitHub, ArXiv, Hacker News, and HuggingFace.
+* Automatically generates and publishes bilingual (ZH/EN) intelligence reports via scheduled GitHub Actions workflows.
+* Implemented in TypeScript to handle data ingestion, processing, and report generation pipelines.
 
 ## Why It Matters
 

@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/opendataloader-project/opendataloader-pdf
-collected_at: '2026-12-05T13:34:58.360284+05:30'
-published_at: '2026-12-05T00:08:17Z'
+collected_at: '2026-12-05T22:54:17.842009+05:30'
+published_at: '2026-12-05T17:08:24Z'
 tags:
 - github-repo
 - java
 - rag
-stars: 30384
+stars: 30381
 language: Java
 status: active
 license: Apache-2.0
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-05-13T05:48:02Z'
 pushed_at: '2026-12-03T08:37:33Z'
 resource_id: github:opendataloader-project/opendataloader-pdf
-first_seen: '2026-12-05T13:34:58.360284+05:30'
-last_seen: '2026-12-05T13:34:58.360284+05:30'
-last_checked: '2026-12-05T13:34:58.360284+05:30'
+first_seen: '2026-12-05T22:54:17.842009+05:30'
+last_seen: '2026-12-05T22:54:17.842009+05:30'
+last_checked: '2026-12-05T22:54:17.842009+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements high-precision PDF parsing and layout analysis optimized for AI training data generation and Retrieval-Augmented Generation (RAG) pipelines.
-* Provides native support for automated PDF accessibility compliance (PDF/UA, EAA) and structural tagging (HTML, JSON, Markdown).
-* Integrates advanced OCR recognition and bounding-box extraction to accurately process complex document elements like tables.
+* High-performance Java-based PDF parser engineered for AI-ready data extraction, Retrieval-Augmented Generation (RAG), and document structural analysis.
+* Automates PDF accessibility and compliance (PDF/UA, European Accessibility Act) through advanced semantic tagging and layout understanding.
+* Provides robust extraction capabilities supporting bounding-box coordinates, OCR recognition, table parsing, and conversion to Markdown, HTML, and JSON.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: opendataloader-project
-- Stars: 30384
+- Stars: 30381
 - Forks: 2898
 - Language: Java
 - Topics: a11y, accessibility, ai, bounding-box, document-parsing, eaa, html, json, markdown, ocr, ocr-recognition, pdf, pdf-accessibility, pdf-converter, pdf-extraction, pdf-parser, pdf-ua, rag, tables, tagged-pdf
-- Last Updated: 2026-12-05T00:08:17Z
+- Last Updated: 2026-12-05T17:08:24Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-05-13T05:48:02Z

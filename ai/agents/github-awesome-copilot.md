@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/github/awesome-copilot
-collected_at: '2026-12-05T13:36:08.478809+05:30'
-published_at: '2026-12-05T06:34:09Z'
+collected_at: '2026-12-05T22:55:27.843843+05:30'
+published_at: '2026-12-05T17:04:33Z'
 tags:
 - agents
 - github-repo
 - javascript
 - workflows
-stars: 41842
+stars: 41853
 language: JavaScript
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-06-11T16:57:39Z'
 pushed_at: '2026-12-04T03:42:53Z'
 resource_id: github:github/awesome-copilot
-first_seen: '2026-12-05T13:36:08.478809+05:30'
-last_seen: '2026-12-05T13:36:08.478809+05:30'
-last_checked: '2026-12-05T13:36:08.478809+05:30'
+first_seen: '2026-12-05T22:55:27.843843+05:30'
+last_seen: '2026-12-05T22:55:27.843843+05:30'
+last_checked: '2026-12-05T22:55:27.843843+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated community repository containing custom instructions, agents, skills, and configurations to extend GitHub Copilot functionality.
-* Focuses on advanced prompt engineering and specialized agent workflows for developer productivity.
-* Integrates community-driven enhancements specifically tailored for custom AI coding assistant behaviors.
+* Curates community-contributed configurations, instructions, agents, and skills optimized for GitHub Copilot.
+* Focuses on advanced prompt engineering, custom AI agent workflows, and specialized developer tooling.
+* Serves as a centralized, open-source ecosystem repository with over 41,000 GitHub stars for extending Copilot capabilities.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: github
-- Stars: 41842
-- Forks: 5504
+- Stars: 41853
+- Forks: 5502
 - Language: JavaScript
 - Topics: agent-skills, agents, ai, awesome, custom-agents, github-copilot, hacktoberfest, prompt-engineering
-- Last Updated: 2026-12-05T06:34:09Z
+- Last Updated: 2026-12-05T17:04:33Z
 - License: MIT
 - Archived: No
 - Created At: 2025-06-11T16:57:39Z

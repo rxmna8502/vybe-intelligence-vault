@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/DavidZWZ/Awesome-Deep-Research
-collected_at: '2026-12-05T13:36:08.409555+05:30'
+collected_at: '2026-12-05T22:55:27.834221+05:30'
 published_at: '2026-12-03T21:40:17Z'
 tags:
 - agents
@@ -12,6 +12,7 @@ tags:
 - hackernews
 - rag
 - unknown
+- workflows
 stars: 878
 language: Unknown
 status: active
@@ -20,9 +21,9 @@ archived: false
 created_at: '2025-06-06T01:54:55Z'
 pushed_at: '2026-07-23T04:27:32Z'
 resource_id: github:davidzwz/awesome-deep-research
-first_seen: '2026-12-05T13:36:08.409555+05:30'
-last_seen: '2026-12-05T13:36:08.409555+05:30'
-last_checked: '2026-12-05T13:36:08.409555+05:30'
+first_seen: '2026-12-05T22:55:27.834221+05:30'
+last_seen: '2026-12-05T22:55:27.834221+05:30'
+last_checked: '2026-12-05T22:55:27.834221+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive repository of resources focused on Agentic Deep Research and advanced reasoning agents utilizing Large Language Models (LLMs).
-* Covers architectures and methodologies spanning agentic Retrieval-Augmented Generation (RAG), multi-step autonomous search, and iterative reasoning loops.
-* Serves as a foundational reference linked to ACL 2026 KnowFM for state-of-the-art developments in automated scientific and technical literature discovery.
+* Curated repository for agentic deep research resources, highlighted by the ACL 2026 KnowFM framework.
+* Focuses on advanced technical domains including agentic retrieval-augmented generation (RAG), reasoning agents, and autonomous search agents powered by large language models.
+* Tracks state-of-the-art methodologies for multi-step reasoning, synthesis, and deep investigation workflows in LLMs.
 
 ## Why It Matters
 

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/idosal/git-mcp
-collected_at: '2026-12-05T13:36:18.455340+05:30'
+collected_at: '2026-12-05T22:55:37.807072+05:30'
 published_at: '2026-12-05T00:39:25Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-03-29T00:44:19Z'
 pushed_at: '2026-05-08T14:21:24Z'
 resource_id: github:idosal/git-mcp
-first_seen: '2026-12-05T13:36:18.455340+05:30'
-last_seen: '2026-12-05T13:36:18.455340+05:30'
-last_checked: '2026-12-05T13:36:18.455340+05:30'
+first_seen: '2026-12-05T22:55:37.807072+05:30'
+last_seen: '2026-12-05T22:55:37.807072+05:30'
+last_checked: '2026-12-05T22:55:37.807072+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a remote Model Context Protocol (MCP) server designed to ground LLM code generation directly in remote GitHub repositories to mitigate hallucinations.
-* Built using TypeScript specifically to integrate with agentic AI ecosystems and coding assistants like Claude, Cursor, and GitHub Copilot.
-* Exposes standardized Git and repository interaction tools optimized for AI agents querying, parsing, and navigating source code structures.
+* Implements a remote Model Context Protocol (MCP) server designed to ground LLMs and AI agents in real GitHub repository contexts to eliminate code hallucinations.
+* Built using TypeScript to support agentic AI integrations across development environments like Claude, GitHub Copilot, and Cursor.
+* Provides standardized tool interfaces for querying and interacting directly with remote Git and GitHub project structures.
 
 ## Why It Matters
 

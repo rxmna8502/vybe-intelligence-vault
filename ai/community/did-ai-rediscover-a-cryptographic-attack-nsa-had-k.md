@@ -13,13 +13,14 @@ collected_at: '2026-12-05T13:33:24.172153+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:did-ai-rediscover-a-cryptographic-attack-nsa-had-k
 first_seen: '2026-12-05T04:53:34.333984+05:30'
 last_seen: '2026-12-05T13:33:24.172153+05:30'
 last_checked: '2026-12-05T13:33:24.172153+05:30'
 health_score: 100
 ---
+
 
 # Did AI rediscover a cryptographic attack NSA had known since 2015?
 

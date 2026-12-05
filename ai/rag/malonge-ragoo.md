@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/malonge/RaGOO
-collected_at: '2026-12-05T13:34:28.219870+05:30'
+collected_at: '2026-12-05T22:53:47.685058+05:30'
 published_at: '2026-06-18T17:12:07Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2018-02-01T16:24:07Z'
 pushed_at: '2021-05-30T18:18:23Z'
 resource_id: github:malonge/ragoo
-first_seen: '2026-12-05T13:34:28.219870+05:30'
-last_seen: '2026-12-05T13:34:28.219870+05:30'
-last_checked: '2026-12-05T13:34:28.219870+05:30'
+first_seen: '2026-12-05T22:53:47.685058+05:30'
+last_seen: '2026-12-05T22:53:47.685058+05:30'
+last_checked: '2026-12-05T22:53:47.685058+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Deprecated bioinformatics tool designed for genome scaffolding and ordering assemblies using a reference genome.
-* Implemented in Python for genomic data processing and comparative genomics workflows.
-* Superseded by its successor repository, RagTag, for continued development and support.
+* Deprecated bioinformatics tool designed for reference-guided genome scaffolding and ordering using a high-quality relative genome.
+* Implemented in Python to map assembly contigs to a reference genome via minimap2 for comparative genomics workflows.
+* Officially superseded by its actively maintained successor, RagTag.
 
 ## Why It Matters
 

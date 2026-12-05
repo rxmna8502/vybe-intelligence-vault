@@ -5,7 +5,13 @@ Distribution of original signal ingestion sources across processed URLs:
 | Source Domain | Resource Count |
 | :--- | ---: |
 | arxiv | 42972 |
+<<<<<<< Updated upstream
 | github | 1036 |
+=======
+| github | 1038 |
+| huggingface | 980 |
+| nextjs.org | 90 |
+>>>>>>> Stashed changes
 | semanticscholar.org | 71 |
 | youtube | 66 |
 | support.google.com | 59 |
@@ -302,12 +308,12 @@ Distribution of original signal ingestion sources across processed URLs:
 | unistra.fr | 2 |
 | anaconda.com | 2 |
 | globalprivacyassembly.com | 2 |
-| an.dywa.ng | 1 |
-| noemamag.com | 1 |
 | echo.ls | 1 |
-| spectrum.ieee.org | 1 |
-| newscientist.com | 1 |
+| noemamag.com | 1 |
 | andonlabs.com | 1 |
+| ctvnews.ca | 1 |
+| journals.sagepub.com | 1 |
+| kidger.site | 1 |
 | noworneverev.github.io | 1 |
 | githubstatus.com | 1 |
 | incident.io | 1 |

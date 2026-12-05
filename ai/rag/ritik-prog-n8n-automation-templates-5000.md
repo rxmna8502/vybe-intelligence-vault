@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ritik-prog/n8n-automation-templates-5000
-collected_at: '2026-12-05T13:34:48.320794+05:30'
-published_at: '2026-12-04T05:54:40Z'
+collected_at: '2026-12-05T22:54:07.707573+05:30'
+published_at: '2026-12-05T11:52:00Z'
 tags:
 - github-repo
 - rag
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-08-05T16:00:00Z'
 pushed_at: '2026-07-10T11:27:53Z'
 resource_id: github:ritik-prog/n8n-automation-templates-5000
-first_seen: '2026-12-05T13:34:48.320794+05:30'
-last_seen: '2026-12-05T13:34:48.320794+05:30'
-last_checked: '2026-12-05T13:34:48.320794+05:30'
+first_seen: '2026-12-05T22:54:07.707573+05:30'
+last_seen: '2026-12-05T22:54:07.707573+05:30'
+last_checked: '2026-12-05T22:54:07.707573+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a curated collection of over 5,000 production-ready n8n workflow templates spanning AI, CRM, finance, e-commerce, marketing, and RAG automation domains.
-* Serves as an open-source repository designed to accelerate workflow orchestration and reduce development overhead for complex node-based integrations.
-* Facilitates automated data pipelines and enterprise system interoperability through pre-configured, extensible JSON automation blueprints.
+* Provides a comprehensive repository of over 5,000 production-ready n8n workflow templates spanning diverse domains including AI, CRM, finance, e-commerce, and marketing.
+* Features specialized automation blueprints designed for Retrieval-Augmented Generation (RAG) pipelines and complex system integrations.
+* Serves as an open-source resource for accelerating low-code backend orchestration and enterprise process automation.
 
 ## Why It Matters
 
@@ -45,7 +45,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 191
 - Language: Unknown
 - Topics: None
-- Last Updated: 2026-12-04T05:54:40Z
+- Last Updated: 2026-12-05T11:52:00Z
 - License: MIT
 - Archived: No
 - Created At: 2025-08-05T16:00:00Z

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IAAR-Shanghai/CRUD_RAG
-collected_at: '2026-12-05T13:35:38.412121+05:30'
+collected_at: '2026-12-05T22:54:57.828589+05:30'
 published_at: '2026-12-04T23:57:09Z'
 tags:
 - benchmark
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-01-26T08:37:25Z'
 pushed_at: '2025-05-20T08:38:28Z'
 resource_id: github:iaar-shanghai/crud_rag
-first_seen: '2026-12-05T13:35:38.412121+05:30'
-last_seen: '2026-12-05T13:35:38.412121+05:30'
-last_checked: '2026-12-05T13:35:38.412121+05:30'
+first_seen: '2026-12-05T22:54:57.828589+05:30'
+last_seen: '2026-12-05T22:54:57.828589+05:30'
+last_checked: '2026-12-05T22:54:57.828589+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates Large Language Models on Chinese Retrieval-Augmented Generation (RAG) tasks across four core operations: Create, Read, Update, and Delete.
-* Provides a standardized benchmark suite implemented in Python to measure dynamic knowledge integration and document-level modification handling in LLMs.
-* Addresses limitations in static RAG evaluation benchmarks by testing multi-turn state persistence and data lifecycle management capabilities.
+* Evaluates Large Language Models (LLMs) on Retrieval-Augmented Generation (RAG) using a comprehensive Chinese benchmark covering Create, Read, Update, and Delete operations.
+* Tests both traditional retrieval-based generation pipelines and dynamic knowledge-editing capabilities across multi-turn conversational contexts.
+* Implements automated evaluation metrics specifically designed to assess factual accuracy, hallucination reduction, and state consistency in Chinese-language NLP tasks.
 
 ## Why It Matters
 
