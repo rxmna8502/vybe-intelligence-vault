@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/all-in-rag
-collected_at: '2026-12-05T04:54:28.018094+05:30'
-published_at: '2026-12-04T18:26:19Z'
+collected_at: '2026-12-05T13:34:28.390564+05:30'
+published_at: '2026-12-05T08:01:43Z'
 tags:
 - github-repo
 - hackernews
@@ -13,16 +13,16 @@ tags:
 - models
 - python
 - rag
-stars: 13527
+stars: 13532
 language: Python
 status: active
 archived: false
 created_at: '2025-06-05T08:12:35Z'
 pushed_at: '2026-11-16T11:47:34Z'
 resource_id: github:datawhalechina/all-in-rag
-first_seen: '2026-12-05T04:54:28.018094+05:30'
-last_seen: '2026-12-05T04:54:28.018094+05:30'
-last_checked: '2026-12-05T04:54:28.018094+05:30'
+first_seen: '2026-12-05T13:34:28.390564+05:30'
+last_seen: '2026-12-05T13:34:28.390564+05:30'
+last_checked: '2026-12-05T13:34:28.390564+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive Python-based technical guide and production-ready implementation framework for Retrieval-Augmented Generation (RAG) systems.
-* Integrates state-of-the-art LLMs, multimodal architectures, and embedding models with leading orchestration frameworks like LangChain and LlamaIndex.
-* Utilizes advanced vector and graph database backends (Milvus, Neo4j) to optimize hybrid retrieval, search pipelines, and knowledge graph integration.
+* Provides a comprehensive, production-oriented technical guide and implementation codebase for end-to-end Retrieval-Augmented Generation (RAG) system development.
+* Integrates modern LLM ecosystems and vector databases, including LangChain, LlamaIndex, Milvus, Neo4j, and DeepSeek, to cover multimodal and graph-based RAG architectures.
+* Serves as an open-source reference for advanced RAG techniques spanning embedding optimization, hybrid search, and practical LLM application pipelines.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: datawhalechina
-- Stars: 13527
-- Forks: 6949
+- Stars: 13532
+- Forks: 6954
 - Language: Python
 - Topics: ai, deepseek, embedding, kimi-k2, langchain, llama-index, llm, milvus, multimodal, neo4j, python, rag
-- Last Updated: 2026-12-04T18:26:19Z
+- Last Updated: 2026-12-05T08:01:43Z
 - Archived: No
 - Created At: 2025-06-05T08:12:35Z
 - Pushed At: 2026-11-16T11:47:34Z

@@ -4,11 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-05T04:54:48.160472+05:30'
+collected_at: '2026-12-05T13:34:43.394510+05:30'
 published_at: '2026-12-04T18:54:59Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - python
 - rag
 - workflows
@@ -20,9 +21,9 @@ archived: false
 created_at: '2017-07-13T19:46:01Z'
 pushed_at: '2026-12-04T18:29:02Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-05T04:54:48.160472+05:30'
-last_seen: '2026-12-05T04:54:48.160472+05:30'
-last_checked: '2026-12-05T04:54:48.160472+05:30'
+first_seen: '2026-12-05T13:34:43.394510+05:30'
+last_seen: '2026-12-05T13:34:43.394510+05:30'
+last_checked: '2026-12-05T13:34:43.394510+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides hands-on, autograded Python tutorials and courses covering machine learning, deep learning, RAG, AI agents, and simulated humanoid robotics using MuJoCo.
-* Implements MLOps workflows focusing on model validation, predictive maintenance, document extraction, and model risk management.
-* Integrates regulatory compliance frameworks by offering EU AI Act conformity evidence and responsible AI governance tooling.
+* Provides free, autograded hands-on AI tutorials executing across multiple cloud environments including Google Colab, Kaggle, Binder, and local Jupyter instances.
+* Covers advanced technical domains including EU AI Act conformity validation, MLOps, predictive maintenance, RAG pipelines, and Model Context Protocol (MCP) agents.
+* Implements specialized robotics simulations leveraging MuJoCo alongside enterprise-grade document extraction workflows.
 
 ## Why It Matters
 

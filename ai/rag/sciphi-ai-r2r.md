@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/SciPhi-AI/R2R
-collected_at: '2026-12-05T04:56:03.109122+05:30'
-published_at: '2026-12-04T17:36:47Z'
+collected_at: '2026-12-05T13:35:58.449122+05:30'
+published_at: '2026-12-05T04:35:32Z'
 tags:
 - agents
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-02-12T03:24:27Z'
 pushed_at: '2025-11-07T01:02:44Z'
 resource_id: github:sciphi-ai/r2r
-first_seen: '2026-12-05T04:56:03.109122+05:30'
-last_seen: '2026-12-05T04:56:03.109122+05:30'
-last_checked: '2026-12-05T04:56:03.109122+05:30'
+first_seen: '2026-12-05T13:35:58.449122+05:30'
+last_seen: '2026-12-05T13:35:58.449122+05:30'
+last_checked: '2026-12-05T13:35:58.449122+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an agentic Retrieval-Augmented Generation (RAG) architecture with support for dynamic reasoning and multi-step retrieval loops over complex corpora.
-* Exposes a comprehensive RESTful API for seamless integration of ingestion, vector search, and LLM-driven question-answering pipelines in production environments.
-* Utilizes advanced indexing and retrieval mechanisms optimized for high-throughput, low-latency semantic search across diverse data modalities.
+* Implements a production-ready, agentic Retrieval-Augmented Generation (RAG) architecture accessible via a comprehensive RESTful API.
+* Provides advanced search and question-answering capabilities optimized for large language models (LLMs) using Python.
+* Designed for scalable deployment of modern retrieval systems with integrated vector search and knowledge management.
 
 ## Why It Matters
 
@@ -44,7 +44,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 661
 - Language: Python
 - Topics: artificial-intelligence, large-language-models, python, question-answering, rag, retrieval-augmented-generation, retrieval-systems, search
-- Last Updated: 2026-12-04T17:36:47Z
+- Last Updated: 2026-12-05T04:35:32Z
 - License: MIT
 - Archived: No
 - Created At: 2024-02-12T03:24:27Z

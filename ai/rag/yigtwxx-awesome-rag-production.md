@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Yigtwxx/awesome-rag-production
-collected_at: '2026-12-05T04:55:23.024058+05:30'
+collected_at: '2026-12-05T13:35:18.425465+05:30'
 published_at: '2026-12-02T19:30:08Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-12-19T08:13:33Z'
 pushed_at: '2026-12-03T12:51:36Z'
 resource_id: github:yigtwxx/awesome-rag-production
-first_seen: '2026-12-05T04:55:23.024058+05:30'
-last_seen: '2026-12-05T04:55:23.024058+05:30'
-last_checked: '2026-12-05T04:55:23.024058+05:30'
+first_seen: '2026-12-05T13:35:18.425465+05:30'
+last_seen: '2026-12-05T13:35:18.425465+05:30'
+last_checked: '2026-12-05T13:35:18.425465+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a curated collection of production-grade tools, frameworks, and architectural best practices specifically for scaling Retrieval-Augmented Generation (RAG) systems.
-* Covers critical components of the RAG lifecycle including vector databases, embedding generation, orchestration frameworks (e.g., LangChain), and LLMOps monitoring.
-* Focuses on battle-tested Python ecosystems and machine learning pipelines designed for robust, enterprise-level generative AI deployments.
+* Curated compilation of production-grade tools, frameworks, and architectural patterns designed for scaling Retrieval-Augmented Generation (RAG) systems.
+* Focuses on end-to-end LLMOps and MLOps practices, covering vector database deployment, embedding optimization, and pipeline orchestration.
+* Aggregates battle-tested Python resources specifically targeted at resolving latency, reliability, and retrieval accuracy bottlenecks in enterprise AI environments.
 
 ## Why It Matters
 

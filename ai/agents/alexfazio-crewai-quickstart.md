@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/alexfazio/crewAI-quickstart
-collected_at: '2026-12-05T04:58:48.146852+05:30'
+collected_at: '2026-12-05T13:38:43.534601+05:30'
 published_at: '2026-11-30T09:14:35Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-04-23T16:55:59Z'
 pushed_at: '2024-09-25T16:24:38Z'
 resource_id: github:alexfazio/crewai-quickstart
-first_seen: '2026-12-05T04:58:48.146852+05:30'
-last_seen: '2026-12-05T04:58:48.146852+05:30'
-last_checked: '2026-12-05T04:58:48.146852+05:30'
+first_seen: '2026-12-05T13:38:43.534601+05:30'
+last_seen: '2026-12-05T13:38:43.534601+05:30'
+last_checked: '2026-12-05T13:38:43.534601+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a collection of Jupyter Notebooks, cookbooks, and recipes demonstrating agentic workflow implementations using the CrewAI framework.
-* Showcases practical applications and integrations of custom tools for multi-agent orchestration.
-* Serves as an educational quickstart resource for developing autonomous AI agent crews.
+* Provides a comprehensive collection of Jupyter Notebooks, cookbooks, and recipes demonstrating agentic workflow implementations using CrewAI.
+* Showcases practical integration patterns and tool usage for orchestrating collaborative autonomous multi-agent systems.
+* Serves as an educational resource and rapid prototyping template for developers building localized AI agent pipelines.
 
 ## Why It Matters
 

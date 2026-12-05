@@ -4,15 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/deepseek-ai/dsh-superagent-prototype
-collected_at: '2026-12-05T04:58:03.145070+05:30'
-published_at: '2026-12-04T22:03:16Z'
+collected_at: '2026-12-05T13:37:58.578392+05:30'
+published_at: '2026-12-05T07:23:33Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
-- workflows
-stars: 25144
+stars: 25156
 language: TypeScript
 status: active
 license: MIT
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-10-31T09:32:46Z'
 pushed_at: '2026-11-03T09:29:14Z'
 resource_id: github:deepseek-ai/dsh-superagent-prototype
-first_seen: '2026-12-05T04:58:03.145070+05:30'
-last_seen: '2026-12-05T04:58:03.145070+05:30'
-last_checked: '2026-12-05T04:58:03.145070+05:30'
+first_seen: '2026-12-05T13:37:58.578392+05:30'
+last_seen: '2026-12-05T13:37:58.578392+05:30'
+last_checked: '2026-12-05T13:37:58.578392+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a TypeScript-based prototype architecture designed to advance the autonomy of large language model agent systems.
-* Facilitates complex, multi-step task execution and workflow orchestration within a unified superagent framework.
-* Incorporates advanced agentic paradigms to improve decision-making, tool utilization, and autonomous problem-solving capabilities.
+* Implements an advanced TypeScript-based prototype framework for autonomous agent systems engineered by DeepSeek.
+* Designed to orchestrate complex multi-step reasoning and dynamic decision-making pipelines for autonomous software agents.
+* Focuses on improving agentic self-reflection, tool utilization, and long-horizon task execution capabilities.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: deepseek-ai
-- Stars: 25144
-- Forks: 3182
+- Stars: 25156
+- Forks: 3186
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-04T22:03:16Z
+- Last Updated: 2026-12-05T07:23:33Z
 - License: MIT
 - Archived: No
 - Created At: 2026-10-31T09:32:46Z

@@ -21,12 +21,12 @@ Starter kits and application templates drastically accelerate the deployment of 
 
 https://github.com/vercel/ai (Vercel AI SDK)
 https://github.com/steven-tey/precedent (Precedent Next.js Template)
-- [hoodini/ai-agents-skills](https://github.com/hoodini/ai-agents-skills)
 - [coleam00/agentic-chat-application-template](https://github.com/coleam00/agentic-chat-application-template)
 - [vonzosten/awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph)
 - [The-Swarm-Corporation/Multi-Agent-Template-App](https://github.com/The-Swarm-Corporation/Multi-Agent-Template-App)
 - [secureagentics/Adrian](https://github.com/secureagentics/Adrian)
-- [ghuntley/how-to-build-a-coding-agent](https://github.com/ghuntley/how-to-build-a-coding-agent)
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+- [Tencent/AI-Infra-Guard](https://github.com/tencent/ai-infra-guard)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/steven-tey/precedent (Precedent Next.js Template)
 
 ---
 
-*Last updated: 2026-12-05 05:12 IST*
+*Last updated: 2026-12-05 13:52 IST*

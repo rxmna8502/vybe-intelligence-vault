@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pinecone-io/examples
-collected_at: '2026-12-05T04:55:13.049467+05:30'
+collected_at: '2026-12-05T13:35:08.383688+05:30'
 published_at: '2026-11-30T09:40:11Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2021-03-09T19:42:10Z'
 pushed_at: '2026-10-23T00:01:31Z'
 resource_id: github:pinecone-io/examples
-first_seen: '2026-12-05T04:55:13.049467+05:30'
-last_seen: '2026-12-05T04:55:13.049467+05:30'
-last_checked: '2026-12-05T04:55:13.049467+05:30'
+first_seen: '2026-12-05T13:35:08.383688+05:30'
+last_seen: '2026-12-05T13:35:08.383688+05:30'
+last_checked: '2026-12-05T13:35:08.383688+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides practical Jupyter Notebooks demonstrating integrations and operations for the Pinecone vector database.
-* Implements end-to-end workflows for Retrieval-Augmented Generation (RAG), semantic search, and Large Language Model (LLM) applications.
-* Features Python-based code examples covering vector embedding management, indexing strategies, and similarity search.
+* Provides hands-on Jupyter Notebook implementations for integrating and querying Pinecone vector databases using Python.
+* Demonstrates advanced architectures such as Retrieval-Augmented Generation (RAG) pipelines and semantic search workflows with Large Language Models (LLMs).
+* Showcases practical usage patterns for vector embeddings, similarity metrics, and database scaling.
 
 ## Why It Matters
 

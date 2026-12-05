@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/duanyytop/agents-radar
-collected_at: '2026-12-05T04:56:18.063787+05:30'
+collected_at: '2026-12-05T13:36:13.424601+05:30'
 published_at: '2026-12-04T17:29:00Z'
 tags:
 - agents
@@ -20,11 +20,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2026-02-23T03:22:26Z'
-pushed_at: '2026-12-03T21:50:20Z'
+pushed_at: '2026-12-05T01:14:35Z'
 resource_id: github:duanyytop/agents-radar
-first_seen: '2026-12-05T04:56:18.063787+05:30'
-last_seen: '2026-12-05T04:56:18.063787+05:30'
-last_checked: '2026-12-05T04:56:18.063787+05:30'
+first_seen: '2026-12-05T13:36:13.424601+05:30'
+last_seen: '2026-12-05T13:36:13.424601+05:30'
+last_checked: '2026-12-05T13:36:13.424601+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Aggregates daily AI ecosystem digests by continuously scraping ten distinct sources including GitHub, ArXiv, Hacker News, HuggingFace, Product Hunt, Dev.to, and Lobste.rs.
-* Generates comprehensive, bilingual (ZH/EN) intelligence reports automatically via scheduled GitHub Actions workflows.
-* Implemented in TypeScript to process, structure, and syndicate multi-platform developer and research metadata.
+* Aggregates daily AI ecosystem intelligence from ten distinct technical sources including GitHub, ArXiv, Hacker News, HuggingFace, Product Hunt, Dev.to, and Lobste.rs.
+* Implements automated bilingual (ZH/EN) report generation and publishing workflows orchestrated via GitHub Actions.
+* Built entirely in TypeScript to parse, process, and syndicate cross-platform AI development updates.
 
 ## Why It Matters
 
@@ -51,7 +51,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: MIT
 - Archived: No
 - Created At: 2026-02-23T03:22:26Z
-- Pushed At: 2026-12-03T21:50:20Z
+- Pushed At: 2026-12-05T01:14:35Z
 
 ## Possible Use Cases
 

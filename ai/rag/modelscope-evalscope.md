@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/modelscope/evalscope
-collected_at: '2026-12-05T04:55:43.081528+05:30'
+collected_at: '2026-12-05T13:35:38.472520+05:30'
 published_at: '2026-12-04T12:37:43Z'
 tags:
 - benchmark
 - github-repo
 - python
 - rag
+- workflows
 stars: 3774
 language: Python
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2023-12-07T06:10:49Z'
 pushed_at: '2026-12-04T09:16:57Z'
 resource_id: github:modelscope/evalscope
-first_seen: '2026-12-05T04:55:43.081528+05:30'
-last_seen: '2026-12-05T04:55:43.081528+05:30'
-last_checked: '2026-12-05T04:55:43.081528+05:30'
+first_seen: '2026-12-05T13:35:38.472520+05:30'
+last_seen: '2026-12-05T13:35:38.472520+05:30'
+last_checked: '2026-12-05T13:35:38.472520+05:30'
 health_score: 100
 ---
 
@@ -29,7 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides
+* Provides a streamlined, customizable Python framework for evaluating large language models (LLMs), vision-language models (VLMs), and AIGC systems.
+* Supports comprehensive benchmarking workflows including accuracy evaluation and inference performance metrics.
+* Includes specialized tooling for retrieval-augmented generation (RAG) and downstream task performance analysis.
 
 ## Why It Matters
 

@@ -13,13 +13,14 @@ collected_at: '2026-12-05T04:53:35.491292+05:30'
 tags:
 - hackernews
 - llm
-status: active
+status: inactive
 resource_id: github:needlestack/lest-c64
 first_seen: '2026-12-05T04:53:35.491292+05:30'
 last_seen: '2026-12-05T04:53:35.491292+05:30'
 last_checked: '2026-12-05T04:53:35.491292+05:30'
 health_score: 100
 ---
+
 
 # C64 3D first person game written in assembly by an LLM
 

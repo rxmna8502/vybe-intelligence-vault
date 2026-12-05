@@ -19627,7 +19627,6 @@ Resources organized by publisher feed and query sources.
   - [InqEduAgent: Adaptive AI Learning Partners with Gaussian Process Augmentation](../ai/agents/arxiv-2508-03174.md)
   - [Inquesto Score: A reliability Protocol For Voice Agents](../ai/agents/arxiv-2609-30514.md)
   - [Insect-inspired Visual Point-goal Navigation](../ai/agents/arxiv-2601-16806.md)
-  - [Insertable Tensor Representations for Trees in PyTorch](../ai/research/arxiv-2612-05561.md)
   - [Inside the Latent Flow: Causal Deciphering of Attention Dynamics in Audio Separation Foundation Models](../ai/research/arxiv-2606-10046.md)
   - [Inside the Skill Market: From Software Engineering Activities to Reusable Agent Skills](../ai/rag/arxiv-2607-09065.md)
   - [Inside the Unfair Judge: A Mechanistic Interpretability Account of LLM-as-Judge Bias](../ai/research/arxiv-2607-11871.md)
@@ -38566,7 +38565,6 @@ Resources organized by publisher feed and query sources.
   - [Tokenization vs. Augmentation: A Systematic Study of Writer Variance in IMU-Based Online Handwriting Recognition](../ai/research/arxiv-2603-16883.md)
   - [Tokenization: Hardness and Bicriteria Approximation Algorithms](../ai/rag/arxiv-2611-15074.md)
   - [Tokenize Moments, Not Frames: Tokenizer-Aware Budget Allocation for Training-Free Video LLM Acceleration](../ai/rag/arxiv-2611-26933.md)
-  - [Tokenized Avatar Composition in a USD-ECS Runtime for Mixed Reality](../ai/research/arxiv-2612-05985.md)
   - [Tokenized Key-Gated Adapter Routing: A Secure Access Control Mechanism Against Private Data Leakage in LLMs](../ai/research/arxiv-2610-00309.md)
   - [Tokenized Reward Systems for Federated Learning: The Privacy vs. Fairness Tradeoff](../ai/rag/arxiv-2611-16065.md)
   - [Tokenizing Numerical and Embedding Features for LLM RecSys](../ai/research/arxiv-2607-10016.md)
@@ -43879,11 +43877,13 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [C64 3D first person game written in assembly by an LLM](../ai/community/needlestack-lest-c64.md)
   - [Claude still falls for old jailbreak exploits](../ai/community/claude-still-falls-for-old-jailbreak-exploits.md)
   - [Did AI rediscover a cryptographic attack NSA had known since 2015?](../ai/community/did-ai-rediscover-a-cryptographic-attack-nsa-had-k.md)
   - [Intellectual Debt After Generative AI](../ai/community/intellectual-debt-after-generative-ai.md)
-  - [Show HN: AI tools that run in browser via WebGPU with no uploads](../ai/community/show-hn-ai-tools-that-run-in-browser-via-webgpu-wi.md)
+  - [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](../ai/community/make-me-a-million-bench-a-benchmark-where-ais-buil.md)
+  - [My OpenAI Dot made a discovery without me asking](../ai/community/my-openai-dot-made-a-discovery-without-me-asking.md)
+  - [OpenAI's matrix multiplication paper solved a harder problem in computer science](../ai/community/openai-s-matrix-multiplication-paper-solved-a-hard.md)
+  - [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](../ai/community/openai-math.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -44824,8 +44824,8 @@ Resources organized by publisher feed and query sources.
   - [allenai/objaverse](../ai/models/huggingface-datasets-allenai.md)
   - [axisrobotics/Franka-Datasets-v2](../ai/models/huggingface-datasets-axisrobotics.md)
   - [huggingface/documentation-images](../ai/models/huggingface-datasets-huggingface.md)
-  - [neashton/windsorml](../ai/models/huggingface-datasets-neashton.md)
-  - [tropos-labs/eigen-face-dataset-256](../ai/models/huggingface-datasets-tropos-labs.md)
+  - [nvidia/simready-assets](../ai/models/huggingface-datasets-nvidia.md)
+  - [openai/gsm8k](../ai/models/huggingface-datasets-openai.md)
 
 ## Unknown Source (type: huggingface_model)
 
@@ -47826,4 +47826,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-05T05:10:25.621239+05:30*
+*Index generated on 2026-12-05T13:50:34.711626+05:30*

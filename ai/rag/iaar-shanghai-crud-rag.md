@@ -4,23 +4,23 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IAAR-Shanghai/CRUD_RAG
-collected_at: '2026-12-05T04:55:43.048436+05:30'
-published_at: '2026-11-27T07:27:15Z'
+collected_at: '2026-12-05T13:35:38.412121+05:30'
+published_at: '2026-12-04T23:57:09Z'
 tags:
 - benchmark
 - github-repo
 - python
 - rag
-stars: 420
+stars: 421
 language: Python
 status: active
 archived: false
 created_at: '2024-01-26T08:37:25Z'
 pushed_at: '2025-05-20T08:38:28Z'
 resource_id: github:iaar-shanghai/crud_rag
-first_seen: '2026-12-05T04:55:43.048436+05:30'
-last_seen: '2026-12-05T04:55:43.048436+05:30'
-last_checked: '2026-12-05T04:55:43.048436+05:30'
+first_seen: '2026-12-05T13:35:38.412121+05:30'
+last_seen: '2026-12-05T13:35:38.412121+05:30'
+last_checked: '2026-12-05T13:35:38.412121+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Introduces a comprehensive Chinese benchmark specifically designed to evaluate Retrieval-Augmented Generation (RAG) pipelines in Large Language Models (LLMs).
-* Evaluates foundational LLM capabilities across Create, Read, Update, and Delete (CRUD) operations within knowledge-intensive retrieval contexts.
-* Implements structured Python-based evaluation frameworks to measure retrieval accuracy, hallucination rates, and dynamic knowledge modification handling.
+* Evaluates Large Language Models on Chinese Retrieval-Augmented Generation (RAG) tasks across four core operations: Create, Read, Update, and Delete.
+* Provides a standardized benchmark suite implemented in Python to measure dynamic knowledge integration and document-level modification handling in LLMs.
+* Addresses limitations in static RAG evaluation benchmarks by testing multi-turn state persistence and data lifecycle management capabilities.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: IAAR-Shanghai
-- Stars: 420
+- Stars: 421
 - Forks: 33
 - Language: Python
 - Topics: benchmark, large-language-models, retrieval-augmented-generation
-- Last Updated: 2026-11-27T07:27:15Z
+- Last Updated: 2026-12-04T23:57:09Z
 - Archived: No
 - Created At: 2024-01-26T08:37:25Z
 - Pushed At: 2025-05-20T08:38:28Z

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/KruxAI/ragbuilder
-collected_at: '2026-12-05T04:55:58.094496+05:30'
+collected_at: '2026-12-05T13:35:53.453926+05:30'
 published_at: '2026-12-02T13:16:11Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-06-24T07:25:00Z'
 pushed_at: '2026-10-02T02:28:43Z'
 resource_id: github:kruxai/ragbuilder
-first_seen: '2026-12-05T04:55:58.094496+05:30'
-last_seen: '2026-12-05T04:55:58.094496+05:30'
-last_checked: '2026-12-05T04:55:58.094496+05:30'
+first_seen: '2026-12-05T13:35:53.453926+05:30'
+last_seen: '2026-12-05T13:35:53.453926+05:30'
+last_checked: '2026-12-05T13:35:53.453926+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an automated toolkit for engineering, benchmarking, and deploying production-ready Retrieval-Augmented Generation (RAG) pipelines.
-* Facilitates systematic evaluation and optimization of varying hyperparameter configurations, chunking strategies, and retrieval components.
-* Built with Python to streamline the integration of diverse embedding models, vector databases, and LLM backends for generative AI applications.
+* Provides an automated toolkit for engineering, testing, and benchmarking production-ready Retrieval-Augmented Generation (RAG) pipelines.
+* Evaluates multiple component permutations—including embedding models, vector databases, chunking strategies, and LLMs—to determine optimal configurations.
+* Streamlines the integration of diverse data sources and vector stores to minimize latency and maximize retrieval accuracy in enterprise GenAI applications.
 
 ## Why It Matters
 

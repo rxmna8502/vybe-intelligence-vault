@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/jamwithai/production-agentic-rag-course
-collected_at: '2026-12-05T04:55:58.031732+05:30'
-published_at: '2026-12-04T22:30:36Z'
+collected_at: '2026-12-05T13:35:53.383871+05:30'
+published_at: '2026-12-05T06:14:10Z'
 tags:
 - agents
-- benchmark
 - github-repo
 - python
 - rag
-stars: 10458
+- workflows
+stars: 10461
 language: Python
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-08-06T19:52:50Z'
 pushed_at: '2026-06-05T07:23:49Z'
 resource_id: github:jamwithai/production-agentic-rag-course
-first_seen: '2026-12-05T04:55:58.031732+05:30'
-last_seen: '2026-12-05T04:55:58.031732+05:30'
-last_checked: '2026-12-05T04:55:58.031732+05:30'
+first_seen: '2026-12-05T13:35:53.383871+05:30'
+last_seen: '2026-12-05T13:35:53.383871+05:30'
+last_checked: '2026-12-05T13:35:53.383871+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements production-grade, agentic Retrieval-Augmented Generation (RAG) architectures in Python.
-* Designed for advanced retrieval strategies, query transformation, and multi-step reasoning loops.
-* Focuses on scalability, evaluation, and robust orchestration patterns for enterprise-ready AI deployments.
+* Provides an educational framework for implementing production-grade, agentic Retrieval-Augmented Generation (RAG) systems in Python.
+* Implements advanced agentic workflows such as self-correction, query decomposition, and iterative multi-step reasoning over retrieved contexts.
+* Bridges the gap between experimental RAG prototypes and robust, scalable enterprise deployments with deterministic execution patterns.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: jamwithai
-- Stars: 10458
+- Stars: 10461
 - Forks: 2289
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-04T22:30:36Z
+- Last Updated: 2026-12-05T06:14:10Z
 - License: MIT
 - Archived: No
 - Created At: 2025-08-06T19:52:50Z

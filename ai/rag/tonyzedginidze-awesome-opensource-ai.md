@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/tonyzedginidze/awesome-opensource-ai
-collected_at: '2026-12-05T04:55:08.002042+05:30'
+collected_at: '2026-12-05T13:35:03.391117+05:30'
 published_at: '2026-12-04T21:46:47Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-03-24T15:58:22Z'
 pushed_at: '2026-12-04T07:33:26Z'
 resource_id: github:tonyzedginidze/awesome-opensource-ai
-first_seen: '2026-12-05T04:55:08.002042+05:30'
-last_seen: '2026-12-05T04:55:08.002042+05:30'
-last_checked: '2026-12-05T04:55:08.002042+05:30'
+first_seen: '2026-12-05T13:35:03.391117+05:30'
+last_seen: '2026-12-05T13:35:03.391117+05:30'
+last_checked: '2026-12-05T13:35:03.391117+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated, daily-updated repository indexing fully open-source AI projects, models, tools, and infrastructure.
-* Covers critical machine learning domains including autonomous agents, generative AI, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG).
-* Provides resources for ML operations (MLOps) and AI system development implemented primarily in Python.
+* Curates a comprehensive, daily-updated repository specifically focused on truly open-source AI projects, models, tools, and infrastructure.
+* Covers critical machine learning domains including autonomous agents, Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), and MLOps pipelines.
+* Serves as a centralized directory for developers seeking non-proprietary artificial intelligence frameworks implemented primarily in Python.
 
 ## Why It Matters
 

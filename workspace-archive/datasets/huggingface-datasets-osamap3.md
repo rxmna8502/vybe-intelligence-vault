@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: Osamap3/PSP_ph (Likes: 1, Downloads: 1728045)
+Trending Hugging Face dataset: Osamap3/PSP_ph (Likes: 1, Downloads: 1777884)
 
 ## Use Cases
 

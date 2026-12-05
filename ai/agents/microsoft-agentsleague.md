@@ -4,14 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/microsoft/agentsleague
-collected_at: '2026-12-05T04:56:23.097066+05:30'
+collected_at: '2026-12-05T13:36:18.524782+05:30'
 published_at: '2026-11-30T06:10:02Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - unknown
-- workflows
 stars: 284
 language: Unknown
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2025-12-15T11:55:32Z'
 pushed_at: '2026-08-24T11:27:17Z'
 resource_id: github:microsoft/agentsleague
-first_seen: '2026-12-05T04:56:23.097066+05:30'
-last_seen: '2026-12-05T04:56:23.097066+05:30'
-last_checked: '2026-12-05T04:56:23.097066+05:30'
+first_seen: '2026-12-05T13:36:18.524782+05:30'
+last_seen: '2026-12-05T13:36:18.524782+05:30'
+last_checked: '2026-12-05T13:36:18.524782+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an e-sports-inspired competitive framework for evaluating agentic AI through live battles and asynchronous community challenges.
-* Utilizes a GitHub-based submission architecture for code integration, version control, and automated evaluation workflows.
-* Designed for high-energy developer engagement around AI agent performance optimization and benchmarking.
+* Implements an e-sports-inspired competitive framework for agentic AI featuring live battles and asynchronous community challenges.
+* Utilizes a GitHub-based submission architecture to evaluate, test, and score competing autonomous agent implementations.
+* Designed to benchmark multi-agent system performance and coordination capabilities in a gamified environment.
 
 ## Why It Matters
 
@@ -42,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: microsoft
 - Stars: 284
-- Forks: 93
+- Forks: 92
 - Language: Unknown
 - Topics: None
 - Last Updated: 2026-11-30T06:10:02Z

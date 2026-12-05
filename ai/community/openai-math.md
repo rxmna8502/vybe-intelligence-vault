@@ -1,35 +1,34 @@
 ---
-title: OpenAI Withdraws 3 Math Papers
+title: 'OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]'
 category: ai/community
 source_type: hackernews
 source_name: Hacker News AI
 source_url: https://github.com/openai/math
-hn_url: https://news.ycombinator.com/item?id=50003107
-score: 304
-author: theemathas
-comments_count: 283
-published_at: '2026-10-08T13:38:37+05:30'
-collected_at: '2026-10-08T21:16:00.483636+05:30'
+hn_url: https://news.ycombinator.com/item?id=50769342
+score: 175
+author: xhevahir
+comments_count: 100
+published_at: '2026-12-05T07:26:13+05:30'
+collected_at: '2026-12-05T13:33:24.306437+05:30'
 tags:
 - ai
 - hackernews
 - openai
 - paper
-status: inactive
+status: active
 resource_id: github:openai/math
 first_seen: '2026-10-07T05:26:27.198543+05:30'
-last_seen: '2026-10-08T21:16:00.483636+05:30'
-last_checked: '2026-10-08T21:16:00.483636+05:30'
+last_seen: '2026-12-05T13:33:24.306437+05:30'
+last_checked: '2026-12-05T13:33:24.306437+05:30'
 health_score: 100
 ---
 
-
-# OpenAI Withdraws 3 Math Papers
+# OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
 
 ## Summary
 
-Hacker News story by theemathas. Score: 304, Comments: 283.
-Original Link: https://github.com/openai/math/blob/main/history.md
+Hacker News story by xhevahir. Score: 175, Comments: 100.
+Original Link: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
 
 ## Why It Matters
 
@@ -37,10 +36,10 @@ This is a trending discussion or resource collected from the Hacker News communi
 
 ## Discussion Details
 
-- Author: theemathas
-- Score: 304 Upvotes
-- Comments: 283 Discussions
-- Hacker News Link: https://news.ycombinator.com/item?id=50003107
+- Author: xhevahir
+- Score: 175 Upvotes
+- Comments: 100 Discussions
+- Hacker News Link: https://news.ycombinator.com/item?id=50769342
 - Original Article: https://github.com/openai/math
 
 ## Implementation Notes

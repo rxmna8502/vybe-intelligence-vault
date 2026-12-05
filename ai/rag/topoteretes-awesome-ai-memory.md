@@ -4,14 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/topoteretes/awesome-ai-memory
-collected_at: '2026-12-04T19:36:37.943775+05:30'
-published_at: '2026-12-04T09:09:12Z'
+collected_at: '2026-12-05T13:35:28.435872+05:30'
+published_at: '2026-12-04T18:48:54Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - html
 - rag
-stars: 902
+stars: 903
 language: HTML
 status: active
 license: Apache-2.0
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-11-23T12:40:05Z'
 pushed_at: '2026-11-18T09:28:30Z'
 resource_id: github:topoteretes/awesome-ai-memory
-first_seen: '2026-12-04T19:36:37.943775+05:30'
-last_seen: '2026-12-04T19:36:37.943775+05:30'
-last_checked: '2026-12-04T19:36:37.943775+05:30'
+first_seen: '2026-12-05T13:35:28.435872+05:30'
+last_seen: '2026-12-05T13:35:28.435872+05:30'
+last_checked: '2026-12-05T13:35:28.435872+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating state-of-the-art open-source projects, frameworks, and tools dedicated to persistent memory management in AI agents.
-* Focuses on architectural patterns bridging retrieval-augmented generation (RAG), vector databases, and long-term context retention for machine learning applications.
-* Serves as a centralized developer resource for implementing scalable cognitive architectures and state preservation in autonomous AI systems.
+* Curated collection of open-source projects, frameworks, and libraries dedicated to AI memory management and persistent state architecture for autonomous agents.
+* Focuses on advanced retrieval-augmented generation (RAG) techniques, contextual caching, and long-term memory integration for machine learning applications.
+* Serves as a technical index for developers engineering stateful AI systems and scalable context windows.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: topoteretes
-- Stars: 902
-- Forks: 197
+- Stars: 903
+- Forks: 198
 - Language: HTML
 - Topics: ai, ai-agents, ai-engineering, ai-memory, ai-ml, memory-management, rag
-- Last Updated: 2026-12-04T09:09:12Z
+- Last Updated: 2026-12-04T18:48:54Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-11-23T12:40:05Z

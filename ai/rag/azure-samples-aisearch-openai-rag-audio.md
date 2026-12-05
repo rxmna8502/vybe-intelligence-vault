@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/aisearch-openai-rag-audio
-collected_at: '2026-12-05T04:55:18.127877+05:30'
+collected_at: '2026-12-05T13:35:13.444774+05:30'
 published_at: '2026-12-01T00:02:22Z'
 tags:
 - github-repo
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-09-19T22:36:40Z'
 pushed_at: '2026-12-04T00:14:18Z'
 resource_id: github:azure-samples/aisearch-openai-rag-audio
-first_seen: '2026-12-05T04:55:18.127877+05:30'
-last_seen: '2026-12-05T04:55:18.127877+05:30'
-last_checked: '2026-12-05T04:55:18.127877+05:30'
+first_seen: '2026-12-05T13:35:13.444774+05:30'
+last_seen: '2026-12-05T13:35:13.444774+05:30'
+last_checked: '2026-12-05T13:35:13.444774+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the VoiceRAG architectural pattern to facilitate low-latency, interactive voice-based generative AI experiences.
-* Integrates Azure AI Search as a vector database for Retrieval-Augmented Generation (RAG) pipelines.
-* Leverages the `gpt-4o-realtime-preview` model via Azure OpenAI for real-time audio processing and response generation.
+* Implements the VoiceRAG architectural pattern combining Azure AI Search with Azure OpenAI's `gpt-4o-realtime-preview` model for low-latency interactive voice generative AI experiences.
+* Facilitates real-time audio modalities and vector-based retrieval-augmented generation (RAG) directly over enterprise data sources.
+* Provides a template deployable via the Azure Developer CLI (`azd`) using Python for rapid prototyping of multimodal voice-driven search applications.
 
 ## Why It Matters
 

@@ -4,25 +4,26 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/open-swe
-collected_at: '2026-11-29T19:06:19.939306+05:30'
-published_at: '2026-11-29T10:43:17Z'
+collected_at: '2026-12-05T13:36:38.463039+05:30'
+published_at: '2026-12-05T07:30:21Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - openai
 - python
-stars: 11272
+- workflows
+stars: 11282
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2025-05-21T21:44:24Z'
-pushed_at: '2026-11-29T12:23:31Z'
+pushed_at: '2026-12-05T06:22:47Z'
 resource_id: github:langchain-ai/open-swe
-first_seen: '2026-11-29T19:06:19.939306+05:30'
-last_seen: '2026-11-29T19:06:19.939306+05:30'
-last_checked: '2026-11-29T19:06:19.939306+05:30'
+first_seen: '2026-12-05T13:36:38.463039+05:30'
+last_seen: '2026-12-05T13:36:38.463039+05:30'
+last_checked: '2026-12-05T13:36:38.463039+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-*   Python-based, open-source asynchronous agent designed for automated software engineering tasks.
-*   Integrates multiple LLM backends, including OpenAI and Anthropic (ClaudeCode), for generative AI capabilities.
-*   Functions as an AI agent for
+* Implements an open-source, asynchronous execution architecture designed specifically for autonomous software engineering agents.
+* Utilizes advanced Large Language Models (LLMs) from providers like Anthropic and OpenAI to parse repositories and execute coding tasks.
+* Provides programmatic control structures tailored for complex, multi-step code generation, debugging, and refactoring workflows.
 
 ## Why It Matters
 
@@ -41,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 11272
-- Forks: 1331
+- Stars: 11282
+- Forks: 1333
 - Language: Python
 - Topics: agent, agents, ai, anthropic, claudecode, llm, llms, openai
-- Last Updated: 2026-11-29T10:43:17Z
+- Last Updated: 2026-12-05T07:30:21Z
 - License: MIT
 - Archived: No
 - Created At: 2025-05-21T21:44:24Z
-- Pushed At: 2026-11-29T12:23:31Z
+- Pushed At: 2026-12-05T06:22:47Z
 
 ## Possible Use Cases
 

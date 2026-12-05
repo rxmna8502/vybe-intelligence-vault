@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/amitshekhariitbhu/ai-agents-tutorial
-collected_at: '2026-12-05T04:56:33.067022+05:30'
+collected_at: '2026-12-05T13:36:28.500147+05:30'
 published_at: '2026-12-02T02:00:30Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - unknown
+- workflows
 stars: 234
 language: Unknown
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2026-07-02T04:58:22Z'
 pushed_at: '2026-12-01T00:48:47Z'
 resource_id: github:amitshekhariitbhu/ai-agents-tutorial
-first_seen: '2026-12-05T04:56:33.067022+05:30'
-last_seen: '2026-12-05T04:56:33.067022+05:30'
-last_checked: '2026-12-05T04:56:33.067022+05:30'
+first_seen: '2026-12-05T13:36:28.500147+05:30'
+last_seen: '2026-12-05T13:36:28.500147+05:30'
+last_checked: '2026-12-05T13:36:28.500147+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a progressive, step-by-step curriculum for building AI agents from scratch, starting with fundamental function calling and tool integration.
-* Covers core architectural patterns including iterative agent execution loops, multi-agent orchestration, and complex system coordination.
-* Includes specialized modules dedicated to systematic agent evaluation and harness engineering methodologies.
+* Implements foundational AI agent mechanics, progressing sequentially from low-level LLM function calling to autonomous agent loops.
+* Covers advanced multi-agent system architectures, focusing on complex orchestration paradigms and workflow coordination.
+* Includes modules dedicated to systematic agent evaluation frameworks and harness engineering methodologies.
 
 ## Why It Matters
 

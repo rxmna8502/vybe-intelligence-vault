@@ -4,18 +4,16 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ConardLi/garden-skills
-collected_at: '2026-12-05T04:55:07.997569+05:30'
-published_at: '2026-12-04T23:02:08Z'
+collected_at: '2026-12-05T13:35:03.404696+05:30'
+published_at: '2026-12-05T08:04:13Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - javascript
-- models
-- openai
 - rag
 - workflows
-stars: 16246
+stars: 16258
 language: JavaScript
 status: active
 license: MIT
@@ -23,9 +21,9 @@ archived: false
 created_at: '2026-04-21T11:56:17Z'
 pushed_at: '2026-11-19T12:10:48Z'
 resource_id: github:conardli/garden-skills
-first_seen: '2026-12-05T04:55:07.997569+05:30'
-last_seen: '2026-12-05T04:55:07.997569+05:30'
-last_checked: '2026-12-05T04:55:07.997569+05:30'
+first_seen: '2026-12-05T13:35:03.404696+05:30'
+last_seen: '2026-12-05T13:35:03.404696+05:30'
+last_checked: '2026-12-05T13:35:03.404696+05:30'
 health_score: 100
 ---
 
@@ -33,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular skills collection for AI agents integrating web design, knowledge retrieval, and image generation capabilities.
-* Supports advanced agentic workflows compatible with LLM architectures including Claude and GPT-4 variants.
-* Incorporates Retrieval-Augmented Generation (RAG) pipelines for contextual knowledge management and information retrieval.
+* Comprehensive open-source skills repository designed for LLM agents, featuring over 16,000 stars and written in JavaScript.
+* Includes modular capabilities for advanced workflows such as web design, knowledge retrieval-augmented generation (RAG), and image generation via GPT-image-2.
+* Built to integrate directly with agentic ecosystems like Claude and GPT models to extend automated functionality.
 
 ## Why It Matters
 
@@ -44,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ConardLi
-- Stars: 16246
-- Forks: 1821
+- Stars: 16258
+- Forks: 1824
 - Language: JavaScript
 - Topics: agent, claude, gpt-image-2, rag, skills, web-design
-- Last Updated: 2026-12-04T23:02:08Z
+- Last Updated: 2026-12-05T08:04:13Z
 - License: MIT
 - Archived: No
 - Created At: 2026-04-21T11:56:17Z

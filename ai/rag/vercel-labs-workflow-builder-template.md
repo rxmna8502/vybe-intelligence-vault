@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/workflow-builder-template
-collected_at: '2026-09-03T04:17:31.156692+05:30'
-published_at: '2026-09-01T19:33:41Z'
+collected_at: '2026-12-05T13:36:28.488185+05:30'
+published_at: '2026-12-02T21:52:21Z'
 tags:
 - agents
 - github-repo
@@ -13,17 +13,17 @@ tags:
 - scripts
 - typescript
 - workflows
-stars: 1196
+stars: 1248
 language: TypeScript
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2025-11-03T17:14:16Z'
-pushed_at: '2026-08-05T16:47:35Z'
+pushed_at: '2026-11-10T17:23:41Z'
 resource_id: github:vercel-labs/workflow-builder-template
-first_seen: '2026-09-03T04:17:31.156692+05:30'
-last_seen: '2026-09-03T04:17:31.156692+05:30'
-last_checked: '2026-09-03T04:17:31.156692+05:30'
+first_seen: '2026-12-05T13:36:28.488185+05:30'
+last_seen: '2026-12-05T13:36:28.488185+05:30'
+last_checked: '2026-12-05T13:36:28.488185+05:30'
 health_score: 100
 ---
 
@@ -31,11 +31,9 @@ health_score: 100
 
 ## Summary
 
-- **TypeScript-based Visual AI Workflow Automation**: A platform enabling drag-and-drop construction of AI-driven workflows with TypeScript for custom logic and Vercel integration for deployment.
-
-- **Agent & Workflow Orchestration**: Supports modular AI agent integration and automated task chaining via a visual interface, optimized for Vercel’s serverless architecture.
-
-- **GitHub Repository Metrics**: 1,196 stars, 237 forks, last updated September 1, 2026, with topics including AI agents, workflows, and automation.
+* Implements a visual node-based editor interface specifically designed for orchestrating multi-agent AI pipelines and automation workflows.
+* Built with TypeScript to provide end-to-end type safety across both frontend UI components and backend execution logic.
+* Leverages Vercel's ecosystem architecture for deploying scalable, serverless agentic workflows and interactive graph topologies.
 
 ## Why It Matters
 
@@ -44,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel-labs
-- Stars: 1196
-- Forks: 237
+- Stars: 1248
+- Forks: 239
 - Language: TypeScript
 - Topics: agents, ai, workflows
-- Last Updated: 2026-09-01T19:33:41Z
+- Last Updated: 2026-12-02T21:52:21Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-11-03T17:14:16Z
-- Pushed At: 2026-08-05T16:47:35Z
+- Pushed At: 2026-11-10T17:23:41Z
 
 ## Possible Use Cases
 

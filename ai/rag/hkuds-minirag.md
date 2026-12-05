@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/MiniRAG
-collected_at: '2026-12-05T04:55:03.013044+05:30'
+collected_at: '2026-12-05T13:34:58.340356+05:30'
 published_at: '2026-12-03T13:53:59Z'
 tags:
 - github-repo
-- models
 - python
 - rag
 stars: 2042
@@ -19,9 +18,9 @@ archived: false
 created_at: '2025-01-11T13:24:14Z'
 pushed_at: '2025-10-16T07:43:16Z'
 resource_id: github:hkuds/minirag
-first_seen: '2026-12-05T04:55:03.013044+05:30'
-last_seen: '2026-12-05T04:55:03.013044+05:30'
-last_checked: '2026-12-05T04:55:03.013044+05:30'
+first_seen: '2026-12-05T13:34:58.340356+05:30'
+last_seen: '2026-12-05T13:34:58.340356+05:30'
+last_checked: '2026-12-05T13:34:58.340356+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a streamlined Retrieval-Augmented Generation (RAG) framework optimized specifically for small, open-source language models.
-* Reduces architectural and computational complexity in standard RAG pipelines without sacrificing generation quality or retrieval relevance.
-* Designed for lightweight deployment and fine-tuning using standard Python-based LLM orchestration libraries.
+* Implements a streamlined Retrieval-Augmented Generation (RAG) framework optimized specifically for small, open-source language models to reduce architectural complexity.
+* Leverages efficient retrieval mechanisms combined with localized generation pipelines to minimize computational overhead without sacrificing factual accuracy.
+* Designed for lightweight deployment, enabling high-performance knowledge retrieval and context-aware text generation on resource-constrained hardware.
 
 ## Why It Matters
 

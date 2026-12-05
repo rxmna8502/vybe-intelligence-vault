@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-05T04:55:23.071239+05:30'
+collected_at: '2026-12-05T13:35:18.390909+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
 - github-repo
 - hackernews
 - python
 - rag
+- workflows
 stars: 107
 language: Python
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-05T04:55:23.071239+05:30'
-last_seen: '2026-12-05T04:55:23.071239+05:30'
-last_checked: '2026-12-05T04:55:23.071239+05:30'
+first_seen: '2026-12-05T13:35:18.390909+05:30'
+last_seen: '2026-12-05T13:35:18.390909+05:30'
+last_checked: '2026-12-05T13:35:18.390909+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) optimization pipelines using Python for improved context precision and reduced hallucination rates.
-* Incorporates robust chunking strategies, embedding models, and vector database indexing techniques to maximize semantic search relevance.
-* Integrates state-of-the-art re-ranking mechanisms and post-processing filters to refine retrieved context prior to LLM generation.
+* Implements advanced Retrieval-Augmented Generation (RAG) optimization pipelines leveraging Python for contextual document retrieval and relevance scoring.
+* Integrates chunking strategies, embedding models, and vector database indexing techniques to minimize hallucination rates in LLM outputs.
+* Provides modular workflows for evaluating retrieval precision, recall, and end-to-end generation quality within production environments.
 
 ## Why It Matters
 

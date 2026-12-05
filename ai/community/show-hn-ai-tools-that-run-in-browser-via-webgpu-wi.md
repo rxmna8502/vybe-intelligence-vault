@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - threejs
-status: active
+status: inactive
 resource_id: hackernews:show-hn-ai-tools-that-run-in-browser-via-webgpu-wi
 first_seen: '2026-12-05T04:53:37.066506+05:30'
 last_seen: '2026-12-05T04:53:37.066506+05:30'
 last_checked: '2026-12-05T04:53:37.066506+05:30'
 health_score: 100
 ---
+
 
 # Show HN: AI tools that run in browser via WebGPU with no uploads
 

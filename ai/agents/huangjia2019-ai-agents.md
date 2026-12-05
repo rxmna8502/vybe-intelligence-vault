@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/huangjia2019/ai-agents
-collected_at: '2026-12-05T04:56:53.099343+05:30'
+collected_at: '2026-12-05T13:36:48.463758+05:30'
 published_at: '2026-12-04T01:59:29Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-05-10T10:40:28Z'
 pushed_at: '2025-11-05T04:12:34Z'
 resource_id: github:huangjia2019/ai-agents
-first_seen: '2026-12-05T04:56:53.099343+05:30'
-last_seen: '2026-12-05T04:56:53.099343+05:30'
-last_checked: '2026-12-05T04:56:53.099343+05:30'
+first_seen: '2026-12-05T13:36:48.463758+05:30'
+last_seen: '2026-12-05T13:36:48.463758+05:30'
+last_checked: '2026-12-05T13:36:48.463758+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides foundational, introductory Jupyter Notebook examples for building Large Language Model (LLM)-based AI agents.
-* Serves as companion code for the asynchronous book "大模型应用开发 动手做AI Agent" (Hands-on LLM Application Development: Building AI Agents).
-* Designed for developers entering the NLP and agentic workflow space, complementing advanced resources like OpenAI Cookbook and LangChain examples.
+* Provides foundational, beginner-friendly Jupyter Notebook examples for building Large Language Model (LLM) based AI agents.
+* Serves as companion code for the asynchronous publication "大模型应用开发 动手做AI Agent" (Hands-on LLM Application Development: Building AI Agents).
+* Demonstrates core agentic workflow concepts to guide developers before transitioning to advanced frameworks like OpenAI Cookbook and LangChain.
 
 ## Why It Matters
 

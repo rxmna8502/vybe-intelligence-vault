@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/apecloud/ApeRAG
-collected_at: '2026-12-05T04:56:03.103571+05:30'
+collected_at: '2026-12-05T13:35:58.470737+05:30'
 published_at: '2026-12-04T21:07:41Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-06-20T12:18:12Z'
 pushed_at: '2026-10-29T06:58:46Z'
 resource_id: github:apecloud/aperag
-first_seen: '2026-12-05T04:56:03.103571+05:30'
-last_seen: '2026-12-05T04:56:03.103571+05:30'
-last_checked: '2026-12-05T04:56:03.103571+05:30'
+first_seen: '2026-12-05T13:35:58.470737+05:30'
+last_seen: '2026-12-05T13:35:58.470737+05:30'
+last_checked: '2026-12-05T13:35:58.470737+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements production-ready GraphRAG featuring multi-modal indexing and hybrid search capabilities for enterprise-grade knowledge bases.
-* Integrates AI agents with Model Context Protocol (MCP) support for advanced context engineering and tool execution.
-* Designed for scalable Kubernetes (K8s) deployment to handle enterprise workloads.
+* Implements production-ready GraphRAG featuring multi-modal indexing and hybrid search capabilities for enterprise knowledge bases.
+* Integrates AI agents with Model Context Protocol (MCP) support for advanced context engineering and dynamic query execution.
+* Designed for scalable deployments leveraging containerized orchestration natively on Kubernetes.
 
 ## Why It Matters
 

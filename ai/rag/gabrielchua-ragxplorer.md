@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-05T04:55:07.998994+05:30'
-published_at: '2026-12-01T18:50:43Z'
+collected_at: '2026-12-05T13:35:03.364394+05:30'
+published_at: '2026-12-05T01:07:20Z'
 tags:
 - github-repo
+- hackernews
 - jupyter notebook
 - rag
-stars: 1221
+stars: 1220
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-05T04:55:07.998994+05:30'
-last_seen: '2026-12-05T04:55:07.998994+05:30'
-last_checked: '2026-12-05T04:55:07.998994+05:30'
+first_seen: '2026-12-05T13:35:03.364394+05:30'
+last_seen: '2026-12-05T13:35:03.364394+05:30'
+last_checked: '2026-12-05T13:35:03.364394+05:30'
 health_score: 100
 ---
 
@@ -28,8 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an interactive Streamlit-based web interface for visualizing Retrieval-Augmented Generation (RAG) vector embeddings in a reduced-dimensional space.
-* Facilit
+* Provides an interactive Streamlit-based user interface for visualizing Retrieval-Augmented Generation (RAG) vector spaces and document embeddings.
+* Integrates dimensionality reduction techniques to map high-dimensional semantic spaces into navigable 2D/3D visual representations.
+* Enables debugging and analysis of retrieval performance by mapping user queries directly against indexed corpus embeddings.
 
 ## Why It Matters
 
@@ -38,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: gabrielchua
-- Stars: 1221
+- Stars: 1220
 - Forks: 111
 - Language: Jupyter Notebook
 - Topics: interactive, llm, python, rag, streamlit, visualization
-- Last Updated: 2026-12-01T18:50:43Z
+- Last Updated: 2026-12-05T01:07:20Z
 - License: MIT
 - Archived: No
 - Created At: 2024-01-11T15:31:36Z

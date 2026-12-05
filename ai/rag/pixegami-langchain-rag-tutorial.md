@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pixegami/langchain-rag-tutorial
-collected_at: '2026-12-05T04:54:42.951265+05:30'
+collected_at: '2026-12-05T13:34:38.333720+05:30'
 published_at: '2026-11-25T05:20:06Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2023-11-13T09:14:54Z'
 pushed_at: '2024-07-31T23:46:44Z'
 resource_id: github:pixegami/langchain-rag-tutorial
-first_seen: '2026-12-05T04:54:42.951265+05:30'
-last_seen: '2026-12-05T04:54:42.951265+05:30'
-last_checked: '2026-12-05T04:54:42.951265+05:30'
+first_seen: '2026-12-05T13:34:38.333720+05:30'
+last_seen: '2026-12-05T13:34:38.333720+05:30'
+last_checked: '2026-12-05T13:34:38.333720+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a minimalist Retrieval-Augmented Generation (RAG) pipeline leveraging the LangChain framework in Python.
-* Utilizes vector embeddings and vector stores to perform semantic search over custom local documents for context retrieval.
-* Integrates retrieved context with Large Language Models (LLMs) to generate grounded, context-aware responses to user queries.
+* Implements a retrieval-augmented generation (RAG) pipeline utilizing the LangChain framework for context-aware question answering over custom documents.
+* Provides a Python-based implementation for document ingestion, text chunking, vector embedding generation, and persistent vector store integration.
+* Utilizes a language model interface to query retrieved context chunks, minimizing hallucinations and grounding generated responses in source data.
 
 ## Why It Matters
 
@@ -39,7 +39,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: pixegami
 - Stars: 994
-- Forks: 521
+- Forks: 520
 - Language: Python
 - Topics: None
 - Last Updated: 2026-11-25T05:20:06Z

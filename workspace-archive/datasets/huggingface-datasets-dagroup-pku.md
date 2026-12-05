@@ -33,7 +33,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: DAGroup-PKU/Open-HumanWAM-50K (Likes: 34, Downloads: 1803363)
+Trending Hugging Face dataset: DAGroup-PKU/Open-HumanWAM-50K (Likes: 34, Downloads: 1855983)
 
 ## Use Cases
 

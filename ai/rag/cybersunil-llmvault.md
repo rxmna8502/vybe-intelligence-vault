@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/CyberSunil/LLMVault
-collected_at: '2026-12-04T19:36:52.905641+05:30'
-published_at: '2026-12-03T02:29:43Z'
+collected_at: '2026-12-05T13:35:43.413429+05:30'
+published_at: '2026-12-05T00:00:50Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
-stars: 373
+stars: 374
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-07-15T08:18:22Z'
 pushed_at: '2026-11-13T14:26:14Z'
 resource_id: github:cybersunil/llmvault
-first_seen: '2026-12-04T19:36:52.905641+05:30'
-last_seen: '2026-12-04T19:36:52.905641+05:30'
-last_checked: '2026-12-04T19:36:52.905641+05:30'
+first_seen: '2026-12-05T13:35:43.413429+05:30'
+last_seen: '2026-12-05T13:35:43.413429+05:30'
+last_checked: '2026-12-05T13:35:43.413429+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an intentionally vulnerable training platform and CTF environment specifically designed for practicing the OWASP LLM Top 10 vulnerabilities.
-* Covers specialized AI security domains including prompt injection, Retrieval-Augmented Generation (RAG) security flaws, and autonomous agent security misconfigurations.
-* Implements a containerized Python-based architecture intended for GenAI penetration testing, red teaming, and security research.
+* Implements an intentionally vulnerable training platform specifically mapped to the OWASP LLM Top 10 vulnerabilities for security testing and capture-the-flag (CTF) exercises.
+* Covers attack surfaces across prompt injection, Retrieval-Augmented Generation (RAG) pipelines, and autonomous agent security within a containerized environment.
+* Provides a Python-based GenAI penetration testing lab designed for red-teaming education and AI security skill development.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: CyberSunil
-- Stars: 373
+- Stars: 374
 - Forks: 98
 - Language: Python
 - Topics: agent-security, ai-security, ai-security-tool, artificial-intelligence, ctf, docker, genai, good-first-issue, large-language-models, llm-security, llm-security-testing, owasp, owasp-llm-top-10, penetration-testing, prompt-injection, python, rag, red-team, up-for-grabs, vulnerable-lab
-- Last Updated: 2026-12-03T02:29:43Z
+- Last Updated: 2026-12-05T00:00:50Z
 - License: MIT
 - Archived: No
 - Created At: 2026-07-15T08:18:22Z

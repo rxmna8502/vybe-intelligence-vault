@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/VideoRAG
-collected_at: '2026-12-05T04:56:03.037860+05:30'
+collected_at: '2026-12-05T13:35:58.425314+05:30'
 published_at: '2026-12-04T21:53:23Z'
 tags:
-- agents
+- dataset
 - github-repo
-- hackernews
 - python
 - rag
 - youtube
@@ -21,9 +20,9 @@ archived: false
 created_at: '2025-02-03T03:59:11Z'
 pushed_at: '2026-03-18T08:33:07Z'
 resource_id: github:hkuds/videorag
-first_seen: '2026-12-05T04:56:03.037860+05:30'
-last_seen: '2026-12-05T04:56:03.037860+05:30'
-last_checked: '2026-12-05T04:56:03.037860+05:30'
+first_seen: '2026-12-05T13:35:58.425314+05:30'
+last_seen: '2026-12-05T13:35:58.425314+05:30'
+last_checked: '2026-12-05T13:35:58.425314+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal conversational agents.
-* Utilizes large language models (LLMs) and advanced video processing techniques to enable contextual querying and chat capabilities over arbitrary video inputs.
-* Features specialized indexing and retrieval mechanisms designed to handle temporal multi-modal data efficiently within constrained context windows.
+* Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal large language models (MLLMs).
+* Utilizes advanced Python-based indexing and retrieval pipelines to enable context-aware conversational querying over extensive video datasets.
+* Bridges the semantic gap in video-language tasks by efficiently extracting and cross-referencing spatio-temporal video features with textual prompts.
 
 ## Why It Matters
 

@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/didilili/ai-agents-from-zero
-collected_at: '2026-12-05T04:56:28.070472+05:30'
-published_at: '2026-12-04T17:25:22Z'
+collected_at: '2026-12-05T13:36:23.416967+05:30'
+published_at: '2026-12-05T05:29:28Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - models
 - python
 - rag
-stars: 6285
+stars: 6288
 language: Python
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-01-29T02:49:11Z'
 pushed_at: '2026-11-06T09:59:44Z'
 resource_id: github:didilili/ai-agents-from-zero
-first_seen: '2026-12-05T04:56:28.070472+05:30'
-last_seen: '2026-12-05T04:56:28.070472+05:30'
-last_checked: '2026-12-05T04:56:28.070472+05:30'
+first_seen: '2026-12-05T13:36:23.416967+05:30'
+last_seen: '2026-12-05T13:36:23.416967+05:30'
+last_checked: '2026-12-05T13:36:23.416967+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, production-oriented curriculum for building LLM-based AI agents, covering foundational concepts through enterprise-grade deployment and fine-tuning.
-* Integrates modern agent ecosystems and orchestration frameworks, including LangChain, LangGraph, Coze, Dify, and the Model Context Protocol (MCP).
-* Combines end-to-end practical projects, Retrieval-Augmented Generation (RAG) pipelines, and a specialized technical interview question bank tailored for Large Language Model (LLM) application development engineering roles.
+* Provides a comprehensive, production-oriented learning path for AI Agent engineering, targeting LLM application developer roles with integrated interview preparation and enterprise deployment strategies.
+* Covers modern agentic frameworks and protocols including LangChain, LangGraph, Coze, Dify, and the Model Context Protocol (MCP).
+* Implements core LLM application patterns such as Retrieval-Augmented Generation (RAG), custom agent skills, prompt engineering, and fine-tuning.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: didilili
-- Stars: 6285
-- Forks: 860
+- Stars: 6288
+- Forks: 861
 - Language: Python
 - Topics: agent, agent-framework, agentic-ai, ai-agent, aigc, coze, cursor, deepagents, dify, gpt, langchain, langgraph, llm, mcp, rag, skills, tutorial
-- Last Updated: 2026-12-04T17:25:22Z
+- Last Updated: 2026-12-05T05:29:28Z
 - License: MIT
 - Archived: No
 - Created At: 2026-01-29T02:49:11Z

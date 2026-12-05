@@ -4,13 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/crewAIInc/crewAI-tools
-collected_at: '2026-12-05T04:58:43.217990+05:30'
+collected_at: '2026-12-05T13:38:38.605197+05:30'
 published_at: '2026-12-04T08:53:05Z'
 tags:
 - agents
 - github-repo
 - python
-- workflows
 stars: 1486
 language: Python
 status: active
@@ -19,9 +18,9 @@ archived: true
 created_at: '2024-01-11T17:29:13Z'
 pushed_at: '2025-10-23T18:08:34Z'
 resource_id: github:crewaiinc/crewai-tools
-first_seen: '2026-12-05T04:58:43.217990+05:30'
-last_seen: '2026-12-05T04:58:43.217990+05:30'
-last_checked: '2026-12-05T04:58:43.217990+05:30'
+first_seen: '2026-12-05T13:38:38.605197+05:30'
+last_seen: '2026-12-05T13:38:38.605197+05:30'
+last_checked: '2026-12-05T13:38:38.605197+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,7 @@ health_score: 100
 
 ## Summary
 
-* Provides modular Python toolsets designed to natively extend the execution and operational capabilities of CrewAI autonomous agents.
-* Integrates diverse external data sources, APIs, and computational workflows to enhance agentic task completion.
-* Implements standardized interfaces for seamless orchestration and dependency management within multi-agent architectures.
+* Provides
 
 ## Why It Matters
 

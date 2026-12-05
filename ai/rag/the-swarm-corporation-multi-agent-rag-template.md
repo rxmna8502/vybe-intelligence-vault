@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/The-Swarm-Corporation/Multi-Agent-RAG-Template
-collected_at: '2026-12-05T04:54:58.150446+05:30'
+collected_at: '2026-12-05T13:34:53.434526+05:30'
 published_at: '2026-11-18T20:37:33Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-11-11T19:34:21Z'
 pushed_at: '2025-01-13T21:43:05Z'
 resource_id: github:the-swarm-corporation/multi-agent-rag-template
-first_seen: '2026-12-05T04:54:58.150446+05:30'
-last_seen: '2026-12-05T04:54:58.150446+05:30'
-last_checked: '2026-12-05T04:54:58.150446+05:30'
+first_seen: '2026-12-05T13:34:53.434526+05:30'
+last_seen: '2026-12-05T13:34:53.434526+05:30'
+last_checked: '2026-12-05T13:34:53.434526+05:30'
 health_score: 100
 ---
 
@@ -33,7 +33,7 @@ health_score: 100
 
 * Implements a collaborative multi-agent architecture using frameworks like AutoGen, CrewAI, and LangChain to process and analyze documents through Retrieval-Augmented Generation (RAG).
 * Integrates vector database backends including ChromaDB, Pinecone, and Weaviate for efficient similarity search and context retrieval.
-* Leverages advanced large language models—including OpenAI GPT variants and Anthropic models—coordinated via Swarms for distributed task execution.
+* Leverages advanced language models (OpenAI GPT variants, Anthropic models) orchestrated via Swarms and Discord interfaces for distributed agent communication.
 
 ## Why It Matters
 

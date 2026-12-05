@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/RAG-Tutorials
-collected_at: '2026-12-05T04:54:42.940421+05:30'
+collected_at: '2026-12-05T13:34:38.356645+05:30'
 published_at: '2026-11-30T21:27:15Z'
 tags:
 - github-repo
 - hackernews
 - jupyter notebook
 - rag
+- workflows
 stars: 525
 language: Jupyter Notebook
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2025-09-03T03:41:25Z'
 pushed_at: '2026-04-03T17:43:05Z'
 resource_id: github:krishnaik06/rag-tutorials
-first_seen: '2026-12-05T04:54:42.940421+05:30'
-last_seen: '2026-12-05T04:54:42.940421+05:30'
-last_checked: '2026-12-05T04:54:42.940421+05:30'
+first_seen: '2026-12-05T13:34:38.356645+05:30'
+last_seen: '2026-12-05T13:34:38.356645+05:30'
+last_checked: '2026-12-05T13:34:38.356645+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides hands-on Jupyter Notebook tutorials covering core Retrieval-Augmented Generation (RAG) architectural patterns and implementations.
-* Demonstrates integration techniques for combining Large Language Models (LLMs) with external vector databases and document loaders.
-* Includes practical code examples for semantic search, document chunking, and context-aware prompt engineering pipelines.
+* Provides end-to-end Jupyter Notebook tutorials covering Retrieval-Augmented Generation (RAG) architectures and implementation workflows.
+* Demonstrates integration techniques for connecting Large Language Models (LLMs) with external vector databases and document loaders.
+* Explores advanced RAG paradigms including context retrieval optimization, chunking strategies, and query caching mechanisms.
 
 ## Why It Matters
 
