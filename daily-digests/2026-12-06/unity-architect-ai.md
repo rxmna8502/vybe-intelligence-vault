@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "BurakErdemci/Unity-Architect-AI"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Electron", "React", "TypeScript", "FastAPI", "Python 3.13", "Unity MCP", "OmniSharp", ".NET Runtime", "Monaco Editor", "xterm.js", "ffmpeg", "yt-dlp"]
-=======
-title: BurakErdemci/Unity-Architect-AI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Electron
-- React
-- TypeScript
-- FastAPI
-- Python 3.13
-- Unity MCP
-- OmniSharp
-- .NET Runtime
-- Monaco Editor
-- xterm.js
-- ffmpeg
-- yt-dlp
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "netresearch/skill-repo-skill"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Shell", "Python", "PHP", "JavaScript/Node.js", "GitHub Actions", "Composer", "npm", "Markdown", "YAML"]
-=======
-title: netresearch/skill-repo-skill
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Shell
-- Python
-- PHP
-- JavaScript/Node.js
-- GitHub Actions
-- Composer
-- npm
-- Markdown
-- YAML
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

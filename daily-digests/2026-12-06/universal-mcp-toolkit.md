@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Markgatcha/universal-mcp-toolkit"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Turborepo", "Zod", "Pino", "pnpm", "Model Context Protocol (MCP)", "CLI Development", "Monorepo Architecture"]
-=======
-title: Markgatcha/universal-mcp-toolkit
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Turborepo
-- Zod
-- Pino
-- pnpm
-- Model Context Protocol (MCP)
-- CLI Development
-- Monorepo Architecture
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

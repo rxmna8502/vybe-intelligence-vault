@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Cnashn/your-daily-sports-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "GitHub Actions", "Bluesky API", "Natural Language Generation (NLG)", "Web Scraping"]
-=======
-title: Cnashn/your-daily-sports-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- GitHub Actions
-- Bluesky API
-- Natural Language Generation (NLG)
-- Web Scraping
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 4
 deployment_complexity: "Medium"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Mague/void-stack"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "Tree-sitter", "ONNX Runtime", "BAAI/bge-small-en-v1.5", "Tauri", "React", "SQLite", "BM25", "gRPC", "Docker"]
-=======
-title: Mague/void-stack
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Tree-sitter
-- ONNX Runtime
-- BAAI/bge-small-en-v1.5
-- Tauri
-- React
-- SQLite
-- BM25
-- gRPC
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

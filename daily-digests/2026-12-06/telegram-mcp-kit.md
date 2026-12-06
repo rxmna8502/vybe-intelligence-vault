@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tonydzi/telegram-mcp-kit"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Telegram MTProto API", "MCP (Model Context Protocol)", "HTTP/SSE", "PowerShell", "Docker (implied for deployment)", "Git"]
-=======
-title: tonydzi/telegram-mcp-kit
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Telegram MTProto API
-- MCP (Model Context Protocol)
-- HTTP/SSE
-- PowerShell
-- Docker (implied for deployment)
-- Git
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

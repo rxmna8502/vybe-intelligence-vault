@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "imyigo/Wyv-Studio"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Next.js 16", "React 19", "TypeScript", "GSAP", "Three.js", "Framer Motion", "Tailwind CSS", "Bootstrap 5.3", "MCP (Model Context Protocol)", "Docker"]
-=======
-title: imyigo/Wyv-Studio
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js 16
-- React 19
-- TypeScript
-- GSAP
-- Three.js
-- Framer Motion
-- Tailwind CSS
-- Bootstrap 5.3
-- MCP (Model Context Protocol)
-- Docker
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

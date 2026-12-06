@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "XiucuiGuan/shumo-expert"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Natural Language Processing (NLP)", "Prompt Engineering", "Agentic Workflows", "Bloom's Taxonomy", "Socratic Questioning"]
-=======
-title: XiucuiGuan/shumo-expert
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Natural Language Processing (NLP)
-- Prompt Engineering
-- Agentic Workflows
-- Bloom's Taxonomy
-- Socratic Questioning
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Low"

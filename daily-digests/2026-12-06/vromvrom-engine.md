@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Axellum/vromvrom-engine"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python 3.11+", "FastAPI", "asyncio", "SQLite", "ChromaDB", "scikit-learn", "Pydantic", "TF-IDF", "BM25", "React", "Vite", "TypeScript", "Docker"]
-=======
-title: Axellum/vromvrom-engine
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.11+
-- FastAPI
-- asyncio
-- SQLite
-- ChromaDB
-- scikit-learn
-- Pydantic
-- TF-IDF
-- BM25
-- React
-- Vite
-- TypeScript
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

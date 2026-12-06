@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sunerpy/yunjian"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "SQLite", "FTS5 (Full-Text Search)", "Tracing (logging)", "Cargo (workspace management)", "Tauri (desktop UI, planned)", "React (desktop UI, planned)", "FSRS (spaced repetition, planned)", "MCP (Model Context Protocol)", "ONNX Runtime (voice features, optional)"]
-=======
-title: sunerpy/yunjian
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- SQLite
-- FTS5 (Full-Text Search)
-- Tracing (logging)
-- Cargo (workspace management)
-- Tauri (desktop UI, planned)
-- React (desktop UI, planned)
-- FSRS (spaced repetition, planned)
-- MCP (Model Context Protocol)
-- ONNX Runtime (voice features, optional)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 7
 deployment_complexity: "Medium"

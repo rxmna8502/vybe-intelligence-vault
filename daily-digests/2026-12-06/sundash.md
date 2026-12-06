@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "suantea/sundash"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Go 1.26", "Vue.js 3.5", "Vite 8", "TypeScript", "SQLite", "Docker", "JWT", "Pinia", "Naive UI", "Gin", "MCP (Model Context Protocol)"]
-=======
-title: suantea/sundash
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go 1.26
-- Vue.js 3.5
-- Vite 8
-- TypeScript
-- SQLite
-- Docker
-- JWT
-- Pinia
-- Naive UI
-- Gin
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

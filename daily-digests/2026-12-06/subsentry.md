@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cloudnewbie/SUBSENTRY"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Strands Agents SDK", "AWS Bedrock (Claude models)", "Ollama (local LLM)", "FastAPI", "SQLite", "Typer (CLI)", "Pytest"]
-=======
-title: cloudnewbie/SUBSENTRY
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Strands Agents SDK
-- AWS Bedrock (Claude models)
-- Ollama (local LLM)
-- FastAPI
-- SQLite
-- Typer (CLI)
-- Pytest
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

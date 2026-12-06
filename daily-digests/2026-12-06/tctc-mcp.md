@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "kofujimura/tctc-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Ethereum", "ERC-7303", "ERC-1155", "ERC-721", "MCP (Model Context Protocol)", "Solidity", "npm"]
-=======
-title: kofujimura/tctc-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Ethereum
-- ERC-7303
-- ERC-1155
-- ERC-721
-- MCP (Model Context Protocol)
-- Solidity
-- npm
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

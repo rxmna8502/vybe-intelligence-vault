@@ -1,20 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Bielrezende/WMB-100K"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Benchmark Dataset", "AI Memory Systems", "Natural Language Processing"]
-=======
-title: Bielrezende/WMB-100K
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Benchmark Dataset
-- AI Memory Systems
-- Natural Language Processing
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 9
 deployment_complexity: "Low"

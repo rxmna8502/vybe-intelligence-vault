@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "uwe-at-sdv/tde4_pydoc"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "VS Code Extension API", "MCP (Model Context Protocol)", "TOML", "Python (for backend `wtrl_mcp`)"]
-=======
-title: uwe-at-sdv/tde4_pydoc
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- VS Code Extension API
-- MCP (Model Context Protocol)
-- TOML
-- Python (for backend `wtrl_mcp`)
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 4
 deployment_complexity: "Low"

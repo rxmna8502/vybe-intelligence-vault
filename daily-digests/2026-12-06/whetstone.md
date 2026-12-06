@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "CarlSR9001/whetstone"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "QLoRA", "PyTorch", "Monte-Carlo Simulation", "Stockfish", "KataGo", "FastAPI", "MCP (Model Context Protocol)", "Ed25519 SSHSIG", "JSONL", "Git", "Ollama"]
-=======
-title: CarlSR9001/whetstone
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- QLoRA
-- PyTorch
-- Monte-Carlo Simulation
-- Stockfish
-- KataGo
-- FastAPI
-- MCP (Model Context Protocol)
-- Ed25519 SSHSIG
-- JSONL
-- Git
-- Ollama
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tropeai/trope-cua"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", "Swift", ".NET", "MCP (Model Context Protocol)", "PowerShell", "Xcode Command Line Tools", "Accessibility APIs", "UI Automation (UIA)", "Microsoft Active Accessibility (MSAA)"]
-=======
-title: tropeai/trope-cua
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- Swift
-- .NET
-- MCP (Model Context Protocol)
-- PowerShell
-- Xcode Command Line Tools
-- Accessibility APIs
-- UI Automation (UIA)
-- Microsoft Active Accessibility (MSAA)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

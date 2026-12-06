@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "joshuatochinwachi/Yield-Sage"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastAPI", "Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Solana", "Telegram Bot API", "Dune Analytics", "JWT Authentication", "Web3.js", "Mermaid.js"]
-=======
-title: joshuatochinwachi/Yield-Sage
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Next.js
-- React
-- TypeScript
-- Supabase
-- PostgreSQL
-- Solana
-- Telegram Bot API
-- Dune Analytics
-- JWT Authentication
-- Web3.js
-- Mermaid.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "High"

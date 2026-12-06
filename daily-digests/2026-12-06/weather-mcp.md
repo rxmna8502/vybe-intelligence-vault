@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "gisaf22/weather-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastMCP", "Open-Meteo API", "Databricks"]
-=======
-title: gisaf22/weather-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastMCP
-- Open-Meteo API
-- Databricks
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 7
 deployment_complexity: "Low"

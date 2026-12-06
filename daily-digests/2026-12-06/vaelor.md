@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "anatolykoptev/vaelor"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Go", "Tree-sitter", "Apache AGE", "PostgreSQL", "pgvector", "Docker", "MCP (Model Context Protocol)", "Prometheus", "Jaeger", "LLM APIs"]
-=======
-title: anatolykoptev/vaelor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Tree-sitter
-- Apache AGE
-- PostgreSQL
-- pgvector
-- Docker
-- MCP (Model Context Protocol)
-- Prometheus
-- Jaeger
-- LLM APIs
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

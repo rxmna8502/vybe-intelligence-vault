@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "R0LM0/somm"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "MCP (Model Context Protocol)", "OpenCode API", "OpenRouter API", "Kimi API", "YAML", "HTTP/HTTPS", "CLI"]
-=======
-title: R0LM0/somm
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- MCP (Model Context Protocol)
-- OpenCode API
-- OpenRouter API
-- Kimi API
-- YAML
-- HTTP/HTTPS
-- CLI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "MJ-CJM/tianshu"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python 3.12+", "FastAPI", "SQLite", "React", "TypeScript", "Docker", "LLM API Integration", "Agent Framework", "Web UI", "CLI", "GitHub Actions"]
-=======
-title: MJ-CJM/tianshu
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.12+
-- FastAPI
-- SQLite
-- React
-- TypeScript
-- Docker
-- LLM API Integration
-- Agent Framework
-- Web UI
-- CLI
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "VigiaLabs/vigia-public"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Next.js", "React", "LangGraph", "AWS Bedrock Nova", "pgvector", "SQLite", "PostgreSQL", "Cohere Rerank", "AWS Lambda", "Dexie", "IndexedDB", "Tailwind CSS", "Framer Motion", "Leaflet"]
-=======
-title: VigiaLabs/vigia-public
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Next.js
-- React
-- LangGraph
-- AWS Bedrock Nova
-- pgvector
-- SQLite
-- PostgreSQL
-- Cohere Rerank
-- AWS Lambda
-- Dexie
-- IndexedDB
-- Tailwind CSS
-- Framer Motion
-- Leaflet
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "High"

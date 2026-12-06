@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "david-srp/totem-mascot"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["JavaScript", "TypeScript", "React", "Vite", "Cloudflare Workers", "Cloudflare D1", "Cloudflare Access", "ZooWork Managed Agents", "Python (for image generation CLI)"]
-=======
-title: david-srp/totem-mascot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- TypeScript
-- React
-- Vite
-- Cloudflare Workers
-- Cloudflare D1
-- Cloudflare Access
-- ZooWork Managed Agents
-- Python (for image generation CLI)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "High"

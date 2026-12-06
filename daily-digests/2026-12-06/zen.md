@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "KhanhRomVN/Zen"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "VSCode Extension API", "Node.js", "LLM Provider APIs"]
-=======
-title: KhanhRomVN/Zen
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- VSCode Extension API
-- Node.js
-- LLM Provider APIs
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

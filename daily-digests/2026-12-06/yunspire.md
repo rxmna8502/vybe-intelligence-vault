@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Leo-sail/yunspire"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Rust", "TypeScript", "Node.js", "Tauri", "SQLite", "Obsidian", "Python", "Vite", "Lucide", "PDFKit", "AVFoundation", "Media Foundation", "SAPI", "FTS", "RRF", "GitHub Actions"]
-=======
-title: Leo-sail/yunspire
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- TypeScript
-- Node.js
-- Tauri
-- SQLite
-- Obsidian
-- Python
-- Vite
-- Lucide
-- PDFKit
-- AVFoundation
-- Media Foundation
-- SAPI
-- FTS
-- RRF
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

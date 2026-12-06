@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rgdevment/Tisty"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "Tauri", "Markdown", "TypeScript", "MCP (Model Context Protocol)"]
-=======
-title: rgdevment/Tisty
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Tauri
-- Markdown
-- TypeScript
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

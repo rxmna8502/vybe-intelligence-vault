@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "adi-0903/SmartReco-Behavioral-AI-Recommendation-Agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python 3.11", "Flask", "NVIDIA NIM API (Llama 3.1 70B)", "ChromaDB", "LangGraph", "SQLite", "SQLAlchemy", "APScheduler", "SMTP (Gmail)", "HTML5/CSS3", "JavaScript ES6+"]
-=======
-title: adi-0903/SmartReco-Behavioral-AI-Recommendation-Agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.11
-- Flask
-- NVIDIA NIM API (Llama 3.1 70B)
-- ChromaDB
-- LangGraph
-- SQLite
-- SQLAlchemy
-- APScheduler
-- SMTP (Gmail)
-- HTML5/CSS3
-- JavaScript ES6+
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "santhreal/veyyon"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Bun", "Node.js", "Language Server Protocol (LSP)", "GitHub Actions", "SQLite", "PDF processing", "Shell scripting"]
-=======
-title: santhreal/veyyon
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- Node.js
-- Language Server Protocol (LSP)
-- GitHub Actions
-- SQLite
-- PDF processing
-- Shell scripting
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Vatthu/vikram"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "Python", "Git", "LLM Providers (OpenAI, Anthropic, Google, etc.)", "Property-Based Testing", "Formal Verification", "Unix Domain Sockets", "Telemetry & Observability", "YAML/JSON Configuration"]
-=======
-title: Vatthu/vikram
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Python
-- Git
-- LLM Providers (OpenAI, Anthropic, Google, etc.)
-- Property-Based Testing
-- Formal Verification
-- Unix Domain Sockets
-- Telemetry & Observability
-- YAML/JSON Configuration
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

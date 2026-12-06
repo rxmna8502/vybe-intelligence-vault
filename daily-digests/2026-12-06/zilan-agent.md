@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "RyanYao527/zilan-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Claude Code", "OpenAI API", "HuggingFace", "YAML", "pytest", "mypy", "ruff", "GitHub Actions", "Markdown"]
-=======
-title: RyanYao527/zilan-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Claude Code
-- OpenAI API
-- HuggingFace
-- YAML
-- pytest
-- mypy
-- ruff
-- GitHub Actions
-- Markdown
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

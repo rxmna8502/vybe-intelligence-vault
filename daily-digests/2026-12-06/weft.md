@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "spranab/weft"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "Ed25519 cryptography", "CBOR serialization", "BLAKE3 hashing", "CRDT (RGA-family)", "MCP (Model Context Protocol)", "QUIC/gossip networking", "WebAssembly (sandboxed evidence)"]
-=======
-title: spranab/weft
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Ed25519 cryptography
-- CBOR serialization
-- BLAKE3 hashing
-- CRDT (RGA-family)
-- MCP (Model Context Protocol)
-- QUIC/gossip networking
-- WebAssembly (sandboxed evidence)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

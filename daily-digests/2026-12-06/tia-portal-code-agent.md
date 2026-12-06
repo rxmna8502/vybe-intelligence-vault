@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "allanmarum/tia-portal-code-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["C#", ".NET Framework 4.8", "Siemens TIA Portal V21", "Model Context Protocol (MCP)", "Siemens Openness API", "Visual Studio 2022"]
-=======
-title: allanmarum/tia-portal-code-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- .NET Framework 4.8
-- Siemens TIA Portal V21
-- Model Context Protocol (MCP)
-- Siemens Openness API
-- Visual Studio 2022
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "High"

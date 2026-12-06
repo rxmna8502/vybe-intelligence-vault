@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "RNT56/ThinClaw"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "WASM", "MCP (Model Context Protocol)", "ComfyUI", "SQLite", "TLS/SSL", "CLI", "TUI", "Web Gateway"]
-=======
-title: RNT56/ThinClaw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- WASM
-- MCP (Model Context Protocol)
-- ComfyUI
-- SQLite
-- TLS/SSL
-- CLI
-- TUI
-- Web Gateway
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

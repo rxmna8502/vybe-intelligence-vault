@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tubasa821004-hash/social-manipulation-radar"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Natural Language Processing (NLP)", "Machine Learning", "Local-First Architecture", "Multilingual Support", "Proprietary Behavioral Heuristics"]
-=======
-title: tubasa821004-hash/social-manipulation-radar
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Natural Language Processing (NLP)
-- Machine Learning
-- Local-First Architecture
-- Multilingual Support
-- Proprietary Behavioral Heuristics
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

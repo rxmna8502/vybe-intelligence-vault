@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "davidmosiah/wellness-cycle-coach"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Model Context Protocol (MCP)", "Node.js", "NPM", "Delx Wellness Framework"]
-=======
-title: davidmosiah/wellness-cycle-coach
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Model Context Protocol (MCP)
-- Node.js
-- NPM
-- Delx Wellness Framework
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Low"

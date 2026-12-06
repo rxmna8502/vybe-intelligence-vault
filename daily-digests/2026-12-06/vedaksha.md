@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "arthiqlabs/vedaksha"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "Python", "WebAssembly (WASM)", "PyO3", "Model Context Protocol (MCP)", "Chebyshev polynomials", "VSOP87A", "ELP/MPP02", "JPL DE440/DE441", "Cypher", "SurrealQL", "JSON-LD", "Docker"]
-=======
-title: arthiqlabs/vedaksha
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Python
-- WebAssembly (WASM)
-- PyO3
-- Model Context Protocol (MCP)
-- Chebyshev polynomials
-- VSOP87A
-- ELP/MPP02
-- JPL DE440/DE441
-- Cypher
-- SurrealQL
-- JSON-LD
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

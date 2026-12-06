@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "indigokarasu/spot"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Browser Automation", "OCAS (Open Context Automation System)", "REST APIs", "Voyage Integration"]
-=======
-title: indigokarasu/spot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Browser Automation
-- OCAS (Open Context Automation System)
-- REST APIs
-- Voyage Integration
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

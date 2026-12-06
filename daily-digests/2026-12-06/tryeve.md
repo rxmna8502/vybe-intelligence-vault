@@ -1,35 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "AbhiVarde/tryeve"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Next.js", "TypeScript", "Vercel AI Gateway", "Vercel AI SDK", "Vercel Sandbox", "Vercel Workflow SDK", "Vercel Blob", "Vercel Cron", "Vercel Firewall", "Vercel Connect", "Vercel Botid", "Vercel Flags SDK", "AI Elements", "Streamdown", "Shadcn/ui", "Lucide-animated", "GitHub OAuth", "Vercel Analytics"]
-=======
-title: AbhiVarde/tryeve
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js
-- TypeScript
-- Vercel AI Gateway
-- Vercel AI SDK
-- Vercel Sandbox
-- Vercel Workflow SDK
-- Vercel Blob
-- Vercel Cron
-- Vercel Firewall
-- Vercel Connect
-- Vercel Botid
-- Vercel Flags SDK
-- AI Elements
-- Streamdown
-- Shadcn/ui
-- Lucide-animated
-- GitHub OAuth
-- Vercel Analytics
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tkbrannon/zakar"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["PostgreSQL", "pgvector", "JavaScript", "Node.js", "Express", "MCP (Model Context Protocol)", "BGE-M3 (embeddings)", "Supabase", "Docker", "React (dashboard)", "Full-text search"]
-=======
-title: tkbrannon/zakar
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PostgreSQL
-- pgvector
-- JavaScript
-- Node.js
-- Express
-- MCP (Model Context Protocol)
-- BGE-M3 (embeddings)
-- Supabase
-- Docker
-- React (dashboard)
-- Full-text search
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

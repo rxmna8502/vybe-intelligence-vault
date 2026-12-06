@@ -1,20 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "bennettculinary759/wardrail"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Static Analysis", "Windows Application"]
-=======
-title: bennettculinary759/wardrail
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Static Analysis
-- Windows Application
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Low"

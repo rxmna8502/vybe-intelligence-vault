@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cabbage2000-lab/textbook-writer-skills"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Markdown", "JSON", "Git", "Claude Code", "Codex", "WorkBuddy"]
-=======
-title: cabbage2000-lab/textbook-writer-skills
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Markdown
-- JSON
-- Git
-- Claude Code
-- Codex
-- WorkBuddy
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

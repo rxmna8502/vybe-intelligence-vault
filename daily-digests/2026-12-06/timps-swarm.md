@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Sandeeprdy1729/timps-swarm"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Python", "Node.js", "MCP Protocol", "FastAPI", "Ollama", "Redis", "Docker", "NPM", "LangGraph"]
-=======
-title: Sandeeprdy1729/timps-swarm
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Python
-- Node.js
-- MCP Protocol
-- FastAPI
-- Ollama
-- Redis
-- Docker
-- NPM
-- LangGraph
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

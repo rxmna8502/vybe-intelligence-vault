@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "chenshize/weclaudex"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Node.js", "TypeScript", "WeChat API", "Claude Code CLI", "Codex CLI", "Express.js", "Jest", "Docker"]
-=======
-title: chenshize/weclaudex
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Node.js
-- TypeScript
-- WeChat API
-- Claude Code CLI
-- Codex CLI
-- Express.js
-- Jest
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

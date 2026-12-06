@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "MissiaL/travel-search-ru"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python 3.8+", "MCP (Model Context Protocol)", "Streamable HTTP", "CLI", "JSON/SSE"]
-=======
-title: MissiaL/travel-search-ru
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.8+
-- MCP (Model Context Protocol)
-- Streamable HTTP
-- CLI
-- JSON/SSE
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

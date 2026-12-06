@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "aleksUIX/vastlint"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "Quick-XML", "URL parsing", "PHF (Perfect Hash Functions)", "Docker", "WASM", "React", "MCP (Model Context Protocol)", "Cloudflare Workers"]
-=======
-title: aleksUIX/vastlint
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Quick-XML
-- URL parsing
-- PHF (Perfect Hash Functions)
-- Docker
-- WASM
-- React
-- MCP (Model Context Protocol)
-- Cloudflare Workers
->>>>>>> Stashed changes
 quality_score: 10
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "AIXP-Labs/SoulACP"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Asyncio", "Agent Client Protocol (ACP)", "CLI Integration", "Connection Pooling", "Session Management"]
-=======
-title: AIXP-Labs/SoulACP
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Asyncio
-- Agent Client Protocol (ACP)
-- CLI Integration
-- Connection Pooling
-- Session Management
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

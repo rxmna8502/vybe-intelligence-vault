@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ThomasWan123/wancode"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Tauri 2", "React 19", "TypeScript", "Rust", "Node.js", "OpenAI-compatible API", "Git", "MCP (Model Context Protocol)", "Vite"]
-=======
-title: ThomasWan123/wancode
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Tauri 2
-- React 19
-- TypeScript
-- Rust
-- Node.js
-- OpenAI-compatible API
-- Git
-- MCP (Model Context Protocol)
-- Vite
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "realstreetsmartnyc/smart-pet-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Electron", "Tauri", "Rust", "SQLite", "TTS/STT", "AI Model APIs (Ollama, OpenAI, Anthropic, etc.)", "CLI/TUI Frameworks", "WebView", "React", "Node.js"]
-=======
-title: realstreetsmartnyc/smart-pet-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Electron
-- Tauri
-- Rust
-- SQLite
-- TTS/STT
-- AI Model APIs (Ollama, OpenAI, Anthropic, etc.)
-- CLI/TUI Frameworks
-- WebView
-- React
-- Node.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

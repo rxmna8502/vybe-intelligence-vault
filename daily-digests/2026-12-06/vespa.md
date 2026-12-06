@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "api-evangelist/vespa"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Apache 2.0", "Vector Search", "REST API", "YQL (Yahoo Query Language)", "HTTP/HTTPS", "JSON"]
-=======
-title: api-evangelist/vespa
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Apache 2.0
-- Vector Search
-- REST API
-- YQL (Yahoo Query Language)
-- HTTP/HTTPS
-- JSON
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 10
 deployment_complexity: "Medium"

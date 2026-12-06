@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "marktoda/zj-radar"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "Zellij", "WASM", "KDL (for configuration)", "CLI (installation and setup)", "JSON (status payloads)", "Shell (installation scripts)"]
-=======
-title: marktoda/zj-radar
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Zellij
-- WASM
-- KDL (for configuration)
-- CLI (installation and setup)
-- JSON (status payloads)
-- Shell (installation scripts)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

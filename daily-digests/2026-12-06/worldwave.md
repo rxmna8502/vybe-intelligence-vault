@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Clean-Dust/worldwave"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "SQLite", "LLM APIs (DeepSeek, Anthropic, OpenAI)", "FastAPI", "Telegram Bot API", "Playwright", "Whisper (STT)", "NATS JetStream", "Pydantic", "SQLAlchemy"]
-=======
-title: Clean-Dust/worldwave
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- SQLite
-- LLM APIs (DeepSeek, Anthropic, OpenAI)
-- FastAPI
-- Telegram Bot API
-- Playwright
-- Whisper (STT)
-- NATS JetStream
-- Pydantic
-- SQLAlchemy
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

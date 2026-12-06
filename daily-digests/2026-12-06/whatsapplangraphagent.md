@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "MuhammadMustafa18/WhatsAppLangraphAgent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "LangGraph", "FastAPI", "OpenWA", "ngrok", "Docker", "TypedDict", "Uvicorn"]
-=======
-title: MuhammadMustafa18/WhatsAppLangraphAgent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- LangGraph
-- FastAPI
-- OpenWA
-- ngrok
-- Docker
-- TypedDict
-- Uvicorn
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

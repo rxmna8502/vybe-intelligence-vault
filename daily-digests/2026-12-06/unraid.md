@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dinglebear-ai/unraid"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Rust", "GraphQL", "MCP (Model Context Protocol)", "Docker", "NestJS", "Vue", "React", "Cargo", "Hatchling", "uv", "shell scripting"]
-=======
-title: dinglebear-ai/unraid
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Rust
-- GraphQL
-- MCP (Model Context Protocol)
-- Docker
-- NestJS
-- Vue
-- React
-- Cargo
-- Hatchling
-- uv
-- shell scripting
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

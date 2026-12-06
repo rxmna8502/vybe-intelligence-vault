@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "RyanCoreAI/spring-ai-crossborder-customer-service"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Spring Boot 4", "Spring AI 2", "Java 21", "MySQL 8.0", "PostgreSQL 16 + pgvector", "Redis 7", "RocketMQ 5.1", "Vue 3", "Ant Design Vue", "TypeScript", "Docker", "Flyway", "Resilience4j"]
-=======
-title: RyanCoreAI/spring-ai-crossborder-customer-service
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Spring Boot 4
-- Spring AI 2
-- Java 21
-- MySQL 8.0
-- PostgreSQL 16 + pgvector
-- Redis 7
-- RocketMQ 5.1
-- Vue 3
-- Ant Design Vue
-- TypeScript
-- Docker
-- Flyway
-- Resilience4j
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

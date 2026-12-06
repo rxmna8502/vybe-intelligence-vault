@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "skyzhao1223/zspace-cli"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "CLI", "MCP Server", "HTTP API", "Rich (CLI UI)", "TypeScript (MCP)", "Reverse Engineering"]
-=======
-title: skyzhao1223/zspace-cli
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- CLI
-- MCP Server
-- HTTP API
-- Rich (CLI UI)
-- TypeScript (MCP)
-- Reverse Engineering
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

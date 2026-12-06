@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ayyitong888/VRCForge"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Tauri", "FastAPI", "Python", "Unity", "MCP 2.0", "REST API", "CLI", "GPL-3.0"]
-=======
-title: ayyitong888/VRCForge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Tauri
-- FastAPI
-- Python
-- Unity
-- MCP 2.0
-- REST API
-- CLI
-- GPL-3.0
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

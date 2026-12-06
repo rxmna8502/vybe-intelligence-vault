@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "paulasilvatech/specky"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "GitHub Copilot", "Claude Code", "Cursor", "OpenCode", "YAML", "Markdown"]
-=======
-title: paulasilvatech/specky
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Model Context Protocol (MCP)
-- GitHub Copilot
-- Claude Code
-- Cursor
-- OpenCode
-- YAML
-- Markdown
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "senoff/xlsx-for-ai"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "REST API", "Ed25519 cryptography", "HyperFormula (for formula evaluation)", "ExcelJS (for .xlsx manipulation)", "CLI tools"]
-=======
-title: senoff/xlsx-for-ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- REST API
-- Ed25519 cryptography
-- HyperFormula (for formula evaluation)
-- ExcelJS (for .xlsx manipulation)
-- CLI tools
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

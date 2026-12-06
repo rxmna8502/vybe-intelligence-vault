@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tya5/textual-flowview"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Python", "Textual", "Rich", "Markdown", "Syntax Highlighting"]
-=======
-title: tya5/textual-flowview
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Textual
-- Rich
-- Markdown
-- Syntax Highlighting
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

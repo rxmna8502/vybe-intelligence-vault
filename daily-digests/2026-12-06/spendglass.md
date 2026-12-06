@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "shawn-durrani/spendglass"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "SQLite", "FastAPI", "Redbark API", "Anthropic API", "Model Context Protocol (MCP)", "scrypt", "Bash"]
-=======
-title: shawn-durrani/spendglass
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- SQLite
-- FastAPI
-- Redbark API
-- Anthropic API
-- Model Context Protocol (MCP)
-- scrypt
-- Bash
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

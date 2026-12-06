@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "api-evangelist/vectorize-io"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["RESTful APIs", "OpenAPI Specification", "Postman Collections", "Vector Databases", "Embedding Models", "OAuth", "Asynchronous Job Processing"]
-=======
-title: api-evangelist/vectorize-io
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- RESTful APIs
-- OpenAPI Specification
-- Postman Collections
-- Vector Databases
-- Embedding Models
-- OAuth
-- Asynchronous Job Processing
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 9
 deployment_complexity: "Medium"

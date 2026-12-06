@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "CommanderTvis/weight-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Model Context Protocol (MCP)", "SQLite", "OAuth 2.1", "PKCE", "Streamable HTTP", "FastAPI (implied)", "Telegram Bot API", "Open Food Facts", "USDA Nutrition Database (optional)"]
-=======
-title: CommanderTvis/weight-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Model Context Protocol (MCP)
-- SQLite
-- OAuth 2.1
-- PKCE
-- Streamable HTTP
-- FastAPI (implied)
-- Telegram Bot API
-- Open Food Facts
-- USDA Nutrition Database (optional)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 5
 deployment_complexity: "Medium"

@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "x402node/x402-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["JavaScript", "Node.js", "MCP (Model Context Protocol)", "USDC (Solana SPL & Base ERC-20)", "EIP-3009 (Token Transfer)", "x402 Protocol"]
-=======
-title: x402node/x402-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- MCP (Model Context Protocol)
-- USDC (Solana SPL & Base ERC-20)
-- EIP-3009 (Token Transfer)
-- x402 Protocol
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

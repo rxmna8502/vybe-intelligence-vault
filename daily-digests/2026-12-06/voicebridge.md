@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cc-vb/voicebridge"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "whisper.cpp", "Kokoro (TTS)", "macOS CoreAudio", "Claude Code", "Bash", "FFmpeg", "Sox"]
-=======
-title: cc-vb/voicebridge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- whisper.cpp
-- Kokoro (TTS)
-- macOS CoreAudio
-- Claude Code
-- Bash
-- FFmpeg
-- Sox
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

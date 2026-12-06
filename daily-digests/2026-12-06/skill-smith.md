@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "DaizeDong/skill-smith"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Claude Code", "Git", "Markdown", "Shell Scripting"]
-=======
-title: DaizeDong/skill-smith
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Claude Code
-- Git
-- Markdown
-- Shell Scripting
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

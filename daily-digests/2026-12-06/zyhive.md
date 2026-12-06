@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Zyling-ai/ZyHive"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Go", "Vue 3", "JavaScript", "TypeScript", "Bash", "Docker", "WebSocket", "SSE (Server-Sent Events)", "SQLite", "Vector DB (for memory search)", "LLM Providers (OpenAI, Anthropic, DeepSeek, etc.)", "Telegram Bot API", "Feishu (Lark) API", "Rod (Browser Automation)"]
-=======
-title: Zyling-ai/ZyHive
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Vue 3
-- JavaScript
-- TypeScript
-- Bash
-- Docker
-- WebSocket
-- SSE (Server-Sent Events)
-- SQLite
-- Vector DB (for memory search)
-- LLM Providers (OpenAI, Anthropic, DeepSeek, etc.)
-- Telegram Bot API
-- Feishu (Lark) API
-- Rod (Browser Automation)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

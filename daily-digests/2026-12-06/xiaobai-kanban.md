@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "webkubor/xiaobai-kanban"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "CLI Tools", "Git", "GitLab CLI", "GitHub CLI", "Node.js", "Agent Frameworks", "Natural Language Processing"]
-=======
-title: webkubor/xiaobai-kanban
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- CLI Tools
-- Git
-- GitLab CLI
-- GitHub CLI
-- Node.js
-- Agent Frameworks
-- Natural Language Processing
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

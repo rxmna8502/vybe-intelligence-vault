@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "netresearch/typo3-testing-skill"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["PHP", "TYPO3", "Playwright", "PHPUnit", "axe-core", "GitHub Actions", "GitLab CI", "Docker", "Shell Scripting", "CSV Fixtures"]
-=======
-title: netresearch/typo3-testing-skill
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PHP
-- TYPO3
-- Playwright
-- PHPUnit
-- axe-core
-- GitHub Actions
-- GitLab CI
-- Docker
-- Shell Scripting
-- CSV Fixtures
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

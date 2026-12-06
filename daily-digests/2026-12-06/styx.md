@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "indigokarasu/styx"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Email Processing", "Data Enrichment", "Database Storage"]
-=======
-title: indigokarasu/styx
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Email Processing
-- Data Enrichment
-- Database Storage
->>>>>>> Stashed changes
 quality_score: 4
 rag_relevance: 6
 deployment_complexity: "Medium"

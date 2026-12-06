@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "CrowPus/Zelyq"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "React", "React Native", "Expo", "Supabase", "SQLite", "PostgreSQL", "Node.js", "AI/LLM Integration", "Docker", "CI/CD"]
-=======
-title: CrowPus/Zelyq
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- React Native
-- Expo
-- Supabase
-- SQLite
-- PostgreSQL
-- Node.js
-- AI/LLM Integration
-- Docker
-- CI/CD
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

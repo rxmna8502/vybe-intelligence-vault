@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Kirky-X/specmark"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Shell", "Node.js", "AI Agent Skills CLI", "Mermaid.js", "Git"]
-=======
-title: Kirky-X/specmark
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Shell
-- Node.js
-- AI Agent Skills CLI
-- Mermaid.js
-- Git
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

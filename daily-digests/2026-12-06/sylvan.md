@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "darki73/sylvan"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Tree-sitter", "MCP (Model Context Protocol)", "FTS5 (Full-Text Search)", "Vector similarity search", "SQLite", "FastAPI", "Ruff (code linter)", "Docker"]
-=======
-title: darki73/sylvan
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Tree-sitter
-- MCP (Model Context Protocol)
-- FTS5 (Full-Text Search)
-- Vector similarity search
-- SQLite
-- FastAPI
-- Ruff (code linter)
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

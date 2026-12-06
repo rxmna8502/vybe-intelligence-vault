@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "silver4444-xs/silver_research_bot"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python 3.11+", "FastAPI", "Uvicorn", "PyMuPDF", "asyncio", "Vue 3.5", "Vite 6", "MathJax 3", "Mermaid 10", "D3.js v7", "PDF.js v3.11", "Pydantic", "Loguru", "pytest", "Docker"]
-=======
-title: silver4444-xs/silver_research_bot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.11+
-- FastAPI
-- Uvicorn
-- PyMuPDF
-- asyncio
-- Vue 3.5
-- Vite 6
-- MathJax 3
-- Mermaid 10
-- D3.js v7
-- PDF.js v3.11
-- Pydantic
-- Loguru
-- pytest
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

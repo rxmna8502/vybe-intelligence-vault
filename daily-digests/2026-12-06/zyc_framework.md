@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ZiYuCai1984/ZYC.Framework"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: [".NET 10", "WPF", "Blazor", "WebView2", ".NET Aspire", "C#", "Modular Monolith", "NuGet"]
-=======
-title: ZiYuCai1984/ZYC.Framework
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- .NET 10
-- WPF
-- Blazor
-- WebView2
-- .NET Aspire
-- C#
-- Modular Monolith
-- NuGet
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jasonxkensei/xproof-openclaw-skill"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["MultiversX Blockchain", "x402 Payment Protocol", "Python", "Shell", "HTTP API", "MCP (Model Context Protocol)", "SHA-256 Hashing"]
-=======
-title: jasonxkensei/xproof-openclaw-skill
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- MultiversX Blockchain
-- x402 Payment Protocol
-- Python
-- Shell
-- HTTP API
-- MCP (Model Context Protocol)
-- SHA-256 Hashing
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

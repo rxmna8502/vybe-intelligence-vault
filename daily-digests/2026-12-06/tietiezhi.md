@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tietiezhi-1216/tietiezhi"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Electron", "TypeScript", "React", "AI SDK", "SQLite", "Go", "Node.js", "pnpm"]
-=======
-title: tietiezhi-1216/tietiezhi
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Electron
-- TypeScript
-- React
-- AI SDK
-- SQLite
-- Go
-- Node.js
-- pnpm
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

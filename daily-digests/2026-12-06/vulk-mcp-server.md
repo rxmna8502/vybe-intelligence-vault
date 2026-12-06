@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Diuli4587/vulk-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "MCP (Model Context Protocol)", "Windows OS", "AI Assistant Integration"]
-=======
-title: Diuli4587/vulk-mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- MCP (Model Context Protocol)
-- Windows OS
-- AI Assistant Integration
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Low"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "nkhippo/Vault-Framework"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Cloudflare Workers", "GitHub API", "Claude Skills", "MCP (Model Context Protocol)", "Node.js", "Markdown", "Obsidian"]
-=======
-title: nkhippo/Vault-Framework
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Cloudflare Workers
-- GitHub API
-- Claude Skills
-- MCP (Model Context Protocol)
-- Node.js
-- Markdown
-- Obsidian
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "liz312948-crypto/verilog-verification-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Icarus Verilog", "JSON", "PEP 440", "pytest", "ruff", "mypy", "OpenAI API (optional)"]
-=======
-title: liz312948-crypto/verilog-verification-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Icarus Verilog
-- JSON
-- PEP 440
-- pytest
-- ruff
-- mypy
-- OpenAI API (optional)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "epicsagas/wishket-radar"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Rust", "MCP (Model Context Protocol)", "JSON-LD", "HTML Parsing", "LZString Compression", "CI/CD (GitHub Actions)", "Shell Scripting", "Python (for Hermes plugin)"]
-=======
-title: epicsagas/wishket-radar
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- MCP (Model Context Protocol)
-- JSON-LD
-- HTML Parsing
-- LZString Compression
-- CI/CD (GitHub Actions)
-- Shell Scripting
-- Python (for Hermes plugin)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

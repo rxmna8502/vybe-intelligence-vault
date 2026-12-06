@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "DaizeDong/small-cap-deepdive"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Claude Code", "EDGAR Tools", "SEC Filings", "XBRL", "LLM (for classification)", "WebSearch (for disconfirmation)", "JSON/Config Management"]
-=======
-title: DaizeDong/small-cap-deepdive
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Claude Code
-- EDGAR Tools
-- SEC Filings
-- XBRL
-- LLM (for classification)
-- WebSearch (for disconfirmation)
-- JSON/Config Management
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "eric861129/Workflow-skill-router"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Python", "Codex", "Model Context Protocol (MCP)", "Node.js", "Mermaid (for diagrams)"]
-=======
-title: eric861129/Workflow-skill-router
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Python
-- Codex
-- Model Context Protocol (MCP)
-- Node.js
-- Mermaid (for diagrams)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

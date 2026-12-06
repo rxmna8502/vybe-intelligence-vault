@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "P-R-N-D/SparkCrew"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Django", "Django REST Framework", "Python", "SQLite"]
-=======
-title: P-R-N-D/SparkCrew
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- Django
-- Django REST Framework
-- Python
-- SQLite
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

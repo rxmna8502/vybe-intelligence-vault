@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ten10do/ten10do-da-bing-perspective"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Codex Skill", "Natural Language Processing", "Knowledge Distillation"]
-=======
-title: ten10do/ten10do-da-bing-perspective
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Codex Skill
-- Natural Language Processing
-- Knowledge Distillation
->>>>>>> Stashed changes
 quality_score: 3
 rag_relevance: 5
 deployment_complexity: "Low"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "openai/tunnel-client"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "MCP (Model Context Protocol)", "Cloudflare Tunnel", "REST API", "OAuth", "gRPC", "Docker", "Kubernetes"]
-=======
-title: openai/tunnel-client
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- MCP (Model Context Protocol)
-- Cloudflare Tunnel
-- REST API
-- OAuth
-- gRPC
-- Docker
-- Kubernetes
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

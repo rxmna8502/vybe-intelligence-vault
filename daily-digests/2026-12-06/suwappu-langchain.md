@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "0xSoftBoi/suwappu-langchain"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "LangChain 1.x", "Node.js 20+", "Zod (for input schemas)", "REST API integration", "Suwappu Agent API"]
-=======
-title: 0xSoftBoi/suwappu-langchain
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- LangChain 1.x
-- Node.js 20+
-- Zod (for input schemas)
-- REST API integration
-- Suwappu Agent API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

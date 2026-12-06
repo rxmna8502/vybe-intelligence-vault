@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "NvidiaSeoul/travel-planner-agent"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Python", "Streamlit", "LangChain", "Pydantic", "Folium", "AntPath", "Tavily API", "Kakao API", "OpenAI", "geopy"]
-=======
-title: NvidiaSeoul/travel-planner-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Streamlit
-- LangChain
-- Pydantic
-- Folium
-- AntPath
-- Tavily API
-- Kakao API
-- OpenAI
-- geopy
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

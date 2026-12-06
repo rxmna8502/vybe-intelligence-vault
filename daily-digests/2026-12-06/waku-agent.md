@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ShenSeanChen/waku-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "SQLite", "FastAPI", "Mermaid.js", "Excalidraw", "Telegram Bot API", "LLM Providers (Anthropic, OpenAI, Gemini, etc.)", "FTS5 (Full-Text Search)", "Jinja2", "Pydantic"]
-=======
-title: ShenSeanChen/waku-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- SQLite
-- FastAPI
-- Mermaid.js
-- Excalidraw
-- Telegram Bot API
-- LLM Providers (Anthropic, OpenAI, Gemini, etc.)
-- FTS5 (Full-Text Search)
-- Jinja2
-- Pydantic
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

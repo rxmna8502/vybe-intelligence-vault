@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "xxx-888/super_gen"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["FastAPI", "React", "TypeScript", "PostgreSQL", "Redis", "Celery", "SQLAlchemy", "Tiptap", "React Flow", "Vite", "Arco Design", "MiniMax H3", "Zhipu GLM", "ComfyUI", "FFmpeg", "Docker"]
-=======
-title: xxx-888/super_gen
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- FastAPI
-- React
-- TypeScript
-- PostgreSQL
-- Redis
-- Celery
-- SQLAlchemy
-- Tiptap
-- React Flow
-- Vite
-- Arco Design
-- MiniMax H3
-- Zhipu GLM
-- ComfyUI
-- FFmpeg
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "High"

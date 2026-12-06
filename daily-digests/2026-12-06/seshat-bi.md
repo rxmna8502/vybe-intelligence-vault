@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Kemetra/Seshat-BI"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "PostgreSQL", "Power BI", "TMDL/PBIR", "SQL", "DAX", "dbt", "Dagster", "Mermaid", "GitHub Actions"]
-=======
-title: Kemetra/Seshat-BI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- PostgreSQL
-- Power BI
-- TMDL/PBIR
-- SQL
-- DAX
-- dbt
-- Dagster
-- Mermaid
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

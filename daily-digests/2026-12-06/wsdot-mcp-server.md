@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cyanheads/wsdot-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Bun", "MCP (Model Context Protocol)", "Node.js", "Docker", "Zod", "OpenTelemetry"]
-=======
-title: cyanheads/wsdot-mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- MCP (Model Context Protocol)
-- Node.js
-- Docker
-- Zod
-- OpenTelemetry
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

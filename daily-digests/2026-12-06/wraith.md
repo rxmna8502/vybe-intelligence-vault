@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "JavaLyHn/wraith"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Java", "MCP (Model Context Protocol)", "RAG (Retrieval-Augmented Generation)", "Multi-Agent Systems", "TUI (Terminal User Interface)", "Electron (for desktop app)", "JGit (Git operations)", "JavaParser (code analysis)", "SQLite (embeddings storage)", "Maven (build tool)"]
-=======
-title: JavaLyHn/wraith
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java
-- MCP (Model Context Protocol)
-- RAG (Retrieval-Augmented Generation)
-- Multi-Agent Systems
-- TUI (Terminal User Interface)
-- Electron (for desktop app)
-- JGit (Git operations)
-- JavaParser (code analysis)
-- SQLite (embeddings storage)
-- Maven (build tool)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

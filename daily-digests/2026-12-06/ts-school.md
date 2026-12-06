@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Nostromo-618/ts-school"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "Vue 3.5", "Vite 8", "vite-ssg", "vue-router 5", "Pinia 4", "@unhead/vue", "Vitest", "Playwright", "ESLint", "Prettier", "Stylelint", "Strada Compiler API", "Gemma (LiteRT)", "OpenSpec"]
-=======
-title: Nostromo-618/ts-school
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Vue 3.5
-- Vite 8
-- vite-ssg
-- vue-router 5
-- Pinia 4
-- '@unhead/vue'
-- Vitest
-- Playwright
-- ESLint
-- Prettier
-- Stylelint
-- Strada Compiler API
-- Gemma (LiteRT)
-- OpenSpec
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

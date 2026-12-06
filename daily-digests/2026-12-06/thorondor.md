@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "FeanorsCodeSL/thorondor"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "FastAPI", "Docker", "SearXNG", "Crawl4AI", "llama.cpp", "BGE-M3 embeddings", "BGE-reranker-v2-m3", "PostgreSQL", "PowerShell", "Bash", "GGUF models", "Compose", "MCP (Model Context Protocol)"]
-=======
-title: FeanorsCodeSL/thorondor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Docker
-- SearXNG
-- Crawl4AI
-- llama.cpp
-- BGE-M3 embeddings
-- BGE-reranker-v2-m3
-- PostgreSQL
-- PowerShell
-- Bash
-- GGUF models
-- Compose
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

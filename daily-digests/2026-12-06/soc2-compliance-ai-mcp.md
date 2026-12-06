@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "CSOAI-ORG/soc2-compliance-ai-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "PyPI", "Smithery", "EU AI Act compliance frameworks"]
-=======
-title: CSOAI-ORG/soc2-compliance-ai-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- PyPI
-- Smithery
-- EU AI Act compliance frameworks
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

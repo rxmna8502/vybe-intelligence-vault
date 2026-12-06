@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Platano78/smart-ai-bridge"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Node.js", "TypeScript", "MCP (Model Context Protocol)", "OpenAI API", "REST APIs", "WebSockets", "JSON configuration", "Express.js (for dashboard)"]
-=======
-title: Platano78/smart-ai-bridge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- TypeScript
-- MCP (Model Context Protocol)
-- OpenAI API
-- REST APIs
-- WebSockets
-- JSON configuration
-- Express.js (for dashboard)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

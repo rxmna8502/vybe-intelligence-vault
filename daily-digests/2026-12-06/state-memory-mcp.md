@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "putervision/state-memory-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "SQLite", "Model Context Protocol (MCP)", "Node.js", "3d-force-graph", "Three.js"]
-=======
-title: putervision/state-memory-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- SQLite
-- Model Context Protocol (MCP)
-- Node.js
-- 3d-force-graph
-- Three.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

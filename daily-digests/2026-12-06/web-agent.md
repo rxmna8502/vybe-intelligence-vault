@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "lixiuyin/web-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Playwright", "Chromium", "Vision-Language Models (VLM)", "OpenAI-compatible APIs", "vLLM", "PyMuPDF", "OCR (Marker, MinerU, Paddle)", "Pydantic", "MyPy", "Ruff", "Playwright CDP", "Bing/Yahoo/Seznam/DuckDuckGo APIs", "arXiv/GitHub APIs"]
-=======
-title: lixiuyin/web-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Playwright
-- Chromium
-- Vision-Language Models (VLM)
-- OpenAI-compatible APIs
-- vLLM
-- PyMuPDF
-- OCR (Marker, MinerU, Paddle)
-- Pydantic
-- MyPy
-- Ruff
-- Playwright CDP
-- Bing/Yahoo/Seznam/DuckDuckGo APIs
-- arXiv/GitHub APIs
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

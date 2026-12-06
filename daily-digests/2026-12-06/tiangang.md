@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Kirky-X/tiangang"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Semgrep", "Bandit", "Gosec", "Trivy", "Gitleaks", "Trufflehog", "CodeQL", "YAML", "Markdown", "Shell Scripting", "SARIF", "JSON"]
-=======
-title: Kirky-X/tiangang
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Semgrep
-- Bandit
-- Gosec
-- Trivy
-- Gitleaks
-- Trufflehog
-- CodeQL
-- YAML
-- Markdown
-- Shell Scripting
-- SARIF
-- JSON
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

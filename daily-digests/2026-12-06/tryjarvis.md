@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sailingsam/tryjarvis"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "SQLite", "Whisper (STT)", "Piper (TTS)", "Claude (LLM)", "openWakeWord (wake word detection)", "WebRTC (echo cancellation)", "MCP (Modular Component Protocol)", "systemd (service management)"]
-=======
-title: sailingsam/tryjarvis
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- SQLite
-- Whisper (STT)
-- Piper (TTS)
-- Claude (LLM)
-- openWakeWord (wake word detection)
-- WebRTC (echo cancellation)
-- MCP (Modular Component Protocol)
-- systemd (service management)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

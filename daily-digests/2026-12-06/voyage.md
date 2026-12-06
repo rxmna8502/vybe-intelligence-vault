@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "indigokarasu/voyage"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "OCAS (Open Capability Architecture System)", "Web Browsing", "API Integrations"]
-=======
-title: indigokarasu/voyage
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- OCAS (Open Capability Architecture System)
-- Web Browsing
-- API Integrations
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 3
 deployment_complexity: "Medium"

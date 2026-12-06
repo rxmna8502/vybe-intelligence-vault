@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tinh2/skills-hub-registry"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Claude Code", "MCP (Model Context Protocol)", "Git", "YAML", "Markdown", "FFmpeg", "ElevenLabs TTS", "Godot", "Unity", "Flutter", "React Native", "Next.js", "Docker", "Kubernetes", "Terraform"]
-=======
-title: tinh2/skills-hub-registry
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Claude Code
-- MCP (Model Context Protocol)
-- Git
-- YAML
-- Markdown
-- FFmpeg
-- ElevenLabs TTS
-- Godot
-- Unity
-- Flutter
-- React Native
-- Next.js
-- Docker
-- Kubernetes
-- Terraform
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

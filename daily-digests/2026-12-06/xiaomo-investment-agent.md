@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "liukai-code/xiaomo-investment-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Java 17", "Spring Boot 3.5", "Spring AI 1.0", "Vue 3", "TypeScript", "PostgreSQL", "Redis", "Docker", "MCP Protocol"]
-=======
-title: liukai-code/xiaomo-investment-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java 17
-- Spring Boot 3.5
-- Spring AI 1.0
-- Vue 3
-- TypeScript
-- PostgreSQL
-- Redis
-- Docker
-- MCP Protocol
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

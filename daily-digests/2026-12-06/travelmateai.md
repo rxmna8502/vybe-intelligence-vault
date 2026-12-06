@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "arya-prasanth/TravelMateAI"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Flask", "HTML5", "CSS3", "JavaScript", "Groq AI API", "OpenWeather API", "Unsplash API"]
-=======
-title: arya-prasanth/TravelMateAI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Flask
-- HTML5
-- CSS3
-- JavaScript
-- Groq AI API
-- OpenWeather API
-- Unsplash API
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 5
 deployment_complexity: "Medium"

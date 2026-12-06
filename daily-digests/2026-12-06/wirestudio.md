@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "moellere/WireStudio"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "ESPHome", "KiCad", "OpenSCAD", "FastAPI", "React", "Docker", "CSP (Constraint Satisfaction Problem) solver", "Freerouting (PCB autorouter)", "Model Context Protocol (MCP)", "ChirpStack"]
-=======
-title: moellere/WireStudio
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- ESPHome
-- KiCad
-- OpenSCAD
-- FastAPI
-- React
-- Docker
-- CSP (Constraint Satisfaction Problem) solver
-- Freerouting (PCB autorouter)
-- Model Context Protocol (MCP)
-- ChirpStack
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

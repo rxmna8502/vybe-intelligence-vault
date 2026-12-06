@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Norrysubtle368/tokrepo-search-skill"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Windows", "Python", "AI Agents", "GitHub Integration", "ZIP Distribution"]
-=======
-title: Norrysubtle368/tokrepo-search-skill
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Windows
-- Python
-- AI Agents
-- GitHub Integration
-- ZIP Distribution
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 7
 deployment_complexity: "Low"

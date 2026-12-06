@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "harriottdirty774/supply-chain-monitor"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "PyPI", "npm", "Slack API", "LLM (Cursor Agent CLI)", "Windows"]
-=======
-title: harriottdirty774/supply-chain-monitor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- PyPI
-- npm
-- Slack API
-- LLM (Cursor Agent CLI)
-- Windows
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 7
 deployment_complexity: "Low"

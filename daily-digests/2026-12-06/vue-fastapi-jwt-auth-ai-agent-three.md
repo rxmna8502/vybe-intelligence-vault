@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "persteenolsen/vue-fastapi-jwt-auth-ai-agent-three"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Vue 3", "Pinia", "Vite", "JavaScript", "ESLint", "JWT Authentication", "FastAPI (backend)"]
-=======
-title: persteenolsen/vue-fastapi-jwt-auth-ai-agent-three
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Vue 3
-- Pinia
-- Vite
-- JavaScript
-- ESLint
-- JWT Authentication
-- FastAPI (backend)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

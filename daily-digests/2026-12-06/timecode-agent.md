@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Whole-synonymist671/timecode-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Windows Desktop Application", "FFmpeg (implied for video processing)", "PyInstaller (for packaging)"]
-=======
-title: Whole-synonymist671/timecode-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Windows Desktop Application
-- FFmpeg (implied for video processing)
-- PyInstaller (for packaging)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 5
 deployment_complexity: "Low"

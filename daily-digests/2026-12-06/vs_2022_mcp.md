@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "saturnone1/vs_2022_mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", ".NET 9", "Visual Studio SDK", "Model Context Protocol (MCP)", "VSIX packaging"]
-=======
-title: saturnone1/vs_2022_mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- .NET 9
-- Visual Studio SDK
-- Model Context Protocol (MCP)
-- VSIX packaging
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "LucaZhang7784/stackchan-fusion"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Docker", "MCP (Model Context Protocol)", "Tailscale", "ESP32", "FastAPI", "WebSockets", "PowerShell", "Claude Code", "Codex CLI"]
-=======
-title: LucaZhang7784/stackchan-fusion
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Docker
-- MCP (Model Context Protocol)
-- Tailscale
-- ESP32
-- FastAPI
-- WebSockets
-- PowerShell
-- Claude Code
-- Codex CLI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

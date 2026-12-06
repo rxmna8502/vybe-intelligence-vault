@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "IDNSIDNS/tenderapi-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "FastAPI", "REST API", "Stripe (for billing)"]
-=======
-title: IDNSIDNS/tenderapi-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- FastAPI
-- REST API
-- Stripe (for billing)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

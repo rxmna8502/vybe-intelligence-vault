@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sumithr/sumo-qa"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "Markdown", "JSON", "CI/CD", "TDD (Test-Driven Development)", "Mutation Testing"]
-=======
-title: sumithr/sumo-qa
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- Markdown
-- JSON
-- CI/CD
-- TDD (Test-Driven Development)
-- Mutation Testing
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

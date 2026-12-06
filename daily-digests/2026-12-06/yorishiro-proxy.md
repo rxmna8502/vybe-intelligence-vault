@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "usk6666/yorishiro-proxy"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "Model Context Protocol (MCP)", "React", "Vite", "Starlark", "TypeScript", "TLS", "gRPC", "WebSocket", "HTTP/1.1", "HTTP/2", "SOCKS5"]
-=======
-title: usk6666/yorishiro-proxy
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Model Context Protocol (MCP)
-- React
-- Vite
-- Starlark
-- TypeScript
-- TLS
-- gRPC
-- WebSocket
-- HTTP/1.1
-- HTTP/2
-- SOCKS5
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

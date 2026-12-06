@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Mat-Tom-Son/workspace"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Electron", "TypeScript", "Node.js", "Pi Assistant", "REST APIs", "OAuth", "GitHub Actions", "Windows Installer (NSIS)"]
-=======
-title: Mat-Tom-Son/workspace
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Electron
-- TypeScript
-- Node.js
-- Pi Assistant
-- REST APIs
-- OAuth
-- GitHub Actions
-- Windows Installer (NSIS)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

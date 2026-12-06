@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "iduyuhe/zhiyan-evolviq"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastAPI", "Model Context Protocol (MCP)", "Neo4j", "SQLite", "PostgreSQL", "Modbus", "MQTT", "OPC-UA", "IPC-CFX", "Docker", "LLM APIs"]
-=======
-title: iduyuhe/zhiyan-evolviq
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Model Context Protocol (MCP)
-- Neo4j
-- SQLite
-- PostgreSQL
-- Modbus
-- MQTT
-- OPC-UA
-- IPC-CFX
-- Docker
-- LLM APIs
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

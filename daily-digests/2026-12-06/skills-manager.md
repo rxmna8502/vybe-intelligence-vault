@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sciman-top/skills-manager"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["PowerShell 7", "PowerShell 5.1 (fallback)", "JSON", "Git", "MCP (Model Context Protocol)", "CLI", "Windows-native tooling"]
-=======
-title: sciman-top/skills-manager
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PowerShell 7
-- PowerShell 5.1 (fallback)
-- JSON
-- Git
-- MCP (Model Context Protocol)
-- CLI
-- Windows-native tooling
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

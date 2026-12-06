@@ -1,20 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Kavyrocom/smartplan"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Hermes Agent", "Markdown", "Python (implied by Hermes Agent integration)"]
-=======
-title: Kavyrocom/smartplan
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Hermes Agent
-- Markdown
-- Python (implied by Hermes Agent integration)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

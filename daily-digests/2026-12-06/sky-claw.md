@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "FacundoSu1986/Sky-Claw"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Mod Organizer 2 (MO2)", "LOOT", "xEdit", "Nexus Mods API", "Anthropic API", "OpenAI API", "DeepSeek API", "Ollama", "SQLite", "NiceGUI", "Telegram Bot API", "TOML", "Asyncio", "SQLAlchemy"]
-=======
-title: FacundoSu1986/Sky-Claw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Mod Organizer 2 (MO2)
-- LOOT
-- xEdit
-- Nexus Mods API
-- Anthropic API
-- OpenAI API
-- DeepSeek API
-- Ollama
-- SQLite
-- NiceGUI
-- Telegram Bot API
-- TOML
-- Asyncio
-- SQLAlchemy
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

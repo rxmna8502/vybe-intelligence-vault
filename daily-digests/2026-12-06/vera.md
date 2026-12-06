@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sufengx/vera"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Go", "ClickHouse", "Docker", "Docker Compose", "HTTP Proxy", "SHA-256", "gzip", "Python (planned)"]
-=======
-title: sufengx/vera
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- ClickHouse
-- Docker
-- Docker Compose
-- HTTP Proxy
-- SHA-256
-- gzip
-- Python (planned)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

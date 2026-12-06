@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "StructureIntelligence/SettleMesh"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Node.js", "MCP (Model Context Protocol)", "TypeScript", "Docker", "Claude Code", "Cursor", "Codex"]
-=======
-title: StructureIntelligence/SettleMesh
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- MCP (Model Context Protocol)
-- TypeScript
-- Docker
-- Claude Code
-- Cursor
-- Codex
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

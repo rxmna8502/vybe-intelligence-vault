@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "RikaiDev/yomi"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "SQLite", "LINE TCompact-over-HTTPS protocol", "E2EE decryption"]
-=======
-title: RikaiDev/yomi
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- SQLite
-- LINE TCompact-over-HTTPS protocol
-- E2EE decryption
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

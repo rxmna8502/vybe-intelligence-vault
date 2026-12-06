@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "URaux/vrchat-avatar-modding-skill"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Markdown", "YAML", "Unity Editor", "VRChat SDK", "Modular Avatar", "VRCFury", "PhysBone", "VRCFaceTracking", "PowerShell", "Blender", "C#", "Python"]
-=======
-title: URaux/vrchat-avatar-modding-skill
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Markdown
-- YAML
-- Unity Editor
-- VRChat SDK
-- Modular Avatar
-- VRCFury
-- PhysBone
-- VRCFaceTracking
-- PowerShell
-- Blender
-- C#
-- Python
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

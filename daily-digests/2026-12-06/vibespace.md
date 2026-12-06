@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ProblemFactory/vibespace"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["JavaScript", "Node.js", "React", "xterm.js", "dtach", "CodeMirror", "WebSocket", "Docker", "CSS", "HTML"]
-=======
-title: ProblemFactory/vibespace
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- React
-- xterm.js
-- dtach
-- CodeMirror
-- WebSocket
-- Docker
-- CSS
-- HTML
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "webbrain-one/webbrain"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["JavaScript", "TypeScript", "HTML/CSS", "WebExtensions API", "llama.cpp", "Ollama", "vLLM", "LM Studio", "LocalAI", "OpenAI-compatible APIs", "React", "Node.js"]
-=======
-title: webbrain-one/webbrain
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- TypeScript
-- HTML/CSS
-- WebExtensions API
-- llama.cpp
-- Ollama
-- vLLM
-- LM Studio
-- LocalAI
-- OpenAI-compatible APIs
-- React
-- Node.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

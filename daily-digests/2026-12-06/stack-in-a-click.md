@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ozp3/stack-in-a-click"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript/TypeScript", "Vercel (Serverless)", "Stripe Projects CLI", "Hermes Agent (AI Orchestrator)", "NVIDIA NemoClaw (Security)", "Neon PostgreSQL", "Upstash Redis", "Supabase", "Clerk Auth", "Twilio SMS"]
-=======
-title: ozp3/stack-in-a-click
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript/TypeScript
-- Vercel (Serverless)
-- Stripe Projects CLI
-- Hermes Agent (AI Orchestrator)
-- NVIDIA NemoClaw (Security)
-- Neon PostgreSQL
-- Upstash Redis
-- Supabase
-- Clerk Auth
-- Twilio SMS
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

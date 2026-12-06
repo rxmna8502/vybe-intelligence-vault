@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "aki0225/vegaloom"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Git", "pytest", "eslint", "SQLite", "CLI", "YAML", "Codex CLI (optional)"]
-=======
-title: aki0225/vegaloom
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Git
-- pytest
-- eslint
-- SQLite
-- CLI
-- YAML
-- Codex CLI (optional)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "john-walkoe/uspto_enriched_citation_mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastMCP", "USPTO API", "Lucene Query Syntax", "YAML", "Windows DPAPI", "uv (Python package manager)"]
-=======
-title: john-walkoe/uspto_enriched_citation_mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastMCP
-- USPTO API
-- Lucene Query Syntax
-- YAML
-- Windows DPAPI
-- uv (Python package manager)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

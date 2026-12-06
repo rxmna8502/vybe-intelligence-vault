@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "amusleh-spotware-com/terse-sharp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", "Roslyn", ".NET 10", "MCP (Model Context Protocol)", "XAML", "WPF", "Avalonia", "WinUI", "MAUI"]
-=======
-title: amusleh-spotware-com/terse-sharp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- Roslyn
-- .NET 10
-- MCP (Model Context Protocol)
-- XAML
-- WPF
-- Avalonia
-- WinUI
-- MAUI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

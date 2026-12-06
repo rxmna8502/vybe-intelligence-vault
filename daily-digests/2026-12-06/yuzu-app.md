@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "studiocon/yuzu-app"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Next.js", "Supabase", "PostgreSQL", "MCP (Model Context Protocol)", "Node.js"]
-=======
-title: studiocon/yuzu-app
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Next.js
-- Supabase
-- PostgreSQL
-- MCP (Model Context Protocol)
-- Node.js
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 4
 deployment_complexity: "Medium"

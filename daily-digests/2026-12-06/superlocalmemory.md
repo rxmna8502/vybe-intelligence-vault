@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "qualixar/superlocalmemory"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "SQLite", "sqlite-vec", "CozoDB", "LanceDB", "MCP (Model Context Protocol)", "CLI", "JavaScript", "TypeScript", "AGPL-3.0 License"]
-=======
-title: qualixar/superlocalmemory
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- SQLite
-- sqlite-vec
-- CozoDB
-- LanceDB
-- MCP (Model Context Protocol)
-- CLI
-- JavaScript
-- TypeScript
-- AGPL-3.0 License
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

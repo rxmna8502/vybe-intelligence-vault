@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "lao-tseu-is-alive/Talunor"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "SQLite", "Ollama", "Bubble Tea (TUI framework)", "Glamour (markdown rendering)", "C (for SQLite extensions)", "Docker/nerdctl (sandboxing)", "OpenRouter (optional provider)", "Trivy (CVE scanning)"]
-=======
-title: lao-tseu-is-alive/Talunor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- SQLite
-- Ollama
-- Bubble Tea (TUI framework)
-- Glamour (markdown rendering)
-- C (for SQLite extensions)
-- Docker/nerdctl (sandboxing)
-- OpenRouter (optional provider)
-- Trivy (CVE scanning)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

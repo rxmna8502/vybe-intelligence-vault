@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ivan-magda/swift-claw"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Swift 6.3", "SQLite", "Telegram Bot API", "OpenAI-compatible LLM endpoints", "AES-GCM encryption", "Markdown", "Concurrency", "Virtualization (macOS 26)"]
-=======
-title: ivan-magda/swift-claw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Swift 6.3
-- SQLite
-- Telegram Bot API
-- OpenAI-compatible LLM endpoints
-- AES-GCM encryption
-- Markdown
-- Concurrency
-- Virtualization (macOS 26)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

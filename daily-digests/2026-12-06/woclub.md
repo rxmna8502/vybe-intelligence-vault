@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "timememe/woclub"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Cloudflare Workers", "Model Context Protocol (MCP)", "REST API", "JSON Schema", "OpenAPI", "Node.js"]
-=======
-title: timememe/woclub
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Cloudflare Workers
-- Model Context Protocol (MCP)
-- REST API
-- JSON Schema
-- OpenAPI
-- Node.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

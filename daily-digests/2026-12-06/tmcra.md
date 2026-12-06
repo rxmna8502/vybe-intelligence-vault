@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "reshuibuduo/tmcra"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Python", "CUDA", "llama-server", "Qwen3.6-35B-A3B", "BAAI/bge-m3", "BAAI/bge-reranker-v2-m3", "SQLite", "FastAPI", "MCP", "Docker", "C++", "Mermaid.js"]
-=======
-title: reshuibuduo/tmcra
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- CUDA
-- llama-server
-- Qwen3.6-35B-A3B
-- BAAI/bge-m3
-- BAAI/bge-reranker-v2-m3
-- SQLite
-- FastAPI
-- MCP
-- Docker
-- C++
-- Mermaid.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

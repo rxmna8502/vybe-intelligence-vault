@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "WskYa/vuln-mgmt-platform"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastAPI", "SQLAlchemy", "PostgreSQL", "JWT", "React", "Vite", "Docker", "docker-compose", "GitHub Actions", "pytest"]
-=======
-title: WskYa/vuln-mgmt-platform
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- SQLAlchemy
-- PostgreSQL
-- JWT
-- React
-- Vite
-- Docker
-- docker-compose
-- GitHub Actions
-- pytest
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

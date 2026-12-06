@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sktime/sktime-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "FastAPI", "Docker", "sktime", "uv/uvx", "Sphinx", "pytest", "Ruff"]
-=======
-title: sktime/sktime-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- FastAPI
-- Docker
-- sktime
-- uv/uvx
-- Sphinx
-- pytest
-- Ruff
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

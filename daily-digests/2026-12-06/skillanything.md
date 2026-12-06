@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "employeesavingsplanmelagra893/SkillAnything"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Windows API", "UI Automation", "Local File System"]
-=======
-title: employeesavingsplanmelagra893/SkillAnything
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Windows API
-- UI Automation
-- Local File System
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 7
 deployment_complexity: "Low"

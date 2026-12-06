@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "abhi1693/wardn-hub"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["FastAPI", "Python 3.12+", "PostgreSQL", "SQLAlchemy", "Alembic", "Next.js 16", "React 19", "OpenAPI", "Orval", "Docker", "GitHub API", "OIDC", "JWT", "TypeScript"]
-=======
-title: abhi1693/wardn-hub
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- FastAPI
-- Python 3.12+
-- PostgreSQL
-- SQLAlchemy
-- Alembic
-- Next.js 16
-- React 19
-- OpenAPI
-- Orval
-- Docker
-- GitHub API
-- OIDC
-- JWT
-- TypeScript
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

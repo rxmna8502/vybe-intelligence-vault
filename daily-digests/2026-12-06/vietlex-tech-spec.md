@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "TanNguyen234/VietLex-Tech-Spec"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Python", "FastAPI", "Pinecone (Vector DB)", "Qdrant Cloud (Embedding & Reranking)", "SQLite (FTS5, Content Store)", "Hugging Face (Datasets, Models)", "ColBERT (Reranker)", "Multilingual-E5-Small (Embedding Model)", "BGE-Reranker-V2-M3 (Fallback Reranker)", "Zstandard (Compression)", "Uvicorn (ASGI Server)"]
-=======
-title: TanNguyen234/VietLex-Tech-Spec
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Pinecone (Vector DB)
-- Qdrant Cloud (Embedding & Reranking)
-- SQLite (FTS5, Content Store)
-- Hugging Face (Datasets, Models)
-- ColBERT (Reranker)
-- Multilingual-E5-Small (Embedding Model)
-- BGE-Reranker-V2-M3 (Fallback Reranker)
-- Zstandard (Compression)
-- Uvicorn (ASGI Server)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "High"

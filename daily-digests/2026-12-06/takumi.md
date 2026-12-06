@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sriinnu/takumi"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Rust", "Ratatui", "WebAssembly (WASM)", "NDJSON JSON-RPC", "Unix sockets", "Language Server Protocol (LSP)", "TypeScript (historical)", "macOS Accessibility APIs"]
-=======
-title: sriinnu/takumi
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Ratatui
-- WebAssembly (WASM)
-- NDJSON JSON-RPC
-- Unix sockets
-- Language Server Protocol (LSP)
-- TypeScript (historical)
-- macOS Accessibility APIs
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

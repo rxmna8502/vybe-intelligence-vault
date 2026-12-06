@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "WilliamPenrose/site-use"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Chrome Browser Automation", "Puppeteer or Playwright (implied)", "CLI", "AI Agent Integration (Claude Code, OpenClaw)"]
-=======
-title: WilliamPenrose/site-use
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Chrome Browser Automation
-- Puppeteer or Playwright (implied)
-- CLI
-- AI Agent Integration (Claude Code, OpenClaw)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

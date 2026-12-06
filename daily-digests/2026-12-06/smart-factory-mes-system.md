@@ -1,35 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "xianshi3/smart-factory-mes-system"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Java", "Spring Boot", "Spring Cloud", "Vue.js", "TypeScript", "Python", ".NET 8", "MySQL", "Redis", "Kafka", "EMQX MQTT", "InfluxDB", "Elasticsearch", "FastAPI", "Three.js", "LightGBM", "XGBoost", "GLM-4"]
-=======
-title: xianshi3/smart-factory-mes-system
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java
-- Spring Boot
-- Spring Cloud
-- Vue.js
-- TypeScript
-- Python
-- .NET 8
-- MySQL
-- Redis
-- Kafka
-- EMQX MQTT
-- InfluxDB
-- Elasticsearch
-- FastAPI
-- Three.js
-- LightGBM
-- XGBoost
-- GLM-4
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "High"

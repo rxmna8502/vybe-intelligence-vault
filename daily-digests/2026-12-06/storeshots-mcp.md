@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "mtbun/storeshots-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "PNG rendering libraries", "Unicode typography support"]
-=======
-title: mtbun/storeshots-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- PNG rendering libraries
-- Unicode typography support
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

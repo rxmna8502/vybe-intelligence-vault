@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "OlehDatsyk/weather-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python 3.12+", "FastMCP", "HTTPX", "Pydantic v2", "python-dotenv", "Loguru", "Pytest", "respx"]
-=======
-title: OlehDatsyk/weather-mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.12+
-- FastMCP
-- HTTPX
-- Pydantic v2
-- python-dotenv
-- Loguru
-- Pytest
-- respx
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

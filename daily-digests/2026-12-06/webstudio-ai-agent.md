@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "R0STEFAN/webstudio-ai-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "Model Context Protocol (MCP)", "Webstudio SDK", "React/JSX", "Immer", "TypeScript (implicit via Webstudio SDK)", "Server-Sent Events (SSE)"]
-=======
-title: R0STEFAN/webstudio-ai-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- Model Context Protocol (MCP)
-- Webstudio SDK
-- React/JSX
-- Immer
-- TypeScript (implicit via Webstudio SDK)
-- Server-Sent Events (SSE)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

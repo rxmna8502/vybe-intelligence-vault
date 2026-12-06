@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Om-Khode/TENKA"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Whisper (STT)", "Kokoro TTS", "Gemini (LLM)", "Groq", "Cerebras", "Ollama", "FAISS", "SQLite", "Playwright", "Terminator", "PyAutoGUI", "ONNX (wake-word)", "Sentence Transformers"]
-=======
-title: Om-Khode/TENKA
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Whisper (STT)
-- Kokoro TTS
-- Gemini (LLM)
-- Groq
-- Cerebras
-- Ollama
-- FAISS
-- SQLite
-- Playwright
-- Terminator
-- PyAutoGUI
-- ONNX (wake-word)
-- Sentence Transformers
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

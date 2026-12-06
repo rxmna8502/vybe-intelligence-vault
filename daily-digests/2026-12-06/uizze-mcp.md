@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "aislon/uizze-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["MCP (Model Context Protocol)", "HTTP/REST APIs", "Bearer Token Authentication", "OCR (Optical Character Recognition)", "Structured Data Contracts"]
-=======
-title: aislon/uizze-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- MCP (Model Context Protocol)
-- HTTP/REST APIs
-- Bearer Token Authentication
-- OCR (Optical Character Recognition)
-- Structured Data Contracts
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

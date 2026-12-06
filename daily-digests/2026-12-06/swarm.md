@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "swarm-ai-research/swarm"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "PyTorch", "Jupyter Notebooks", "Pandas", "Matplotlib", "NumPy", "FastAPI", "SQLite", "Docker", "LLM APIs (Anthropic, OpenAI, Ollama, etc.)"]
-=======
-title: swarm-ai-research/swarm
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- PyTorch
-- Jupyter Notebooks
-- Pandas
-- Matplotlib
-- NumPy
-- FastAPI
-- SQLite
-- Docker
-- LLM APIs (Anthropic, OpenAI, Ollama, etc.)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

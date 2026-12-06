@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wellingfeng/UltraGameStudio"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "React", "Vite", "Tauri", "Claude Code", "OpenAI API", "Gemini API", "DeepSeek", "GitHub Models", "Hugging Face", "ComfyUI", "FFmpeg", "Node.js"]
-=======
-title: wellingfeng/UltraGameStudio
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Vite
-- Tauri
-- Claude Code
-- OpenAI API
-- Gemini API
-- DeepSeek
-- GitHub Models
-- Hugging Face
-- ComfyUI
-- FFmpeg
-- Node.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

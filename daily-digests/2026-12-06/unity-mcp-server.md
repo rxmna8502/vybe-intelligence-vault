@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rachitkumarrastogi/unity-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "Unity", "NPM"]
-=======
-title: rachitkumarrastogi/unity-mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Model Context Protocol (MCP)
-- Unity
-- NPM
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

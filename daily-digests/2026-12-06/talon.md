@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dylanneve1/talon"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "Flutter", "Claude Agent SDK", "Kilo", "OpenCode", "Codex", "OpenAI Agents SDK", "MCP (Model Context Protocol)", "Grammy (Telegram bot framework)", "discord.js", "Microsoft Bot Framework", "Docker"]
-=======
-title: dylanneve1/talon
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Flutter
-- Claude Agent SDK
-- Kilo
-- OpenCode
-- Codex
-- OpenAI Agents SDK
-- MCP (Model Context Protocol)
-- Grammy (Telegram bot framework)
-- discord.js
-- Microsoft Bot Framework
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "GhouI/windows-server-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "PowerShell", "Model Context Protocol (MCP)", "Cloudflare Tunnels", "Next.js (setup-web)"]
-=======
-title: GhouI/windows-server-mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- PowerShell
-- Model Context Protocol (MCP)
-- Cloudflare Tunnels
-- Next.js (setup-web)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

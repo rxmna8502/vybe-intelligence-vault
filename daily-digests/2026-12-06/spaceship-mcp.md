@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Naveenkm007/spaceship-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Model Context Protocol (MCP)", "Spaceship API", "AI Integration"]
-=======
-title: Naveenkm007/spaceship-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Model Context Protocol (MCP)
-- Spaceship API
-- AI Integration
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 5
 deployment_complexity: "Medium"

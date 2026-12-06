@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Vironnimo/vbot"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Node.js", "FastAPI", "WebSockets", "SSE (Server-Sent Events)", "Telegram Bot API", "Discord API", "SQLite", "Pydantic", "Vite", "React"]
-=======
-title: Vironnimo/vbot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Node.js
-- FastAPI
-- WebSockets
-- SSE (Server-Sent Events)
-- Telegram Bot API
-- Discord API
-- SQLite
-- Pydantic
-- Vite
-- React
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

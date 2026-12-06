@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "paulstaab/systemd-monitoring-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "JSON-RPC", "systemd", "MCP (Model Context Protocol)", "Journald", "Cargo"]
-=======
-title: paulstaab/systemd-monitoring-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- JSON-RPC
-- systemd
-- MCP (Model Context Protocol)
-- Journald
-- Cargo
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

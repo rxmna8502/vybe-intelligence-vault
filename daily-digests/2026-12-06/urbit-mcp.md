@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "gwbtc/urbit-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Hoon", "Zig", "Urbit", "Model Context Protocol (MCP)", "HTTP", "Shell Scripting"]
-=======
-title: gwbtc/urbit-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Hoon
-- Zig
-- Urbit
-- Model Context Protocol (MCP)
-- HTTP
-- Shell Scripting
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

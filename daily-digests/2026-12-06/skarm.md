@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "MasterBhuvnesh/skarm"
 content_type: "repo"
 engine: "v2"
 category: "SaaS Template"
 tech_stack: ["Next.js 16", "Convex", "Clerk", "TypeScript", "Tailwind CSS v4", "React Flow", "DnD Kit", "NVIDIA NIM", "AWS SES", "Figma REST API", "GitHub API"]
-=======
-title: MasterBhuvnesh/skarm
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js 16
-- Convex
-- Clerk
-- TypeScript
-- Tailwind CSS v4
-- React Flow
-- DnD Kit
-- NVIDIA NIM
-- AWS SES
-- Figma REST API
-- GitHub API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "High"

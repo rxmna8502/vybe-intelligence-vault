@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "zumik3-del/synaptomind"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Bun runtime", "Hono (HTTP API)", "MCP (Model Context Protocol) server", "SQLite (with vec0 extension for vector search)", "@huggingface/transformers (for local embeddings)", "FTS5 (full-text search)", "IPC (Inter-Process Communication)"]
-=======
-title: zumik3-del/synaptomind
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun runtime
-- Hono (HTTP API)
-- MCP (Model Context Protocol) server
-- SQLite (with vec0 extension for vector search)
-- '@huggingface/transformers (for local embeddings)'
-- FTS5 (full-text search)
-- IPC (Inter-Process Communication)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

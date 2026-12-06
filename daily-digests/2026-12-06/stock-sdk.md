@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "chengzuopeng/stock-sdk"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "JavaScript (ESM/CJS)", "Node.js", "Browser APIs", "CLI (Command Line Interface)", "MCP (Model Context Protocol)", "RESTful APIs", "WebSockets", "Data Fetching (fetch)", "Error Handling (SdkError)"]
-=======
-title: chengzuopeng/stock-sdk
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- JavaScript (ESM/CJS)
-- Node.js
-- Browser APIs
-- CLI (Command Line Interface)
-- MCP (Model Context Protocol)
-- RESTful APIs
-- WebSockets
-- Data Fetching (fetch)
-- Error Handling (SdkError)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

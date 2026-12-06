@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "RudrenduPaul/TruthRoute"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "FastEmbed", "OpenAI API", "Anthropic API", "Gemini API", "MCP (Model Context Protocol)", "CLI"]
-=======
-title: RudrenduPaul/TruthRoute
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- FastEmbed
-- OpenAI API
-- Anthropic API
-- Gemini API
-- MCP (Model Context Protocol)
-- CLI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Low"

@@ -1,34 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "synapseorch-ai/synapse-ai"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "TypeScript", "Redis", "PostgreSQL", "Docker", "Kubernetes", "FastAPI", "React", "ARQ", "PgBouncer", "S3/Cloudflare R2/MinIO", "MCP (Model Context Protocol)", "Ollama", "OpenAI", "Anthropic", "Gemini", "AWS Bedrock"]
-=======
-title: synapseorch-ai/synapse-ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- TypeScript
-- Redis
-- PostgreSQL
-- Docker
-- Kubernetes
-- FastAPI
-- React
-- ARQ
-- PgBouncer
-- S3/Cloudflare R2/MinIO
-- MCP (Model Context Protocol)
-- Ollama
-- OpenAI
-- Anthropic
-- Gemini
-- AWS Bedrock
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

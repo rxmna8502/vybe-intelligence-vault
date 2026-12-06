@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tarakanof/Unraid-MCP"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "MCP SDK v2", "GraphQL", "Docker", "FastAPI", "Unraid API"]
-=======
-title: tarakanof/Unraid-MCP
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP SDK v2
-- GraphQL
-- Docker
-- FastAPI
-- Unraid API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

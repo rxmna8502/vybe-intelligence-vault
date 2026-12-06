@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yantrikos/yantrikdb"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Rust", "Python", "SQLite", "HNSW (Hierarchical Navigable Small World)", "CRDT (Conflict-free Replicated Data Types)", "OpenRaft", "Embedding models (custom 'potion' variants)", "BM25", "LSM (Log-Structured Merge) Trees"]
-=======
-title: yantrikos/yantrikdb
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Python
-- SQLite
-- HNSW (Hierarchical Navigable Small World)
-- CRDT (Conflict-free Replicated Data Types)
-- OpenRaft
-- Embedding models (custom 'potion' variants)
-- BM25
-- LSM (Log-Structured Merge) Trees
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

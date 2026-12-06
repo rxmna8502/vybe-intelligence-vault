@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "zebbern/zebbern-kali-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Flask", "Docker", "Model Context Protocol (MCP)", "Kali Linux", "HTTP/REST APIs", "Shell scripting"]
-=======
-title: zebbern/zebbern-kali-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Flask
-- Docker
-- Model Context Protocol (MCP)
-- Kali Linux
-- HTTP/REST APIs
-- Shell scripting
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

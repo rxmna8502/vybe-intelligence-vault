@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "thebitsamuraii23/ur-ai"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "aiogram", "SQLite", "aiosqlite", "OpenAI API", "Groq API", "OpenRouter API", "Together AI", "DeepInfra", "Telegram Bot API"]
-=======
-title: thebitsamuraii23/ur-ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- aiogram
-- SQLite
-- aiosqlite
-- OpenAI API
-- Groq API
-- OpenRouter API
-- Together AI
-- DeepInfra
-- Telegram Bot API
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

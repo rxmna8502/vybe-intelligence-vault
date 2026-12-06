@@ -1,35 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "theoddden/Terradev"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Rust", "FastAPI", "SQLite", "PostgreSQL", "Docker", "Kubernetes", "vLLM", "LoRAX", "PEFT", "CUDA", "NVIDIA GPUDirect RDMA", "NCCL", "Prometheus", "Weights & Biases (W&B)", "Phoenix", "OpenAI API", "Anthropic API"]
-=======
-title: theoddden/Terradev
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Rust
-- FastAPI
-- SQLite
-- PostgreSQL
-- Docker
-- Kubernetes
-- vLLM
-- LoRAX
-- PEFT
-- CUDA
-- NVIDIA GPUDirect RDMA
-- NCCL
-- Prometheus
-- Weights & Biases (W&B)
-- Phoenix
-- OpenAI API
-- Anthropic API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

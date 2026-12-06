@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Arjun0606/smolanalytics"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "Docker", "MCP (Model Context Protocol)", "SQLite", "HTTP API", "JavaScript SDK"]
-=======
-title: Arjun0606/smolanalytics
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Docker
-- MCP (Model Context Protocol)
-- SQLite
-- HTTP API
-- JavaScript SDK
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Low"

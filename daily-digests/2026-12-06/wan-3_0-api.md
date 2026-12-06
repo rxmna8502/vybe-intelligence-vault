@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Anil-matcha/Wan-3.0-API"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "REST API", "Asyncio", "MuAPI"]
-=======
-title: Anil-matcha/Wan-3.0-API
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- REST API
-- Asyncio
-- MuAPI
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 5
 deployment_complexity: "Medium"

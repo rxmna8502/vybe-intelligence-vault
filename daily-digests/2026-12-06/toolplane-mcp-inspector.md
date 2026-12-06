@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "toolplane-io/toolplane-mcp-inspector"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["React 19", "TypeScript", "Vite 6", "Tailwind CSS v4", "@modelcontextprotocol/sdk", "Node.js >= 20"]
-=======
-title: toolplane-io/toolplane-mcp-inspector
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- React 19
-- TypeScript
-- Vite 6
-- Tailwind CSS v4
-- '@modelcontextprotocol/sdk'
-- Node.js >= 20
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

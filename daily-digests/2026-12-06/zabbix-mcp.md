@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "mhajder/zabbix-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Model Context Protocol (MCP)", "Zabbix API", "FastMCP", "Docker", "Sentry", "Rate Limiting", "STDIO/SSE/HTTP Transport"]
-=======
-title: mhajder/zabbix-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Model Context Protocol (MCP)
-- Zabbix API
-- FastMCP
-- Docker
-- Sentry
-- Rate Limiting
-- STDIO/SSE/HTTP Transport
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

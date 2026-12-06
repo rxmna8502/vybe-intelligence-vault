@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "coffeehc/xagent-docs"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Docusaurus", "TypeScript", "Markdown", "MDX", "Node.js", "Cloudflare Workers", "Cloudflare Pages"]
-=======
-title: coffeehc/xagent-docs
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Docusaurus
-- TypeScript
-- Markdown
-- MDX
-- Node.js
-- Cloudflare Workers
-- Cloudflare Pages
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

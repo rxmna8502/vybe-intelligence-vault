@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dawnaadopted177/specsmith"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Windows GUI", "CLI", "FPGA/HDL tools", "LLM integrations"]
-=======
-title: dawnaadopted177/specsmith
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Windows GUI
-- CLI
-- FPGA/HDL tools
-- LLM integrations
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 4
 deployment_complexity: "Low"

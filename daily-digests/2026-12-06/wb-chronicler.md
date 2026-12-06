@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Jbz797/wb-chronicler"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Angular", "TypeScript", "Python", "Claude Code", "NG-ZORRO", "ngx-markdown", "SQLite", "Node.js", "Yarn"]
-=======
-title: Jbz797/wb-chronicler
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Angular
-- TypeScript
-- Python
-- Claude Code
-- NG-ZORRO
-- ngx-markdown
-- SQLite
-- Node.js
-- Yarn
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

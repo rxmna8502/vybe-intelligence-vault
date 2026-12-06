@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "integrallis/vectors"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Java 25", "JDK Vector API", "SIMD", "ANN Indexes (HNSW, Vamana, IVF-Flat, IVF-PQ)", "Quantization (SQ8, SQ4, FP16, PQ, BQ/BBQ, RaBitQ, NVQ, TurboQuant)", "mmap Storage Engine", "Spring AI", "LangChain4j", "Apache Arrow", "AWS SDK (S3)", "JMH Benchmarking", "Gradle"]
-=======
-title: integrallis/vectors
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java 25
-- JDK Vector API
-- SIMD
-- ANN Indexes (HNSW, Vamana, IVF-Flat, IVF-PQ)
-- Quantization (SQ8, SQ4, FP16, PQ, BQ/BBQ, RaBitQ, NVQ, TurboQuant)
-- mmap Storage Engine
-- Spring AI
-- LangChain4j
-- Apache Arrow
-- AWS SDK (S3)
-- JMH Benchmarking
-- Gradle
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

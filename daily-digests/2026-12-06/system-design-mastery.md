@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "RIT-MESH/system-design-mastery"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Mermaid.js", "Markdown", "GitHub Actions", "Linux", "HTTP/TLS", "SQL/NoSQL", "Vector Databases", "LLM Serving"]
-=======
-title: RIT-MESH/system-design-mastery
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Mermaid.js
-- Markdown
-- GitHub Actions
-- Linux
-- HTTP/TLS
-- SQL/NoSQL
-- Vector Databases
-- LLM Serving
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

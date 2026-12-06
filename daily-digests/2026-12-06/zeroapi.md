@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dorukardahan/ZeroAPI"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "OpenClaw", "Node.js", "Artificial Analysis API", "Hermes Agent (Python)", "JSON/YAML (for configs)", "GitHub Actions (CI/CD)"]
-=======
-title: dorukardahan/ZeroAPI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- OpenClaw
-- Node.js
-- Artificial Analysis API
-- Hermes Agent (Python)
-- JSON/YAML (for configs)
-- GitHub Actions (CI/CD)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

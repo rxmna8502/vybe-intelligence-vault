@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "raydeStar/sir-thaddeus"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["C#", "React", ".NET Runtime", "MCP (Model Context Protocol)", "LM Studio", "Ollama", "Python (for voice backend)", "Playwright (for testing)"]
-=======
-title: raydeStar/sir-thaddeus
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- React
-- .NET Runtime
-- MCP (Model Context Protocol)
-- LM Studio
-- Ollama
-- Python (for voice backend)
-- Playwright (for testing)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yuxin-lin52/YuGalk"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Tauri v2", "React 19", "Rust (MSVC)", "TypeScript", "Vite", "llama.cpp", "Node.js", "Python", "Git", "Playwright", "NSIS"]
-=======
-title: yuxin-lin52/YuGalk
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Tauri v2
-- React 19
-- Rust (MSVC)
-- TypeScript
-- Vite
-- llama.cpp
-- Node.js
-- Python
-- Git
-- Playwright
-- NSIS
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

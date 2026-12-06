@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Mftrferdinand/Zerolinear"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Node.js", "OpenAI-compatible APIs", "Telegram Bot API", "WhatsApp Baileys", "CLI", "HTTP Webhooks", "Markdown", "pypdf", "unittest"]
-=======
-title: Mftrferdinand/Zerolinear
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Node.js
-- OpenAI-compatible APIs
-- Telegram Bot API
-- WhatsApp Baileys
-- CLI
-- HTTP Webhooks
-- Markdown
-- pypdf
-- unittest
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

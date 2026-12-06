@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "mengrru/Spherse"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Electron", "TypeScript", "HTML/CSS", "LLM API Integration", "Node.js"]
-=======
-title: mengrru/Spherse
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Electron
-- TypeScript
-- HTML/CSS
-- LLM API Integration
-- Node.js
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Low"

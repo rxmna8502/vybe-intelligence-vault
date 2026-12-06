@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Tickerrisk/tickerrisk-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Model Context Protocol (MCP)", "FastAPI (likely)", "JWT Authentication", "Public APIs (CourtListener, ClinicalTrials.gov, etc.)", "uvx (for package management)"]
-=======
-title: Tickerrisk/tickerrisk-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Model Context Protocol (MCP)
-- FastAPI (likely)
-- JWT Authentication
-- Public APIs (CourtListener, ClinicalTrials.gov, etc.)
-- uvx (for package management)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

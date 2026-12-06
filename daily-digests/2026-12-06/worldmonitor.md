@@ -1,37 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "koala73/worldmonitor"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "Vite", "Tauri 2 (Rust)", "React", "globe.gl", "deck.gl", "Three.js", "MapLibre GL", "Ollama", "Groq", "OpenRouter", "Transformers.js", "Protocol Buffers", "Redis (Upstash)", "Vercel Edge Functions", "Railway", "Node.js", "Python SDK", "Ruby SDK", "Go SDK"]
-=======
-title: koala73/worldmonitor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Vite
-- Tauri 2 (Rust)
-- React
-- globe.gl
-- deck.gl
-- Three.js
-- MapLibre GL
-- Ollama
-- Groq
-- OpenRouter
-- Transformers.js
-- Protocol Buffers
-- Redis (Upstash)
-- Vercel Edge Functions
-- Railway
-- Node.js
-- Python SDK
-- Ruby SDK
-- Go SDK
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

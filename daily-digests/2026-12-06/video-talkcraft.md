@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Vincentwei1021/video-talkcraft"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Node.js", "Remotion", "FireRedASR2-CTC", "faster-whisper", "OpenCV", "React", "FFmpeg", "Sherpa-ONNX"]
-=======
-title: Vincentwei1021/video-talkcraft
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Node.js
-- Remotion
-- FireRedASR2-CTC
-- faster-whisper
-- OpenCV
-- React
-- FFmpeg
-- Sherpa-ONNX
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "acr3463/systemprompt-demo"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "PostgreSQL", "OAuth2", "Model Context Protocol (MCP)", "Desktop Application"]
-=======
-title: acr3463/systemprompt-demo
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- PostgreSQL
-- OAuth2
-- Model Context Protocol (MCP)
-- Desktop Application
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Low"

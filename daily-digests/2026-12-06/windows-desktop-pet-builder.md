@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Coolkidlab-Yin/windows-desktop-pet-builder"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["PowerShell", "C#", "WPF (Windows Presentation Foundation)", ".NET Framework", "XAML", "AI Image Generation (e.g., ChatGPT)", "Windows API"]
-=======
-title: Coolkidlab-Yin/windows-desktop-pet-builder
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PowerShell
-- C#
-- WPF (Windows Presentation Foundation)
-- .NET Framework
-- XAML
-- AI Image Generation (e.g., ChatGPT)
-- Windows API
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

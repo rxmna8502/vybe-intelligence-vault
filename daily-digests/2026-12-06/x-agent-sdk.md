@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "alarok/x-agent-sdk"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Bun", "GraphQL", "Model Context Protocol (MCP)", "Zod", "node-html-parser"]
-=======
-title: alarok/x-agent-sdk
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Bun
-- GraphQL
-- Model Context Protocol (MCP)
-- Zod
-- node-html-parser
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sameeeeeeep/switchboard"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Swift", "Electron", "React", "Node.js", "MCP (Model Context Protocol)", "Ollama", "LM Studio", "Kyutai Pocket TTS", "Whisper", "WebExtensions API", "MV3", "Docker", "SQLite"]
-=======
-title: sameeeeeeep/switchboard
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Swift
-- Electron
-- React
-- Node.js
-- MCP (Model Context Protocol)
-- Ollama
-- LM Studio
-- Kyutai Pocket TTS
-- Whisper
-- WebExtensions API
-- MV3
-- Docker
-- SQLite
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

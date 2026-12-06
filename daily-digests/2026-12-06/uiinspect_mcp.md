@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ChrisPulman/UIInspect.MCP"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", ".NET 10", "UI Automation 3 (UIA3)", "FlaUI", "Model Context Protocol (MCP)", "WPF", "WinForms", "WinUI 3", "Avalonia", ".NET MAUI"]
-=======
-title: ChrisPulman/UIInspect.MCP
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- .NET 10
-- UI Automation 3 (UIA3)
-- FlaUI
-- Model Context Protocol (MCP)
-- WPF
-- WinForms
-- WinUI 3
-- Avalonia
-- .NET MAUI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

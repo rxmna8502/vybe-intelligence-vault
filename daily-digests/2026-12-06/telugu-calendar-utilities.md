@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "socraticsurge/telugu-calendar-utilities"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "GitHub Actions", "GitHub Pages", "PyPI", "MCP (Model Context Protocol)", "Swiss Ephemeris (pyswisseph)", "OpenStreetMap", "ICalendar (iCS) format"]
-=======
-title: socraticsurge/telugu-calendar-utilities
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- GitHub Actions
-- GitHub Pages
-- PyPI
-- MCP (Model Context Protocol)
-- Swiss Ephemeris (pyswisseph)
-- OpenStreetMap
-- ICalendar (iCS) format
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

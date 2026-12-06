@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sator-imaging/suggest-skills"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Bun", "@modelcontextprotocol/sdk", "Zod", "GitHub API", "Node.js"]
-=======
-title: sator-imaging/suggest-skills
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- '@modelcontextprotocol/sdk'
-- Zod
-- GitHub API
-- Node.js
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

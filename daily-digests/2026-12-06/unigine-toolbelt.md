@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "qfoldit/UNIGINE-TOOLBELT"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", "Python", "MCP (Model Context Protocol)", "HTTP", "UNIGINE 2 SDK", "AGPL-3.0"]
-=======
-title: qfoldit/UNIGINE-TOOLBELT
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- Python
-- MCP (Model Context Protocol)
-- HTTP
-- UNIGINE 2 SDK
-- AGPL-3.0
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

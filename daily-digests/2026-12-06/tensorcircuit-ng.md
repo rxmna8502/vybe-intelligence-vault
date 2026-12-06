@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tensorcircuit/tensorcircuit-ng"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "JAX", "TensorFlow", "PyTorch", "Tensor Networks", "Automatic Differentiation", "Just-In-Time Compilation (JIT)", "GPU Acceleration", "Qiskit", "Stim", "SymPy"]
-=======
-title: tensorcircuit/tensorcircuit-ng
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- JAX
-- TensorFlow
-- PyTorch
-- Tensor Networks
-- Automatic Differentiation
-- Just-In-Time Compilation (JIT)
-- GPU Acceleration
-- Qiskit
-- Stim
-- SymPy
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

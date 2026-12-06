@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "roboticforce/sugar"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "SQLite", "sentence-transformers", "sqlite-vec", "MCP (Model Context Protocol)", "CLI-based AI agents (Claude Code, OpenCode, Goose, Aider)"]
-=======
-title: roboticforce/sugar
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- SQLite
-- sentence-transformers
-- sqlite-vec
-- MCP (Model Context Protocol)
-- CLI-based AI agents (Claude Code, OpenCode, Goose, Aider)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

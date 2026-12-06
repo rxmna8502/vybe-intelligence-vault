@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wh0ami3/tg-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Telegram Bot API", "LLM (Claude Code CLI)", "Gemini API (STT)", "FFmpeg", "PyAutoGUI", "HTTPX", "UV (package manager)", "systemd (optional)"]
-=======
-title: wh0ami3/tg-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Telegram Bot API
-- LLM (Claude Code CLI)
-- Gemini API (STT)
-- FFmpeg
-- PyAutoGUI
-- HTTPX
-- UV (package manager)
-- systemd (optional)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

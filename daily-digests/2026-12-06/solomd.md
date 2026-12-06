@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "zhitongblog/solomd"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Tauri 2", "Vue 3", "CodeMirror 6", "Rust", "TypeScript", "libgit2", "YAML", "Mermaid", "KaTeX", "Ollama"]
-=======
-title: zhitongblog/solomd
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Tauri 2
-- Vue 3
-- CodeMirror 6
-- Rust
-- TypeScript
-- libgit2
-- YAML
-- Mermaid
-- KaTeX
-- Ollama
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

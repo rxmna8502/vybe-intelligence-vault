@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Beige-superior870/synthcode"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Windows", "AI Model Integration", "Electron (implied by Windows app)", "Node.js (implied by TypeScript setup)"]
-=======
-title: Beige-superior870/synthcode
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Windows
-- AI Model Integration
-- Electron (implied by Windows app)
-- Node.js (implied by TypeScript setup)
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 7
 deployment_complexity: "Low"

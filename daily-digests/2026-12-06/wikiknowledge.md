@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "inckie/WikiKnowledge"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Markdown", "Git", "SQLite", "MongoDB (planned)", "MCP (planned)"]
-=======
-title: inckie/WikiKnowledge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Markdown
-- Git
-- SQLite
-- MongoDB (planned)
-- MCP (planned)
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 8
 deployment_complexity: "Medium"

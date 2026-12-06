@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Eternal-Wanderer-Vegetable/Stella_project"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "NoneBot 2", "OneBot V11", "LM Studio", "SQLite", "SQLite FTS5", "pytest", "Pydantic", "OpenAI-compatible API", "NapCatQQ"]
-=======
-title: Eternal-Wanderer-Vegetable/Stella_project
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- NoneBot 2
-- OneBot V11
-- LM Studio
-- SQLite
-- SQLite FTS5
-- pytest
-- Pydantic
-- OpenAI-compatible API
-- NapCatQQ
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "JimiZhou/tripweave"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Flutter", "Dart", "FFmpeg", "FFmpeg Kit", "WebCodecs", "MediaCodec", "OpenAI-compatible models", "ReAct (Agent Framework)", "GPU Runtime Fragment Shader", "CI/CD (GitHub Actions)"]
-=======
-title: JimiZhou/tripweave
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Flutter
-- Dart
-- FFmpeg
-- FFmpeg Kit
-- WebCodecs
-- MediaCodec
-- OpenAI-compatible models
-- ReAct (Agent Framework)
-- GPU Runtime Fragment Shader
-- CI/CD (GitHub Actions)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 5
 deployment_complexity: "Medium"

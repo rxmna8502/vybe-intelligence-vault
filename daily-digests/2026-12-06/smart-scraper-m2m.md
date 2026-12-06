@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "MRIGL/smart-scraper-m2m"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "Express.js", "Vercel"]
-=======
-title: MRIGL/smart-scraper-m2m
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- Express.js
-- Vercel
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 8
 deployment_complexity: "Low"

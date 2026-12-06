@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "shuhaolin63-hash/shooting-athlete-multiagent-system-Skills"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Multi-Agent Systems", "AgentSkills Protocol", "PubMed API", "Claude Code", "GitHub Actions"]
-=======
-title: shuhaolin63-hash/shooting-athlete-multiagent-system-Skills
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Multi-Agent Systems
-- AgentSkills Protocol
-- PubMed API
-- Claude Code
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

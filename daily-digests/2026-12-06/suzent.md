@@ -1,34 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cyzus/suzent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python 3.12", "FastAPI", "React", "TypeScript", "Tailwind CSS", "Vite", "Tauri", "SQLite", "LanceDB", "Docker", "pydantic-ai", "litellm", "MCP", "Telegram", "Slack", "Discord", "Lark"]
-=======
-title: cyzus/suzent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.12
-- FastAPI
-- React
-- TypeScript
-- Tailwind CSS
-- Vite
-- Tauri
-- SQLite
-- LanceDB
-- Docker
-- pydantic-ai
-- litellm
-- MCP
-- Telegram
-- Slack
-- Discord
-- Lark
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

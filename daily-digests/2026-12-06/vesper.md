@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "indigokarasu/vesper"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Natural Language Processing", "Email Delivery (Gmail)", "Signal Aggregation"]
-=======
-title: indigokarasu/vesper
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Natural Language Processing
-- Email Delivery (Gmail)
-- Signal Aggregation
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sergii-ziborov/weavatrix"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript/TypeScript", "Node.js", "MCP (Model Context Protocol)", "Graph Theory", "Static Analysis", "Git", "Rust", "Java", "Python", "Go"]
-=======
-title: sergii-ziborov/weavatrix
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript/TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- Graph Theory
-- Static Analysis
-- Git
-- Rust
-- Java
-- Python
-- Go
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

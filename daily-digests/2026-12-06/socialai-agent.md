@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "pavelblank/socialai-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Ollama (Local LLM)", "FFmpeg", "edge-tts", "faster-whisper", "SQLite", "FastAPI (Dashboard)", "Pollinations (Image Generation)", "Reddit API", "Google Trends API", "YouTube Data API", "TikTok API", "Bluesky API", "Mastodon API", "Discord API", "Meta API"]
-=======
-title: pavelblank/socialai-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Ollama (Local LLM)
-- FFmpeg
-- edge-tts
-- faster-whisper
-- SQLite
-- FastAPI (Dashboard)
-- Pollinations (Image Generation)
-- Reddit API
-- Google Trends API
-- YouTube Data API
-- TikTok API
-- Bluesky API
-- Mastodon API
-- Discord API
-- Meta API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

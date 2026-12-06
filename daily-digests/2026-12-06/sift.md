@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "indigokarasu/sift"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "MCP", "SearXNG", "Jina AI", "Scrapling"]
-=======
-title: indigokarasu/sift
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP
-- SearXNG
-- Jina AI
-- Scrapling
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 9
 deployment_complexity: "Medium"

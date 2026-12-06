@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "kamrankhanorakzai/Spa-AI-Booking-Agent"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["React 19", "TanStack Start", "Tailwind CSS v4", "TypeScript", "N8N", "OpenAI", "Claude", "PostgreSQL", "Vector DB"]
-=======
-title: kamrankhanorakzai/Spa-AI-Booking-Agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- React 19
-- TanStack Start
-- Tailwind CSS v4
-- TypeScript
-- N8N
-- OpenAI
-- Claude
-- PostgreSQL
-- Vector DB
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

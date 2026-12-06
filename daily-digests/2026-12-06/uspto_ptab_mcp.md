@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "john-walkoe/uspto_ptab_mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastMCP", "PyPDF2", "Mistral OCR", "Docling", "Docker", "Windows DPAPI", "YAML", "JWT", "HTTP Transport", "STDIO Transport"]
-=======
-title: john-walkoe/uspto_ptab_mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastMCP
-- PyPDF2
-- Mistral OCR
-- Docling
-- Docker
-- Windows DPAPI
-- YAML
-- JWT
-- HTTP Transport
-- STDIO Transport
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

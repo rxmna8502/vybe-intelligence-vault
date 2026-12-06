@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "vuhai2002/zalo-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "SQLite", "Vercel AI SDK", "Hono", "React", "Tailwind CSS", "Zod", "AES-256-GCM", "scrypt"]
-=======
-title: vuhai2002/zalo-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- SQLite
-- Vercel AI SDK
-- Hono
-- React
-- Tailwind CSS
-- Zod
-- AES-256-GCM
-- scrypt
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

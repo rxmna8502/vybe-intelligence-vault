@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "CrypticDriver/stackchan-soul"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "pi-mono (agent runtime)", "AWS Bedrock / Anthropic / OpenAI (LLM providers)", "Python (body adapter reference)", "HTTP (body communication)", "JSONL (persistence)"]
-=======
-title: CrypticDriver/stackchan-soul
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- pi-mono (agent runtime)
-- AWS Bedrock / Anthropic / OpenAI (LLM providers)
-- Python (body adapter reference)
-- HTTP (body communication)
-- JSONL (persistence)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

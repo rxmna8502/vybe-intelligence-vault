@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rkfsociety/Thirium"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Electron", "JavaScript", "Node.js", "Ollama", "OpenAI API", "Anthropic API", "Gemini API", "Groq API", "Together API", "LiteRouter", "TypeScript", "CLI (viper)"]
-=======
-title: rkfsociety/Thirium
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Electron
-- JavaScript
-- Node.js
-- Ollama
-- OpenAI API
-- Anthropic API
-- Gemini API
-- Groq API
-- Together API
-- LiteRouter
-- TypeScript
-- CLI (viper)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

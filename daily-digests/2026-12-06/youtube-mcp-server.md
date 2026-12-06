@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jayadevrana/youtube-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "YouTube Data API v3", "YouTube Analytics API", "OAuth 2.0", "Model Context Protocol (MCP)", "launchd"]
-=======
-title: jayadevrana/youtube-mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- YouTube Data API v3
-- YouTube Analytics API
-- OAuth 2.0
-- Model Context Protocol (MCP)
-- launchd
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ulinycoin/shadow-web"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Playwright", "Camoufox", "FastAPI", "MCP (Model Context Protocol)", "PyPI", "GitHub Actions", "Camouflage (browser automation)"]
-=======
-title: ulinycoin/shadow-web
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Playwright
-- Camoufox
-- FastAPI
-- MCP (Model Context Protocol)
-- PyPI
-- GitHub Actions
-- Camouflage (browser automation)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

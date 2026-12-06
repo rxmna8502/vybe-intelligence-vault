@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Neltud/xArtists"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Rust", "React", "TypeScript", "Tailwind CSS", "Vite", "MultiversX Blockchain", "LIA (AI Agents)", "Docker", "GitHub Actions", "Playwright", "ESDT (MultiversX Tokens)", "PWA (Progressive Web App)", "OpenAPI", "Discord Bot"]
-=======
-title: Neltud/xArtists
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- React
-- TypeScript
-- Tailwind CSS
-- Vite
-- MultiversX Blockchain
-- LIA (AI Agents)
-- Docker
-- GitHub Actions
-- Playwright
-- ESDT (MultiversX Tokens)
-- PWA (Progressive Web App)
-- OpenAPI
-- Discord Bot
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

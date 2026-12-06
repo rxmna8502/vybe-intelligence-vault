@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ArtJack/verdict"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Claude Code", "Bash", "JSON", "Git", "MCP (Model Context Protocol)"]
-=======
-title: ArtJack/verdict
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Claude Code
-- Bash
-- JSON
-- Git
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

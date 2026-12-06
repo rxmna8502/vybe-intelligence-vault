@@ -1,20 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "lvillani/thing"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "Bash", "Base64 Encoding"]
-=======
-title: lvillani/thing
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Bash
-- Base64 Encoding
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

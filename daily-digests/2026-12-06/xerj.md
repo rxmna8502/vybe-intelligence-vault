@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "xerj-org/xerj"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Rust", "Elasticsearch API", "Tree-sitter", "ONNX", "SQLite", "PDF/DOCX parsers"]
-=======
-title: xerj-org/xerj
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Elasticsearch API
-- Tree-sitter
-- ONNX
-- SQLite
-- PDF/DOCX parsers
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

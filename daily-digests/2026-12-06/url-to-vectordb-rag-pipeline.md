@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "PrakashWebDevX/url-to-vectordb-rag-pipeline"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Python", "LangChain", "HuggingFace Transformers", "Supabase (PostgreSQL + pgvector)", "Groq API", "Jupyter Notebook"]
-=======
-title: PrakashWebDevX/url-to-vectordb-rag-pipeline
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- LangChain
-- HuggingFace Transformers
-- Supabase (PostgreSQL + pgvector)
-- Groq API
-- Jupyter Notebook
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

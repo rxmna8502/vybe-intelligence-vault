@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dreamrec/TDPilot"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "TouchDesigner", "MCP (Model Context Protocol)", "Node.js", "SQLite", "Docker"]
-=======
-title: dreamrec/TDPilot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- TouchDesigner
-- MCP (Model Context Protocol)
-- Node.js
-- SQLite
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

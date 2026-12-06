@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Enoch666/suanming-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Model Context Protocol (MCP)", "Node.js", "HTML/CSS", "Google Fonts (Ma Shan Zheng, Noto Serif SC)", "CSS animations"]
-=======
-title: Enoch666/suanming-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Model Context Protocol (MCP)
-- Node.js
-- HTML/CSS
-- Google Fonts (Ma Shan Zheng, Noto Serif SC)
-- CSS animations
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

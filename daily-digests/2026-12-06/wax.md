@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "christopherkarani/Wax"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Swift", "GRDB", "SQLite", "MiniLM embeddings", "Foundation Models", "MCP (Model Context Protocol)", "CLI tools", "iCloud Drive", "AirDrop"]
-=======
-title: christopherkarani/Wax
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Swift
-- GRDB
-- SQLite
-- MiniLM embeddings
-- Foundation Models
-- MCP (Model Context Protocol)
-- CLI tools
-- iCloud Drive
-- AirDrop
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

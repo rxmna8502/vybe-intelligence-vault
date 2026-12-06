@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "CyranoB/web-forager"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "DuckDuckGo Search (ddgs)", "Jina Reader", "trafilatura", "FastAPI", "MCP (Model Context Protocol)", "Agent Skills framework"]
-=======
-title: CyranoB/web-forager
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- DuckDuckGo Search (ddgs)
-- Jina Reader
-- trafilatura
-- FastAPI
-- MCP (Model Context Protocol)
-- Agent Skills framework
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

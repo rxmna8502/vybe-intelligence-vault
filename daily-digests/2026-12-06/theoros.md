@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "alexar76/theoros"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Markdown", "GitHub Pages", "DIOSCURI runtime", "Ed25519 cryptography", "GitHub Actions"]
-=======
-title: alexar76/theoros
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Markdown
-- GitHub Pages
-- DIOSCURI runtime
-- Ed25519 cryptography
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

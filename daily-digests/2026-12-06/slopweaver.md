@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "slopweaver/slopweaver"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "Yarn 4", "CLI frameworks", "GitHub API", "Claude Code integration", "Embedding models (on-device)", "Security scanning (leak detection)"]
-=======
-title: slopweaver/slopweaver
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Yarn 4
-- CLI frameworks
-- GitHub API
-- Claude Code integration
-- Embedding models (on-device)
-- Security scanning (leak detection)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

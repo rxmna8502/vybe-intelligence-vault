@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "zj-unicom-ai/UniEmployee"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastAPI", "Vue 3", "PostgreSQL", "LangGraph", "MCP (Model Context Protocol)", "DeepSeek", "Docker", "JWT", "StateGraph"]
-=======
-title: zj-unicom-ai/UniEmployee
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Vue 3
-- PostgreSQL
-- LangGraph
-- MCP (Model Context Protocol)
-- DeepSeek
-- Docker
-- JWT
-- StateGraph
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

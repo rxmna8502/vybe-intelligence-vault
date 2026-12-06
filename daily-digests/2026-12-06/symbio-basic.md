@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Beyond-Horizons-Institute/symbio-basic"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Electron", "Three.js", "VRM (3D Avatar Format)", "PostgreSQL", "Neo4j", "SQLite", "OpenAI API", "Google Gemini API", "Hermes Agent Framework", "MCP (Model Context Protocol)"]
-=======
-title: Beyond-Horizons-Institute/symbio-basic
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Electron
-- Three.js
-- VRM (3D Avatar Format)
-- PostgreSQL
-- Neo4j
-- SQLite
-- OpenAI API
-- Google Gemini API
-- Hermes Agent Framework
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

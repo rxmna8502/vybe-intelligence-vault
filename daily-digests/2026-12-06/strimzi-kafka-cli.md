@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "SystemCraftsman/strimzi-kafka-cli"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Kubernetes", "Apache Kafka", "Strimzi Operator", "Click (CLI framework)", "MCP (Model Context Protocol)"]
-=======
-title: SystemCraftsman/strimzi-kafka-cli
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Kubernetes
-- Apache Kafka
-- Strimzi Operator
-- Click (CLI framework)
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

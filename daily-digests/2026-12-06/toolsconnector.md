@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sachinshelke/ToolsConnector"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Pydantic V2", "HTTPX", "Starlette", "FastAPI", "MCP (Model Context Protocol)", "OpenAI Function Calling", "Anthropic Tool Use", "Gemini Function Declarations", "Async/Await"]
-=======
-title: sachinshelke/ToolsConnector
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Pydantic V2
-- HTTPX
-- Starlette
-- FastAPI
-- MCP (Model Context Protocol)
-- OpenAI Function Calling
-- Anthropic Tool Use
-- Gemini Function Declarations
-- Async/Await
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

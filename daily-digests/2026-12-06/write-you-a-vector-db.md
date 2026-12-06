@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "skyzh/write-you-a-vector-db"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Rust", "DataFusion", "Arrow", "SQL", "IVFFlat", "NSW", "HNSW", "Benchmarking"]
-=======
-title: skyzh/write-you-a-vector-db
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- DataFusion
-- Arrow
-- SQL
-- IVFFlat
-- NSW
-- HNSW
-- Benchmarking
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

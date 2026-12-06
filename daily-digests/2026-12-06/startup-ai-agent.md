@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ankush-poonia007/STARTUP-AI-AGENT"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Groq LPU Inference", "Llama 3.3 70B", "Gemini 2.5 Flash", "Tavily API", "ChromaDB", "pdfplumber", "ThreadPoolExecutor", "python-dotenv"]
-=======
-title: ankush-poonia007/STARTUP-AI-AGENT
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Groq LPU Inference
-- Llama 3.3 70B
-- Gemini 2.5 Flash
-- Tavily API
-- ChromaDB
-- pdfplumber
-- ThreadPoolExecutor
-- python-dotenv
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

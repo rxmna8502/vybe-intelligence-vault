@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "korovin-aa97/talkthrough-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "FFmpeg", "Faster-Whisper", "RapidOCR", "uv (package manager)", "Hugging Face Hub"]
-=======
-title: korovin-aa97/talkthrough-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- FFmpeg
-- Faster-Whisper
-- RapidOCR
-- uv (package manager)
-- Hugging Face Hub
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

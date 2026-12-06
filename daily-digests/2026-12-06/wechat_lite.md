@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "letmego2022/wechat_lite"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Flask", "SQLite", "Docker", "Jinja2", "MiniMax/Anthropic API", "iLink/ClawBot Protocol"]
-=======
-title: letmego2022/wechat_lite
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Flask
-- SQLite
-- Docker
-- Jinja2
-- MiniMax/Anthropic API
-- iLink/ClawBot Protocol
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 4
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "twindebank/tclaw"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "Claude Code CLI", "MCP (Model Context Protocol)", "OAuth", "Telegram API", "Fly.io", "Bubblewrap", "NaCl encryption"]
-=======
-title: twindebank/tclaw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Claude Code CLI
-- MCP (Model Context Protocol)
-- OAuth
-- Telegram API
-- Fly.io
-- Bubblewrap
-- NaCl encryption
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

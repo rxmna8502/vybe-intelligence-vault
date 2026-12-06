@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "bizmaniz/suitor"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "SQLite", "Playwright", "OpenAI Codex CLI", "Anthropic Claude Code CLI", "Express.js (implied by web server)", "React (implied by UI components)"]
-=======
-title: bizmaniz/suitor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- SQLite
-- Playwright
-- OpenAI Codex CLI
-- Anthropic Claude Code CLI
-- Express.js (implied by web server)
-- React (implied by UI components)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

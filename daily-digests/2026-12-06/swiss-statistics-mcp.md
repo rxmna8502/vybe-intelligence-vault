@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "malkreide/swiss-statistics-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Model Context Protocol (MCP)", "FastMCP", "Pydantic", "STAT-TAB PxWeb API", "uv", "Streamable HTTP", "CI/CD (GitHub Actions)"]
-=======
-title: malkreide/swiss-statistics-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Model Context Protocol (MCP)
-- FastMCP
-- Pydantic
-- STAT-TAB PxWeb API
-- uv
-- Streamable HTTP
-- CI/CD (GitHub Actions)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

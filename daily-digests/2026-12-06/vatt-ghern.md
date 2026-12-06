@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "XBlueSky/vatt-ghern"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Eleventy (11ty)", "Nunjucks", "Node.js", "Cloudflare Pages", "Cloudflare Workers", "MCP (Model Context Protocol)", "HTML/CSS", "JavaScript", "GitHub Actions"]
-=======
-title: XBlueSky/vatt-ghern
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Eleventy (11ty)
-- Nunjucks
-- Node.js
-- Cloudflare Pages
-- Cloudflare Workers
-- MCP (Model Context Protocol)
-- HTML/CSS
-- JavaScript
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

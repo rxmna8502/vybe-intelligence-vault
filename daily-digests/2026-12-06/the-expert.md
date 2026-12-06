@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cemsari/the-expert"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "React", "Python", "Vite", "Node.js", "Zustand", "Anthropic API", "Claude Agent SDK"]
-=======
-title: cemsari/the-expert
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Python
-- Vite
-- Node.js
-- Zustand
-- Anthropic API
-- Claude Agent SDK
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Mireinstein/TenantIQ"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "Express", "Ollama (local LLM)", "OpenAI-compatible API", "Zod (structured output validation)", "scikit-learn", "Python", "JSON persistence (Postgres seam)", "React (frontend)"]
-=======
-title: Mireinstein/TenantIQ
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Express
-- Ollama (local LLM)
-- OpenAI-compatible API
-- Zod (structured output validation)
-- scikit-learn
-- Python
-- JSON persistence (Postgres seam)
-- React (frontend)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

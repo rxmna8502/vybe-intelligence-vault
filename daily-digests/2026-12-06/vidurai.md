@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "chandantochandan/vidurai"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "SQLite", "sqlite-vec", "Apache Parquet", "Model Context Protocol (MCP)", "IPC", "VS Code Extension", "Cursor Editor", "Claude Desktop"]
-=======
-title: chandantochandan/vidurai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- SQLite
-- sqlite-vec
-- Apache Parquet
-- Model Context Protocol (MCP)
-- IPC
-- VS Code Extension
-- Cursor Editor
-- Claude Desktop
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

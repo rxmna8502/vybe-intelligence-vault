@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "alibaba/zvec"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["C++", "Python", "Node.js", "Go", "Rust", "Dart/Flutter", "HNSW", "DiskANN", "RaBitQ", "WAL (Write-Ahead Logging)"]
-=======
-title: alibaba/zvec
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C++
-- Python
-- Node.js
-- Go
-- Rust
-- Dart/Flutter
-- HNSW
-- DiskANN
-- RaBitQ
-- WAL (Write-Ahead Logging)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

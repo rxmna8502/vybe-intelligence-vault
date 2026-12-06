@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Melisa6532/ui-style-extractor"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Windows Desktop App", "Electron", "JavaScript/TypeScript", "Markdown", "HTML/CSS Parsing"]
-=======
-title: Melisa6532/ui-style-extractor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Windows Desktop App
-- Electron
-- JavaScript/TypeScript
-- Markdown
-- HTML/CSS Parsing
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 7
 deployment_complexity: "Low"

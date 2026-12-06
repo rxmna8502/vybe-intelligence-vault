@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "equationalapplications/sqlite-s3-agent-tutorial"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "AWS Lambda", "Amazon Bedrock", "SQLite", "Amazon S3", "Discord API", "EventBridge", "AWS CDK", "Node.js"]
-=======
-title: equationalapplications/sqlite-s3-agent-tutorial
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- AWS Lambda
-- Amazon Bedrock
-- SQLite
-- Amazon S3
-- Discord API
-- EventBridge
-- AWS CDK
-- Node.js
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

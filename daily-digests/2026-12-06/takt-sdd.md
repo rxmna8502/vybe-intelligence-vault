@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "j5ik2o/takt-sdd"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Node.js", "YAML", "takt", "npm", "CI/CD"]
-=======
-title: j5ik2o/takt-sdd
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- YAML
-- takt
-- npm
-- CI/CD
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

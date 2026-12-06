@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "bosens-China/tc39-atlas"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Node.js", "TypeScript", "PostgreSQL", "Hono", "Zod", "Docker", "pnpm", "MCP (Model Context Protocol)"]
-=======
-title: bosens-China/tc39-atlas
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Node.js
-- TypeScript
-- PostgreSQL
-- Hono
-- Zod
-- Docker
-- pnpm
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

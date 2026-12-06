@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yottadynamics/yottacode"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "LLM Providers (OpenAI, Anthropic, Google, xAI, Ollama, etc.)", "GitHub API (go-github)", "MCP (Model Context Protocol)", "FFmpeg (for media editing)", "Git", "Bash"]
-=======
-title: yottadynamics/yottacode
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- LLM Providers (OpenAI, Anthropic, Google, xAI, Ollama, etc.)
-- GitHub API (go-github)
-- MCP (Model Context Protocol)
-- FFmpeg (for media editing)
-- Git
-- Bash
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

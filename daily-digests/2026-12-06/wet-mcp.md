@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "n24q02m/wet-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "SearXNG", "Qwen3 (Embedding/Reranking)", "Docker", "Cloudflare Browser Rendering", "Google Drive (OAuth)", "Litellm", "Semantic Release"]
-=======
-title: n24q02m/wet-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- SearXNG
-- Qwen3 (Embedding/Reranking)
-- Docker
-- Cloudflare Browser Rendering
-- Google Drive (OAuth)
-- Litellm
-- Semantic Release
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

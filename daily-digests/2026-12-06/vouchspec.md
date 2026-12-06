@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "mordiaky/vouchspec"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Ed25519", "DSSE (Digital Signature Standard Envelope)", "JWK (JSON Web Key)", "x402 (Agent Payment Protocol)", "GitHub Actions", "OpenAPI 3.1", "A2A (Agent-to-Agent Protocol)", "MCP (Model Context Protocol)", "TLS", "SQLite (for local commerce harness)"]
-=======
-title: mordiaky/vouchspec
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Ed25519
-- DSSE (Digital Signature Standard Envelope)
-- JWK (JSON Web Key)
-- x402 (Agent Payment Protocol)
-- GitHub Actions
-- OpenAPI 3.1
-- A2A (Agent-to-Agent Protocol)
-- MCP (Model Context Protocol)
-- TLS
-- SQLite (for local commerce harness)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

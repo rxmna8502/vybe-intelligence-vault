@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "hututuQQQ/sigma-code"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "Vite", "Electron", "React", "Node.js", "Agent Client Protocol (ACP)", "Sigma Runtime"]
-=======
-title: hututuQQQ/sigma-code
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Vite
-- Electron
-- React
-- Node.js
-- Agent Client Protocol (ACP)
-- Sigma Runtime
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

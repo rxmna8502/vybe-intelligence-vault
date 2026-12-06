@@ -1,20 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "monkeyking-hq/universal-code"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Semantic Versioning", "Ethical Framework Design", "Markdown"]
-=======
-title: monkeyking-hq/universal-code
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Semantic Versioning
-- Ethical Framework Design
-- Markdown
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 9
 deployment_complexity: "Low"

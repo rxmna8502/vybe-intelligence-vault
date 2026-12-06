@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "linny006/vector-db-live"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "GitHub Actions", "GitHub Search API", "Markdown", "Git"]
-=======
-title: linny006/vector-db-live
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- GitHub Actions
-- GitHub Search API
-- Markdown
-- Git
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "michaelinghilterra-creator/trajecktory"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Claude Code", "Node.js", "React", "Express", "Playwright", "YAML", "Markdown", "TypeScript", "JavaScript"]
-=======
-title: michaelinghilterra-creator/trajecktory
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Claude Code
-- Node.js
-- React
-- Express
-- Playwright
-- YAML
-- Markdown
-- TypeScript
-- JavaScript
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

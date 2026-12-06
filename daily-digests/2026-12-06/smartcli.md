@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dwgx/SmartCLI"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "PTY (Pseudo Terminal)", "pyte (terminal emulator library)", "MCP (Model Context Protocol)", "pywinpty (Windows PTY backend)", "ANSI escape codes", "TUI (Terminal User Interface) development"]
-=======
-title: dwgx/SmartCLI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- PTY (Pseudo Terminal)
-- pyte (terminal emulator library)
-- MCP (Model Context Protocol)
-- pywinpty (Windows PTY backend)
-- ANSI escape codes
-- TUI (Terminal User Interface) development
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

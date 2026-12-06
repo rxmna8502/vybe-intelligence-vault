@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "oneKn8/VectorVault"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["C++20", "HNSW (Hierarchical Navigable Small World)", "AVX2 SIMD", "Memory-mapped I/O", "REST API (cpp-httplib)", "Python Client", "Docker"]
-=======
-title: oneKn8/VectorVault
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C++20
-- HNSW (Hierarchical Navigable Small World)
-- AVX2 SIMD
-- Memory-mapped I/O
-- REST API (cpp-httplib)
-- Python Client
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

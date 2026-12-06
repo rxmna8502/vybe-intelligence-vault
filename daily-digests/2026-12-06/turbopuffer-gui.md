@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "MrPeker/turbopuffer-gui"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Electron", "React", "TypeScript", "Vite", "Tailwind CSS", "Radix UI", "Zustand", "Turbopuffer SDK"]
-=======
-title: MrPeker/turbopuffer-gui
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Electron
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-- Radix UI
-- Zustand
-- Turbopuffer SDK
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

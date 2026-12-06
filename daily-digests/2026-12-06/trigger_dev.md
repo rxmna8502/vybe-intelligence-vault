@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "triggerdotdev/trigger.dev"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "Docker", "Kubernetes", "React", "JavaScript", "Helm"]
-=======
-title: triggerdotdev/trigger.dev
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Docker
-- Kubernetes
-- React
-- JavaScript
-- Helm
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Abhigyan-Shekhar/Waggle-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python 3.11+", "MCP (Model Context Protocol)", "SQLite (default graph storage)", "Neo4j (optional backend)", "Sentence Transformers (local embeddings)", "Ruff", "Mypy", "Pytest", "GitHub Actions", "Vite/React (Graph Studio UI)", "PyPI packaging"]
-=======
-title: Abhigyan-Shekhar/Waggle-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.11+
-- MCP (Model Context Protocol)
-- SQLite (default graph storage)
-- Neo4j (optional backend)
-- Sentence Transformers (local embeddings)
-- Ruff
-- Mypy
-- Pytest
-- GitHub Actions
-- Vite/React (Graph Studio UI)
-- PyPI packaging
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

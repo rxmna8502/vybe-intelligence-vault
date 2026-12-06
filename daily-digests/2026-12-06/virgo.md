@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "IdanDavidAviv/virgo"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "VS Code Extension API", "Microsoft Edge Neural TTS", "MCP (Model Context Protocol)", "Node.js", "Web Speech API"]
-=======
-title: IdanDavidAviv/virgo
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- VS Code Extension API
-- Microsoft Edge Neural TTS
-- MCP (Model Context Protocol)
-- Node.js
-- Web Speech API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

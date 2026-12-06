@@ -1,34 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ajaxiis-rust/TrueNeverStory"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Bun", "Hono", "SQLite", "C (FFI)", "Zig", "Mojo", "Ollama", "OpenAI API", "LM Studio", "MCP (Model Context Protocol)", "Faiss", "BGE-M3", "WebSocket", "SSE (Server-Sent Events)", "Zod", "i18n (7 languages)"]
-=======
-title: ajaxiis-rust/TrueNeverStory
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- Hono
-- SQLite
-- C (FFI)
-- Zig
-- Mojo
-- Ollama
-- OpenAI API
-- LM Studio
-- MCP (Model Context Protocol)
-- Faiss
-- BGE-M3
-- WebSocket
-- SSE (Server-Sent Events)
-- Zod
-- i18n (7 languages)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

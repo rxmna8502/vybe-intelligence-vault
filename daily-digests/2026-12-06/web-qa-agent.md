@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "bootnihil/web-qa-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Playwright", "Gemini API", "Zod", "Node.js", "GitHub Actions"]
-=======
-title: bootnihil/web-qa-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Playwright
-- Gemini API
-- Zod
-- Node.js
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

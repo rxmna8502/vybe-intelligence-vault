@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wq19901103wq/wechat-mac-rpa"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "PyTorch", "ONNX Runtime", "OpenCV", "AppleScript", "FastAPI", "LLM (Qwen, Hermes)", "OCR (Qwen-VL)", "macOS Automation APIs", "SQLite", "Jupyter Notebook"]
-=======
-title: wq19901103wq/wechat-mac-rpa
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- PyTorch
-- ONNX Runtime
-- OpenCV
-- AppleScript
-- FastAPI
-- LLM (Qwen, Hermes)
-- OCR (Qwen-VL)
-- macOS Automation APIs
-- SQLite
-- Jupyter Notebook
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "High"

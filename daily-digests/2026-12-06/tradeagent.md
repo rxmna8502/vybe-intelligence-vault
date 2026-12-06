@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Nicolas1bhr/tradeagent"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["C#", ".NET 10", "Avalonia UI", "SQLite", "IPC (Named Pipes)", "ATAS Trading Platform", "Inno Setup", "Node.js", "DPAPI"]
-=======
-title: Nicolas1bhr/tradeagent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- .NET 10
-- Avalonia UI
-- SQLite
-- IPC (Named Pipes)
-- ATAS Trading Platform
-- Inno Setup
-- Node.js
-- DPAPI
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

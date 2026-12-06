@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "donaldwang6-dev/stratronix-docs"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["PDF Documentation", "GitHub Pages", "Markdown", "HTML"]
-=======
-title: donaldwang6-dev/stratronix-docs
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PDF Documentation
-- GitHub Pages
-- Markdown
-- HTML
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 3
 deployment_complexity: "Low"

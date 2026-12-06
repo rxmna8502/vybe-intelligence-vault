@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wildwalker2026/Swees"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Java", "JavaScript", "C", "Android SDK", "PRoot", "Ubuntu 24.04", "SQLite", "SSE (Server-Sent Events)", "OpenAI-compatible API", "WebView", "Gradle"]
-=======
-title: wildwalker2026/Swees
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java
-- JavaScript
-- C
-- Android SDK
-- PRoot
-- Ubuntu 24.04
-- SQLite
-- SSE (Server-Sent Events)
-- OpenAI-compatible API
-- WebView
-- Gradle
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

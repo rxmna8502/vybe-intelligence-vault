@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dcadolph/slop-chop"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "LLM APIs (Anthropic, Ollama, etc.)", "CLI", "GitHub Actions", "WASM (Node.js)", "LSP (Language Server Protocol)", "MCP (Model Context Protocol)", "Browser Extensions", "JSON Profiles"]
-=======
-title: dcadolph/slop-chop
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- LLM APIs (Anthropic, Ollama, etc.)
-- CLI
-- GitHub Actions
-- WASM (Node.js)
-- LSP (Language Server Protocol)
-- MCP (Model Context Protocol)
-- Browser Extensions
-- JSON Profiles
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

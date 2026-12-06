@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tersignhq/tersign-js"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "EIP-712", "secp256k1", "keccak256", "MCP (Model Context Protocol)", "npm", "Cloudflare D1", "RFC 8785 (JCS)"]
-=======
-title: tersignhq/tersign-js
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- EIP-712
-- secp256k1
-- keccak256
-- MCP (Model Context Protocol)
-- npm
-- Cloudflare D1
-- RFC 8785 (JCS)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

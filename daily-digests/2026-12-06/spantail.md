@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "spantail/spantail"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "React", "Hono", "Drizzle ORM", "Better Auth", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "Vite", "TanStack Router", "TanStack Query", "shadcn/ui", "Zod", "MCP (Model Context Protocol)", "CLI (Command Line Interface)"]
-=======
-title: spantail/spantail
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Hono
-- Drizzle ORM
-- Better Auth
-- Cloudflare Workers
-- Cloudflare D1
-- Cloudflare R2
-- Vite
-- TanStack Router
-- TanStack Query
-- shadcn/ui
-- Zod
-- MCP (Model Context Protocol)
-- CLI (Command Line Interface)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

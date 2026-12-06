@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "khglynn/spotify-bulk-actions-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Spotify API", "Model Context Protocol (MCP)", "CSV parsing", "OAuth 2.0"]
-=======
-title: khglynn/spotify-bulk-actions-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Spotify API
-- Model Context Protocol (MCP)
-- CSV parsing
-- OAuth 2.0
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

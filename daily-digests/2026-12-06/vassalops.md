@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "AndyOliverR/VassalOps"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "pywebview", "LangGraph", "Ollama", "pyautogui", "SQLite", "WebSocket", "PowerShell", "JavaScript"]
-=======
-title: AndyOliverR/VassalOps
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- pywebview
-- LangGraph
-- Ollama
-- pyautogui
-- SQLite
-- WebSocket
-- PowerShell
-- JavaScript
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "komaa-com/standin"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Microsoft Teams", "WebSockets", "PCM Audio (16 kHz)", "HMAC Authentication", "Avatar Rendering", "Real-time Speech-to-Speech", "Streaming STT/TTS", "OpenClaw", "Hermes", "ElevenLabs", "LiveKit", "OpenAI Realtime", "Deepgram", "Cartesia"]
-=======
-title: komaa-com/standin
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Microsoft Teams
-- WebSockets
-- PCM Audio (16 kHz)
-- HMAC Authentication
-- Avatar Rendering
-- Real-time Speech-to-Speech
-- Streaming STT/TTS
-- OpenClaw
-- Hermes
-- ElevenLabs
-- LiveKit
-- OpenAI Realtime
-- Deepgram
-- Cartesia
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

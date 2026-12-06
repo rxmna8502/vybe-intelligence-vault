@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dengzii/weaveflow"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Go", "LLM Integration", "Graph Theory", "State Management", "Checkpointing", "Event Sourcing", "Web UI", "OpenAI API", "llama.cpp"]
-=======
-title: dengzii/weaveflow
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- LLM Integration
-- Graph Theory
-- State Management
-- Checkpointing
-- Event Sourcing
-- Web UI
-- OpenAI API
-- llama.cpp
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

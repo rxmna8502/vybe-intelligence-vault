@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Chengyuann/zeroclaw-solana-pay-cashier"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Solana Pay", "Solana Blockchain", "Node.js", "Rust", "WASM", "Ed25519", "SHA-256", "ZeroClaw Agent Framework"]
-=======
-title: Chengyuann/zeroclaw-solana-pay-cashier
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Solana Pay
-- Solana Blockchain
-- Node.js
-- Rust
-- WASM
-- Ed25519
-- SHA-256
-- ZeroClaw Agent Framework
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

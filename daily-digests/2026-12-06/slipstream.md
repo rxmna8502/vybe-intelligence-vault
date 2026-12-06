@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "DopamineDriven/slipstream"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Turborepo", "WebSockets", "Redis", "S3", "Node.js"]
-=======
-title: DopamineDriven/slipstream
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Turborepo
-- WebSockets
-- Redis
-- S3
-- Node.js
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

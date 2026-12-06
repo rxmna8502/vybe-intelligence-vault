@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "varun29ankuS/shodh-memory"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "ONNX Runtime", "GLiNER", "MiniLM", "Zenoh", "ROS2", "Docker", "Python", "JavaScript/TypeScript", "RocksDB", "Postcard", "Bincode"]
-=======
-title: varun29ankuS/shodh-memory
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- ONNX Runtime
-- GLiNER
-- MiniLM
-- Zenoh
-- ROS2
-- Docker
-- Python
-- JavaScript/TypeScript
-- RocksDB
-- Postcard
-- Bincode
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "LeonTing1010/tap"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "TypeScript", "Playwright", "Chrome Extension", "MCP (Model Context Protocol)", "Node.js", "Python", "CLI", "JSON Schema", "CEL (Common Expression Language)"]
-=======
-title: LeonTing1010/tap
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- TypeScript
-- Playwright
-- Chrome Extension
-- MCP (Model Context Protocol)
-- Node.js
-- Python
-- CLI
-- JSON Schema
-- CEL (Common Expression Language)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

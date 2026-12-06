@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "djfksjd/sole-search"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Claude Code", "LLM (for eligibility judgment)", "Web Crawling (requests, BeautifulSoup)", "Markdown (for reports)", "YAML (for profile storage)"]
-=======
-title: djfksjd/sole-search
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Claude Code
-- LLM (for eligibility judgment)
-- Web Crawling (requests, BeautifulSoup)
-- Markdown (for reports)
-- YAML (for profile storage)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

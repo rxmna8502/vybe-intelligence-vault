@@ -1,35 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Louis830903/Super-Loong"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Next.js 16", "React 19", "Fastify 5", "Python 3.11+", "Node.js 20+", "pnpm 9+", "SQLite (WAL + FTS5)", "Tailwind CSS 4", "Docker", "PM2", "ComfyUI", "OpenTelemetry", "HRR Vector Memory", "Knowledge Graph", "A2A Protocol", "MCP (Model Context Protocol)", "Electron (for monitoring)"]
-=======
-title: Louis830903/Super-Loong
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Next.js 16
-- React 19
-- Fastify 5
-- Python 3.11+
-- Node.js 20+
-- pnpm 9+
-- SQLite (WAL + FTS5)
-- Tailwind CSS 4
-- Docker
-- PM2
-- ComfyUI
-- OpenTelemetry
-- HRR Vector Memory
-- Knowledge Graph
-- A2A Protocol
-- MCP (Model Context Protocol)
-- Electron (for monitoring)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

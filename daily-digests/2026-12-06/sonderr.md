@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dxn1-UBUNTU/sonderr"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Bun", "Electron", "SolidJS", "OpenTUI", "Turborepo", "Node.js", "MCP (Model Context Protocol)"]
-=======
-title: dxn1-UBUNTU/sonderr
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- Electron
-- SolidJS
-- OpenTUI
-- Turborepo
-- Node.js
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

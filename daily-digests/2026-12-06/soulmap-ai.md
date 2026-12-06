@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tuanductran/soulmap-ai"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Markdown", "Shell Scripting", "uv (Python package manager)", "Claude AI (local workflow layer)"]
-=======
-title: tuanductran/soulmap-ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Markdown
-- Shell Scripting
-- uv (Python package manager)
-- Claude AI (local workflow layer)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

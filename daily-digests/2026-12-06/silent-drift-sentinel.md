@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "StephenSook/silent-drift-sentinel"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "LangGraph", "FastAPI", "NannyML", "DataHub", "Claude", "LiteLLM", "Next.js", "Expo", "PostgreSQL", "Langfuse", "LightGBM", "NannyML", "Great Expectations", "dbt"]
-=======
-title: StephenSook/silent-drift-sentinel
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- LangGraph
-- FastAPI
-- NannyML
-- DataHub
-- Claude
-- LiteLLM
-- Next.js
-- Expo
-- PostgreSQL
-- Langfuse
-- LightGBM
-- NannyML
-- Great Expectations
-- dbt
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

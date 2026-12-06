@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "api-evangelist/surrealdb"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["SurrealDB", "HTTP REST API", "SurrealQL", "Model Context Protocol (MCP)", "ACID Transactions"]
-=======
-title: api-evangelist/surrealdb
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- SurrealDB
-- HTTP REST API
-- SurrealQL
-- Model Context Protocol (MCP)
-- ACID Transactions
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 9
 deployment_complexity: "Medium"

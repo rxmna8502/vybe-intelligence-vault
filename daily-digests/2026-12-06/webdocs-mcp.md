@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "saianthireddy/webdocs-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "FastAPI", "DuckDB", "BM25", "Hashing/Embeddings", "Model Context Protocol (MCP)", "Docker", "Pytest", "httpx", "Redis (optional)"]
-=======
-title: saianthireddy/webdocs-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- DuckDB
-- BM25
-- Hashing/Embeddings
-- Model Context Protocol (MCP)
-- Docker
-- Pytest
-- httpx
-- Redis (optional)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "berntpopp/vep-link"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastAPI", "Ensembl REST API", "Model Context Protocol (MCP)", "Docker", "uv (dependency manager)", "GitHub Actions (CI/CD)"]
-=======
-title: berntpopp/vep-link
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Ensembl REST API
-- Model Context Protocol (MCP)
-- Docker
-- uv (dependency manager)
-- GitHub Actions (CI/CD)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "zouyuanqing/vision-primitives-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "Pillow (PIL)", "OpenCV", "YOLO", "CRAFT (ONNX)", "NumPy", "JSON-RPC 2.0", "MiMo V2.5", "Qwen2.5-VL", "GLM-4v-flash"]
-=======
-title: zouyuanqing/vision-primitives-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- Pillow (PIL)
-- OpenCV
-- YOLO
-- CRAFT (ONNX)
-- NumPy
-- JSON-RPC 2.0
-- MiMo V2.5
-- Qwen2.5-VL
-- GLM-4v-flash
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

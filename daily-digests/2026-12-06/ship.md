@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "itsHabib/ship"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "SQLite", "pnpm", "Zod", "Pino (logging)", "@cursor/sdk"]
-=======
-title: itsHabib/ship
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- SQLite
-- pnpm
-- Zod
-- Pino (logging)
-- '@cursor/sdk'
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

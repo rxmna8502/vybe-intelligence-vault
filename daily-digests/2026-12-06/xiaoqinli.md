@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Freecode100Year/xiaoqinli"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "AST (Abstract Syntax Tree) Processing", "Code Generation", "Security Hardening", "Multi-language Targeting"]
-=======
-title: Freecode100Year/xiaoqinli
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- AST (Abstract Syntax Tree) Processing
-- Code Generation
-- Security Hardening
-- Multi-language Targeting
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

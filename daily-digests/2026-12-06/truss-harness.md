@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "truss-agent/truss-harness"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "React", "Next.js", "npm", "VS Code Extension API", "Electron", "GitHub Actions"]
-=======
-title: truss-agent/truss-harness
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- React
-- Next.js
-- npm
-- VS Code Extension API
-- Electron
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

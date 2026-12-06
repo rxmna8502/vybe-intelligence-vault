@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "hardcoreerik/TheOrc"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["C#", ".NET 10", "Avalonia UI", "llama.cpp", "Ollama", "Python", "Gemma 4", "Qwen2.5", "LoRA", "Graph-based retrieval", "OCR", "PDF/DOCX/EPUB parsers"]
-=======
-title: hardcoreerik/TheOrc
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- .NET 10
-- Avalonia UI
-- llama.cpp
-- Ollama
-- Python
-- Gemma 4
-- Qwen2.5
-- LoRA
-- Graph-based retrieval
-- OCR
-- PDF/DOCX/EPUB parsers
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

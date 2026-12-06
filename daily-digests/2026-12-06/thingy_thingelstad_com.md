@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jthingelstad/thingy.thingelstad.com"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "React", "Vite", "TanStack Router", "WebMCP", "MCP (Model Context Protocol)", "Tinylytics", "CloudFront", "S3", "GitHub Actions"]
-=======
-title: jthingelstad/thingy.thingelstad.com
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Vite
-- TanStack Router
-- WebMCP
-- MCP (Model Context Protocol)
-- Tinylytics
-- CloudFront
-- S3
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

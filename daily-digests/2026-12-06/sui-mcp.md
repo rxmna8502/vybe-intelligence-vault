@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "0xfreak0/sui-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "Sui Blockchain", "GraphQL", "RPC", "Move (Sui smart contract language)", "SQLite", "Rust (for optional decompiler)"]
-=======
-title: 0xfreak0/sui-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- Sui Blockchain
-- GraphQL
-- RPC
-- Move (Sui smart contract language)
-- SQLite
-- Rust (for optional decompiler)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

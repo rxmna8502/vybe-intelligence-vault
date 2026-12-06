@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "EthanYoQ/Skill-hub"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Markdown", "JavaScript", "PowerShell", "Git", "AI Agent Frameworks (Codex, Claude Code, Antigravity)"]
-=======
-title: EthanYoQ/Skill-hub
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Markdown
-- JavaScript
-- PowerShell
-- Git
-- AI Agent Frameworks (Codex, Claude Code, Antigravity)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

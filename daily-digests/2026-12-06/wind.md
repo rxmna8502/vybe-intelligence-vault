@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "fluttersdk/wind"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Dart", "Flutter", "Tailwind CSS", "MCP (Model Context Protocol)", "JSON-based UI rendering"]
-=======
-title: fluttersdk/wind
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Dart
-- Flutter
-- Tailwind CSS
-- MCP (Model Context Protocol)
-- JSON-based UI rendering
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

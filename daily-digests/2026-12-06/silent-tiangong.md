@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "silent-rs/silent-Tiangong"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "Tauri", "React", "TypeScript", "WASM", "WKWebView", "DeepSeek API", "Cargo", "shadcn/ui"]
-=======
-title: silent-rs/silent-Tiangong
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Tauri
-- React
-- TypeScript
-- WASM
-- WKWebView
-- DeepSeek API
-- Cargo
-- shadcn/ui
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

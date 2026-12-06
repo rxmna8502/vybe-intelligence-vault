@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sakshikarande26/shortlist-warble-monitor"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastAPI", "Supabase (PostgreSQL)", "React", "TypeScript", "Railway (Deployment)", "Alchemy (Dependency Management)", "Anthropic API (LLM Integration)"]
-=======
-title: sakshikarande26/shortlist-warble-monitor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Supabase (PostgreSQL)
-- React
-- TypeScript
-- Railway (Deployment)
-- Alchemy (Dependency Management)
-- Anthropic API (LLM Integration)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

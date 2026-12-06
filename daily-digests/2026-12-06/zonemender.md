@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "pain2hustle/zonemender"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "Cloudflare API", "Model Context Protocol (MCP)", "Cloudflare Workers"]
-=======
-title: pain2hustle/zonemender
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- Cloudflare API
-- Model Context Protocol (MCP)
-- Cloudflare Workers
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

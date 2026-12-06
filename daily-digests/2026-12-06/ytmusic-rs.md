@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "richudell/ytmusic-rs"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "Model Context Protocol (MCP)", "Google OAuth 2.0", "YouTube Data API v3", "Cargo (Rust package manager)"]
-=======
-title: richudell/ytmusic-rs
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Model Context Protocol (MCP)
-- Google OAuth 2.0
-- YouTube Data API v3
-- Cargo (Rust package manager)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

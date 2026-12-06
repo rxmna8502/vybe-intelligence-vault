@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "clouatre-labs/setup-goose-action"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["GitHub Actions", "Goose AI Agent", "YAML", "Bash", "Composite Action"]
-=======
-title: clouatre-labs/setup-goose-action
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- GitHub Actions
-- Goose AI Agent
-- YAML
-- Bash
-- Composite Action
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

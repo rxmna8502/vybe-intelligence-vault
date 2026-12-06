@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "magneticlineofforceplaymaker9843/shi-yigong-skill"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Windows", "Claude Code API", "Python (inferred)", "Electron (inferred)", "Installer (NSIS or similar)"]
-=======
-title: magneticlineofforceplaymaker9843/shi-yigong-skill
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Windows
-- Claude Code API
-- Python (inferred)
-- Electron (inferred)
-- Installer (NSIS or similar)
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 4
 deployment_complexity: "Low"

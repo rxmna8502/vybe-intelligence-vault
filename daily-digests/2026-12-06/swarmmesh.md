@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "RudrenduPaul/swarmmesh"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Node.js", "FastAPI", "Express", "HTTP/WebSocket", "SQLite", "Typer", "Commander", "Okapi BM25", "MCP (Model Context Protocol)"]
-=======
-title: RudrenduPaul/swarmmesh
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Node.js
-- FastAPI
-- Express
-- HTTP/WebSocket
-- SQLite
-- Typer
-- Commander
-- Okapi BM25
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

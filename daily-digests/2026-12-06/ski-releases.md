@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "waro7573/ski-releases"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Tauri", "Rust", "Speech-to-Text", "Text-to-Speech", "Windows API"]
-=======
-title: waro7573/ski-releases
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Tauri
-- Rust
-- Speech-to-Text
-- Text-to-Speech
-- Windows API
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 5
 deployment_complexity: "Low"

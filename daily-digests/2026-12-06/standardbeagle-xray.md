@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jabidhasan327/standardbeagle-xray"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Node.js", "OpenAI API", "Claude API", "Headless Chromium", "YAML", "Docker", "Semantic Search", "AST Parsing", "LLM Integration"]
-=======
-title: jabidhasan327/standardbeagle-xray
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Node.js
-- OpenAI API
-- Claude API
-- Headless Chromium
-- YAML
-- Docker
-- Semantic Search
-- AST Parsing
-- LLM Integration
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

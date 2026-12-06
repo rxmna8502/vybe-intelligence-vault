@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Kirusshenkin/terminalOs"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Swift", "Swift Concurrency", "SSH", "Docker", "SFTP", "Model Context Protocol (MCP)", "macOS", "Keychain", "Secure Enclave", "JSON-RPC"]
-=======
-title: Kirusshenkin/terminalOs
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Swift
-- Swift Concurrency
-- SSH
-- Docker
-- SFTP
-- Model Context Protocol (MCP)
-- macOS
-- Keychain
-- Secure Enclave
-- JSON-RPC
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

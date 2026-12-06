@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rainaajay/setu"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "Ed25519 cryptography", "Fly.io (deployment)", "MCP (Model Context Protocol) server", "HTTP networking", "BFT (Byzantine Fault Tolerance) protocols"]
-=======
-title: rainaajay/setu
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Ed25519 cryptography
-- Fly.io (deployment)
-- MCP (Model Context Protocol) server
-- HTTP networking
-- BFT (Byzantine Fault Tolerance) protocols
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

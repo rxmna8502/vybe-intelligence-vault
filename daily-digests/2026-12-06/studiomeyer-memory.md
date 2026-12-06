@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "studiomeyer-io/studiomeyer-memory"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Python", "PostgreSQL", "pgvector", "Supabase", "HNSW", "OAuth 2.1", "Stripe", "React", "Three.js", "FastAPI", "LangChain", "CrewAI"]
-=======
-title: studiomeyer-io/studiomeyer-memory
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Python
-- PostgreSQL
-- pgvector
-- Supabase
-- HNSW
-- OAuth 2.1
-- Stripe
-- React
-- Three.js
-- FastAPI
-- LangChain
-- CrewAI
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

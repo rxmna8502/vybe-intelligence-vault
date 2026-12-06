@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rehan243/Voice-AI-Platform"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "C++", "FastAPI", "Apache Kafka", "WebSockets", "gRPC", "CUDA", "Eigen", "AWS (ECS, ECR, Lambda, S3, RDS)", "Docker", "PostgreSQL", "Redis", "Whisper", "Sentiment Analysis Models"]
-=======
-title: rehan243/Voice-AI-Platform
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- C++
-- FastAPI
-- Apache Kafka
-- WebSockets
-- gRPC
-- CUDA
-- Eigen
-- AWS (ECS, ECR, Lambda, S3, RDS)
-- Docker
-- PostgreSQL
-- Redis
-- Whisper
-- Sentiment Analysis Models
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "High"

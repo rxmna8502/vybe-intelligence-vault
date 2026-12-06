@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Ahmed2797/smartreco-agentic-recommendation-system-2026"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["FastAPI", "LangGraph", "OpenAI", "Pinecone", "SQLAlchemy", "Jinja2", "Chart.js", "bcrypt", "SQLite", "LangChain"]
-=======
-title: Ahmed2797/smartreco-agentic-recommendation-system-2026
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- FastAPI
-- LangGraph
-- OpenAI
-- Pinecone
-- SQLAlchemy
-- Jinja2
-- Chart.js
-- bcrypt
-- SQLite
-- LangChain
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "High"

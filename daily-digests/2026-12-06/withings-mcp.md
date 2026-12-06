@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "partymola/withings-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python 3.13+", "Model Context Protocol (MCP)", "SQLite", "OAuth 2.0", "HTTP (stdlib)"]
-=======
-title: partymola/withings-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.13+
-- Model Context Protocol (MCP)
-- SQLite
-- OAuth 2.0
-- HTTP (stdlib)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

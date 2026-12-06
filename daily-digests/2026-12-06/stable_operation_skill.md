@@ -1,20 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "DavidWanm/stable_operation_skill"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "AI Operations", "System Stability"]
-=======
-title: DavidWanm/stable_operation_skill
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- AI Operations
-- System Stability
->>>>>>> Stashed changes
 quality_score: 2
 rag_relevance: 3
 deployment_complexity: "Medium"

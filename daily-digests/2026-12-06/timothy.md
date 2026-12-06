@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "timothy-agent/timothy"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "React", "TypeScript", "PostgreSQL", "pgvector", "Docker", "Docker Compose", "SSE (Server-Sent Events)", "Prometheus", "Python (sidecars: markitdown, whisper)", "Tailwind CSS", "Ollama (optional)", "OAuth (Google, GitHub)", "Amazon Bedrock (optional)"]
-=======
-title: timothy-agent/timothy
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- React
-- TypeScript
-- PostgreSQL
-- pgvector
-- Docker
-- Docker Compose
-- SSE (Server-Sent Events)
-- Prometheus
-- 'Python (sidecars: markitdown, whisper)'
-- Tailwind CSS
-- Ollama (optional)
-- OAuth (Google, GitHub)
-- Amazon Bedrock (optional)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "gpbcom/simpe-erp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "FastAPI", "React", "PostgreSQL", "RabbitMQ", "MinIO", "Docker", "Kubernetes", "Prometheus", "Grafana", "OpenTelemetry", "Vite", "Alembic", "CP-SAT (Constraint Programming)"]
-=======
-title: gpbcom/simpe-erp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- React
-- PostgreSQL
-- RabbitMQ
-- MinIO
-- Docker
-- Kubernetes
-- Prometheus
-- Grafana
-- OpenTelemetry
-- Vite
-- Alembic
-- CP-SAT (Constraint Programming)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "High"

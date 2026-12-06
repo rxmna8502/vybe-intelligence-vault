@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yashraj-n/tenet"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Bun", "React 19", "Prisma", "MongoDB", "Docker", "Google Cloud Run", "Probot", "Octokit", "LangSmith", "TailwindCSS", "better-auth", "Upstash Redis", "tRPC", "TanStack Router/Query/Start"]
-=======
-title: yashraj-n/tenet
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- React 19
-- Prisma
-- MongoDB
-- Docker
-- Google Cloud Run
-- Probot
-- Octokit
-- LangSmith
-- TailwindCSS
-- better-auth
-- Upstash Redis
-- tRPC
-- TanStack Router/Query/Start
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "High"

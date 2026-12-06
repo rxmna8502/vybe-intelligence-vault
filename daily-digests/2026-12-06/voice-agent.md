@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Iamnanisyam/voice-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Vobiz (SIP telephony)", "LiveKit Cloud", "Sarvam AI (STT/TTS)", "OpenRouter (Grok LLM)", "Silero VAD", "GStreamer"]
-=======
-title: Iamnanisyam/voice-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Vobiz (SIP telephony)
-- LiveKit Cloud
-- Sarvam AI (STT/TTS)
-- OpenRouter (Grok LLM)
-- Silero VAD
-- GStreamer
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "High"

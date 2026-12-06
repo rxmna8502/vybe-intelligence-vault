@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "FoxsterDev/xuunity-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Unity", "MCP (Model Context Protocol)", "C#", "Git UPM", "CLI Tools"]
-=======
-title: FoxsterDev/xuunity-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Unity
-- MCP (Model Context Protocol)
-- C#
-- Git UPM
-- CLI Tools
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

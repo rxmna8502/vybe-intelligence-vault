@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "masteryee-labs/Tool.Agent-Harness-Deploy"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Pathlib", "TOML", "JSON", "Shell Scripting", "PowerShell", "MCP (Model Context Protocol)", "GitHub Actions (implied for CI/CD)"]
-=======
-title: masteryee-labs/Tool.Agent-Harness-Deploy
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Pathlib
-- TOML
-- JSON
-- Shell Scripting
-- PowerShell
-- MCP (Model Context Protocol)
-- GitHub Actions (implied for CI/CD)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

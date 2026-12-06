@@ -1,35 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ememndon/tess_console"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Next.js", "PostgreSQL", "Drizzle ORM", "Tailwind CSS", "shadcn/ui", "Anthropic SDK (Claude)", "OpenAI/DeepSeek/Gemini/Qwen", "Docker", "Caddy", "imapflow", "Sharp", "Fabric.js", "Remotion", "Playwright", "ffmpeg", "GFPGAN", "rembg"]
-=======
-title: ememndon/tess_console
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Next.js
-- PostgreSQL
-- Drizzle ORM
-- Tailwind CSS
-- shadcn/ui
-- Anthropic SDK (Claude)
-- OpenAI/DeepSeek/Gemini/Qwen
-- Docker
-- Caddy
-- imapflow
-- Sharp
-- Fabric.js
-- Remotion
-- Playwright
-- ffmpeg
-- GFPGAN
-- rembg
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

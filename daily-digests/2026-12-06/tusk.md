@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cstroie/tusk"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["PHP 7.4", "HTTP/JSON-RPC 2.0", "Composer", "cURL", "DOM", "SimpleXML", "mbstring", "Readability.php"]
-=======
-title: cstroie/tusk
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PHP 7.4
-- HTTP/JSON-RPC 2.0
-- Composer
-- cURL
-- DOM
-- SimpleXML
-- mbstring
-- Readability.php
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

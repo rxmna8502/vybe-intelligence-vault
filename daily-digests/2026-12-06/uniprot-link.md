@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "berntpopp/uniprot-link"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python 3.12+", "FastAPI", "SPARQL 1.1", "QLever", "MCP (Model Context Protocol)", "Docker", "GitHub Actions"]
-=======
-title: berntpopp/uniprot-link
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.12+
-- FastAPI
-- SPARQL 1.1
-- QLever
-- MCP (Model Context Protocol)
-- Docker
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

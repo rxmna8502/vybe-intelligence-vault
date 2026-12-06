@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "WOOWTECH/woow_odoo_manage_mcp_server"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "FastAPI", "React 19", "Docker", "JWT Authentication", "SSE (Server-Sent Events)", "Odoo 18", "MCP Protocol", "Asyncio"]
-=======
-title: WOOWTECH/woow_odoo_manage_mcp_server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- React 19
-- Docker
-- JWT Authentication
-- SSE (Server-Sent Events)
-- Odoo 18
-- MCP Protocol
-- Asyncio
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

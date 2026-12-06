@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "laoyudashu/voko"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Node.js", "TypeScript", "MCP (Model Context Protocol)", "CLI", "WebSocket", "HTTP", "React (for Web UI)", "SQLite (local database)"]
-=======
-title: laoyudashu/voko
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Node.js
-- TypeScript
-- MCP (Model Context Protocol)
-- CLI
-- WebSocket
-- HTTP
-- React (for Web UI)
-- SQLite (local database)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

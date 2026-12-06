@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "roymcfarland/workflow-blueprint"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Next.js 16", "React 19", "TypeScript", "Prisma 7", "PostgreSQL", "Tailwind CSS 4", "Zod", "Resend", "jose", "Sentry"]
-=======
-title: roymcfarland/workflow-blueprint
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js 16
-- React 19
-- TypeScript
-- Prisma 7
-- PostgreSQL
-- Tailwind CSS 4
-- Zod
-- Resend
-- jose
-- Sentry
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

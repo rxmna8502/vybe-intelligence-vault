@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "xiabai2008/temperforge"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "YAML", "TOML", "Markdown", "pytest"]
-=======
-title: xiabai2008/temperforge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- YAML
-- TOML
-- Markdown
-- pytest
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

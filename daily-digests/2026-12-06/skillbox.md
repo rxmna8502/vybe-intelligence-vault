@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Renly1994/Skillbox"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Electron", "Node.js", "npm workspaces", "React"]
-=======
-title: Renly1994/Skillbox
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Electron
-- Node.js
-- npm workspaces
-- React
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

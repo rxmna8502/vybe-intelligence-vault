@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sudhanva-bh/Stockx"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Gilhari ORM", "ORMCP (MCP Server)", "LangGraph", "LangChain", "FastAPI", "Flutter", "Python", "Java", "Microsoft SQL Server", "Docker"]
-=======
-title: sudhanva-bh/Stockx
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Gilhari ORM
-- ORMCP (MCP Server)
-- LangGraph
-- LangChain
-- FastAPI
-- Flutter
-- Python
-- Java
-- Microsoft SQL Server
-- Docker
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "High"

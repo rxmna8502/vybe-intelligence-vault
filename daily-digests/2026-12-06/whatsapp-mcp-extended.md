@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "FelixIsaac/whatsapp-mcp-extended"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Go", "Model Context Protocol (MCP)", "WhatsApp Web API (whatsmeow)", "SQLite", "Docker", "FastMCP", "JavaScript/HTML (Web UI)"]
-=======
-title: FelixIsaac/whatsapp-mcp-extended
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Go
-- Model Context Protocol (MCP)
-- WhatsApp Web API (whatsmeow)
-- SQLite
-- Docker
-- FastMCP
-- JavaScript/HTML (Web UI)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

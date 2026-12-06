@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "fightheyyy/XiaoBa-CLI"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "Electron", "React", "OpenAI-compatible LLMs", "Anthropic", "Ollama", "Feishu API", "Browser Automation", "macOS GUI Automation"]
-=======
-title: fightheyyy/XiaoBa-CLI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Electron
-- React
-- OpenAI-compatible LLMs
-- Anthropic
-- Ollama
-- Feishu API
-- Browser Automation
-- macOS GUI Automation
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

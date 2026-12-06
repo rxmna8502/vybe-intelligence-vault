@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "CJackHwang/SunamAI"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Vite", "WebContainer", "React", "Node.js", "IndexedDB", "Playwright", "ESLint", "TypeScript", "PWA"]
-=======
-title: CJackHwang/SunamAI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Vite
-- WebContainer
-- React
-- Node.js
-- IndexedDB
-- Playwright
-- ESLint
-- TypeScript
-- PWA
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wxai-space/taiyi-financial-search-api"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "HTTP API", "OpenAPI 3.0", "Postman", "JSON", "Bearer Token Authentication"]
-=======
-title: wxai-space/taiyi-financial-search-api
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- HTTP API
-- OpenAPI 3.0
-- Postman
-- JSON
-- Bearer Token Authentication
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Low"

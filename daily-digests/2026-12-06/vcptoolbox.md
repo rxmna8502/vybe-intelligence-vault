@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "lioensky/VCPToolBox"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Python", "Rust", "Node.js", "SQLite", "USearch", "Vue.js", "Docker", "SSE (Server-Sent Events)", "TVS (Template Variable System)", "Semantic Dynamics Engine"]
-=======
-title: lioensky/VCPToolBox
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Python
-- Rust
-- Node.js
-- SQLite
-- USearch
-- Vue.js
-- Docker
-- SSE (Server-Sent Events)
-- TVS (Template Variable System)
-- Semantic Dynamics Engine
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

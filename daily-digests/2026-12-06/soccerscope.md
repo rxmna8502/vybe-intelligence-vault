@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "webbigdata-jp/soccerscope"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastAPI", "Google Agent Development Kit (ADK)", "Gemini (gemini-3.1-flash-lite, gemini-embedding-001)", "MongoDB Atlas + Vector Search", "MongoDB MCP Server", "YouTube Data API v3", "Docker", "Google Cloud Run", "HTML/CSS/JavaScript", "pymongo"]
-=======
-title: webbigdata-jp/soccerscope
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Google Agent Development Kit (ADK)
-- Gemini (gemini-3.1-flash-lite, gemini-embedding-001)
-- MongoDB Atlas + Vector Search
-- MongoDB MCP Server
-- YouTube Data API v3
-- Docker
-- Google Cloud Run
-- HTML/CSS/JavaScript
-- pymongo
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

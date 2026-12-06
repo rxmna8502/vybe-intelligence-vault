@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "vm0-ai/vm0"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "React", "Node.js", "Firecracker microVM", "Slack API", "GitHub API", "Linear API", "Notion API", "Sentry", "Docker", "CI/CD (GitHub Actions)", "OpenTelemetry"]
-=======
-title: vm0-ai/vm0
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Node.js
-- Firecracker microVM
-- Slack API
-- GitHub API
-- Linear API
-- Notion API
-- Sentry
-- Docker
-- CI/CD (GitHub Actions)
-- OpenTelemetry
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "High"

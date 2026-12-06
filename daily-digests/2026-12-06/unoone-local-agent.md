@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "inbharatai/UnoOne-Local-Agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Kotlin", "Jetpack Compose", "Android SDK", "LiteRT-LM", "Gemma 4 E2B", "Room (SQLite)", "Sherpa-ONNX", "ML Kit", "CameraX", "AndroidX WebKit", "Alibaba PageAgent", "Ed25519", "SHA-256", "Gradle"]
-=======
-title: inbharatai/UnoOne-Local-Agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Kotlin
-- Jetpack Compose
-- Android SDK
-- LiteRT-LM
-- Gemma 4 E2B
-- Room (SQLite)
-- Sherpa-ONNX
-- ML Kit
-- CameraX
-- AndroidX WebKit
-- Alibaba PageAgent
-- Ed25519
-- SHA-256
-- Gradle
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "High"

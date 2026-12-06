@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "goofrey/zoom-search"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "pytest", "MCP (Model Context Protocol)", "LangGraph", "LangChain", "Tavily", "SerpAPI", "OpenAI-compatible APIs"]
-=======
-title: goofrey/zoom-search
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- pytest
-- MCP (Model Context Protocol)
-- LangGraph
-- LangChain
-- Tavily
-- SerpAPI
-- OpenAI-compatible APIs
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

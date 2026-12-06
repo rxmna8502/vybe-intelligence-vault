@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ZinebMEFTAH/stationf-outreach-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Playwright", "Claude Code", "Gmail SMTP/IMAP", "LaTeX", "pandas", "Google Cloud", "cron"]
-=======
-title: ZinebMEFTAH/stationf-outreach-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Playwright
-- Claude Code
-- Gmail SMTP/IMAP
-- LaTeX
-- pandas
-- Google Cloud
-- cron
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

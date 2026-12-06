@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ystemsrx/sql_to_ER"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "React", "Vite", "AntV G6", "Vitest", "pnpm", "IndexedDB"]
-=======
-title: ystemsrx/sql_to_ER
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Vite
-- AntV G6
-- Vitest
-- pnpm
-- IndexedDB
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

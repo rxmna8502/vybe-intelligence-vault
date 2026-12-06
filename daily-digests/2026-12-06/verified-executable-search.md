@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Zhuchen00123/Verified-Executable-Search"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Docker", "JSON", "CLI", "Sandboxing"]
-=======
-title: Zhuchen00123/Verified-Executable-Search
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Docker
-- JSON
-- CLI
-- Sandboxing
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Aevorine/Synorive"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "FastAPI", "Electron", "React", "TypeScript", "SQLite", "sqlite-vec", "HNSW", "OCR (RapidOCR)", "Video Processing", "MCP (Model Context Protocol)", "Claude Code", "SearXNG", "Jieba (Chinese NLP)", "OpenAlex (Academic API)", "Docker (for SearXNG)"]
-=======
-title: Aevorine/Synorive
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Electron
-- React
-- TypeScript
-- SQLite
-- sqlite-vec
-- HNSW
-- OCR (RapidOCR)
-- Video Processing
-- MCP (Model Context Protocol)
-- Claude Code
-- SearXNG
-- Jieba (Chinese NLP)
-- OpenAlex (Academic API)
-- Docker (for SearXNG)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "oscardvs/zoteus"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Model Context Protocol (MCP)", "Zotero Web API v3", "Zotero Desktop Local API", "citeproc-js", "Citation Style Language (CSL)", "OpenAlex", "Crossref", "Semantic Scholar", "Node.js"]
-=======
-title: oscardvs/zoteus
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Model Context Protocol (MCP)
-- Zotero Web API v3
-- Zotero Desktop Local API
-- citeproc-js
-- Citation Style Language (CSL)
-- OpenAlex
-- Crossref
-- Semantic Scholar
-- Node.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

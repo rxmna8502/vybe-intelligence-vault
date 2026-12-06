@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "xxccdl/Xcomputer"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Electron", "React", "TypeScript", "Python", "DeepSeek API", "SQLite", "Windows MCP", "PowerShell"]
-=======
-title: xxccdl/Xcomputer
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Electron
-- React
-- TypeScript
-- Python
-- DeepSeek API
-- SQLite
-- Windows MCP
-- PowerShell
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 4
 deployment_complexity: "Medium"

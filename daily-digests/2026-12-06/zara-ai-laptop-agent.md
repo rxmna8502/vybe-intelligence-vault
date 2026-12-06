@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tanzeeldevAi/zara-ai-laptop-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Discord API", "Claude AI SDK", "PowerShell", "Edge-TTS", "Faster-Whisper", "Groq API", "ElevenLabs API", "Windows Automation", "MCP Server"]
-=======
-title: tanzeeldevAi/zara-ai-laptop-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Discord API
-- Claude AI SDK
-- PowerShell
-- Edge-TTS
-- Faster-Whisper
-- Groq API
-- ElevenLabs API
-- Windows Automation
-- MCP Server
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

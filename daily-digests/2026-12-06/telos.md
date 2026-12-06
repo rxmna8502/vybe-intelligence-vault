@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "HarperZ9/telos"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Node.js", "MCP (Model Context Protocol)", "WebGPU/WebGL", "Chrome DevTools Protocol", "Windows UI Automation", "TypeScript", "Python"]
-=======
-title: HarperZ9/telos
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Node.js
-- MCP (Model Context Protocol)
-- WebGPU/WebGL
-- Chrome DevTools Protocol
-- Windows UI Automation
-- TypeScript
-- Python
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "stack-wuh/x.wuh.site"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Next.js 15", "React 19", "NestJS 10", "MongoDB", "TypeScript 5", "styled-components 6", "Mongoose 8", "pnpm", "Husky", "Commitlint"]
-=======
-title: stack-wuh/x.wuh.site
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js 15
-- React 19
-- NestJS 10
-- MongoDB
-- TypeScript 5
-- styled-components 6
-- Mongoose 8
-- pnpm
-- Husky
-- Commitlint
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

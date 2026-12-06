@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "zhu1090093659/spec_driven_develop"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Markdown", "Python", "GitHub API", "Shell Scripting", "AI Coding Agents (Claude Code, Codex, Cursor, OpenCode)"]
-=======
-title: zhu1090093659/spec_driven_develop
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Markdown
-- Python
-- GitHub API
-- Shell Scripting
-- AI Coding Agents (Claude Code, Codex, Cursor, OpenCode)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

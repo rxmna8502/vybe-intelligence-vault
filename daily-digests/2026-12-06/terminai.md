@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "billybox1926-jpg/Terminai"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Express", "Vite", "React", "OpenRouter API", "Gemini API", "Android Native (Java/Kotlin)", "GitHub Actions"]
-=======
-title: billybox1926-jpg/Terminai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Express
-- Vite
-- React
-- OpenRouter API
-- Gemini API
-- Android Native (Java/Kotlin)
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 5
 deployment_complexity: "Medium"

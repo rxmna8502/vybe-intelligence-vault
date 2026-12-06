@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "gamedevpl/www.gamedev.pl"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "React", "Vite", "Fastify", "Node.js", "MCP (Model Context Protocol)", "OAuth", "Playwright", "Docker", "Cloud Run"]
-=======
-title: gamedevpl/www.gamedev.pl
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Vite
-- Fastify
-- Node.js
-- MCP (Model Context Protocol)
-- OAuth
-- Playwright
-- Docker
-- Cloud Run
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

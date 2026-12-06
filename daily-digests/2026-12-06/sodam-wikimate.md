@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sodam-ai/SoDam-WikiMate"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "TypeScript", "Model Context Protocol (MCP)", "Obsidian API", "Notion API", "Claude Code", "Git"]
-=======
-title: sodam-ai/SoDam-WikiMate
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- TypeScript
-- Model Context Protocol (MCP)
-- Obsidian API
-- Notion API
-- Claude Code
-- Git
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

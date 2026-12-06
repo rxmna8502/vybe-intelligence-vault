@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "danieljustus/symaira-vault"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "age encryption (X25519 + ChaCha20-Poly1305)", "MCP (Model Context Protocol)", "Git", "OS keyring", "TOTP (Time-based One-Time Password)"]
-=======
-title: danieljustus/symaira-vault
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- age encryption (X25519 + ChaCha20-Poly1305)
-- MCP (Model Context Protocol)
-- Git
-- OS keyring
-- TOTP (Time-based One-Time Password)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

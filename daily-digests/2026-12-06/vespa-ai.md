@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "api-evangelist/vespa-ai"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Java", "C++", "Python", "YQL (Vespa Query Language)", "REST APIs", "HNSW (Hierarchical Navigable Small World)", "BM25", "TensorFlow/PyTorch (for ML models)", "Prometheus", "Grafana"]
-=======
-title: api-evangelist/vespa-ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java
-- C++
-- Python
-- YQL (Vespa Query Language)
-- REST APIs
-- HNSW (Hierarchical Navigable Small World)
-- BM25
-- TensorFlow/PyTorch (for ML models)
-- Prometheus
-- Grafana
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 10
 deployment_complexity: "High"

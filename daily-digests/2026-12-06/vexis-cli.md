@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "AInohogosya/VEXIS-CLI"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "LLM APIs (OpenAI, Anthropic, Groq, Google, etc.)", "Natural Language Processing", "Terminal Automation", "DAG-based Task Execution", "YAML Configuration", "Telegram Bot Integration", "Ollama (Local AI)"]
-=======
-title: AInohogosya/VEXIS-CLI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- LLM APIs (OpenAI, Anthropic, Groq, Google, etc.)
-- Natural Language Processing
-- Terminal Automation
-- DAG-based Task Execution
-- YAML Configuration
-- Telegram Bot Integration
-- Ollama (Local AI)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

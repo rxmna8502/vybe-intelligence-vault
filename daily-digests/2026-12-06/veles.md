@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "denisotree/veles"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "CLI", "LLM", "FastAPI", "SQLite", "TOML", "Telegram API", "OpenRouter", "Anthropic", "OpenAI", "Gemini", "Ollama", "llamacpp"]
-=======
-title: denisotree/veles
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- CLI
-- LLM
-- FastAPI
-- SQLite
-- TOML
-- Telegram API
-- OpenRouter
-- Anthropic
-- OpenAI
-- Gemini
-- Ollama
-- llamacpp
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

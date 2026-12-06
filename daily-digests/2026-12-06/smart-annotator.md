@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Davidmametsoftwood478/smart-annotator"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Windows Desktop", "Electron (implied by .exe installer)", "Markdown/Text Processing", "API Integration (AI Providers)", "JavaScript/HTML (frontend)"]
-=======
-title: Davidmametsoftwood478/smart-annotator
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Windows Desktop
-- Electron (implied by .exe installer)
-- Markdown/Text Processing
-- API Integration (AI Providers)
-- JavaScript/HTML (frontend)
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 7
 deployment_complexity: "Low"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "AliceLJY/wechat-ai-bridge"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Bun Runtime", "SQLite", "WeChat iLink API", "Claude Code SDK", "Codex SDK", "Gemini Code Assist API", "AES-128-ECB Encryption"]
-=======
-title: AliceLJY/wechat-ai-bridge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Bun Runtime
-- SQLite
-- WeChat iLink API
-- Claude Code SDK
-- Codex SDK
-- Gemini Code Assist API
-- AES-128-ECB Encryption
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,35 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "IlhamriSKY/TEDI"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Tauri 2", "Rust", "TypeScript", "React 19", "xterm.js", "CodeMirror 6", "Webview", "LM Studio", "Ollama", "llama.cpp", "vLLM", "Electron-free architecture", "PTY terminals", "SFTP", "Git", "SQL explorer", "AI agent frameworks", "Extension system"]
-=======
-title: IlhamriSKY/TEDI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Tauri 2
-- Rust
-- TypeScript
-- React 19
-- xterm.js
-- CodeMirror 6
-- Webview
-- LM Studio
-- Ollama
-- llama.cpp
-- vLLM
-- Electron-free architecture
-- PTY terminals
-- SFTP
-- Git
-- SQL explorer
-- AI agent frameworks
-- Extension system
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

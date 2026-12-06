@@ -1,19 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "unitary-monoiodotyrosine892/tgcli"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "Telegram API"]
-=======
-title: unitary-monoiodotyrosine892/tgcli
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Telegram API
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 3
 deployment_complexity: "Low"

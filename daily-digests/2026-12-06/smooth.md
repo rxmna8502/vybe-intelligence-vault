@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "SmooAI/smooth"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "CLI", "HTTP/WebSocket", "Dolt (pearl store)", "LiteLLM (gateway)", "TUI (ratatui)", "OpenAI-compatible API", "Stripe (billing)"]
-=======
-title: SmooAI/smooth
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- CLI
-- HTTP/WebSocket
-- Dolt (pearl store)
-- LiteLLM (gateway)
-- TUI (ratatui)
-- OpenAI-compatible API
-- Stripe (billing)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

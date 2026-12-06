@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "askac/standterm"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "xterm.js", "Flask", "WebCrypto", "pyserial", "WSL", "Tkinter", "Playwright"]
-=======
-title: askac/standterm
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- xterm.js
-- Flask
-- WebCrypto
-- pyserial
-- WSL
-- Tkinter
-- Playwright
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

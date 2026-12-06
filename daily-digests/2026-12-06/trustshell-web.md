@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "William2333ZZ/trustshell-web"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Next.js 14", "Python 3.8+", "React", "Node.js"]
-=======
-title: William2333ZZ/trustshell-web
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Next.js 14
-- Python 3.8+
-- React
-- Node.js
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

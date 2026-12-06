@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "velesnitski/slk-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "Docker", "Slack API", "whisper.cpp", "ffmpeg", "MCP (Model Context Protocol)"]
-=======
-title: velesnitski/slk-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Docker
-- Slack API
-- whisper.cpp
-- ffmpeg
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

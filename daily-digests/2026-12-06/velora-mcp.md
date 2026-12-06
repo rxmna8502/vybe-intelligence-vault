@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "crossi-dev/velora-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Model Context Protocol (MCP)", "AFIP/ARCA (Argentine tax authority APIs)", "MercadoPago", "Andreani/PedidosYa (logistics)", "WhatsApp Business API", "HMAC/OAuth 2.1 (authentication)", "HTTP/streamable transport"]
-=======
-title: crossi-dev/velora-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Model Context Protocol (MCP)
-- AFIP/ARCA (Argentine tax authority APIs)
-- MercadoPago
-- Andreani/PedidosYa (logistics)
-- WhatsApp Business API
-- HMAC/OAuth 2.1 (authentication)
-- HTTP/streamable transport
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Low"

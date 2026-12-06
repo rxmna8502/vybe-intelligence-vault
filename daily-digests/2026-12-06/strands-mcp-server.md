@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cagataycali/strands-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Strands Agents", "Model Context Protocol (MCP)", "HTTP", "stdio", "SSE"]
-=======
-title: cagataycali/strands-mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Strands Agents
-- Model Context Protocol (MCP)
-- HTTP
-- stdio
-- SSE
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

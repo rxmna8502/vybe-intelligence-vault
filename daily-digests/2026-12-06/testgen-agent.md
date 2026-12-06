@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "u7465990/testgen-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "LLMs (OpenAI, Anthropic, DeepSeek)", "Java", "JUnit 4", "javalang", "Maven", "Gradle", "Ant", "JaCoCo"]
-=======
-title: u7465990/testgen-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- LLMs (OpenAI, Anthropic, DeepSeek)
-- Java
-- JUnit 4
-- javalang
-- Maven
-- Gradle
-- Ant
-- JaCoCo
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

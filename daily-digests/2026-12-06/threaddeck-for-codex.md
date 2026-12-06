@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "y5862000/threaddeck-for-codex"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Swift", "Stream Deck SDK", "macOS Accessibility API", "Elgato Stream Deck Neo", "Codex Desktop", "SVG Rendering", "Localization (English/Korean)"]
-=======
-title: y5862000/threaddeck-for-codex
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Swift
-- Stream Deck SDK
-- macOS Accessibility API
-- Elgato Stream Deck Neo
-- Codex Desktop
-- SVG Rendering
-- Localization (English/Korean)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

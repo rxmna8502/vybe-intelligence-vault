@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "junter1989k-ai/taiwan-logistics-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "ECPay Logistics API", "MCP (Model Context Protocol)", "HTTP", "MD5 (CheckMacValue signing)"]
-=======
-title: junter1989k-ai/taiwan-logistics-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- ECPay Logistics API
-- MCP (Model Context Protocol)
-- HTTP
-- MD5 (CheckMacValue signing)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "samvallad33/vestige"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Rust", "MCP (Model Context Protocol)", "SQLite", "WebGPU", "Three.js", "SvelteKit", "FSRS (spaced repetition)", "Embedding models"]
-=======
-title: samvallad33/vestige
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- MCP (Model Context Protocol)
-- SQLite
-- WebGPU
-- Three.js
-- SvelteKit
-- FSRS (spaced repetition)
-- Embedding models
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

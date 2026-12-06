@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "htg-pro/zoc_ai"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Tauri v2", "Rust", "Python 3.11+", "FastAPI", "React", "Vite", "TypeScript", "Tailwind CSS", "shadcn/ui", "llama.cpp", "Pydantic v2", "PyInstaller", "CI/CD (GitHub Actions)"]
-=======
-title: htg-pro/zoc_ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Tauri v2
-- Rust
-- Python 3.11+
-- FastAPI
-- React
-- Vite
-- TypeScript
-- Tailwind CSS
-- shadcn/ui
-- llama.cpp
-- Pydantic v2
-- PyInstaller
-- CI/CD (GitHub Actions)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

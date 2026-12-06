@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sunrong1/sunrong1.github.io"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "React", "HTML/CSS", "Static Site Generator"]
-=======
-title: sunrong1/sunrong1.github.io
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- HTML/CSS
-- Static Site Generator
->>>>>>> Stashed changes
 quality_score: 3
 rag_relevance: 4
 deployment_complexity: "Low"

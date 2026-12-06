@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "anne-markis/software-factory-the-game"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Vite", "npm", "JSON", "Static Site Hosting", "Nginx"]
-=======
-title: anne-markis/software-factory-the-game
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Vite
-- npm
-- JSON
-- Static Site Hosting
-- Nginx
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Low"

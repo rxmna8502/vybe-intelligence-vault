@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "theYahia/sms-ru-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "SMS.RU API"]
-=======
-title: theYahia/sms-ru-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- SMS.RU API
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "robloxsagax-web/Supernova"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Next.js", "React", "TypeScript", "FastAPI", "Python", "Tailwind CSS", "Framer Motion", "Supabase", "Backblaze B2", "Genblaze", "OpenRouter", "Remotion", "Vercel", "Railway"]
-=======
-title: robloxsagax-web/Supernova
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js
-- React
-- TypeScript
-- FastAPI
-- Python
-- Tailwind CSS
-- Framer Motion
-- Supabase
-- Backblaze B2
-- Genblaze
-- OpenRouter
-- Remotion
-- Vercel
-- Railway
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

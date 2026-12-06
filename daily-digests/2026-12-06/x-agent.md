@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Fromlan/X-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Electron", "Godot 4", "Pi SDK", "Vite", "React", "Node.js", "Electron-Vite"]
-=======
-title: Fromlan/X-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Electron
-- Godot 4
-- Pi SDK
-- Vite
-- React
-- Node.js
-- Electron-Vite
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

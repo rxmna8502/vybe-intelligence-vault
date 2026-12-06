@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "nicknisi/sessions"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Bun", "CLI", "MCP (Model Context Protocol)", "Full-Text Search (BM25)", "Git", "Homebrew"]
-=======
-title: nicknisi/sessions
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- CLI
-- MCP (Model Context Protocol)
-- Full-Text Search (BM25)
-- Git
-- Homebrew
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "AndyForest/SoupNet"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["TypeScript", "React", "Hono", "PostgreSQL 17", "pgvector", "Drizzle ORM", "Vite", "MCP (Model Context Protocol)", "Gemini API", "Local embeddings (Hugging Face Transformers, Ollama, LM Studio)", "JWT", "Docker"]
-=======
-title: AndyForest/SoupNet
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Hono
-- PostgreSQL 17
-- pgvector
-- Drizzle ORM
-- Vite
-- MCP (Model Context Protocol)
-- Gemini API
-- Local embeddings (Hugging Face Transformers, Ollama, LM Studio)
-- JWT
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

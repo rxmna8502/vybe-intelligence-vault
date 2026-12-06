@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "grayhatdevelopers/vidxp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "PyTorch", "FFmpeg", "Streamlit", "Docker", "MCP (Model Context Protocol)", "SQLite", "FastAPI", "React (for frontend)", "OpenCV", "Whisper (for speech-to-text)", "CLIP (for scene search)", "Face recognition libraries"]
-=======
-title: grayhatdevelopers/vidxp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- PyTorch
-- FFmpeg
-- Streamlit
-- Docker
-- MCP (Model Context Protocol)
-- SQLite
-- FastAPI
-- React (for frontend)
-- OpenCV
-- Whisper (for speech-to-text)
-- CLIP (for scene search)
-- Face recognition libraries
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

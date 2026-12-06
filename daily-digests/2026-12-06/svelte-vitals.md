@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "oekazuma/svelte-vitals"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "SvelteKit", "Vite", "Node.js", "CLI", "Markdown", "SARIF", "GitHub Actions"]
-=======
-title: oekazuma/svelte-vitals
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- SvelteKit
-- Vite
-- Node.js
-- CLI
-- Markdown
-- SARIF
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

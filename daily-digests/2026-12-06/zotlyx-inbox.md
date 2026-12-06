@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Tonyfi7584/zotlyx-inbox"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Cloudflare Workers", "Durable Objects", "Cloudflare R2", "Cloudflare D1", "Cloudflare Workers AI", "Cloudflare SES", "Windows", "Chrome/Edge/Firefox"]
-=======
-title: Tonyfi7584/zotlyx-inbox
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Cloudflare Workers
-- Durable Objects
-- Cloudflare R2
-- Cloudflare D1
-- Cloudflare Workers AI
-- Cloudflare SES
-- Windows
-- Chrome/Edge/Firefox
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

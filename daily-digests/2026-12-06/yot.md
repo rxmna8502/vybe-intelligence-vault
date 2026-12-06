@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "eitaar/yot"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "Axum", "Rusqlite", "Vue 3", "SSE", "MCP", "SQLite", "REST API"]
-=======
-title: eitaar/yot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Axum
-- Rusqlite
-- Vue 3
-- SSE
-- MCP
-- SQLite
-- REST API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

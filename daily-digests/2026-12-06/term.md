@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "paumkim/term"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "CLI", "AI Agent"]
-=======
-title: paumkim/term
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- CLI
-- AI Agent
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 7
 deployment_complexity: "Low"

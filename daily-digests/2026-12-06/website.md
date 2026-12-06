@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "meetsoma/website"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Astro", "Vercel", "Markdown", "JavaScript", "HTML/CSS"]
-=======
-title: meetsoma/website
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Astro
-- Vercel
-- Markdown
-- JavaScript
-- HTML/CSS
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 4
 deployment_complexity: "Low"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "A2C-SMCP/theseus-kit"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "FastMCP", "MCP (Model Context Protocol)", "A2C-SMCP", "OAuth 2.0", "JWT", "Pydantic", "HTTPX", "uv", "pytest"]
-=======
-title: A2C-SMCP/theseus-kit
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastMCP
-- MCP (Model Context Protocol)
-- A2C-SMCP
-- OAuth 2.0
-- JWT
-- Pydantic
-- HTTPX
-- uv
-- pytest
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

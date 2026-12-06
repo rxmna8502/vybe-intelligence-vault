@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "aviskaar/zorp"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Rust", "Model Context Protocol (MCP)", "DuckDB", "LanceDB", "OpenTelemetry", "Git", "Claude Code"]
-=======
-title: aviskaar/zorp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Model Context Protocol (MCP)
-- DuckDB
-- LanceDB
-- OpenTelemetry
-- Git
-- Claude Code
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

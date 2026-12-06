@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "fahmiwol/sidix"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastAPI", "Qwen2.5-7B", "LoRA", "BM25", "vLLM", "RunPod", "Docker", "PostgreSQL", "Redis", "LangChain", "Pydantic", "IPFS", "Merkle proofs"]
-=======
-title: fahmiwol/sidix
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Qwen2.5-7B
-- LoRA
-- BM25
-- vLLM
-- RunPod
-- Docker
-- PostgreSQL
-- Redis
-- LangChain
-- Pydantic
-- IPFS
-- Merkle proofs
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

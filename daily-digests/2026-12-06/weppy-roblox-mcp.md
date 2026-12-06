@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "hope1026/weppy-roblox-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Roblox Open Cloud API", "MCP (Model Context Protocol)", "React", "Electron", "VS Code Extension API"]
-=======
-title: hope1026/weppy-roblox-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Roblox Open Cloud API
-- MCP (Model Context Protocol)
-- React
-- Electron
-- VS Code Extension API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "SupplyGraphAI/supplygraph-ai"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["A2A Protocol", "MCP Protocol", "REST API", "Python SDK", "Agentic AI", "HTS/HS Classification", "Trade Compliance"]
-=======
-title: SupplyGraphAI/supplygraph-ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- A2A Protocol
-- MCP Protocol
-- REST API
-- Python SDK
-- Agentic AI
-- HTS/HS Classification
-- Trade Compliance
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

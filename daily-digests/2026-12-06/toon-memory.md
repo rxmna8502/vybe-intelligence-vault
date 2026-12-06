@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "LuiggiVal08/toon-memory"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "AES-256-GCM Encryption", "BM25 Ranking Algorithm", "Graph-Based Memory Recall", "CLI Tools", "Git Integration"]
-=======
-title: LuiggiVal08/toon-memory
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Model Context Protocol (MCP)
-- AES-256-GCM Encryption
-- BM25 Ranking Algorithm
-- Graph-Based Memory Recall
-- CLI Tools
-- Git Integration
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

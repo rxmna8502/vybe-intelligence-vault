@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "BluesPrince/thiri-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "MCP (Model Context Protocol)", "REST API", "Csound", "TypeScript (implied by npm package)", "Docker (implied by Dockerfile mention)"]
-=======
-title: BluesPrince/thiri-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- MCP (Model Context Protocol)
-- REST API
-- Csound
-- TypeScript (implied by npm package)
-- Docker (implied by Dockerfile mention)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

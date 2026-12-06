@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ray-aqno/Toto-Wolff"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "pnpm", "Claude Code", "Anthropic API", "MCP (Model Context Protocol)", "Markdown", "YAML", "Obsidian"]
-=======
-title: ray-aqno/Toto-Wolff
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- pnpm
-- Claude Code
-- Anthropic API
-- MCP (Model Context Protocol)
-- Markdown
-- YAML
-- Obsidian
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

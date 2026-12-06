@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "stateletlab/statelet-sdk"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["gRPC", "Protocol Buffers", "Python", "Node.js", "Go", "Rust", "Java", "C++", "LangChain"]
-=======
-title: stateletlab/statelet-sdk
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- gRPC
-- Protocol Buffers
-- Python
-- Node.js
-- Go
-- Rust
-- Java
-- C++
-- LangChain
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

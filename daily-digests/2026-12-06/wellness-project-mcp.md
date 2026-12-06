@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "turnnoblindeye/wellness-project-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Model Context Protocol (MCP)", "OAuth", "REST API", "TypeScript (implied by MCP server)", "React (implied by UI components)", "Node.js (implied by server-side logic)"]
-=======
-title: turnnoblindeye/wellness-project-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Model Context Protocol (MCP)
-- OAuth
-- REST API
-- TypeScript (implied by MCP server)
-- React (implied by UI components)
-- Node.js (implied by server-side logic)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Low"

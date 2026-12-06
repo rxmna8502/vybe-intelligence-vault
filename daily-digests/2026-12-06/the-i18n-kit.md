@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "fabkho/the-i18n-kit"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "CLI", "GitHub Actions", "GitLab CI", "LLM Integration (OpenAI, Anthropic, Google)", "JSON/PHP locale formats"]
-=======
-title: fabkho/the-i18n-kit
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- CLI
-- GitHub Actions
-- GitLab CI
-- LLM Integration (OpenAI, Anthropic, Google)
-- JSON/PHP locale formats
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

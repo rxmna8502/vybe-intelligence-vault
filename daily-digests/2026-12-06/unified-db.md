@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "hankamarvanova/unified-db"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Swift", "Apple Silicon", "SQLite", "GPU Acceleration", "macOS"]
-=======
-title: hankamarvanova/unified-db
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Swift
-- Apple Silicon
-- SQLite
-- GPU Acceleration
-- macOS
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 5
 deployment_complexity: "Low"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "oomol-lab/wanta"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Electron", "OpenCode", "Node.js", "React", "OpenConnector", "SSE (Server-Sent Events)", "HTTP APIs"]
-=======
-title: oomol-lab/wanta
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Electron
-- OpenCode
-- Node.js
-- React
-- OpenConnector
-- SSE (Server-Sent Events)
-- HTTP APIs
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

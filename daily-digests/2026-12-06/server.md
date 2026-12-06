@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "fowoco/server"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Java", "Spring Boot", "PostgreSQL", "JPA", "Flyway", "JWT", "Swagger/OpenAPI", "H2 Database", "Gradle", "Transactional Outbox Pattern"]
-=======
-title: fowoco/server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java
-- Spring Boot
-- PostgreSQL
-- JPA
-- Flyway
-- JWT
-- Swagger/OpenAPI
-- H2 Database
-- Gradle
-- Transactional Outbox Pattern
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

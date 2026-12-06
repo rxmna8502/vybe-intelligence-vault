@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "arpan10000/simple-rag-pipeline-demo"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Chroma DB", "Grok LLM", "Python", "Jupyter Notebook", "Desktop Application"]
-=======
-title: arpan10000/simple-rag-pipeline-demo
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Chroma DB
-- Grok LLM
-- Python
-- Jupyter Notebook
-- Desktop Application
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 8
 deployment_complexity: "Low"

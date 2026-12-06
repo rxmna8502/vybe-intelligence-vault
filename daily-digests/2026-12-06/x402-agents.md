@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "enrichgateagent-png/x402-agents"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastAPI", "Turso (libSQL)", "TypeScript", "Tailwind CSS", "MCP (Model Context Protocol)", "npm", "Vercel"]
-=======
-title: enrichgateagent-png/x402-agents
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Turso (libSQL)
-- TypeScript
-- Tailwind CSS
-- MCP (Model Context Protocol)
-- npm
-- Vercel
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

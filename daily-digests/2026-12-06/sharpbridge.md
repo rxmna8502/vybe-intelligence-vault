@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "gang2k-coder/SharpBridge"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", ".NET 10", "Debug Adapter Protocol (DAP)", "Model Context Protocol (MCP)", "SharpDbg", "ICorDebug"]
-=======
-title: gang2k-coder/SharpBridge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- .NET 10
-- Debug Adapter Protocol (DAP)
-- Model Context Protocol (MCP)
-- SharpDbg
-- ICorDebug
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "shinpr/sub-agents-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "CLI Tools (Cursor, Claude Code, Codex, Gemini CLI, Grok Build)", "Markdown"]
-=======
-title: shinpr/sub-agents-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Model Context Protocol (MCP)
-- CLI Tools (Cursor, Claude Code, Codex, Gemini CLI, Grok Build)
-- Markdown
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

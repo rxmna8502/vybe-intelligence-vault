@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Proxy-Phaethon/theseus"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Small Language Models (SLM)", "Chaos (research environment framework)", "Natural Language Processing (NLP)", "Deterministic computation systems"]
-=======
-title: Proxy-Phaethon/theseus
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Small Language Models (SLM)
-- Chaos (research environment framework)
-- Natural Language Processing (NLP)
-- Deterministic computation systems
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 7
 deployment_complexity: "Medium"

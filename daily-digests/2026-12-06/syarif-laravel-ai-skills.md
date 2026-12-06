@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "soden46/syarif-laravel-ai-skills"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Laravel", "JavaScript", "Node.js", "Playwright", "MCP (Model Context Protocol)", "Markdown", "Claude Code", "Codex", "Agent Skills Framework"]
-=======
-title: soden46/syarif-laravel-ai-skills
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Laravel
-- JavaScript
-- Node.js
-- Playwright
-- MCP (Model Context Protocol)
-- Markdown
-- Claude Code
-- Codex
-- Agent Skills Framework
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

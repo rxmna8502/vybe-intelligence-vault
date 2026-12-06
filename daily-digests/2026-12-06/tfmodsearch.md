@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "SantyagoSeaman/tfmodsearch"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Model Context Protocol (MCP)", "BM25", "Semantic Embeddings", "PyPI", "uv", "BAAI/bge-base-en-v1.5", "Terraform", "AWS"]
-=======
-title: SantyagoSeaman/tfmodsearch
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Model Context Protocol (MCP)
-- BM25
-- Semantic Embeddings
-- PyPI
-- uv
-- BAAI/bge-base-en-v1.5
-- Terraform
-- AWS
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

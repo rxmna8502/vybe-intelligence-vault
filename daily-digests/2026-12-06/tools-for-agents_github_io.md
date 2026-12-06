@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tools-for-agents/tools-for-agents.github.io"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["HTML", "JavaScript", "GitHub Actions", "MCP (Model Context Protocol)", "YAML"]
-=======
-title: tools-for-agents/tools-for-agents.github.io
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- HTML
-- JavaScript
-- GitHub Actions
-- MCP (Model Context Protocol)
-- YAML
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Low"

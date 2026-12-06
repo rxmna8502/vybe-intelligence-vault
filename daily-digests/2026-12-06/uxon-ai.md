@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "alexpilotto/uxon-ai"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Claude Skills", "MCP (Model Context Protocol)", "API Integration", "A/B Testing", "Conversion Rate Optimization (CRO)", "First-Party Attribution", "GTM (Google Tag Manager)", "GA4 (Google Analytics 4)", "Meta Pixel"]
-=======
-title: alexpilotto/uxon-ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Claude Skills
-- MCP (Model Context Protocol)
-- API Integration
-- A/B Testing
-- Conversion Rate Optimization (CRO)
-- First-Party Attribution
-- GTM (Google Tag Manager)
-- GA4 (Google Analytics 4)
-- Meta Pixel
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Low"

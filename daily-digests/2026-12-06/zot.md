@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "patriceckhart/zot"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "JSON-RPC", "OAuth", "CLI", "TUI", "HTTP/HTTPS Proxy", "SHA-256 Verification"]
-=======
-title: patriceckhart/zot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- JSON-RPC
-- OAuth
-- CLI
-- TUI
-- HTTP/HTTPS Proxy
-- SHA-256 Verification
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

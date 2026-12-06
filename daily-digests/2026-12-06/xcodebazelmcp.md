@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "XcodeBazelMCP/XcodeBazelMCP"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Bazel", "Bazelisk", "Model Context Protocol (MCP)", "LLDB", "Swift Package Manager", "Xcode", "Python (for optional device tools)"]
-=======
-title: XcodeBazelMCP/XcodeBazelMCP
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Bazel
-- Bazelisk
-- Model Context Protocol (MCP)
-- LLDB
-- Swift Package Manager
-- Xcode
-- Python (for optional device tools)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

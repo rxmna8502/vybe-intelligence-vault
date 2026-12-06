@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dinglebear-ai/yarr"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "JavaScript", "TypeScript", "MCP (Model Context Protocol)", "CLI", "REST API", "Docker"]
-=======
-title: dinglebear-ai/yarr
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- JavaScript
-- TypeScript
-- MCP (Model Context Protocol)
-- CLI
-- REST API
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

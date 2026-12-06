@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "clidey/whodb"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "TypeScript", "React", "Docker", "PostgreSQL", "MySQL", "SQLite", "MongoDB", "Redis", "Elasticsearch"]
-=======
-title: clidey/whodb
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- TypeScript
-- React
-- Docker
-- PostgreSQL
-- MySQL
-- SQLite
-- MongoDB
-- Redis
-- Elasticsearch
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "guxiong108-beep/technical-ppt-builder"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "PowerPoint (PPTX) manipulation", "AI Agent frameworks", "Workflow automation", "Mermaid.js (for diagrams)"]
-=======
-title: guxiong108-beep/technical-ppt-builder
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- PowerPoint (PPTX) manipulation
-- AI Agent frameworks
-- Workflow automation
-- Mermaid.js (for diagrams)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 5
 deployment_complexity: "Medium"

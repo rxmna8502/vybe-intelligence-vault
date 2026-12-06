@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "gensecaihq/Wazuh-MCP-Server"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Docker", "FastAPI", "Wazuh API", "Elasticsearch/OpenSearch", "Model Context Protocol (MCP)", "Redis", "JWT", "GitHub Actions"]
-=======
-title: gensecaihq/Wazuh-MCP-Server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Docker
-- FastAPI
-- Wazuh API
-- Elasticsearch/OpenSearch
-- Model Context Protocol (MCP)
-- Redis
-- JWT
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

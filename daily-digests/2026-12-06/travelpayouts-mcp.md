@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "theYahia/travelpayouts-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "Travelpayouts API", "npm"]
-=======
-title: theYahia/travelpayouts-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Model Context Protocol (MCP)
-- Travelpayouts API
-- npm
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 7
 deployment_complexity: "Low"

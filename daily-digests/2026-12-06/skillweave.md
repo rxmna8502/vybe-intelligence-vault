@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "LangeVC/skillweave"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Markdown", "YAML", "JSON", "MCP (Model Context Protocol)", "Capacium", "DuckDuckGo", "Serper", "Tavily", "Brave", "SerpApi", "Perplexity"]
-=======
-title: LangeVC/skillweave
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Markdown
-- YAML
-- JSON
-- MCP (Model Context Protocol)
-- Capacium
-- DuckDuckGo
-- Serper
-- Tavily
-- Brave
-- SerpApi
-- Perplexity
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

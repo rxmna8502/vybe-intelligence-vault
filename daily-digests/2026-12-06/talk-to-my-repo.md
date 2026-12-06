@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Mxnrxjj/talk-to-my-repo"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "pgvector", "Gemini 2.5 Flash", "Voyage AI Embeddings", "Prisma ORM", "BullMQ", "Redis", "TailwindCSS", "shadcn/ui"]
-=======
-title: Mxnrxjj/talk-to-my-repo
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js
-- React
-- TypeScript
-- PostgreSQL
-- pgvector
-- Gemini 2.5 Flash
-- Voyage AI Embeddings
-- Prisma ORM
-- BullMQ
-- Redis
-- TailwindCSS
-- shadcn/ui
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Soumyadipta2020/Utilities-Knowledge-Hub"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Flask", "LangChain", "NetworkX", "OpenRouter", "Pandas", "OpenPyXL", "Gunicorn", "python-dotenv"]
-=======
-title: Soumyadipta2020/Utilities-Knowledge-Hub
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Flask
-- LangChain
-- NetworkX
-- OpenRouter
-- Pandas
-- OpenPyXL
-- Gunicorn
-- python-dotenv
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

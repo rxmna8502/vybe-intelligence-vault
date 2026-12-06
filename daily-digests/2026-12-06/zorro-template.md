@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Noesis-Boss/zorro-template"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Zo Computer", "Ollama", "AstraDB", "Node.js", "Bash", "Python", "D2 (diagramming)", "OpenAI-compatible API", "gemma3 (LLM)", "nomic-embed-text-v1.5 (embeddings)"]
-=======
-title: Noesis-Boss/zorro-template
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Zo Computer
-- Ollama
-- AstraDB
-- Node.js
-- Bash
-- Python
-- D2 (diagramming)
-- OpenAI-compatible API
-- gemma3 (LLM)
-- nomic-embed-text-v1.5 (embeddings)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

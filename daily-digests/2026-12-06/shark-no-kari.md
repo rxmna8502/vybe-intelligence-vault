@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "HaiNick/Shark-no-Kari"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastMCP", "Scrapling", "CloakBrowser", "Camoufox", "Docker", "Caddy", "Pocket ID (OIDC)", "JWT", "GitHub Actions"]
-=======
-title: HaiNick/Shark-no-Kari
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastMCP
-- Scrapling
-- CloakBrowser
-- Camoufox
-- Docker
-- Caddy
-- Pocket ID (OIDC)
-- JWT
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

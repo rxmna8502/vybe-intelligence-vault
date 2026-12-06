@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Yash-srivastav16/Sprint-Pulse"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "React", "Node.js", "Next.js", "Supabase", "PostgreSQL", "OpenAI API", "Model Context Protocol (MCP)", "Docker", "WebVTT (for transcript parsing)"]
-=======
-title: Yash-srivastav16/Sprint-Pulse
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Node.js
-- Next.js
-- Supabase
-- PostgreSQL
-- OpenAI API
-- Model Context Protocol (MCP)
-- Docker
-- WebVTT (for transcript parsing)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

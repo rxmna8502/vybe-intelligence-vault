@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "debasish3807-afk/sona-ai-os"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["GitHub Actions", "Python", "Ruff", "Mypy", "Pytest", "Docker"]
-=======
-title: debasish3807-afk/sona-ai-os
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- GitHub Actions
-- Python
-- Ruff
-- Mypy
-- Pytest
-- Docker
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 5
 deployment_complexity: "Low"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dhamma-seeker/tripitaka-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastMCP", "PostgreSQL", "pgvector", "sentence-transformers", "Docker", "SQLite", "FastAPI"]
-=======
-title: dhamma-seeker/tripitaka-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastMCP
-- PostgreSQL
-- pgvector
-- sentence-transformers
-- Docker
-- SQLite
-- FastAPI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

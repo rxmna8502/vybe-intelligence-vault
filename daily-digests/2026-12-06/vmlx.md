@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jjang-ai/vmlx"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "MLX", "PyTorch", "Metal", "Electron", "FastAPI", "HuggingFace Transformers", "JANG Quantization", "OpenAI SDK", "Anthropic SDK"]
-=======
-title: jjang-ai/vmlx
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MLX
-- PyTorch
-- Metal
-- Electron
-- FastAPI
-- HuggingFace Transformers
-- JANG Quantization
-- OpenAI SDK
-- Anthropic SDK
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

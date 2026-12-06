@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jsuzanne/stigix"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Docker", "Scapy", "Python", "React", "Node.js", "JWT Authentication", "WebSockets", "VyOS API", "Cloudflare Workers"]
-=======
-title: jsuzanne/stigix
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Docker
-- Scapy
-- Python
-- React
-- Node.js
-- JWT Authentication
-- WebSockets
-- VyOS API
-- Cloudflare Workers
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

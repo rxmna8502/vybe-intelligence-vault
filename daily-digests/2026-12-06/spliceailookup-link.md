@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "berntpopp/spliceailookup-link"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python 3.12+", "FastAPI", "MCP (Model Context Protocol)", "Ensembl VEP REST API", "SpliceAI Lookup (Broad Institute)", "Streamable HTTP", "Docker", "CI/CD (GitHub Actions)"]
-=======
-title: berntpopp/spliceailookup-link
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.12+
-- FastAPI
-- MCP (Model Context Protocol)
-- Ensembl VEP REST API
-- SpliceAI Lookup (Broad Institute)
-- Streamable HTTP
-- Docker
-- CI/CD (GitHub Actions)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

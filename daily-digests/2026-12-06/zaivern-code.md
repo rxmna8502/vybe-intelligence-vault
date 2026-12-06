@@ -1,39 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tacyan/zaivern-code"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "TypeScript", "TSX", "Vue", "Svelte", "Kotlin", "Zig", "TOML", "GraphQL", "Terraform", "Dart", "Elixir", "Nix", "Solidity", "Dockerfile", "CUE", "KDL", "Dhall", "COBOL", "Apex", "sed", "V"]
-=======
-title: tacyan/zaivern-code
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- TypeScript
-- TSX
-- Vue
-- Svelte
-- Kotlin
-- Zig
-- TOML
-- GraphQL
-- Terraform
-- Dart
-- Elixir
-- Nix
-- Solidity
-- Dockerfile
-- CUE
-- KDL
-- Dhall
-- COBOL
-- Apex
-- sed
-- V
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

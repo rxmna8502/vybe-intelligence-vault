@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rynl3571/Vault-Session"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "AES-256-GCM", "Browser Extensions", "Windows 10/11"]
-=======
-title: rynl3571/Vault-Session
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- AES-256-GCM
-- Browser Extensions
-- Windows 10/11
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 4
 deployment_complexity: "Low"

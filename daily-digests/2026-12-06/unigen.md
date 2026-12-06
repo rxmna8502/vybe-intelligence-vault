@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "masol/unigen"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Electron", "LLM (Large Language Models)", "SQLite", "LanceDB", "OpenTelemetry", "Python (for workflow execution)", "DAG (Directed Acyclic Graph) for workflow planning"]
-=======
-title: masol/unigen
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Electron
-- LLM (Large Language Models)
-- SQLite
-- LanceDB
-- OpenTelemetry
-- Python (for workflow execution)
-- DAG (Directed Acyclic Graph) for workflow planning
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

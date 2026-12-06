@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Xquik-dev/x-twitter-scraper"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "JavaScript", "REST API", "MCP (Model Context Protocol)", "Webhooks", "OAuth 2.1", "SDKs (TypeScript, Python, Go, Ruby, Java, Kotlin, C#, PHP)", "OpenAPI", "Node.js"]
-=======
-title: Xquik-dev/x-twitter-scraper
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- JavaScript
-- REST API
-- MCP (Model Context Protocol)
-- Webhooks
-- OAuth 2.1
-- SDKs (TypeScript, Python, Go, Ruby, Java, Kotlin, C#, PHP)
-- OpenAPI
-- Node.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

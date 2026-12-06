@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "brandikun/steam-storefront-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "Model Context Protocol (MCP)", "TypeScript"]
-=======
-title: brandikun/steam-storefront-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- Model Context Protocol (MCP)
-- TypeScript
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

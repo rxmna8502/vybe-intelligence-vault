@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "nathas6674/Zero-code"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Java", "LangGraph4j", "AI Agents", "Local Database", "Windows Installer"]
-=======
-title: nathas6674/Zero-code
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java
-- LangGraph4j
-- AI Agents
-- Local Database
-- Windows Installer
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 5
 deployment_complexity: "Medium"

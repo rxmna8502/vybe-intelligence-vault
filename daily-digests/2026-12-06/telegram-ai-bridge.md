@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "AliceLJY/telegram-ai-bridge"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Bun Runtime", "Telegram Bot API", "Claude Code SDK", "Codex SDK", "Gemini CLI", "SQLite", "Redis", "HTTP/JSON Envelope Protocol (A2A-TG)", "Docker"]
-=======
-title: AliceLJY/telegram-ai-bridge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Bun Runtime
-- Telegram Bot API
-- Claude Code SDK
-- Codex SDK
-- Gemini CLI
-- SQLite
-- Redis
-- HTTP/JSON Envelope Protocol (A2A-TG)
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

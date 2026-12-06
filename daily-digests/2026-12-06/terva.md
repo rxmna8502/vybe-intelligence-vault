@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "terva-sh/terva"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "Model Context Protocol (MCP)", "JSON-RPC", "Docker", "Telegram/Discord APIs", "OAuth", "React (for web UI)", "Bash", "Git"]
-=======
-title: terva-sh/terva
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Model Context Protocol (MCP)
-- JSON-RPC
-- Docker
-- Telegram/Discord APIs
-- OAuth
-- React (for web UI)
-- Bash
-- Git
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

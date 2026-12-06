@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "vultisig/vultisig-sdk"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "WebAssembly (WASM)", "MPC (Multi-Party Computation)", "Blockchain SDKs (Bitcoin, Ethereum, Cosmos, Solana, etc.)", "REST APIs (THORChain, 1inch, KyberSwap, LiFi, CoinGecko)", "QR Code Pairing", "Node.js", "CLI Tools"]
-=======
-title: vultisig/vultisig-sdk
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- WebAssembly (WASM)
-- MPC (Multi-Party Computation)
-- Blockchain SDKs (Bitcoin, Ethereum, Cosmos, Solana, etc.)
-- REST APIs (THORChain, 1inch, KyberSwap, LiFi, CoinGecko)
-- QR Code Pairing
-- Node.js
-- CLI Tools
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

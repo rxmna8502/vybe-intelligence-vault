@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sagar0163/upaya-jivika"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastAPI", "Supabase", "NVIDIA NIM", "Groq", "Gemini Flash", "Mistral", "OpenRouter", "DuckDuckGo API", "Jina AI Reader", "Firecrawl", "GitHub API", "HuggingFace Datasets", "Playwright", "Payoneer API"]
-=======
-title: sagar0163/upaya-jivika
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Supabase
-- NVIDIA NIM
-- Groq
-- Gemini Flash
-- Mistral
-- OpenRouter
-- DuckDuckGo API
-- Jina AI Reader
-- Firecrawl
-- GitHub API
-- HuggingFace Datasets
-- Playwright
-- Payoneer API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

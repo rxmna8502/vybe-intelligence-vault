@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "gitaarik/telecoder"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Claude Code SDK", "Telegram Bot API (Grammy)", "Node.js", "Reddit API", "Medium API (via Freedium)", "Groq Whisper (voice transcription)", "OpenAI TTS", "FFmpeg", "YT-DLP"]
-=======
-title: gitaarik/telecoder
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Claude Code SDK
-- Telegram Bot API (Grammy)
-- Node.js
-- Reddit API
-- Medium API (via Freedium)
-- Groq Whisper (voice transcription)
-- OpenAI TTS
-- FFmpeg
-- YT-DLP
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

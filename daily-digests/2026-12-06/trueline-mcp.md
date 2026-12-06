@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rjkaes/trueline-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Bun", "Model Context Protocol (MCP)", "AST (Abstract Syntax Tree)", "Node.js"]
-=======
-title: rjkaes/trueline-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- Model Context Protocol (MCP)
-- AST (Abstract Syntax Tree)
-- Node.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

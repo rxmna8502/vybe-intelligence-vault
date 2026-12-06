@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sevn-bot/sevn"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Agentic AI", "Modular Architecture", "Customizable Logic"]
-=======
-title: sevn-bot/sevn
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Agentic AI
-- Modular Architecture
-- Customizable Logic
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 7
 deployment_complexity: "Medium"

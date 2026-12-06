@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "hua226529-ctrl/sub2api-account-scheduler"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Go", "SQLite", "Vue.js", "Docker", "Docker Compose", "Caddy", "AES-256-GCM", "HTTPS", "CI/CD"]
-=======
-title: hua226529-ctrl/sub2api-account-scheduler
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- SQLite
-- Vue.js
-- Docker
-- Docker Compose
-- Caddy
-- AES-256-GCM
-- HTTPS
-- CI/CD
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

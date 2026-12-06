@@ -1,34 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "PierreTsia/workout-app"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["React 19", "TypeScript", "Supabase", "Tailwind CSS", "MCP (Model Context Protocol)", "Gemini AI", "PostgreSQL", "Edge Functions", "Jotai", "TanStack Query", "shadcn/ui", "Recharts", "dnd-kit", "react-i18next", "Resend", "Vite", "Workbox"]
-=======
-title: PierreTsia/workout-app
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- React 19
-- TypeScript
-- Supabase
-- Tailwind CSS
-- MCP (Model Context Protocol)
-- Gemini AI
-- PostgreSQL
-- Edge Functions
-- Jotai
-- TanStack Query
-- shadcn/ui
-- Recharts
-- dnd-kit
-- react-i18next
-- Resend
-- Vite
-- Workbox
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

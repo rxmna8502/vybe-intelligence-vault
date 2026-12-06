@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sesori-ai/sesori_apps_monorepo"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Dart", "Flutter", "WebSocket", "X25519", "XChaCha20-Poly1305", "Pure Dart", "Cryptography", "Mobile (iOS/Android)", "CLI"]
-=======
-title: sesori-ai/sesori_apps_monorepo
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Dart
-- Flutter
-- WebSocket
-- X25519
-- XChaCha20-Poly1305
-- Pure Dart
-- Cryptography
-- Mobile (iOS/Android)
-- CLI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "1nuoiscute/Taishan-RK3566-Skill"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "OpenCV", "V4L2", "UART", "GPIO", "RKNN", "Linux", "Shell Scripting", "Codex API", "Claude Code API"]
-=======
-title: 1nuoiscute/Taishan-RK3566-Skill
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- OpenCV
-- V4L2
-- UART
-- GPIO
-- RKNN
-- Linux
-- Shell Scripting
-- Codex API
-- Claude Code API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

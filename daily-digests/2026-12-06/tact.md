@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "clabby/tact"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Rust", "TUI (Terminal User Interface)", "TOML (Configuration)", "SQLite (Memory Storage)", "Bun (Frontend Development)", "Nanocodex (Agent Framework)"]
-=======
-title: clabby/tact
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- TUI (Terminal User Interface)
-- TOML (Configuration)
-- SQLite (Memory Storage)
-- Bun (Frontend Development)
-- Nanocodex (Agent Framework)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

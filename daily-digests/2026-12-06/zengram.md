@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ZenSystemAI/Zengram"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["PostgreSQL", "pgvector", "Node.js", "Docker", "TypeScript", "MCP (Model Context Protocol)", "REST API", "Full-text search", "Vector search", "Entity graph retrieval", "Cross-encoder reranking"]
-=======
-title: ZenSystemAI/Zengram
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PostgreSQL
-- pgvector
-- Node.js
-- Docker
-- TypeScript
-- MCP (Model Context Protocol)
-- REST API
-- Full-text search
-- Vector search
-- Entity graph retrieval
-- Cross-encoder reranking
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

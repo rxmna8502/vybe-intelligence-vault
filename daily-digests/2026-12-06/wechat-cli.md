@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "r266-tech/wechat-cli"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "SQLite/WCDB", "macOS", "Windows", "CLI", "JSON/JSONL", "ASR (Automatic Speech Recognition)", "Bash/PowerShell (installation scripts)"]
-=======
-title: r266-tech/wechat-cli
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- SQLite/WCDB
-- macOS
-- Windows
-- CLI
-- JSON/JSONL
-- ASR (Automatic Speech Recognition)
-- Bash/PowerShell (installation scripts)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

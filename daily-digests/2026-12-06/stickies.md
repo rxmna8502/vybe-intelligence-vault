@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dumbspacecookie/stickies"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "SQLite", "Model Context Protocol (MCP)", "TypeScript (implied by Node.js ecosystem)", "Git"]
-=======
-title: dumbspacecookie/stickies
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- SQLite
-- Model Context Protocol (MCP)
-- TypeScript (implied by Node.js ecosystem)
-- Git
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

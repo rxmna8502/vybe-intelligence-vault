@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jeevesh2515/voxflow-voice-agent"
 content_type: "repo"
 engine: "v2"
 category: "SaaS Template"
 tech_stack: ["Next.js 14", "FastAPI", "Python 3.12", "Supabase (Postgres)", "Tailwind CSS", "Whisper STT", "Groq LLM (Llama 3.1)", "Edge-TTS", "WebSockets", "Docker", "Vercel"]
-=======
-title: jeevesh2515/voxflow-voice-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js 14
-- FastAPI
-- Python 3.12
-- Supabase (Postgres)
-- Tailwind CSS
-- Whisper STT
-- Groq LLM (Llama 3.1)
-- Edge-TTS
-- WebSockets
-- Docker
-- Vercel
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

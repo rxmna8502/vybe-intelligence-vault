@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "coreyone/software-maestro"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["AI IDE Integration", "Agent Orchestration", "Product Lifecycle Management", "Design Systems", "Software Engineering Governance", "API Design", "Security Protocols", "Telemetry and Observability"]
-=======
-title: coreyone/software-maestro
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- AI IDE Integration
-- Agent Orchestration
-- Product Lifecycle Management
-- Design Systems
-- Software Engineering Governance
-- API Design
-- Security Protocols
-- Telemetry and Observability
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

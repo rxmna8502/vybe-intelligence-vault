@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ForYourHelpAI101/skill-router-g6"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "RAG (Retrieval-Augmented Generation)", "BM25", "Thompson Sampling", "DPP (Determinantal Point Process)", "Beta Posteriors"]
-=======
-title: ForYourHelpAI101/skill-router-g6
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- RAG (Retrieval-Augmented Generation)
-- BM25
-- Thompson Sampling
-- DPP (Determinantal Point Process)
-- Beta Posteriors
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

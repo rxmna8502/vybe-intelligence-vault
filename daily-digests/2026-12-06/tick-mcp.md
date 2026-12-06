@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Cocabadger/tick-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "Docker", "Railway/Render/Fly.io (for remote deployment)", "Claude Desktop", "Claude Code", "claude.ai"]
-=======
-title: Cocabadger/tick-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- Docker
-- Railway/Render/Fly.io (for remote deployment)
-- Claude Desktop
-- Claude Code
-- claude.ai
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

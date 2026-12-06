@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "introfini/ZotSeek"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Transformers.js", "Zotero Plugin API", "SQLite", "Hugging Face Models", "MCP (Model Context Protocol)", "Node.js"]
-=======
-title: introfini/ZotSeek
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Transformers.js
-- Zotero Plugin API
-- SQLite
-- Hugging Face Models
-- MCP (Model Context Protocol)
-- Node.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Low"

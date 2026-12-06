@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "GBOYEE/xander-operator"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Playwright", "LLM (OpenAI/Ollama)", "Chroma/FAISS (vector DB)", "SQLite", "HTML/CSS (reporting)", "CLI", "GitHub Actions (CI)"]
-=======
-title: GBOYEE/xander-operator
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Playwright
-- LLM (OpenAI/Ollama)
-- Chroma/FAISS (vector DB)
-- SQLite
-- HTML/CSS (reporting)
-- CLI
-- GitHub Actions (CI)
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

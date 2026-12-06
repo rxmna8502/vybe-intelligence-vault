@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "lost-rob0t/zara"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["NixOS", "Python", "Whisper", "CLI", "Natural Language Processing"]
-=======
-title: lost-rob0t/zara
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- NixOS
-- Python
-- Whisper
-- CLI
-- Natural Language Processing
->>>>>>> Stashed changes
 quality_score: 4
 rag_relevance: 3
 deployment_complexity: "Medium"

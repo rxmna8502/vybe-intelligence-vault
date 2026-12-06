@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ValueArchitectsAI/sop-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "RFC 2119", "Markdown"]
-=======
-title: ValueArchitectsAI/sop-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- RFC 2119
-- Markdown
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

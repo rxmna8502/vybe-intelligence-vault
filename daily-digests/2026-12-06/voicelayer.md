@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "EtanHey/voicelayer"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Bun", "Swift", "Model Context Protocol (MCP)", "whisper.cpp", "edge-tts", "Silero VAD", "SOCAT", "SwiftUI", "ONNX Runtime"]
-=======
-title: EtanHey/voicelayer
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- Swift
-- Model Context Protocol (MCP)
-- whisper.cpp
-- edge-tts
-- Silero VAD
-- SOCAT
-- SwiftUI
-- ONNX Runtime
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

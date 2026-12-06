@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "gebruder/wirken"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "Ed25519", "Cap'n Proto", "XChaCha20-Poly1305", "Docker", "gVisor", "Wasm", "OpenTelemetry", "Datadog", "Splunk", "Microsoft Sentinel", "Mermaid (for diagrams)"]
-=======
-title: gebruder/wirken
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Ed25519
-- Cap'n Proto
-- XChaCha20-Poly1305
-- Docker
-- gVisor
-- Wasm
-- OpenTelemetry
-- Datadog
-- Splunk
-- Microsoft Sentinel
-- Mermaid (for diagrams)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "soyona/x-to-xhs"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["React", "Vite", "Node.js", "JavaScript", "ESM", "Undici", "Gemini API", "Groq API", "Zhipu GLM", "SiliconFlow", "OpenRouter"]
-=======
-title: soyona/x-to-xhs
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- React
-- Vite
-- Node.js
-- JavaScript
-- ESM
-- Undici
-- Gemini API
-- Groq API
-- Zhipu GLM
-- SiliconFlow
-- OpenRouter
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

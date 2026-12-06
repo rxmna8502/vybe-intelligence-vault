@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "vineela49/v0-ai-emotional-assistant"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "Next.js", "React", "JavaScript", "Web UI/UX"]
-=======
-title: vineela49/v0-ai-emotional-assistant
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Next.js
-- React
-- JavaScript
-- Web UI/UX
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 3
 deployment_complexity: "Medium"

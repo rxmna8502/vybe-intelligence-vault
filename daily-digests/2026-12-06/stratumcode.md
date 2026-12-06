@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "iiishop/StratumCode"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Vue 3", "Vite", "pywebview", "Language Server Protocol (LSP)", "Model Context Protocol (MCP)", "OpenAI API", "Node.js", "TypeScript"]
-=======
-title: iiishop/StratumCode
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Vue 3
-- Vite
-- pywebview
-- Language Server Protocol (LSP)
-- Model Context Protocol (MCP)
-- OpenAI API
-- Node.js
-- TypeScript
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rbutera/wordle-agent"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Bun", "TypeScript", "Bun.WebView", "Hurdle (constraint solver)", "WebKit/Chrome DevTools Protocol"]
-=======
-title: rbutera/wordle-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Bun
-- TypeScript
-- Bun.WebView
-- Hurdle (constraint solver)
-- WebKit/Chrome DevTools Protocol
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

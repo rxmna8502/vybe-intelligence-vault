@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "TamaruNorio/UTR_RAG"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Markdown", "Git/GitHub", "Python", "TCP/IP", "USB/COM", "UHF RFID Protocol"]
-=======
-title: TamaruNorio/UTR_RAG
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Markdown
-- Git/GitHub
-- Python
-- TCP/IP
-- USB/COM
-- UHF RFID Protocol
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

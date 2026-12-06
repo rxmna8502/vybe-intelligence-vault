@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "avivsinai/telclaude"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "Docker", "Telegram Bot API", "Claude Code", "Codex CLI", "MCP (Model Context Protocol)", "TOTP (Time-based One-Time Password)", "Octokit (GitHub API)", "SQLite (for memory storage)"]
-=======
-title: avivsinai/telclaude
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Docker
-- Telegram Bot API
-- Claude Code
-- Codex CLI
-- MCP (Model Context Protocol)
-- TOTP (Time-based One-Time Password)
-- Octokit (GitHub API)
-- SQLite (for memory storage)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

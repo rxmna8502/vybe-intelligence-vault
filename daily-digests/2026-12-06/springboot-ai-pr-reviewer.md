@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rajeshkawali/Springboot-ai-pr-reviewer"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Java", "Spring Boot", "Spring AI", "Maven", "GitHub API", "Anthropic Claude API", "SMTP", "HTML Email", "GitHub Webhooks"]
-=======
-title: rajeshkawali/Springboot-ai-pr-reviewer
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java
-- Spring Boot
-- Spring AI
-- Maven
-- GitHub API
-- Anthropic Claude API
-- SMTP
-- HTML Email
-- GitHub Webhooks
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

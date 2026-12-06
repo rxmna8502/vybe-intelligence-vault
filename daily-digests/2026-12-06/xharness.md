@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "linearuncle/xharness"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "Electron", "Anthropic Messages API", "DeepSeek API", "Ripgrep (rg)", "Vitest", "YAML/JSON"]
-=======
-title: linearuncle/xharness
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Electron
-- Anthropic Messages API
-- DeepSeek API
-- Ripgrep (rg)
-- Vitest
-- YAML/JSON
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

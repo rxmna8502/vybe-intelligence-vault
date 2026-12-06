@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yodablocks/signal-pipeline"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "ClickHouse", "SQLite", "Dune Analytics", "Twitter/X API", "Polymarket", "Deribit Options Flow", "Hyperliquid", "Lighter (Robinhood Chain)", "Median Absolute Deviation (MAD)", "CLI", "dotenv"]
-=======
-title: yodablocks/signal-pipeline
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- ClickHouse
-- SQLite
-- Dune Analytics
-- Twitter/X API
-- Polymarket
-- Deribit Options Flow
-- Hyperliquid
-- Lighter (Robinhood Chain)
-- Median Absolute Deviation (MAD)
-- CLI
-- dotenv
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

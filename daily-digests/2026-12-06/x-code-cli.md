@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "woai3c/x-code-cli"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "OpenAI API", "Claude Code", "MCP (Model Context Protocol)", "Whisper.cpp", "Playwright"]
-=======
-title: woai3c/x-code-cli
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- OpenAI API
-- Claude Code
-- MCP (Model Context Protocol)
-- Whisper.cpp
-- Playwright
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

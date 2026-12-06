@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "4fuu/uri-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Rust", "WASM", "SQLite", "MCP (Model Context Protocol)", "ACP (Agent Communication Protocol)", "HTTP/HTTPS", "OAuth", "WebSocket"]
-=======
-title: 4fuu/uri-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- WASM
-- SQLite
-- MCP (Model Context Protocol)
-- ACP (Agent Communication Protocol)
-- HTTP/HTTPS
-- OAuth
-- WebSocket
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

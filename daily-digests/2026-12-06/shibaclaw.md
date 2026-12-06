@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "RikyZ90/ShibaClaw"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "PyWebView", "FastAPI", "React (WebUI)", "Docker", "MCP (Model Context Protocol)", "OAuth", "SQLite", "LangChain (optional)", "FAISS (optional)", "Sentence Transformers (optional)"]
-=======
-title: RikyZ90/ShibaClaw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- PyWebView
-- FastAPI
-- React (WebUI)
-- Docker
-- MCP (Model Context Protocol)
-- OAuth
-- SQLite
-- LangChain (optional)
-- FAISS (optional)
-- Sentence Transformers (optional)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "HillolPias/taskapi-backend"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["FastAPI", "async SQLAlchemy 2.0", "PostgreSQL", "LangChain", "LangGraph", "OpenAI (gpt-4o-mini)", "ChromaDB", "LangSmith", "Alembic", "Neon (PostgreSQL hosting)", "Render (deployment)"]
-=======
-title: HillolPias/taskapi-backend
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- FastAPI
-- async SQLAlchemy 2.0
-- PostgreSQL
-- LangChain
-- LangGraph
-- OpenAI (gpt-4o-mini)
-- ChromaDB
-- LangSmith
-- Alembic
-- Neon (PostgreSQL hosting)
-- Render (deployment)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 9
 deployment_complexity: "Medium"

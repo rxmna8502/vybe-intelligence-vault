@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "esagduyu/tiro"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastAPI", "SQLite", "ChromaDB", "Tauri", "React", "TypeScript", "Anthropic API (Claude Opus 4.6)", "OpenAI API (TTS)", "Docker", "Playwright", "pytest", "bcrypt", "nh3", "DOMPurify", "uv"]
-=======
-title: esagduyu/tiro
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- SQLite
-- ChromaDB
-- Tauri
-- React
-- TypeScript
-- Anthropic API (Claude Opus 4.6)
-- OpenAI API (TTS)
-- Docker
-- Playwright
-- pytest
-- bcrypt
-- nh3
-- DOMPurify
-- uv
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

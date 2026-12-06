@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "paulgrape/skill-auditor"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "CLI", "React/Next.js", "Jest", "npm"]
-=======
-title: paulgrape/skill-auditor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- CLI
-- React/Next.js
-- Jest
-- npm
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

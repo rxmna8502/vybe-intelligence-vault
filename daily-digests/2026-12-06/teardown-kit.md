@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "canderson-maker/teardown-kit"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "PowerShell", "POSIX (partial support)", "Standard Library (no dependencies)"]
-=======
-title: canderson-maker/teardown-kit
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- PowerShell
-- POSIX (partial support)
-- Standard Library (no dependencies)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

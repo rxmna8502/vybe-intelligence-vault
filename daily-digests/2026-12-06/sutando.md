@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sonichi/sutando"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Node.js", "Claude Code", "Gemini API", "Twilio", "Discord.py", "Telegram Bot API", "FFmpeg", "Tmux", "WebSockets", "TypeScript", "AG2 Space"]
-=======
-title: sonichi/sutando
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Node.js
-- Claude Code
-- Gemini API
-- Twilio
-- Discord.py
-- Telegram Bot API
-- FFmpeg
-- Tmux
-- WebSockets
-- TypeScript
-- AG2 Space
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "High"

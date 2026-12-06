@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "carlwelchdesign/supraconscious-avatar-ai"
 content_type: "repo"
 engine: "v2"
 category: "SaaS Template"
 tech_stack: ["Next.js", "Express", "PostgreSQL", "Prisma", "TypeScript", "Flutter", "OpenAI", "LangSmith", "Docker", "LangGraph", "MCP", "GraphRAG", "Stripe"]
-=======
-title: carlwelchdesign/supraconscious-avatar-ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js
-- Express
-- PostgreSQL
-- Prisma
-- TypeScript
-- Flutter
-- OpenAI
-- LangSmith
-- Docker
-- LangGraph
-- MCP
-- GraphRAG
-- Stripe
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 9
 deployment_complexity: "Medium"

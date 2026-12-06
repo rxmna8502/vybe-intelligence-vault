@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yihui504/TestVDB"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Claude Code", "Docker", "Multi-agent LLM systems", "JSON/YAML configuration", "Bash scripting", "AST parsing", "GitHub Actions (implied for CI/CD)"]
-=======
-title: yihui504/TestVDB
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Claude Code
-- Docker
-- Multi-agent LLM systems
-- JSON/YAML configuration
-- Bash scripting
-- AST parsing
-- GitHub Actions (implied for CI/CD)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "brunoalfabl07-dot/skill-publisher-metaforge"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "YAML", "JSON", "CLI", "Regex", "Semantic Versioning", "Markdown", "Docker"]
-=======
-title: brunoalfabl07-dot/skill-publisher-metaforge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- YAML
-- JSON
-- CLI
-- Regex
-- Semantic Versioning
-- Markdown
-- Docker
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

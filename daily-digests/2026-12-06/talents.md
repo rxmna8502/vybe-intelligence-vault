@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "otenycom/talents"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "YAML", "Markdown", "Telegram Bot API", "Git", "CI/CD (GitHub Actions)"]
-=======
-title: otenycom/talents
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- YAML
-- Markdown
-- Telegram Bot API
-- Git
-- CI/CD (GitHub Actions)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

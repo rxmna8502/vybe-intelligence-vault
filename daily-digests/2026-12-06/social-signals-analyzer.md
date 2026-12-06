@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jatinloey1598-dot/social-signals-analyzer"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Machine Learning", "Natural Language Processing (NLP)", "Behavioral Psychology", "OpenAI API", "Claude API", "YAML/JSON", "Mermaid.js", "Cross-platform (Windows, macOS, Linux, iOS, Android)"]
-=======
-title: jatinloey1598-dot/social-signals-analyzer
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Machine Learning
-- Natural Language Processing (NLP)
-- Behavioral Psychology
-- OpenAI API
-- Claude API
-- YAML/JSON
-- Mermaid.js
-- Cross-platform (Windows, macOS, Linux, iOS, Android)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 4
 deployment_complexity: "Medium"

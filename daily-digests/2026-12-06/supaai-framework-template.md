@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Shajo777/SupaAI-Framework-Template"
 content_type: "repo"
 engine: "v2"
 category: "SaaS Template"
 tech_stack: ["Supabase", "TypeScript", "AI Framework", "Enterprise Architecture"]
-=======
-title: Shajo777/SupaAI-Framework-Template
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Supabase
-- TypeScript
-- AI Framework
-- Enterprise Architecture
->>>>>>> Stashed changes
 quality_score: 4
 rag_relevance: 6
 deployment_complexity: "Medium"

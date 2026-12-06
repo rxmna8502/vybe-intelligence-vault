@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Zizka-ai/ZizkaDB"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Python", "TypeScript", "FastAPI", "PostgreSQL", "pgvector", "Qdrant", "Redis", "Next.js", "Docker", "MCP (Model Context Protocol)"]
-=======
-title: Zizka-ai/ZizkaDB
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- TypeScript
-- FastAPI
-- PostgreSQL
-- pgvector
-- Qdrant
-- Redis
-- Next.js
-- Docker
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

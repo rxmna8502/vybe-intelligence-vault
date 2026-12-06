@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "KnockOutEZ/wigolo"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "Headless Browser Automation", "BM25 (for caching)", "On-device Embeddings", "LLM Integration (Gemini, Anthropic, OpenAI, Ollama, etc.)"]
-=======
-title: KnockOutEZ/wigolo
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- Headless Browser Automation
-- BM25 (for caching)
-- On-device Embeddings
-- LLM Integration (Gemini, Anthropic, OpenAI, Ollama, etc.)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

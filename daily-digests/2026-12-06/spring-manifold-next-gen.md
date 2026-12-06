@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "doriapt53/spring-manifold-next-gen"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Java 25", "Spring Boot", "TypeScript", "Windows OS"]
-=======
-title: doriapt53/spring-manifold-next-gen
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java 25
-- Spring Boot
-- TypeScript
-- Windows OS
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 8
 deployment_complexity: "Medium"

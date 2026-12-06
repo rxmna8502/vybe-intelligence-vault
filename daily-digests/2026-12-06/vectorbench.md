@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "SitanshuA091/VectorBench"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FAISS", "Sentence Transformers", "BM25", "Reciprocal Rank Fusion", "Hugging Face Datasets"]
-=======
-title: SitanshuA091/VectorBench
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FAISS
-- Sentence Transformers
-- BM25
-- Reciprocal Rank Fusion
-- Hugging Face Datasets
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "JOSETRA44/wacon-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "Baileys (WhatsApp Web library)", "SQLite", "FTS5 (Full-Text Search)", "RAG (Retrieval-Augmented Generation)", "Long-polling", "TUI (Terminal User Interface) with neo-blessed"]
-=======
-title: JOSETRA44/wacon-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- Baileys (WhatsApp Web library)
-- SQLite
-- FTS5 (Full-Text Search)
-- RAG (Retrieval-Augmented Generation)
-- Long-polling
-- TUI (Terminal User Interface) with neo-blessed
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

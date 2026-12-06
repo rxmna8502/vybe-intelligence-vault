@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "theabbie/webpi"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Streamlit", "xterm.js", "WebSocket", "PTY (Pseudo Terminal)", "Node.js", "Gemini AI (via exa-direct provider)"]
-=======
-title: theabbie/webpi
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Streamlit
-- xterm.js
-- WebSocket
-- PTY (Pseudo Terminal)
-- Node.js
-- Gemini AI (via exa-direct provider)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

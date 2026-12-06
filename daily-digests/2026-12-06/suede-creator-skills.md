@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "JasonColapietro/suede-creator-skills"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Claude Code", "OpenAI Codex CLI", "Python", "MCP (Model Context Protocol)", "Markdown", "Bash"]
-=======
-title: JasonColapietro/suede-creator-skills
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Claude Code
-- OpenAI Codex CLI
-- Python
-- MCP (Model Context Protocol)
-- Markdown
-- Bash
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

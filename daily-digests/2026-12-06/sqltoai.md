@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "RalfHuesing/SqlToAi"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", ".NET 10", "Microsoft.Data.SqlClient", "Dapper", "System.Text.Json", "Microsoft.Extensions.DependencyInjection", "Microsoft.Extensions.Logging", "Serilog", "xUnit"]
-=======
-title: RalfHuesing/SqlToAi
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- .NET 10
-- Microsoft.Data.SqlClient
-- Dapper
-- System.Text.Json
-- Microsoft.Extensions.DependencyInjection
-- Microsoft.Extensions.Logging
-- Serilog
-- xUnit
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

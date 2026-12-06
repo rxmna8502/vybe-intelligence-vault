@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Quor-a/ZorvAI"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Kotlin", "Jetpack Compose", "Android SDK", "GeckoView", "Node.js", "Python", "Java", "Rust", "Go", "ACI (Agent Capability Interface)", "SQLite", "Sherpa-ONNX (STT/TTS)", "Mermaid.js (for diagrams)"]
-=======
-title: Quor-a/ZorvAI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Kotlin
-- Jetpack Compose
-- Android SDK
-- GeckoView
-- Node.js
-- Python
-- Java
-- Rust
-- Go
-- ACI (Agent Capability Interface)
-- SQLite
-- Sherpa-ONNX (STT/TTS)
-- Mermaid.js (for diagrams)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

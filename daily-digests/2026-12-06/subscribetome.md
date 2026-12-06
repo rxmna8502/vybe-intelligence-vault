@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "matterhornso/subscribetome"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Bun", "Ed25519 cryptography", "Node.js", "Claude Code plugin system", "Local web dashboard", "OS keychain integration"]
-=======
-title: matterhornso/subscribetome
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun
-- Ed25519 cryptography
-- Node.js
-- Claude Code plugin system
-- Local web dashboard
-- OS keychain integration
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

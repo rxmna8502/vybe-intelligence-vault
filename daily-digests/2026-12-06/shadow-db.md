@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "modarresi1913/shadow-db"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Firecrawl", "SQLite", "Qdrant", "Express", "WebSocket", "SHA-256 hashing", "DOM normalization"]
-=======
-title: modarresi1913/shadow-db
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Firecrawl
-- SQLite
-- Qdrant
-- Express
-- WebSocket
-- SHA-256 hashing
-- DOM normalization
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

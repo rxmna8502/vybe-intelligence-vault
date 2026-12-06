@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "fuzzybritches0/spit.py"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "llama.cpp", "libcairo2", "bubblewrap", "Playwright", "Markdown", "LaTeX", "AsyncIO"]
-=======
-title: fuzzybritches0/spit.py
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- llama.cpp
-- libcairo2
-- bubblewrap
-- Playwright
-- Markdown
-- LaTeX
-- AsyncIO
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 7
 deployment_complexity: "Medium"

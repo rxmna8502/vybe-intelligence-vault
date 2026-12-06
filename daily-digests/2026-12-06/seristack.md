@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "TechXploreLabs/seristack"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "YAML", "Shell Scripting", "HTTP Server", "MCP (Model Context Protocol)", "OAuth2", "Reverse Proxy Integration"]
-=======
-title: TechXploreLabs/seristack
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- YAML
-- Shell Scripting
-- HTTP Server
-- MCP (Model Context Protocol)
-- OAuth2
-- Reverse Proxy Integration
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

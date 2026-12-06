@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "syedbaqar25/SyncMind-Ai"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["React", "Vite", "Express", "PostgreSQL", "Prisma", "Redis", "BullMQ", "OpenAI Whisper", "OpenAI GPT", "Pinecone", "Cloudinary", "Resend", "Socket.io", "Tailwind CSS", "Gemini", "Node.js"]
-=======
-title: syedbaqar25/SyncMind-Ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- React
-- Vite
-- Express
-- PostgreSQL
-- Prisma
-- Redis
-- BullMQ
-- OpenAI Whisper
-- OpenAI GPT
-- Pinecone
-- Cloudinary
-- Resend
-- Socket.io
-- Tailwind CSS
-- Gemini
-- Node.js
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

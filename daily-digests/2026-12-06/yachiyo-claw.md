@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Wayne1145/yachiyo-claw"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Android (Kotlin/Java)", "TypeScript", "React Native", "LiteRT-LM", "llama.cpp", "MediaPipe", "Sherpa-ONNX", "PRoot", "Alpine Linux", "Capacitor", "MCP (Model Context Protocol)", "Live2D", "Room (Android)", "WorkManager", "Gradle", "Android Keystore"]
-=======
-title: Wayne1145/yachiyo-claw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Android (Kotlin/Java)
-- TypeScript
-- React Native
-- LiteRT-LM
-- llama.cpp
-- MediaPipe
-- Sherpa-ONNX
-- PRoot
-- Alpine Linux
-- Capacitor
-- MCP (Model Context Protocol)
-- Live2D
-- Room (Android)
-- WorkManager
-- Gradle
-- Android Keystore
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

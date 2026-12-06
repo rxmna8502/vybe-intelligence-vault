@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Codeturion/unreal-api-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "SQLite", "FTS5 (Full-Text Search)", "CI/CD (GitHub Actions)", "Unreal Engine C++ Parser"]
-=======
-title: Codeturion/unreal-api-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- SQLite
-- FTS5 (Full-Text Search)
-- CI/CD (GitHub Actions)
-- Unreal Engine C++ Parser
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Low"

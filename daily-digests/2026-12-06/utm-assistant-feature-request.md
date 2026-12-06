@@ -1,20 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Pudlowska/utm-assistant-feature-request"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["GitHub Issues", "Issue Templates", "Markdown"]
-=======
-title: Pudlowska/utm-assistant-feature-request
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- GitHub Issues
-- Issue Templates
-- Markdown
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 3
 deployment_complexity: "Low"

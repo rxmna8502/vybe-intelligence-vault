@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Lokesh-Tallapaneni/veloce"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "ASGI", "Pydantic", "Radix-tree routing", "Jinja2", "uvloop", "orjson", "httptools", "python-multipart", "multidict"]
-=======
-title: Lokesh-Tallapaneni/veloce
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- ASGI
-- Pydantic
-- Radix-tree routing
-- Jinja2
-- uvloop
-- orjson
-- httptools
-- python-multipart
-- multidict
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

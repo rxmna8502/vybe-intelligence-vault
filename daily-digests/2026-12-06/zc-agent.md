@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Harshbhargav45/zc-agent"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "Solana", "WASM", "Squads Multisig", "SHA-256", "Python (x402 Payment Gateway)", "TypeScript (Squads setup scripts)", "CLI Tools"]
-=======
-title: Harshbhargav45/zc-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Solana
-- WASM
-- Squads Multisig
-- SHA-256
-- Python (x402 Payment Gateway)
-- TypeScript (Squads setup scripts)
-- CLI Tools
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "High"

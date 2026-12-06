@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "thingctx/thingctx"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "W3C Web of Things (WoT) Thing Description", "Asyncio", "FastAPI (implicit)", "MQTT", "HTTP", "RTSP", "OpenAPI", "JSON Schema", "litellm (for LLM integration)"]
-=======
-title: thingctx/thingctx
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- W3C Web of Things (WoT) Thing Description
-- Asyncio
-- FastAPI (implicit)
-- MQTT
-- HTTP
-- RTSP
-- OpenAPI
-- JSON Schema
-- litellm (for LLM integration)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

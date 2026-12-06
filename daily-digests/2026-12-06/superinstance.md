@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "SuperInstance/SuperInstance"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Lua", "Roblox", "DeepInfra", "Cloudflare Workers", "D1 Databases", "Vectorize", "Claude Code", "Qwen", "Hermes", "Gemini", "DeepSeek", "MiniMax", "LLM Pipelines", "Semantic Search", "Procedural Generation"]
-=======
-title: SuperInstance/SuperInstance
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Lua
-- Roblox
-- DeepInfra
-- Cloudflare Workers
-- D1 Databases
-- Vectorize
-- Claude Code
-- Qwen
-- Hermes
-- Gemini
-- DeepSeek
-- MiniMax
-- LLM Pipelines
-- Semantic Search
-- Procedural Generation
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "High"

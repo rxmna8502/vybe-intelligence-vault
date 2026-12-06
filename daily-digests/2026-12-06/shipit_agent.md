@@ -1,36 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "shipiit/shipit_agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Pydantic", "LiteLLM", "Anthropic", "OpenAI", "AWS Bedrock", "Google Vertex AI", "Gemini", "Groq", "Together AI", "Ollama", "Chroma", "Qdrant", "pgvector", "Playwright", "SQLAlchemy", "PyPDF", "OpenTelemetry", "LangSmith"]
-=======
-title: shipiit/shipit_agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Pydantic
-- LiteLLM
-- Anthropic
-- OpenAI
-- AWS Bedrock
-- Google Vertex AI
-- Gemini
-- Groq
-- Together AI
-- Ollama
-- Chroma
-- Qdrant
-- pgvector
-- Playwright
-- SQLAlchemy
-- PyPDF
-- OpenTelemetry
-- LangSmith
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

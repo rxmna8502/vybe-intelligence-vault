@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "marvinrez/vibe-security-check"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Shell", "Semgrep", "Bash Scripting", "AI Agent Integration", "CI/CD"]
-=======
-title: marvinrez/vibe-security-check
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Shell
-- Semgrep
-- Bash Scripting
-- AI Agent Integration
-- CI/CD
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

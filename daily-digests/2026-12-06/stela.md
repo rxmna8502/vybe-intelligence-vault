@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "kdowding/Stela"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Svelte 5", "SvelteKit", "TypeScript", "MCP (Model Context Protocol)", "SQLite", "Node.js", "OAuth 2.1", "CSP (Content Security Policy)", "Docker"]
-=======
-title: kdowding/Stela
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Svelte 5
-- SvelteKit
-- TypeScript
-- MCP (Model Context Protocol)
-- SQLite
-- Node.js
-- OAuth 2.1
-- CSP (Content Security Policy)
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cannoneer85-svg/stratanote"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["React", "TypeScript", "Vite", "Node.js", "Express", "Socket.io", "SQLite", "Chokidar", "CodeMirror 6", "WebSockets", "Antigravity/Claude/Gemini (AI coding assistants)"]
-=======
-title: cannoneer85-svg/stratanote
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- React
-- TypeScript
-- Vite
-- Node.js
-- Express
-- Socket.io
-- SQLite
-- Chokidar
-- CodeMirror 6
-- WebSockets
-- Antigravity/Claude/Gemini (AI coding assistants)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

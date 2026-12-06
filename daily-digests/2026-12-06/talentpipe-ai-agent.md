@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Zallu4435/talentpipe-ai-agent"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["n8n", "Telegram Bot API", "Google Gemini", "Redis", "Jina AI", "Google Sheets", "Markdown"]
-=======
-title: Zallu4435/talentpipe-ai-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- n8n
-- Telegram Bot API
-- Google Gemini
-- Redis
-- Jina AI
-- Google Sheets
-- Markdown
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

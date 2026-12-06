@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "xalgorix/xalgorix"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "TypeScript", "LLM APIs (OpenAI, Anthropic, DeepSeek, etc.)", "Docker", "WebSockets", "PDF Generation", "Nmap", "Nuclei", "Httpx", "Subfinder", "Katana", "FFUF", "Gobuster", "SQLMap", "Masscan"]
-=======
-title: xalgorix/xalgorix
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- TypeScript
-- LLM APIs (OpenAI, Anthropic, DeepSeek, etc.)
-- Docker
-- WebSockets
-- PDF Generation
-- Nmap
-- Nuclei
-- Httpx
-- Subfinder
-- Katana
-- FFUF
-- Gobuster
-- SQLMap
-- Masscan
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

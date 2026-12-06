@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "a4webdev/tiacommander-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", ".NET Framework 4.8", "Siemens TIA Portal Openness API", "MCP (Model Context Protocol)", "JSON-RPC 2.0", "SQLite", "WebView2", "S7CommPlus"]
-=======
-title: a4webdev/tiacommander-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- .NET Framework 4.8
-- Siemens TIA Portal Openness API
-- MCP (Model Context Protocol)
-- JSON-RPC 2.0
-- SQLite
-- WebView2
-- S7CommPlus
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

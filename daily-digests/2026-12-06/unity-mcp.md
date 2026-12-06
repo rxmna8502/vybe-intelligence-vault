@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "IvanMurzak/Unity-MCP"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", "Unity Engine", "Model Context Protocol (MCP)", "Docker", "Node.js", "CLI", "OpenUPM"]
-=======
-title: IvanMurzak/Unity-MCP
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- Unity Engine
-- Model Context Protocol (MCP)
-- Docker
-- Node.js
-- CLI
-- OpenUPM
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

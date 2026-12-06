@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "benman1/wiggum"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Shell", "Claude Code", "Markdown", "Git", "AI-driven automation", "Verification toolchains (linters, type checkers, test suites)"]
-=======
-title: benman1/wiggum
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Shell
-- Claude Code
-- Markdown
-- Git
-- AI-driven automation
-- Verification toolchains (linters, type checkers, test suites)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

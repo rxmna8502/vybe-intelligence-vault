@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "realZachi/shotluma"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "Bun", "IndexedDB", "AI SDK", "shadcn/ui"]
-=======
-title: realZachi/shotluma
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS
-- Bun
-- IndexedDB
-- AI SDK
-- shadcn/ui
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

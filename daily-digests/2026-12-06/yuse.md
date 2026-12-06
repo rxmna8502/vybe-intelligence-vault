@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "leoakok/yuse"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "shadcn/ui", "Go 1.25", "gqlgen", "PostgreSQL 16", "OpenAI API", "NextAuth.js v5", "Docker", "Vercel", "jsPDF"]
-=======
-title: leoakok/yuse
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js 16
-- React 19
-- TypeScript
-- Tailwind CSS 4
-- shadcn/ui
-- Go 1.25
-- gqlgen
-- PostgreSQL 16
-- OpenAI API
-- NextAuth.js v5
-- Docker
-- Vercel
-- jsPDF
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

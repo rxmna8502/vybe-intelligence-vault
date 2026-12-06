@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Leisure-Auf1/Veritas-Core"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "FastAPI", "PostgreSQL", "Redis", "ChromaDB", "Event-Driven Architecture", "Docker"]
-=======
-title: Leisure-Auf1/Veritas-Core
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- PostgreSQL
-- Redis
-- ChromaDB
-- Event-Driven Architecture
-- Docker
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "High"

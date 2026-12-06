@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jhondados/vertex-ai-multi-agent-framework"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Google Vertex AI", "Gemini 1.5 Pro", "Gemini Flash", "Redis", "BigQuery", "Firestore", "ReAct", "Chain-of-Thought", "Tree-of-Thought"]
-=======
-title: jhondados/vertex-ai-multi-agent-framework
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Google Vertex AI
-- Gemini 1.5 Pro
-- Gemini Flash
-- Redis
-- BigQuery
-- Firestore
-- ReAct
-- Chain-of-Thought
-- Tree-of-Thought
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "High"

@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "worldwonderer/video-recap-skills"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FFmpeg", "Xiaomi MiMo API (ASR, VLM, TTS)", "Claude Code Plugin Framework", "JSON/Markdown-based data pipelines", "Mermaid for workflow diagrams"]
-=======
-title: worldwonderer/video-recap-skills
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FFmpeg
-- Xiaomi MiMo API (ASR, VLM, TTS)
-- Claude Code Plugin Framework
-- JSON/Markdown-based data pipelines
-- Mermaid for workflow diagrams
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

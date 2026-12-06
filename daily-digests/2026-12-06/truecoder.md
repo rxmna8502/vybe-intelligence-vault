@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Shivam583-hue/TrueCoder"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Textual (TUI framework)", "SQLite", "Docker", "OpenAI API", "Pytest", "Ruff", "GitHub Actions", "Linux", "macOS", "Windows"]
-=======
-title: Shivam583-hue/TrueCoder
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Textual (TUI framework)
-- SQLite
-- Docker
-- OpenAI API
-- Pytest
-- Ruff
-- GitHub Actions
-- Linux
-- macOS
-- Windows
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

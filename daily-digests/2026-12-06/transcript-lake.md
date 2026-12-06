@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wisent-ai/transcript-lake"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "DuckDB", "NDJSON", "Parquet", "SQL"]
-=======
-title: wisent-ai/transcript-lake
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- DuckDB
-- NDJSON
-- Parquet
-- SQL
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

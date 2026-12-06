@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "keliihall/suxiaoyou"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Rust", "JavaScript/TypeScript", "Node.js", "Tauri", "React", "Pytest", "CI/CD (GitHub Actions)"]
-=======
-title: keliihall/suxiaoyou
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Rust
-- JavaScript/TypeScript
-- Node.js
-- Tauri
-- React
-- Pytest
-- CI/CD (GitHub Actions)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "High"

@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "24kHandsome1201/tunara"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Tauri 2", "React 19", "Rust", "TypeScript 5.8", "xterm.js 6", "Zustand 5", "Vite 7", "portable-pty", "git2", "tokio"]
-=======
-title: 24kHandsome1201/tunara
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Tauri 2
-- React 19
-- Rust
-- TypeScript 5.8
-- xterm.js 6
-- Zustand 5
-- Vite 7
-- portable-pty
-- git2
-- tokio
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

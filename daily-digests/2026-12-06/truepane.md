@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "antonkarliner/truepane"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "React", "Vite", "HTML5 Canvas", "Supabase Edge Functions", "Groq API", "Tailwind CSS", "Vitest", "MCP (Model Context Protocol)"]
-=======
-title: antonkarliner/truepane
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Vite
-- HTML5 Canvas
-- Supabase Edge Functions
-- Groq API
-- Tailwind CSS
-- Vitest
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

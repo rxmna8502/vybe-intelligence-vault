@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "arikusi/supervis"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "DeepSeek API", "Claude Code", "Textual (TUI framework)", "TOML (configuration)", "Asyncio"]
-=======
-title: arikusi/supervis
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- DeepSeek API
-- Claude Code
-- Textual (TUI framework)
-- TOML (configuration)
-- Asyncio
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

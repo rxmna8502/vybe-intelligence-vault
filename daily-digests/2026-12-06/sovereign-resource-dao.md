@@ -1,39 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ovalentine964/sovereign-resource-dao"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "LangChain", "LangGraph", "FastAPI", "PyTorch", "PennyLane", "Qiskit", "Rust", "Actix-Web", "Solidity", "Hardhat", "Flutter", "Dart", "PostgreSQL", "PostGIS", "Sentinel-2", "EfficientNet-B4", "CLIP", "Telegram Bot API", "Polygon PoS", "NVIDIA NIM (Nemotron 3 Ultra)", "Oracle Cloud"]
-=======
-title: ovalentine964/sovereign-resource-dao
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- LangChain
-- LangGraph
-- FastAPI
-- PyTorch
-- PennyLane
-- Qiskit
-- Rust
-- Actix-Web
-- Solidity
-- Hardhat
-- Flutter
-- Dart
-- PostgreSQL
-- PostGIS
-- Sentinel-2
-- EfficientNet-B4
-- CLIP
-- Telegram Bot API
-- Polygon PoS
-- NVIDIA NIM (Nemotron 3 Ultra)
-- Oracle Cloud
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

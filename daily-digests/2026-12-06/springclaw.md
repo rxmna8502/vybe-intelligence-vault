@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "HhhBZzz/SpringClaw"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Java 17", "Spring Boot 3.5", "Spring AI 1.1", "Spring MVC", "Spring AOP", "MySQL 8", "Redis Stack", "RabbitMQ", "Vue 3", "Vite", "TypeScript", "Pinia", "Docker", "Docker Compose"]
-=======
-title: HhhBZzz/SpringClaw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java 17
-- Spring Boot 3.5
-- Spring AI 1.1
-- Spring MVC
-- Spring AOP
-- MySQL 8
-- Redis Stack
-- RabbitMQ
-- Vue 3
-- Vite
-- TypeScript
-- Pinia
-- Docker
-- Docker Compose
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yanchuaner/yczx_code_lab"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Git", "VS Code", "uv (Python package manager)", "Ruff (linter)", "Markdown", "Mermaid.js (diagrams)"]
-=======
-title: yanchuaner/yczx_code_lab
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Git
-- VS Code
-- uv (Python package manager)
-- Ruff (linter)
-- Markdown
-- Mermaid.js (diagrams)
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 5
 deployment_complexity: "Low"

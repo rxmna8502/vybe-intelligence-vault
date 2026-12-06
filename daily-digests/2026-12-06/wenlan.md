@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "7xuanlu/wenlan"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "TypeScript", "SQLite", "libSQL", "MCP (Model Context Protocol)", "Git", "Markdown", "Vector Embeddings", "Hybrid Retrieval", "Claude Code", "Codex", "Cursor", "Claude Desktop"]
-=======
-title: 7xuanlu/wenlan
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- TypeScript
-- SQLite
-- libSQL
-- MCP (Model Context Protocol)
-- Git
-- Markdown
-- Vector Embeddings
-- Hybrid Retrieval
-- Claude Code
-- Codex
-- Cursor
-- Claude Desktop
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

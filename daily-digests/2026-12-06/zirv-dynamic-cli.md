@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Glubiz/zirv-dynamic-cli"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "CLI", "YAML", "JSON", "TOML", "Terminal UI", "PTY", "Cross-platform"]
-=======
-title: Glubiz/zirv-dynamic-cli
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- CLI
-- YAML
-- JSON
-- TOML
-- Terminal UI
-- PTY
-- Cross-platform
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

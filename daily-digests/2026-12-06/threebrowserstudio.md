@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "SamG-Coder/ThreeBrowserStudio"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Three.js", "WebGPU", "Model Context Protocol (MCP)", "Node.js", ".NET 10", "TypeScript", "CMake", "GLTF/GLB"]
-=======
-title: SamG-Coder/ThreeBrowserStudio
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Three.js
-- WebGPU
-- Model Context Protocol (MCP)
-- Node.js
-- .NET 10
-- TypeScript
-- CMake
-- GLTF/GLB
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

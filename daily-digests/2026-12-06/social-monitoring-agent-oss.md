@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "warpdotdev/social-monitoring-agent-oss"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Node.js", "Slack API", "X (Twitter) API", "GitHub CLI", "Typefully", "Octolens", "Peec", "Google Workspace", "Warp/Oz"]
-=======
-title: warpdotdev/social-monitoring-agent-oss
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Node.js
-- Slack API
-- X (Twitter) API
-- GitHub CLI
-- Typefully
-- Octolens
-- Peec
-- Google Workspace
-- Warp/Oz
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

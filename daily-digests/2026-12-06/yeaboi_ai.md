@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dinho149/yeaboi.ai"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "LangGraph", "SQLite", "SQLite-vec", "Anthropic Claude", "OpenAI", "Google Gemini", "AWS Bedrock", "Ollama", "FastAPI", "SQLModel", "Typer", "Rich", "Faster-Whisper", "SQLite", "GitHub Actions"]
-=======
-title: dinho149/yeaboi.ai
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- LangGraph
-- SQLite
-- SQLite-vec
-- Anthropic Claude
-- OpenAI
-- Google Gemini
-- AWS Bedrock
-- Ollama
-- FastAPI
-- SQLModel
-- Typer
-- Rich
-- Faster-Whisper
-- SQLite
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Medium"

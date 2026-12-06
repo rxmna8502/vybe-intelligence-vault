@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Flightmussy/sunshine-atlas-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "Model Context Protocol (MCP)", "HTTP/JSON API", "NASA POWER", "Open-Meteo Marine"]
-=======
-title: Flightmussy/sunshine-atlas-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- Model Context Protocol (MCP)
-- HTTP/JSON API
-- NASA POWER
-- Open-Meteo Marine
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

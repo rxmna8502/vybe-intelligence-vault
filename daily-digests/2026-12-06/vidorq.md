@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Mun1to/vidorq"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "DaVinci Resolve", "MCP (Model Context Protocol)", "Remotion", "React/CSS", "Whisper", "Demucs", "Ollama", "Claude Code", "Cursor"]
-=======
-title: Mun1to/vidorq
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- DaVinci Resolve
-- MCP (Model Context Protocol)
-- Remotion
-- React/CSS
-- Whisper
-- Demucs
-- Ollama
-- Claude Code
-- Cursor
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 6
 deployment_complexity: "Medium"

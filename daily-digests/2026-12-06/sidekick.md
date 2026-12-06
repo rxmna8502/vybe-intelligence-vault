@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "geoffmcc/sidekick"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["JavaScript", "Node.js", "SQLite", "PostgreSQL", "Redis", "Qdrant", "InfluxDB", "Grafana", "Docker", "Systemd", "SSH", "MCP (Model Context Protocol)"]
-=======
-title: geoffmcc/sidekick
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- SQLite
-- PostgreSQL
-- Redis
-- Qdrant
-- InfluxDB
-- Grafana
-- Docker
-- Systemd
-- SSH
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "High"

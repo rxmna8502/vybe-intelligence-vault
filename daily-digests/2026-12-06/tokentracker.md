@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "mm7894215/TokenTracker"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "SQLite", "Electron", "React", "TypeScript", "LiteLLM", "Homebrew", "SQLite CLI"]
-=======
-title: mm7894215/TokenTracker
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- SQLite
-- Electron
-- React
-- TypeScript
-- LiteLLM
-- Homebrew
-- SQLite CLI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

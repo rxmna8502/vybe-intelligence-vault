@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "xopcai/xopc"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "React", "Electron", "Telegram Bot API", "WeChat API", "Feishu/Lark API", "pnpm", "LLM Providers (20+ supported)"]
-=======
-title: xopcai/xopc
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- React
-- Electron
-- Telegram Bot API
-- WeChat API
-- Feishu/Lark API
-- pnpm
-- LLM Providers (20+ supported)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

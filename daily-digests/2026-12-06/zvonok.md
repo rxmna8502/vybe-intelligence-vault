@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "faeton/zvonok"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastAPI", "LiveKit Agents", "Grok Voice (realtime)", "PostgreSQL", "Redis", "Docker", "SIP Trunking", "xAI API", "MCP Server", "OpenClaw"]
-=======
-title: faeton/zvonok
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- LiveKit Agents
-- Grok Voice (realtime)
-- PostgreSQL
-- Redis
-- Docker
-- SIP Trunking
-- xAI API
-- MCP Server
-- OpenClaw
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "High"

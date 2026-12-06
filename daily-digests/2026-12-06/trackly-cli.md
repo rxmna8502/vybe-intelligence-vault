@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "trackly-app/trackly-cli"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "Model Context Protocol (MCP)", "OAuth", "REST API", "CLI", "TypeScript (implied by modern JS practices)"]
-=======
-title: trackly-app/trackly-cli
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- Model Context Protocol (MCP)
-- OAuth
-- REST API
-- CLI
-- TypeScript (implied by modern JS practices)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

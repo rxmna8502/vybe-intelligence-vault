@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Mrg77/tfforge"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Go", "Terraform", "Anthropic Messages API", "Checkov", "Trivy", "TFSec", "YAML", "JSON"]
-=======
-title: Mrg77/tfforge
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Terraform
-- Anthropic Messages API
-- Checkov
-- Trivy
-- TFSec
-- YAML
-- JSON
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

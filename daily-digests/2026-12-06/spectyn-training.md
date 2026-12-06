@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "markl-a/spectyn-training"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "SQLite", "MCP (Model Context Protocol)", "Unsloth", "Axolotl", "LoRA", "CI/CD (GitHub Actions)", "JSONL", "Alpaca dataset format"]
-=======
-title: markl-a/spectyn-training
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- SQLite
-- MCP (Model Context Protocol)
-- Unsloth
-- Axolotl
-- LoRA
-- CI/CD (GitHub Actions)
-- JSONL
-- Alpaca dataset format
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

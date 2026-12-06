@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "daidaiJ/websearch-mcpserver"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Go", "SQLite", "HTTP/2", "TLS Fingerprinting", "MCP (Model Context Protocol)", "Docker", "systemd/launchd", "ModernC SQLite", "Go Modules"]
-=======
-title: daidaiJ/websearch-mcpserver
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- SQLite
-- HTTP/2
-- TLS Fingerprinting
-- MCP (Model Context Protocol)
-- Docker
-- systemd/launchd
-- ModernC SQLite
-- Go Modules
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "KazKozDev/WebOperator"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Chrome Extension (MV3)", "Node.js", "Vite", "React", "MCP (Model Context Protocol)", "Ollama", "Anthropic", "OpenAI", "Gemini", "DeepSeek", "MLX", "OpenRouter", "SiliconFlow", "xAI"]
-=======
-title: KazKozDev/WebOperator
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Chrome Extension (MV3)
-- Node.js
-- Vite
-- React
-- MCP (Model Context Protocol)
-- Ollama
-- Anthropic
-- OpenAI
-- Gemini
-- DeepSeek
-- MLX
-- OpenRouter
-- SiliconFlow
-- xAI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

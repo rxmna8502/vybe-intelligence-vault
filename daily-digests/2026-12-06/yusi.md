@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Aseubel/yusi"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Java 21", "Spring Boot 3.4.5", "LangChain4j 1.18.0", "React 19", "TypeScript", "MySQL", "Redis", "Milvus/Zilliz", "gRPC", "Protocol Buffers", "MCP (Model Context Protocol)", "JWT", "AES/GCM", "Go", "Tailwind CSS", "Zustand"]
-=======
-title: Aseubel/yusi
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java 21
-- Spring Boot 3.4.5
-- LangChain4j 1.18.0
-- React 19
-- TypeScript
-- MySQL
-- Redis
-- Milvus/Zilliz
-- gRPC
-- Protocol Buffers
-- MCP (Model Context Protocol)
-- JWT
-- AES/GCM
-- Go
-- Tailwind CSS
-- Zustand
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

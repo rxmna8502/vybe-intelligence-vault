@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ArtificialAnalysis/Stirrup"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Pydantic", "Asyncio", "Docker", "E2B Sandbox", "MCP (Model Context Protocol)", "LiteLLM", "MkDocs", "OpenAI-compatible APIs"]
-=======
-title: ArtificialAnalysis/Stirrup
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Pydantic
-- Asyncio
-- Docker
-- E2B Sandbox
-- MCP (Model Context Protocol)
-- LiteLLM
-- MkDocs
-- OpenAI-compatible APIs
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

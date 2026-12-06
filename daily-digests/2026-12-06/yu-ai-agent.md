@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "hfgwygey/yu-ai-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Java 21", "Spring Boot 3", "Spring AI", "Maven", "Vector Databases", "ReAct Framework"]
-=======
-title: hfgwygey/yu-ai-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java 21
-- Spring Boot 3
-- Spring AI
-- Maven
-- Vector Databases
-- ReAct Framework
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

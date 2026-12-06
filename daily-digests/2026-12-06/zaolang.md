@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ZaoLangAI/zaolang"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Next.js 16", "React 19", "TypeScript", "FastAPI", "Python 3.12", "PostgreSQL 17", "pgvector", "Redis", "Celery", "MinIO", "Agno AgentOS", "Tailwind CSS v4", "next-intl"]
-=======
-title: ZaoLangAI/zaolang
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js 16
-- React 19
-- TypeScript
-- FastAPI
-- Python 3.12
-- PostgreSQL 17
-- pgvector
-- Redis
-- Celery
-- MinIO
-- Agno AgentOS
-- Tailwind CSS v4
-- next-intl
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Bredrumb/TomoriBot"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Discord.js", "Bun", "PostgreSQL", "Node.js", "Python", "Docker", "ComfyUI", "KoboldCPP", "LM Studio", "vLLM"]
-=======
-title: Bredrumb/TomoriBot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Discord.js
-- Bun
-- PostgreSQL
-- Node.js
-- Python
-- Docker
-- ComfyUI
-- KoboldCPP
-- LM Studio
-- vLLM
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

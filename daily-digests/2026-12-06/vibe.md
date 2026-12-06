@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "vector-index-bench/vibe"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Apptainer/Singularity", "Slurm", "NVIDIA CUDA", "Intel MKL", "HDF5", "PyTorch", "NumPy"]
-=======
-title: vector-index-bench/vibe
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Apptainer/Singularity
-- Slurm
-- NVIDIA CUDA
-- Intel MKL
-- HDF5
-- PyTorch
-- NumPy
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

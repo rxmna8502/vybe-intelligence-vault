@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cyberlife-coder/VelesDB"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Rust", "Python", "TypeScript", "Node.js", "Docker", "WASM", "REST", "HNSW", "AVX2/NEON SIMD", "SQL-like query language (VelesQL)"]
-=======
-title: cyberlife-coder/VelesDB
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Python
-- TypeScript
-- Node.js
-- Docker
-- WASM
-- REST
-- HNSW
-- AVX2/NEON SIMD
-- SQL-like query language (VelesQL)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

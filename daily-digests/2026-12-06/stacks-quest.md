@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wkalidev/stacks-quest"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Groq", "Stacks Blockchain", "Clarity Smart Contracts", "Velar DEX", "Alex DEX", "Base2Stacks Bridge", "x402 Payments", "Hardhat", "Clarinet"]
-=======
-title: wkalidev/stacks-quest
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- Groq
-- Stacks Blockchain
-- Clarity Smart Contracts
-- Velar DEX
-- Alex DEX
-- Base2Stacks Bridge
-- x402 Payments
-- Hardhat
-- Clarinet
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

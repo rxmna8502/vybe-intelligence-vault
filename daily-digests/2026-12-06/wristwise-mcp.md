@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "allie-offsite/wristwise-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Model Context Protocol (MCP)", "OAuth 2.1 with PKCE", "HTTP/Streamable API", "Android Health Connect", "Dynamic Client Registration"]
-=======
-title: allie-offsite/wristwise-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Model Context Protocol (MCP)
-- OAuth 2.1 with PKCE
-- HTTP/Streamable API
-- Android Health Connect
-- Dynamic Client Registration
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

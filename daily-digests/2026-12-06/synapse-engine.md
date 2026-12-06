@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "LuGuBo/Synapse-Engine"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Node.js", "Model Context Protocol (MCP)", "Python", "TypeScript", "Markdown", "Gemini API", "Claude Code", "Cursor", "Windsurf"]
-=======
-title: LuGuBo/Synapse-Engine
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- Model Context Protocol (MCP)
-- Python
-- TypeScript
-- Markdown
-- Gemini API
-- Claude Code
-- Cursor
-- Windsurf
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jmagar/soma"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "MCP (Model Context Protocol)", "REST API", "Streamable HTTP", "CLI", "OpenAPI", "Docker", "WASM", "Python", "JavaScript/TypeScript", "OAuth", "Observability (Metrics/Tracing)"]
-=======
-title: jmagar/soma
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- MCP (Model Context Protocol)
-- REST API
-- Streamable HTTP
-- CLI
-- OpenAPI
-- Docker
-- WASM
-- Python
-- JavaScript/TypeScript
-- OAuth
-- Observability (Metrics/Tracing)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "topk-io/topk"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Rust", "Python", "JavaScript", "TypeScript", "PostgreSQL", "CLI", "MCP", "Object Storage"]
-=======
-title: topk-io/topk
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Python
-- JavaScript
-- TypeScript
-- PostgreSQL
-- CLI
-- MCP
-- Object Storage
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

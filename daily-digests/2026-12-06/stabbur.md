@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "winterop-com/stabbur"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Typer", "FastAPI", "Pydantic", "llama.cpp", "mlx", "mlx-audio", "Hugging Face", "Ollama", "LM Studio", "Bun", "JavaScript/TypeScript", "Chrome Extension (MV3)", "OpenAI API Compatibility"]
-=======
-title: winterop-com/stabbur
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Typer
-- FastAPI
-- Pydantic
-- llama.cpp
-- mlx
-- mlx-audio
-- Hugging Face
-- Ollama
-- LM Studio
-- Bun
-- JavaScript/TypeScript
-- Chrome Extension (MV3)
-- OpenAI API Compatibility
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

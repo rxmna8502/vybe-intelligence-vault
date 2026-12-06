@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "api-evangelist/upstash"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Redis", "Kafka", "Vector Databases", "REST APIs", "Serverless Computing", "Edge Computing", "HTTP Basic Authentication", "Bearer Token Authentication"]
-=======
-title: api-evangelist/upstash
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Redis
-- Kafka
-- Vector Databases
-- REST APIs
-- Serverless Computing
-- Edge Computing
-- HTTP Basic Authentication
-- Bearer Token Authentication
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Low"

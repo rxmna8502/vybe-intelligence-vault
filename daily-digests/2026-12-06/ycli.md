@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "bim-ba/ycli"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "CLI", "MCP (Model Context Protocol)", "Pydantic", "pytest", "uv", "Claude Code", "REST API", "TypeScript (for Claude Code plugin)"]
-=======
-title: bim-ba/ycli
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- CLI
-- MCP (Model Context Protocol)
-- Pydantic
-- pytest
-- uv
-- Claude Code
-- REST API
-- TypeScript (for Claude Code plugin)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

@@ -1,20 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "YunhaoDou/wangyangming-xinxue"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Markdown", "Structured Knowledge Base", "Agent Skill Integration"]
-=======
-title: YunhaoDou/wangyangming-xinxue
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Markdown
-- Structured Knowledge Base
-- Agent Skill Integration
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 7
 deployment_complexity: "Low"

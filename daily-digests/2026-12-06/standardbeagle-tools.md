@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "standardbeagle/standardbeagle-tools"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "JavaScript", "npm", "pnpm", "MCP (Model Context Protocol)", "Claude Code", "Python", "Go", "axe-core", "sharp", "svgo", "vitest"]
-=======
-title: standardbeagle/standardbeagle-tools
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- JavaScript
-- npm
-- pnpm
-- MCP (Model Context Protocol)
-- Claude Code
-- Python
-- Go
-- axe-core
-- sharp
-- svgo
-- vitest
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

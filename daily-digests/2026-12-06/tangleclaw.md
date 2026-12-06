@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Jason-Vaughan/TangleClaw"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Node.js", "tmux", "Caddy", "PWA", "JSON", "launchd", "Claude Code", "Codex", "Antigravity", "Aider", "OpenClaw", "Prawduct"]
-=======
-title: Jason-Vaughan/TangleClaw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- tmux
-- Caddy
-- PWA
-- JSON
-- launchd
-- Claude Code
-- Codex
-- Antigravity
-- Aider
-- OpenClaw
-- Prawduct
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

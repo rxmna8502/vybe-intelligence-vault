@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wacht-platform/snippet-service"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Rust", "Terminal UI (TUI)", "HTTP/WebSocket", "Cloudflare Tunnel", "TOML (configuration)", "msgpack (session persistence)", "OAuth (ChatGPT subscription)", "Docker (optional)"]
-=======
-title: wacht-platform/snippet-service
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Terminal UI (TUI)
-- HTTP/WebSocket
-- Cloudflare Tunnel
-- TOML (configuration)
-- msgpack (session persistence)
-- OAuth (ChatGPT subscription)
-- Docker (optional)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "teamyavio/yavio"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Fastify", "Next.js", "ClickHouse", "PostgreSQL", "Drizzle ORM", "React", "Docker", "pnpm", "Turborepo", "Tailwind CSS", "shadcn/ui", "Vitest", "Biome"]
-=======
-title: teamyavio/yavio
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Fastify
-- Next.js
-- ClickHouse
-- PostgreSQL
-- Drizzle ORM
-- React
-- Docker
-- pnpm
-- Turborepo
-- Tailwind CSS
-- shadcn/ui
-- Vitest
-- Biome
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

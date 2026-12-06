@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "gadicc/yahoo-finance2"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Bun", "Deno", "Cloudflare Workers", "CLI", "MCP (Model Context Protocol)", "Agent Skills"]
-=======
-title: gadicc/yahoo-finance2
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Bun
-- Deno
-- Cloudflare Workers
-- CLI
-- MCP (Model Context Protocol)
-- Agent Skills
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

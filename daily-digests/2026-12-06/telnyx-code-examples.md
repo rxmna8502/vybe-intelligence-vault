@@ -1,32 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "team-telnyx/telnyx-code-examples"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Node.js", "Go", "Java", "C#", "Ruby", "PHP", "Typescript", "Telnyx Voice API", "Telnyx SMS API", "Telnyx Agent SDK", "Edge Compute", "WebRTC", "STT/TTS", "LLM Inference"]
-=======
-title: team-telnyx/telnyx-code-examples
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Node.js
-- Go
-- Java
-- C#
-- Ruby
-- PHP
-- Typescript
-- Telnyx Voice API
-- Telnyx SMS API
-- Telnyx Agent SDK
-- Edge Compute
-- WebRTC
-- STT/TTS
-- LLM Inference
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

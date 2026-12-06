@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "attacca-cc/zyris-code"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "ratatui", "Zyris Protocol", "Attacca API", "MCP (Model Context Protocol)", "PTY (Pseudo Terminal)"]
-=======
-title: attacca-cc/zyris-code
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- ratatui
-- Zyris Protocol
-- Attacca API
-- MCP (Model Context Protocol)
-- PTY (Pseudo Terminal)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

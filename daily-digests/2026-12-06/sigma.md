@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "hututuQQQ/sigma"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Rust", "Node.js", "pnpm", "Native Sandboxing (Windows AppContainer, Linux namespaces)", "Event Sourcing", "MCP (Model Context Protocol)", "DeepSeek API"]
-=======
-title: hututuQQQ/sigma
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Rust
-- Node.js
-- pnpm
-- Native Sandboxing (Windows AppContainer, Linux namespaces)
-- Event Sourcing
-- MCP (Model Context Protocol)
-- DeepSeek API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

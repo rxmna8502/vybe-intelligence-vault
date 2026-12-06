@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "imberZsk/visual-worktree-backend"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastAPI", "LangChain", "OpenAI API", "Deep Agents", "LangSmith", "Pydantic", "uv", "pytest"]
-=======
-title: imberZsk/visual-worktree-backend
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- LangChain
-- OpenAI API
-- Deep Agents
-- LangSmith
-- Pydantic
-- uv
-- pytest
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

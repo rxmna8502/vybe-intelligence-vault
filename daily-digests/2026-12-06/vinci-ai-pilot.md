@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "CodeVinci8/vinci-ai-pilot"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["n8n", "Telegram Bot API", "Claude API", "Google Sheets API", "Firecrawl", "Apify", "VK API", "JavaScript", "Python"]
-=======
-title: CodeVinci8/vinci-ai-pilot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- n8n
-- Telegram Bot API
-- Claude API
-- Google Sheets API
-- Firecrawl
-- Apify
-- VK API
-- JavaScript
-- Python
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

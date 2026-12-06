@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "zylos-ai/zylos-registry"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JSON", "GitHub API", "CLI Tools", "Open Source Contribution Workflows"]
-=======
-title: zylos-ai/zylos-registry
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JSON
-- GitHub API
-- CLI Tools
-- Open Source Contribution Workflows
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

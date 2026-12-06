@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Zopze/TV-Show-Recommender-AI"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Embeddings", "Cosine Similarity", "Fuzzy Matching", "OpenAI (for AI-generated posters)", "CLI"]
-=======
-title: Zopze/TV-Show-Recommender-AI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Embeddings
-- Cosine Similarity
-- Fuzzy Matching
-- OpenAI (for AI-generated posters)
-- CLI
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Low"

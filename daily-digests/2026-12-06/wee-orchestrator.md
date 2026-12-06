@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "leprachuan/Wee-Orchestrator"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "FastAPI", "Telegram Bot API", "WebEx API", "RabbitMQ", "Whisper (OpenAI/local)", "SQLite/PostgreSQL", "Docker", "GitHub Actions"]
-=======
-title: leprachuan/Wee-Orchestrator
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Telegram Bot API
-- WebEx API
-- RabbitMQ
-- Whisper (OpenAI/local)
-- SQLite/PostgreSQL
-- Docker
-- GitHub Actions
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wyre-technology/threatlocker-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "Docker", "REST API", "HTTP/Stdio Transport"]
-=======
-title: wyre-technology/threatlocker-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Model Context Protocol (MCP)
-- Docker
-- REST API
-- HTTP/Stdio Transport
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

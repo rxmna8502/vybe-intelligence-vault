@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "nickvd7/vaultrun"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Go", "Docker", "PostgreSQL", "Redis", "Gin (Go web framework)", "Next.js", "Python", "Model Context Protocol (MCP)", "OAuth/OIDC", "SAML 2.0", "SQLite", "MongoDB", "AWS SDK"]
-=======
-title: nickvd7/vaultrun
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Docker
-- PostgreSQL
-- Redis
-- Gin (Go web framework)
-- Next.js
-- Python
-- Model Context Protocol (MCP)
-- OAuth/OIDC
-- SAML 2.0
-- SQLite
-- MongoDB
-- AWS SDK
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

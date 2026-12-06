@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "DanielTomaro13/sportsdata-agents"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "LLM Agents", "Model Context Protocol (MCP)", "SQLite/PostgreSQL", "FastAPI", "Pydantic", "Alembic", "Ruff", "MyPy", "GitHub Actions", "Docker"]
-=======
-title: DanielTomaro13/sportsdata-agents
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- LLM Agents
-- Model Context Protocol (MCP)
-- SQLite/PostgreSQL
-- FastAPI
-- Pydantic
-- Alembic
-- Ruff
-- MyPy
-- GitHub Actions
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

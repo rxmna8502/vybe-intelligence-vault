@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Automations-Project/VSCode-Perplexity-MCP"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "React", "Vite", "Tailwind CSS", "Model Context Protocol (MCP)", "Playwright", "npm", "VS Code Extension API", "Docker"]
-=======
-title: Automations-Project/VSCode-Perplexity-MCP
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- React
-- Vite
-- Tailwind CSS
-- Model Context Protocol (MCP)
-- Playwright
-- npm
-- VS Code Extension API
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "CyberBrain1721/wenjing"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Obsidian", "Markdown", "Obsidian Plugins (Startpage, HTML Viewer+, Select Folder, Editing Toolbar, Full Calendar, Style Settings, PDF+, Notebook Navigator)", "Git", "MIT License"]
-=======
-title: CyberBrain1721/wenjing
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Obsidian
-- Markdown
-- Obsidian Plugins (Startpage, HTML Viewer+, Select Folder, Editing Toolbar, Full
-  Calendar, Style Settings, PDF+, Notebook Navigator)
-- Git
-- MIT License
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

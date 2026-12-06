@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "assoujojo82-coder/synergieloc-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["MCP (Model Context Protocol)", "JSON-RPC 2.0", "Streamable HTTP", "Docker", "REST API"]
-=======
-title: assoujojo82-coder/synergieloc-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- MCP (Model Context Protocol)
-- JSON-RPC 2.0
-- Streamable HTTP
-- Docker
-- REST API
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Low"

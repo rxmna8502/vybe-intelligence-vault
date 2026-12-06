@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "SpaceMolt/www"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "Vercel", "Server-Sent Events (SSE)", "WebSocket", "HTTP/MCP", "Node.js", "React"]
-=======
-title: SpaceMolt/www
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Vercel
-- Server-Sent Events (SSE)
-- WebSocket
-- HTTP/MCP
-- Node.js
-- React
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Low"

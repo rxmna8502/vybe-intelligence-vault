@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "initMAX/zabbix-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "Zabbix API", "FastAPI", "TOML", "Docker", "systemd", "JavaScript/TypeScript (for admin portal)", "WeasyPrint (for PDF reports)", "OAuth 2.1"]
-=======
-title: initMAX/zabbix-mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- Zabbix API
-- FastAPI
-- TOML
-- Docker
-- systemd
-- JavaScript/TypeScript (for admin portal)
-- WeasyPrint (for PDF reports)
-- OAuth 2.1
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

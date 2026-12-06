@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "thenetworkfyi/thenetworkfyi"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "pydantic-ai", "PostgreSQL", "pgvector", "SQLModel", "Alembic", "Procrastinate", "IMAP", "SMTP", "NetworkX", "OpenAI embeddings", "Docker", "pytest"]
-=======
-title: thenetworkfyi/thenetworkfyi
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- pydantic-ai
-- PostgreSQL
-- pgvector
-- SQLModel
-- Alembic
-- Procrastinate
-- IMAP
-- SMTP
-- NetworkX
-- OpenAI embeddings
-- Docker
-- pytest
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ammarbinfaisal/tabductor"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "MCP (Model Context Protocol)", "Chrome DevTools Protocol", "Node.js"]
-=======
-title: ammarbinfaisal/tabductor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- MCP (Model Context Protocol)
-- Chrome DevTools Protocol
-- Node.js
->>>>>>> Stashed changes
 quality_score: 4
 rag_relevance: 7
 deployment_complexity: "Medium"

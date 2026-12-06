@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "john-walkoe/uspto_fpd_mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "FastMCP 3.0", "MCP (Model Context Protocol)", "USPTO API", "Mistral OCR", "Docker", "SQLite", "uv (package manager)", "PowerShell", "Windows DPAPI"]
-=======
-title: john-walkoe/uspto_fpd_mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastMCP 3.0
-- MCP (Model Context Protocol)
-- USPTO API
-- Mistral OCR
-- Docker
-- SQLite
-- uv (package manager)
-- PowerShell
-- Windows DPAPI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

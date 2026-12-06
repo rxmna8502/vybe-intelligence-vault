@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "cryptoduke01/vector"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "Express", "Qwen (LLM)", "Bitget API", "Exa (News API)", "DexScreener (On-chain)", "Zod", "Chart.js", "Vanilla HTML/CSS/JS"]
-=======
-title: cryptoduke01/vector
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Express
-- Qwen (LLM)
-- Bitget API
-- Exa (News API)
-- DexScreener (On-chain)
-- Zod
-- Chart.js
-- Vanilla HTML/CSS/JS
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

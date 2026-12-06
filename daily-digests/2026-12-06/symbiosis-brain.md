@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Krill113/symbiosis-brain"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "SQLite", "sqlite-vec", "fastembed", "MCP (Model Context Protocol)", "Obsidian", "Git", "Bash"]
-=======
-title: Krill113/symbiosis-brain
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- SQLite
-- sqlite-vec
-- fastembed
-- MCP (Model Context Protocol)
-- Obsidian
-- Git
-- Bash
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

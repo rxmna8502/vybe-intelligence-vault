@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wire-ui/wire-ui"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "React", "Vue", "SolidJS", "Tailwind CSS", "Nextra", "MCP (Model Context Protocol)"]
-=======
-title: wire-ui/wire-ui
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Vue
-- SolidJS
-- Tailwind CSS
-- Nextra
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

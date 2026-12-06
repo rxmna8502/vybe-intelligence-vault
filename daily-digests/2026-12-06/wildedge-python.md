@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "wild-edge/wildedge-python"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "CLI", "Transformers", "PyTorch", "TensorFlow", "Keras", "ONNX", "MLX", "TIMM", "GGUF", "Ultralytics", "OpenAI", "Anthropic", "HTTPX", "Requests", "Urllib"]
-=======
-title: wild-edge/wildedge-python
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- CLI
-- Transformers
-- PyTorch
-- TensorFlow
-- Keras
-- ONNX
-- MLX
-- TIMM
-- GGUF
-- Ultralytics
-- OpenAI
-- Anthropic
-- HTTPX
-- Requests
-- Urllib
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

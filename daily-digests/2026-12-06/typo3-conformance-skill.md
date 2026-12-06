@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "netresearch/typo3-conformance-skill"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["PHP", "TYPO3", "PSR-12", "PHPStan", "Rector", "PHPUnit", "Playwright", "Shell Scripting", "Agent Skills Framework", "Docker", "CI/CD"]
-=======
-title: netresearch/typo3-conformance-skill
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PHP
-- TYPO3
-- PSR-12
-- PHPStan
-- Rector
-- PHPUnit
-- Playwright
-- Shell Scripting
-- Agent Skills Framework
-- Docker
-- CI/CD
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tailoredtidings/stocktoken-os"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "viem", "Ethereum", "ERC-8056", "Uniswap", "Monorepo"]
-=======
-title: tailoredtidings/stocktoken-os
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- viem
-- Ethereum
-- ERC-8056
-- Uniswap
-- Monorepo
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

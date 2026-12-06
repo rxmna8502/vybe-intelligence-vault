@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Smart75850/smart-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python 3.12+", "LangGraph", "FastMCP", "Playwright", "Scrapling", "DeepSeek V4 API", "Go", "FastAPI", "WebSocket", "Docker"]
-=======
-title: Smart75850/smart-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python 3.12+
-- LangGraph
-- FastMCP
-- Playwright
-- Scrapling
-- DeepSeek V4 API
-- Go
-- FastAPI
-- WebSocket
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

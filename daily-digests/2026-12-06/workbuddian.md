@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jiang198012/workbuddian"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["TypeScript", "Obsidian Plugin API", "Node.js", "React", "Electron", "Markdown", "ACL (Agent Communication Layer)", "MCP (Model Context Protocol)"]
-=======
-title: jiang198012/workbuddian
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Obsidian Plugin API
-- Node.js
-- React
-- Electron
-- Markdown
-- ACL (Agent Communication Layer)
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

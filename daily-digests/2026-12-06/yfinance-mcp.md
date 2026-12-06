@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "narumiruna/yfinance-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "yfinance", "Model Context Protocol (MCP)", "FastAPI", "Pydantic"]
-=======
-title: narumiruna/yfinance-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- yfinance
-- Model Context Protocol (MCP)
-- FastAPI
-- Pydantic
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "nugget/thane-ai-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Go", "SQLite", "Home Assistant", "Ollama", "MQTT", "Git", "Docker", "CI/CD (GitHub Actions)"]
-=======
-title: nugget/thane-ai-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- SQLite
-- Home Assistant
-- Ollama
-- MQTT
-- Git
-- Docker
-- CI/CD (GitHub Actions)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

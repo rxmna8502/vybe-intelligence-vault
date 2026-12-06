@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sirkirby/unifi-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Model Context Protocol (MCP)", "FastAPI", "Cloudflare Workers", "TypeScript", "REST API", "GraphQL", "Docker"]
-=======
-title: sirkirby/unifi-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Model Context Protocol (MCP)
-- FastAPI
-- Cloudflare Workers
-- TypeScript
-- REST API
-- GraphQL
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

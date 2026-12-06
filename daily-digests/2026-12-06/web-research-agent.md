@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Roxin-ChaI/web-research-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "DeepSeek API", "DuckDuckGo Search (DDGS)", "OpenAI API Compatibility", "CLI", "Pytest", "Ruff"]
-=======
-title: Roxin-ChaI/web-research-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- DeepSeek API
-- DuckDuckGo Search (DDGS)
-- OpenAI API Compatibility
-- CLI
-- Pytest
-- Ruff
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

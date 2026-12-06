@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yordan-kanchelov/sync-worktrees"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Git", "Ink (TUI framework)", "MCP (Model Context Protocol)", "Bash/CLI"]
-=======
-title: yordan-kanchelov/sync-worktrees
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Git
-- Ink (TUI framework)
-- MCP (Model Context Protocol)
-- Bash/CLI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

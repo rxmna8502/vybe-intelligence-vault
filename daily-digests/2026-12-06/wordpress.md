@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "skalesapp/wordpress"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["PHP", "WordPress", "REST API", "JSON", "Gutenberg", "Elementor", "WooCommerce", "SEO Plugins (RankMath, Yoast)", "Caching Plugins (WP Super Cache, W3 Total Cache, LiteSpeed, WP Rocket)"]
-=======
-title: skalesapp/wordpress
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PHP
-- WordPress
-- REST API
-- JSON
-- Gutenberg
-- Elementor
-- WooCommerce
-- SEO Plugins (RankMath, Yoast)
-- Caching Plugins (WP Super Cache, W3 Total Cache, LiteSpeed, WP Rocket)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

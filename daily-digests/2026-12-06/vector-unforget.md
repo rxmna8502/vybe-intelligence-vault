@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Toskurim/vector-unforget"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "ChromaDB", "Qdrant", "Pinecone", "Pgvector", "Weaviate", "spaCy", "SHA-256", "AGPLv3"]
-=======
-title: Toskurim/vector-unforget
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- ChromaDB
-- Qdrant
-- Pinecone
-- Pgvector
-- Weaviate
-- spaCy
-- SHA-256
-- AGPLv3
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 9
 deployment_complexity: "Medium"

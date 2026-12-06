@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "hermes-labs-ai/zer0lint"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "LLM", "HTTP", "JSON", "mem0", "fidelis", "Ollama", "Chroma", "Redis"]
-=======
-title: hermes-labs-ai/zer0lint
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- LLM
-- HTTP
-- JSON
-- mem0
-- fidelis
-- Ollama
-- Chroma
-- Redis
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Low"

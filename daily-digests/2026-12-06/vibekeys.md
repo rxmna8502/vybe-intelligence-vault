@@ -1,20 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tommad6821/VibeKeys"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "Windows API", "System Tray Application"]
-=======
-title: tommad6821/VibeKeys
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Windows API
-- System Tray Application
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 3
 deployment_complexity: "Low"

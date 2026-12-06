@@ -1,33 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "johalputt/VayuPress"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Go", "Nginx", "PGP", "SMTP/IMAP/POP3", "WebPGP", "WebAssembly", "Service Workers", "Stripe", "PayPal", "BTCPay", "Tor", "Let's Encrypt", "PostgreSQL", "Redis", "nftables", "XDP"]
-=======
-title: johalputt/VayuPress
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Go
-- Nginx
-- PGP
-- SMTP/IMAP/POP3
-- WebPGP
-- WebAssembly
-- Service Workers
-- Stripe
-- PayPal
-- BTCPay
-- Tor
-- Let's Encrypt
-- PostgreSQL
-- Redis
-- nftables
-- XDP
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

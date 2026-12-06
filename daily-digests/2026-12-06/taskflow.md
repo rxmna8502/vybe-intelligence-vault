@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "NagilaLopes/taskflow"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["PowerShell", "Python (implied for AI models)", "Electron (implied for desktop app)", "AI/ML models for NLP"]
-=======
-title: NagilaLopes/taskflow
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PowerShell
-- Python (implied for AI models)
-- Electron (implied for desktop app)
-- AI/ML models for NLP
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 5
 deployment_complexity: "Low"

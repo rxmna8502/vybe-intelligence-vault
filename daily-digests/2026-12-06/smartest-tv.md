@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "inquisitive-genusvedalia144/smartest-tv"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Windows Desktop App", "MCP Server", "Network Protocols", "CLI"]
-=======
-title: inquisitive-genusvedalia144/smartest-tv
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Windows Desktop App
-- MCP Server
-- Network Protocols
-- CLI
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Low"

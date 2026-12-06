@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "NotNull92/workforge-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["PowerShell", "Model Context Protocol (MCP)", "Windows OS", "Git", "SHA-256", "Node.js", "WinGet"]
-=======
-title: NotNull92/workforge-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PowerShell
-- Model Context Protocol (MCP)
-- Windows OS
-- Git
-- SHA-256
-- Node.js
-- WinGet
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Medium"

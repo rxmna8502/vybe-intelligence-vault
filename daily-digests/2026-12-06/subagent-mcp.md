@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Heretyc/subagent-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Node.js", "TypeScript", "MCP (Model Context Protocol)", "Claude CLI", "Codex CLI", "OpenAPI-compatible APIs", "JSONC", "npm"]
-=======
-title: Heretyc/subagent-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Node.js
-- TypeScript
-- MCP (Model Context Protocol)
-- Claude CLI
-- Codex CLI
-- OpenAPI-compatible APIs
-- JSONC
-- npm
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "echennells/sparkbtcbot"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "BIP39", "Bitcoin Layer 2 (Spark)", "Lightning Network", "Scrypt", "AES-256-GCM", "BOLT11", "npm"]
-=======
-title: echennells/sparkbtcbot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- BIP39
-- Bitcoin Layer 2 (Spark)
-- Lightning Network
-- Scrypt
-- AES-256-GCM
-- BOLT11
-- npm
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

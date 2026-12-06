@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yusei531642/vibe-editor"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Tauri", "Rust", "TypeScript", "React", "Node.js", "Claude Code", "Codex", "Monaco Editor", "XYFlow (ReactFlow)", "Git", "Portable PTY", "Zustand", "Lucide React"]
-=======
-title: yusei531642/vibe-editor
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Tauri
-- Rust
-- TypeScript
-- React
-- Node.js
-- Claude Code
-- Codex
-- Monaco Editor
-- XYFlow (ReactFlow)
-- Git
-- Portable PTY
-- Zustand
-- Lucide React
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

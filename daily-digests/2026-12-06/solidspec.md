@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jyjeanne/solidspec"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "CLI", "YAML", "DAG (Directed Acyclic Graph)", "Multi-agent integration (Claude Code, Copilot, Mistral Vibe, etc.)"]
-=======
-title: jyjeanne/solidspec
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- CLI
-- YAML
-- DAG (Directed Acyclic Graph)
-- Multi-agent integration (Claude Code, Copilot, Mistral Vibe, etc.)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

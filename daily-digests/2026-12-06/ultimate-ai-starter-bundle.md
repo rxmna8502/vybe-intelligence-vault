@@ -1,31 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ShugokiFable/Ultimate-AI-Starter-Bundle"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["PowerShell", "Python", "MCP (Model Context Protocol)", "Claude Code", "Grok", "Kimi", "Hermes", "Codex", "Headroom", "Superpowers", "Ponytail", "houseCARL", "Spooky's AutoMod Toolkit", "codebase-memory-mcp"]
-=======
-title: ShugokiFable/Ultimate-AI-Starter-Bundle
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- PowerShell
-- Python
-- MCP (Model Context Protocol)
-- Claude Code
-- Grok
-- Kimi
-- Hermes
-- Codex
-- Headroom
-- Superpowers
-- Ponytail
-- houseCARL
-- Spooky's AutoMod Toolkit
-- codebase-memory-mcp
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

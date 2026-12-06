@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Titor-Z/woman"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "AI/ML", "CLI", "Terminal UI"]
-=======
-title: Titor-Z/woman
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- AI/ML
-- CLI
-- Terminal UI
->>>>>>> Stashed changes
 quality_score: 4
 rag_relevance: 6
 deployment_complexity: "Low"

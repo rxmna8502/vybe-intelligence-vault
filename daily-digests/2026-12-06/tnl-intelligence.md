@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "bekirdag/tnl-intelligence"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Python", "Node.js", "Docker", "MCP (Model Context Protocol)", "REST API", "CLI", "OAuth", "Webhooks", "OpenAPI"]
-=======
-title: bekirdag/tnl-intelligence
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Python
-- Node.js
-- Docker
-- MCP (Model Context Protocol)
-- REST API
-- CLI
-- OAuth
-- Webhooks
-- OpenAPI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

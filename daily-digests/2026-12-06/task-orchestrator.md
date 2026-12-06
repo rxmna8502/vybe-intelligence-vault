@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jpicklyk/task-orchestrator"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Kotlin", "MCP (Model Context Protocol)", "SQLite", "Docker", "REST API", "YAML", "JWKS (for actor authentication)"]
-=======
-title: jpicklyk/task-orchestrator
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Kotlin
-- MCP (Model Context Protocol)
-- SQLite
-- Docker
-- REST API
-- YAML
-- JWKS (for actor authentication)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

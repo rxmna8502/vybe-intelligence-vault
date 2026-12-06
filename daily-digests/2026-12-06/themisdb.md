@@ -1,34 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "makr-code/ThemisDB"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["C++", "RocksDB", "Raft consensus", "HNSW/FAISS (vector search)", "llama.cpp", "ONNX", "Prometheus", "OpenTelemetry", "gRPC", "REST/GraphQL", "Docker", "Kubernetes", "MVCC", "SSI", "2PC/SAGA", "AES-256-GCM", "eIDAS timestamping"]
-=======
-title: makr-code/ThemisDB
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C++
-- RocksDB
-- Raft consensus
-- HNSW/FAISS (vector search)
-- llama.cpp
-- ONNX
-- Prometheus
-- OpenTelemetry
-- gRPC
-- REST/GraphQL
-- Docker
-- Kubernetes
-- MVCC
-- SSI
-- 2PC/SAGA
-- AES-256-GCM
-- eIDAS timestamping
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "High"

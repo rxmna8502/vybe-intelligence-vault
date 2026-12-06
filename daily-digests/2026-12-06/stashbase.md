@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "liliu-z/stashbase"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Electron", "Python", "Milvus Lite", "Whisper (speech-to-text)", "OCR (Tesseract)", "MCP (Model Context Protocol)", "OpenAI API", "OpenRouter API"]
-=======
-title: liliu-z/stashbase
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Electron
-- Python
-- Milvus Lite
-- Whisper (speech-to-text)
-- OCR (Tesseract)
-- MCP (Model Context Protocol)
-- OpenAI API
-- OpenRouter API
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

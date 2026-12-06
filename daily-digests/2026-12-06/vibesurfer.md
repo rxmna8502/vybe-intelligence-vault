@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "frane/vibesurfer"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Rust", "WKWebView", "WebKitGTK", "WebView2", "SQLite", "MCP (Model Context Protocol)", "AF_UNIX sockets", "Windows named pipes"]
-=======
-title: frane/vibesurfer
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- WKWebView
-- WebKitGTK
-- WebView2
-- SQLite
-- MCP (Model Context Protocol)
-- AF_UNIX sockets
-- Windows named pipes
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

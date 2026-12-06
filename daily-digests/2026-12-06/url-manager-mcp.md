@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Piccolo123/url-manager-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Model Context Protocol (MCP)", "FastAPI", "SQLite/PostgreSQL", "REST API", "UUID", "JSON"]
-=======
-title: Piccolo123/url-manager-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Model Context Protocol (MCP)
-- FastAPI
-- SQLite/PostgreSQL
-- REST API
-- UUID
-- JSON
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "kuntayerkus/swisseph-wasm"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["WebAssembly (WASM)", "TypeScript", "C (Swiss Ephemeris)", "Emscripten", "Node.js", "Deno", "Bun", "Model Context Protocol (MCP)"]
-=======
-title: kuntayerkus/swisseph-wasm
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- WebAssembly (WASM)
-- TypeScript
-- C (Swiss Ephemeris)
-- Emscripten
-- Node.js
-- Deno
-- Bun
-- Model Context Protocol (MCP)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

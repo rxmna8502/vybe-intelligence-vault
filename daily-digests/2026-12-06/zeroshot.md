@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "the-open-engine/zeroshot"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["JavaScript", "Node.js", "SQLite", "Docker", "Git", "GitHub CLI", "GitLab CLI", "Jira CLI", "Azure DevOps CLI"]
-=======
-title: the-open-engine/zeroshot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- SQLite
-- Docker
-- Git
-- GitHub CLI
-- GitLab CLI
-- Jira CLI
-- Azure DevOps CLI
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

@@ -1,23 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "weaviate/weaviate-io"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["Docusaurus 2", "Node.js", "Yarn", "MDX", "React", "JavaScript/TypeScript"]
-=======
-title: weaviate/weaviate-io
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Docusaurus 2
-- Node.js
-- Yarn
-- MDX
-- React
-- JavaScript/TypeScript
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

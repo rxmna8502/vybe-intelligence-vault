@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "yongchoooon/tradar"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "DINOv2", "MetaCLIP2", "BM25", "PostgreSQL", "pgvector", "OpenSearch", "React", "AWS (ECS/Fargate, S3, CloudFront, ALB)", "WebSocket", "pytest"]
-=======
-title: yongchoooon/tradar
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- DINOv2
-- MetaCLIP2
-- BM25
-- PostgreSQL
-- pgvector
-- OpenSearch
-- React
-- AWS (ECS/Fargate, S3, CloudFront, ALB)
-- WebSocket
-- pytest
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "High"

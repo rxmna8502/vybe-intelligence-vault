@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "syahiidkamil/vibe-ai-partner-entity"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Claude Code", "Node.js", "SQLite", "PostgreSQL", "pgvector", "Live2D", "Three.js", "VRM", "TTS (Text-to-Speech)", "Git", "uv (Python package manager)"]
-=======
-title: syahiidkamil/vibe-ai-partner-entity
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Claude Code
-- Node.js
-- SQLite
-- PostgreSQL
-- pgvector
-- Live2D
-- Three.js
-- VRM
-- TTS (Text-to-Speech)
-- Git
-- uv (Python package manager)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

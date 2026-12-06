@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "maxwellsdm1867/wheeler"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Claude Code", "Neo4j", "MCP (Model Context Protocol)", "W3C PROV-DM", "uv (package manager)", "Docker"]
-=======
-title: maxwellsdm1867/wheeler
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Claude Code
-- Neo4j
-- MCP (Model Context Protocol)
-- W3C PROV-DM
-- uv (package manager)
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

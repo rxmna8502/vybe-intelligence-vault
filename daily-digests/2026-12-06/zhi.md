@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "miruamel/zhi"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Bun Runtime", "Zig (WASM)", "Node.js (>=20)", "Git", "Doxygen Universal (Documentation)", "JSDoc", "Vitest", "Mermaid (Diagrams)"]
-=======
-title: miruamel/zhi
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Bun Runtime
-- Zig (WASM)
-- Node.js (>=20)
-- Git
-- Doxygen Universal (Documentation)
-- JSDoc
-- Vitest
-- Mermaid (Diagrams)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

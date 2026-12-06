@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "olgasafonova/tilbudstrolden-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "Tjek API", "Vite", "Hono", "Jest"]
-=======
-title: olgasafonova/tilbudstrolden-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Model Context Protocol (MCP)
-- Tjek API
-- Vite
-- Hono
-- Jest
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

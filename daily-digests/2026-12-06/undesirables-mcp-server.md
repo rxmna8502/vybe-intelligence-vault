@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sailorpepe/undesirables-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastMCP", "Ollama", "Qwen VL", "MLX Flux", "DirectML", "CUDA", "Kokoro TTS", "FFmpeg", "DuckDuckGo", "EVM", "Hugging Face", "LangChain"]
-=======
-title: sailorpepe/undesirables-mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastMCP
-- Ollama
-- Qwen VL
-- MLX Flux
-- DirectML
-- CUDA
-- Kokoro TTS
-- FFmpeg
-- DuckDuckGo
-- EVM
-- Hugging Face
-- LangChain
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "turbodoc-org/turbodoc-api"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Hono", "Cloudflare Workers", "TypeScript", "Supabase", "PostgreSQL", "JWT Authentication", "OpenAPI/Swagger", "Vite"]
-=======
-title: turbodoc-org/turbodoc-api
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Hono
-- Cloudflare Workers
-- TypeScript
-- Supabase
-- PostgreSQL
-- JWT Authentication
-- OpenAPI/Swagger
-- Vite
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

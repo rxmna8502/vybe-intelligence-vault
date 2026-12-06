@@ -1,30 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "dignite-projects/vault-extract"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["C#", ".NET 10.0", "ABP Framework", "ASP.NET Core", "Angular 21", "Node.js 20", "SQL Server 2019+", "Docker", "PaddleOCR", "OpenAI-compatible LLM", "OpenTelemetry", "OpenIddict", "Entity Framework Core"]
-=======
-title: dignite-projects/vault-extract
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C#
-- .NET 10.0
-- ABP Framework
-- ASP.NET Core
-- Angular 21
-- Node.js 20
-- SQL Server 2019+
-- Docker
-- PaddleOCR
-- OpenAI-compatible LLM
-- OpenTelemetry
-- OpenIddict
-- Entity Framework Core
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

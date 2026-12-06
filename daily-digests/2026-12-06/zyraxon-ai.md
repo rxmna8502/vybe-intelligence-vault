@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "onelpawarai/ZYRAXON-AI"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Electron", "SolidJS", "TailwindCSS", "Bun", "Node.js", "SQLite", "Drizzle ORM", "OpenAI Whisper API", "MCP Servers"]
-=======
-title: onelpawarai/ZYRAXON-AI
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Electron
-- SolidJS
-- TailwindCSS
-- Bun
-- Node.js
-- SQLite
-- Drizzle ORM
-- OpenAI Whisper API
-- MCP Servers
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

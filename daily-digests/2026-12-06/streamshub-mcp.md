@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "streamshub/streamshub-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Java", "Quarkus", "Fabric8 Kubernetes Client", "Model Context Protocol (MCP)", "Kubernetes"]
-=======
-title: streamshub/streamshub-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Java
-- Quarkus
-- Fabric8 Kubernetes Client
-- Model Context Protocol (MCP)
-- Kubernetes
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "zb-ss/servonaut"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "Textual (TUI framework)", "AWS SDK", "SSH/SCP", "Mercure (SSE)", "OpenAI/Anthropic/Gemini/Ollama (AI integration)", "X25519 (encryption)", "AES-256-GCM (encryption)"]
-=======
-title: zb-ss/servonaut
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Textual (TUI framework)
-- AWS SDK
-- SSH/SCP
-- Mercure (SSE)
-- OpenAI/Anthropic/Gemini/Ollama (AI integration)
-- X25519 (encryption)
-- AES-256-GCM (encryption)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

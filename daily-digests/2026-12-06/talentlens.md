@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "aziz5971/TalentLens"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "Streamlit", "NLP", "SBERT", "Multi-agent systems", "PyTorch", "Pandas", "Scikit-learn"]
-=======
-title: aziz5971/TalentLens
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Streamlit
-- NLP
-- SBERT
-- Multi-agent systems
-- PyTorch
-- Pandas
-- Scikit-learn
->>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

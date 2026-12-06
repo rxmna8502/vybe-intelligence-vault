@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jarmstrong158/Xylem"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Python", "MCP (Model Context Protocol)", "Cloudflare Workers", "GitHub API", "Cloudflare D1", "Git", "Claude Code", "Shell Scripting"]
-=======
-title: jarmstrong158/Xylem
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- MCP (Model Context Protocol)
-- Cloudflare Workers
-- GitHub API
-- Cloudflare D1
-- Git
-- Claude Code
-- Shell Scripting
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

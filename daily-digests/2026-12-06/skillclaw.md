@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Cyberphobialaxation2471/SkillClaw"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "Windows", "AI Agents", "Local-first Architecture"]
-=======
-title: Cyberphobialaxation2471/SkillClaw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- Windows
-- AI Agents
-- Local-first Architecture
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 3
 deployment_complexity: "Low"

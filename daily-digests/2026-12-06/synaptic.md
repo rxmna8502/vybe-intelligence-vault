@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ColinVaughn/Synaptic"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["Rust", "Tree-sitter", "Git", "MCP (Model Context Protocol)", "Cypher (query language)", "SQL (auditing)", "GraphQL (potential)", "CLI tools"]
-=======
-title: ColinVaughn/Synaptic
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Rust
-- Tree-sitter
-- Git
-- MCP (Model Context Protocol)
-- Cypher (query language)
-- SQL (auditing)
-- GraphQL (potential)
-- CLI tools
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 10
 deployment_complexity: "Medium"

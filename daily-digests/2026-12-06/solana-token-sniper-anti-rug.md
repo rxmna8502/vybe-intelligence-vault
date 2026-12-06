@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Marionviceregal8571/Solana-Token-Sniper-Anti-Rug"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Solana Blockchain", "Windows Desktop Application", "Phantom/Solflare Wallet Integration", "Raydium API", "Jupiter API"]
-=======
-title: Marionviceregal8571/Solana-Token-Sniper-Anti-Rug
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Solana Blockchain
-- Windows Desktop Application
-- Phantom/Solflare Wallet Integration
-- Raydium API
-- Jupiter API
->>>>>>> Stashed changes
 quality_score: 5
 rag_relevance: 3
 deployment_complexity: "Low"

@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tmwgsicp/wechat-download-api"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "FastAPI", "Docker", "SOCKS5 Proxy", "Chrome TLS Fingerprinting", "SQLite", "MCP (Model Context Protocol)", "HTML/Markdown Parsing"]
-=======
-title: tmwgsicp/wechat-download-api
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- Docker
-- SOCKS5 Proxy
-- Chrome TLS Fingerprinting
-- SQLite
-- MCP (Model Context Protocol)
-- HTML/Markdown Parsing
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

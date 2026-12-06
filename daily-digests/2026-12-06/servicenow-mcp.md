@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "aartiq/servicenow-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "REST API", "OAuth", "JWT", "CLI", "Web Dashboard"]
-=======
-title: aartiq/servicenow-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Model Context Protocol (MCP)
-- REST API
-- OAuth
-- JWT
-- CLI
-- Web Dashboard
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

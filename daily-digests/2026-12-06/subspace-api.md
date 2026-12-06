@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "subtype-space/subspace-api"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Express.js", "Node.js", "Model Context Protocol (MCP)", "OAuth 2.0", "Keycloak", "Docker", "SQLite", "RapidAPI (AeroDataBox)", "Yahoo Finance API"]
-=======
-title: subtype-space/subspace-api
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Express.js
-- Node.js
-- Model Context Protocol (MCP)
-- OAuth 2.0
-- Keycloak
-- Docker
-- SQLite
-- RapidAPI (AeroDataBox)
-- Yahoo Finance API
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 7
 deployment_complexity: "Medium"

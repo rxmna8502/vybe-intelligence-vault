@@ -1,26 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "MASSIVEMAGNETICS/super-synthetic-general-intelligence"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "Node.js", "Express", "React", "Vite", "Tailwind CSS", "Jest", "Supertest", "Axios"]
-=======
-title: MASSIVEMAGNETICS/super-synthetic-general-intelligence
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Express
-- React
-- Vite
-- Tailwind CSS
-- Jest
-- Supertest
-- Axios
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

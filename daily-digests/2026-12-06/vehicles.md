@@ -1,22 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "vehiclesdb/vehicles"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Ruby", "Rails", "MCP (Model Context Protocol)", "JSON", "SQLite (embedded)"]
-=======
-title: vehiclesdb/vehicles
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Ruby
-- Rails
-- MCP (Model Context Protocol)
-- JSON
-- SQLite (embedded)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

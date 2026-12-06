@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "tuo-lei/vibe-replay"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "React", "Node.js", "Vite", "Astro", "SQLite", "JSONL", "pnpm"]
-=======
-title: tuo-lei/vibe-replay
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- Node.js
-- Vite
-- Astro
-- SQLite
-- JSONL
-- pnpm
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

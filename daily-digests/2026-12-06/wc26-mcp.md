@@ -1,21 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "jordanlyall/wc26-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Model Context Protocol (MCP)", "Node.js", "Docker"]
-=======
-title: jordanlyall/wc26-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Model Context Protocol (MCP)
-- Node.js
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

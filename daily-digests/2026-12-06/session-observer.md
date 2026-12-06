@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "Ax-For/session-observer"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "React", "Vite", "SQLite", "TypeScript", "Vitest"]
-=======
-title: Ax-For/session-observer
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- React
-- Vite
-- SQLite
-- TypeScript
-- Vitest
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 6
 deployment_complexity: "Low"

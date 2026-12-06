@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "workpane/workpane"
 content_type: "repo"
 engine: "v2"
 category: "UI Component"
 tech_stack: ["C++20", "Qt 6.11.2", "SQLite", "PTY/ConPTY", "Model Context Protocol (MCP)", "POSIX cron", "EditorConfig", "Language Servers"]
-=======
-title: workpane/workpane
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- C++20
-- Qt 6.11.2
-- SQLite
-- PTY/ConPTY
-- Model Context Protocol (MCP)
-- POSIX cron
-- EditorConfig
-- Language Servers
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

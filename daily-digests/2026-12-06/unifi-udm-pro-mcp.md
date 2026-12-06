@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "rodolfoconcepcion/unifi-udm-pro-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Node.js", "Model Context Protocol (MCP)", "JavaScript", "Docker", "REST API", "HTTPS", "SSL/TLS"]
-=======
-title: rodolfoconcepcion/unifi-udm-pro-mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Node.js
-- Model Context Protocol (MCP)
-- JavaScript
-- Docker
-- REST API
-- HTTPS
-- SSL/TLS
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

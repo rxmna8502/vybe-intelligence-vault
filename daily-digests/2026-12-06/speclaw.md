@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "esneiderbravo/speclaw"
 content_type: "repo"
 engine: "v2"
 category: "Orchestrator"
 tech_stack: ["TypeScript", "Node.js", "Tree-sitter (WASM)", "SQLite", "CLI", "MCP (Model Context Protocol)", "Vector Store (local)"]
-=======
-title: esneiderbravo/speclaw
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- Node.js
-- Tree-sitter (WASM)
-- SQLite
-- CLI
-- MCP (Model Context Protocol)
-- Vector Store (local)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

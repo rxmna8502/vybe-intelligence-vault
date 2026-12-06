@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "ubeyidah/waitkit-skills"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["TypeScript", "React", "npm", "Vite", "Next.js", "Remix", "Astro", "CRA"]
-=======
-title: ubeyidah/waitkit-skills
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- TypeScript
-- React
-- npm
-- Vite
-- Next.js
-- Remix
-- Astro
-- CRA
->>>>>>> Stashed changes
 quality_score: 6
 rag_relevance: 7
 deployment_complexity: "Low"

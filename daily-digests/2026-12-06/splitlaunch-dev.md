@@ -1,24 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "alexpilotto/splitlaunch-dev"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript/TypeScript", "Node.js", "CLI", "REST API", "JSON", "HTTP", "Markdown"]
-=======
-title: alexpilotto/splitlaunch-dev
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript/TypeScript
-- Node.js
-- CLI
-- REST API
-- JSON
-- HTTP
-- Markdown
->>>>>>> Stashed changes
 quality_score: 8
 rag_relevance: 9
 deployment_complexity: "Low"

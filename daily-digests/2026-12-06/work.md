@@ -1,27 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "huanmengyishi/work"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "DeepSeek API", "PyYAML", "regex", "wcwidth", "Tree-sitter", "Event Bus", "JSON", "CLI", "WSL"]
-=======
-title: huanmengyishi/work
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- DeepSeek API
-- PyYAML
-- regex
-- wcwidth
-- Tree-sitter
-- Event Bus
-- JSON
-- CLI
-- WSL
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

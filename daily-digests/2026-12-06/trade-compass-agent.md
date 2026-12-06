@@ -1,28 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "AdenChenCoder/trade-compass-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastAPI", "React", "Ollama", "LM Studio", "AkShare", "Baostock", "Tushare", "uv", "TypeScript", "Docker"]
-=======
-title: AdenChenCoder/trade-compass-agent
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Python
-- FastAPI
-- React
-- Ollama
-- LM Studio
-- AkShare
-- Baostock
-- Tushare
-- uv
-- TypeScript
-- Docker
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

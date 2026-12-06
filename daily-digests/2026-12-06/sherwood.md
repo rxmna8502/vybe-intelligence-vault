@@ -1,29 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "sherwood-exchange/sherwood"
 content_type: "repo"
 engine: "v2"
 category: "Vector DB"
 tech_stack: ["Solidity", "Circom", "Groth16", "Poseidon Hash", "TypeScript", "React", "Vite", "Foundry", "Docker", "Web3.js/Ethers.js", "Uniswap v2/v3/v4", "Virtuals ACP"]
-=======
-title: sherwood-exchange/sherwood
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- Solidity
-- Circom
-- Groth16
-- Poseidon Hash
-- TypeScript
-- React
-- Vite
-- Foundry
-- Docker
-- Web3.js/Ethers.js
-- Uniswap v2/v3/v4
-- Virtuals ACP
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "High"

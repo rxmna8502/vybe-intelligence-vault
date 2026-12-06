@@ -1,25 +1,9 @@
 ---
-<<<<<<< Updated upstream
 title: "richardwilkinson9/statlyte-data"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "Bun", "Deno", "Cloudflare Workers", "TypeScript (implied by modern JS practices)", "REST APIs", "MCP (Model Context Protocol)"]
-=======
-title: richardwilkinson9/statlyte-data
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-06
-tech_stack:
-- JavaScript
-- Node.js
-- Bun
-- Deno
-- Cloudflare Workers
-- TypeScript (implied by modern JS practices)
-- REST APIs
-- MCP (Model Context Protocol)
->>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"
