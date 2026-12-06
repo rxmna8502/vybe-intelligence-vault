@@ -1,19 +1,9 @@
 {
-<<<<<<< Updated upstream
   "invalid_files_count": 2516,
   "broken_links_count": 2502,
   "duplicate_resources_count": 0,
   "duplicate_filenames_count": 0,
   "yaml_errors_count": 0,
   "validation_status": "degraded",
-  "last_successful_validation": "2026-12-05T23:29:08.142461+05:30"
-=======
-  "invalid_files_count": 193425,
-  "broken_links_count": 2180,
-  "duplicate_resources_count": 383245,
-  "duplicate_filenames_count": 0,
-  "yaml_errors_count": 0,
-  "validation_status": "degraded",
-  "last_successful_validation": "2026-12-05T23:16:59.273042+05:30"
->>>>>>> Stashed changes
+  "last_successful_validation": "2026-12-06T08:06:27.242270+05:30"
 }

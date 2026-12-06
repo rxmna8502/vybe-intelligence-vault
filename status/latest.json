@@ -1,11 +1,9 @@
 {
-  "last_run": "2026-12-05T23:53:17.697472+05:30",
-  "trigger": "schedule",
-  "resources_scanned": 1128,
-  "resources_added": 1090,
-  "resources_updated": 4,
-  "resources_removed": 3,
-  "files_modified": 1177,
-  "commit_created": true,
-  "push_successful": true
+  "last_run": "2026-12-06T08:06:16.635038+05:30",
+  "trigger": "manual",
+  "resources_scanned": 48391,
+  "resources_added": 1,
+  "resources_updated": 10,
+  "resources_removed": 0,
+  "status": "success"
 }

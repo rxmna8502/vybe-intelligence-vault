@@ -5,13 +5,7 @@ Distribution of original signal ingestion sources across processed URLs:
 | Source Domain | Resource Count |
 | :--- | ---: |
 | arxiv | 42972 |
-<<<<<<< Updated upstream
-| github | 1036 |
-=======
 | github | 1038 |
-| huggingface | 980 |
-| nextjs.org | 90 |
->>>>>>> Stashed changes
 | semanticscholar.org | 71 |
 | youtube | 66 |
 | support.google.com | 59 |

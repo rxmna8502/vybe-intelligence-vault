@@ -18,13 +18,13 @@ MCP provides a unified way for LLMs to securely interact with file systems, data
 ## Current Signal
 
 <!-- GENERATED:CURRENT_SIGNAL_START -->
-Active signals: 248 resources matched in the intelligence vault.
+Active signals: 252 resources matched in the intelligence vault.
 Recently detected signals:
-- [adongwanai/AgentGuide](../ai/rag/adongwanai-agentguide.md) (Source: Unknown Source) - Collected 2026-12-05
-- [sickn33/agentic-awesome-skills](../ai/agents/sickn33-agentic-awesome-skills.md) (Source: Unknown Source) - Collected 2026-12-05
-- [mergisi/awesome-openclaw-agents](../ai/agents/mergisi-awesome-openclaw-agents.md) (Source: Unknown Source) - Collected 2026-12-05
-- [didilili/ai-agents-from-zero](../ai/rag/didilili-ai-agents-from-zero.md) (Source: Unknown Source) - Collected 2026-12-05
-- [Code-and-Sorts/awesome-copilot-agents](../ai/agents/code-and-sorts-awesome-copilot-agents.md) (Source: Unknown Source) - Collected 2026-12-05
+- [cisco-ai-defense/mcp-scanner](../ai/agents/cisco-ai-defense-mcp-scanner.md) (Source: Unknown Source) - Collected 2026-12-05
+- [snyk/agent-scan](../ai/agents/snyk-agent-scan.md) (Source: Unknown Source) - Collected 2026-12-05
+- [0x4m4/hexstrike-ai](../ai/agents/0x4m4-hexstrike-ai.md) (Source: Unknown Source) - Collected 2026-12-05
+- [uber/ADR](../ai/agents/uber-adr.md) (Source: Unknown Source) - Collected 2026-12-05
+- [ai-boost/awesome-harness-engineering](../ai/agents/ai-boost-awesome-harness-engineering.md) (Source: Unknown Source) - Collected 2026-12-05
 <!-- GENERATED:CURRENT_SIGNAL_END -->
 
 ## Best Repositories
@@ -45,40 +45,40 @@ Recently detected signals:
 - Language: Unknown
 - Description: A curated, DevOps-focused list of Model Context Protocol (MCP) servers—covering source control, IaC, Kubernetes, CI/CD, cloud, observability, security, and collaboration—with a bias toward maintain...
 
-### 4. [kylestratis/ai_agents_mcp_examples](../ai/agents/kylestratis-ai-agents-mcp-examples.md) ([GitHub](https://github.com/kylestratis/ai_agents_mcp_examples))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements Python-based examples demonstrating the integration of AI agents with the Model Context Protocol (MCP).
-
-### 5. [SonarSource/sonarqube-mcp-server](../ai/agents/sonarsource-sonarqube-mcp-server.md) ([GitHub](https://github.com/sonarsource/sonarqube-mcp-server))
+### 4. [SonarSource/sonarqube-mcp-server](../ai/agents/sonarsource-sonarqube-mcp-server.md) ([GitHub](https://github.com/sonarsource/sonarqube-mcp-server))
 - Stars: 0
 - Language: Unknown
 - Description: Official SonarQube MCP Server for code quality and security in AI agents
 
+### 5. [kylestratis/ai_agents_mcp_examples](../ai/agents/kylestratis-ai-agents-mcp-examples.md) ([GitHub](https://github.com/kylestratis/ai_agents_mcp_examples))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements Python-based examples demonstrating the integration of AI agents with the Model Context Protocol (MCP).
+
 ### 6. [NirDiamant/agents-towards-production](../ai/rag/nirdiamant-agents-towards-production.md) ([GitHub](https://github.com/nirdiamant/agents-towards-production))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides code-first, end-to-end Jupyter Notebook tutorials focused on scaling Generative AI agents from prototyping to enterprise deployment.
+- Description: * Provides code-first tutorials and architectural patterns using LangGraph and Python for scaling generative AI agents from prototypes to enterprise deployment.
 
-### 7. [fetchai/innovation-lab-examples](../ai/rag/fetchai-innovation-lab-examples.md) ([GitHub](https://github.com/fetchai/innovation-lab-examples))
+### 7. [pipeshub-ai/pipeshub-ai](../ai/rag/pipeshub-ai-pipeshub-ai.md) ([GitHub](https://github.com/pipeshub-ai/pipeshub-ai))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements an open-source enterprise context layer and RAG engine supporting over 30 data sources (including Slack, Drive, Jira, and GitHub) with native permission-aware retrieval.
+
+### 8. [fetchai/innovation-lab-examples](../ai/rag/fetchai-innovation-lab-examples.md) ([GitHub](https://github.com/fetchai/innovation-lab-examples))
 - Stars: 0
 - Language: Unknown
 - Description: - **Comprehensive AI Agent Examples**: Repository contains 80+ production-ready Python examples demonstrating autonomous agents, multi-agent systems, and agentic AI workflows using frameworks like ...
-
-### 8. [WenyuChiou/awesome-agentic-ai-zh](../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) ([GitHub](https://github.com/wenyuchiou/awesome-agentic-ai-zh))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides a trilingual (Traditional Chinese, English, Simplified Chinese) learning roadmap spanning foundational LLMs, agentic workflows, and multi-agent architectures.
 
 ### 9. [freddy-schuetz/n8n-claw](../ai/rag/freddy-schuetz-n8n-claw.md) ([GitHub](https://github.com/freddy-schuetz/n8n-claw))
 - Stars: 0
 - Language: Unknown
 - Description: *   n8n-based autonomous AI agent framework, inspired by OpenClaw, enabling workflow-driven agent orchestration.
 
-### 10. [didilili/ai-agents-from-zero](../ai/rag/didilili-ai-agents-from-zero.md) ([GitHub](https://github.com/didilili/ai-agents-from-zero))
+### 10. [NirDiamant/GenAI_Agents](../ai/rag/nirdiamant-genai-agents.md) ([GitHub](https://github.com/nirdiamant/genai_agents))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides a comprehensive, production-oriented learning path for AI Agent engineering, targeting LLM application developer roles with integrated interview preparation and enterprise deployment str...
+- Description: * Provides 50+ programmatic implementations and tutorials for generative AI agents spanning basic conversational bots to advanced multi-agent architectures.
 
 ### 11. [firecrawl/firecrawl-mcp-server](../ai/resources/firecrawl-firecrawl-mcp-server.md) ([GitHub](https://github.com/firecrawl/firecrawl-mcp-server))
 - Stars: 0
@@ -90,195 +90,195 @@ Recently detected signals:
 - Language: Unknown
 - Description: * Comprehensive technical curriculum covering AI agent engineering, agent harnesses, context window optimization, and advanced RAG architectures.
 
-### 13. [patchy631/ai-engineering-hub](../ai/rag/patchy631-ai-engineering-hub.md) ([GitHub](https://github.com/patchy631/ai-engineering-hub))
+### 13. [apecloud/ApeRAG](../ai/rag/apecloud-aperag.md) ([GitHub](https://github.com/apecloud/aperag))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides comprehensive, code-driven Jupyter Notebook tutorials focusing on Large Language Models (LLMs), advanced Retrieval-Augmented Generation (RAG) architectures, and production-ready AI agent...
+- Description: * Implements a production-ready GraphRAG architecture utilizing multi-modal document indexing and hybrid vector-graph search mechanisms.
 
-### 14. [Jpisnice/shadcn-ui-mcp-server](../web-development/shadcn-ui/jpisnice-shadcn-ui-mcp-server.md) ([GitHub](https://github.com/jpisnice/shadcn-ui-mcp-server))
+### 14. [didilili/ai-agents-from-zero](../ai/rag/didilili-ai-agents-from-zero.md) ([GitHub](https://github.com/didilili/ai-agents-from-zero))
+- Stars: 0
+- Language: Unknown
+- Description: * Comprehensive, enterprise-grade AI Agent learning path covering foundational LLMs, prompt engineering, RAG pipelines, and full-stack agent architectures.
+
+### 15. [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](../ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md) ([GitHub](https://github.com/tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides an autograded, environment-agnostic curriculum (Colab, Kaggle, Binder, Jupyter, Codespaces) covering advanced AI, MLOps, and agentic workflows.
+
+### 16. [WenyuChiou/awesome-agentic-ai-zh](../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) ([GitHub](https://github.com/wenyuchiou/awesome-agentic-ai-zh))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides a trilingual (Traditional Chinese, English, Simplified Chinese) curriculum and learning roadmap spanning LLM fundamentals to advanced multi-agent architectures.
+
+### 17. [patchy631/ai-engineering-hub](../ai/rag/patchy631-ai-engineering-hub.md) ([GitHub](https://github.com/patchy631/ai-engineering-hub))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides in-depth Jupyter Notebook tutorials focusing on advanced Large Language Model (LLM) architectures and real-world implementation patterns.
+
+### 18. [Jpisnice/shadcn-ui-mcp-server](../web-development/shadcn-ui/jpisnice-shadcn-ui-mcp-server.md) ([GitHub](https://github.com/jpisnice/shadcn-ui-mcp-server))
 - Stars: 0
 - Language: Unknown
 - Description: A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue & React Native
 
-### 15. [study8677/antigravity-workspace-template](../ai/rag/study8677-antigravity-workspace-template.md) ([GitHub](https://github.com/study8677/antigravity-workspace-template))
+### 19. [study8677/antigravity-workspace-template](../ai/rag/study8677-antigravity-workspace-template.md) ([GitHub](https://github.com/study8677/antigravity-workspace-template))
 - Stars: 0
 - Language: Unknown
 - Description: - **Multi-agent knowledge engine**: Enables grounded Q&A with file paths and line numbers for AI IDEs (Claude Code, Cursor, Codex CLI), leveraging RAG and knowledge graphs for codebase-specific res...
 
-### 16. [pipeshub-ai/pipeshub-ai](../ai/rag/pipeshub-ai-pipeshub-ai.md) ([GitHub](https://github.com/pipeshub-ai/pipeshub-ai))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a permission-aware enterprise context layer and hybrid search engine supporting over 30 data sources (including Slack, Drive, Jira, and GitHub) for AI agents and enterprise search.
-
-### 17. [github/github-mcp-server](../ai/resources/github-github-mcp-server.md) ([GitHub](https://github.com/github/github-mcp-server))
+### 20. [github/github-mcp-server](../ai/resources/github-github-mcp-server.md) ([GitHub](https://github.com/github/github-mcp-server))
 - Stars: 0
 - Language: Unknown
 - Description: GitHub's official MCP Server
 
-### 18. [cloudflare/mcp-server-cloudflare](../ai/resources/cloudflare-mcp-server-cloudflare.md) ([GitHub](https://github.com/cloudflare/mcp-server-cloudflare))
+### 21. [cloudflare/mcp-server-cloudflare](../ai/resources/cloudflare-mcp-server-cloudflare.md) ([GitHub](https://github.com/cloudflare/mcp-server-cloudflare))
 - Stars: 0
 - Language: Unknown
 - Description: - **TypeScript MCP Server for Cloudflare**: A TypeScript-based implementation of a Model Context Protocol (MCP) server providing programmatic access to Cloudflare's services and APIs.
 
-### 19. [davila7/claude-code-templates](../ai/agents/davila7-claude-code-templates.md) ([GitHub](https://github.com/davila7/claude-code-templates))
+### 22. [davila7/claude-code-templates](../ai/agents/davila7-claude-code-templates.md) ([GitHub](https://github.com/davila7/claude-code-templates))
 - Stars: 0
 - Language: Unknown
 - Description: * Provides an open-source registry and CLI tool to discover, manage, and deploy modular components for Claude Code, including agents, custom commands, and skills.
 
-### 20. [esxr/langgraph-mcp](../ai/rag/esxr-langgraph-mcp.md) ([GitHub](https://github.com/esxr/langgraph-mcp))
+### 23. [esxr/langgraph-mcp](../ai/rag/esxr-langgraph-mcp.md) ([GitHub](https://github.com/esxr/langgraph-mcp))
 - Stars: 0
 - Language: Unknown
 - Description: - **Purpose**: Provides a LangGraph-based template for integrating Model Context Protocol (MCP) in Python applications.
 
-### 21. [apecloud/ApeRAG](../ai/rag/apecloud-aperag.md) ([GitHub](https://github.com/apecloud/aperag))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements production-ready GraphRAG featuring multi-modal indexing and hybrid search capabilities for enterprise knowledge bases.
-
-### 22. [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](../ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md) ([GitHub](https://github.com/tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides free, autograded hands-on AI tutorials executing across multiple cloud environments including Google Colab, Kaggle, Binder, and local Jupyter instances.
-
-### 23. [mukul975/cve-mcp-server](../ai/resources/mukul975-cve-mcp-server.md) ([GitHub](https://github.com/mukul975/cve-mcp-server))
+### 24. [mukul975/cve-mcp-server](../ai/resources/mukul975-cve-mcp-server.md) ([GitHub](https://github.com/mukul975/cve-mcp-server))
 - Stars: 0
 - Language: Unknown
 - Description: Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more.
 
-### 24. [activepieces/activepieces](../ai/rag/activepieces-activepieces.md) ([GitHub](https://github.com/activepieces/activepieces))
+### 25. [activepieces/activepieces](../ai/rag/activepieces-activepieces.md) ([GitHub](https://github.com/activepieces/activepieces))
 - Stars: 0
 - Language: Unknown
 - Description: *   TypeScript-based platform for AI agent orchestration and workflow automation.
 
-### 25. [golf-mcp/golf](../ai/agents/golf-mcp-golf.md) ([GitHub](https://github.com/golf-mcp/golf))
+### 26. [golf-mcp/golf](../ai/agents/golf-mcp-golf.md) ([GitHub](https://github.com/golf-mcp/golf))
 - Stars: 0
 - Language: Unknown
 - Description: Production-Ready MCP Server Framework • Build, deploy & scale secure AI agent infrastructure • Includes Auth, Observability, Debugger, Telemetry & Runtime • Run real-world MCPs powering AI Agents
 
-### 26. [braincrew-lab/langgraph-mcp-agents](../ai/agents/braincrew-lab-langgraph-mcp-agents.md) ([GitHub](https://github.com/braincrew-lab/langgraph-mcp-agents))
+### 27. [braincrew-lab/langgraph-mcp-agents](../ai/agents/braincrew-lab-langgraph-mcp-agents.md) ([GitHub](https://github.com/braincrew-lab/langgraph-mcp-agents))
 - Stars: 0
 - Language: Unknown
 - Description: *   Implements a LangGraph-based ReAct agent architecture.
 
-### 27. [QwenLM/Qwen-Agent](../ai/rag/qwenlm-qwen-agent.md) ([GitHub](https://github.com/qwenlm/qwen-agent))
+### 28. [QwenLM/Qwen-Agent](../ai/rag/qwenlm-qwen-agent.md) ([GitHub](https://github.com/qwenlm/qwen-agent))
 - Stars: 0
 - Language: Unknown
 - Description: - **Framework Overview**: Qwen-Agent is a Python-based agent framework built on Qwen>=3.0, supporting advanced features like Function Calling, MCP (Model Context Protocol), Code Interpreter, RAG (R...
 
-### 28. [SylphxAI/pdf-reader-mcp](../ai/rag/sylphxai-pdf-reader-mcp.md) ([GitHub](https://github.com/sylphxai/pdf-reader-mcp))
+### 29. [SylphxAI/pdf-reader-mcp](../ai/rag/sylphxai-pdf-reader-mcp.md) ([GitHub](https://github.com/sylphxai/pdf-reader-mcp))
 - Stars: 0
 - Language: Unknown
 - Description: Production-ready MCP server for PDF processing - 5-10x faster with parallel processing and 94%+ test coverage
 
-### 29. [mergisi/awesome-openclaw-agents](../ai/agents/mergisi-awesome-openclaw-agents.md) ([GitHub](https://github.com/mergisi/awesome-openclaw-agents))
+### 30. [cisco-ai-defense/mcp-scanner](../ai/agents/cisco-ai-defense-mcp-scanner.md) ([GitHub](https://github.com/cisco-ai-defense/mcp-scanner))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides 197 production-ready AI agent templates utilizing standardized `SOUL.md` configurations across 24 distinct automation categories.
+- Description: * Performs automated security scanning of Model Context Protocol (MCP) servers to identify vulnerabilities and malicious behaviors.
 
-### 30. [idosal/git-mcp](../ai/agents/idosal-git-mcp.md) ([GitHub](https://github.com/idosal/git-mcp))
+### 31. [ai-boost/awesome-harness-engineering](../ai/agents/ai-boost-awesome-harness-engineering.md) ([GitHub](https://github.com/ai-boost/awesome-harness-engineering))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements a remote Model Context Protocol (MCP) server designed to ground LLM code generation directly in remote GitHub repositories to mitigate hallucinations.
+- Description: * Curates comprehensive resources, tools, and architectural patterns dedicated to AI agent harness engineering, context management, and orchestration.
 
-### 31. [lgesuellip/langgraph-whatsapp-agent](../ai/agents/lgesuellip-langgraph-whatsapp-agent.md) ([GitHub](https://github.com/lgesuellip/langgraph-whatsapp-agent))
+### 32. [mergisi/awesome-openclaw-agents](../ai/agents/mergisi-awesome-openclaw-agents.md) ([GitHub](https://github.com/mergisi/awesome-openclaw-agents))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides 197 production-ready AI agent templates utilizing standardized `SOUL.md` configurations across 24 distinct functional categories.
+
+### 33. [idosal/git-mcp](../ai/agents/idosal-git-mcp.md) ([GitHub](https://github.com/idosal/git-mcp))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements a remote Model Context Protocol (MCP) server designed to ground LLMs and AI agents in real GitHub repository contexts to eliminate code hallucinations.
+
+### 34. [lgesuellip/langgraph-whatsapp-agent](../ai/agents/lgesuellip-langgraph-whatsapp-agent.md) ([GitHub](https://github.com/lgesuellip/langgraph-whatsapp-agent))
 - Stars: 0
 - Language: Unknown
 - Description: * Implements a stateful WhatsApp agent template utilizing LangGraph for graph-based execution flows and Twilio for messaging integration.
 
-### 32. [MuhammadUsmanGM/claude-code-best-practices](../ai/agents/muhammadusmangm-claude-code-best-practices.md) ([GitHub](https://github.com/muhammadusmangm/claude-code-best-practices))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides a comprehensive wiki and configuration templates (CLAUDE.md) for optimizing Anthropic's Claude Code CLI tool.
-
-### 33. [Denis2054/Context-Engineering-for-Multi-Agent-Systems](../ai/rag/denis2054-context-engineering-for-multi-agent-systems.md) ([GitHub](https://github.com/denis2054/context-engineering-for-multi-agent-systems))
+### 35. [Denis2054/Context-Engineering-for-Multi-Agent-Systems](../ai/rag/denis2054-context-engineering-for-multi-agent-systems.md) ([GitHub](https://github.com/denis2054/context-engineering-for-multi-agent-systems))
 - Stars: 0
 - Language: Unknown
 - Description: - **Universal MAS Blueprint**: Provides a production-ready, domain-agnostic framework for Multi-Agent Systems (MAS) using a high-level semantic orchestration engine, replacing rigid workflows with ...
 
-### 34. [oxbshw/LLM-Agents-Ecosystem-Handbook](../ai/rag/oxbshw-llm-agents-ecosystem-handbook.md) ([GitHub](https://github.com/oxbshw/llm-agents-ecosystem-handbook))
+### 36. [oxbshw/LLM-Agents-Ecosystem-Handbook](../ai/rag/oxbshw-llm-agents-ecosystem-handbook.md) ([GitHub](https://github.com/oxbshw/llm-agents-ecosystem-handbook))
 - Stars: 0
 - Language: Unknown
 - Description: One-stop handbook for building, deploying, and understanding LLM agents with 60+ skeletons, tutorials, ecosystem guides, and evaluation tools.
 
-### 35. [Flux159/mcp-chat](../ai/agents/flux159-mcp-chat.md) ([GitHub](https://github.com/flux159/mcp-chat))
+### 37. [uber/ADR](../ai/agents/uber-adr.md) ([GitHub](https://github.com/uber/adr))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides runtime observability and security benchmarking specifically designed to secure enterprise AI agents and LLM deployments.
+
+### 38. [affaan-m/agentshield](../ai/agents/affaan-m-agentshield.md) ([GitHub](https://github.com/affaan-m/agentshield))
+- Stars: 0
+- Language: Unknown
+- Description: * Performs automated static security analysis of AI agent configurations, Model Context Protocol (MCP) servers, and tool permissions to detect vulnerabilities.
+
+### 39. [MuhammadUsmanGM/claude-code-best-practices](../ai/agents/muhammadusmangm-claude-code-best-practices.md) ([GitHub](https://github.com/muhammadusmangm/claude-code-best-practices))
+- Stars: 0
+- Language: Unknown
+- Description: * Establishes standardized configuration templates and `CLAUDE.md` structures for optimizing agentic workflows and tool interactions within Claude Code.
+
+### 40. [Flux159/mcp-chat](../ai/agents/flux159-mcp-chat.md) ([GitHub](https://github.com/flux159/mcp-chat))
 - Stars: 0
 - Language: Unknown
 - Description: Open Source Generic MCP Client for testing & evaluating mcp servers and agents
 
-### 36. [0x4m4/hexstrike-ai](../ai/agents/0x4m4-hexstrike-ai.md) ([GitHub](https://github.com/0x4m4/hexstrike-ai))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements an advanced Model Context Protocol (MCP) server that seamlessly bridges Large Language Models with over 150 offensive cybersecurity and penetration testing tools.
-
-### 37. [google-gemini/gemini-cli](../ai/rag/google-gemini-gemini-cli.md) ([GitHub](https://github.com/google-gemini/gemini-cli))
+### 41. [google-gemini/gemini-cli](../ai/rag/google-gemini-gemini-cli.md) ([GitHub](https://github.com/google-gemini/gemini-cli))
 - Stars: 0
 - Language: Unknown
 - Description: - **TypeScript-based CLI agent** integrating Google's Gemini API for terminal-based AI interactions, supporting MCP (Model Context Protocol) client/server architecture.
 
-### 38. [AgenticResourceRegistry/AgenticResourceRegistry](../ai/agents/agenticresourceregistry-agenticresourceregistry.md) ([GitHub](https://github.com/agenticresourceregistry/agenticresourceregistry))
+### 42. [0x4m4/hexstrike-ai](../ai/agents/0x4m4-hexstrike-ai.md) ([GitHub](https://github.com/0x4m4/hexstrike-ai))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides a self-hosted, Apache 2.0-licensed registry for sharing and discovering coding agent resources across engineering teams.
+- Description: * Implements a Model Context Protocol (MCP) server enabling Large Language Models (LLMs) to autonomously execute over 150 offensive security and penetration testing tools.
 
-### 39. [ElevenLabs · GitHub](../ai/rag/elevenlabs-github.md) ([GitHub](https://github.com/elevenlabs))
-- Stars: 0
-- Language: Unknown
-- Description: - **Primary SDKs**: Official client libraries for ElevenLabs API include Python (`elevenlabs-python`, 3.1k stars), JavaScript/Node (`elevenlabs-js`, 439 stars), Kotlin (`elevenlabs-android`), and S...
-
-### 40. [GitHub Copilot CLI command reference - GitHub Docs](../ai/rag/github-copilot-cli-command-reference-github-docs.md) ([GitHub](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference))
-- Stars: 0
-- Language: Unknown
-- Description: - **Core CLI Commands**: Primary commands include `copilot` (interactive UI), `copilot login` (OAuth authentication with `--host` support), `copilot init` (repository custom instructions), `copilot...
-
-### 41. [affaan-m/agentshield](../ai/agents/affaan-m-agentshield.md) ([GitHub](https://github.com/affaan-m/agentshield))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides automated security scanning for AI agent configurations, Model Context Protocol (MCP) servers, and tool execution permissions.
-
-### 42. [sickn33/agentic-awesome-skills](../ai/agents/sickn33-agentic-awesome-skills.md) ([GitHub](https://github.com/sickn33/agentic-awesome-skills))
+### 43. [sickn33/agentic-awesome-skills](../ai/agents/sickn33-agentic-awesome-skills.md) ([GitHub](https://github.com/sickn33/agentic-awesome-skills))
 - Stars: 0
 - Language: Unknown
 - Description: * Provides a catalog of over 3,000 reusable AI agent skills integrated with major developer tools including Claude Code, Codex, Cursor, and Gemini CLI.
 
-### 43. [Code-and-Sorts/awesome-copilot-agents](../ai/agents/code-and-sorts-awesome-copilot-agents.md) ([GitHub](https://github.com/code-and-sorts/awesome-copilot-agents))
+### 44. [AgenticResourceRegistry/AgenticResourceRegistry](../ai/agents/agenticresourceregistry-agenticresourceregistry.md) ([GitHub](https://github.com/agenticresourceregistry/agenticresourceregistry))
 - Stars: 0
 - Language: Unknown
-- Description: * Curated repository containing advanced GitHub Copilot instructions, prompts, skills, and agent markdown configurations to optimize AI developer workflows.
+- Description: * Provides a self-hosted, Apache 2.0-licensed registry for sharing and discovering coding agent resources across engineering teams.
 
-### 44. [cisco-ai-defense/mcp-scanner](../ai/agents/cisco-ai-defense-mcp-scanner.md) ([GitHub](https://github.com/cisco-ai-defense/mcp-scanner))
+### 45. [ElevenLabs · GitHub](../ai/rag/elevenlabs-github.md) ([GitHub](https://github.com/elevenlabs))
 - Stars: 0
 - Language: Unknown
-- Description: Scan MCP servers for potential threats & security findings.
+- Description: - **Primary SDKs**: Official client libraries for ElevenLabs API include Python (`elevenlabs-python`, 3.1k stars), JavaScript/Node (`elevenlabs-js`, 439 stars), Kotlin (`elevenlabs-android`), and S...
 
-### 45. [uber/ADR](../ai/agents/uber-adr.md) ([GitHub](https://github.com/uber/adr))
+### 46. [GitHub Copilot CLI command reference - GitHub Docs](../ai/rag/github-copilot-cli-command-reference-github-docs.md) ([GitHub](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference))
 - Stars: 0
 - Language: Unknown
-- Description: *   Enterprise AI agent security platform integrating observability, security benchmarking, and real-time threat detection capabilities.
+- Description: - **Core CLI Commands**: Primary commands include `copilot` (interactive UI), `copilot login` (OAuth authentication with `--host` support), `copilot init` (repository custom instructions), `copilot...
 
-### 46. [microsoft/playwright-mcp](../ai/rag/microsoft-playwright-mcp.md) ([GitHub](https://github.com/microsoft/playwright-mcp))
+### 47. [snyk/agent-scan](../ai/agents/snyk-agent-scan.md) ([GitHub](https://github.com/snyk/agent-scan))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides automated security vulnerability scanning specifically tailored for AI agents, Model Context Protocol (MCP) servers, and agent skills.
+
+### 48. [Panniantong/Agent-Reach](../ai/agents/panniantong-agent-reach.md) ([GitHub](https://github.com/panniantong/agent-reach))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides zero-API-fee web scraping and search infrastructure via a unified CLI designed to equip AI agents with cross-platform data access.
+
+### 49. [Code-and-Sorts/awesome-copilot-agents](../ai/agents/code-and-sorts-awesome-copilot-agents.md) ([GitHub](https://github.com/code-and-sorts/awesome-copilot-agents))
+- Stars: 0
+- Language: Unknown
+- Description: * Curated repository providing custom instructions, prompts, skills, and agent configurations specifically designed to extend GitHub Copilot capabilities.
+
+### 50. [microsoft/playwright-mcp](../ai/rag/microsoft-playwright-mcp.md) ([GitHub](https://github.com/microsoft/playwright-mcp))
 - Stars: 0
 - Language: Unknown
 - Description: - **Purpose**: Provides a Model Context Protocol (MCP) server implementation for Playwright, enabling programmatic browser automation and testing via standardized MCP interfaces.
-
-### 47. [hammadhaqqani/awesome-devops-ai](../ai/agents/hammadhaqqani-awesome-devops-ai.md) ([GitHub](https://github.com/hammadhaqqani/awesome-devops-ai))
-- Stars: 0
-- Language: Unknown
-- Description: A curated list of 459 AI tools, agents, MCP servers, and resources for DevOps, SRE, and Platform Engineering
-
-### 48. [pinecone-io/pinecone-claude-code-plugin](../ai/rag/pinecone-io-pinecone-claude-code-plugin.md) ([GitHub](https://github.com/pinecone-io/pinecone-claude-code-plugin))
-- Stars: 0
-- Language: Unknown
-- Description: - **Purpose**: Official Pinecone marketplace repository for Claude Code Plugins, enabling integration with Anthropic's Claude Code ecosystem.
-
-### 49. [cloudflare/mcp](../ai/resources/cloudflare-mcp.md) ([GitHub](https://github.com/cloudflare/mcp))
-- Stars: 0
-- Language: Unknown
-- Description: - **TypeScript-based MCP server** providing programmatic access to Cloudflare's API for managing Cloudflare Workers and other Cloudflare services.
-
-### 50. [GitHub Copilot app · GitHub](../ai/agents/features-ai.md) ([GitHub](https://github.com/features/ai))
-- Stars: 0
-- Language: Unknown
-- Description: - **Agent-Driven Development**: GitHub Copilot app provides a native desktop experience for agent-driven development, supporting macOS, Windows, and Linux, with sessions isolated per task (issues, ...
 <!-- GENERATED:BEST_REPOS_END -->
 
 ## Project Ideas
@@ -300,4 +300,4 @@ Useful for roles such as: AI Engineer, ML Engineer, NLP Architect, RAG Pipeline 
 
 ## Last Updated
 
-Auto-updated by Local AI + Web Harvester on 2026-12-05T13:49:44.150130+05:30.435316+05:30.509528+05:30.939888+05:30.730767+05:30.830008+05:30.777145+05:30.471367+05:30.796521+05:30.211881+05:30.776874+05:30.948351+05:30.235038+05:30.908149+05:30.460948+05:30.460235+05:30.862528+05:30.922476+05:30.663449+05:30.864975+05:30.362636+05:30.359791+05:30.137620+05:30.832541+05:30.909498+05:30.768123+05:30.829793+05:30.162671+05:30.965440+05:30.426557+05:30.783212+05:30.325994+05:30.052733+05:30.582293+05:30.086863+05:30.663121+05:30.143390+05:30.149625+05:30.580918+05:30.756736+05:30.925056+05:30.247722+05:30.160565+05:30.960038+05:30.532669+05:30.106853+05:30.346262+05:30.157512+05:30.732889+05:30.075445+05:30.651795+05:30.204512+05:30.664506+05:30.745452+05:30.795663+05:30.294801+05:30.913063+05:30.087731+05:30.775393+05:30.409659+05:30.578218+05:30.312130+05:30.581568+05:30.666635+05:30.852301+05:30.565782+05:30.087928+05:30.797026+05:30.943074+05:30.459041+05:30.422856+05:30.721547+05:30.657127+05:30.739752+05:30.704574+05:30.688050+05:30.939700+05:30.140200+05:30.875410+05:30.759992+05:30.318600+05:30.719298+05:30.372586+05:30.676242+05:30.325148+05:30.121886+05:30.310660+05:30.144077+05:30.060145+05:30.842434+05:30.575086+05:30.121624+05:30.650436+05:30.857543+05:30.937398+05:30.386729+05:30.444730+05:30.700476+05:30.600863+05:30.585596+05:30.707215+05:30.128973+05:30.832326+05:30.818689+05:30.738124+05:30.727442+05:30.162309+05:30.917226+05:30.535966+05:30.544161+05:30.893835+05:30.108936+05:30.332867+05:30.865759+05:30.672505+05:30.220521+05:30.481583+05:30.371155+05:30.777738+05:30.781702+05:30.999861+05:30.491924+05:30.473808+05:30.710739+05:30.052970+05:30.378935+05:30.219706+05:30.229664+05:30.211571+05:30.841666+05:30.040265+05:30.840411+05:30.454278+05:30.163999+05:30.036272+05:30.774361+05:30.897596+05:30.468799+05:30.334384+05:30.027690+05:30.712164+05:30.087648+05:30.286494+05:30.204301+05:30.104746+05:30.715293+05:30.837275+05:30.411913+05:30.202412+05:30.169059+05:30.927211+05:30.061714+05:30.723282+05:30.363561+05:30.366832+05:30.794840+05:30.066309+05:30.767548+05:30.521402+05:30.309327+05:30.017566+05:30.473058+05:30.537530+05:30.248239+05:30.585430+05:30.736731+05:30.638811+05:30.197475+05:30.246136+05:30.191931+05:30.039175+05:30.337839+05:30.758126+05:30.168441+05:30.598742+05:30.501210+05:30.988251+05:30.925572+05:30.401682+05:30.543193+05:30.763950+05:30.829871+05:30.346753+05:30.937198+05:30.468401+05:30.136396+05:30.753278+05:30.783638+05:30.021359+05:30.665980+05:30.807420+05:30.942080+05:30.773617+05:30.671976+05:30.533564+05:30.822652+05:30.185205+05:30.765344+05:30.095864+05:30.887670+05:30.818542+05:30.180469+05:30.034798+05:30.697101+05:30.095056+05:30.761560+05:30.008493+05:30.908321+05:30.099089+05:30.243728+05:30.495185+05:30.434520+05:30.064878+05:30.109103+05:30.441881+05:30.548538+05:30.632537+05:30.759287+05:30.742438+05:30.148354+05:30.308306+05:30.724334+05:30.079130+05:30.113109+05:30.743849+05:30.383954+05:30.486058+05:30.789317+05:30.310973+05:30.673343+05:30.213347+05:30.381285+05:30.472298+05:30.744280+05:30.162077+05:30.258083+05:30.093733+05:30.250651+05:30.750971+05:30.472104+05:30.213300+05:30.941209+05:30.324805+05:30.651653+05:30.056343+05:30.539280+05:30.110587+05:30.886627+05:30.394950+05:30.098970+05:30.827036+05:30.986822+05:30.828409+05:30.541717+05:30.429786+05:30.459906+05:30.624094+05:30.495757+05:30.840024+05:30.672499+05:30.518632+05:30.940269+05:30.832788+05:30.553627+05:30.292634+05:30.754519+05:30.418187+05:30.495255+05:30.072829+05:30.785250+05:30.472094+05:30.811061+05:30.061709+05:30.416782+05:30.311611+05:30.757876+05:30.077680+05:30.830082+05:30.354177+05:30.979096+05:30.469213+05:30.391703+05:30.677342+05:30.207504+05:30.932003+05:30.770507+05:30.400328+05:30.563035+05:30.166213+05:30.901793+05:30.981852+05:30.817600+05:30.255457+05:30.670160+05:30.541177+05:30.269269+05:30.198586+05:30.742906+05:30.959301+05:30.776180+05:30.291919+05:30.803784+05:30.923712+05:30.621611+05:30.224573+05:30.541827+05:30.771896+05:30.404068+05:30.512335+05:30.677836+05:30.066869+05:30.803657+05:30.025324+05:30.455610+05:30.959525+05:30.373095+05:30.901774+05:30.666957+05:30.716639+05:30.325582+05:30.555085+05:30.019915+05:30.475264+05:30.896809+05:30.290767+05:30.836611+05:30.862624+05:30.851245+05:30.681544+05:30.321437+05:30.003097+05:30.695269+05:30.241067+05:30.843353+05:30.745769+05:30.255300+05:30.523926+05:30.774530+05:30.036242+05:30.382992+05:30.117283+05:30.374889+05:30.204739+05:30.444163+05:30.421036+05:30.594630+05:30.460935+05:30.535713+05:30.915708+05:30.340751+05:30.148394+05:30.777211+05:30.480903+05:30.206149+05:30.833744+05:30.502782+05:30.082805+05:30.710575+05:30.072563+05:30.085704+05:30.682879+05:30.100581+05:30.422735+05:30.067139+05:30.617603+05:30.807675+05:30.601355+05:30.183402+05:30.874893+05:30.264172+05:30.672157+05:30.174836+05:30.659149+05:30.733702+05:30.866269+05:30.325179+05:30.924181+05:30.031706+05:30.696253+05:30.878542+05:30.055708+05:30.835713+05:30.211443+05:30.392451+05:30.738945+05:30.561653+05:30.916216+05:30.571113+05:30.964771+05:30.668027+05:30.519299+05:30.084741+05:30.740664+05:30.059161+05:30.419356+05:30.262146+05:30.341588+05:30.334611+05:30.475122+05:30.230844+05:30.994777+05:30.652992+05:30.832816+05:30.610143+05:30.067475+05:30.467824+05:30.162707+05:30.466101+05:30.638188+05:30.333566+05:30.325110+05:30.057815+05:30.048419+05:30.199544+05:30.184851+05:30.263294+05:30.320788+05:30.145800+05:30.504343+05:30.965937+05:30.340256+05:30.920920+05:30.213209+05:30.782572+05:30.400800+05:30.845256+05:30.518379+05:30.840886+05:30.028042+05:30.300687+05:30.973116+05:30.874435+05:30.985872+05:30.616645+05:30.260875+05:30.979450+05:30.257388+05:30.047242+05:30.851724+05:30.873877+05:30.712018+05:30.659980+05:30.734630+05:30.086340+05:30.151109+05:30.716194+05:30.373885+05:30.828737+05:30.981538+05:30.089838+05:30.305344+05:30.364889+05:30.738260+05:30.339311+05:30.784338+05:30.809197+05:30.384303+05:30.170376+05:30.396249+05:30.609960+05:30.099410+05:30.360813+05:30.701354+05:30.807269+05:30.384108+05:30.582967+05:30.137067+05:30.162660+05:30.086951+05:30.501173+05:30.409625+05:30.921792+05:30.508734+05:30.980872+05:30.311420+05:30.202782+05:30.830683+05:30.201613+05:30.609968+05:30.828320+05:30.297002+05:30.783842+05:30.423144+05:30.918586+05:30.596961+05:30.638802+05:30.896144+05:30.681970+05:30.641481+05:30.271878+05:30.744636+05:30.200648+05:30.599459+05:30.687328+05:30.279088+05:30.374013+05:30.941914+05:30.083177+05:30.636450+05:30.395333+05:30.301110+05:30.155893+05:30.369910+05:30.914308+05:30.132211+05:30.780524+05:30.194117+05:30.824975+05:30.383436+05:30.656603+05:30.662221+05:30.432201+05:30.134071+05:30.257666+05:30.440781+05:30.460485+05:30.017833+05:30.184280+05:30.062716+05:30.572749+05:30.324421+05:30.547724+05:30.887063+05:30.275029+05:30.775939+05:30.332516+05:30.930901+05:30.491377+05:30.854012+05:30.609440+05:30.739784+05:30.601758+05:30.840139+05:30.746993+05:30.536104+05:30.557542+05:30.185287+05:30.096374+05:30.222971+05:30.512173+05:30.874345+05:30.793998+05:30.207109+05:30.331521+05:30.460601+05:30.272302+05:30.020679+05:30.249300+05:30.106261+05:30.319081+05:30.993907+05:30.122388+05:30.520244+05:30.857034+05:30.854349+05:30.158097+05:30.151960+05:30.613998+05:30.612259+05:30.743764+05:30.219495+05:30.226409+05:30.308267+05:30.671842+05:30.192408+05:30.489920+05:30.324090+05:30.681655+05:30.831238+05:30.300012+05:30.282249+05:30.
+Auto-updated by Local AI + Web Harvester on 2026-12-05T23:09:08.386244+05:30.150130+05:30.435316+05:30.509528+05:30.939888+05:30.730767+05:30.830008+05:30.777145+05:30.471367+05:30.796521+05:30.211881+05:30.776874+05:30.948351+05:30.235038+05:30.908149+05:30.460948+05:30.460235+05:30.862528+05:30.922476+05:30.663449+05:30.864975+05:30.362636+05:30.359791+05:30.137620+05:30.832541+05:30.909498+05:30.768123+05:30.829793+05:30.162671+05:30.965440+05:30.426557+05:30.783212+05:30.325994+05:30.052733+05:30.582293+05:30.086863+05:30.663121+05:30.143390+05:30.149625+05:30.580918+05:30.756736+05:30.925056+05:30.247722+05:30.160565+05:30.960038+05:30.532669+05:30.106853+05:30.346262+05:30.157512+05:30.732889+05:30.075445+05:30.651795+05:30.204512+05:30.664506+05:30.745452+05:30.795663+05:30.294801+05:30.913063+05:30.087731+05:30.775393+05:30.409659+05:30.578218+05:30.312130+05:30.581568+05:30.666635+05:30.852301+05:30.565782+05:30.087928+05:30.797026+05:30.943074+05:30.459041+05:30.422856+05:30.721547+05:30.657127+05:30.739752+05:30.704574+05:30.688050+05:30.939700+05:30.140200+05:30.875410+05:30.759992+05:30.318600+05:30.719298+05:30.372586+05:30.676242+05:30.325148+05:30.121886+05:30.310660+05:30.144077+05:30.060145+05:30.842434+05:30.575086+05:30.121624+05:30.650436+05:30.857543+05:30.937398+05:30.386729+05:30.444730+05:30.700476+05:30.600863+05:30.585596+05:30.707215+05:30.128973+05:30.832326+05:30.818689+05:30.738124+05:30.727442+05:30.162309+05:30.917226+05:30.535966+05:30.544161+05:30.893835+05:30.108936+05:30.332867+05:30.865759+05:30.672505+05:30.220521+05:30.481583+05:30.371155+05:30.777738+05:30.781702+05:30.999861+05:30.491924+05:30.473808+05:30.710739+05:30.052970+05:30.378935+05:30.219706+05:30.229664+05:30.211571+05:30.841666+05:30.040265+05:30.840411+05:30.454278+05:30.163999+05:30.036272+05:30.774361+05:30.897596+05:30.468799+05:30.334384+05:30.027690+05:30.712164+05:30.087648+05:30.286494+05:30.204301+05:30.104746+05:30.715293+05:30.837275+05:30.411913+05:30.202412+05:30.169059+05:30.927211+05:30.061714+05:30.723282+05:30.363561+05:30.366832+05:30.794840+05:30.066309+05:30.767548+05:30.521402+05:30.309327+05:30.017566+05:30.473058+05:30.537530+05:30.248239+05:30.585430+05:30.736731+05:30.638811+05:30.197475+05:30.246136+05:30.191931+05:30.039175+05:30.337839+05:30.758126+05:30.168441+05:30.598742+05:30.501210+05:30.988251+05:30.925572+05:30.401682+05:30.543193+05:30.763950+05:30.829871+05:30.346753+05:30.937198+05:30.468401+05:30.136396+05:30.753278+05:30.783638+05:30.021359+05:30.665980+05:30.807420+05:30.942080+05:30.773617+05:30.671976+05:30.533564+05:30.822652+05:30.185205+05:30.765344+05:30.095864+05:30.887670+05:30.818542+05:30.180469+05:30.034798+05:30.697101+05:30.095056+05:30.761560+05:30.008493+05:30.908321+05:30.099089+05:30.243728+05:30.495185+05:30.434520+05:30.064878+05:30.109103+05:30.441881+05:30.548538+05:30.632537+05:30.759287+05:30.742438+05:30.148354+05:30.308306+05:30.724334+05:30.079130+05:30.113109+05:30.743849+05:30.383954+05:30.486058+05:30.789317+05:30.310973+05:30.673343+05:30.213347+05:30.381285+05:30.472298+05:30.744280+05:30.162077+05:30.258083+05:30.093733+05:30.250651+05:30.750971+05:30.472104+05:30.213300+05:30.941209+05:30.324805+05:30.651653+05:30.056343+05:30.539280+05:30.110587+05:30.886627+05:30.394950+05:30.098970+05:30.827036+05:30.986822+05:30.828409+05:30.541717+05:30.429786+05:30.459906+05:30.624094+05:30.495757+05:30.840024+05:30.672499+05:30.518632+05:30.940269+05:30.832788+05:30.553627+05:30.292634+05:30.754519+05:30.418187+05:30.495255+05:30.072829+05:30.785250+05:30.472094+05:30.811061+05:30.061709+05:30.416782+05:30.311611+05:30.757876+05:30.077680+05:30.830082+05:30.354177+05:30.979096+05:30.469213+05:30.391703+05:30.677342+05:30.207504+05:30.932003+05:30.770507+05:30.400328+05:30.563035+05:30.166213+05:30.901793+05:30.981852+05:30.817600+05:30.255457+05:30.670160+05:30.541177+05:30.269269+05:30.198586+05:30.742906+05:30.959301+05:30.776180+05:30.291919+05:30.803784+05:30.923712+05:30.621611+05:30.224573+05:30.541827+05:30.771896+05:30.404068+05:30.512335+05:30.677836+05:30.066869+05:30.803657+05:30.025324+05:30.455610+05:30.959525+05:30.373095+05:30.901774+05:30.666957+05:30.716639+05:30.325582+05:30.555085+05:30.019915+05:30.475264+05:30.896809+05:30.290767+05:30.836611+05:30.862624+05:30.851245+05:30.681544+05:30.321437+05:30.003097+05:30.695269+05:30.241067+05:30.843353+05:30.745769+05:30.255300+05:30.523926+05:30.774530+05:30.036242+05:30.382992+05:30.117283+05:30.374889+05:30.204739+05:30.444163+05:30.421036+05:30.594630+05:30.460935+05:30.535713+05:30.915708+05:30.340751+05:30.148394+05:30.777211+05:30.480903+05:30.206149+05:30.833744+05:30.502782+05:30.082805+05:30.710575+05:30.072563+05:30.085704+05:30.682879+05:30.100581+05:30.422735+05:30.067139+05:30.617603+05:30.807675+05:30.601355+05:30.183402+05:30.874893+05:30.264172+05:30.672157+05:30.174836+05:30.659149+05:30.733702+05:30.866269+05:30.325179+05:30.924181+05:30.031706+05:30.696253+05:30.878542+05:30.055708+05:30.835713+05:30.211443+05:30.392451+05:30.738945+05:30.561653+05:30.916216+05:30.571113+05:30.964771+05:30.668027+05:30.519299+05:30.084741+05:30.740664+05:30.059161+05:30.419356+05:30.262146+05:30.341588+05:30.334611+05:30.475122+05:30.230844+05:30.994777+05:30.652992+05:30.832816+05:30.610143+05:30.067475+05:30.467824+05:30.162707+05:30.466101+05:30.638188+05:30.333566+05:30.325110+05:30.057815+05:30.048419+05:30.199544+05:30.184851+05:30.263294+05:30.320788+05:30.145800+05:30.504343+05:30.965937+05:30.340256+05:30.920920+05:30.213209+05:30.782572+05:30.400800+05:30.845256+05:30.518379+05:30.840886+05:30.028042+05:30.300687+05:30.973116+05:30.874435+05:30.985872+05:30.616645+05:30.260875+05:30.979450+05:30.257388+05:30.047242+05:30.851724+05:30.873877+05:30.712018+05:30.659980+05:30.734630+05:30.086340+05:30.151109+05:30.716194+05:30.373885+05:30.828737+05:30.981538+05:30.089838+05:30.305344+05:30.364889+05:30.738260+05:30.339311+05:30.784338+05:30.809197+05:30.384303+05:30.170376+05:30.396249+05:30.609960+05:30.099410+05:30.360813+05:30.701354+05:30.807269+05:30.384108+05:30.582967+05:30.137067+05:30.162660+05:30.086951+05:30.501173+05:30.409625+05:30.921792+05:30.508734+05:30.980872+05:30.311420+05:30.202782+05:30.830683+05:30.201613+05:30.609968+05:30.828320+05:30.297002+05:30.783842+05:30.423144+05:30.918586+05:30.596961+05:30.638802+05:30.896144+05:30.681970+05:30.641481+05:30.271878+05:30.744636+05:30.200648+05:30.599459+05:30.687328+05:30.279088+05:30.374013+05:30.941914+05:30.083177+05:30.636450+05:30.395333+05:30.301110+05:30.155893+05:30.369910+05:30.914308+05:30.132211+05:30.780524+05:30.194117+05:30.824975+05:30.383436+05:30.656603+05:30.662221+05:30.432201+05:30.134071+05:30.257666+05:30.440781+05:30.460485+05:30.017833+05:30.184280+05:30.062716+05:30.572749+05:30.324421+05:30.547724+05:30.887063+05:30.275029+05:30.775939+05:30.332516+05:30.930901+05:30.491377+05:30.854012+05:30.609440+05:30.739784+05:30.601758+05:30.840139+05:30.746993+05:30.536104+05:30.557542+05:30.185287+05:30.096374+05:30.222971+05:30.512173+05:30.874345+05:30.793998+05:30.207109+05:30.331521+05:30.460601+05:30.272302+05:30.020679+05:30.249300+05:30.106261+05:30.319081+05:30.993907+05:30.122388+05:30.520244+05:30.857034+05:30.854349+05:30.158097+05:30.151960+05:30.613998+05:30.612259+05:30.743764+05:30.219495+05:30.226409+05:30.308267+05:30.671842+05:30.192408+05:30.489920+05:30.324090+05:30.681655+05:30.831238+05:30.300012+05:30.282249+05:30.

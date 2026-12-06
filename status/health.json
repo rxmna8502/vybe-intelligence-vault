@@ -1,18 +1,9 @@
 {
-<<<<<<< Updated upstream
-  "last_successful_run": "2026-12-05T23:28:55.708068+05:30",
-=======
-  "last_successful_run": "2026-12-05T23:15:58.287684+05:30",
->>>>>>> Stashed changes
+  "last_successful_run": "2026-12-06T08:06:16.635038+05:30",
   "archive_status": "healthy",
   "validation_status": "healthy",
   "broken_links_count": 0,
-<<<<<<< Updated upstream
-  "resources_scanned": 48386,
+  "resources_scanned": 48391,
   "resources_added": 1,
-=======
-  "resources_scanned": 49477,
-  "resources_added": 5,
->>>>>>> Stashed changes
   "resources_updated": 10
 }
