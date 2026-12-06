@@ -4,9 +4,9 @@ All notable additions and changes to **Vybe Intelligence Vault** are documented 
 Updated weekly. Format: `[Week] — [Date Range]`
 
 <!-- LATEST:START -->
-* Last updated: 2026-12-06 19:36 IST
-* Resources tracked: 47779
-* Archive files: 193491
+* Last updated: 2026-12-07 04:48 IST
+* Resources tracked: 47781
+* Archive files: 193506
 * Archive categories: 27
 * Changed sections: Refreshed all active archive directories and living skill guides
 * Safety scan: Passed
@@ -49,6 +49,7 @@ Updated weekly. Format: `[Week] — [Date Range]`
 
 ### Daily Summaries
 <!-- DAILY:START -->
+* **2026-12-07**: Added 1092 resources. Rebuilt archive and search index.
 * **2026-12-06**: Added 2178 resources. Rebuilt archive and search index.
 * **2026-12-05**: Added 3271 resources. Rebuilt archive and search index.
 * **2026-12-04**: Added 1461 resources. Rebuilt archive and search index.
@@ -78,11 +79,11 @@ Updated weekly. Format: `[Week] — [Date Range]`
 * **2026-11-09**: Added 2118 resources. Rebuilt archive and search index.
 * **2026-11-08**: Added 4217 resources. Rebuilt archive and search index.
 * **2026-11-07**: Added 2109 resources. Rebuilt archive and search index.
-* **2026-11-06**: Added 1058 resources. Rebuilt archive and search index.
 <!-- DAILY:END -->
 
 ### Weekly Intelligence Reports
 <!-- WEEKLY:START -->
+* [Weekly Report — 2026 Week 50](weekly-reports/2026/week-50.md)
 * [Weekly Report — 2026 Week 49](weekly-reports/2026/week-49.md)
 * [Weekly Report — 2026 Week 48](weekly-reports/2026/week-48.md)
 * [Weekly Report — 2026 Week 47](weekly-reports/2026/week-47.md)
@@ -92,7 +93,6 @@ Updated weekly. Format: `[Week] — [Date Range]`
 * [Weekly Report — 2026 Week 43](weekly-reports/2026/week-43.md)
 * [Weekly Report — 2026 Week 42](weekly-reports/2026/week-42.md)
 * [Weekly Report — 2026 Week 41](weekly-reports/2026/week-41.md)
-* [Weekly Report — 2026 Week 40](weekly-reports/2026/week-40.md)
 <!-- WEEKLY:END -->
 
 <!-- 

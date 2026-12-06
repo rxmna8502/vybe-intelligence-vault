@@ -13,13 +13,14 @@ collected_at: '2026-12-06T19:13:39.756663+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:gaia-unveils-two-billion-star-map-of-our-galaxy-an
 first_seen: '2026-12-06T19:13:39.756663+05:30'
 last_seen: '2026-12-06T19:13:39.756663+05:30'
 last_checked: '2026-12-06T19:13:39.756663+05:30'
 health_score: 100
 ---
+
 
 # Gaia unveils two-billion-star map of our galaxy and beyond
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/eosphoros-ai/DB-GPT
-collected_at: '2026-12-06T19:15:08.424777+05:30'
+collected_at: '2026-12-07T04:26:48.254495+05:30'
 published_at: '2026-12-06T09:18:31Z'
 tags:
 - agents
@@ -13,7 +13,6 @@ tags:
 - openai
 - python
 - rag
-- workflows
 stars: 20375
 language: Python
 status: active
@@ -22,9 +21,9 @@ archived: false
 created_at: '2023-04-13T14:52:43Z'
 pushed_at: '2026-12-02T13:15:28Z'
 resource_id: github:eosphoros-ai/db-gpt
-first_seen: '2026-12-06T19:15:08.424777+05:30'
-last_seen: '2026-12-06T19:15:08.424777+05:30'
-last_checked: '2026-12-06T19:15:08.424777+05:30'
+first_seen: '2026-12-07T04:26:48.254495+05:30'
+last_seen: '2026-12-07T04:26:48.254495+05:30'
+last_checked: '2026-12-07T04:26:48.254495+05:30'
 health_score: 100
 ---
 
@@ -33,8 +32,8 @@ health_score: 100
 ## Summary
 
 * Open-source framework for building secure, controlled data agents and Large Language Model (LLM) applications centered around database interactions.
-* Implements advanced Retrieval-Augmented Generation (RAG) and multi-agent workflows to query, analyze, and manage private enterprise data.
-* Integrates native support for state-of-the-art models (including DeepSeek and GPT-4) with strict access controls and data privacy guarantees.
+* Integrates advanced retrieval-augmented generation (RAG) pipelines, multi-agent orchestration, and native support for prominent models like DeepSeek and GPT-4.
+* Emphasizes data privacy and enterprise security controls for executing queries and interacting with internal data sources.
 
 ## Why It Matters
 

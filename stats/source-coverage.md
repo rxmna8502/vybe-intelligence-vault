@@ -5,28 +5,37 @@ Distribution of original signal ingestion sources across processed URLs:
 | Source Domain | Resource Count |
 | :--- | ---: |
 | arxiv | 42972 |
+<<<<<<< Updated upstream
 | github | 1037 |
+=======
+| github | 1038 |
+| huggingface | 980 |
+| nextjs.org | 90 |
+>>>>>>> Stashed changes
 | semanticscholar.org | 71 |
 | youtube | 66 |
 | support.google.com | 59 |
-| huggingface | 25 |
+| react.dev | 25 |
 | developers.google.com | 23 |
 | apple.com | 22 |
-| react.dev | 22 |
 | doi.org | 20 |
 | developer.chrome.com | 20 |
 | cloud.google.com | 19 |
 | developer.android.com | 17 |
+| openai.com | 16 |
 | web.dev | 16 |
+| microsoft.com | 15 |
 | firebase.google.com | 14 |
 | support.apple.com | 14 |
 | learn.microsoft.com | 14 |
 | gohugo.io | 13 |
 | geeksforgeeks.org | 13 |
+| anthropic.com | 12 |
 | developer.mozilla.org | 11 |
+| mistral.ai | 10 |
+| deepmind.google | 10 |
 | code.visualstudio.com | 10 |
 | sbert.net | 10 |
-| openai.com | 10 |
 | atlassian.com | 10 |
 | nist.gov | 10 |
 | cloudflare.com | 9 |
@@ -60,9 +69,7 @@ Distribution of original signal ingestion sources across processed URLs:
 | github.blog | 5 |
 | w3c.github.io | 5 |
 | nodejs.org | 5 |
-| microsoft.com | 5 |
 | datacamp.com | 5 |
-| deepmind.google | 5 |
 | neo4j.com | 5 |
 | docs.aws.amazon.com | 5 |
 | marketplace.visualstudio.com | 5 |
@@ -107,7 +114,6 @@ Distribution of original signal ingestion sources across processed URLs:
 | education.gainsight.com | 4 |
 | tech.cornell.edu | 4 |
 | csrc.nist.gov | 4 |
-| anthropic.com | 3 |
 | analyticsvidhya.com | 3 |
 | microsoft.github.io | 3 |
 | policies.google.com | 3 |
@@ -164,7 +170,6 @@ Distribution of original signal ingestion sources across processed URLs:
 | tubitak.gov.tr | 3 |
 | torproject.org | 3 |
 | images.cnrs.fr | 3 |
-| nextjs.org | 3 |
 | git-scm.com | 2 |
 | barchart.com | 2 |
 | jamsadr.com | 2 |
@@ -302,10 +307,11 @@ Distribution of original signal ingestion sources across processed URLs:
 | unistra.fr | 2 |
 | anaconda.com | 2 |
 | globalprivacyassembly.com | 2 |
-| microsoft.ai | 1 |
-| esa.int | 1 |
-| ghollbeck.github.io | 1 |
-| hazyresearch.stanford.edu | 1 |
+| nytimes.com | 1 |
+| cactuscompute.com | 1 |
+| vectoral.com | 1 |
+| wsj.com | 1 |
+| allthingsembedded.blogspot.com | 1 |
 | noworneverev.github.io | 1 |
 | githubstatus.com | 1 |
 | incident.io | 1 |

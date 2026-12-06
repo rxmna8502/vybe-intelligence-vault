@@ -15,13 +15,14 @@ tags:
 - ai
 - anthropic
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:claude-coke-would-al-agents-buy-cocaine-from-the-d
 first_seen: '2026-12-06T19:13:41.791790+05:30'
 last_seen: '2026-12-06T19:13:41.791790+05:30'
 last_checked: '2026-12-06T19:13:41.791790+05:30'
 health_score: 100
 ---
+
 
 # Claude Coke: Would Al agents buy cocaine from the dark web?
 

@@ -4,15 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-06T19:15:13.328549+05:30'
+collected_at: '2026-12-07T04:26:53.183767+05:30'
 published_at: '2026-12-05T01:07:20Z'
 tags:
-- benchmark
 - github-repo
 - hackernews
 - jupyter notebook
 - rag
-- workflows
 stars: 1220
 language: Jupyter Notebook
 status: active
@@ -21,9 +19,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-06T19:15:13.328549+05:30'
-last_seen: '2026-12-06T19:15:13.328549+05:30'
-last_checked: '2026-12-06T19:15:13.328549+05:30'
+first_seen: '2026-12-07T04:26:53.183767+05:30'
+last_seen: '2026-12-07T04:26:53.183767+05:30'
+last_checked: '2026-12-07T04:26:53.183767+05:30'
 health_score: 100
 ---
 
@@ -31,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an interactive Streamlit-based web interface specifically designed to visualize Retrieval-Augmented Generation (RAG) vector embeddings and search spaces.
-* Utilizes dimensionality reduction techniques to map high-dimensional document chunks and query vectors into accessible 2D/3D scatter plots.
-* Integrates directly into Python RAG evaluation and development workflows via Jupyter Notebooks to debug retrieval performance and semantic relevance.
+* Provides an interactive Streamlit-based user interface to visualize Retrieval-Augmented Generation (RAG) vector spaces and data distributions.
+* Utilizes dimensionality reduction techniques to map high-dimensional embeddings into intuitive 2D or 3D scatter plots for semantic analysis.
+* Enables developers to debug retrieval performance, inspect document chunks, and analyze query-to-context proximity in real-time.
 
 ## Why It Matters
 

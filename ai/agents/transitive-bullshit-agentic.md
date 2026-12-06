@@ -4,14 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/transitive-bullshit/agentic
-collected_at: '2026-12-06T19:18:13.478765+05:30'
+collected_at: '2026-12-07T04:29:53.399493+05:30'
 published_at: '2026-12-04T21:33:32Z'
 tags:
 - agents
 - github-repo
 - openai
 - typescript
-- workflows
 stars: 18074
 language: TypeScript
 status: active
@@ -20,9 +19,9 @@ archived: true
 created_at: '2022-12-03T00:05:09Z'
 pushed_at: '2026-02-11T04:50:03Z'
 resource_id: github:transitive-bullshit/agentic
-first_seen: '2026-12-06T19:18:13.478765+05:30'
-last_seen: '2026-12-06T19:18:13.478765+05:30'
-last_checked: '2026-12-06T19:18:13.478765+05:30'
+first_seen: '2026-12-07T04:29:53.399493+05:30'
+last_seen: '2026-12-07T04:29:53.399493+05:30'
+last_checked: '2026-12-07T04:29:53.399493+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Exposes standard APIs as monetized Model Context Protocol (MCP) tools for AI agents using TypeScript.
-* Integrates directly with OpenAI and other LLM ecosystems to facilitate automated, paid agentic workflows.
-* Acts as a monetization and deployment layer for programmatic API access within autonomous agent architectures.
+* Exposes programmatic APIs as paid Model Context Protocol (MCP) servers instantly using TypeScript.
+* Integrates directly with LLM agent ecosystems and OpenAI function calling paradigms to monetize backend services.
+* Automates protocol translation layers between standard web APIs and LLM-compatible agentic tool definitions.
 
 ## Why It Matters
 

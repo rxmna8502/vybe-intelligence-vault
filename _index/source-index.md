@@ -43879,11 +43879,12 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [Claude Coke: Would Al agents buy cocaine from the dark web?](../ai/community/claude-coke-would-al-agents-buy-cocaine-from-the-d.md)
-  - [Gaia unveils two-billion-star map of our galaxy and beyond](../ai/community/gaia-unveils-two-billion-star-map-of-our-galaxy-an.md)
-  - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](../ai/community/joint-statement-from-anthropic-and-openai-on-recen.md)
-  - [MAI Transcribe 2.5: The new frontier of speech recognition](../ai/community/mai-transcribe-2-5-the-new-frontier-of-speech-reco.md)
-  - [Plato's Key-a rotation and a global scale let an LLM use other's representations](../ai/community/plato-s-key-a-rotation-and-a-global-scale-let-an-l.md)
+  - [LLM UI smells and how to avoid them](../ai/community/llm-ui-smells-and-how-to-avoid-them.md)
+  - [Learnings from running an LLM honeypot network](../ai/community/learnings-from-running-an-llm-honeypot-network.md)
+  - [Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU](../ai/community/mainline-linux-7-1-on-the-29-cubie-a7z-dual-4-lane.md)
+  - [Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB](../ai/community/mirage-vlm-and-ocr-and-detection-and-segment-and-d.md)
+  - [OpenAI trails internal targets in year-end push to increase revenue](../ai/community/openai-trails-internal-targets-in-year-end-push-to.md)
+  - [Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens](../ai/community/trump-waived-the-pollution-rules-at-a-texas-plant.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -47826,4 +47827,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-06T19:30:45.948617+05:30*
+*Index generated on 2026-12-07T04:42:26.191325+05:30*

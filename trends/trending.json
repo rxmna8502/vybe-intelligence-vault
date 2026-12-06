@@ -1,13 +1,20 @@
 {
+<<<<<<< Updated upstream
   "generated_at": "2026-12-07T05:20:04.540308+05:30",
   "trending_resources": [
     {
       "id": "github:nvidia/workbench-example-hybrid-rag",
       "title": "NVIDIA/workbench-example-hybrid-rag",
-      "category": "ai/rag",
+=======
+  "generated_at": "2026-12-07T04:48:27.019050+05:30",
+  "trending_resources": [
+    {
+      "id": "github:krishnaik06/agentic-langgraphcrash-course",
+      "title": "krishnaik06/Agentic-LanggraphCrash-course",
+      "category": "ai/agents",
       "source_type": "github",
-      "url": "https://github.com/nvidia/workbench-example-hybrid-rag",
-      "file_path": "ai/rag/nvidia-workbench-example-hybrid-rag.md",
+      "url": "https://github.com/krishnaik06/agentic-langgraphcrash-course",
+      "file_path": "ai/agents/krishnaik06-agentic-langgraphcrash-course.md",
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
@@ -15,6 +22,183 @@
       "tier": "tier-3"
     },
     {
+      "id": "github:langchain-ai/langgraph",
+      "title": "langchain-ai/langgraph",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "file_path": "ai/rag/langchain-ai-langgraph.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1155,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:langchain-ai/new-langgraphjs-project",
+      "title": "langchain-ai/new-langgraphjs-project",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/langchain-ai/new-langgraphjs-project",
+      "file_path": "ai/agents/langchain-ai-new-langgraphjs-project.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1155,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:nicholasgoh/fastapi-mcp-langgraph-template",
+      "title": "NicholasGoh/fastapi-mcp-langgraph-template",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/nicholasgoh/fastapi-mcp-langgraph-template",
+      "file_path": "ai/rag/nicholasgoh-fastapi-mcp-langgraph-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:cloudflare/agentic-inbox",
+      "title": "cloudflare/agentic-inbox",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/cloudflare/agentic-inbox",
+      "file_path": "ai/rag/cloudflare-agentic-inbox.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 2,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:sickn33/agentic-awesome-skills",
+      "title": "sickn33/agentic-awesome-skills",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "file_path": "ai/agents/sickn33-agentic-awesome-skills.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 3,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:xindoo/agentic-design-patterns",
+      "title": "xindoo/agentic-design-patterns",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/xindoo/agentic-design-patterns",
+      "file_path": "ai/agents/xindoo-agentic-design-patterns.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:coleam00/agentic-chat-application-template",
+      "title": "coleam00/agentic-chat-application-template",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/coleam00/agentic-chat-application-template",
+      "file_path": "ai/agents/coleam00-agentic-chat-application-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 2,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:langchain-ai/react-agent",
+      "title": "langchain-ai/react-agent",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/langchain-ai/react-agent",
+      "file_path": "ai/agents/langchain-ai-react-agent.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 3,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:transitive-bullshit/agentic",
+      "title": "transitive-bullshit/agentic",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/transitive-bullshit/agentic",
+      "file_path": "ai/agents/transitive-bullshit-agentic.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 4,
+      "new_resource": false,
+      "tier": "tier-3"
+    }
+  ],
+  "fastest_rising_tools": [
+    {
+      "id": "github:pinecone-io/examples",
+      "title": "pinecone-io/examples",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/pinecone-io/examples",
+      "file_path": "ai/rag/pinecone-io-examples.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1171,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:langchain-ai/langgraph",
+      "title": "langchain-ai/langgraph",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "file_path": "ai/rag/langchain-ai-langgraph.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1155,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:langchain-ai/new-langgraphjs-project",
+      "title": "langchain-ai/new-langgraphjs-project",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/langchain-ai/new-langgraphjs-project",
+      "file_path": "ai/agents/langchain-ai-new-langgraphjs-project.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1155,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:enescingoz/awesome-n8n-templates",
+      "title": "enescingoz/awesome-n8n-templates",
+>>>>>>> Stashed changes
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/enescingoz/awesome-n8n-templates",
+      "file_path": "ai/rag/enescingoz-awesome-n8n-templates.md",
+      "score": 0,
+      "score_change": 0,
+<<<<<<< Updated upstream
+      "rank_change": 1,
+=======
+      "rank_change": 1154,
+>>>>>>> Stashed changes
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+<<<<<<< Updated upstream
       "id": "github:tonyzedginidze/awesome-opensource-ai",
       "title": "tonyzedginidze/awesome-opensource-ai",
       "category": "ai/rag",
@@ -37,10 +221,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "blog:applied-ai",
+      "title": "Applied AI",
+      "category": "ai/companies/openai",
+      "source_type": "company_blog",
+      "url": "https://openai.com/news/applied-ai",
+      "file_path": "ai/companies/openai/applied-ai.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 38,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:gabrielchua/ragxplorer",
       "title": "gabrielchua/RAGxplorer",
       "category": "ai/rag",
@@ -50,23 +246,39 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:conardli/garden-skills",
-      "title": "ConardLi/garden-skills",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/conardli/garden-skills",
-      "file_path": "ai/rag/conardli-garden-skills.md",
+=======
+      "id": "blog:ai-adoption",
+      "title": "AI Adoption",
+      "category": "ai/companies/openai",
+      "source_type": "company_blog",
+      "url": "https://openai.com/news/ai-adoption",
+      "file_path": "ai/companies/openai/ai-adoption.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 1,
+      "rank_change": 38,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+      "id": "blog:global-affairs",
+      "title": "Global Affairs",
+      "category": "ai/companies/openai",
+      "source_type": "company_blog",
+      "url": "https://openai.com/news/global-affairs",
+      "file_path": "ai/companies/openai/global-affairs.md",
+      "score": 0,
+      "score_change": 0,
+<<<<<<< Updated upstream
+      "rank_change": 1,
+=======
+      "rank_change": 38,
+>>>>>>> Stashed changes
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+<<<<<<< Updated upstream
       "id": "github:eosphoros-ai/db-gpt",
       "title": "eosphoros-ai/DB-GPT",
       "category": "ai/rag",
@@ -76,10 +288,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "blog:intelligence-age",
+      "title": "Intelligence Age",
+      "category": "ai/companies/openai",
+      "source_type": "company_blog",
+      "url": "https://openai.com/news/intelligence-age",
+      "file_path": "ai/companies/openai/intelligence-age.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 38,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:cinnamon/kotaemon",
       "title": "Cinnamon/kotaemon",
       "category": "ai/rag",
@@ -89,10 +313,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "blog:engineering",
+      "title": "Engineering",
+      "category": "ai/companies/openai",
+      "source_type": "company_blog",
+      "url": "https://openai.com/news/engineering",
+      "file_path": "ai/companies/openai/engineering.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 38,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:hkuds/minirag",
       "title": "HKUDS/MiniRAG",
       "category": "ai/rag",
@@ -260,12 +496,24 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1087,
+=======
+      "id": "blog:safety-and-alignment",
+      "title": "Safety and Alignment",
+      "category": "ai/companies/openai",
+      "source_type": "company_blog",
+      "url": "https://openai.com/news/safety-alignment",
+      "file_path": "ai/companies/openai/safety-and-alignment.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 38,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     }
   ],
   "new_discoveries": [
     {
+<<<<<<< Updated upstream
       "id": "blog:category",
       "title": "[CATEGORY] - ",
       "category": "",
@@ -273,13 +521,134 @@
       "url": "",
       "file_path": ".github/ISSUE_TEMPLATE/category-request.md",
       "score": 0,
+=======
+      "id": "hackernews:llm-ui-smells-and-how-to-avoid-them",
+      "title": "LLM UI smells and how to avoid them",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "file_path": "ai/community/llm-ui-smells-and-how-to-avoid-them.md",
+      "score": 569,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "hackernews:trump-waived-the-pollution-rules-at-a-texas-plant",
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "file_path": "ai/community/trump-waived-the-pollution-rules-at-a-texas-plant.md",
+      "score": 103,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "hackernews:mirage-vlm-and-ocr-and-detection-and-segment-and-d",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "file_path": "ai/community/mirage-vlm-and-ocr-and-detection-and-segment-and-d.md",
+      "score": 56,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "hackernews:learnings-from-running-an-llm-honeypot-network",
+      "title": "Learnings from running an LLM honeypot network",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "file_path": "ai/community/learnings-from-running-an-llm-honeypot-network.md",
+      "score": 41,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "hackernews:openai-trails-internal-targets-in-year-end-push-to",
+      "title": "OpenAI trails internal targets in year-end push to increase revenue",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "file_path": "ai/community/openai-trails-internal-targets-in-year-end-push-to.md",
+      "score": 33,
+>>>>>>> Stashed changes
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+<<<<<<< Updated upstream
+    }
+  ],
+  "recently_inactive_resources": [],
+=======
+    },
+    {
+      "id": "hackernews:mainline-linux-7-1-on-the-29-cubie-a7z-dual-4-lane",
+      "title": "Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html",
+      "file_path": "ai/community/mainline-linux-7-1-on-the-29-cubie-a7z-dual-4-lane.md",
+      "score": 5,
       "score_change": 0,
       "rank_change": 0,
       "new_resource": true,
       "tier": "tier-3"
     }
   ],
-  "recently_inactive_resources": [],
+  "recently_inactive_resources": [
+    {
+      "id": "hackernews:joint-statement-from-anthropic-and-openai-on-recen",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://anthropic.com/news/joint-statement-cryptography",
+      "file_path": "ai/community/joint-statement-from-anthropic-and-openai-on-recen.md"
+    },
+    {
+      "id": "hackernews:mai-transcribe-2-5-the-new-frontier-of-speech-reco",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5",
+      "file_path": "ai/community/mai-transcribe-2-5-the-new-frontier-of-speech-reco.md"
+    },
+    {
+      "id": "hackernews:gaia-unveils-two-billion-star-map-of-our-galaxy-an",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "file_path": "ai/community/gaia-unveils-two-billion-star-map-of-our-galaxy-an.md"
+    },
+    {
+      "id": "hackernews:claude-coke-would-al-agents-buy-cocaine-from-the-d",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "file_path": "ai/community/claude-coke-would-al-agents-buy-cocaine-from-the-d.md"
+    },
+    {
+      "id": "hackernews:plato-s-key-a-rotation-and-a-global-scale-let-an-l",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "file_path": "ai/community/plato-s-key-a-rotation-and-a-global-scale-let-an-l.md"
+    }
+  ],
+>>>>>>> Stashed changes
   "entered_essential": [],
   "left_essential": []
 }

@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ritik-prog/n8n-automation-templates-5000
-collected_at: '2026-12-06T19:14:58.310057+05:30'
-published_at: '2026-12-05T11:52:00Z'
+collected_at: '2026-12-07T04:26:38.484308+05:30'
+published_at: '2026-12-06T21:56:13Z'
 tags:
 - github-repo
 - rag
 - scripts
 - unknown
 - workflows
-stars: 535
+stars: 536
 language: Unknown
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-08-05T16:00:00Z'
 pushed_at: '2026-07-10T11:27:53Z'
 resource_id: github:ritik-prog/n8n-automation-templates-5000
-first_seen: '2026-12-06T19:14:58.310057+05:30'
-last_seen: '2026-12-06T19:14:58.310057+05:30'
-last_checked: '2026-12-06T19:14:58.310057+05:30'
+first_seen: '2026-12-07T04:26:38.484308+05:30'
+last_seen: '2026-12-07T04:26:38.484308+05:30'
+last_checked: '2026-12-07T04:26:38.484308+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a curated collection of over 5,000 production-ready n8n workflow templates spanning AI, CRM, finance, e-commerce, marketing, and RAG automation domains.
-* Serves as an open-source resource designed to accelerate workflow orchestration and integration development within the n8n ecosystem.
-* Features pre-configured automation patterns to handle complex data pipelines and multi-service integrations without building from scratch.
+* Provides a curated collection of over 5,000 production-ready n8n workflow templates designed for enterprise automation use cases.
+* Covers diverse operational domains including AI orchestration, Retrieval-Augmented Generation (RAG) pipelines, CRM synchronization, financial processing, and e-commerce operations.
+* Serves as a free, open-source repository aimed at accelerating workflow development and deployment within node-based orchestration engines.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ritik-prog
-- Stars: 535
+- Stars: 536
 - Forks: 191
 - Language: Unknown
 - Topics: None
-- Last Updated: 2026-12-05T11:52:00Z
+- Last Updated: 2026-12-06T21:56:13Z
 - License: MIT
 - Archived: No
 - Created At: 2025-08-05T16:00:00Z

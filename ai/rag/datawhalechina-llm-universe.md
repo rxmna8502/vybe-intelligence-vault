@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/llm-universe
-collected_at: '2026-12-06T19:14:38.363300+05:30'
+collected_at: '2026-12-07T04:26:18.219730+05:30'
 published_at: '2026-12-06T13:14:38Z'
 tags:
 - github-repo
 - jupyter notebook
 - rag
-- workflows
 stars: 14376
 language: Jupyter Notebook
 status: active
@@ -18,9 +17,9 @@ archived: false
 created_at: '2023-10-29T16:01:22Z'
 pushed_at: '2026-11-25T02:03:27Z'
 resource_id: github:datawhalechina/llm-universe
-first_seen: '2026-12-06T19:14:38.363300+05:30'
-last_seen: '2026-12-06T19:14:38.363300+05:30'
-last_checked: '2026-12-06T19:14:38.363300+05:30'
+first_seen: '2026-12-07T04:26:18.219730+05:30'
+last_seen: '2026-12-07T04:26:18.219730+05:30'
+last_checked: '2026-12-07T04:26:18.219730+05:30'
 health_score: 100
 ---
 
@@ -28,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements foundational Large Language Model (LLM) application development workflows primarily using Python and Jupyter Notebooks.
-* Focuses heavily on Retrieval-Augmented Generation (RAG) pipelines and the integration of the LangChain framework.
-* Designed as an educational resource to bridge the gap between basic developer skills and production-ready LLM orchestration.
+* Provides an end-to-end tutorial for large language model (LLM) application development using Jupyter Notebooks.
+* Focuses on core implementation stacks including LangChain and Retrieval-Augmented Generation (RAG) architectures.
+* Designed as a beginner-friendly practical guide hosted via GitHub Pages for online execution and study.
 
 ## Why It Matters
 

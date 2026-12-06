@@ -13,13 +13,14 @@ collected_at: '2026-12-06T19:13:41.486889+05:30'
 tags:
 - hackernews
 - llm
-status: active
+status: inactive
 resource_id: hackernews:plato-s-key-a-rotation-and-a-global-scale-let-an-l
 first_seen: '2026-12-06T19:13:41.486889+05:30'
 last_seen: '2026-12-06T19:13:41.486889+05:30'
 last_checked: '2026-12-06T19:13:41.486889+05:30'
 health_score: 100
 ---
+
 
 # Plato's Key-a rotation and a global scale let an LLM use other's representations
 

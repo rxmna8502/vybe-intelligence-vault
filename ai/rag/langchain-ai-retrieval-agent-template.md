@@ -4,10 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/retrieval-agent-template
-collected_at: '2026-12-06T19:18:28.609975+05:30'
+collected_at: '2026-12-07T04:30:08.494086+05:30'
 published_at: '2026-11-15T13:07:32Z'
 tags:
 - agents
+- benchmark
 - github-repo
 - python
 - rag
@@ -18,11 +19,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2024-08-21T20:47:35Z'
-pushed_at: '2026-11-27T17:25:28Z'
+pushed_at: '2026-12-06T22:15:34Z'
 resource_id: github:langchain-ai/retrieval-agent-template
-first_seen: '2026-12-06T19:18:28.609975+05:30'
-last_seen: '2026-12-06T19:18:28.609975+05:30'
-last_checked: '2026-12-06T19:18:28.609975+05:30'
+first_seen: '2026-12-07T04:30:08.494086+05:30'
+last_seen: '2026-12-07T04:30:08.494086+05:30'
+last_checked: '2026-12-07T04:30:08.494086+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an agentic retrieval architecture leveraging LangGraph and Python for dynamic information extraction.
-* Provides a standardized project scaffolding specifically optimized for deploying iterative retrieval-augmented generation (RAG) workflows.
-* Utilizes stateful graph orchestration to manage multi-step reasoning, query reformulation, and document synthesis.
+* Implements a retrieval-augmented generation (RAG) agent architecture using LangGraph and Python.
+* Designed as a standardized template for orchestrating multi-step retrieval, evaluation, and generation workflows.
+* Leverages stateful graph execution models to manage agentic loops, context retention, and tool routing.
 
 ## Why It Matters
 
@@ -49,7 +50,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: MIT
 - Archived: No
 - Created At: 2024-08-21T20:47:35Z
-- Pushed At: 2026-11-27T17:25:28Z
+- Pushed At: 2026-12-06T22:15:34Z
 
 ## Possible Use Cases
 

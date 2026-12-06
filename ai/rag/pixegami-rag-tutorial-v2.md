@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pixegami/rag-tutorial-v2
-collected_at: '2026-12-06T19:14:48.319713+05:30'
+collected_at: '2026-12-07T04:26:28.115329+05:30'
 published_at: '2026-12-04T20:56:08Z'
 tags:
 - github-repo
 - python
 - rag
-- workflows
 stars: 970
 language: Python
 status: active
@@ -18,9 +17,9 @@ archived: false
 created_at: '2024-04-06T09:27:09Z'
 pushed_at: '2024-08-03T16:41:27Z'
 resource_id: github:pixegami/rag-tutorial-v2
-first_seen: '2026-12-06T19:14:48.319713+05:30'
-last_seen: '2026-12-06T19:14:48.319713+05:30'
-last_checked: '2026-12-06T19:14:48.319713+05:30'
+first_seen: '2026-12-07T04:26:28.115329+05:30'
+last_seen: '2026-12-07T04:26:28.115329+05:30'
+last_checked: '2026-12-07T04:26:28.115329+05:30'
 health_score: 100
 ---
 
@@ -28,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) pipeline using LangChain, optimized for fully local Large Language Model (LLM) execution.
+* Implements an upgraded Retrieval-Augmented Generation (RAG) pipeline leveraging LangChain and entirely local Large Language Models (LLMs).
 * Features persistent vector database management supporting incremental updates and dynamic document synchronization.
-* Incorporates automated testing frameworks to evaluate retrieval accuracy and generation reliability within the RAG workflow.
+* Integrates automated testing frameworks to evaluate retrieval accuracy and generation quality.
 
 ## Why It Matters
 

@@ -6,7 +6,7 @@ Update cycle: Refreshed every 3 hours.
 
 | Date | Resource | Category | Quality Score |
 | :--- | :--- | :--- | :--- |
-| 2026-10-31 | [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | `rag-systems/` | 70 |
+| 2026-10-31 | [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | `agent-frameworks/` | 70 |
 | 2026-10-29 | [pwnedlabs/ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | `rag-systems/` | 70 |
 | 2026-08-12 | [vercel-labs/eve-software-factory-template](https://github.com/vercel-labs/eve-software-factory-template) | `rag-systems/` | 70 |
 | 2026-08-04 | [AMAP-ML/LongHorizon-Harness](https://github.com/AMAP-ML/LongHorizon-Harness) | `ai-coding-agents/` | 70 |

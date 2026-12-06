@@ -4,10 +4,11 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/Agentic-LanggraphCrash-course
-collected_at: '2026-12-06T19:18:33.505296+05:30'
+collected_at: '2026-12-07T04:30:13.493929+05:30'
 published_at: '2026-12-02T18:45:29Z'
 tags:
 - agents
+- benchmark
 - github-repo
 - hackernews
 - jupyter notebook
@@ -20,9 +21,9 @@ archived: false
 created_at: '2025-06-18T17:08:17Z'
 pushed_at: '2025-08-02T11:48:08Z'
 resource_id: github:krishnaik06/agentic-langgraphcrash-course
-first_seen: '2026-12-06T19:18:33.505296+05:30'
-last_seen: '2026-12-06T19:18:33.505296+05:30'
-last_checked: '2026-12-06T19:18:33.505296+05:30'
+first_seen: '2026-12-07T04:30:13.493929+05:30'
+last_seen: '2026-12-07T04:30:13.493929+05:30'
+last_checked: '2026-12-07T04:30:13.493929+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements foundational and advanced agentic workflows utilizing LangGraph for structured, stateful multi-agent orchestration.
-* Demonstrates deterministic graph compilation, node routing, and state management via Jupyter Notebooks.
-* Provides practical implementation patterns for tool integration, memory persistence, and human-in-the-loop agent architectures.
+* Implements stateful, multi-agent workflow orchestration using LangGraph primitives, StateGraph, and TypedDict state schemas.
+* Demonstrates deterministic graph routing, cyclical execution loops, and conditional edge evaluations for agentic decision-making.
+* Utilizes Jupyter Notebooks to prototype LangChain tool integrations, persistent memory checkpointers, and human-in-the-loop interruption patterns.
 
 ## Why It Matters
 

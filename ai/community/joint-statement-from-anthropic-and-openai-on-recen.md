@@ -15,13 +15,14 @@ tags:
 - anthropic
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: hackernews:joint-statement-from-anthropic-and-openai-on-recen
 first_seen: '2026-12-06T07:21:50.498644+05:30'
 last_seen: '2026-12-06T19:13:38.932522+05:30'
 last_checked: '2026-12-06T19:13:38.932522+05:30'
 health_score: 100
 ---
+
 
 # Joint statement from Anthropic and OpenAI on recent advances in cryptography
 

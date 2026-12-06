@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/langgraph
-collected_at: '2026-12-06T07:26:34.705838+05:30'
-published_at: '2026-12-06T01:35:43Z'
+collected_at: '2026-12-07T04:30:08.418097+05:30'
+published_at: '2026-12-06T22:13:28Z'
 tags:
 - agents
 - github-repo
@@ -13,17 +13,17 @@ tags:
 - python
 - rag
 - workflows
-stars: 45890
+stars: 45921
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2023-08-09T18:33:12Z'
-pushed_at: '2026-12-06T00:32:09Z'
+pushed_at: '2026-12-06T22:48:17Z'
 resource_id: github:langchain-ai/langgraph
-first_seen: '2026-12-06T07:26:34.705838+05:30'
-last_seen: '2026-12-06T07:26:34.705838+05:30'
-last_checked: '2026-12-06T07:26:34.705838+05:30'
+first_seen: '2026-12-07T04:30:08.418097+05:30'
+last_seen: '2026-12-07T04:30:08.418097+05:30'
+last_checked: '2026-12-07T04:30:08.418097+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a graph-based orchestration framework specifically designed for building stateful, multi-actor, and resilient LLM applications.
-* Implements robust state management with built-in persistence, allowing execution history tracking, time-travel debugging, and fault-tolerant agent resumption.
-* Supports complex cyclical agent topologies and human-in-the-loop workflows natively through fine-grained control over execution graphs and interrupts.
+* Orchestrates stateful, multi-agent LLM workflows as cyclic graphs with explicit state management and persistence.
+* Provides fine-grained control over execution flows, supporting human-in-the-loop interventions and deterministic checkpoints.
+* Integrates natively with the LangChain ecosystem while offering robust abstractions for building scalable, production-grade enterprise AI applications.
 
 ## Why It Matters
 
@@ -42,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 45890
-- Forks: 7953
+- Stars: 45921
+- Forks: 7964
 - Language: Python
 - Topics: agents, ai, ai-agents, chatgpt, deepagents, enterprise, framework, gemini, generative-ai, langchain, langgraph, llm, multiagent, open-source, openai, pydantic, python, rag
-- Last Updated: 2026-12-06T01:35:43Z
+- Last Updated: 2026-12-06T22:13:28Z
 - License: MIT
 - Archived: No
 - Created At: 2023-08-09T18:33:12Z
-- Pushed At: 2026-12-06T00:32:09Z
+- Pushed At: 2026-12-06T22:48:17Z
 
 ## Possible Use Cases
 
