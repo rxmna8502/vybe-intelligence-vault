@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: hackernews:my-openai-dot-made-a-discovery-without-me-asking
 first_seen: '2026-12-05T13:33:23.685419+05:30'
 last_seen: '2026-12-05T22:53:02.768380+05:30'
 last_checked: '2026-12-05T22:53:02.768380+05:30'
 health_score: 100
 ---
+
 
 # My OpenAI Dot made a discovery without me asking
 

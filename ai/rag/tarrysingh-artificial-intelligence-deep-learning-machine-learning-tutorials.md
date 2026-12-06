@@ -4,25 +4,25 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-05T22:54:02.722912+05:30'
+collected_at: '2026-12-06T07:22:59.453801+05:30'
 published_at: '2026-12-05T17:11:18Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - python
 - rag
-- workflows
 stars: 4036
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2017-07-13T19:46:01Z'
-pushed_at: '2026-12-05T17:10:18Z'
+pushed_at: '2026-12-05T21:11:46Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-05T22:54:02.722912+05:30'
-last_seen: '2026-12-05T22:54:02.722912+05:30'
-last_checked: '2026-12-05T22:54:02.722912+05:30'
+first_seen: '2026-12-06T07:22:59.453801+05:30'
+last_seen: '2026-12-06T07:22:59.453801+05:30'
+last_checked: '2026-12-06T07:22:59.453801+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an autograded, environment-agnostic curriculum (Colab, Kaggle, Binder, Jupyter, Codespaces) covering advanced AI, MLOps, and agentic workflows.
-* Implements specialized enterprise pipelines including document extraction, Retrieval-Augmented Generation (RAG), and Model Context Protocol (MCP) agents.
-* Integrates regulatory compliance modules focused on EU AI Act conformity evidence, model validation, and risk management alongside MuJoCo humanoid simulation.
+* Provides free, container-agnostic hands-on AI tutorials executable across multiple cloud environments including Google Colab, Kaggle, Binder, and GitHub Codespaces with fully autograded lessons.
+* Covers advanced technical domains including EU AI Act conformity evidence, model risk validation, predictive maintenance, and document extraction pipelines.
+* Implements modern AI architectures and use cases such as Retrieval-Augmented Generation (RAG), AI agents with Model Context Protocol (MCP), and MuJoCo-simulated humanoid robotics.
 
 ## Why It Matters
 
@@ -49,7 +49,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: NOASSERTION
 - Archived: No
 - Created At: 2017-07-13T19:46:01Z
-- Pushed At: 2026-12-05T17:10:18Z
+- Pushed At: 2026-12-05T21:11:46Z
 
 ## Possible Use Cases
 

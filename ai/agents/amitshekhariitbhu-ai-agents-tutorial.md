@@ -4,14 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/amitshekhariitbhu/ai-agents-tutorial
-collected_at: '2026-12-05T22:55:47.822417+05:30'
+collected_at: '2026-12-06T07:24:44.526640+05:30'
 published_at: '2026-12-02T02:00:30Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - unknown
-- workflows
 stars: 234
 language: Unknown
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-07-02T04:58:22Z'
 pushed_at: '2026-12-01T00:48:47Z'
 resource_id: github:amitshekhariitbhu/ai-agents-tutorial
-first_seen: '2026-12-05T22:55:47.822417+05:30'
-last_seen: '2026-12-05T22:55:47.822417+05:30'
-last_checked: '2026-12-05T22:55:47.822417+05:30'
+first_seen: '2026-12-06T07:24:44.526640+05:30'
+last_seen: '2026-12-06T07:24:44.526640+05:30'
+last_checked: '2026-12-06T07:24:44.526640+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements progressive AI agent architectures, starting from fundamental function calling and iterative agent execution loops.
-* Covers advanced multi-agent system orchestration patterns for coordinating complex, distributed agent workflows.
-* Integrates evaluation frameworks to measure and optimize agent performance and reliability.
+* Implements foundational AI agent mechanics including low-level tool/function calling and iterative agent execution loops from scratch.
+* Architectures complex multi-agent systems focusing on advanced orchestration patterns and collaborative task execution.
+* Incorporates systematic evaluation frameworks to assess agent performance, reliability, and correctness.
 
 ## Why It Matters
 

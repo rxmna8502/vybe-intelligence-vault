@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/adongwanai/AgentGuide
-collected_at: '2026-12-05T13:38:38.536397+05:30'
-published_at: '2026-12-05T07:49:37Z'
+collected_at: '2026-12-06T07:26:54.665497+05:30'
+published_at: '2026-12-05T23:43:22Z'
 tags:
 - agents
 - anthropic
@@ -13,7 +13,7 @@ tags:
 - hackernews
 - mdx
 - rag
-stars: 12531
+stars: 12538
 language: MDX
 status: active
 license: CC-BY-4.0
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-11-03T10:46:38Z'
 pushed_at: '2026-11-27T10:07:59Z'
 resource_id: github:adongwanai/agentguide
-first_seen: '2026-12-05T13:38:38.536397+05:30'
-last_seen: '2026-12-05T13:38:38.536397+05:30'
-last_checked: '2026-12-05T13:38:38.536397+05:30'
+first_seen: '2026-12-06T07:26:54.665497+05:30'
+last_seen: '2026-12-06T07:26:54.665497+05:30'
+last_checked: '2026-12-06T07:26:54.665497+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive technical curriculum covering AI agent engineering, agent harnesses, context window optimization, and advanced RAG architectures.
-* Deep-dive modules on modern agentic frameworks, Model Context Protocol (MCP), GraphRAG, and Agentic Reinforcement Learning (including GRPO and SFT).
-* Curated collection of over 12,000 LLM interview questions tailored for algorithms and backend development career transitions.
+* Comprehensive technical roadmap covering AI agent development, agent harness architecture, context engineering, and advanced RAG/GraphRAG implementations.
+* In-depth practical guides and implementations for Agentic Reinforcement Learning (RL), GRPO, LangGraph orchestration, and Anthropic's Model Context Protocol (MCP).
+* Curated collection of over 12,000 large language model interview questions targeting algorithm and software engineering job seekers transitioning into AI.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: adongwanai
-- Stars: 12531
-- Forks: 1186
+- Stars: 12538
+- Forks: 1187
 - Language: MDX
 - Topics: agentic-rl, agenticrag, ai-agent, claude-code, crewai, graphrag, grpo, harness, interview, job-hunting, llm, rag, sft, tutorial
-- Last Updated: 2026-12-05T07:49:37Z
+- Last Updated: 2026-12-05T23:43:22Z
 - License: CC-BY-4.0
 - Archived: No
 - Created At: 2025-11-03T10:46:38Z

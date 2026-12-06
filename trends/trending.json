@@ -1,4 +1,5 @@
 {
+<<<<<<< Updated upstream
   "generated_at": "2026-12-06T08:06:16.635038+05:30",
   "trending_resources": [
     {
@@ -11,10 +12,25 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+  "generated_at": "2026-12-06T07:44:48.535500+05:30",
+  "trending_resources": [
+    {
+      "id": "hackernews:ai-driven-scam-economy-persuasion-knowledge-consum",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "file_path": "ai/community/ai-driven-scam-economy-persuasion-knowledge-consum.md",
+      "score": 111,
+      "score_change": 94,
+      "rank_change": 3,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:graphrag-bench/graphrag-benchmark",
       "title": "GraphRAG-Bench/GraphRAG-Benchmark",
       "category": "ai/rag",
@@ -24,10 +40,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "hackernews:just-know-stuff-or-how-to-achieve-success-in-a-mac",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "file_path": "ai/community/just-know-stuff-or-how-to-achieve-success-in-a-mac.md",
+      "score": 93,
+      "score_change": 78,
+      "rank_change": 3,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:deep-polyu/awesome-graphrag",
       "title": "DEEP-PolyU/Awesome-GraphRAG",
       "category": "ai/rag",
@@ -102,10 +130,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:crewaiinc/crewai-tools",
+      "title": "crewAIInc/crewAI-tools",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/crewaiinc/crewai-tools",
+      "file_path": "ai/agents/crewaiinc-crewai-tools.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1255,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:azure/agent-innovator-lab",
       "title": "Azure/agent-innovator-lab",
       "category": "ai/rag",
@@ -115,10 +155,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:adongwanai/agentguide",
+      "title": "adongwanai/AgentGuide",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/adongwanai/agentguide",
+      "file_path": "ai/rag/adongwanai-agentguide.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1256,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:danielskry/awesome-rag",
       "title": "Danielskry/Awesome-RAG",
       "category": "ai/rag",
@@ -128,12 +180,89 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1,
+=======
+      "id": "github:muhammad-uzair-yasin/crewai_starter_template",
+      "title": "muhammad-uzair-yasin/CrewAi_starter_template",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/muhammad-uzair-yasin/crewai_starter_template",
+      "file_path": "ai/agents/muhammad-uzair-yasin-crewai-starter-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1270,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:masumi-network/crewai-masumi-quickstart-template",
+      "title": "masumi-network/crewai-masumi-quickstart-template",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/masumi-network/crewai-masumi-quickstart-template",
+      "file_path": "ai/agents/masumi-network-crewai-masumi-quickstart-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1271,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:pingwu/crewai-similar-framework-finder-template",
+      "title": "pingwu/crewai-similar-framework-finder-template",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/pingwu/crewai-similar-framework-finder-template",
+      "file_path": "ai/agents/pingwu-crewai-similar-framework-finder-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 4549,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:vin67/crewai_docker",
+      "title": "vin67/crewai_docker",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/vin67/crewai_docker",
+      "file_path": "ai/agents/vin67-crewai-docker.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1270,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:krishnaik06/agentic-langgraphcrash-course",
+      "title": "krishnaik06/Agentic-LanggraphCrash-course",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/krishnaik06/agentic-langgraphcrash-course",
+      "file_path": "ai/agents/krishnaik06-agentic-langgraphcrash-course.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1271,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:mayooear/ai-pdf-chatbot-langchain",
+      "title": "mayooear/ai-pdf-chatbot-langchain",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/mayooear/ai-pdf-chatbot-langchain",
+      "file_path": "ai/rag/mayooear-ai-pdf-chatbot-langchain.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1271,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     }
   ],
   "fastest_rising_tools": [
     {
+<<<<<<< Updated upstream
       "id": "github:infiniflow/ragflow",
       "title": "infiniflow/ragflow",
       "category": "ai/rag",
@@ -143,10 +272,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 28005,
+=======
+      "id": "github:esxr/langgraph-mcp",
+      "title": "esxr/langgraph-mcp",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/esxr/langgraph-mcp",
+      "file_path": "ai/rag/esxr-langgraph-mcp.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 23017,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:stanford-oval/storm",
       "title": "stanford-oval/storm",
       "category": "ai/rag",
@@ -156,10 +297,48 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 17216,
+=======
+      "id": "github:transitive-bullshit/agentic",
+      "title": "transitive-bullshit/agentic",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/transitive-bullshit/agentic",
+      "file_path": "ai/agents/transitive-bullshit-agentic.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 9470,
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+      "id": "github:pingwu/crewai-similar-framework-finder-template",
+      "title": "pingwu/crewai-similar-framework-finder-template",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/pingwu/crewai-similar-framework-finder-template",
+      "file_path": "ai/agents/pingwu-crewai-similar-framework-finder-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 4549,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:daveshap/openai_agent_swarm",
+      "title": "daveshap/OpenAI_Agent_Swarm",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/daveshap/openai_agent_swarm",
+      "file_path": "ai/rag/daveshap-openai-agent-swarm.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 2986,
+>>>>>>> Stashed changes
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+<<<<<<< Updated upstream
       "id": "github:nangeplus/crewaitest",
       "title": "NanGePlus/CrewAITest",
       "category": "ai/agents",
@@ -221,10 +400,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1087,
+=======
+      "id": "github:freddy-schuetz/n8n-claw",
+      "title": "freddy-schuetz/n8n-claw",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/freddy-schuetz/n8n-claw",
+      "file_path": "ai/rag/freddy-schuetz-n8n-claw.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 2523,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:sickn33/agentic-awesome-skills",
       "title": "sickn33/agentic-awesome-skills",
       "category": "ai/agents",
@@ -260,12 +451,76 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1087,
+=======
+      "id": "github:nicholasgoh/fastapi-mcp-langgraph-template",
+      "title": "NicholasGoh/fastapi-mcp-langgraph-template",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/nicholasgoh/fastapi-mcp-langgraph-template",
+      "file_path": "ai/rag/nicholasgoh-fastapi-mcp-langgraph-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1661,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:coleam00/agentic-chat-application-template",
+      "title": "coleam00/agentic-chat-application-template",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/coleam00/agentic-chat-application-template",
+      "file_path": "ai/agents/coleam00-agentic-chat-application-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1656,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:langchain-ai/react-agent",
+      "title": "langchain-ai/react-agent",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/langchain-ai/react-agent",
+      "file_path": "ai/agents/langchain-ai-react-agent.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1648,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:primeintellect-ai/prime-agent",
+      "title": "PrimeIntellect-ai/prime-agent",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/primeintellect-ai/prime-agent",
+      "file_path": "ai/agents/primeintellect-ai-prime-agent.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1644,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:davila7/claude-code-templates",
+      "title": "davila7/claude-code-templates",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "file_path": "ai/agents/davila7-claude-code-templates.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1643,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     }
   ],
   "new_discoveries": [
     {
+<<<<<<< Updated upstream
       "id": "blog:category",
       "title": "[CATEGORY] - ",
       "category": "",
@@ -273,13 +528,103 @@
       "url": "",
       "file_path": ".github/ISSUE_TEMPLATE/category-request.md",
       "score": 0,
+=======
+      "id": "hackernews:joint-statement-from-anthropic-and-openai-on-recen",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://anthropic.com/news/joint-statement-cryptography",
+      "file_path": "ai/community/joint-statement-from-anthropic-and-openai-on-recen.md",
+      "score": 899,
+>>>>>>> Stashed changes
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+<<<<<<< Updated upstream
+    }
+  ],
+  "recently_inactive_resources": [],
+=======
+    },
+    {
+      "id": "hackernews:anthropic-is-not-living-up-to-its-ideals",
+      "title": "Anthropic is not living up to its ideals",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://lesswrong.com/posts/drj97tmuiwf3e9xya/anthropic-is-not-living-up-to-its-ideals",
+      "file_path": "ai/community/anthropic-is-not-living-up-to-its-ideals.md",
+      "score": 274,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "hackernews:brazil-sends-google-the-bill-for-youtube-s-fake-ai",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "file_path": "ai/community/brazil-sends-google-the-bill-for-youtube-s-fake-ai.md",
+      "score": 156,
       "score_change": 0,
       "rank_change": 0,
       "new_resource": true,
       "tier": "tier-3"
     }
   ],
-  "recently_inactive_resources": [],
+  "recently_inactive_resources": [
+    {
+      "id": "hackernews:my-openai-dot-made-a-discovery-without-me-asking",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://echo.ls/dots-cwc",
+      "file_path": "ai/community/my-openai-dot-made-a-discovery-without-me-asking.md"
+    },
+    {
+      "id": "hackernews:intellectual-debt-after-generative-ai",
+      "title": "Intellectual Debt After Generative AI",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
+      "file_path": "ai/community/intellectual-debt-after-generative-ai.md"
+    },
+    {
+      "id": "github:openai/math",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://github.com/openai/math",
+      "file_path": "ai/community/openai-math.md"
+    },
+    {
+      "id": "hackernews:make-me-a-million-bench-a-benchmark-where-ais-buil",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "file_path": "ai/community/make-me-a-million-bench-a-benchmark-where-ais-buil.md"
+    },
+    {
+      "id": "github:openai/mcpfs",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://github.com/openai/mcpfs",
+      "file_path": "ai/community/openai-mcpfs.md"
+    },
+    {
+      "id": "hackernews:ai-cyberattack-on-the-government-of-canada-has-lef",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "file_path": "ai/community/ai-cyberattack-on-the-government-of-canada-has-lef.md"
+    }
+  ],
+>>>>>>> Stashed changes
   "entered_essential": [],
   "left_essential": []
 }

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mergisi/awesome-openclaw-agents
-collected_at: '2026-12-05T22:55:52.819635+05:30'
+collected_at: '2026-12-06T07:24:49.539311+05:30'
 published_at: '2026-12-05T00:07:17Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-02-05T10:51:17Z'
 pushed_at: '2026-11-04T11:24:53Z'
 resource_id: github:mergisi/awesome-openclaw-agents
-first_seen: '2026-12-05T22:55:52.819635+05:30'
-last_seen: '2026-12-05T22:55:52.819635+05:30'
-last_checked: '2026-12-05T22:55:52.819635+05:30'
+first_seen: '2026-12-06T07:24:49.539311+05:30'
+last_seen: '2026-12-06T07:24:49.539311+05:30'
+last_checked: '2026-12-06T07:24:49.539311+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides 197 production-ready AI agent templates utilizing standardized `SOUL.md` configurations across 24 distinct functional categories.
-* Integrates natively with the OpenClaw framework, supporting multi-agent orchestration, Model Context Protocol (MCP), and automated execution loops.
-* Facilitates containerized deployments and low-friction integrations with LLM providers like Anthropic Claude alongside messaging platforms such as Telegram.
+* Provides 197 production-ready AI agent templates configured via `SOUL.md` across 24 distinct automation and multi-agent categories.
+* Integrates natively with OpenClaw orchestration, Anthropic Claude LLMs, and Model Context Protocol (MCP) environments.
+* Supports containerized deployment patterns utilizing Docker for scalable, zero-code productivity pipelines and Telegram bot interfaces.
 
 ## Why It Matters
 

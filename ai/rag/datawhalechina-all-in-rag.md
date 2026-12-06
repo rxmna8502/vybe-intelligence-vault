@@ -4,10 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/all-in-rag
-collected_at: '2026-12-05T22:53:47.770338+05:30'
+collected_at: '2026-12-06T07:22:44.455981+05:30'
 published_at: '2026-12-05T16:41:01Z'
 tags:
 - github-repo
+- hackernews
 - meta-ai
 - models
 - python
@@ -19,9 +20,9 @@ archived: false
 created_at: '2025-06-05T08:12:35Z'
 pushed_at: '2026-11-16T11:47:34Z'
 resource_id: github:datawhalechina/all-in-rag
-first_seen: '2026-12-05T22:53:47.770338+05:30'
-last_seen: '2026-12-05T22:53:47.770338+05:30'
-last_checked: '2026-12-05T22:53:47.770338+05:30'
+first_seen: '2026-12-06T07:22:44.455981+05:30'
+last_seen: '2026-12-06T07:22:44.455981+05:30'
+last_checked: '2026-12-06T07:22:44.455981+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, full-stack guide and practical codebase for Retrieval-Augmented Generation (RAG) system development in Python.
-* Integrates state-of-the-art LLMs, embedding models, and multi-modal processing frameworks including DeepSeek, Kimi-K2, LangChain, and LlamaIndex.
-* Incorporates advanced retrieval and storage infrastructure such as Milvus vector databases and Neo4j graph databases.
+* Comprehensive Python-based technical guide and production-ready implementation framework for full-stack Retrieval-Augmented Generation (RAG) system development.
+* Integrates state-of-the-art LLM ecosystems and orchestration tools including LangChain, Llama-Index, DeepSeek, and Kimi-K2.
+* Utilizes advanced vector databases and knowledge graph technologies such as Milvus and Neo4j to support multimodal RAG architectures.
 
 ## Why It Matters
 

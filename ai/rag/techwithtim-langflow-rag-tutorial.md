@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/techwithtim/Langflow-RAG-Tutorial
-collected_at: '2026-12-05T04:54:48.095577+05:30'
+collected_at: '2026-12-06T07:22:59.508894+05:30'
 published_at: '2026-09-02T19:05:21Z'
 tags:
 - github-repo
 - rag
 - unknown
-- workflows
 stars: 96
 language: Unknown
 status: active
@@ -18,9 +17,9 @@ archived: false
 created_at: '2024-04-17T10:56:19Z'
 pushed_at: '2024-07-18T10:50:24Z'
 resource_id: github:techwithtim/langflow-rag-tutorial
-first_seen: '2026-12-05T04:54:48.095577+05:30'
-last_seen: '2026-12-05T04:54:48.095577+05:30'
-last_checked: '2026-12-05T04:54:48.095577+05:30'
+first_seen: '2026-12-06T07:22:59.508894+05:30'
+last_seen: '2026-12-06T07:22:59.508894+05:30'
+last_checked: '2026-12-06T07:22:59.508894+05:30'
 health_score: 100
 ---
 
@@ -28,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Langflow for visual orchestration of LLM application workflows.
-* Integrates vector database retrieval mechanisms to ground large language models in custom external documentation and context.
-* Provides a node-based development framework for configuring document loaders, text splitters, embeddings, and generative models without traditional code.
+* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Langflow for visual orchestration of LLM application components.
+* Integrates vector databases for document embedding storage and semantic similarity search to ground model responses.
+* Configures node-based data flows to connect document loaders, text splitters, embedding models, and chat interfaces.
 
 ## Why It Matters
 

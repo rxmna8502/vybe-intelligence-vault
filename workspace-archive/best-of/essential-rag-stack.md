@@ -28,11 +28,6 @@ This guide consolidates the highest-priority tools, frameworks, and reference fi
 - **Score**: `90` | **Path**: [`rag-application-tutorial-2025-build-production-rea.md`](../../ai/rag/rag-application-tutorial-2025-build-production-rea.md)
 - **Selection Reason**: Strong keyword match, Valuable developer reference
 
-### [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques)
-- **Category**: `ai/rag` | **Kind**: `FRAMEWORK` | **Tier**: `ESSENTIAL`
-- **Score**: `89` | **Path**: [`nirdiamant-rag-techniques.md`](../../ai/rag/nirdiamant-rag-techniques.md)
-- **Selection Reason**: Strong keyword match, Useful for project building
-
 ### [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices)
 - **Category**: `ai/rag` | **Kind**: `FRAMEWORK` | **Tier**: `ESSENTIAL`
 - **Score**: `89` | **Path**: [`chaoql-rag-best-practices.md`](../../ai/rag/chaoql-rag-best-practices.md)
@@ -41,6 +36,11 @@ This guide consolidates the highest-priority tools, frameworks, and reference fi
 ### [coree/awesome-rag](https://github.com/coree/awesome-rag)
 - **Category**: `ai/rag` | **Kind**: `FRAMEWORK` | **Tier**: `ESSENTIAL`
 - **Score**: `89` | **Path**: [`coree-awesome-rag.md`](../../ai/rag/coree-awesome-rag.md)
+- **Selection Reason**: Strong keyword match, Useful for project building
+
+### [datawhalechina/all-in-rag](https://github.com/datawhalechina/all-in-rag)
+- **Category**: `ai/rag` | **Kind**: `FRAMEWORK` | **Tier**: `ESSENTIAL`
+- **Score**: `89` | **Path**: [`datawhalechina-all-in-rag.md`](../../ai/rag/datawhalechina-all-in-rag.md)
 - **Selection Reason**: Strong keyword match, Useful for project building
 
 ### [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder)
@@ -89,4 +89,4 @@ This guide consolidates the highest-priority tools, frameworks, and reference fi
 
 *Curated by Harvester Engine*
 
-*Last updated: 2026-12-05 23:14 IST*
+*Last updated: 2026-12-06 07:43 IST*

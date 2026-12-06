@@ -4,15 +4,16 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/daveshap/OpenAI_Agent_Swarm
-collected_at: '2026-11-22T21:59:15.147571+05:30'
-published_at: '2026-11-21T22:38:58Z'
+collected_at: '2026-12-06T07:26:09.597886+05:30'
+published_at: '2026-11-30T07:30:40Z'
 tags:
 - agents
 - github-repo
 - openai
 - python
 - rag
-stars: 3095
+- workflows
+stars: 3092
 language: Python
 status: active
 license: MIT
@@ -20,9 +21,9 @@ archived: true
 created_at: '2023-11-07T23:12:05Z'
 pushed_at: '2024-02-16T17:12:05Z'
 resource_id: github:daveshap/openai_agent_swarm
-first_seen: '2026-11-22T21:59:15.147571+05:30'
-last_seen: '2026-11-22T21:59:15.147571+05:30'
-last_checked: '2026-11-22T21:59:15.147571+05:30'
+first_seen: '2026-12-06T07:26:09.597886+05:30'
+last_seen: '2026-12-06T07:26:09.597886+05:30'
+last_checked: '2026-12-06T07:26:09.597886+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-*   Implements a Hierarchical Autonomous Agent Swarm (HAAS) architecture.
-*   Developed in Python, focusing on autonomous agent swarm paradigms.
-*   Leverages OpenAI for agent functionality within the swarm.
+* Implements a Hierarchical Autonomous Agent Swarm (HAAS) framework leveraging OpenAI architectures for decentralized, multi-agent task execution.
+* Utilizes Python-based orchestration logic to coordinate asynchronous agent interactions, communication protocols, and role-based specialization.
+* Designed for scalable, autonomous problem-solving workflows with dynamic delegation structures across hierarchical agent topologies.
 
 ## Why It Matters
 
@@ -41,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: daveshap
-- Stars: 3095
+- Stars: 3092
 - Forks: 387
 - Language: Python
 - Topics: agent, autonomous, swarm
-- Last Updated: 2026-11-21T22:38:58Z
+- Last Updated: 2026-11-30T07:30:40Z
 - License: MIT
 - Archived: Yes
 - Created At: 2023-11-07T23:12:05Z

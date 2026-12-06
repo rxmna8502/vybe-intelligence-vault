@@ -4,15 +4,16 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ConardLi/garden-skills
-collected_at: '2026-12-05T22:54:22.731239+05:30'
-published_at: '2026-12-05T17:18:14Z'
+collected_at: '2026-12-06T07:23:19.466162+05:30'
+published_at: '2026-12-06T01:37:10Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - javascript
 - rag
-stars: 16275
+- workflows
+stars: 16290
 language: JavaScript
 status: active
 license: MIT
@@ -20,9 +21,9 @@ archived: false
 created_at: '2026-04-21T11:56:17Z'
 pushed_at: '2026-11-19T12:10:48Z'
 resource_id: github:conardli/garden-skills
-first_seen: '2026-12-05T22:54:22.731239+05:30'
-last_seen: '2026-12-05T22:54:22.731239+05:30'
-last_checked: '2026-12-05T22:54:22.731239+05:30'
+first_seen: '2026-12-06T07:23:19.466162+05:30'
+last_seen: '2026-12-06T07:23:19.466162+05:30'
+last_checked: '2026-12-06T07:23:19.466162+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an extensible collection of modular agent skills tailored for integration with large language models like Claude and GPT.
-* Implements specialized capabilities for automated web design, advanced knowledge retrieval-augmented generation (RAG), and image generation.
-* Utilizes JavaScript to streamline cross-platform execution and deployment within modern AI agent architectures.
+* Implements a modular open-source skills collection tailored for LLM agents, covering domains like web design, knowledge retrieval, and image generation.
+* Integrates advanced capabilities including Retrieval-Augmented Generation (RAG) pipelines and GPT-image-2 for multimodal agent workflows.
+* Designed for compatibility with prominent AI architectures like Claude and GPT, utilizing JavaScript for extensibility and integration.
 
 ## Why It Matters
 
@@ -41,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ConardLi
-- Stars: 16275
-- Forks: 1826
+- Stars: 16290
+- Forks: 1828
 - Language: JavaScript
 - Topics: agent, claude, gpt-image-2, rag, skills, web-design
-- Last Updated: 2026-12-05T17:18:14Z
+- Last Updated: 2026-12-06T01:37:10Z
 - License: MIT
 - Archived: No
 - Created At: 2026-04-21T11:56:17Z

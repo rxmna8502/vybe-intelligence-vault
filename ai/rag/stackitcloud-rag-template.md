@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/stackitcloud/rag-template
-collected_at: '2026-12-05T22:54:12.752073+05:30'
+collected_at: '2026-12-06T07:23:09.562601+05:30'
 published_at: '2026-11-28T10:24:53Z'
 tags:
 - github-repo
@@ -18,11 +18,11 @@ status: active
 license: Apache-2.0
 archived: false
 created_at: '2025-01-16T12:14:53Z'
-pushed_at: '2026-11-29T00:32:42Z'
+pushed_at: '2026-12-06T00:29:19Z'
 resource_id: github:stackitcloud/rag-template
-first_seen: '2026-12-05T22:54:12.752073+05:30'
-last_seen: '2026-12-05T22:54:12.752073+05:30'
-last_checked: '2026-12-05T22:54:12.752073+05:30'
+first_seen: '2026-12-06T07:23:09.562601+05:30'
+last_seen: '2026-12-06T07:23:09.562601+05:30'
+last_checked: '2026-12-06T07:23:09.562601+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) architecture combining vector search capabilities with large language models for document management and AI chatbots.
-* Exposes backend functionality via a high-performance Python FastAPI service designed for scalable API interactions.
-* Containerized and orchestratable using Docker and Kubernetes to facilitate deployment across cloud environments.
+* Implements a Retrieval-Augmented Generation (RAG) architecture for AI chatbots and document management utilizing vector search capabilities.
+* Exposes core backend services and retrieval pipelines via a high-performance Python FastAPI interface.
+* Containerized and orchestratable using Docker and Kubernetes, with integrated support for local LLM deployment via Ollama.
 
 ## Why It Matters
 
@@ -49,7 +49,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-01-16T12:14:53Z
-- Pushed At: 2026-11-29T00:32:42Z
+- Pushed At: 2026-12-06T00:29:19Z
 
 ## Possible Use Cases
 

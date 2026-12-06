@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/transitive-bullshit/agentic
-collected_at: '2026-10-19T21:21:13.189800+05:30'
-published_at: '2026-10-19T14:04:04Z'
+collected_at: '2026-12-06T07:26:19.628702+05:30'
+published_at: '2026-12-04T21:33:32Z'
 tags:
 - agents
 - github-repo
 - openai
 - typescript
-stars: 18089
+stars: 18074
 language: TypeScript
 status: active
 license: NOASSERTION
@@ -19,9 +19,9 @@ archived: true
 created_at: '2022-12-03T00:05:09Z'
 pushed_at: '2026-02-11T04:50:03Z'
 resource_id: github:transitive-bullshit/agentic
-first_seen: '2026-10-19T21:21:13.189800+05:30'
-last_seen: '2026-10-19T21:21:13.189800+05:30'
-last_checked: '2026-10-19T21:21:13.189800+05:30'
+first_seen: '2026-12-06T07:26:19.628702+05:30'
+last_seen: '2026-12-06T07:26:19.628702+05:30'
+last_checked: '2026-12-06T07:26:19.628702+05:30'
 health_score: 100
 ---
 
@@ -29,7 +29,9 @@ health_score: 100
 
 ## Summary
 
-*   Automates the rapid transformation and monetization of existing APIs into agentic, AI
+* Exposes arbitrary REST and GraphQL APIs as monetized Model Context Protocol (MCP) endpoints for AI agents.
+* Written in TypeScript and natively integrated with OpenAI function-calling and LLM agent frameworks.
+* Facilitates automated, instant API monetization and service discovery for autonomous agent architectures.
 
 ## Why It Matters
 
@@ -38,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: transitive-bullshit
-- Stars: 18089
-- Forks: 2211
+- Stars: 18074
+- Forks: 2194
 - Language: TypeScript
 - Topics: agents, ai, llms, openai
-- Last Updated: 2026-10-19T14:04:04Z
+- Last Updated: 2026-12-04T21:33:32Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2022-12-03T00:05:09Z

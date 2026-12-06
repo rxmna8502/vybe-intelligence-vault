@@ -15,13 +15,14 @@ tags:
 - ai
 - benchmark
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:make-me-a-million-bench-a-benchmark-where-ais-buil
 first_seen: '2026-12-05T13:33:24.804376+05:30'
 last_seen: '2026-12-05T22:53:01.458396+05:30'
 last_checked: '2026-12-05T22:53:01.458396+05:30'
 health_score: 100
 ---
+
 
 # Make Me a Million-Bench: a benchmark where AIs build companies in the real world
 

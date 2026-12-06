@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/oracle-devrel/oracle-ai-developer-hub
-collected_at: '2026-12-05T22:56:02.974858+05:30'
+collected_at: '2026-12-06T07:24:59.666399+05:30'
 published_at: '2026-12-05T00:06:31Z'
 tags:
 - agents
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-01-16T18:43:15Z'
 pushed_at: '2026-12-04T11:46:36Z'
 resource_id: github:oracle-devrel/oracle-ai-developer-hub
-first_seen: '2026-12-05T22:56:02.974858+05:30'
-last_seen: '2026-12-05T22:56:02.974858+05:30'
-last_checked: '2026-12-05T22:56:02.974858+05:30'
+first_seen: '2026-12-06T07:24:59.666399+05:30'
+last_seen: '2026-12-06T07:24:59.666399+05:30'
+last_checked: '2026-12-06T07:24:59.666399+05:30'
 health_score: 100
 ---
 
@@ -28,7 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides
+* Provides reference architectures, Jupyter notebooks, and workshops implementing RAG, hybrid search, and vector databases on Oracle AI Database and OCI Generative AI.
+* Integrates orchestration frameworks like LangChain and LangGraph to construct advanced AI agents and persistent agent memory systems.
+* Focuses on leveraging Oracle Database's native AI capabilities for scalable enterprise generative AI application development.
 
 ## Why It Matters
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials
-collected_at: '2026-12-05T22:55:42.869176+05:30'
+collected_at: '2026-12-06T07:24:39.539081+05:30'
 published_at: '2026-12-05T05:11:01Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-05-15T09:00:54Z'
 pushed_at: '2026-11-06T23:04:28Z'
 resource_id: github:marktechpost-ai-media-inc/ai-agents-projects-tutorials
-first_seen: '2026-12-05T22:55:42.869176+05:30'
-last_seen: '2026-12-05T22:55:42.869176+05:30'
-last_checked: '2026-12-05T22:55:42.869176+05:30'
+first_seen: '2026-12-06T07:24:39.539081+05:30'
+last_seen: '2026-12-06T07:24:39.539081+05:30'
+last_checked: '2026-12-06T07:24:39.539081+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,7 @@ health_score: 100
 
 ## Summary
 
-* Implements architectures for multi-agent systems incorporating persistent memory, dynamic planning, and iterative reasoning loops.
-* Focuses on advanced agentic engineering patterns, including agent skills, automated coding workflows, and agentic Retrieval-Augmented Generation (RAG).
-* Provides hands-on Jupyter Notebook tutorials for developing and orchestrating autonomous AI agent frameworks.
+* Im
 
 ## Why It Matters
 

@@ -13,13 +13,14 @@ collected_at: '2026-12-05T22:53:03.012278+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:intellectual-debt-after-generative-ai
 first_seen: '2026-12-04T19:31:19.926239+05:30'
 last_seen: '2026-12-05T22:53:03.012278+05:30'
 last_checked: '2026-12-05T22:53:03.012278+05:30'
 health_score: 100
 ---
+
 
 # Intellectual Debt After Generative AI
 

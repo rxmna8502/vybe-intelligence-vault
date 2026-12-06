@@ -42955,7 +42955,6 @@ Resources organized by publisher feed and query sources.
   - [NewsDiscover our latest AI breakthroughs, projects, and updates](../ai/companies/deepmind/newsdiscover-our-latest-ai-breakthroughs-projects.md)
   - [Open call for guest investigators in the life sciences](../ai/companies/anthropic/open-call-for-guest-investigators-in-the-life-scie.md)
   - [Partnerships](../ai/companies/anthropic/partnerships.md)
-  - [Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust](../ai/companies/anthropic/physicist-christopher-stubbs-joins-anthropic-s-lon.md)
   - [Publications](../ai/companies/publications.md)
   - [ResearchIntroducing Mistral Large 4October 6, 2026By Mistral](../ai/companies/mistral/researchintroducing-mistral-large-4october-6-2026b.md)
   - [ResearchIntroducing Robostral Navigate Robostral Navigate, our first model built for embodied navigation. July 8, 2026By Mistral](../ai/companies/mistral/researchintroducing-robostral-navigate-robostral-n.md)
@@ -43878,14 +43877,11 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [AI Cyberattack on the Government of Canada has left defence vulnerable](../ai/community/ai-cyberattack-on-the-government-of-canada-has-lef.md)
   - [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](../ai/community/ai-driven-scam-economy-persuasion-knowledge-consum.md)
-  - [Intellectual Debt After Generative AI](../ai/community/intellectual-debt-after-generative-ai.md)
-  - [Just know stuff. (Or, how to achieve success in a machine learning PhD)](../ai/community/just-know-stuff-or-how-to-achieve-success-in-a-mac.md)
-  - [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](../ai/community/make-me-a-million-bench-a-benchmark-where-ais-buil.md)
-  - [My OpenAI Dot made a discovery without me asking](../ai/community/my-openai-dot-made-a-discovery-without-me-asking.md)
-  - [OpenAI mcpfs: MCP Filesystem Tools](../ai/community/openai-mcpfs.md)
-  - [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](../ai/community/openai-math.md)
+  - [Anthropic is not living up to its ideals](../ai/community/anthropic-is-not-living-up-to-its-ideals.md)
+  - [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](../ai/community/brazil-sends-google-the-bill-for-youtube-s-fake-ai.md)
+  - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](../ai/community/joint-statement-from-anthropic-and-openai-on-recen.md)
+  - [Just know stuff, or how to achieve success in a machine learning Ph.D (2023)](../ai/community/just-know-stuff-or-how-to-achieve-success-in-a-mac.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -47828,4 +47824,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-05T23:09:59.463484+05:30*
+*Index generated on 2026-12-06T07:38:50.613215+05:30*

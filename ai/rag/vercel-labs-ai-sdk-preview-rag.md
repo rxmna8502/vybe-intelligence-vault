@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/ai-sdk-preview-rag
-collected_at: '2026-12-05T22:54:07.953761+05:30'
+collected_at: '2026-12-06T07:23:04.514086+05:30'
 published_at: '2026-12-04T10:57:21Z'
 tags:
 - frontend_ui
@@ -19,9 +19,9 @@ archived: true
 created_at: '2024-07-10T16:28:52Z'
 pushed_at: '2026-04-19T20:34:23Z'
 resource_id: github:vercel-labs/ai-sdk-preview-rag
-first_seen: '2026-12-05T22:54:07.953761+05:30'
-last_seen: '2026-12-05T22:54:07.953761+05:30'
-last_checked: '2026-12-05T22:54:07.953761+05:30'
+first_seen: '2026-12-06T07:23:04.514086+05:30'
+last_seen: '2026-12-06T07:23:04.514086+05:30'
+last_checked: '2026-12-06T07:23:04.514086+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a retrieval-augmented generation (RAG) architecture using TypeScript and Next.js, powered by the Vercel AI SDK.
-* Provides a pre-built template designed for integrating external knowledge bases and vector search into LLM applications.
-* Leverages modern web frameworks to streamline the deployment of context-aware AI interactions.
+* Implements a Retrieval-Augmented Generation (RAG) architecture using TypeScript and the Vercel AI SDK.
+* Integrated with Next.js for full-stack application routing, API endpoints, and real-time streaming UI components.
+* Designed as a template for contextualizing Large Language Model (LLM) prompts with external vector-retrieved knowledge bases.
 
 ## Why It Matters
 

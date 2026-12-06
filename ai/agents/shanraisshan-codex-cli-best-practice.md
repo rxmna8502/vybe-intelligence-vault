@@ -4,15 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/shanraisshan/codex-cli-best-practice
-collected_at: '2026-12-05T22:56:17.869514+05:30'
+collected_at: '2026-12-06T07:25:14.570168+05:30'
 published_at: '2026-12-04T23:50:53Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - openai
 - python
-- scripts
 - workflows
 stars: 1042
 language: Python
@@ -22,9 +20,9 @@ archived: false
 created_at: '2026-02-27T07:37:49Z'
 pushed_at: '2026-11-23T19:48:47Z'
 resource_id: github:shanraisshan/codex-cli-best-practice
-first_seen: '2026-12-05T22:56:17.869514+05:30'
-last_seen: '2026-12-05T22:56:17.869514+05:30'
-last_checked: '2026-12-05T22:56:17.869514+05:30'
+first_seen: '2026-12-06T07:25:14.570168+05:30'
+last_seen: '2026-12-06T07:25:14.570168+05:30'
+last_checked: '2026-12-06T07:25:14.570168+05:30'
 health_score: 100
 ---
 
@@ -32,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced agentic workflows and CLI-driven engineering paradigms using Codex to transition from speculative "vibe coding" to systematic AI execution.
-* Utilizes custom hook architectures and context engineering techniques to optimize LLM prompt scopes and runtime behavior within developer environments.
-* Establishes standardized operational commands, agentic skills, and automation patterns specifically tailored for OpenAI-powered Codex interfaces.
+* Implements advanced agentic engineering workflows using Codex CLI through structured command patterns and lifecycle hooks.
+* Focuses on context engineering to optimize token utilization and maintain high-fidelity state across autonomous coding sessions.
+* Provides production-grade configurations and best practices for transitioning from heuristic "vibe coding" to deterministic agent-driven development.
 
 ## Why It Matters
 

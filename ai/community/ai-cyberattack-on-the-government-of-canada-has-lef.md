@@ -13,13 +13,14 @@ collected_at: '2026-12-05T22:53:01.602110+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:ai-cyberattack-on-the-government-of-canada-has-lef
 first_seen: '2026-12-05T22:53:01.602110+05:30'
 last_seen: '2026-12-05T22:53:01.602110+05:30'
 last_checked: '2026-12-05T22:53:01.602110+05:30'
 health_score: 100
 ---
+
 
 # AI Cyberattack on the Government of Canada has left defence vulnerable
 

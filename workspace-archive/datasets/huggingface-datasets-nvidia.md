@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: nvidia/simready-assets (Likes: 1939, Downloads: 1815725)
+Trending Hugging Face dataset: nvidia/simready-assets (Likes: 1977, Downloads: 1815725)
 
 ## Use Cases
 

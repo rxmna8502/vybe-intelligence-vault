@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow
-collected_at: '2026-12-05T22:53:52.719167+05:30'
+collected_at: '2026-12-06T07:22:49.426562+05:30'
 published_at: '2025-09-16T07:09:35Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-12-13T09:33:23Z'
 pushed_at: '2025-02-06T08:58:10Z'
 resource_id: github:icensraghomework/icensraghomework-classroom01-rag2-hw02_workflow
-first_seen: '2026-12-05T22:53:52.719167+05:30'
-last_seen: '2026-12-05T22:53:52.719167+05:30'
-last_checked: '2026-12-05T22:53:52.719167+05:30'
+first_seen: '2026-12-06T07:22:49.426562+05:30'
+last_seen: '2026-12-06T07:22:49.426562+05:30'
+last_checked: '2026-12-06T07:22:49.426562+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an educational assignment workflow focused on Retrieval-Augmented Generation (RAG) architectures using Python.
-* Utilizes a classroom-based repository structure designed for automated grading and student submission tracking via GitHub Classroom.
-* Integrates advanced RAG pipeline components to evaluate document retrieval and language model generation tasks.
+* Implements a classroom-based Retrieval-Augmented Generation (RAG) workflow assignment utilizing Python.
+* Focuses on secondary-stage RAG architecture implementation (rag2-hw02) for structured data retrieval and prompt generation pipelines.
+* Serves as an educational repository fork template for student submissions managed via GitHub Classroom.
 
 ## Why It Matters
 

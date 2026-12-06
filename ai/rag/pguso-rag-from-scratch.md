@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/rag-from-scratch
-collected_at: '2026-12-05T22:54:02.719172+05:30'
+collected_at: '2026-12-06T07:22:59.459567+05:30'
 published_at: '2026-12-05T13:17:09Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-10-27T16:19:58Z'
 pushed_at: '2026-03-11T11:44:33Z'
 resource_id: github:pguso/rag-from-scratch
-first_seen: '2026-12-05T22:54:02.719172+05:30'
-last_seen: '2026-12-05T22:54:02.719172+05:30'
-last_checked: '2026-12-05T22:54:02.719172+05:30'
+first_seen: '2026-12-06T07:22:59.459567+05:30'
+last_seen: '2026-12-06T07:22:59.459567+05:30'
+last_checked: '2026-12-06T07:22:59.459567+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a complete, transparent Retrieval-Augmented Generation (RAG) pipeline from scratch in Node.js using local Large Language Models without third-party black-box abstractions.
-* Demonstrates core RAG mechanics including text embedding generation, vector similarity search, context retrieval, and context-augmented generation.
-* Utilizes `node-llama-cpp` to facilitate local model execution and vector operations entirely within a Node.js runtime environment.
+* Implements a complete, transparent Retrieval-Augmented Generation (RAG) pipeline from scratch in JavaScript without relying on high-level black-box abstraction frameworks.
+* Leverages local Large Language Models and embeddings via `node-llama-cpp` to execute vector search and context-augmented generation natively in Node.js.
+* Serves as an educational resource and tutorial for understanding the internal mechanics of vector databases, retrieval logic, and AI agents.
 
 ## Why It Matters
 

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/react-agent
-collected_at: '2026-12-03T03:19:09.052768+05:30'
+collected_at: '2026-12-06T07:26:19.710703+05:30'
 published_at: '2026-11-26T18:03:16Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-08-21T19:57:32Z'
 pushed_at: '2026-11-26T03:25:37Z'
 resource_id: github:langchain-ai/react-agent
-first_seen: '2026-12-03T03:19:09.052768+05:30'
-last_seen: '2026-12-03T03:19:09.052768+05:30'
-last_checked: '2026-12-03T03:19:09.052768+05:30'
+first_seen: '2026-12-06T07:26:19.710703+05:30'
+last_seen: '2026-12-06T07:26:19.710703+05:30'
+last_checked: '2026-12-06T07:26:19.710703+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a foundational Reason and Act (ReAct) agent architecture utilizing the LangGraph framework in Python.
-* Provides a standardized template designed for orchestrating cyclical LLM reasoning loops and tool execution graphs.
-* Serves as an extensible boilerplate for building stateful, multi-step agentic workflows with integrated state management.
+* Implements a standard Reason-Act (ReAct) agent loop utilizing the LangGraph framework in Python.
+* Provides a foundational template for orchestrating LLM reasoning steps and tool execution nodes.
+* Designed for stateful, graph-based agent workflows using LangChain's ecosystem primitives.
 
 ## Why It Matters
 
@@ -42,7 +42,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: langchain-ai
 - Stars: 863
-- Forks: 704
+- Forks: 705
 - Language: Python
 - Topics: langgraph, langgraph-python, langgraph-template
 - Last Updated: 2026-11-26T18:03:16Z

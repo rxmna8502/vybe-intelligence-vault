@@ -25,7 +25,7 @@ https://github.com/Arize-AI/phoenix (Arize Phoenix)
 - [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices)
 - [dyronrh/awesome-agentops-landscape](https://github.com/dyronrh/awesome-agentops-landscape)
 - [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops)
-- [ajac-zero/example-rag-app](https://github.com/ajac-zero/example-rag-app)
+- [NicholasGoh/fastapi-mcp-langgraph-template](https://github.com/NicholasGoh/fastapi-mcp-langgraph-template)
 
 ## Best Learning Resources
 
@@ -43,4 +43,4 @@ https://github.com/Arize-AI/phoenix (Arize Phoenix)
 
 ---
 
-*Last updated: 2026-12-05 23:13 IST*
+*Last updated: 2026-12-06 07:41 IST*

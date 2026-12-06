@@ -4,10 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pixegami/rag-tutorial-v2
-collected_at: '2026-12-05T22:53:57.726955+05:30'
+collected_at: '2026-12-06T07:22:54.501152+05:30'
 published_at: '2026-12-04T20:56:08Z'
 tags:
+- benchmark
 - github-repo
+- meta-ai
+- models
 - python
 - rag
 stars: 970
@@ -17,9 +20,9 @@ archived: false
 created_at: '2024-04-06T09:27:09Z'
 pushed_at: '2024-08-03T16:41:27Z'
 resource_id: github:pixegami/rag-tutorial-v2
-first_seen: '2026-12-05T22:53:57.726955+05:30'
-last_seen: '2026-12-05T22:53:57.726955+05:30'
-last_checked: '2026-12-05T22:53:57.726955+05:30'
+first_seen: '2026-12-06T07:22:54.501152+05:30'
+last_seen: '2026-12-06T07:22:54.501152+05:30'
+last_checked: '2026-12-06T07:22:54.501152+05:30'
 health_score: 100
 ---
 
@@ -27,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an enhanced Retrieval-Augmented Generation (RAG) pipeline leveraging LangChain and entirely local Large Language Models (LLMs) for secure, offline processing.
-* Features integrated database management capabilities to handle dynamic document additions, deletions, and incremental state updates.
-* Incorporates automated testing frameworks to evaluate retrieval accuracy and generation quality within the pipeline.
+* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing LangChain, ChromaDB, and fully local Large Language Models (LLMs) via Ollama.
+* Supports incremental database updates to efficiently ingest, embed, and manage document mutations without full re-indexing.
+* Integrates automated testing and evaluation scripts to benchmark retrieval relevance and generation accuracy.
 
 ## Why It Matters
 

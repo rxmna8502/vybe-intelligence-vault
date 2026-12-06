@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: github:openai/mcpfs
 first_seen: '2026-12-05T22:53:00.687323+05:30'
 last_seen: '2026-12-05T22:53:00.687323+05:30'
 last_checked: '2026-12-05T22:53:00.687323+05:30'
 health_score: 100
 ---
+
 
 # OpenAI mcpfs: MCP Filesystem Tools
 

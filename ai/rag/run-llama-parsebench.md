@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/run-llama/ParseBench
-collected_at: '2026-12-05T22:56:32.914596+05:30'
+collected_at: '2026-12-06T07:25:29.632544+05:30'
 published_at: '2026-12-04T17:19:01Z'
 tags:
 - agents
@@ -14,7 +14,6 @@ tags:
 - models
 - python
 - rag
-- workflows
 stars: 666
 language: Python
 status: active
@@ -23,9 +22,9 @@ archived: false
 created_at: '2026-04-10T20:46:33Z'
 pushed_at: '2026-12-05T07:35:31Z'
 resource_id: github:run-llama/parsebench
-first_seen: '2026-12-05T22:56:32.914596+05:30'
-last_seen: '2026-12-05T22:56:32.914596+05:30'
-last_checked: '2026-12-05T22:56:32.914596+05:30'
+first_seen: '2026-12-06T07:25:29.632544+05:30'
+last_seen: '2026-12-06T07:25:29.632544+05:30'
+last_checked: '2026-12-06T07:25:29.632544+05:30'
 health_score: 100
 ---
 
@@ -33,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates and benchmarks document parsing, OCR, and table extraction capabilities specifically tailored for AI agents and vision-language models.
-* Integrates with LlamaIndex to standardize the assessment of unstructured PDF and document data processing pipelines.
-* Measures machine learning performance metrics across complex document layouts to optimize LLM ingestion workflows.
+* Evaluates and benchmarks document parsing, Optical Character Recognition (OCR), and table extraction capabilities specifically designed for AI agents and Vision-Language Models (VLMs).
+* Integrates directly within the LlamaIndex ecosystem to streamline the assessment of unstructured PDF and document data processing pipelines.
+* Quantifies machine learning model performance on complex layout comprehension, structural data retrieval, and text extraction tasks.
 
 ## Why It Matters
 

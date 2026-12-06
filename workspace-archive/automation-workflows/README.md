@@ -14,8 +14,8 @@ Automated workflows connect AI models to tasks, databases, and cron schedules.
 - [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills) (framework - ESSENTIAL Tier)
 - [AlexPEClub/ai-coding-starter-kit](https://github.com/AlexPEClub/ai-coding-starter-kit) (template - ESSENTIAL Tier)
 - [Black Forest Labs · GitHub](https://github.com/black-forest-labs) (mcp-server - ESSENTIAL Tier)
-- [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) (framework - ESSENTIAL Tier)
 - [ElevenLabs · GitHub](https://github.com/elevenlabs) (framework - ESSENTIAL Tier)
+- [langchain-ai/rag-research-agent-template](https://github.com/langchain-ai/rag-research-agent-template) (template - ESSENTIAL Tier)
 
 ## Best GitHub Repositories
 
@@ -43,4 +43,4 @@ https://github.com/n8n-io/n8n (n8n)
 
 ---
 
-*Last updated: 2026-12-05 23:14 IST*
+*Last updated: 2026-12-06 07:42 IST*
