@@ -1,9 +1,23 @@
 ---
+<<<<<<< Updated upstream
 title: "jtalk22/slack-mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "Model Context Protocol (MCP)", "Slack API", "Docker", "GitHub Actions"]
+=======
+title: jtalk22/slack-mcp-server
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-06
+tech_stack:
+- JavaScript
+- Node.js
+- Model Context Protocol (MCP)
+- Slack API
+- Docker
+- GitHub Actions
+>>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Low"

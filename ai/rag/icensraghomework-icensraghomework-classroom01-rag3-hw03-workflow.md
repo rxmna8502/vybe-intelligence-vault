@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow
-collected_at: '2026-12-06T07:22:49.429955+05:30'
+collected_at: '2026-12-06T19:14:43.312143+05:30'
 published_at: '2025-02-14T09:55:08Z'
 tags:
-- benchmark
 - github-repo
-- hackernews
 - python
 - rag
+- scripts
 - workflows
 stars: 0
 language: Python
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-12-13T09:08:07Z'
 pushed_at: '2025-02-14T09:55:04Z'
 resource_id: github:icensraghomework/icensraghomework-classroom01-rag3-hw03_workflow
-first_seen: '2026-12-06T07:22:49.429955+05:30'
-last_seen: '2026-12-06T07:22:49.429955+05:30'
-last_checked: '2026-12-06T07:22:49.429955+05:30'
+first_seen: '2026-12-06T19:14:43.312143+05:30'
+last_seen: '2026-12-06T19:14:43.312143+05:30'
+last_checked: '2026-12-06T19:14:43.312143+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an educational RAG (Retrieval-Augmented Generation) workflow assignment for classroom-based technical instruction.
-* Utilizes Python as the primary language for orchestrating data retrieval and generation pipelines.
-* Built upon a GitHub Classroom template repository infrastructure for automated homework distribution and evaluation (forked 66 times).
+* Implements an educational RAG (Retrieval-Augmented Generation) workflow assignment using Python via GitHub Classroom.
+* Focuses on orchestrating multi-step retrieval, prompt construction, and generation pipelines for LLM-based applications.
+* Serves as a practical exercise repository for advanced RAG architectural patterns and workflow automation.
 
 ## Why It Matters
 

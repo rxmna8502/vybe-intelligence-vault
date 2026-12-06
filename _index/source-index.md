@@ -42930,6 +42930,7 @@ Resources organized by publisher feed and query sources.
   - [AlphaEarthMap our planet in unprecedented detail](../ai/companies/deepmind/alphaearthmap-our-planet-in-unprecedented-detail.md)
   - [AlphaEvolveDesign advanced algorithms for math and applications in computing](../ai/companies/deepmind/alphaevolvedesign-advanced-algorithms-for-math-and.md)
   - [Announcements](../ai/companies/anthropic/announcements.md)
+  - [Anthropic files S-1 with the SEC for proposed initial public offering](../ai/companies/anthropic/anthropic-files-s-1-with-the-sec-for-proposed-init.md)
   - [Anthropic launches roadshow for proposed initial public offering](../ai/companies/anthropic/anthropic-launches-roadshow-for-proposed-initial-p.md)
   - [Anthropic prices initial public offering](../ai/companies/anthropic/anthropic-prices-initial-public-offering.md)
   - [Applied AI](../ai/companies/openai/applied-ai.md)
@@ -43151,6 +43152,7 @@ Resources organized by publisher feed and query sources.
   - [TIMAN-group/PlugMem](../ai/rag/timan-group-plugmem.md)
   - [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](../ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md)
   - [TatarinBlack/ai-runtime-security-sandbox](../ai/rag/tatarinblack-ai-runtime-security-sandbox.md)
+  - [TauricResearch/TradingAgents](../ai/rag/tauricresearch-tradingagents.md)
   - [TecharoHQ/anubis](../ai/rag/techarohq-anubis.md)
   - [Tencent/AI-Infra-Guard](../ai/agents/tencent-ai-infra-guard.md)
   - [Tencent/AICGSecEval](../ai/agents/tencent-aicgseceval.md)
@@ -43877,11 +43879,11 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](../ai/community/ai-driven-scam-economy-persuasion-knowledge-consum.md)
-  - [Anthropic is not living up to its ideals](../ai/community/anthropic-is-not-living-up-to-its-ideals.md)
-  - [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](../ai/community/brazil-sends-google-the-bill-for-youtube-s-fake-ai.md)
+  - [Claude Coke: Would Al agents buy cocaine from the dark web?](../ai/community/claude-coke-would-al-agents-buy-cocaine-from-the-d.md)
+  - [Gaia unveils two-billion-star map of our galaxy and beyond](../ai/community/gaia-unveils-two-billion-star-map-of-our-galaxy-an.md)
   - [Joint statement from Anthropic and OpenAI on recent advances in cryptography](../ai/community/joint-statement-from-anthropic-and-openai-on-recen.md)
-  - [Just know stuff, or how to achieve success in a machine learning Ph.D (2023)](../ai/community/just-know-stuff-or-how-to-achieve-success-in-a-mac.md)
+  - [MAI Transcribe 2.5: The new frontier of speech recognition](../ai/community/mai-transcribe-2-5-the-new-frontier-of-speech-reco.md)
+  - [Plato's Key-a rotation and a global scale let an LLM use other's representations](../ai/community/plato-s-key-a-rotation-and-a-global-scale-let-an-l.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -47824,4 +47826,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-06T07:38:50.613215+05:30*
+*Index generated on 2026-12-06T19:30:45.948617+05:30*

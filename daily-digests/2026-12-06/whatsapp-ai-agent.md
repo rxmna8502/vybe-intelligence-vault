@@ -1,9 +1,24 @@
 ---
+<<<<<<< Updated upstream
 title: "devthayron/whatsapp-ai-agent"
 content_type: "repo"
 engine: "v2"
 category: "Agent Framework"
 tech_stack: ["Python", "FastAPI", "OpenAI API", "Evolution API", "SQLAlchemy", "SQLite", "Logging"]
+=======
+title: devthayron/whatsapp-ai-agent
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-06
+tech_stack:
+- Python
+- FastAPI
+- OpenAI API
+- Evolution API
+- SQLAlchemy
+- SQLite
+- Logging
+>>>>>>> Stashed changes
 quality_score: 7
 rag_relevance: 6
 deployment_complexity: "Medium"

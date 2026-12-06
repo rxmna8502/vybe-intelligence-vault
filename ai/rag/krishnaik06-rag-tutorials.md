@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/RAG-Tutorials
-collected_at: '2026-12-06T07:22:54.468853+05:30'
+collected_at: '2026-12-06T19:14:48.304864+05:30'
 published_at: '2026-11-30T21:27:15Z'
 tags:
 - github-repo
 - hackernews
 - jupyter notebook
 - rag
-- workflows
 stars: 525
 language: Jupyter Notebook
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2025-09-03T03:41:25Z'
 pushed_at: '2026-04-03T17:43:05Z'
 resource_id: github:krishnaik06/rag-tutorials
-first_seen: '2026-12-06T07:22:54.468853+05:30'
-last_seen: '2026-12-06T07:22:54.468853+05:30'
-last_checked: '2026-12-06T07:22:54.468853+05:30'
+first_seen: '2026-12-06T19:14:48.304864+05:30'
+last_seen: '2026-12-06T19:14:48.304864+05:30'
+last_checked: '2026-12-06T19:14:48.304864+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides hands-on Jupyter Notebook tutorials focused on implementing Retrieval-Augmented Generation (RAG) architectures.
-* Implements document ingestion, vector embeddings generation, and similarity search workflows using LLM orchestration frameworks.
-* Demonstrates contextual querying and retrieval mechanisms to minimize hallucinations in generative language models.
+* Implements Retrieval-Augmented Generation (RAG) pipelines leveraging Jupyter Notebooks for hands-on demonstration and experimentation.
+* Integrates vector databases and Large Language Models (LLMs) to perform context-aware document querying and information retrieval.
+* Provides modular code templates for parsing, embedding, and indexing unstructured text data to optimize LLM context windows.
 
 ## Why It Matters
 

@@ -25,7 +25,7 @@ https://github.com/vllm-project/vllm (vLLM)
 - [llamasearchai/OpenAGI-Customization](https://github.com/llamasearchai/OpenAGI-Customization)
 - [pathwaycom/llm-app](https://github.com/pathwaycom/llm-app)
 - [NanGePlus/CrewAITest](https://github.com/NanGePlus/CrewAITest)
-- [stackitcloud/rag-template](https://github.com/stackitcloud/rag-template)
+- [ChrisChen667788/Your-First-LLM-Studio](https://github.com/ChrisChen667788/Your-First-LLM-Studio)
 
 ## Best Learning Resources
 
@@ -43,4 +43,4 @@ https://github.com/vllm-project/vllm (vLLM)
 
 ---
 
-*Last updated: 2026-12-06 07:42 IST*
+*Last updated: 2026-12-06 19:34 IST*

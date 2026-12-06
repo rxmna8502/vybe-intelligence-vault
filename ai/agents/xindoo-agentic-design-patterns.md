@@ -4,24 +4,23 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/xindoo/agentic-design-patterns
-collected_at: '2026-12-06T07:26:24.636283+05:30'
-published_at: '2026-12-05T14:34:40Z'
+collected_at: '2026-12-06T19:18:18.527598+05:30'
+published_at: '2026-12-06T09:43:51Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - html
 - workflows
-stars: 8612
+stars: 8614
 language: HTML
 status: active
 archived: false
 created_at: '2025-09-30T03:58:49Z'
 pushed_at: '2026-11-27T06:11:12Z'
 resource_id: github:xindoo/agentic-design-patterns
-first_seen: '2026-12-06T07:26:24.636283+05:30'
-last_seen: '2026-12-06T07:26:24.636283+05:30'
-last_checked: '2026-12-06T07:26:24.636283+05:30'
+first_seen: '2026-12-06T19:18:18.527598+05:30'
+last_seen: '2026-12-06T19:18:18.527598+05:30'
+last_checked: '2026-12-06T19:18:18.527598+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive Chinese translation and ongoing optimization of Google's foundational text on Agentic Design Patterns.
-* Covers core architectural patterns for building autonomous LLM agents, optimizing multi-step reasoning, tool use, and workflow orchestration.
-* Available in multiple formats including online reading, PDF, and EPUB for technical reference.
+* Provides a comprehensive, continuously optimized Chinese translation and adaptation of Google's official book on Agentic Design Patterns.
+* Covers architectural patterns, orchestration workflows, and best practices for developing autonomous AI agent systems.
+* Offers multi-format distribution including online reading portals, PDF, and EPUB electronic book downloads.
 
 ## Why It Matters
 
@@ -40,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: xindoo
-- Stars: 8612
+- Stars: 8614
 - Forks: 1245
 - Language: HTML
 - Topics: None
-- Last Updated: 2026-12-05T14:34:40Z
+- Last Updated: 2026-12-06T09:43:51Z
 - Archived: No
 - Created At: 2025-09-30T03:58:49Z
 - Pushed At: 2026-11-27T06:11:12Z

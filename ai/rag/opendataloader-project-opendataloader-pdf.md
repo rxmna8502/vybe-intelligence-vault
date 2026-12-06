@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/opendataloader-project/opendataloader-pdf
-collected_at: '2026-12-06T07:23:14.472956+05:30'
-published_at: '2026-12-06T01:13:27Z'
+collected_at: '2026-12-06T19:15:08.333713+05:30'
+published_at: '2026-12-06T08:16:14Z'
 tags:
 - github-repo
 - java
 - rag
-stars: 30385
+stars: 30388
 language: Java
 status: active
 license: Apache-2.0
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-05-13T05:48:02Z'
 pushed_at: '2026-12-03T08:37:33Z'
 resource_id: github:opendataloader-project/opendataloader-pdf
-first_seen: '2026-12-06T07:23:14.472956+05:30'
-last_seen: '2026-12-06T07:23:14.472956+05:30'
-last_checked: '2026-12-06T07:23:14.472956+05:30'
+first_seen: '2026-12-06T19:15:08.333713+05:30'
+last_seen: '2026-12-06T19:15:08.333713+05:30'
+last_checked: '2026-12-06T19:15:08.333713+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* High-performance Java-based PDF parser engineered to convert unstructured documents into AI-ready formats including Markdown, JSON, and HTML for RAG pipelines.
+* High-performance Java-based PDF parser engineered to convert unstructured documents into AI-ready formats including Markdown, HTML, and JSON for RAG pipelines.
 * Automated PDF accessibility engine designed to ensure compliance with PDF/UA and European Accessibility Act (EAA) standards.
-* Advanced structural extraction capabilities supporting precise bounding-box localization, OCR recognition, and complex table parsing.
+* Advanced layout analysis featuring precise bounding-box extraction, optical character recognition (OCR), and complex table parsing capabilities.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: opendataloader-project
-- Stars: 30385
+- Stars: 30388
 - Forks: 2897
 - Language: Java
 - Topics: a11y, accessibility, ai, bounding-box, document-parsing, eaa, html, json, markdown, ocr, ocr-recognition, pdf, pdf-accessibility, pdf-converter, pdf-extraction, pdf-parser, pdf-ua, rag, tables, tagged-pdf
-- Last Updated: 2026-12-06T01:13:27Z
+- Last Updated: 2026-12-06T08:16:14Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-05-13T05:48:02Z

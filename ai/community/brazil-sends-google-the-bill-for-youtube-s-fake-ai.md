@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - youtube
-status: active
+status: inactive
 resource_id: hackernews:brazil-sends-google-the-bill-for-youtube-s-fake-ai
 first_seen: '2026-12-06T07:21:54.180956+05:30'
 last_seen: '2026-12-06T07:21:54.180956+05:30'
 last_checked: '2026-12-06T07:21:54.180956+05:30'
 health_score: 100
 ---
+
 
 # Brazil Sends Google the Bill for YouTube's Fake AI Doctors
 

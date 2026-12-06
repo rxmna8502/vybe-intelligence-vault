@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/RUC-NLPIR/FlashRAG
-collected_at: '2026-12-06T07:23:49.549122+05:30'
-published_at: '2026-12-02T07:28:11Z'
+collected_at: '2026-12-06T19:15:43.414136+05:30'
+published_at: '2026-12-06T03:47:26Z'
 tags:
 - benchmark
 - dataset
@@ -14,7 +14,7 @@ tags:
 - rag
 - reddit
 - workflows
-stars: 3625
+stars: 3626
 language: Python
 status: active
 license: MIT
@@ -22,9 +22,9 @@ archived: false
 created_at: '2024-03-14T01:40:33Z'
 pushed_at: '2026-11-27T05:50:23Z'
 resource_id: github:ruc-nlpir/flashrag
-first_seen: '2026-12-06T07:23:49.549122+05:30'
-last_seen: '2026-12-06T07:23:49.549122+05:30'
-last_checked: '2026-12-06T07:23:49.549122+05:30'
+first_seen: '2026-12-06T19:15:43.414136+05:30'
+last_seen: '2026-12-06T19:15:43.414136+05:30'
+last_checked: '2026-12-06T19:15:43.414136+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and experimentation.
-* Includes standardized implementations for multiple retrieval benchmarks and large language model integration pipelines.
-* Optimizes end-to-end RAG workflows to accelerate evaluation and modular component development.
+* Provides a modular Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and experimentation.
+* Includes standardized implementations for benchmarking various RAG pipelines, datasets, and large language models.
+* Optimized for high-performance execution of retrieval and generation workflows in academic and applied NLP environments.
 
 ## Why It Matters
 
@@ -43,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: RUC-NLPIR
-- Stars: 3625
-- Forks: 335
+- Stars: 3626
+- Forks: 334
 - Language: Python
 - Topics: benchmark, datasets, large-language-models, retrieval-augmented-generation
-- Last Updated: 2026-12-02T07:28:11Z
+- Last Updated: 2026-12-06T03:47:26Z
 - License: MIT
 - Archived: No
 - Created At: 2024-03-14T01:40:33Z

@@ -1,9 +1,23 @@
 ---
+<<<<<<< Updated upstream
 title: "urbanmorph/yellide"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["JavaScript", "Node.js", "SQLite", "MCP (Model Context Protocol)", "POSIX utilities (sips, qlmanage)", "SHA-256 hashing"]
+=======
+title: urbanmorph/yellide
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-06
+tech_stack:
+- JavaScript
+- Node.js
+- SQLite
+- MCP (Model Context Protocol)
+- POSIX utilities (sips, qlmanage)
+- SHA-256 hashing
+>>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 7
 deployment_complexity: "Medium"

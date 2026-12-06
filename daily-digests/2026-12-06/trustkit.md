@@ -1,9 +1,23 @@
 ---
+<<<<<<< Updated upstream
 title: "auxfirst/trustkit"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "YAML", "Node.js", "GitHub Actions", "SARIF", "Markdown"]
+=======
+title: auxfirst/trustkit
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-06
+tech_stack:
+- TypeScript
+- YAML
+- Node.js
+- GitHub Actions
+- SARIF
+- Markdown
+>>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NicholasGoh/fastapi-mcp-langgraph-template
-collected_at: '2026-12-06T07:26:29.656529+05:30'
+collected_at: '2026-12-06T19:18:23.496546+05:30'
 published_at: '2026-12-04T07:53:47Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-04-16T13:47:46Z'
 pushed_at: '2026-03-03T23:35:58Z'
 resource_id: github:nicholasgoh/fastapi-mcp-langgraph-template
-first_seen: '2026-12-06T07:26:29.656529+05:30'
-last_seen: '2026-12-06T07:26:29.656529+05:30'
-last_checked: '2026-12-06T07:26:29.656529+05:30'
+first_seen: '2026-12-06T19:18:23.496546+05:30'
+last_seen: '2026-12-06T19:18:23.496546+05:30'
+last_checked: '2026-12-06T19:18:23.496546+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Integrates FastAPI, LangGraph, and Model Context Protocol (MCP) to provide a modular boilerplate for stateful, agentic orchestration workflows.
-* Leverages SQLModel and Supabase for type-safe database interactions and persistent state management within distributed architectures.
-* Incorporates Prometheus, Grafana, Nginx, and Langfuse for production-grade observability, telemetry tracing, and reverse-proxy load balancing.
+* Implements a production-ready agentic orchestration template integrating FastAPI, LangGraph, and the Model Context Protocol (MCP) for scalable workflow execution.
+* Utilizes SQLModel for type-safe relational database management with Supabase integration and containerized deployments via Docker Compose.
+* Features integrated observability and metrics collection leveraging Prometheus, Grafana, and Langfuse alongside Nginx reverse-proxy routing.
 
 ## Why It Matters
 

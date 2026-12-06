@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Cinnamon/kotaemon
-collected_at: '2026-12-06T07:23:14.486543+05:30'
+collected_at: '2026-12-06T19:15:08.348646+05:30'
 published_at: '2026-12-05T14:44:40Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-03-25T08:16:42Z'
 pushed_at: '2026-07-14T16:53:59Z'
 resource_id: github:cinnamon/kotaemon
-first_seen: '2026-12-06T07:23:14.486543+05:30'
-last_seen: '2026-12-06T07:23:14.486543+05:30'
-last_checked: '2026-12-06T07:23:14.486543+05:30'
+first_seen: '2026-12-06T19:15:08.348646+05:30'
+last_seen: '2026-12-06T19:15:08.348646+05:30'
+last_checked: '2026-12-06T19:15:08.348646+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source Retrieval-Augmented Generation (RAG) framework optimized for context-aware document querying and conversational interaction with LLMs.
-* Features a modular Python architecture designed for custom data ingestion pipelines, vector database integration, and hybrid search strategies.
-* Provides a user-facing UI and extensible backend APIs to support advanced semantic retrieval, document summarization, and citation tracking.
+* Implements an open-source Retrieval-Augmented Generation (RAG) framework optimized for context-aware document querying and conversational AI.
+* Built primarily in Python, integrating Large Language Models (LLMs) with vector search and document parsing pipelines.
+* Provides a modular architecture tailored for semantic retrieval, multi-document ingestion, and interactive user interfaces.
 
 ## Why It Matters
 

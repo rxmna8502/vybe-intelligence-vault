@@ -1,9 +1,23 @@
 ---
+<<<<<<< Updated upstream
 title: "vilosource/vfkb"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["TypeScript", "Node.js", "JSONL", "Model Context Protocol (MCP)", "Zod", "Vitest"]
+=======
+title: vilosource/vfkb
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-06
+tech_stack:
+- TypeScript
+- Node.js
+- JSONL
+- Model Context Protocol (MCP)
+- Zod
+- Vitest
+>>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Medium"

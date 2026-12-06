@@ -1,9 +1,23 @@
 ---
+<<<<<<< Updated upstream
 title: "sushiHex/vram-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Python", "NVIDIA NVML", "Ollama", "MCP (Model Context Protocol)", "JSONL for audit logging", "uv for package management"]
+=======
+title: sushiHex/vram-mcp
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-06
+tech_stack:
+- Python
+- NVIDIA NVML
+- Ollama
+- MCP (Model Context Protocol)
+- JSONL for audit logging
+- uv for package management
+>>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 9
 deployment_complexity: "Medium"

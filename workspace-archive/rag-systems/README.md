@@ -12,10 +12,10 @@ Retrieval-Augmented Generation (RAG) grounds LLM completions in private document
 - [RAG Application Tutorial 2025: Build Production-Ready Retrieval Augmented Generation Systems · System Debug](https://sysdebug.com/posts/rag-application-tutorial-production-guide/) (dataset - ESSENTIAL Tier)
 - [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices) (framework - ESSENTIAL Tier)
 - [coree/awesome-rag](https://github.com/coree/awesome-rag) (framework - ESSENTIAL Tier)
-- [datawhalechina/all-in-rag](https://github.com/datawhalechina/all-in-rag) (framework - ESSENTIAL Tier)
 - [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder) (framework - ESSENTIAL Tier)
 - [dannyblaker/rag-tutorial](https://github.com/dannyblaker/rag-tutorial) (tutorial - ESSENTIAL Tier)
 - [neuml/txtai](https://github.com/neuml/txtai) (framework - ESSENTIAL Tier)
+- [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) (benchmark - ESSENTIAL Tier)
 
 ## Best GitHub Repositories
 
@@ -25,8 +25,8 @@ https://github.com/microsoft/graphrag (GraphRAG)
 - [weaviate/Verba](https://github.com/weaviate/Verba)
 - [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices)
 - [coree/awesome-rag](https://github.com/coree/awesome-rag)
-- [datawhalechina/all-in-rag](https://github.com/datawhalechina/all-in-rag)
 - [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder)
+- [dannyblaker/rag-tutorial](https://github.com/dannyblaker/rag-tutorial)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/microsoft/graphrag (GraphRAG)
 
 ---
 
-*Last updated: 2026-12-06 07:41 IST*
+*Last updated: 2026-12-06 19:33 IST*

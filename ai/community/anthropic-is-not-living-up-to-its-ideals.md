@@ -13,13 +13,14 @@ collected_at: '2026-12-06T07:21:53.892243+05:30'
 tags:
 - anthropic
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:anthropic-is-not-living-up-to-its-ideals
 first_seen: '2026-12-06T07:21:53.892243+05:30'
 last_seen: '2026-12-06T07:21:53.892243+05:30'
 last_checked: '2026-12-06T07:21:53.892243+05:30'
 health_score: 100
 ---
+
 
 # Anthropic is not living up to its ideals
 

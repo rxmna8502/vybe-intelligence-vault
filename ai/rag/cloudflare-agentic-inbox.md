@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/cloudflare/agentic-inbox
-collected_at: '2026-12-06T07:26:24.670496+05:30'
-published_at: '2026-12-06T01:53:30Z'
+collected_at: '2026-12-06T19:18:18.538757+05:30'
+published_at: '2026-12-06T12:09:10Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
-stars: 8950
+stars: 8951
 language: TypeScript
 status: active
 license: Apache-2.0
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-04-10T00:26:27Z'
 pushed_at: '2026-04-23T21:04:17Z'
 resource_id: github:cloudflare/agentic-inbox
-first_seen: '2026-12-06T07:26:24.670496+05:30'
-last_seen: '2026-12-06T07:26:24.670496+05:30'
-last_checked: '2026-12-06T07:26:24.670496+05:30'
+first_seen: '2026-12-06T19:18:18.538757+05:30'
+last_seen: '2026-12-06T19:18:18.538757+05:30'
+last_checked: '2026-12-06T19:18:18.538757+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Executes entirely serverless on Cloudflare Workers utilizing TypeScript for edge-based email ingestion and routing.
-* Integrates native AI agent architectures directly into the email pipeline for automated processing, categorization, and response generation.
-* Operates as a self-hosted client leveraging Cloudflare's distributed infrastructure for secure, low-latency state and data management.
+* Implements a fully self-hosted, serverless email client executing entirely on Cloudflare Workers infrastructure.
+* Integrates native AI agent capabilities for automated email processing, categorization, and response generation at the edge.
+* Built using TypeScript to leverage Cloudflare's edge-native APIs and distributed database bindings.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: cloudflare
-- Stars: 8950
-- Forks: 1178
+- Stars: 8951
+- Forks: 1179
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-06T01:53:30Z
+- Last Updated: 2026-12-06T12:09:10Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-10T00:26:27Z

@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: huggingface/documentation-images (Likes: 178, Downloads: 3017302)
+Trending Hugging Face dataset: huggingface/documentation-images (Likes: 178, Downloads: 2877853)
 
 ## Use Cases
 

@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-06T07:22:59.453801+05:30'
+collected_at: '2026-12-06T19:14:53.486375+05:30'
 published_at: '2026-12-05T17:11:18Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - python
 - rag
 stars: 4036
@@ -20,9 +19,9 @@ archived: false
 created_at: '2017-07-13T19:46:01Z'
 pushed_at: '2026-12-05T21:11:46Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-06T07:22:59.453801+05:30'
-last_seen: '2026-12-06T07:22:59.453801+05:30'
-last_checked: '2026-12-06T07:22:59.453801+05:30'
+first_seen: '2026-12-06T19:14:53.486375+05:30'
+last_seen: '2026-12-06T19:14:53.486375+05:30'
+last_checked: '2026-12-06T19:14:53.486375+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides free, container-agnostic hands-on AI tutorials executable across multiple cloud environments including Google Colab, Kaggle, Binder, and GitHub Codespaces with fully autograded lessons.
-* Covers advanced technical domains including EU AI Act conformity evidence, model risk validation, predictive maintenance, and document extraction pipelines.
-* Implements modern AI architectures and use cases such as Retrieval-Augmented Generation (RAG), AI agents with Model Context Protocol (MCP), and MuJoCo-simulated humanoid robotics.
+* Provides cross-platform, hands-on AI/ML tutorials and courses natively executable across Jupyter, Google Colab, Kaggle, Binder, and Codespaces with fully autograded lessons.
+* Implements advanced production paradigms including EU AI Act conformity evidence, model validation, MLOps, model risk management, and RAG pipelines.
+* Covers cutting-edge architectures such as AI agents, the Model Context Protocol (MCP), document extraction systems, and MuJoCo-simulated humanoid robotics.
 
 ## Why It Matters
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/lancedb/vectordb-recipes
-collected_at: '2026-12-05T22:54:02.721047+05:30'
+collected_at: '2026-12-06T19:14:53.500698+05:30'
 published_at: '2026-11-25T11:00:32Z'
 tags:
 - agents
@@ -23,9 +23,9 @@ archived: false
 created_at: '2023-06-25T06:10:35Z'
 pushed_at: '2026-11-04T06:49:01Z'
 resource_id: github:lancedb/vectordb-recipes
-first_seen: '2026-12-05T22:54:02.721047+05:30'
-last_seen: '2026-12-05T22:54:02.721047+05:30'
-last_checked: '2026-12-05T22:54:02.721047+05:30'
+first_seen: '2026-12-06T19:14:53.500698+05:30'
+last_seen: '2026-12-06T19:14:53.500698+05:30'
+last_checked: '2026-12-06T19:14:53.500698+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-oriented Jupyter Notebook recipes and tutorials focusing on multimodal AI, Retrieval-Augmented Generation (RAG), and autonomous agents utilizing vector search.
-* Integrates LanceDB with popular LLM orchestration frameworks and models including LangChain, LlamaIndex, OpenAI GPT-4 Vision, and Llama models.
-* Covers advanced machine learning workflows such as vector embedding generation, fine-tuning, and deep learning-based multimodal search architectures.
+* Provides Jupyter Notebook implementations and examples for building multimodal AI, Retrieval-Augmented Generation (RAG), and autonomous agent workflows using vector search.
+* Integrates LanceDB with popular orchestration and framework ecosystems including LangChain, LlamaIndex, OpenAI, and GPT-4 Vision.
+* Focuses on advanced machine learning topics such as deep learning embedding generation, model fine-tuning, and multimodal data retrieval.
 
 ## Why It Matters
 

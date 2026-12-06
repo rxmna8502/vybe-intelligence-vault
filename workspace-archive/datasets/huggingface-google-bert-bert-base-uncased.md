@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 2839, Downloads: 31603088)
+Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 2840, Downloads: 31041113)
 
 ## Use Cases
 

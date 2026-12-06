@@ -5,11 +5,11 @@ source_type: hackernews
 source_name: Hacker News AI
 source_url: https://anthropic.com/news/joint-statement-cryptography
 hn_url: https://news.ycombinator.com/item?id=50775641
-score: 899
+score: 1159
 author: aghuang
-comments_count: 659
+comments_count: 765
 published_at: '2026-12-05T22:52:31+05:30'
-collected_at: '2026-12-06T07:21:50.498644+05:30'
+collected_at: '2026-12-06T19:13:38.932522+05:30'
 tags:
 - ai
 - anthropic
@@ -18,8 +18,8 @@ tags:
 status: active
 resource_id: hackernews:joint-statement-from-anthropic-and-openai-on-recen
 first_seen: '2026-12-06T07:21:50.498644+05:30'
-last_seen: '2026-12-06T07:21:50.498644+05:30'
-last_checked: '2026-12-06T07:21:50.498644+05:30'
+last_seen: '2026-12-06T19:13:38.932522+05:30'
+last_checked: '2026-12-06T19:13:38.932522+05:30'
 health_score: 100
 ---
 
@@ -27,7 +27,7 @@ health_score: 100
 
 ## Summary
 
-Hacker News story by aghuang. Score: 899, Comments: 659.
+Hacker News story by aghuang. Score: 1159, Comments: 765.
 Original Link: https://www.anthropic.com/news/joint-statement-cryptography
 
 ## Why It Matters
@@ -37,8 +37,8 @@ This is a trending discussion or resource collected from the Hacker News communi
 ## Discussion Details
 
 - Author: aghuang
-- Score: 899 Upvotes
-- Comments: 659 Discussions
+- Score: 1159 Upvotes
+- Comments: 765 Discussions
 - Hacker News Link: https://news.ycombinator.com/item?id=50775641
 - Original Article: https://anthropic.com/news/joint-statement-cryptography
 

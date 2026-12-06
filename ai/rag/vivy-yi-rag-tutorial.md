@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vivy-yi/rag-tutorial
-collected_at: '2026-12-06T07:22:59.464312+05:30'
-published_at: '2026-12-01T06:55:54Z'
+collected_at: '2026-12-06T19:14:53.502691+05:30'
+published_at: '2026-12-06T06:24:27Z'
 tags:
 - github-repo
 - jupyter notebook
 - rag
-stars: 127
+stars: 128
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -18,9 +18,9 @@ archived: false
 created_at: '2026-02-10T16:43:21Z'
 pushed_at: '2026-02-11T01:29:17Z'
 resource_id: github:vivy-yi/rag-tutorial
-first_seen: '2026-12-06T07:22:59.464312+05:30'
-last_seen: '2026-12-06T07:22:59.464312+05:30'
-last_checked: '2026-12-06T07:22:59.464312+05:30'
+first_seen: '2026-12-06T19:14:53.502691+05:30'
+last_seen: '2026-12-06T19:14:53.502691+05:30'
+last_checked: '2026-12-06T19:14:53.502691+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive RAG curriculum structured across 4 modular sections and 20 chapters, featuring 17 executable Jupyter Notebooks for hands-on learning.
-* Covers the complete Retrieval-Augmented Generation lifecycle, scaling from foundational concepts to enterprise-grade production deployment.
-* Implements 6 real-world enterprise case studies utilizing LangChain and vector databases to demonstrate practical architectural patterns.
+* Comprehensive 20-chapter curriculum spanning basic RAG concepts to production deployment, structured across 4 distinct learning modules.
+* Includes 17 executable Jupyter Notebooks utilizing LangChain and various vector database integrations for hands-on experimentation.
+* Features 6 enterprise-grade practical case studies designed to bridge theoretical retrieval-augmented generation mechanics with real-world implementation.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vivy-yi
-- Stars: 127
+- Stars: 128
 - Forks: 23
 - Language: Jupyter Notebook
 - Topics: chinese, langchain, llm, rag, retrieval-augmented-generation, tutorial, vector-database
-- Last Updated: 2026-12-01T06:55:54Z
+- Last Updated: 2026-12-06T06:24:27Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-10T16:43:21Z

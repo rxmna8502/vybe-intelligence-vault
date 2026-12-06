@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/ai-sdk-preview-rag
-collected_at: '2026-12-06T07:23:04.514086+05:30'
-published_at: '2026-12-04T10:57:21Z'
+collected_at: '2026-12-06T19:14:58.331882+05:30'
+published_at: '2026-12-06T05:22:27Z'
 tags:
 - frontend_ui
 - github-repo
 - rag
 - typescript
-stars: 408
+stars: 409
 language: TypeScript
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: true
 created_at: '2024-07-10T16:28:52Z'
 pushed_at: '2026-04-19T20:34:23Z'
 resource_id: github:vercel-labs/ai-sdk-preview-rag
-first_seen: '2026-12-06T07:23:04.514086+05:30'
-last_seen: '2026-12-06T07:23:04.514086+05:30'
-last_checked: '2026-12-06T07:23:04.514086+05:30'
+first_seen: '2026-12-06T19:14:58.331882+05:30'
+last_seen: '2026-12-06T19:14:58.331882+05:30'
+last_checked: '2026-12-06T19:14:58.331882+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) architecture using TypeScript and the Vercel AI SDK.
-* Integrated with Next.js for full-stack application routing, API endpoints, and real-time streaming UI components.
-* Designed as a template for contextualizing Large Language Model (LLM) prompts with external vector-retrieved knowledge bases.
+* Implements a retrieval-augmented generation (RAG) architecture using the Vercel AI SDK and Next.js.
+* Utilizes TypeScript for end-to-end type safety across the vector retrieval and LLM generation pipeline.
+* Designed as a template for rapidly bootstrapping context-aware AI applications with external knowledge bases.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel-labs
-- Stars: 408
+- Stars: 409
 - Forks: 83
 - Language: TypeScript
 - Topics: ai-sdk, nextjs, rag
-- Last Updated: 2026-12-04T10:57:21Z
+- Last Updated: 2026-12-06T05:22:27Z
 - License: MIT
 - Archived: Yes
 - Created At: 2024-07-10T16:28:52Z

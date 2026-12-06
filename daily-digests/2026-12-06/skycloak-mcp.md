@@ -1,9 +1,24 @@
 ---
+<<<<<<< Updated upstream
 title: "sky-cloak/skycloak-mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
 tech_stack: ["Go", "Model Context Protocol (MCP)", "Keycloak", "OAuth 2.0", "REST API", "HTTP", "CI/CD"]
+=======
+title: sky-cloak/skycloak-mcp
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-06
+tech_stack:
+- Go
+- Model Context Protocol (MCP)
+- Keycloak
+- OAuth 2.0
+- REST API
+- HTTP
+- CI/CD
+>>>>>>> Stashed changes
 quality_score: 9
 rag_relevance: 8
 deployment_complexity: "Low"

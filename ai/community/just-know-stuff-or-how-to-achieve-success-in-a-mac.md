@@ -13,13 +13,14 @@ collected_at: '2026-12-06T07:21:54.752819+05:30'
 tags:
 - hackernews
 - machine learning
-status: active
+status: inactive
 resource_id: hackernews:just-know-stuff-or-how-to-achieve-success-in-a-mac
 first_seen: '2026-12-05T22:53:01.953716+05:30'
 last_seen: '2026-12-06T07:21:54.752819+05:30'
 last_checked: '2026-12-06T07:21:54.752819+05:30'
 health_score: 100
 ---
+
 
 # Just know stuff, or how to achieve success in a machine learning Ph.D (2023)
 

@@ -13,13 +13,14 @@ collected_at: '2026-12-06T07:21:54.319886+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:ai-driven-scam-economy-persuasion-knowledge-consum
 first_seen: '2026-12-05T22:53:00.861786+05:30'
 last_seen: '2026-12-06T07:21:54.319886+05:30'
 last_checked: '2026-12-06T07:21:54.319886+05:30'
 health_score: 100
 ---
+
 
 # AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment
 

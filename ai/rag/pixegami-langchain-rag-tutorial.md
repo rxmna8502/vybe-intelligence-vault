@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pixegami/langchain-rag-tutorial
-collected_at: '2026-12-06T07:22:54.460704+05:30'
+collected_at: '2026-12-06T19:14:48.317923+05:30'
 published_at: '2026-11-25T05:20:06Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 994
 language: Python
 status: active
@@ -17,9 +18,9 @@ archived: false
 created_at: '2023-11-13T09:14:54Z'
 pushed_at: '2024-07-31T23:46:44Z'
 resource_id: github:pixegami/langchain-rag-tutorial
-first_seen: '2026-12-06T07:22:54.460704+05:30'
-last_seen: '2026-12-06T07:22:54.460704+05:30'
-last_checked: '2026-12-06T07:22:54.460704+05:30'
+first_seen: '2026-12-06T19:14:48.317923+05:30'
+last_seen: '2026-12-06T19:14:48.317923+05:30'
+last_checked: '2026-12-06T19:14:48.317923+05:30'
 health_score: 100
 ---
 
@@ -27,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular Retrieval-Augmented Generation (RAG) pipeline utilizing Python and LangChain for document processing and context retrieval.
-* Leverages vector embeddings and similarity search to query domain-specific knowledge bases and ground LLM outputs.
-* Provides a foundational, minimalist architecture designed for rapid prototyping of local and cloud-based RAG applications.
+* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing the LangChain framework in Python.
+* Demonstrates foundational semantic search workflows by integrating document loaders, text splitters, and vector embeddings.
+* Designed as a streamlined educational reference for querying unstructured local data via Large Language Models.
 
 ## Why It Matters
 
