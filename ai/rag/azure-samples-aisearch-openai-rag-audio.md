@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/aisearch-openai-rag-audio
-collected_at: '2026-12-05T22:54:32.834439+05:30'
+collected_at: '2026-12-07T14:00:32.962698+05:30'
 published_at: '2026-12-01T00:02:22Z'
 tags:
 - github-repo
@@ -18,11 +18,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2024-09-19T22:36:40Z'
-pushed_at: '2026-12-04T00:14:18Z'
+pushed_at: '2026-12-06T11:10:09Z'
 resource_id: github:azure-samples/aisearch-openai-rag-audio
-first_seen: '2026-12-05T22:54:32.834439+05:30'
-last_seen: '2026-12-05T22:54:32.834439+05:30'
-last_checked: '2026-12-05T22:54:32.834439+05:30'
+first_seen: '2026-12-07T14:00:32.962698+05:30'
+last_seen: '2026-12-07T14:00:32.962698+05:30'
+last_checked: '2026-12-07T14:00:32.962698+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the VoiceRAG architectural pattern combining Azure AI Search retrieval with Azure OpenAI's `gpt-4o-realtime-preview` model for low-latency interactive audio generation.
-* Utilizes a Python-based stack optimized via Azure Developer CLI (`azd`) templates for rapid deployment of multimodal generative AI infrastructure.
-* Integrates vector database search capabilities to ground real-time voice interactions in enterprise data sources via Retrieval-Augmented Generation.
+* Implements the VoiceRAG pattern utilizing Azure OpenAI's `gpt-4o-realtime-preview` model for bidirectional, low-latency conversational audio experiences.
+* Integrates Azure AI Search as a vector database to perform Retrieval-Augmented Generation (RAG) over custom enterprise data sources.
+* Built with Python and configured for rapid provisioning and deployment via Azure Developer CLI (`azd`) templates.
 
 ## Why It Matters
 
@@ -49,7 +49,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: MIT
 - Archived: No
 - Created At: 2024-09-19T22:36:40Z
-- Pushed At: 2026-12-04T00:14:18Z
+- Pushed At: 2026-12-06T11:10:09Z
 
 ## Possible Use Cases
 

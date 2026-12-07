@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/new-langgraphjs-project
-collected_at: '2026-12-07T04:30:03.471047+05:30'
+collected_at: '2026-12-07T14:03:33.040066+05:30'
 published_at: '2026-12-03T09:55:22Z'
 tags:
 - agents
@@ -17,11 +17,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2024-09-17T00:58:59Z'
-pushed_at: '2026-12-03T10:46:28Z'
+pushed_at: '2026-12-07T07:18:26Z'
 resource_id: github:langchain-ai/new-langgraphjs-project
-first_seen: '2026-12-07T04:30:03.471047+05:30'
-last_seen: '2026-12-07T04:30:03.471047+05:30'
-last_checked: '2026-12-07T04:30:03.471047+05:30'
+first_seen: '2026-12-07T14:03:33.040066+05:30'
+last_seen: '2026-12-07T14:03:33.040066+05:30'
+last_checked: '2026-12-07T14:03:33.040066+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an empty TypeScript project template specifically configured for building stateful, multi-actor applications with LangGraph.js.
-* Includes foundational directory structures and dependency setups required for orchestrating complex LLM workflow graphs.
-* Serves as the official boilerplate for initializing new LangGraph development environments in JavaScript and TypeScript ecosystems.
+* Serves as an empty project template specifically for initializing TypeScript-based LangGraph.js applications.
+* Integrates core configuration structures required for deploying and orchestrating stateful, multi-actor agent workflows in JavaScript/TypeScript environments.
+* Standardizes repository setup and dependency management for the LangGraph ecosystem under the LangChain organization.
 
 ## Why It Matters
 
@@ -48,7 +48,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: MIT
 - Archived: No
 - Created At: 2024-09-17T00:58:59Z
-- Pushed At: 2026-12-03T10:46:28Z
+- Pushed At: 2026-12-07T07:18:26Z
 
 ## Possible Use Cases
 

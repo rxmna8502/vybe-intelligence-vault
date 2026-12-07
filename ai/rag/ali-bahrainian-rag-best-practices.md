@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-06T07:23:34.448449+05:30'
+collected_at: '2026-12-07T14:00:37.961350+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
 - benchmark
 - github-repo
-- hackernews
 - python
 - rag
 stars: 107
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-06T07:23:34.448449+05:30'
-last_seen: '2026-12-06T07:23:34.448449+05:30'
-last_checked: '2026-12-06T07:23:34.448449+05:30'
+first_seen: '2026-12-07T14:00:37.961350+05:30'
+last_seen: '2026-12-07T14:00:37.961350+05:30'
+last_checked: '2026-12-07T14:00:37.961350+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search and re-ranking mechanisms, to improve contextual precision.
-* Incorporates granular document chunking strategies and metadata filtering to minimize noise and reduce hallucination rates in LLM generation.
-* Utilizes Python-based pipelines to benchmark and evaluate retrieval performance against standard information retrieval metrics.
+* Implements advanced Retrieval-Augmented Generation (RAG) optimization pipelines using Python to enhance context precision and reduce hallucination rates in LLM outputs.
+* Incorporates strategies for hybrid search, document chunking optimization, and reranking mechanisms to improve semantic retrieval relevance.
+* Demonstrates modular evaluation frameworks for assessing context recall, faithfulness, and answer relevance across various vector database configurations.
 
 ## Why It Matters
 

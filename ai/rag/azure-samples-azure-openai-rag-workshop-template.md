@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/azure-openai-rag-workshop-template
-collected_at: '2026-12-07T04:26:38.482904+05:30'
+collected_at: '2026-12-07T14:00:07.951003+05:30'
 published_at: '2026-09-26T16:04:54Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-11-07T15:26:56Z'
 pushed_at: '2024-06-11T20:54:41Z'
 resource_id: github:azure-samples/azure-openai-rag-workshop-template
-first_seen: '2026-12-07T04:26:38.482904+05:30'
-last_seen: '2026-12-07T04:26:38.482904+05:30'
-last_checked: '2026-12-07T04:26:38.482904+05:30'
+first_seen: '2026-12-07T14:00:07.951003+05:30'
+last_seen: '2026-12-07T14:00:07.951003+05:30'
+last_checked: '2026-12-07T14:00:07.951003+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a TypeScript-based template for building custom ChatGPT instances utilizing Retrieval-Augmented Generation (RAG) architecture.
-* Integrates Azure OpenAI services with external data retrieval mechanisms to enhance model context and accuracy.
-* Serves as a hands-on workshop baseline for deploying scalable, enterprise-grade generative AI applications on Azure.
+* Provides a TypeScript-based template for deploying custom ChatGPT experiences utilizing Retrieval-Augmented Generation (RAG) architecture.
+* Integrates Azure OpenAI services with external data retrieval mechanisms to ground large language model responses.
+* Designed as a hands-on workshop repository for building production-ready generative AI applications on Azure.
 
 ## Why It Matters
 

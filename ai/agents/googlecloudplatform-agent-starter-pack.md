@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/GoogleCloudPlatform/agent-starter-pack
-collected_at: '2026-12-06T19:17:43.532441+05:30'
+collected_at: '2026-12-07T14:02:53.010637+05:30'
 published_at: '2026-12-05T20:27:05Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: true
 created_at: '2025-01-31T16:03:06Z'
 pushed_at: '2026-11-15T15:12:27Z'
 resource_id: github:googlecloudplatform/agent-starter-pack
-first_seen: '2026-12-06T19:17:43.532441+05:30'
-last_seen: '2026-12-06T19:17:43.532441+05:30'
-last_checked: '2026-12-06T19:17:43.532441+05:30'
+first_seen: '2026-12-07T14:02:53.010637+05:30'
+last_seen: '2026-12-07T14:02:53.010637+05:30'
+last_checked: '2026-12-07T14:02:53.010637+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-ready templates for rapidly deploying generative AI agents to Google Cloud infrastructure.
-* Integrates out-of-the-box MLOps/LLMOps capabilities including continuous integration and deployment (CI/CD) pipelines.
-* Includes built-in configuration for agent evaluation frameworks and comprehensive system observability.
+* Provides production-ready templates for deploying generative AI agents to Google Cloud infrastructure with integrated CI/CD pipelines.
+* Incorporates built-in evaluation frameworks and MLOps/LLMOps observability tooling for monitoring agent performance.
+* Optimized for rapidly bootstrapping scalable LLM applications utilizing Google Cloud services and Gemini models.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: GoogleCloudPlatform
 - Stars: 6593
-- Forks: 1499
+- Forks: 1500
 - Language: Unknown
 - Topics: agents, gcp, gemini, genai-agents, generative-ai, llmops, mlops, observability
 - Last Updated: 2026-12-05T20:27:05Z

@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/techwithtim/Langflow-RAG-Tutorial
-collected_at: '2026-12-06T07:22:59.508894+05:30'
+collected_at: '2026-12-07T14:00:02.920411+05:30'
 published_at: '2026-09-02T19:05:21Z'
 tags:
 - github-repo
 - rag
 - unknown
+- workflows
 stars: 96
 language: Unknown
 status: active
@@ -17,9 +18,9 @@ archived: false
 created_at: '2024-04-17T10:56:19Z'
 pushed_at: '2024-07-18T10:50:24Z'
 resource_id: github:techwithtim/langflow-rag-tutorial
-first_seen: '2026-12-06T07:22:59.508894+05:30'
-last_seen: '2026-12-06T07:22:59.508894+05:30'
-last_checked: '2026-12-06T07:22:59.508894+05:30'
+first_seen: '2026-12-07T14:00:02.920411+05:30'
+last_seen: '2026-12-07T14:00:02.920411+05:30'
+last_checked: '2026-12-07T14:00:02.920411+05:30'
 health_score: 100
 ---
 
@@ -27,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Langflow for visual orchestration of LLM application components.
-* Integrates vector databases for document embedding storage and semantic similarity search to ground model responses.
-* Configures node-based data flows to connect document loaders, text splitters, embedding models, and chat interfaces.
+* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Langflow for visual node-based workflow orchestration and LLM application development.
+* Integrates vector database retrieval mechanisms to ground large language models in external, domain-specific corpora and minimize hallucinations.
+* Provides a foundational architecture for parsing documents, generating embeddings, and querying context within an interactive graphical interface.
 
 ## Why It Matters
 

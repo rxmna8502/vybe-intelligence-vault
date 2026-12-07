@@ -13,13 +13,14 @@ collected_at: '2026-12-07T04:25:19.059181+05:30'
 tags:
 - hackernews
 - rag
-status: active
+status: inactive
 resource_id: hackernews:mirage-vlm-and-ocr-and-detection-and-segment-and-d
 first_seen: '2026-12-07T04:25:19.059181+05:30'
 last_seen: '2026-12-07T04:25:19.059181+05:30'
 last_checked: '2026-12-07T04:25:19.059181+05:30'
 health_score: 100
 ---
+
 
 # Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB
 

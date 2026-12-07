@@ -43308,6 +43308,7 @@ Resources organized by publisher feed and query sources.
   - [dan5py/turborepo-shadcn-ui](../web-development/shadcn-ui/dan5py-turborepo-shadcn-ui.md)
   - [danielt69/awesome-agent-observability](../ai/agents/danielt69-awesome-agent-observability.md)
   - [dannyblaker/rag-tutorial](../ai/rag/dannyblaker-rag-tutorial.md)
+  - [danvega/java-rag](../ai/rag/danvega-java-rag.md)
   - [danybeltran/nextjs-typescript-and-postgresql](../web-development/nextjs/danybeltran-nextjs-typescript-and-postgresql.md)
   - [databrickslabs/doc-qa](../ai/resources/databrickslabs-doc-qa.md)
   - [datacamp/rdocumentation-2.0](../ai/resources/datacamp-rdocumentation-2-0.md)
@@ -43455,6 +43456,7 @@ Resources organized by publisher feed and query sources.
   - [imzodev/openai-agents-sdk-js-tutorial](../ai/agents/imzodev-openai-agents-sdk-js-tutorial.md)
   - [infiniflow/ragflow](../ai/rag/infiniflow-ragflow-2.md)
   - [infiniumtek/terraform-review-agent](../ai/agents/infiniumtek-terraform-review-agent.md)
+  - [infranodus/crewai-infranodus-templates](../ai/rag/infranodus-crewai-infranodus-templates.md)
   - [interviewstreet/hiring-agent](../ai/agents/interviewstreet-hiring-agent.md)
   - [ipython/ipyparallel](../ai/resources/ipython-ipyparallel.md)
   - [iris-eval/mcp-server](../ai/agents/iris-eval-mcp-server.md)
@@ -43879,12 +43881,12 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
+  - [Claude now burns your own tokens preparing bug reports for Anthropic](../ai/community/claude-now-burns-your-own-tokens-preparing-bug-rep.md)
+  - [I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](../ai/community/i-spent-715-trying-to-claim-the-pangram-bounty-usi.md)
   - [LLM UI smells and how to avoid them](../ai/community/llm-ui-smells-and-how-to-avoid-them.md)
   - [Learnings from running an LLM honeypot network](../ai/community/learnings-from-running-an-llm-honeypot-network.md)
-  - [Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU](../ai/community/mainline-linux-7-1-on-the-29-cubie-a7z-dual-4-lane.md)
-  - [Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB](../ai/community/mirage-vlm-and-ocr-and-detection-and-segment-and-d.md)
-  - [OpenAI trails internal targets in year-end push to increase revenue](../ai/community/openai-trails-internal-targets-in-year-end-push-to.md)
-  - [Trump Waived the Pollution Rules at a Texas Plant. It's Spewing Carcinogens](../ai/community/trump-waived-the-pollution-rules-at-a-texas-plant.md)
+  - [NSA weighing restrictions on AI-powered cryptography work](../ai/community/nsa-weighing-restrictions-on-ai-powered-cryptograp.md)
+  - [Sovereign Agents: The Pathway to Irreversible Loss of Control](../ai/community/sovereign-agents-the-pathway-to-irreversible-loss.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -47827,4 +47829,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-07T04:42:26.191325+05:30*
+*Index generated on 2026-12-07T14:15:36.716054+05:30*

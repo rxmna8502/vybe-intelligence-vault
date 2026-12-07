@@ -13,13 +13,14 @@ collected_at: '2026-12-07T04:25:19.361161+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:mainline-linux-7-1-on-the-29-cubie-a7z-dual-4-lane
 first_seen: '2026-12-07T04:25:19.361161+05:30'
 last_seen: '2026-12-07T04:25:19.361161+05:30'
 last_checked: '2026-12-07T04:25:19.361161+05:30'
 health_score: 100
 ---
+
 
 # Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU
 

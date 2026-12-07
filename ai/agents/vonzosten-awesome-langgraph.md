@@ -4,13 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vonzosten/awesome-LangGraph
-collected_at: '2026-12-07T04:30:03.420462+05:30'
+collected_at: '2026-12-07T14:03:33.042067+05:30'
 published_at: '2026-12-05T00:41:55Z'
 tags:
 - agents
 - github-repo
 - javascript
-- workflows
 stars: 2045
 language: JavaScript
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-11-02T15:54:00Z'
 pushed_at: '2026-10-15T14:52:47Z'
 resource_id: github:vonzosten/awesome-langgraph
-first_seen: '2026-12-07T04:30:03.420462+05:30'
-last_seen: '2026-12-07T04:30:03.420462+05:30'
-last_checked: '2026-12-07T04:30:03.420462+05:30'
+first_seen: '2026-12-07T14:03:33.042067+05:30'
+last_seen: '2026-12-07T14:03:33.042067+05:30'
+last_checked: '2026-12-07T14:03:33.042067+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated index of resources, concepts, projects, and deployment templates specifically for building LLM-based multi-agent applications using LangChain and LangGraph.
-* Serves as a centralized directory for developer guides, tools, and ecosystem integrations targeting complex, stateful agentic workflows.
-* Maintained as an open-source reference repository focusing on advanced orchestration patterns in JavaScript-based AI development.
+* Curated resource index for the LangChain and LangGraph ecosystem, focusing on LLM and multi-agent application development.
+* Comprehensive collection of foundational concepts, practical projects, developer tools, and deployment templates.
+* Maintained repository serving as a reference guide for building stateful, graph-based agentic architectures in JavaScript.
 
 ## Why It Matters
 
@@ -41,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: vonzosten
 - Stars: 2045
-- Forks: 318
+- Forks: 319
 - Language: JavaScript
 - Topics: ai, awesome, awesome-list, langchain, langgraph, llm, llm-agents
 - Last Updated: 2026-12-05T00:41:55Z

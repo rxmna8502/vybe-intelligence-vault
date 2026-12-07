@@ -4,23 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/agent0ai/agent-zero
-collected_at: '2026-12-06T07:26:09.636382+05:30'
-published_at: '2026-12-06T00:08:48Z'
+collected_at: '2026-12-07T14:03:13.028343+05:30'
+published_at: '2026-12-07T05:57:53Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 20064
+- workflows
+stars: 20075
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2024-06-10T09:10:45Z'
-pushed_at: '2026-12-06T01:55:09Z'
+pushed_at: '2026-12-06T17:51:27Z'
 resource_id: github:agent0ai/agent-zero
-first_seen: '2026-12-06T07:26:09.636382+05:30'
-last_seen: '2026-12-06T07:26:09.636382+05:30'
-last_checked: '2026-12-06T07:26:09.636382+05:30'
+first_seen: '2026-12-07T14:03:13.028343+05:30'
+last_seen: '2026-12-07T14:03:13.028343+05:30'
+last_checked: '2026-12-07T14:03:13.028343+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a generic, autonomous AI agent framework designed for dynamic execution and task resolution within Linux environments.
-* Utilizes a Python-based architecture focused on multi-agent collaboration, tool utilization, and real-time interaction capabilities.
-* Provides extensible infrastructure for deploying self-directed digital assistants capable of executing code and managing system-level operations.
+* Implements an autonomous AI agent framework designed for complex, multi-step task execution and general-purpose digital assistance.
+* Provides native Linux environment integration, enabling programmatic command-line execution and system-level interaction.
+* Utilizes a modular Python architecture optimized for agentic workflows, dynamic tool use, and extensible AI capabilities.
 
 ## Why It Matters
 
@@ -39,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: agent0ai
-- Stars: 20064
-- Forks: 3913
+- Stars: 20075
+- Forks: 3915
 - Language: Python
 - Topics: agent, ai, assistant, autonomous, linux, zero
-- Last Updated: 2026-12-06T00:08:48Z
+- Last Updated: 2026-12-07T05:57:53Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-06-10T09:10:45Z
-- Pushed At: 2026-12-06T01:55:09Z
+- Pushed At: 2026-12-06T17:51:27Z
 
 ## Possible Use Cases
 

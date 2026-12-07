@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/aws-samples/amazon-bedrock-samples
-collected_at: '2026-12-05T22:54:32.929381+05:30'
-published_at: '2026-12-05T10:18:57Z'
+collected_at: '2026-12-07T14:00:33.114229+05:30'
+published_at: '2026-12-07T02:50:08Z'
 tags:
 - github-repo
 - jupyter notebook
 - rag
-stars: 1543
+stars: 1545
 language: Jupyter Notebook
 status: active
 license: MIT-0
@@ -18,9 +18,9 @@ archived: false
 created_at: '2023-07-05T18:23:34Z'
 pushed_at: '2026-11-20T20:14:55Z'
 resource_id: github:aws-samples/amazon-bedrock-samples
-first_seen: '2026-12-05T22:54:32.929381+05:30'
-last_seen: '2026-12-05T22:54:32.929381+05:30'
-last_checked: '2026-12-05T22:54:32.929381+05:30'
+first_seen: '2026-12-07T14:00:33.114229+05:30'
+last_seen: '2026-12-07T14:00:33.114229+05:30'
+last_checked: '2026-12-07T14:00:33.114229+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides programmatic implementation examples for interacting with all foundational models available through the Amazon Bedrock service.
-* Includes end-to-end Jupyter Notebooks demonstrating retrieval-augmented generation (RAG), embedding generation, and knowledge base integrations.
-* Features framework integrations such as LangChain alongside core API usage patterns for generative AI applications.
+* Provides reference implementations and Jupyter Notebooks for interacting with diverse foundational models via the Amazon Bedrock API.
+* Demonstrates generative AI architectures including Retrieval-Augmented Generation (RAG), vector embeddings, and knowledge base integration.
+* Incorporates orchestration frameworks like LangChain alongside native AWS AI services such as Amazon Titan.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: aws-samples
-- Stars: 1543
-- Forks: 754
+- Stars: 1545
+- Forks: 755
 - Language: Jupyter Notebook
 - Topics: amazon-bedrock, amazon-titan, bedrock, embeddings, generative-ai, knowledge-base, langchain, rag
-- Last Updated: 2026-12-05T10:18:57Z
+- Last Updated: 2026-12-07T02:50:08Z
 - License: MIT-0
 - Archived: No
 - Created At: 2023-07-05T18:23:34Z

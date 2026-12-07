@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/eosphoros-ai/DB-GPT
-collected_at: '2026-12-07T04:26:48.254495+05:30'
-published_at: '2026-12-06T09:18:31Z'
+collected_at: '2026-12-07T14:00:17.964255+05:30'
+published_at: '2026-12-07T07:58:57Z'
 tags:
 - agents
 - github-repo
@@ -13,7 +13,8 @@ tags:
 - openai
 - python
 - rag
-stars: 20375
+- workflows
+stars: 20376
 language: Python
 status: active
 license: MIT
@@ -21,9 +22,9 @@ archived: false
 created_at: '2023-04-13T14:52:43Z'
 pushed_at: '2026-12-02T13:15:28Z'
 resource_id: github:eosphoros-ai/db-gpt
-first_seen: '2026-12-07T04:26:48.254495+05:30'
-last_seen: '2026-12-07T04:26:48.254495+05:30'
-last_checked: '2026-12-07T04:26:48.254495+05:30'
+first_seen: '2026-12-07T14:00:17.964255+05:30'
+last_seen: '2026-12-07T14:00:17.964255+05:30'
+last_checked: '2026-12-07T14:00:17.964255+05:30'
 health_score: 100
 ---
 
@@ -31,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Open-source framework for building secure, controlled data agents and Large Language Model (LLM) applications centered around database interactions.
-* Integrates advanced retrieval-augmented generation (RAG) pipelines, multi-agent orchestration, and native support for prominent models like DeepSeek and GPT-4.
-* Emphasizes data privacy and enterprise security controls for executing queries and interacting with internal data sources.
+* Open-source framework for building secure, controlled data agents and Large Language Model (LLM) applications centered around enterprise databases.
+* Implements advanced Retrieval-Augmented Generation (RAG) and multi-agent orchestration paradigms to interact privately with structured and unstructured data.
+* Integrates native support for major LLMs (such as DeepSeek, GPT-4, and Vicuna) optimized for data-centric workflows and secure protocol execution.
 
 ## Why It Matters
 
@@ -42,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: eosphoros-ai
-- Stars: 20375
+- Stars: 20376
 - Forks: 3042
 - Language: Python
 - Topics: agents, bgi, database, deepseek, gpt, gpt-4, hacktoberfest, llm, private, rag, security, vicuna
-- Last Updated: 2026-12-06T09:18:31Z
+- Last Updated: 2026-12-07T07:58:57Z
 - License: MIT
 - Archived: No
 - Created At: 2023-04-13T14:52:43Z

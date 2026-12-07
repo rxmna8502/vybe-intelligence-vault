@@ -4,24 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/snyk/agent-scan
-collected_at: '2026-12-05T22:56:47.898398+05:30'
-published_at: '2026-12-05T13:10:32Z'
+collected_at: '2026-12-07T14:02:48.062181+05:30'
+published_at: '2026-12-07T08:28:53Z'
 tags:
 - agents
 - github-repo
 - python
 - workflows
-stars: 3313
+stars: 3321
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2025-04-07T14:31:26Z'
-pushed_at: '2026-12-04T18:47:10Z'
+pushed_at: '2026-12-06T22:01:18Z'
 resource_id: github:snyk/agent-scan
-first_seen: '2026-12-05T22:56:47.898398+05:30'
-last_seen: '2026-12-05T22:56:47.898398+05:30'
-last_checked: '2026-12-05T22:56:47.898398+05:30'
+first_seen: '2026-12-07T14:02:48.062181+05:30'
+last_seen: '2026-12-07T14:02:48.062181+05:30'
+last_checked: '2026-12-07T14:02:48.062181+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides automated security vulnerability scanning specifically tailored for AI agents, Model Context Protocol (MCP) servers, and agent skills.
-* Implements static and dynamic analysis checks to detect misconfigurations, insecure tool integrations, and data exfiltration risks in agentic workflows.
-* Written in Python and integrated into developer tooling ecosystems to secure autonomous AI execution environments against prompt injection and privilege escalation.
+* Specialized security scanner designed to audit autonomous AI agents, Model Context Protocol (MCP) servers, and agentic skills for vulnerabilities.
+* Implements static and dynamic analysis checks tailored to mitigate risks unique to LLM orchestration frameworks and tool-use interfaces.
+* Written in Python to seamlessly integrate into modern AI development pipelines and automated security workflows.
 
 ## Why It Matters
 
@@ -40,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: snyk
-- Stars: 3313
-- Forks: 307
+- Stars: 3321
+- Forks: 308
 - Language: Python
 - Topics: agent, ai, mcp, modelcontextprotocol, security
-- Last Updated: 2026-12-05T13:10:32Z
+- Last Updated: 2026-12-07T08:28:53Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-04-07T14:31:26Z
-- Pushed At: 2026-12-04T18:47:10Z
+- Pushed At: 2026-12-06T22:01:18Z
 
 ## Possible Use Cases
 

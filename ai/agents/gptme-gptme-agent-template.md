@@ -4,25 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gptme/gptme-agent-template
-collected_at: '2026-09-04T04:14:38.350896+05:30'
-published_at: '2026-08-31T17:02:57Z'
+collected_at: '2026-12-07T14:03:03.018785+05:30'
+published_at: '2026-11-29T16:25:09Z'
 tags:
 - agents
+- anthropic
 - github-repo
-- hackernews
+- python
 - scripts
-- shell
-- workflows
-stars: 50
-language: Shell
+stars: 58
+language: Python
 status: active
 archived: false
 created_at: '2024-11-21T09:16:40Z'
-pushed_at: '2026-09-01T02:36:30Z'
+pushed_at: '2026-12-02T21:43:09Z'
 resource_id: github:gptme/gptme-agent-template
-first_seen: '2026-09-04T04:14:38.350896+05:30'
-last_seen: '2026-09-04T04:14:38.350896+05:30'
-last_checked: '2026-09-04T04:14:38.350896+05:30'
+first_seen: '2026-12-07T14:03:03.018785+05:30'
+last_seen: '2026-12-07T14:03:03.018785+05:30'
+last_checked: '2026-12-07T14:03:03.018785+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-- **Purpose**: Provides a structured workspace template for deploying persistent, autonomous agents using `gptme`, enabling capabilities such as building, learning, socialization, and task assistance.
-- **Technical Stack**: Primarily implemented in **Shell**, facilitating agent orchestration and environment setup for autonomous workflows.
-- **Metadata**: Repository has **50 stars**, **28 forks**, and was last updated on **2026-08-31**; designed as a foundational template for agent-based automation.
+* Provides a standardized workspace template for deploying persistent, autonomous AI agents capable of executing development, research, and automation tasks.
+* Integrates with the `gptme` ecosystem to support advanced capabilities such as computer use, persistent memory management, and multi-tool orchestration.
+* Designed for Python-based environments to streamline the instantiation of self-directed agents that learn and interact programmatically.
 
 ## Why It Matters
 
@@ -41,14 +40,14 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: gptme
-- Stars: 50
-- Forks: 28
-- Language: Shell
-- Topics: None
-- Last Updated: 2026-08-31T17:02:57Z
+- Stars: 58
+- Forks: 31
+- Language: Python
+- Topics: agent-template, ai, ai-agents, automation, autonomous-agents, claude-code, codex, computer-use, gptme, persistent-memory
+- Last Updated: 2026-11-29T16:25:09Z
 - Archived: No
 - Created At: 2024-11-21T09:16:40Z
-- Pushed At: 2026-09-01T02:36:30Z
+- Pushed At: 2026-12-02T21:43:09Z
 
 ## Possible Use Cases
 

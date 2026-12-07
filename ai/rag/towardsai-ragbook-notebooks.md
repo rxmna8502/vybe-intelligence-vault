@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/towardsai/ragbook-notebooks
-collected_at: '2026-12-05T22:55:12.888488+05:30'
+collected_at: '2026-12-07T14:01:13.064925+05:30'
 published_at: '2026-12-03T13:49:40Z'
 tags:
 - agents
@@ -13,7 +13,6 @@ tags:
 - meta-ai
 - models
 - rag
-- workflows
 stars: 572
 language: Jupyter Notebook
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2024-04-10T14:18:01Z'
 pushed_at: '2026-10-09T02:42:28Z'
 resource_id: github:towardsai/ragbook-notebooks
-first_seen: '2026-12-05T22:55:12.888488+05:30'
-last_seen: '2026-12-05T22:55:12.888488+05:30'
-last_checked: '2026-12-05T22:55:12.888488+05:30'
+first_seen: '2026-12-07T14:01:13.064925+05:30'
+last_seen: '2026-12-07T14:01:13.064925+05:30'
+last_checked: '2026-12-07T14:01:13.064925+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides practical Jupyter notebooks accompanying the "Building LLMs for Production" book by Towards AI, focusing on deployment-ready architectures.
-* Implements core production patterns utilizing industry-standard frameworks including LangChain and LlamaIndex.
-* Demonstrates advanced Retrieval-Augmented Generation (RAG) and autonomous agent workflows implemented in Python.
+* Provides practical Jupyter Notebook implementations and code examples for the "Building LLMs for Production" book by Towards AI.
+* Focuses on production-grade Retrieval-Augmented Generation (RAG) pipelines utilizing core frameworks like LangChain and LlamaIndex.
+* Covers advanced LLM application architecture topics including autonomous agents and Python-based orchestration.
 
 ## Why It Matters
 

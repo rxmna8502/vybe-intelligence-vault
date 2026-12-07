@@ -4,28 +4,26 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/nexu-io/open-design
-collected_at: '2026-10-25T10:25:30.802040+05:30'
-published_at: '2026-10-25T04:51:09Z'
+collected_at: '2026-12-07T14:01:57.963089+05:30'
+published_at: '2026-12-07T08:28:01Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - rag
-- scripts
 - typescript
-- workflows
 - youtube
-stars: 103798
+stars: 111357
 language: TypeScript
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-04-28T04:25:20Z'
-pushed_at: '2026-10-25T04:52:18Z'
+pushed_at: '2026-12-07T04:50:10Z'
 resource_id: github:nexu-io/open-design
-first_seen: '2026-10-25T10:25:30.802040+05:30'
-last_seen: '2026-10-25T10:25:30.802040+05:30'
-last_checked: '2026-10-25T10:25:30.802040+05:30'
+first_seen: '2026-12-07T14:01:57.963089+05:30'
+last_seen: '2026-12-07T14:01:57.963089+05:30'
+last_checked: '2026-12-07T14:01:57.963089+05:30'
 health_score: 100
 ---
 
@@ -33,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-*   Local-first, open-source collaborative workspace leveraging AI agents for multi-modal design generation (e.g., UI/UX, motion, media).
-*   Integrates multiple large language models (e.g., Claude, Codex, Deepseek) via an agent-skills framework, supporting BYOK (Bring Your Own Key) for design automation.
-*   Facilitates end-to-end design workflows, from prototyping and UI generation to team collaboration and iterative feedback within a unified environment.
+* Implements a local-first, open-source collaborative workspace bridging multi-agent AI design orchestration with real-time human teamwork.
+* Supports end-to-end asset generation—including motion graphics, UI prototypes, full-stack applications, and media—via Bring-Your-Own-Key (BYOK) integrations for advanced LLMs.
+* Built with TypeScript as a desktop-native application leveraging specialized agent skills and design-system harnesses for automated UI/UX engineering.
 
 ## Why It Matters
 
@@ -44,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: nexu-io
-- Stars: 103798
-- Forks: 11871
+- Stars: 111357
+- Forks: 12541
 - Language: TypeScript
 - Topics: agent-skills, ai-design, byok, claude-code-for-design, claude-design, codex-design, cursor-design, deepseek, deepseek-harness, design-systems, desktop-app, desktop-apps, dsh, dsh-plugin, figma-alternative, hermes-agent, local-first, prototyping, ui-generator, vibe-coding
-- Last Updated: 2026-10-25T04:51:09Z
+- Last Updated: 2026-12-07T08:28:01Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-28T04:25:20Z
-- Pushed At: 2026-10-25T04:52:18Z
+- Pushed At: 2026-12-07T04:50:10Z
 
 ## Possible Use Cases
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/retrieval-agent-template
-collected_at: '2026-12-07T04:30:08.494086+05:30'
+collected_at: '2026-12-07T14:03:38.189434+05:30'
 published_at: '2026-11-15T13:07:32Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-08-21T20:47:35Z'
 pushed_at: '2026-12-06T22:15:34Z'
 resource_id: github:langchain-ai/retrieval-agent-template
-first_seen: '2026-12-07T04:30:08.494086+05:30'
-last_seen: '2026-12-07T04:30:08.494086+05:30'
-last_checked: '2026-12-07T04:30:08.494086+05:30'
+first_seen: '2026-12-07T14:03:38.189434+05:30'
+last_seen: '2026-12-07T14:03:38.189434+05:30'
+last_checked: '2026-12-07T14:03:38.189434+05:30'
 health_score: 100
 ---
 
@@ -32,8 +32,8 @@ health_score: 100
 ## Summary
 
 * Implements a retrieval-augmented generation (RAG) agent architecture using LangGraph and Python.
-* Designed as a standardized template for orchestrating multi-step retrieval, evaluation, and generation workflows.
-* Leverages stateful graph execution models to manage agentic loops, context retention, and tool routing.
+* Designed as an extensible template for orchestrating multi-step retrieval, evaluation, and generation loops.
+* Facilitates integration with LangChain's ecosystem for advanced agentic workflow state management.
 
 ## Why It Matters
 

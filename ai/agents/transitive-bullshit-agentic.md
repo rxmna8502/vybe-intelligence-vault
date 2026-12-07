@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/transitive-bullshit/agentic
-collected_at: '2026-12-07T04:29:53.399493+05:30'
-published_at: '2026-12-04T21:33:32Z'
+collected_at: '2026-12-07T14:03:22.995074+05:30'
+published_at: '2026-12-07T07:14:41Z'
 tags:
 - agents
 - github-repo
 - openai
 - typescript
-stars: 18074
+stars: 18075
 language: TypeScript
 status: active
 license: NOASSERTION
@@ -19,9 +19,9 @@ archived: true
 created_at: '2022-12-03T00:05:09Z'
 pushed_at: '2026-02-11T04:50:03Z'
 resource_id: github:transitive-bullshit/agentic
-first_seen: '2026-12-07T04:29:53.399493+05:30'
-last_seen: '2026-12-07T04:29:53.399493+05:30'
-last_checked: '2026-12-07T04:29:53.399493+05:30'
+first_seen: '2026-12-07T14:03:22.995074+05:30'
+last_seen: '2026-12-07T14:03:22.995074+05:30'
+last_checked: '2026-12-07T14:03:22.995074+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Exposes programmatic APIs as paid Model Context Protocol (MCP) servers instantly using TypeScript.
-* Integrates directly with LLM agent ecosystems and OpenAI function calling paradigms to monetize backend services.
-* Automates protocol translation layers between standard web APIs and LLM-compatible agentic tool definitions.
+* Exposes standard Model Context Protocol (MCP) servers backed by monetized REST APIs to facilitate instant AI agent transactions.
+* Implements a TypeScript-based framework integrating large language models with dynamic tool-calling interfaces.
+* Bridges autonomous agent architectures with external payment rails for automated utility consumption.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: transitive-bullshit
-- Stars: 18074
+- Stars: 18075
 - Forks: 2194
 - Language: TypeScript
 - Topics: agents, ai, llms, openai
-- Last Updated: 2026-12-04T21:33:32Z
+- Last Updated: 2026-12-07T07:14:41Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2022-12-03T00:05:09Z

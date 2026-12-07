@@ -12,7 +12,7 @@ Welcome to your private local Intelligence Vault.
 - **ai/companies/mistral**: 10 files
 - **ai/companies/openai**: 6 files
 - **ai/models**: 862 files
-- **ai/rag**: 14215 files
+- **ai/rag**: 14217 files
 - **ai/releases**: 1 files
 - **ai/research**: 23113 files
 - **ai/resources**: 1537 files
@@ -57,4 +57,4 @@ Welcome to your private local Intelligence Vault.
 - [Skill Index](skill-index.md)
 
 ---
-*Index generated on 2026-12-07T04:42:24.561186+05:30*
+*Index generated on 2026-12-07T14:15:35.550109+05:30*

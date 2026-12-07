@@ -5,19 +5,19 @@ source_type: hackernews
 source_name: Hacker News AI
 source_url: https://vectoral.com/blog/llm-honeypot-network
 hn_url: https://news.ycombinator.com/item?id=50787125
-score: 41
+score: 99
 author: konnora
-comments_count: 11
+comments_count: 19
 published_at: '2026-12-07T01:32:17+05:30'
-collected_at: '2026-12-07T04:25:17.886683+05:30'
+collected_at: '2026-12-07T13:59:04.076963+05:30'
 tags:
 - hackernews
 - llm
 status: active
 resource_id: hackernews:learnings-from-running-an-llm-honeypot-network
 first_seen: '2026-12-07T04:25:17.886683+05:30'
-last_seen: '2026-12-07T04:25:17.886683+05:30'
-last_checked: '2026-12-07T04:25:17.886683+05:30'
+last_seen: '2026-12-07T13:59:04.076963+05:30'
+last_checked: '2026-12-07T13:59:04.076963+05:30'
 health_score: 100
 ---
 
@@ -25,7 +25,7 @@ health_score: 100
 
 ## Summary
 
-Hacker News story by konnora. Score: 41, Comments: 11.
+Hacker News story by konnora. Score: 99, Comments: 19.
 Original Link: https://vectoral.com/blog/llm-honeypot-network
 
 ## Why It Matters
@@ -35,8 +35,8 @@ This is a trending discussion or resource collected from the Hacker News communi
 ## Discussion Details
 
 - Author: konnora
-- Score: 41 Upvotes
-- Comments: 11 Discussions
+- Score: 99 Upvotes
+- Comments: 19 Discussions
 - Hacker News Link: https://news.ycombinator.com/item?id=50787125
 - Original Article: https://vectoral.com/blog/llm-honeypot-network
 

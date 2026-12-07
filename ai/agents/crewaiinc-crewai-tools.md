@@ -4,15 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/crewAIInc/crewAI-tools
-collected_at: '2026-12-06T07:26:54.716375+05:30'
-published_at: '2026-12-04T08:53:05Z'
+collected_at: '2026-12-07T14:03:58.124028+05:30'
+published_at: '2026-12-06T14:30:48Z'
 tags:
 - agents
 - github-repo
 - python
-- scripts
 - workflows
-stars: 1486
+stars: 1487
 language: Python
 status: active
 license: MIT
@@ -20,9 +19,9 @@ archived: true
 created_at: '2024-01-11T17:29:13Z'
 pushed_at: '2025-10-23T18:08:34Z'
 resource_id: github:crewaiinc/crewai-tools
-first_seen: '2026-12-06T07:26:54.716375+05:30'
-last_seen: '2026-12-06T07:26:54.716375+05:30'
-last_checked: '2026-12-06T07:26:54.716375+05:30'
+first_seen: '2026-12-07T14:03:58.124028+05:30'
+last_seen: '2026-12-07T14:03:58.124028+05:30'
+last_checked: '2026-12-07T14:03:58.124028+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a modular suite of Python-based tools designed to seamlessly extend the capabilities and functional scope of CrewAI autonomous agents.
-* Integrates specialized utilities for tasks such as web scraping, database querying, API interactions, and file manipulation within multi-agent workflows.
-* Standardizes tool interfaces to facilitate rapid development, custom tool registration, and execution within orchestrated agent crews.
+* Provides modular integration tools and execution wrappers designed to extend the capabilities and environmental interaction modalities of CrewAI agents.
+* Implements specialized utility interfaces—including web scrapers, database connectors, and API clients—for autonomous agent workflows.
+* Exposes standardized Python interfaces for seamless tool injection and execution parameter handling within multi-agent orchestrations.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: crewAIInc
-- Stars: 1486
-- Forks: 557
+- Stars: 1487
+- Forks: 558
 - Language: Python
 - Topics: ai, aiagents, crewai, crewai-tools
-- Last Updated: 2026-12-04T08:53:05Z
+- Last Updated: 2026-12-06T14:30:48Z
 - License: MIT
 - Archived: Yes
 - Created At: 2024-01-11T17:29:13Z

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/RAG-Tutorials
-collected_at: '2026-12-07T04:26:28.151947+05:30'
+collected_at: '2026-12-07T13:59:57.948460+05:30'
 published_at: '2026-11-30T21:27:15Z'
 tags:
 - github-repo
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-09-03T03:41:25Z'
 pushed_at: '2026-04-03T17:43:05Z'
 resource_id: github:krishnaik06/rag-tutorials
-first_seen: '2026-12-07T04:26:28.151947+05:30'
-last_seen: '2026-12-07T04:26:28.151947+05:30'
-last_checked: '2026-12-07T04:26:28.151947+05:30'
+first_seen: '2026-12-07T13:59:57.948460+05:30'
+last_seen: '2026-12-07T13:59:57.948460+05:30'
+last_checked: '2026-12-07T13:59:57.948460+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements end-to-end Retrieval-Augmented Generation (RAG) pipelines using Jupyter Notebooks for contextual LLM querying.
-* Integrates vector databases and embedding models to perform efficient similarity search over custom document corpora.
-* Demonstrates practical workflows for document ingestion, chunking strategies, and prompt augmentation techniques.
+* Implements Retrieval-Augmented Generation (RAG) pipelines using Jupyter Notebooks for contextual AI workflows.
+* Demonstrates integration techniques for combining vector databases with Large Language Models (LLMs) to reduce hallucination.
+* Provides practical code examples and tutorials for document parsing, embedding generation, and semantic search retrieval.
 
 ## Why It Matters
 

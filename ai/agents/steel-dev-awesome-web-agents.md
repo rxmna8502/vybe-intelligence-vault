@@ -4,16 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/steel-dev/awesome-web-agents
-collected_at: '2026-12-04T19:38:18.082905+05:30'
-published_at: '2026-12-03T09:21:44Z'
+collected_at: '2026-12-07T14:02:28.057266+05:30'
+published_at: '2026-12-07T03:57:54Z'
 tags:
 - agents
 - benchmark
-- dataset
 - github-repo
 - python
 - scripts
-stars: 1621
+stars: 1624
 language: Python
 status: active
 license: NOASSERTION
@@ -21,9 +20,9 @@ archived: false
 created_at: '2025-03-06T05:23:47Z'
 pushed_at: '2026-11-10T20:42:56Z'
 resource_id: github:steel-dev/awesome-web-agents
-first_seen: '2026-12-04T19:38:18.082905+05:30'
-last_seen: '2026-12-04T19:38:18.082905+05:30'
-last_checked: '2026-12-04T19:38:18.082905+05:30'
+first_seen: '2026-12-07T14:02:28.057266+05:30'
+last_seen: '2026-12-07T14:02:28.057266+05:30'
+last_checked: '2026-12-07T14:02:28.057266+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of open-source frameworks, tools, and libraries specifically designed for engineering AI-driven web navigation agents.
-* Comprehensive resource encompassing headless browser automation engines, Large Language Model integration layers, and DOM parsing utilities.
-* Includes specialized benchmarking suites and evaluation datasets for measuring LLM performance in interactive web environments.
+* Curated collection of frameworks, tools, and benchmarks designed for developing and evaluating autonomous AI web agents.
+* Focuses on browser automation, Large Language Model (LLM) integration, and web-based execution environments.
+* Serves as a centralized resource for tracking state-of-the-art libraries and methodologies in web navigation and interaction automation.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: steel-dev
-- Stars: 1621
-- Forks: 324
+- Stars: 1624
+- Forks: 334
 - Language: Python
 - Topics: ai, ai-agents, awesome, awesome-list, browser-automation, llms, llms-benchmarking
-- Last Updated: 2026-12-03T09:21:44Z
+- Last Updated: 2026-12-07T03:57:54Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-03-06T05:23:47Z

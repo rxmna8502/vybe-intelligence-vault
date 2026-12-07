@@ -15,13 +15,14 @@ tags:
 - anthropic
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: hackernews:openai-trails-internal-targets-in-year-end-push-to
 first_seen: '2026-12-07T04:25:18.521576+05:30'
 last_seen: '2026-12-07T04:25:18.521576+05:30'
 last_checked: '2026-12-07T04:25:18.521576+05:30'
 health_score: 100
 ---
+
 
 # OpenAI trails internal targets in year-end push to increase revenue
 
