@@ -4,14 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/cloudflare/agentic-inbox
-collected_at: '2026-12-07T04:29:58.415860+05:30'
-published_at: '2026-12-06T21:45:01Z'
+collected_at: '2026-12-08T07:52:08.994284+05:30'
+published_at: '2026-12-07T21:08:14Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
-stars: 8955
+- workflows
+stars: 8963
 language: TypeScript
 status: active
 license: Apache-2.0
@@ -19,9 +20,9 @@ archived: false
 created_at: '2026-04-10T00:26:27Z'
 pushed_at: '2026-04-23T21:04:17Z'
 resource_id: github:cloudflare/agentic-inbox
-first_seen: '2026-12-07T04:29:58.415860+05:30'
-last_seen: '2026-12-07T04:29:58.415860+05:30'
-last_checked: '2026-12-07T04:29:58.415860+05:30'
+first_seen: '2026-12-08T07:52:08.994284+05:30'
+last_seen: '2026-12-08T07:52:08.994284+05:30'
+last_checked: '2026-12-08T07:52:08.994284+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Operates as a serverless, self-hosted email client executed entirely on Cloudflare Workers utilizing TypeScript.
-* Integrates native AI agent capabilities for autonomous email management, drafting, and processing at the edge.
-* Leverages Cloudflare's distributed infrastructure (such as Workers KV/D1) for low-latency state persistence and data handling without traditional backend servers.
+* Implements a fully self-hosted email client and autonomous AI agent executed entirely within the serverless Cloudflare Workers runtime.
+* Built with TypeScript, leveraging Cloudflare's edge primitives for low-latency routing, state management, and email processing.
+* Integrates native AI capabilities for automated inbox triage, context-aware response generation, and agentic workflow execution at the edge.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: cloudflare
-- Stars: 8955
-- Forks: 1179
+- Stars: 8963
+- Forks: 1178
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-06T21:45:01Z
+- Last Updated: 2026-12-07T21:08:14Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-10T00:26:27Z

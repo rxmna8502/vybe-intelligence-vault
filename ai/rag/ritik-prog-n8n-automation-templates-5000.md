@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ritik-prog/n8n-automation-templates-5000
-collected_at: '2026-12-07T14:00:07.957150+05:30'
+collected_at: '2026-12-08T07:48:48.941744+05:30'
 published_at: '2026-12-06T21:56:13Z'
 tags:
+- agents
 - github-repo
 - rag
 - scripts
@@ -20,9 +21,9 @@ archived: false
 created_at: '2025-08-05T16:00:00Z'
 pushed_at: '2026-07-10T11:27:53Z'
 resource_id: github:ritik-prog/n8n-automation-templates-5000
-first_seen: '2026-12-07T14:00:07.957150+05:30'
-last_seen: '2026-12-07T14:00:07.957150+05:30'
-last_checked: '2026-12-07T14:00:07.957150+05:30'
+first_seen: '2026-12-08T07:48:48.941744+05:30'
+last_seen: '2026-12-08T07:48:48.941744+05:30'
+last_checked: '2026-12-08T07:48:48.941744+05:30'
 health_score: 100
 ---
 
@@ -31,8 +32,8 @@ health_score: 100
 ## Summary
 
 * Provides a curated collection of 5,000+ production-ready n8n workflow templates targeting enterprise automation use cases.
-* Covers diverse integration domains including artificial intelligence, CRM systems, financial operations, e-commerce, and RAG pipelines.
-* Serves as an open-source repository designed to accelerate workflow deployment and architectural prototyping in n8n.
+* Covers diverse integration domains including Retrieval-Augmented Generation (RAG) pipelines, AI agent execution graphs, CRM synchronization, and financial transaction processing.
+* Serves as an open-source repository designed for rapid deployment and extension within node-based orchestration architectures.
 
 ## Why It Matters
 
@@ -42,7 +43,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: ritik-prog
 - Stars: 536
-- Forks: 191
+- Forks: 192
 - Language: Unknown
 - Topics: None
 - Last Updated: 2026-12-06T21:56:13Z

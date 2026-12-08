@@ -29,7 +29,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2770, Downloads: 33375728)
+Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2779, Downloads: 33598381)
 
 ## Use Cases
 

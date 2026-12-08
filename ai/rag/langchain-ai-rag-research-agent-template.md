@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/rag-research-agent-template
-collected_at: '2026-12-07T14:00:07.960787+05:30'
+collected_at: '2026-12-08T07:48:48.936376+05:30'
 published_at: '2026-10-26T21:57:16Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: true
 created_at: '2024-10-14T20:06:54Z'
 pushed_at: '2024-12-03T14:41:47Z'
 resource_id: github:langchain-ai/rag-research-agent-template
-first_seen: '2026-12-07T14:00:07.960787+05:30'
-last_seen: '2026-12-07T14:00:07.960787+05:30'
-last_checked: '2026-12-07T14:00:07.960787+05:30'
+first_seen: '2026-12-08T07:48:48.936376+05:30'
+last_seen: '2026-12-08T07:48:48.936376+05:30'
+last_checked: '2026-12-08T07:48:48.936376+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an agentic Retrieval-Augmented Generation (RAG) architecture using LangChain for automated research tasks.
-* Leverages iterative query generation and document synthesis to refine context retrieval beyond standard vector search.
-* Designed as an extensible template for orchestrating multi-step research workflows and tool-calling LLM agents.
+* Implements an agentic Retrieval-Augmented Generation (RAG) architecture using the LangChain ecosystem for automated research workflows.
+* Provides a modular template designed for orchestrating multi-step query generation, document retrieval, and synthesis loops.
+* Utilizes Python to structure agent decision-making processes and integrate external data sources for dynamic information gathering.
 
 ## Why It Matters
 

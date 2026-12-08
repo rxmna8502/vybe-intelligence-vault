@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Polymarket/agents
-collected_at: '2026-12-05T13:37:58.527787+05:30'
-published_at: '2026-12-04T03:44:59Z'
+collected_at: '2026-12-08T07:51:59.006044+05:30'
+published_at: '2026-12-07T16:07:30Z'
 tags:
 - agents
-- creative_dev
 - github-repo
 - python
 - rag
@@ -20,9 +19,9 @@ archived: true
 created_at: '2024-07-03T22:44:18Z'
 pushed_at: '2024-11-05T15:40:29Z'
 resource_id: github:polymarket/agents
-first_seen: '2026-12-05T13:37:58.527787+05:30'
-last_seen: '2026-12-05T13:37:58.527787+05:30'
-last_checked: '2026-12-05T13:37:58.527787+05:30'
+first_seen: '2026-12-08T07:51:59.006044+05:30'
+last_seen: '2026-12-08T07:51:59.006044+05:30'
+last_checked: '2026-12-08T07:51:59.006044+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements autonomous trading agents designed to execute prediction market strategies programmatically on the Polymarket platform.
-* Developed entirely in Python to facilitate rapid data ingestion, statistical modeling, and API-driven order execution.
-* Leverages AI-driven decision-making frameworks to analyze market probabilities and automate continuous portfolio management.
+* Implements autonomous trading agents utilizing Python for decentralized prediction markets on Polymarket.
+* Integrates programmatic order execution and market interaction capabilities directly with the Polymarket protocol.
+* Leverages artificial intelligence decision-making frameworks to evaluate and execute predictive trades without manual intervention.
 
 ## Why It Matters
 
@@ -45,7 +44,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 835
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-04T03:44:59Z
+- Last Updated: 2026-12-07T16:07:30Z
 - License: MIT
 - Archived: Yes
 - Created At: 2024-07-03T22:44:18Z

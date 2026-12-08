@@ -4,12 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/panaversity/langgraph-agents-template
-collected_at: '2026-12-07T14:03:33.080224+05:30'
+collected_at: '2026-12-08T07:52:14.015626+05:30'
 published_at: '2026-08-26T02:12:30Z'
 tags:
 - agents
 - github-repo
 - python
+- workflows
 stars: 96
 language: Python
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-11-29T22:45:35Z'
 pushed_at: '2025-02-03T12:17:21Z'
 resource_id: github:panaversity/langgraph-agents-template
-first_seen: '2026-12-07T14:03:33.080224+05:30'
-last_seen: '2026-12-07T14:03:33.080224+05:30'
-last_checked: '2026-12-07T14:03:33.080224+05:30'
+first_seen: '2026-12-08T07:52:14.015626+05:30'
+last_seen: '2026-12-08T07:52:14.015626+05:30'
+last_checked: '2026-12-08T07:52:14.015626+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a foundational Python-based boilerplate for orchestrating deterministic and stochastic multi-agent systems using LangGraph.
-* Implements state management primitives and graph routing patterns designed for complex, multi-turn agent interactions and tool execution.
-* Serves as an extensible architectural template for developing modular LLM applications requiring specialized agent collaboration.
+* Provides a foundational Python-based starter architecture for orchestrating complex multi-agent systems using LangGraph.
+* Implements state management primitives designed to handle message passing and control flow between distributed agent nodes.
+* Facilitates deterministic state transitions and cyclic graph execution patterns suited for autonomous agent workflows.
 
 ## Why It Matters
 

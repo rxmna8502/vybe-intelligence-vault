@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TauricResearch/TradingAgents
-collected_at: '2026-12-06T19:18:18.547391+05:30'
-published_at: '2026-12-06T13:45:07Z'
+collected_at: '2026-12-08T07:52:08.962172+05:30'
+published_at: '2026-12-08T02:16:50Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
 - workflows
-stars: 125553
+stars: 125737
 language: TypeScript
 status: active
 license: Apache-2.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-12-28T03:31:08Z'
 pushed_at: '2026-12-04T19:03:17Z'
 resource_id: github:tauricresearch/tradingagents
-first_seen: '2026-12-06T19:18:18.547391+05:30'
-last_seen: '2026-12-06T19:18:18.547391+05:30'
-last_checked: '2026-12-06T19:18:18.547391+05:30'
+first_seen: '2026-12-08T07:52:08.962172+05:30'
+last_seen: '2026-12-08T07:52:08.962172+05:30'
+last_checked: '2026-12-08T07:52:08.962172+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a multi-agent LLM framework designed specifically for automated financial research and algorithmic trading simulations.
-* Orchestrates collaborative agent workflows in TypeScript to analyze market data, sentiment, and macroeconomic indicators.
-* Facilitates backtesting and strategy generation by leveraging modular, role-based autonomous financial agents.
+* Implements a TypeScript-based multi-agent LLM framework designed specifically for automated financial research and trading simulations.
+* Orchestrates collaborative agent workflows to parse market data, perform quantitative analysis, and execute algorithmic trading strategies.
+* Leverages distributed agent communication protocols to simulate complex macroeconomic conditions and multi-party financial negotiations.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: TauricResearch
-- Stars: 125553
-- Forks: 24016
+- Stars: 125737
+- Forks: 24061
 - Language: TypeScript
 - Topics: agent, finance, llm, multiagent, trading
-- Last Updated: 2026-12-06T13:45:07Z
+- Last Updated: 2026-12-08T02:16:50Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-12-28T03:31:08Z

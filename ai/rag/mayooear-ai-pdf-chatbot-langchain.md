@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mayooear/ai-pdf-chatbot-langchain
-collected_at: '2026-12-07T14:03:43.111944+05:30'
+collected_at: '2026-12-08T07:52:23.915673+05:30'
 published_at: '2026-12-07T02:42:52Z'
 tags:
 - agents
-- frontend_ui
 - github-repo
 - openai
 - rag
@@ -22,9 +21,9 @@ archived: true
 created_at: '2023-03-17T01:23:26Z'
 pushed_at: '2026-03-27T16:04:05Z'
 resource_id: github:mayooear/ai-pdf-chatbot-langchain
-first_seen: '2026-12-07T14:03:43.111944+05:30'
-last_seen: '2026-12-07T14:03:43.111944+05:30'
-last_checked: '2026-12-07T14:03:43.111944+05:30'
+first_seen: '2026-12-08T07:52:23.915673+05:30'
+last_seen: '2026-12-08T07:52:23.915673+05:30'
+last_checked: '2026-12-08T07:52:23.915673+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,7 @@ health_score: 100
 
 ## Summary
 
-* Implements an AI-powered PDF chatbot agent leveraging LangChain and LangGraph for advanced conversational orchestration and state management in TypeScript.
-* Utilizes OpenAI integration within a Next.js framework to process, embed, and query unstructured PDF document data.
-* Designed with modular agent architectures to handle complex document retrieval tasks and context-aware interactions.
+* Implements an AI-powered PDF chatbot agent leveraging LangChain and LangGraph for
 
 ## Why It Matters
 

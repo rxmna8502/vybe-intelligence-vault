@@ -13,13 +13,14 @@ collected_at: '2026-12-07T13:59:00.714809+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:nsa-weighing-restrictions-on-ai-powered-cryptograp
 first_seen: '2026-12-07T13:59:00.714809+05:30'
 last_seen: '2026-12-07T13:59:00.714809+05:30'
 last_checked: '2026-12-07T13:59:00.714809+05:30'
 health_score: 100
 ---
+
 
 # NSA weighing restrictions on AI-powered cryptography work
 

@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow
-collected_at: '2026-12-07T13:59:52.917120+05:30'
+collected_at: '2026-12-08T07:48:33.675374+05:30'
 published_at: '2025-02-14T09:55:08Z'
 tags:
+- benchmark
 - github-repo
 - python
 - rag
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-12-13T09:08:07Z'
 pushed_at: '2025-02-14T09:55:04Z'
 resource_id: github:icensraghomework/icensraghomework-classroom01-rag3-hw03_workflow
-first_seen: '2026-12-07T13:59:52.917120+05:30'
-last_seen: '2026-12-07T13:59:52.917120+05:30'
-last_checked: '2026-12-07T13:59:52.917120+05:30'
+first_seen: '2026-12-08T07:48:33.675374+05:30'
+last_seen: '2026-12-08T07:48:33.675374+05:30'
+last_checked: '2026-12-08T07:48:33.675374+05:30'
 health_score: 100
 ---
 
@@ -28,8 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an educational RAG (Retrieval-Augmented Generation) workflow assignment in Python via GitHub Classroom.
-* Focuses on structuring multi-step R
+* Implements advanced Retrieval-Augmented Generation (RAG) workflow pipelines as part of an educational assignment repository.
+* Utilizes Python for orchestrating data ingestion, vector retrieval, and Large Language Model generation tasks.
+* Designed for structured evaluation and execution within a GitHub Classroom automated grading environment.
 
 ## Why It Matters
 

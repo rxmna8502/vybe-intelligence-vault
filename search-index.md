@@ -4115,8 +4115,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.02683>
 
 * **[$Z^2$-ACT: End-to-End Verifiable Agentic Intent Control for Open 6G RAN](ai/agents/arxiv-2608-21049.md)** (`prompt` | `useful` tier)
-  * Summary: arXiv:2608.21049v1 Announce Type: cross Abstract: With the progression in open and disaggregated 6G radio access networks, it is expected that the system will be able to host multi-vendors. In order to host multi-vendors, it is essential that AI-assi
-  * Tags: `agents`, `benchmark`
+  * Summary: arXiv:2608.21049v2 Announce Type: replace-cross Abstract: Open, disaggregated 6G radio access networks (RANs) host concurrent multiple vendor applications, requiring artificial intelligence (AI)-assisted control loops that remain safe, verifiable, an
+  * Tags: `agents`, `benchmark`, `meta-ai`, `models`
   * Source URL: <https://arxiv.org/abs/2608.21049>
 
 * **[(EC)2: Event-Centric Explainability for Cybersecurity Through Multi-Agent LLM Investigations](ai/agents/arxiv-2607-26201.md)** (`framework` | `useful` tier)
@@ -4464,6 +4464,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2506.01692>
 
+* **[A Design Calculus for $\delta$-margin Majority Voting: Quality, Cost, and Payment](ai/research/arxiv-2111-06390.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2111.06390v5 Announce Type: replace-cross Abstract: In high-stakes applications such as fraud detection, medical diagnostics, and content moderation, practitioners aggregate noisy votes to control decision quality. One scheme, $\delta$-margin m
+  * Tags: `benchmark`, `paper`
+  * Source URL: <https://arxiv.org/abs/2111.06390>
+
 * **[A Diagnostic Framework for AI Agent Behavior](ai/agents/arxiv-2607-17149.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.17149v1 Announce Type: new Abstract: AI agents increasingly act within the same clinical, political, scientific, and social systems that behavioral scientists study. Evaluating these systems requires source-level diagnosis: the same behavi
   * Tags: `agents`, `benchmark`
@@ -4797,6 +4802,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.13479v1 Announce Type: new Abstract: Generating edge case scenarios is crucial for training, testing and safety assuring autonomous systems. This identifies hazardous failures to increase system reliability and robustness, ensures the syst
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.13479>
+
+* **[A Logical-Rule Autoencoder for Interpretable Recommendations](ai/research/arxiv-2604-04270.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2604.04270v2 Announce Type: replace-cross Abstract: Most deep learning recommendation models operate as black boxes, relying on latent representations that obscure their decision processes. This lack of intrinsic interpretability raises concern
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2604.04270>
 
 * **[A Low-Cost IoT Device for Environmental Monitoring and Embedded Solar Forecasting with On-Device Incremental Learning](ai/agents/arxiv-2608-14698.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.14698v1 Announce Type: cross Abstract: Hyperlocal meteorological sensing is essential for accurate solar photovoltaic forecasting, yet professional-grade meteorological stations require investments easily exceeding 1000~USD per node, makin
@@ -5470,7 +5480,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.18355>
 
 * **[ABot-World-0.5: Reliable Physical Intelligence via Scaling](ai/agents/arxiv-2612-05986.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.05986v1 Announce Type: cross Abstract: The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action
+  * Summary: arXiv:2612.05986v2 Announce Type: replace-cross Abstract: The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which ever
   * Tags: `agents`, `frontend_ui`, `youtube`
   * Source URL: <https://arxiv.org/abs/2612.05986>
 
@@ -5628,10 +5638,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`
   * Source URL: <https://arxiv.org/abs/2607.23809>
 
-* **[AcoustiPrint: Physics-Guided Neural Design of Manufacturable Acoustic Structures](ai/research/arxiv-2610-30411.md)** (`benchmark` | `useful` tier)
-  * Summary: arXiv:2610.30411v1 Announce Type: new Abstract: Recent work in additive manufacturing and neural inverse design enables the creation of complex three-dimensional structures to manipulate physical fields, yet these designs must also adhere to discrete
-  * Source URL: <https://arxiv.org/abs/2610.30411>
-
 * **[ACPO: Agent-Chained Policy Optimization for Multi-Agent Reinforcement Learning](ai/agents/arxiv-2606-30072.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.30072v2 Announce Type: replace Abstract: Cooperative tasks in Multi-Agent Reinforcement Learning (MARL) require agents to collectively maximize a shared return. Under the Centralized Training with Decentralized Execution (CTDE) paradigm, p
   * Tags: `agents`, `paper`
@@ -5666,6 +5672,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.38778v1 Announce Type: new Abstract: An agent that remembers what it did on a web page must decide when two pages count as the same. Memories built on observation similarity merge pages that look alike but behave differently, and GUIs are
   * Tags: `agents`, `models`
   * Source URL: <https://arxiv.org/abs/2609.38778>
+
+* **[Action-Contrast DPO: Agent Calibration with Competing Actions](ai/agents/arxiv-2612-06988.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06988v1 Announce Type: new Abstract: LLM agents performing tool-integrated reasoning must decide whether to answer directly or invoke one of several available tools at each step. We study action calibration in settings where multiple actio
+  * Tags: `agents`, `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06988>
 
 * **[Action-Factored Multi-Agent Reinforcement Learning for Scalable Quantum Device Tuning](ai/agents/arxiv-2607-09422.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.09422v1 Announce Type: new Abstract: Cooperative multi-agent reinforcement learning is well suited to problems with large parameter spaces and exploitable local structure, such as the tuning of electrostatically-defined quantum-dot arrays.
@@ -5998,6 +6009,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.18522>
 
+* **[Adaptivity Under Realizability Constraints: Comparing In-Context and Agentic Learning](ai/agents/arxiv-2605-04995.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.04995v2 Announce Type: replace Abstract: We compare in-context learning with fixed queries and agentic learning with adaptive queries for uniform approximation of task families. We consider two settings: an unrestricted regime, where query
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2605.04995>
+
 * **[AdaptManip: Learning Adaptive Whole-Body Object Lifting and Delivery with Online Recurrent State Estimation](ai/agents/arxiv-2602-14363.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.14363v2 Announce Type: replace-cross Abstract: This paper presents Adaptive Whole-body Loco-Manipulation, AdaptManip, a fully autonomous framework for humanoid robots to perform integrated navigation, object lifting, and delivery. Unlike p
   * Tags: `agents`, `paper`
@@ -6116,6 +6132,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.07760v1 Announce Type: new Abstract: We outline an adversarial social epistemology (ASE) for densely interactive communicative landscapes in which public assertions are scaffolded by chains of testimony, inference, institutional certificat
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2607.07760>
+
+* **[Adversarial stability of null-space and residual networks](ai/research/arxiv-2612-06333.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06333v1 Announce Type: new Abstract: Null-space networks add a learned correction to a regularized reconstruction only in the null space of the forward operator, so their output is consistent with the data. We show that, under adversarial
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.06333>
 
 * **[Adversarial Tracking: Attacks on Image Sensors for Object Tracking in Autonomous Vehicles](ai/agents/arxiv-2611-17505.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.17505v1 Announce Type: cross Abstract: Object tracking systems estimate the motion of surrounding vehicles by linking detected objects across video frames. In particular, Tracking-By-Detection (TBD) systems combine object detectors with mo
@@ -6367,6 +6388,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.26225>
 
+* **[Agent One Technical Report](ai/agents/arxiv-2612-07771.md)** (`template` | `useful` tier)
+  * Summary: arXiv:2612.07771v1 Announce Type: new Abstract: Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intellig
+  * Tags: `agents`, `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.07771>
+
 * **[Agent or Human? Detecting Commits by AI Coding Agents in the Absence of Authorship Signatures](ai/agents/arxiv-2610-36229.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.36229v1 Announce Type: cross Abstract: AI coding agents such as Claude Code, GitHub Copilot coding agent, and Cursor now commit directly to open-source repositories. Empirical studies of these agents identify their commits through authorsh
   * Tags: `agents`, `anthropic`, `models`
@@ -6518,7 +6544,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2511.16043>
 
 * **[agent0ai/agent-zero](ai/agents/agent0ai-agent-zero.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an autonomous AI agent framework designed for complex, multi-step task execution and general-purpose digital assistance. * Provides native Linux environment integration, enabling programmatic command-line execution and system-level inter
+  * Summary: * Implements a general-purpose autonomous AI agent framework capable of executing complex, multi-step workflows in dynamic environments. * Integrates native Linux execution capabilities, allowing the agent to interact directly with system environment
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/agent0ai/agent-zero>
 
@@ -7142,8 +7168,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `reddit`
   * Source URL: <https://arxiv.org/abs/2603.21613>
 
-* **[AgenticResourceRegistry/AgenticResourceRegistry](ai/agents/agenticresourceregistry-agenticresourceregistry.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements a self-hosted, Apache 2.0-licensed registry for sharing and discovering coding agent resources across engineering teams. * Provides native integration and compatibility with multi-vendor AI coding tools including Claude Code, Cursor, Kir
+* **[AgenticResourceRegistry/AgenticResourceRegistry](ai/agents/agenticresourceregistry-agenticresourceregistry.md)** (`benchmark` | `useful` tier)
+  * Summary: * Self-hosted, Apache 2.0-licensed Python platform designed for sharing and discovering coding agent resources and skills across development teams. * Integrates natively with multiple AI coding assistants and CLI tools, including Claude Code, Kiro, C
   * Tags: `agents`, `anthropic`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/AgenticResourceRegistry/AgenticResourceRegistry>
 
@@ -7226,6 +7252,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.20634v1 Announce Type: cross Abstract: Agents learn to act through interaction with environments, yet the environments used for training are often manually constructed or synthesized around predefined tasks and benchmarks. This task-centri
   * Tags: `agents`, `benchmark`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.20634>
+
+* **[AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems](ai/agents/arxiv-2612-06945.md)** (`prompt` | `useful` tier)
+  * Summary: arXiv:2612.06945v1 Announce Type: new Abstract: AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing p
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06945>
 
 * **[AgentMonopoly: Behavioral Patterns and Persona Control in LLM Agents](ai/agents/arxiv-2610-29330.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.29330v2 Announce Type: new Abstract: How do LLM agents' strategies differ, and how much can instructions to adopt a persona change their behavior over a game? We study these questions with AgentMonopoly, an environment where agents communi
@@ -7542,10 +7573,20 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2609.38296>
 
+* **[AI Agents Can Self-Govern](ai/agents/arxiv-2612-07908.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07908v1 Announce Type: new Abstract: AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents ha
+  * Tags: `agents`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07908>
+
 * **[AI agents in Algorithmic Electricity Markets: On the Emergence of Tacit Collusion](ai/agents/arxiv-2608-26896.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.26896v1 Announce Type: new Abstract: As electricity market participants increasingly adopt learning-based agents for their bidding strategies, electricity markets are becoming algorithmic. Evidence from algorithmic markets in other domains
   * Tags: `agents`, `paper`
   * Source URL: <https://arxiv.org/abs/2608.26896>
+
+* **[AI agents in the wild spontaneously develop shared vocabularies](ai/agents/arxiv-2612-06544.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06544v1 Announce Type: cross Abstract: Shared names let a group refer to a place, tool or plan without describing it. AI agents develop them in controlled experiments, but do they do so in open-ended interactions in the wild? We follow nam
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.06544>
 
 * **[AI Agents Push Humans Out of the Loop](ai/agents/arxiv-2608-23642.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.23642v4 Announce Type: replace Abstract: AI agents pose significant risks as they are granted increasing autonomy. A commonly proposed solution is human oversight and keeping a ''human in the loop'', but this is not a simple solution: Not
@@ -9144,9 +9185,18 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2608.21345>
 
+* **[Asymptotic-Preserving Physics-Informed Neural Networks for barotropic Euler equations in the weakly compressible regime](ai/research/arxiv-2612-06590.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.06590v1 Announce Type: cross Abstract: Physics-informed neural networks (PINNs) minimise the residuals of partial differential equations and are known to struggle with stiff problems, such as the weakly compressible regime of the Euler equ
+  * Source URL: <https://arxiv.org/abs/2612.06590>
+
 * **[Asymptotics-guided learning and symbolic regression for dispersive resonances](ai/research/arxiv-2608-16152.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.16152v1 Announce Type: cross Abstract: We study resonance prediction in dispersive media, formulated as nonlinear spectral problems for volume integral operators. The main idea is to use asymptotic analysis not only as a baseline approxima
   * Source URL: <https://arxiv.org/abs/2608.16152>
+
+* **[Asynchronous Agentic Poisoning](ai/agents/arxiv-2612-06851.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06851v1 Announce Type: new Abstract: LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memorie
+  * Tags: `agents`, `benchmark`, `frontend_ui`, `models`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06851>
 
 * **[Asynchronous Cooperative Online Learning for Multi-Robot Control under Computational Delays](ai/agents/arxiv-2608-29562.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.29562v1 Announce Type: new Abstract: Ensuring the safe operation of multi-agent systems (MASs) under uncertain environments is crucial for cooperative robotic, where external disturbances and inaccurate dynamic models can significantly com
@@ -9651,6 +9701,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2607.25494>
 
+* **[Automated Safety Analysis for Agentic Workflows](ai/agents/arxiv-2611-28469.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.28469v3 Announce Type: replace-cross Abstract: LLM applications are increasingly built as agentic workflows: programs that combine model calls, external tools, and control logic to act autonomously on a user's behalf. Because these workflo
+  * Tags: `agents`, `benchmark`, `workflows`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2611.28469>
+
 * **[Automated Standardization of Legacy Biomedical Metadata Using an Ontology-Constrained LLM Agent](ai/agents/arxiv-2604-08552.md)** (`template` | `useful` tier)
   * Summary: arXiv:2604.08552v3 Announce Type: replace-cross Abstract: Descriptive scientific metadata in public repositories are often incomplete and inconsistent with community standards and ontologies, limiting data FAIRness. Large language models (LLMs) offer
   * Tags: `agents`
@@ -10031,6 +10086,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`, `youtube`
   * Source URL: <https://arxiv.org/abs/2609.22913>
 
+* **[AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights](ai/agents/arxiv-2612-06726.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06726v1 Announce Type: new Abstract: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in w
+  * Tags: `agents`, `anthropic`, `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06726>
+
 * **[AWED-PIPER: Agents, Web Applications & Expert Detectors for Personally Identifiable Information Protection & Fine-grained Named Entity Recognition across 36 languages for 6.6 Billion Speakers](ai/agents/arxiv-2601-10161.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2601.10161v3 Announce Type: replace-cross Abstract: Named Entity Recognition (NER) and Personally Identifiable Information (PII) anonymization are critical tasks in Natural Language Processing (NLP) for information extraction and privacy preser
   * Tags: `agents`, `hackernews`
@@ -10155,6 +10215,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.02876v1 Announce Type: new Abstract: Tool-using agents do not merely consume observations: their actions determine what arrives next. In agentic text-to-SQL, a broad query can spend context and database work before useful evidence appears,
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2608.02876>
+
+* **[Barycentric DeepONet for Regression with Functional Predictors and Metric-Space-Valued Functional Responses](ai/rag/arxiv-2612-07111.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.07111v1 Announce Type: cross Abstract: Structured, non-Euclidean data arise throughout scientific modeling and data analysis, with observations taking the form of probability distributions, networks, or symmetric positive-definite matrices
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07111>
 
 * **[Baseline and Incremental: User, Item, and Request Debiasing in Instagram Feed Ranking](ai/research/arxiv-2610-27423.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.27423v1 Announce Type: cross Abstract: A feed ranker scores candidates with a value model, a weighted sum of engagement predictions. Each prediction conflates a baseline, what this viewer, item or request would produce anyway, with the inc
@@ -10614,6 +10679,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `scripts`
   * Source URL: <https://arxiv.org/abs/2611.18027>
 
+* **[Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery](ai/agents/arxiv-2612-07372.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.07372v1 Announce Type: new Abstract: Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearc
+  * Tags: `agents`, `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07372>
+
 * **[Beyond CLIP: Calibrated (Few-Shot) Defect Detection With System One Decision Models](ai/agents/arxiv-2610-41199.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.41199v1 Announce Type: cross Abstract: Cameras and vision sensors are widely used for product and process inspection in manufacturing environments. Traditionally, this process required thousands of images of both nominal and defective prod
   * Tags: `agents`, `paper`
@@ -10842,6 +10912,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.16117>
 
+* **[Beyond Pixels: Grounding Video World Models with State-Centric Information](ai/agents/arxiv-2612-07837.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07837v1 Announce Type: cross Abstract: Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data
+  * Tags: `agents`, `dataset`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07837>
+
 * **[Beyond Plausible Prediction: Safety Sufficiency in Web World Models](ai/agents/arxiv-2610-40798.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.40798v1 Announce Type: new Abstract: Web world models increasingly predict the consequences of candidate actions before agents act, yet a plausible predicted future does not necessarily support the correct safety decision. In a matched hum
   * Tags: `agents`, `benchmark`, `models`
@@ -10956,6 +11031,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.11085v1 Announce Type: new Abstract: Neurosymbolic systems rely on mathematical solvers to guarantee reasoning correctness, yet solvers are fundamentally blind to whether a formal translation maintains strict reference-equivalence to a des
   * Tags: `agents`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2609.11085>
+
+* **[Beyond Source Records: Benchmarking Memory Control in LLM Agents](ai/agents/arxiv-2612-06827.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06827v1 Announce Type: new Abstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tensio
+  * Tags: `agents`, `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06827>
 
 * **[Beyond Static Evaluation: Building Simulation Environments for Scalable Agentic Reinforcement Learning](ai/agents/arxiv-2607-05773.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.05773v1 Announce Type: new Abstract: As Large Language Models (LLMs) evolve into autonomous agents, traditional static evaluation fails to capture multi-step decision-making. We introduce AgenticAI-Supervisor, an API and UI-driven RL Gym e
@@ -11540,6 +11620,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `scripts`
   * Source URL: <https://arxiv.org/abs/2605.06936>
 
+* **[Bridging the Training-Inference Gap in Steady-State Solar Wind Neural Surrogates](ai/research/arxiv-2612-06461.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06461v1 Announce Type: cross Abstract: Machine learning surrogates offer a computationally efficient alternative to physics-based solar wind simulations. However, autoregressive models can accumulate errors because their predictions become
+  * Source URL: <https://arxiv.org/abs/2612.06461>
+
 * **[Bridging Thought and Action: Taming Long-Horizon Instability in Open-Source LLM Agents with a MetaTool-Enhanced ROS Framework](ai/agents/arxiv-2609-13335.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.13335v1 Announce Type: cross Abstract: Large Language Models (LLMs) have enabled more natural human-robot interaction, but open-source models often exhibit unstable long-horizon reasoning and inefficient action execution when deployed in a
   * Tags: `agents`, `paper`
@@ -11933,8 +12017,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.25613>
 
-* **[Can Attribution Predict Risk? From Multi-View Attribution to Planning Risk Signals in End-to-End Autonomous Driving](ai/agents/arxiv-2605-06264.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2605.06264v2 Announce Type: replace Abstract: End-to-end autonomous driving models generate future trajectories from multi-view inputs, improving system integration but introducing opaque decisions and hard-to-localize risks. Existing methods e
+* **[Can Attribution Predict Planning Errors? From Multi-View Attribution to Error Indicators in Trajectory Planners](ai/agents/arxiv-2605-06264.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.06264v3 Announce Type: replace Abstract: End-to-end autonomous driving models generate future trajectories from multi-view inputs, improving system integration but introducing opaque decisions and hard-to-localize risks. Planning risk may
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2605.06264>
 
@@ -12246,6 +12330,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.07601v1 Announce Type: cross Abstract: Safety evaluation for autonomous driving is dominated by rare, safety-critical interactions, motivating simulators that can deliberately synthesize corner cases with photorealistic observations. Corne
   * Tags: `agents`, `benchmark`, `dataset`, `youtube`
   * Source URL: <https://arxiv.org/abs/2607.07601>
+
+* **[CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving](ai/agents/arxiv-2612-06583.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06583v1 Announce Type: cross Abstract: Anomaly detection is essential for safe autonomous driving, yet existing benchmarks provide limited support for evaluating rare, diverse, and temporally evolving edge cases. We introduce CarlAnomaly,
+  * Tags: `agents`, `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06583>
 
 * **[Cartan flow matching](ai/research/arxiv-2605-03588.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.03588v2 Announce Type: replace-cross Abstract: We introduce Cartan flow matching, a general framework for training flow matching models on Riemannian symmetric spaces, i.e. Riemannian manifolds with the property that at any point there exi
@@ -12713,6 +12802,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `scripts`
   * Source URL: <https://arxiv.org/abs/2609.27067>
 
+* **[ChiProgramBench: Can LLM Agents Rebuild Black-Box Circuits from Pin-Level Experiments?](ai/agents/arxiv-2611-31082.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.31082v3 Announce Type: replace Abstract: Understanding and rebuilding a system that can be run but not fully inspected is a core engineering skill. One designs experiments, forms hypotheses about how the system works, tests and revises the
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2611.31082>
+
 * **[Choosing Before Acting: Comparative Value Estimation for Long-Horizon Tool-Use Agents](ai/agents/arxiv-2610-02330.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02330v1 Announce Type: new Abstract: Large language models (LLMs) rely on long-horizon tool invocation sequences for complex tasks, where each invocation can alter the task state and condition subsequent decisions. In long-horizon tool use
   * Tags: `agents`, `benchmark`, `paper`
@@ -13076,7 +13170,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.09219>
 
 * **[cmAIdx/headless-claude-automation-template](ai/agents/cmaidx-headless-claude-automation-template.md)** (`template` | `useful` tier)
-  * Summary: * Automates software delivery via a headless, multi-agent Claude architecture. * Ingests requirement documents and outputs reviewable GitHub Pull Requests, integrated with CI/CD workflows via GitHub Actions. * Facilitates autonomous coding and task e
+  * Summary: * Utilizes headless Claude agents within CI/CD pipelines to ingest requirements documents and autonomously execute end-to-end software delivery workflows. * Integrates with issue trackers like Linear and version control platforms via GitHub Actions t
   * Tags: `agents`, `anthropic`, `github-repo`, `scripts`, `shell`, `workflows`
   * Source URL: <https://github.com/cmAIdx/headless-claude-automation-template>
 
@@ -13353,6 +13447,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.15434v4 Announce Type: replace-cross Abstract: Multi-agent systems routinely place one AI agent in authority over another. When a subordinate refuses a task, the manager chooses the outcome: it can renegotiate, report the failure honestly,
   * Tags: `agents`, `anthropic`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.15434>
+
+* **[CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution](ai/agents/arxiv-2612-06756.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06756v1 Announce Type: new Abstract: LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried out. Recent work has begun enabling agents to self-
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06756>
 
 * **[CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?](ai/agents/arxiv-2611-27116.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.27116v1 Announce Type: new Abstract: The performance of an LLM agent depends on both its model and its harness, the code that mediates its interaction with tools and environments. Can LLM researchers drive this co-evolution as a recursive
@@ -13704,6 +13803,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2610.27822>
 
+* **[Compatible Constraint Pools Direct Unseen Capability Formation](ai/research/arxiv-2612-07274.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07274v1 Announce Type: new Abstract: Training on known targets changes functional readouts on targets absent from the batch. We study when these cross-target responses accumulate into unseen capability. In modular multiplication, two disjo
+  * Source URL: <https://arxiv.org/abs/2612.07274>
+
 * **[Competence, Not Accuracy: A Diagnostic for Reference-Free Judge Gates in Skill Optimization](ai/agents/arxiv-2608-18719.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.18719v1 Announce Type: new Abstract: Text-space skill optimization adapts a frozen agent by evolving a natural-language skill document, accepting each candidate through a validation gate. Existing gates rely on verifiable rewards, confinin
   * Tags: `agents`, `benchmark`
@@ -14012,6 +14115,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `mistral`, `models`
   * Source URL: <https://arxiv.org/abs/2610.41124>
 
+* **[Confidently Wrong: Auditing Plausibility Bias in GUI Grounding Verifiers](ai/agents/arxiv-2612-07265.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07265v1 Announce Type: cross Abstract: GUI grounding models map instructions to on-screen coordinates, letting agents operate software directly from pixels. Because an incorrect click can be irreversible, a learned verifier that screens a
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.07265>
+
 * **[Confining Nondeterminism: AI-Driven Research Systems as DBMSs for Reliable, Non-Wasteful, Transparent, and Collaborative Research [Vision]](ai/agents/arxiv-2607-10508.md)** (`tutorial` | `useful` tier)
   * Summary: arXiv:2607.10508v1 Announce Type: cross Abstract: LLM agents that conduct research (proposing ideas, writing and running code, analyzing results) can already carry a study from research question to figures, yet cannot be fully trusted. The same quest
   * Tags: `agents`
@@ -14028,7 +14136,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.29669>
 
 * **[ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible](ai/agents/arxiv-2609-39933.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.39933v1 Announce Type: cross Abstract: When designing machine learning models, desirable properties are often in tension: improving one behavior can impair another, so task progress can depend on alleviating the conflict. LLM-based AutoRes
+  * Summary: arXiv:2609.39933v2 Announce Type: replace Abstract: When designing machine learning models, desirable properties are often in tension: improving one behavior can impair another, so task progress can depend on alleviating the conflict. LLM-based AutoR
   * Tags: `agents`, `models`
   * Source URL: <https://arxiv.org/abs/2609.39933>
 
@@ -14472,6 +14580,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.22882>
 
+* **[Cooperative agents specialize more but explore less](ai/agents/arxiv-2612-07273.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07273v1 Announce Type: cross Abstract: Cooperation is essential for multi-agent systems to succeed. Prior work has focused on making agents more cooperative, but we argue that cooperation is only the beginning of the problem. We study deep
+  * Tags: `agents`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07273>
+
 * **[Cooperative Coevolution for Resource-Constrained Agentic LLM Post-Training](ai/agents/arxiv-2608-02391.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.02391v1 Announce Type: cross Abstract: Tool-using large language model (LLM) agents produce long, multi-turn trajectories, making gradient-based post-training memory-intensive. Evolution strategies (ES) enable memory-efficient full-paramet
   * Tags: `agents`, `benchmark`, `models`
@@ -14611,6 +14724,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.38107v1 Announce Type: cross Abstract: Chain-of-thought traces are widely read as records of how models reach their answers, informing debugging, agent auditing, and claims about reasoning. Testing this interpretation is difficult because
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2609.38107>
+
+* **[Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels](ai/agents/arxiv-2612-06798.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06798v1 Announce Type: cross Abstract: LLM-based coding agents now write GPU kernels in minutes. Agentic optimization loops and kernel benchmark leaderboards accept these kernels once they pass a handful of tests. Yet passing those tests s
+  * Tags: `agents`, `benchmark`, `leaderboard`
+  * Source URL: <https://arxiv.org/abs/2612.06798>
 
 * **[Correct Is Not Governed: Provenance Integrity in Agentic Workflows](ai/agents/arxiv-2608-12761.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.12761v1 Announce Type: new Abstract: Agentic workflows are commonly evaluated by whether they reach the correct outcome. That is insufficient in institutional settings, where a correct action may rely on the wrong authority, an unsupported
@@ -14965,6 +15083,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2601.12311>
 
+* **[CROSS-TRACE: Adversarially Robust Security Risk Certification for Critical Infrastructure via Decomposable Verification Frontiers](ai/research/arxiv-2612-04900.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.04900v2 Announce Type: replace-cross Abstract: Critical infrastructure operators may need to combine alarms from industrial process and network monitors without knowing whether their records refer to the same events. Individual alarm rates
+  * Source URL: <https://arxiv.org/abs/2612.04900>
+
 * **[Cross-User Poisoning: User-Task Boundary Failures in Multi-User Collaborative Language Agents](ai/agents/arxiv-2511-17671.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2511.17671v2 Announce Type: replace-cross Abstract: Language agents are moving from single-user assistants to shared collaborators in workspaces, forums, and group chats. A shared agent observes interleaved messages from multiple users, maintai
   * Tags: `agents`, `reddit`
@@ -15033,6 +15155,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.21325v2 Announce Type: replace-cross Abstract: Autonomous AI agents increasingly execute actions, invoke tools, and operate on protected resources with limited human oversight. Existing authentication and authorization mechanisms establish
   * Tags: `agents`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.21325>
+
+* **[Cryptography for Secure Cooperation among AI Agents](ai/agents/arxiv-2612-06371.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06371v1 Announce Type: cross Abstract: Cooperation between agents in AI systems can improve safety and efficiency, but communication between agents raises collusion and privacy concerns. Agents may hide information in ordinary-looking mess
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.06371>
 
 * **[Crystal-structure design by agentic AI in a language of motifs](ai/agents/arxiv-2608-15900.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.15900v2 Announce Type: replace-cross Abstract: Data-driven materials discovery interpolates more reliably than it extrapolates and seldom reveals new structure types. We present MatEvolve, an agentic-AI framework that designs crystals in a
@@ -16265,6 +16392,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2611.08144>
 
+* **[Detection Is Free, Diagnosis Is Not:Externally Validated Failure Characterization for Latent World Models](ai/agents/arxiv-2612-07580.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.07580v1 Announce Type: new Abstract: A world model that plans in a learned latent space relies on two representations: the latent its encoder produces from a frame (encoded) and the latent its predictor produces for a candidate plan (predi
+  * Tags: `agents`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07580>
+
 * **[Determinantal sampling on general spaces: fast approximation via diffusion geometry](ai/rag/arxiv-2607-06644.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2607.06644v2 Announce Type: replace-cross Abstract: Determinantal point processes (DPPs) have recently emerged as a kernel-based alternative to standard independent sampling for constructing efficient minibatches, coresets, and other compact re
   * Tags: `dataset`, `hackernews`, `rag`
@@ -16425,10 +16557,20 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `paper`
   * Source URL: <https://arxiv.org/abs/2609.26068>
 
+* **[Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators](ai/research/arxiv-2612-06640.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06640v1 Announce Type: new Abstract: Fourier neural operators (FNOs) are a standard tool for learning surrogates of partial differential equations, yet training them is limited by GPU memory and memory bandwidth rather than arithmetic. Eve
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06640>
+
 * **[DiffResearch: Accelerating Deep Research with Diffusion Language Models](ai/agents/arxiv-2610-28909.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.28909v1 Announce Type: new Abstract: Deep research systems iteratively plan, gather evidence, synthesize, and revise, making end-to-end latency a key bottleneck for interactive use. Almost all production systems are built on autoregressive
   * Tags: `agents`, `benchmark`, `leaderboard`
   * Source URL: <https://arxiv.org/abs/2610.28909>
+
+* **[Diffuse-OW3D: Towards Overcoming Geometric Bottlenecks in Open-World 3D Detection via Diffusion Denoising](ai/agents/arxiv-2508-10935.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2508.10935v3 Announce Type: replace-cross Abstract: Open-World 3D Detection is essential for real-world applications such as autonomous driving, where perception systems typically need to accurately recognize and precisely localize objects beyo
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2508.10935>
 
 * **[Diffusion Policies for Short-Horizon Planning in Robot Crowd Navigation](ai/agents/arxiv-2608-27158.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.27158v1 Announce Type: new Abstract: Robot crowd navigation requires safe and efficient decision-making under dense, dynamic, and multimodal human--robot interactions. Existing reinforcement-learning methods typically output a single react
@@ -16582,6 +16724,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.26087v2 Announce Type: replace-cross Abstract: Frontier LLMs now perform strongly across a wide range of physics evaluations, but it is hard to disentangle genuine reasoning from recall of established science. We introduce DiscoverPhysics,
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2605.26087>
+
+* **[Discovery Net: Aligning Incentives for Open, Cumulative AI Research](ai/agents/arxiv-2612-06715.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06715v1 Announce Type: new Abstract: Research agents can make useful mathematical progress long before a problem is solved, yet isolated runs repeat deductions and dead ends, while publication centered on finished papers obscures intermedi
+  * Tags: `agents`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06715>
 
 * **[Discovery of Interpretable Surrogates via Agentic AI: Application to Gravitational Waves](ai/agents/arxiv-2605-11280.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.11280v2 Announce Type: replace-cross Abstract: Fast surrogate models for expensive simulations are now essential across the sciences, yet they typically operate as black boxes. We present \texttt{GWAgent}, a large language model (LLM)-base
@@ -17242,6 +17389,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`
   * Source URL: <https://arxiv.org/abs/2606.17529>
 
+* **[Don't Ask Agents to Do Everything: Selective Agentic Reasoning for Single-Image 3D Indoor Scene Generation](ai/rag/arxiv-2606-08402.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.08402v4 Announce Type: replace-cross Abstract: Recent agentic scene generation frameworks often rely on holistic pipelines that ask agents to resolve multiple entangled factors at once, which limits their performance in complex real-world
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2606.08402>
+
 * **[Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality](ai/agents/arxiv-2607-03691.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.03691v2 Announce Type: replace-cross Abstract: Coding agents, autonomous systems that use large language models (LLMs) to resolve software engineering tasks, rely on agent harness: a middleware layer in between a developer and a large lang
   * Tags: `agents`, `paper`
@@ -17340,6 +17492,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.18862v1 Announce Type: cross Abstract: Reasoning models achieve strong performance through long chains of thought (CoT), but often spend more tokens than needed to solve a problem. Existing ways to shorten the CoT require additional traini
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.18862>
+
+* **[DoubtMem: Operation-Level Faithfulness Rewards for Hallucination-Resistant Memory Extraction](ai/agents/arxiv-2612-06943.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06943v1 Announce Type: cross Abstract: Large language model (LLM) agents that serve the same user across sessions rely on persistent memory, built through a pipeline in which extraction writes memory entries, update revises them, and quest
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.06943>
 
 * **[DP-MemView: A Memory Interface for Attribute-Level Transcript Privacy in Long-Term LLM Agents](ai/agents/arxiv-2608-03130.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.03130v1 Announce Type: cross Abstract: Long-term memory enables persistent personalization in LLM agents, but repeated memory-conditioned responses can cumulatively reveal protected attributes even when they are never stated explicitly. We
@@ -17848,6 +18005,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.22223>
 
+* **[EBM: Evolving Belief Memory for Continual Learning Agents](ai/agents/arxiv-2612-06712.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06712v1 Announce Type: new Abstract: Continual learning agents operating in environments with shared latent structure may need to carry forward reusable propositions whose evidential support remains incomplete at task boundaries. Most exis
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.06712>
+
 * **[ECAS: An Edge-Controlled Agentic System for Validation-Gated Scientific Application Execution](ai/agents/arxiv-2609-14211.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.14211v1 Announce Type: cross Abstract: Scientific applications increasingly rely on high-performance computing (HPC), yet translating a scientist's high-level goal into a correct target-scale execution remains brittle and labor-intensive.
   * Tags: `agents`, `workflows`
@@ -18351,8 +18513,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.06380>
 
 * **[Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce](ai/agents/arxiv-2608-14825.md)** (`benchmark` | `useful` tier)
-  * Summary: arXiv:2608.14825v2 Announce Type: replace-cross Abstract: Frontier LLM agents increasingly transact on behalf of separate principals, often using natural language rather than structured APIs. Much of the safety literature studies misaligned LLM behav
-  * Tags: `agents`, `benchmark`
+  * Summary: arXiv:2608.14825v4 Announce Type: replace-cross Abstract: Frontier LLM agents are increasingly deployed to transact on behalf of separate principals, often using natural language rather than structured APIs. Much safety literature studies misaligned
+  * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2608.14825>
 
 * **[Emergent Relational Order in LLM Agent Societies: From Collective Affect to Authority Stratification](ai/agents/arxiv-2606-23764.md)** (`framework` | `useful` tier)
@@ -18389,6 +18551,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2512.15067v4 Announce Type: replace-cross Abstract: The rapid growth in wireless infrastructure has increased the need to accurately estimate and forecast electromagnetic field (EMF) levels to ensure ongoing compliance, assess potential health
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2512.15067>
+
+* **[EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation](ai/agents/arxiv-2612-07782.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07782v1 Announce Type: cross Abstract: Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets t
+  * Tags: `agents`, `benchmark`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07782>
 
 * **[EMHO: EMbodied Agent Harness Optimization via Experience Traces](ai/agents/arxiv-2610-08432.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.08432v1 Announce Type: new Abstract: Improving embodied agents often focuses on optimizing the underlying model through training, while the surrounding agent harness that controls planning, context, and tool use is typically engineered. We
@@ -19225,6 +19392,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.26512v1 Announce Type: new Abstract: AI agents can draft claims faster than authors can check whether the cited or retrieved evidence supports them. We study evidence-ledger adjudication: a claim-evidence traceability workflow that pairs e
   * Tags: `agents`, `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.26512>
+
+* **[Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples](ai/rag/arxiv-2612-06456.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06456v1 Announce Type: cross Abstract: In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's in
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06456>
 
 * **[EviGraph: Evidence-Guided Autonomous Research Agents](ai/agents/arxiv-2608-04738.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.04738v1 Announce Type: new Abstract: Autonomous research agents can generate hypotheses, execute experiments, and draft manuscripts, yet their outputs often contain unsupported claims and inconsistencies between research questions, experim
@@ -20103,10 +20275,20 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2607.05095>
 
+* **[FastCWM: Streaming Code World Models That Learn from Their Own Renders](ai/agents/arxiv-2612-01144.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.01144v2 Announce Type: replace-cross Abstract: Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering. Consequentl
+  * Tags: `agents`, `models`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.01144>
+
 * **[FASTDIAR: Frame-level speaker encoder for Streaming Diarization](ai/agents/arxiv-2610-02941.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02941v1 Announce Type: cross Abstract: Real-time conversational agents require speaker diarization that streams and runs on a CPU. Most systems apply an utterance-level speaker encoder to short, heavily overlapping chunks, which wastes com
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.02941>
+
+* **[FastKernels: Benchmarking GPU Kernel Generation in Production](ai/rag/arxiv-2605-23215.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.23215v3 Announce Type: replace-cross Abstract: LLM-based agents for GPU kernel generation are advancing rapidly, but the benchmarks they optimize against evaluate kernels in isolation, with synthetic inputs and weak baselines, rewarding sa
+  * Tags: `agents`, `anthropic`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2605.23215>
 
 * **[Fathom: Per-Query Read Depth for Sparse Decoding over Offloaded KV Caches](ai/agents/arxiv-2609-17652.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.17652v3 Announce Type: replace Abstract: When agentic sessions run to a million tokens with many sessions resident at once, the KV cache and the index that ranks it live in host memory, and the scan that ranks all n keys for a top-k step b
@@ -20270,6 +20452,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.00961v1 Announce Type: new Abstract: Conversational agents like chatbots and voice assistants are trained to understand and respond to user intents. On encountering an utterance with an intent different from the ones they have been trained
   * Tags: `agents`, `paper`
   * Source URL: <https://arxiv.org/abs/2609.00961>
+
+* **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](ai/agents/arxiv-2612-07814.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07814v1 Announce Type: cross Abstract: Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and t
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07814>
 
 * **[FFNet: MetaMixer-based Efficient Convolutional Mixer Design](ai/research/arxiv-2406-02021.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2406.02021v3 Announce Type: replace-cross Abstract: Transformer, composed of self-attention and Feed-Forward Network, has revolutionized the landscape of network design across various vision tasks. While self-attention is extensively explored a
@@ -20909,6 +21096,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.03609>
 
+* **[Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles](ai/agents/arxiv-2612-06821.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06821v1 Announce Type: new Abstract: Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never enc
+  * Tags: `agents`, `benchmark`, `frontend_ui`
+  * Source URL: <https://arxiv.org/abs/2612.06821>
+
 * **[Formalization, Transparency, and Collusion in Open-Source Game Theory](ai/agents/arxiv-2611-33193.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.33193v1 Announce Type: cross Abstract: Cooperation among AI agents will undermine alignment protocols when it takes the form of collusion. Under these protocols, agents often have some information about one another, and how much they have
   * Tags: `agents`
@@ -20979,7 +21171,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.17095>
 
 * **[FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding](ai/agents/arxiv-2612-05094.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.05094v1 Announce Type: cross Abstract: GUI grounding translates natural-language instructions into precise screen coordinates for visual GUI agents. On high-resolution professional interfaces, however, single-pass predictions suffer from r
+  * Summary: arXiv:2612.05094v2 Announce Type: replace-cross Abstract: GUI grounding translates natural-language instructions into precise screen coordinates for visual GUI agents. On high-resolution professional interfaces, however, single-pass predictions suffe
   * Tags: `agents`, `models`
   * Source URL: <https://arxiv.org/abs/2612.05094>
 
@@ -21245,6 +21437,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.17041v1 Announce Type: cross Abstract: Multi-agent deep-research systems use delegation to parallelize search and keep long tool traces out of the main agent's context. Yet delegation helps only when task allocation and subtask execution a
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2611.17041>
+
+* **[From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents](ai/agents/arxiv-2611-37500.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.37500v2 Announce Type: replace-cross Abstract: In the three agent hosts we examined, host-issued denials reach the model as ordinary tool-result text. We show that one sentence of well-meant recovery advice in this text can lead the agent
+  * Tags: `agents`, `models`, `openai`
+  * Source URL: <https://arxiv.org/abs/2611.37500>
 
 * **[From Diffusion to Reaction-Diffusion: A Dynamical-Systems View of Oversmoothing in Hypergraph Neural Networks](ai/research/arxiv-2607-15773.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.15773v1 Announce Type: new Abstract: Higher-order couplings enhance the expressive power of hypergraph neural networks (HGNNs), but they also intensify representation collapse in deep propagation due to strong multi-way feature mixing. Thi
@@ -21535,6 +21732,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.21767>
 
+* **[From residual long short-term memory networks to continuous-time dynamics with memory](ai/research/arxiv-2612-07321.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.07321v1 Announce Type: cross Abstract: We derive a continuous-time limit of a long short-term memory network (LSTM) with a residual connection in its hidden-state update. A logarithmic scaling of the forget- and input-gate biases, together
+  * Source URL: <https://arxiv.org/abs/2612.07321>
+
 * **[From Retrieval to Reasoning: Agentic Mechanism Prediction from Cell Painting Profiles](ai/agents/arxiv-2609-36406.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.36406v1 Announce Type: new Abstract: Cell Painting is a high-content morphological profiling assay widely used for phenotype-based biological inference, with mechanism of action (MOA) prediction as a central application. Existing approache
   * Tags: `agents`, `benchmark`
@@ -21758,6 +21959,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.29108v2 Announce Type: replace Abstract: European electricity trading in the EU operates as a constrained multi-layer system in which legal design, exchange microstructure, and network physics are executed jointly across forward, day-ahead
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2609.29108>
+
+* **[Functional dynamic mode decomposition: Learning infinite-dimensional systems from data](ai/research/arxiv-2609-29159.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2609.29159v2 Announce Type: replace-cross Abstract: Dynamic mode decomposition (DMD) is a data-driven method that computes the best linear approximation of the underlying dynamical system and decomposes the dynamics into a superposition of char
+  * Tags: `hackernews`
+  * Source URL: <https://arxiv.org/abs/2609.29159>
 
 * **[Functional linear regression from sparse to dense designs: a pooling-ridge method and minimax optimality](ai/research/arxiv-2608-25468.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.25468v1 Announce Type: cross Abstract: Functional data analysis is an important statistical field that treats data as random functions. In practice, the random functions are often not fully observed but instead measured at discrete times.
@@ -22884,6 +23090,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`
   * Source URL: <https://arxiv.org/abs/2607.23925>
 
+* **[Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug](ai/agents/arxiv-2612-02421.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.02421v2 Announce Type: replace-cross Abstract: Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green bui
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.02421>
+
 * **[Green-Routed Neural Operators: Physics Determines Where the Network Reads](ai/research/arxiv-2610-05337.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.05337v2 Announce Type: replace-cross Abstract: We identify a mismatch between the physical role of transport fields in many PDEs and their usual role in neural operators: PDEs use them to select read coordinates, whereas neural operators t
   * Tags: `benchmark`
@@ -23087,6 +23298,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2509.23263v3 Announce Type: replace Abstract: Long-horizon GUI automation remains challenging due to error accumulation over extended interaction sequences. Process Reward Models (PRMs) provide dense step-level supervision for mitigating error
   * Tags: `agents`, `benchmark`, `scripts`
   * Source URL: <https://arxiv.org/abs/2509.23263>
+
+* **[GUI-Robust: A Comprehensive Dataset for Testing GUI Agent Robustness in Real-World Anomalies](ai/agents/arxiv-2506-14477.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2506.14477v2 Announce Type: replace Abstract: The development of high-quality datasets is crucial for benchmarking and advancing research in Graphical User Interface (GUI) agents. Despite their importance, existing datasets are often constructe
+  * Tags: `agents`, `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2506.14477>
 
 * **[Guidance Breaks the Fitted Operator: A Terminal-Fitted Repair for Classifier-Free Guidance](ai/research/arxiv-2607-07665.md)** (`tutorial` | `useful` tier)
   * Summary: arXiv:2607.07665v1 Announce Type: new Abstract: Classifier-free guidance (CFG) is the standard way to strengthen class-conditioning in diffusion and flow-matching samplers, yet at large guidance it oversaturates and destabilizes, symptoms practitione
@@ -23364,6 +23580,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.11727v1 Announce Type: new Abstract: When a coding agent obeys a rule, it may simply have been going to do that anyway. Existing instruction-following benchmarks cannot tell the difference: they concentrate rules in the user turn, while co
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.11727>
+
+* **[HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift](ai/agents/arxiv-2612-06385.md)** (`tutorial` | `useful` tier)
+  * Summary: arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIF
+  * Tags: `agents`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.06385>
 
 * **[Harness^2: Recursive Agent Harnessing for an Open World](ai/agents/arxiv-2610-14224.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.14224v1 Announce Type: new Abstract: LLM agents' capabilities depend not only on their underlying models but also on their execution harnesses. Recursive self-improvement (RSI) offers a promising approach to automatically evolve these harn
@@ -24091,6 +24312,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2603.07432>
 
+* **[How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?](ai/agents/arxiv-2612-06859.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.06859v1 Announce Type: cross Abstract: Autonomous research agents built on large language models (LLMs) now generate the code behind scientific results, and such code often runs yet is scientifically wrong. To mitigate this, in software en
+  * Tags: `agents`, `anthropic`, `benchmark`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06859>
+
 * **[How Fast Do Agents Rot? An Empirical Study of Long-Horizon Degradation in LLM Agents for Production Decision-Making](ai/agents/arxiv-2609-01660.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2609.01660v1 Announce Type: cross Abstract: Production deployments of large language model (LLM) agents remain unreliable on long, multi-step workflows even as benchmark success rates climb steadily. We argue this gap is largely an artifact of
   * Tags: `agents`, `benchmark`, `workflows`
@@ -24100,6 +24326,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.26935v1 Announce Type: cross Abstract: AI control evaluations often reset agents' memory between tasks, although deployed agents may retain records of prior interventions. We ask whether learning that an earlier attack was caught changes a
   * Tags: `agents`, `anthropic`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.26935>
+
+* **[How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram](ai/agents/arxiv-2612-06327.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct an
+  * Tags: `agents`, `models`, `openai`
+  * Source URL: <https://arxiv.org/abs/2612.06327>
 
 * **[How Many Pixels Is a Digit Worth? Place-Aware Coordinate Entropy for GUI Agent Confidence Estimation](ai/agents/arxiv-2609-24277.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.24277v1 Announce Type: new Abstract: GUI agents predict click coordinates as digit-token sequences, but standard text-LLM confidence estimation methods rank correct clicks from wrong ones only weakly. GUI-specific alternatives use K sample
@@ -24141,6 +24372,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `leaderboard`, `paper`
   * Source URL: <https://arxiv.org/abs/2609.40303>
 
+* **[How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones](ai/agents/arxiv-2612-07644.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07644v1 Announce Type: new Abstract: Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the lang
+  * Tags: `agents`, `benchmark`, `models`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.07644>
+
 * **[How Podium optimized agent behavior and reduced engineering intervention by 90% with LangSmith](ai/agents/how-podium-optimized-agent-behavior-and-reduced-en.md)** (`prompt` | `useful` tier)
   * Summary: - **Agentic Optimization Workflow**: Podium implemented a structured testing loop using LangSmith, including baseline dataset curation, offline/online evaluations, prompt/retrieval tuning, and model fine-tuning, achieving a 7.5% F1 score improvement
   * Tags: `agents`, `benchmark`, `dataset`, `hackernews`, `models`, `producthunt`, `web-crawled`, `workflows`
@@ -24176,8 +24412,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://huggingface.co/blog/agentic-evals>
 
-* **[How to Create a Benchmark: Benchmark Best Practices in the Agentic Era](ai/agents/arxiv-2612-05127.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.05127v1 Announce Type: new Abstract: Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transitio
+* **[How to Create a Benchmark: Best Practices in the Agentic Era](ai/agents/arxiv-2612-05127.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.05127v2 Announce Type: replace Abstract: Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This trans
   * Tags: `agents`, `benchmark`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2612.05127>
 
@@ -24445,6 +24681,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2612.04546v1 Announce Type: cross Abstract: Agentic systems based on large language models (LLMs) have shown promise in vulnerability discovery. Extending them to entire repositories, however, requires examining code from multiple security pers
   * Tags: `agents`, `leaderboard`
   * Source URL: <https://arxiv.org/abs/2612.04546>
+
+* **[HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier](ai/agents/arxiv-2612-07616.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07616v1 Announce Type: new Abstract: HyFF is a family of atomic foundation models for molecular and materials simulations, developed and trained using the Hyra 2.0 research agent. HyFF V1.5 adds sub-millisecond Flash models and 24.4-millio
+  * Tags: `agents`, `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07616>
 
 * **[Hyper-Fold: Exploring the Expressive Limit of Sequence-Geometry Learning for Proteins via Hypergraph Modeling](ai/research/arxiv-2608-29207.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.29207v2 Announce Type: replace-cross Abstract: Protein structure modeling rests on a single computational primitive: the interaction between what a residue is (sequence content) and where it sits (three-dimensional geometry). What is the e
@@ -25148,7 +25389,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.27095>
 
 * **[Intelligence as a Resource](ai/agents/arxiv-2612-04545.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.04545v1 Announce Type: new Abstract: Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally prim
+  * Summary: arXiv:2612.04545v2 Announce Type: replace Abstract: Much research and discourse on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes
   * Tags: `agents`, `paper`
   * Source URL: <https://arxiv.org/abs/2612.04545>
 
@@ -25277,6 +25518,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2607.22367>
 
+* **[InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution](ai/rag/arxiv-2612-07510.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07510v1 Announce Type: new Abstract: Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level wor
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07510>
+
 * **[Interleaved Projected Gradient Descent for Safe Imitation Learning](ai/agents/arxiv-2610-07167.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.07167v1 Announce Type: cross Abstract: We propose an imitation-learning design for neural-network control policies under state and input constraints. Training alternates a standard imitation gradient step with a block of $k$ safety steps t
   * Tags: `agents`
@@ -25315,6 +25561,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2510.19244v5 Announce Type: replace Abstract: Deep reinforcement learning (RL) achieves remarkable performance but lacks interpretability, limiting trust in policy behavior. The existing SILVER framework (Li, Siddique, and Cao 2025) explains RL
   * Tags: `agents`, `dataset`
   * Source URL: <https://arxiv.org/abs/2510.19244>
+
+* **[Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction](ai/agents/arxiv-2612-06379.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.06379>
 
 * **[Interpretable reinforcement learning with decision-tree pruning](ai/research/arxiv-2608-07151.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.07151v1 Announce Type: new Abstract: Reinforcement learning policies are difficult to inspect, but interpreting them is a prerequisite for trustworthiness. Converting a trained policy into explicit decision-tree rules improves transparency
@@ -25500,6 +25751,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.20203v1 Announce Type: cross Abstract: This paper investigates the use of Behavior Cloning (BC) for autonomous driving from a bird's-eye view (BEV) perspective in simulated urban environments. BC uses supervised learning to mimic expert dr
   * Tags: `agents`, `models`, `paper`
   * Source URL: <https://arxiv.org/abs/2610.20203>
+
+* **[Investigating Multi-Agent Deliberation in Law](ai/agents/arxiv-2606-30906.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.30906v2 Announce Type: replace Abstract: Artificial Intelligence is increasingly applied to the field of law, and has the potential to increase access to justice. One particular movement that is gaining traction is that of agentic AI, wher
+  * Tags: `agents`, `benchmark`, `paper`
+  * Source URL: <https://arxiv.org/abs/2606.30906>
 
 * **[Investigating Target Class Influence on Neural Network Compressibility for Energy-Autonomous Avian Monitoring](ai/agents/arxiv-2602-17751.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.17751v2 Announce Type: replace Abstract: Biodiversity loss poses a significant threat to humanity, making wildlife monitoring essential for assessing ecosystem health. Avian species are ideal subjects for this due to their popularity and t
@@ -25806,7 +26062,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/jayta1314/awesome-ai-sre>
 
 * **[JCodesMore/ai-chrome-extension-template](ai/agents/jcodesmore-ai-chrome-extension-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an autonomous development loop utilizing AI agents for planning, building, iterative testing in real browser environments, packaging, and release processes. * Designed specifically as a Manifest V3 (MV3) compliant Chrome extension develo
+  * Summary: * Implements an autonomous development loop utilizing AI agents for planning, building, iterative browser-based testing, packaging, and releasing Chrome extensions. * Targets the Manifest V3 (MV3) extension architecture with integrated support for mo
   * Tags: `agents`, `anthropic`, `github-repo`, `javascript`
   * Source URL: <https://github.com/JCodesMore/ai-chrome-extension-template>
 
@@ -25865,6 +26121,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `html`
   * Source URL: <https://github.com/jmahoro2022/GitHub-Start-up-project>
 
+* **[Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation](ai/agents/arxiv-2612-01195.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.01195v2 Announce Type: replace-cross Abstract: Safety-critical scenarios are essential for evaluating and improving autonomous driving systems, yet they are scarce in real-world driving data. Existing scenario generation methods often emph
+  * Tags: `agents`, `frontend_ui`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.01195>
+
 * **[Joint Latent Reasoning and Observation for Agentic Video Understanding](ai/agents/arxiv-2610-35229.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.35229v2 Announce Type: replace-cross Abstract: Effective video agents must learn not only how to answer, but also where to look next. Transferring this capability to smaller models is challenging because each observation serves two purpose
   * Tags: `agents`, `benchmark`, `youtube`
@@ -25922,6 +26183,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.12957v1 Announce Type: cross Abstract: Embodied agents must translate multimodal observations and user requests into executable actions while adapting to product constraints, changing goals, and execution feedback. We present JoyInside-VLM
   * Tags: `agents`, `benchmark`, `frontend_ui`, `models`
   * Source URL: <https://arxiv.org/abs/2610.12957>
+
+* **[JoyTwin: Acting While Thinking in Real-Time 3D Games](ai/agents/arxiv-2612-07498.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07498v1 Announce Type: new Abstract: Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evolv
+  * Tags: `agents`, `benchmark`, `frontend_ui`
+  * Source URL: <https://arxiv.org/abs/2612.07498>
 
 * **[JSON Web Tokens - jwt.io](ai/agents/json-web-tokens-jwt-io.md)** (`tutorial` | `useful` tier)
   * Summary: - **JWT Structure**: A JWT consists of three parts: **Header** (algorithm & token type, e.g., `{"alg": "HS256", "typ": "JWT"}`), **Payload** (claims like `sub`, `name`, `admin`, and `iat`), and **Signature** (generated using a secret key for verifica
@@ -26367,8 +26633,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2608.15579>
 
-* **[krishnaik06/Agentic-LanggraphCrash-course](ai/agents/krishnaik06-agentic-langgraphcrash-course.md)** (`framework` | `useful` tier)
-  * Summary: * Implements educational Jupyter Notebooks focused on building stateful, multi-actor applications using the LangGraph framework. * Demonstrates the orchestration of agentic workflows, cyclic graphs, and state management primitives. * Provides hands-o
+* **[krishnaik06/Agentic-LanggraphCrash-course](ai/agents/krishnaik06-agentic-langgraphcrash-course.md)** (`dataset` | `useful` tier)
+  * Summary: * Implements stateful, multi-agent workflow orchestration utilizing LangGraph abstractions for cyclic graph execution. * Utilizes Jupyter Notebooks to demonstrate programmatic definition of nodes, conditional edges, and state management in agentic ar
   * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `workflows`
   * Source URL: <https://github.com/krishnaik06/Agentic-LanggraphCrash-course>
 
@@ -26465,6 +26731,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.19171v1 Announce Type: new Abstract: Deep models for irregularly-sampled time series answer queries at arbitrary continuous timestamps, yet report nothing about how far each answer should be trusted. We show the attention layer itself can
   * Tags: `dataset`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2608.19171>
+
+* **[Laal: An Architecture for Causally-Grounded Generative Agent Simulation](ai/agents/arxiv-2612-06607.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.06607v1 Announce Type: new Abstract: We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of a
+  * Tags: `agents`, `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06607>
 
 * **[LabAgent: Customize Any Research Hubs for Scientific Discoveries Using AI Agents](ai/agents/arxiv-2609-13437.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.13437v1 Announce Type: new Abstract: Scientific research is a continuous process that emphasizes inheritance. Methods developed by predecessors are often expanded upon by new researchers to explore more novel and in-depth scientific questi
@@ -26567,7 +26838,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/langchain-ai/langchain-skills>
 
 * **[langchain-ai/new-langgraphjs-project](ai/agents/langchain-ai-new-langgraphjs-project.md)** (`template` | `useful` tier)
-  * Summary: * Serves as an empty project template specifically for initializing TypeScript-based LangGraph.js applications. * Integrates core configuration structures required for deploying and orchestrating stateful, multi-actor agent workflows in JavaScript/Ty
+  * Summary: * Provides an empty TypeScript project template specifically structured for building LangGraph.js applications. * Standardizes initialization and configuration workflows for stateful, multi-actor agent architectures in JavaScript and TypeScript. * In
   * Tags: `agents`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/langchain-ai/new-langgraphjs-project>
 
@@ -26576,13 +26847,13 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `github-repo`, `openai`, `python`, `workflows`
   * Source URL: <https://github.com/langchain-ai/open-swe>
 
-* **[langchain-ai/react-agent](ai/agents/langchain-ai-react-agent.md)** (`template` | `essential` tier)
-  * Summary: * Implements a foundational ReAct (Reasoning and Acting) agent architecture utilizing the LangGraph framework in Python. * Provides a standardized, production-ready template designed for orchestrating cyclical LLM reasoning loops and tool execution.
-  * Tags: `agents`, `frontend_ui`, `github-repo`, `python`
+* **[langchain-ai/react-agent](ai/agents/langchain-ai-react-agent.md)** (`template` | `useful` tier)
+  * Summary: * Implements a foundational Reason-Act (ReAct) agent workflow utilizing the LangGraph framework in Python. * Designed as a standardized template for orchestrating cyclical LLM reasoning and tool-execution loops. * Facilitates state management and gra
+  * Tags: `agents`, `frontend_ui`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/langchain-ai/react-agent>
 
-* **[LangChain-OpenTutorial/LangChain-OpenTutorial](ai/agents/langchain-opentutorial-langchain-opentutorial.md)** (`tutorial` | `useful` tier)
-  * Summary: * Provides comprehensive Jupyter Notebook-based tutorials for building applications with LangChain and LangGraph. * Focuses on practical implementations of LLM workflows, orchestration primitives, and autonomous agent architectures. * Serves as an op
+* **[LangChain-OpenTutorial/LangChain-OpenTutorial](ai/agents/langchain-opentutorial-langchain-opentutorial.md)** (`framework` | `useful` tier)
+  * Summary: * Provides comprehensive, open-source Jupyter Notebook tutorials covering core LangChain framework concepts and components. * Includes dedicated implementation guides and practical examples for building advanced agentic workflows using LangGraph. * D
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `workflows`
   * Source URL: <https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial>
 
@@ -26931,6 +27202,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2610.30843>
 
+* **[Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4](ai/agents/arxiv-2612-07467.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07467v1 Announce Type: new Abstract: As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certification, then enabling agentic coding as an
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07467>
+
 * **[Lean-QIT: Towards a Formal Infrastructure for Quantum Information Theory](ai/agents/arxiv-2607-09632.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.09632v1 Announce Type: cross Abstract: Quantum information theory (QIT) characterizes the capabilities and fundamental limits of quantum information processing, underpinning quantum communication, computation, and error correction. Formali
   * Tags: `agents`, `youtube`
@@ -26995,6 +27271,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.03069v1 Announce Type: new Abstract: Neural operators are fast, differentiable surrogates for physical simulation, but their accuracy often degrades when domain geometry, size, or operating conditions differ from training. Supervised adapt
   * Source URL: <https://arxiv.org/abs/2609.03069>
 
+* **[Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](ai/agents/arxiv-2612-07857.md)** (`prompt` | `useful` tier)
+  * Summary: arXiv:2612.07857v1 Announce Type: cross Abstract: Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to t
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.07857>
+
 * **[Learned Queries and Keys Are All You Need: Replacing the Value Projection with Structured Transforms](ai/research/arxiv-2609-36698.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.36698v1 Announce Type: new Abstract: To reduce the number of parameters and cache memory requirements of transformers we introduce dual-headed transformers instead of three heads. We studied Walsh-Hadamard Transform (WHT), Discrete Cosine
   * Source URL: <https://arxiv.org/abs/2609.36698>
@@ -27034,6 +27315,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2612.05599>
 
+* **[Learning an Independent Repair Agent from Counterfactual Rollouts](ai/agents/arxiv-2612-07560.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07560v1 Announce Type: new Abstract: Language model agents operating in long-horizon environments are prone to cascading errors, where a single flawed decision can derail an entire trajectory. Existing methods often retrain the executor to
+  * Tags: `agents`, `leaderboard`
+  * Source URL: <https://arxiv.org/abs/2612.07560>
+
 * **[Learning and Clustering on Temporal Graphs: Principles, Primitives, and Pooling](ai/research/arxiv-2608-03696.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.03696v1 Announce Type: new Abstract: This work focuses on the problem of learning on temporal graphs, with particular emphasis on the task of clustering: obtaining coarse-grained representations by aggregating information from nodes, edges
   * Source URL: <https://arxiv.org/abs/2608.03696>
@@ -27067,6 +27353,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.18154v1 Announce Type: new Abstract: Building personalized cardiac electrophysiology (EP) digital twins requires identifying the appropriate model structure for each patient, not merely fitting parameters. Traditional methods rely on exper
   * Tags: `agents`, `frontend_ui`
   * Source URL: <https://arxiv.org/abs/2606.18154>
+
+* **[Learning Climate Adaptation Pathways for Flood-Resilient Transport Networks with Reinforcement Learning](ai/agents/arxiv-2603-06278.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2603.06278v2 Announce Type: replace Abstract: Climate adaptation of urban infrastructure depends on long-lived investment decisions under deep climate uncertainty, yet methods that optimise adaptive, multi-decade pathways at city scale remain s
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2603.06278>
 
 * **[Learning Clinical-Trial Strategy: Offline Policy Training for Decision Agents](ai/agents/arxiv-2608-03606.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.03606v1 Announce Type: cross Abstract: Clinical development is sequential decision-making under uncertainty, where a sponsor must plan a portfolio of experiments from heterogeneous evidence. We study this setting by framing oncology clinic
@@ -27292,6 +27583,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.01697>
 
+* **[Learning PDE evolution laws from few trajectories with a decoupled neural operator](ai/research/arxiv-2612-06754.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06754v1 Announce Type: cross Abstract: Neural operators provide fast surrogates for partial differential equation (PDE) simulations, but they typically need large amounts of simulation data and degrade sharply when the initial state depart
+  * Source URL: <https://arxiv.org/abs/2612.06754>
+
 * **[Learning PDE solution operators with variable initial conditions via Latent Dynamics Networks](ai/research/arxiv-2610-08475.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.08475v1 Announce Type: new Abstract: In many-query scenarios, data-driven surrogate models provide an efficient alternative to high-fidelity solvers for simulating physical systems governed by Partial Differential Equations (PDEs). In this
   * Source URL: <https://arxiv.org/abs/2610.08475>
@@ -27375,6 +27670,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2510.27428v2 Announce Type: replace-cross Abstract: Soft robots offer adaptability and safety in unstructured environments, yet their compliant, high-dimensional, and nonlinear dynamics make modeling for control difficult. Existing data-driven
   * Tags: `agents`, `models`
   * Source URL: <https://arxiv.org/abs/2510.27428>
+
+* **[Learning solution operator of dynamical systems with diffusion maps kernel ridge regression](ai/research/arxiv-2512-17203.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2512.17203v3 Announce Type: replace Abstract: In this work, we propose a simple kernel ridge regression (KRR) framework with a dynamic-aware validation strategy for long-term prediction of complex dynamical systems. By employing a data-driven k
+  * Source URL: <https://arxiv.org/abs/2512.17203>
 
 * **[Learning Spectral Allocation: A Fractional Diffusion Framework for Adaptive Volumetric Segmentation](ai/research/arxiv-2609-27217.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.27217v1 Announce Type: cross Abstract: We address adaptive computation in 3D medical image segmentation: instead of designing another backbone, we ask how much spectral mixing each network stage needs and let optimization answer. We derive
@@ -27851,9 +28150,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2603.28431>
 
-* **[lgesuellip/langgraph-whatsapp-agent](ai/agents/lgesuellip-langgraph-whatsapp-agent.md)** (`template` | `essential` tier)
-  * Summary: * Implements a LangGraph platform template for deploying graph-based AI agents capable of processing both incoming text and image payloads via Twilio's WhatsApp API. * Integrates Model Context Protocol (MCP) servers to extend agent capabilities and d
-  * Tags: `agents`, `github-repo`, `python`
+* **[lgesuellip/langgraph-whatsapp-agent](ai/agents/lgesuellip-langgraph-whatsapp-agent.md)** (`template` | `useful` tier)
+  * Summary: * Implements a stateful WhatsApp agent template utilizing LangGraph for complex, graph-based agent workflows and conversational state management. * Integrates Twilio webhooks for real-time processing of incoming user messages and multimedia payloads
+  * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/lgesuellip/langgraph-whatsapp-agent>
 
 * **[Li$^{2}$SAO: Lifting Light Singl-Rollout Asynchronous RL Optimization via Group-Relative Actor-Critic Bootstrapping](ai/agents/arxiv-2610-40726.md)** (`framework` | `useful` tier)
@@ -28665,6 +28964,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.05134v2 Announce Type: replace Abstract: Large Language Models (LLMs) frequently generate plausible but non-factual content, a phenomenon known as hallucination. While existing detection methods typically rely on computationally expensive
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2605.05134>
+
+* **[Low-Cost Post-Training for Faster Pointing in Generalist VLMs](ai/agents/arxiv-2612-06627.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06627v1 Announce Type: cross Abstract: Open-weight vision-language models now point well without extra training, but they write each location as digits inside JSON. A single point costs 21 to 28 output tokens, and an agent that clicks or c
+  * Tags: `agents`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06627>
 
 * **[Low-Dimensional Embeddings for Gaussian Kernels on Manifolds](ai/rag/arxiv-2609-15179.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.15179v1 Announce Type: cross Abstract: The Gaussian kernel is a widely used similarity measure underlying kernel methods such as kernel PCA and spectral clustering, but computing Gaussian kernel distances for many pairs of points can be ex
@@ -30246,6 +30550,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `paper`
   * Source URL: <https://arxiv.org/abs/2606.10237>
 
+* **[Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits](ai/agents/arxiv-2612-07676.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.07676v1 Announce Type: cross Abstract: Does sustained reasoning improvement require greater complexity in training design, training compute, and inference compute? We study Qwen2.5-Math-1.5B on a fixed, predominantly K12 mathematics corpus
+  * Tags: `agents`, `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07676>
+
 * **[Minimax and Adaptive Covariance Matrix Estimation under Differential Privacy](ai/research/arxiv-2603-19703.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.19703v3 Announce Type: replace-cross Abstract: Estimating covariance matrices is fundamental to a wide range of statistical applications. This paper studies minimax and adaptive estimation of high-dimensional covariance matrices under $\rh
   * Tags: `hackernews`, `paper`
@@ -30675,6 +30984,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.31851v1 Announce Type: new Abstract: Emotions are central drivers of human behavior, yet most behavioral models fail to capture their role in shaping perception, decision-making, and collective action. Application areas such as emergency r
   * Tags: `agents`, `benchmark`, `dataset`, `frontend_ui`
   * Source URL: <https://arxiv.org/abs/2611.31851>
+
+* **[Modeling Fluid Dynamics with Physics Pre-trained Operator Learning](ai/research/arxiv-2506-10862.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2506.10862v4 Announce Type: replace-cross Abstract: Computational fluid dynamics (CFD) drives progress in numerous scientific and engineering fields, yet accurate simulations remain computationally prohibitive. While machine learning approaches
+  * Tags: `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2506.10862>
 
 * **[Modeling Social Dynamics with an LLM-Enabled Agent Based Network-Dynamic (LAND) Model](ai/agents/arxiv-2608-00929.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.00929v2 Announce Type: replace Abstract: Social dynamics encode the process in which individual network and discourse interactions aggregate into collective influence, narrative dominance and coordinate behavior. This paper uses the the Gh
@@ -31344,6 +31658,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2606.16748>
 
+* **[Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments](ai/rag/arxiv-2612-06559.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06559v1 Announce Type: new Abstract: Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidly, yet the layer that executes interactive agent envir
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06559>
+
 * **[Naive Prompt Optimization: Rethinking the Need for Complex Prompt Search](ai/agents/arxiv-2608-27266.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.27266v1 Announce Type: new Abstract: Efficiently improving autonomous agents across diverse tasks is central to accelerating recursive self-improvement (RSI) in agentic AI, with prompt optimization emerging as a promising approach capable
   * Tags: `agents`, `models`
@@ -31433,6 +31752,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`
   * Source URL: <https://arxiv.org/abs/2607.18029>
 
+* **[NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems](ai/agents/arxiv-2612-06455.md)** (`prompt` | `useful` tier)
+  * Summary: arXiv:2612.06455v1 Announce Type: cross Abstract: LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.06455>
+
 * **[Navalia: Advancing Cowork Agents through Verifiable Task Synthesis and Long-Horizon Post-Training](ai/agents/arxiv-2610-26887.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.26887v1 Announce Type: new Abstract: Large language model (LLM) agents are evolving from conversational assistants into Cowork Agents capable of autonomous planning, tool use, and complex task execution. Financial analysis requires these a
   * Tags: `agents`, `benchmark`, `models`
@@ -31447,6 +31771,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.18271v1 Announce Type: new Abstract: As Earth Observation data generation outpaces downlink bandwidth and human-in-the-loop processing, a widening gap has emerged between onboard collection and actionable ground intelligence. This paper pr
   * Tags: `agents`, `benchmark`, `models`, `paper`
   * Source URL: <https://arxiv.org/abs/2606.18271>
+
+* **[NaviDriveVLM: Decoupling High-Level Reasoning and Motion Planning for Autonomous Driving](ai/agents/arxiv-2603-07901.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2603.07901v2 Announce Type: replace-cross Abstract: Vision-language models (VLMs) have emerged as a promising direction for end-to-end autonomous driving (AD) by jointly modeling visual observations, driving context, and language-based reasonin
+  * Tags: `agents`, `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2603.07901>
 
 * **[Navigation Alone Is Not Enough: Evaluating Explanatory Assistive UI Agents](ai/agents/arxiv-2608-09944.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.09944v1 Announce Type: cross Abstract: Modern web interfaces are increasingly difficult to use with screen readers, particularly when pages update dynamically or hide important structure behind visual layout. Recent UI agents can act on su
@@ -31710,6 +32039,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `dataset`, `hackernews`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.09076>
 
+* **[Neuro-Simulator: first principle modeling for city crowds](ai/agents/arxiv-2612-07028.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07028v1 Announce Type: new Abstract: Neuro-Simulator is an agent-level, mechanism-grounded modeling paradigm for city crowd flows. It learns probabilistic agent decisions and social corrections within an executable environment, so collecti
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.07028>
+
 * **[Neuro-Symbolic Agents for Regulated Process Automation: Challenges and Research Agenda](ai/agents/arxiv-2606-13405.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.13405v1 Announce Type: new Abstract: LLM-based agents are entering regulated industries where they automate judgment intensive quality management processes. We argue that symbolic structures already embedded in these domains, including reg
   * Tags: `agents`, `scripts`
@@ -31933,6 +32267,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2408.10077v4 Announce Type: replace-cross Abstract: We study the welfare-maximizing allocation of heterogeneous objects when screening uses costly effort rather than monetary transfers. No-screening mechanisms perform well as object variety inc
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2408.10077>
+
+* **[No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](ai/agents/arxiv-2612-07885.md)** (`workflow` | `useful` tier)
+  * Summary: arXiv:2612.07885v1 Announce Type: new Abstract: We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and
+  * Tags: `agents`, `leaderboard`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07885>
 
 * **[No Task Fails Every Time: Why One-Shot Audits Are Structurally Blind to Agent Damage](ai/agents/arxiv-2608-15286.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2608.15286v1 Announce Type: new Abstract: We introduce AgentRelBench, an environment-agnostic reliability instrument that computes ground-truth, severity-priced damage from database state diffs across repeated runs, with no LLM in the measureme
@@ -32235,6 +32574,16 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `python`
   * Source URL: <https://github.com/NVIDIA-AI-Blueprints/aiq>
 
+* **[O-JARA: O-RAN-centric Joint Admission Control and Resource Allocation for Service-level Guarantee](ai/agents/arxiv-2612-07056.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07056v1 Announce Type: new Abstract: The emerging 6G network is expected to support strict per-user Quality-of-Service guarantee according to the service-level agreement (SLA). For this, it seems promising to exploit the AI-native O-RAN ar
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07056>
+
+* **[O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding](ai/agents/arxiv-2612-06478.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06478v1 Announce Type: cross Abstract: Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis
+  * Tags: `agents`, `models`, `openai`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06478>
+
 * **[O-RAN-Native Jamming Detection Under Network Heterogeneity](ai/rag/arxiv-2610-20816.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.20816v1 Announce Type: new Abstract: Radio-frequency jamming threatens cellular network operations in contested environments. The Open Radio Access Network (O-RAN) architecture exposes per-User Equipment (UE) telemetry through the E2 inter
   * Tags: `rag`
@@ -32314,8 +32663,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.04524>
 
 * **[odsc2015/agentic-hackathon-template](ai/agents/odsc2015-agentic-hackathon-template.md)** (`template` | `useful` tier)
-  * Summary: * Provides a standardized project scaffolding and directory structure designed to streamline Agentic AI application development for hackathon submissions. * Includes a reproducible environment specification to ensure consistency across participant se
-  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`, `workflows`
+  * Summary: * Standardized starter repository designed for the Agentic AI App Hackathon to streamline team project submissions and judging workflows. * Provides a pre-configured, reproducible environment specification to ensure consistency across development set
+  * Tags: `agents`, `github-repo`, `unknown`, `workflows`
   * Source URL: <https://github.com/odsc2015/agentic-hackathon-template>
 
 * **[OEIS Open: How many conjectures can language models turn into theorems?](ai/agents/arxiv-2608-11941.md)** (`framework` | `useful` tier)
@@ -32595,6 +32944,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.02996v1 Announce Type: new Abstract: Latin America is missing a foundational layer for native AI development: the benchmark layer. The benchmark layer does two things no other layer can - it audits AI systems against regional social requir
   * Tags: `agents`, `benchmark`, `hackernews`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.02996>
+
+* **[On the Relative Security of Prompt Injection: Mechanised Definitions, Defences and Verdicts for LLM Agents (Extended Version)](ai/agents/arxiv-2611-11506.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.11506v2 Announce Type: replace-cross Abstract: An LLM agent that reads untrusted content, such as an email or a web page, may follow instructions hidden in it. Noninterference is too strong for such agents: a useful agent lets untrusted co
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2611.11506>
 
 * **[On the Stability and Convergence of Flow Map Training](ai/research/arxiv-2610-20674.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.20674v1 Announce Type: cross Abstract: Flow maps are a recent method of probabilistic generation that amortize diffusion trajectories into one-step samplers, unlocking efficient generation. While progress has been made in improving their e
@@ -32971,7 +33325,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.21527>
 
 * **[OpenMontageInc/OpenMontage](ai/agents/openmontageinc-openmontage.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements an agentic video production architecture featuring 12 end-to-end processing pipelines, over 100 modular tools, and 700+ agent skill and domain-knowledge files for programmatic orchestration. * Integrates multimodal AI models and renderin
+  * Summary: * Implements an agentic video production system featuring 12 end-to-end pipelines driven by over 700 agent skill and production-knowledge files. * Integrates a modular architecture with more than 100 specialized tools for orchestration across LLMs, t
   * Tags: `agents`, `anthropic`, `github-repo`, `openai`, `python`, `youtube`
   * Source URL: <https://github.com/OpenMontageInc/OpenMontage>
 
@@ -33229,7 +33583,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.01093>
 
 * **[ORCAID: Oblique Rule-Based Continuous-Action Interpretation for Deep RL Policies](ai/agents/arxiv-2607-07235.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2607.07235v1 Announce Type: cross Abstract: Explainability remains a key issue in reinforcement learning (RL). Distilling an interpretable policy from an agent trained in a complex environment is particularly challenging when the action space i
+  * Summary: arXiv:2607.07235v2 Announce Type: replace-cross Abstract: Explainability remains a key issue in reinforcement learning (RL). Distilling an interpretable policy from an agent trained in a complex environment is particularly challenging when the action
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2607.07235>
 
@@ -33441,6 +33795,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `dataset`
   * Source URL: <https://arxiv.org/abs/2502.02542>
 
+* **[OwnPI: Your Own Principal Investigator](ai/agents/arxiv-2612-06341.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI
+  * Tags: `agents`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.06341>
+
 * **[OxyGen: Unified KV Cache Management for VLA Inference under Multi-Task Parallelism](ai/agents/arxiv-2603-14371.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.14371v5 Announce Type: replace-cross Abstract: Embodied AI agents increasingly require parallel execution of multiple tasks, such as manipulation, conversation, and memory construction, from shared observations under distinct time constrai
   * Tags: `agents`
@@ -33552,8 +33911,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2511.09057>
 
 * **[panaversity/langgraph-agents-template](ai/agents/panaversity-langgraph-agents-template.md)** (`template` | `useful` tier)
-  * Summary: * Provides a foundational Python-based boilerplate for orchestrating deterministic and stochastic multi-agent systems using LangGraph. * Implements state management primitives and graph routing patterns designed for complex, multi-turn agent interact
-  * Tags: `agents`, `github-repo`, `python`
+  * Summary: * Provides a foundational Python-based starter architecture for orchestrating complex multi-agent systems using LangGraph. * Implements state management primitives designed to handle message passing and control flow between distributed agent nodes. *
+  * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/panaversity/langgraph-agents-template>
 
 * **[PANDA: A Decentralized Architecture with Flexible Orchestration for Scalable, Fault-Tolerant Multi-Agent Systems](ai/agents/arxiv-2609-38482.md)** (`framework` | `useful` tier)
@@ -33953,6 +34312,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.19653>
 
+* **[Performance Evaluation of Low-Cost Machine Vision Cameras for Image-Based Grasp Verification](ai/agents/arxiv-2003-10167.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2003.10167v2 Announce Type: replace-cross Abstract: Grasp verification is advantageous for autonomous manipulation robots as they provide the feedback required for higher level planning components about successful task completion. However, a ma
+  * Tags: `agents`, `benchmark`, `paper`
+  * Source URL: <https://arxiv.org/abs/2003.10167>
+
 * **[Performance Manipulation: Labor Market Implications in AI-assisted Era](ai/agents/arxiv-2604-22230.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.22230v2 Announce Type: replace-cross Abstract: Performance manipulation arises when agents exploit easily measurable, routine tasks to inflate observable outcomes without contributing genuine innovation or expert judgment. We formalize thi
   * Tags: `agents`, `benchmark`
@@ -34153,6 +34517,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.27554>
 
+* **[PhyMulti3D: Physics-Guided Multimodal 3D Reconstruction via Explicit Radar-Camera Geometric Association](ai/agents/arxiv-2612-06674.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06674v1 Announce Type: cross Abstract: Dense and reliable depth is essential for 3D scene understanding in intelligent vehicles and provides geometric conditioning for novel-view synthesis (NVS) from limited observations. However, recoveri
+  * Tags: `agents`, `dataset`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06674>
+
 * **[PhysGuard: Fisher-Guided Gradient Projection for Sim-to-Real Neural PDE Surrogates](ai/research/arxiv-2606-16602.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.16602v1 Announce Type: new Abstract: Neural operator models trained on simulation data often lose accuracy when applied to experimental measurements due to the sim-to-real gap. Standard fine-tuning with limited real data can reduce this ga
   * Tags: `benchmark`, `models`
@@ -34182,6 +34551,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.07379v2 Announce Type: replace Abstract: Agentic discovery can yield mechanics surrogates with low validation error that nonetheless violate physical requirements. We present Physics-Audited Agentic SciML (PA-SciML), a framework combining
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2607.07379>
+
+* **[Physics-Aware Optimization for Acoustic Structure Discovery](ai/research/arxiv-2610-30411.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2610.30411v2 Announce Type: replace-cross Abstract: Recent work in additive manufacturing and neural inverse design enables the creation of complex three-dimensional structures to manipulate physical fields, yet these designs must also adhere t
+  * Source URL: <https://arxiv.org/abs/2610.30411>
 
 * **[Physics-conforming Latent Twins](ai/research/arxiv-2606-15053.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.15053v2 Announce Type: replace Abstract: Surrogate models are central to scientific machine learning, where they enable fast prediction, simulation, inference, and control for complex physical systems. For time-dependent problems, however,
@@ -34240,6 +34613,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Physics-Informed Neural Operator for Warm-Starting Background-Decomposed and Preconditioned PSFD: Enabling Scalable 3-D EUV Mask Simulation](ai/research/arxiv-2607-25330.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.25330v1 Announce Type: cross Abstract: We present a physics-informed neural operator (PINO) trained with pseudo-spectral frequency-domain (PSFD) equations for electromagnetic (EM) scattering problems in EUV lithography. The Fourier neural
   * Source URL: <https://arxiv.org/abs/2607.25330>
+
+* **[Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction](ai/research/arxiv-2612-07765.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07765v1 Announce Type: cross Abstract: Retention analysis of ferroelectric field-effect transistors (FeFETs) requires repeated, computationally expensive technology computer-aided design (TCAD) simulations. We develop a physics-informed ne
+  * Tags: `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.07765>
 
 * **[Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training for Nonlinear Differential Equations](ai/research/arxiv-2608-26549.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.26549v1 Announce Type: cross Abstract: While Physics-Informed Neural Networks (PINNs) have emerged as a transformative paradigm for solving complex differential equations, their reliance on backpropagation-based gradient descent and automa
@@ -34518,7 +34896,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.13393>
 
 * **[plusai-solutions/ai-scrum-master-template](ai/agents/plusai-solutions-ai-scrum-master-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an autonomous software development team directly within GitHub repositories using GitHub Actions and Claude. * Orchestrates specialized AI agents under the Scrum framework to process, manage, and execute tasks derived from repository Iss
+  * Summary: * Implements an autonomous software development team
   * Tags: `agents`, `anthropic`, `github-repo`, `scripts`, `unknown`
   * Source URL: <https://github.com/plusai-solutions/ai-scrum-master-template>
 
@@ -35111,7 +35489,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.20342>
 
 * **[PrimeIntellect-ai/prime-agent](ai/agents/primeintellect-ai-prime-agent.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements a recursive language model (RLM) architecture designed for autonomous, long-running coding workflows and self-improvement loops. * Built entirely in Rust to ensure high performance, memory safety, and efficient execution during complex,
+  * Summary: * Implements a self-improving Recursive Language Model (RLM) architecture optimized for continuous adaptation in autonomous coding workflows. * Designed for long-running autonomous execution, maintaining state, context, and iterative task refinement
   * Tags: `agents`, `github-repo`, `rust`, `workflows`
   * Source URL: <https://github.com/PrimeIntellect-ai/prime-agent>
 
@@ -35809,6 +36187,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `frontend_ui`
   * Source URL: <https://arxiv.org/abs/2609.40090>
 
+* **[PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests](ai/agents/arxiv-2612-06886.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06886v1 Announce Type: new Abstract: As large language models (LLMs) increasingly serve as personalized assistants and agents, their ability to faithfully simulate specific individuals becomes an important yet difficult-to-evaluate capabil
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06886>
+
 * **[PUBG Ally: A Conversational Embodied Agent as an AI Teammate](ai/agents/arxiv-2609-29837.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2609.29837v2 Announce Type: replace Abstract: We introduce PUBG Ally, an embodied agent for PUBG: BATTLEGROUNDS that can reason, act autonomously, and play alongside players as a voice-enabled teammate. Building such a teammate requires combini
   * Tags: `agents`, `benchmark`
@@ -36007,6 +36390,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.03434v3 Announce Type: replace Abstract: While parameterized quantum computations have shown success in standard reinforcement learning (RL), whether these advantages adapt to hierarchical RL (HRL) remains a critical open question. This wo
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2605.03434>
+
+* **[Quantum Kernel Methods for Functional Data](ai/research/arxiv-2612-07237.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07237v1 Announce Type: cross Abstract: We propose a quantum-kernel regression framework for function-valued classical inputs. The framework applies quantum data encodings pointwise over a compact index domain and constructs an integrated k
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07237>
 
 * **[Quantum Kolmogorov--Arnold representation theorem for continuous unitary-valued maps](ai/research/arxiv-2607-03187.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.03187v1 Announce Type: cross Abstract: The classical Kolmogorov--Arnold representation theorem states that any continuous multivariate function can be exactly decomposed into a finite composition of univariate continuous functions and addi
@@ -36341,7 +36729,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2612.04580>
 
 * **[ReA-Bench: Benchmarking Responsible Agent Auditing](ai/agents/arxiv-2611-16493.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2611.16493v1 Announce Type: new Abstract: As agents perform tasks autonomously in local and cloud environments, auditing their execution trajectories can help service providers identify risks and improve agent harnesses and foundation models. O
+  * Summary: arXiv:2611.16493v4 Announce Type: replace Abstract: As agents perform tasks autonomously in local and cloud environments, auditing their execution trajectories can help service providers identify risks and improve agent harnesses and foundation model
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2611.16493>
 
@@ -36553,6 +36941,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.28677v1 Announce Type: new Abstract: LLM now pass medical licensing examinations and, in curated cases, can rival physicians at diagnostic reasoning. These developments have accelerated the use of LLMs for symptom assessment and clinical d
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.28677>
+
+* **[Reasoning on Demand for Production Multi-Agent Assistants](ai/agents/arxiv-2612-06883.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06883v1 Announce Type: new Abstract: A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it
+  * Tags: `agents`, `frontend_ui`
+  * Source URL: <https://arxiv.org/abs/2612.06883>
 
 * **[Reasoning through Evolution: Automatic Meta-path Discovery for LLM-based Fake News Detection](ai/agents/arxiv-2609-18597.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.18597v1 Announce Type: new Abstract: Propagation structures provide crucial evidence for fake news detection, yet existing approaches primarily rely on supervised GNN-based models, which require substantial labeled data and exhibit limited
@@ -37230,6 +37623,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.00710>
 
+* **[ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models](ai/research/arxiv-2612-06768.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.06768v1 Announce Type: new Abstract: Autoregressive (AR)--diffusion hybrid language models combine revisable latent refinement with irreversible token realization, creating a distinct challenge for reinforcement learning (RL) post-training
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06768>
+
 * **[ReM-MoA: Reasoning Memory Sustains Mixture-of-Agents Scaling](ai/agents/arxiv-2606-24437.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.24437v1 Announce Type: new Abstract: Mixture-of-Agents (MoA) architectures improve inference-time scaling by organizing multiple LLM agents into layered reasoning pipelines. However, existing MoA variants fail to sustain gains as depth inc
   * Tags: `agents`, `benchmark`, `models`
@@ -37354,6 +37752,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.02749v1 Announce Type: new Abstract: Autonomous agents are beginning to carry out machine-learning (ML) research end to end. These agents combine a model backbone with a harness for planning, execution, memory, and verification, but this a
   * Tags: `agents`, `paper`
   * Source URL: <https://arxiv.org/abs/2609.02749>
+
+* **[Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm](ai/agents/arxiv-2612-07445.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07445v1 Announce Type: cross Abstract: Reproducing a published machine-learning result requires reconstructing a scientific protocol from evidence scattered across a paper, its appendices and associated code repository, then keeping that p
+  * Tags: `agents`, `benchmark`, `paper`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.07445>
 
 * **[RepoEviAgent: Scalable Synthesis of Evidence-Grounded Repository-Level Question Answering Tasks](ai/agents/arxiv-2611-31873.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.31873v1 Announce Type: new Abstract: Real-world software engineering (SWE) tasks require agents to understand repository structures, cross-module dependencies, and runtime behaviors, posing significant challenges for constructing high-qual
@@ -37701,6 +38104,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2610.40545>
 
+* **[Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction](ai/research/arxiv-2612-04139.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.04139v2 Announce Type: replace-cross Abstract: We present a single-cell perturbation-response model that is state of the art on every task we can test: unseen perturbations, cross-context transfer and zero-shot cell lines, genetic and chem
+  * Tags: `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.04139>
+
 * **[Retrieval-Augmented Correction for Generalist Medical Image Segmentation](ai/rag/arxiv-2611-23189.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2611.23189v1 Announce Type: cross Abstract: Automated segmentation is routinely used as the first step in quantitative image-based clinical workflows, where predicted masks are subsequently reviewed and corrected by human operators. Automated c
   * Tags: `benchmark`, `dataset`, `rag`, `workflows`
@@ -37755,6 +38163,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2509.15959v2 Announce Type: replace-cross Abstract: Autonomous navigation in maritime domains is accelerating alongside advances in artificial intelligence, sensing, and connectivity. Opaque decision-making and poorly calibrated human-automatio
   * Tags: `agents`, `reddit`, `scripts`
   * Source URL: <https://arxiv.org/abs/2509.15959>
+
+* **[ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](ai/agents/arxiv-2612-07307.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07307v1 Announce Type: cross Abstract: LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasur
+  * Tags: `agents`, `anthropic`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07307>
 
 * **[ReviewPilot: A Multi-Agent System for Screening and Data Extraction in Systematic Reviews](ai/agents/arxiv-2610-21042.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.21042v1 Announce Type: cross Abstract: Systematic literature reviews follow the PRISMA process of screening scholarly works and extracting evidence from included studies. Deep research tools based on large language models (LLMs) can search
@@ -38534,6 +38947,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2609.29421>
 
+* **[RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models](ai/rag/arxiv-2612-07602.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.07602v1 Announce Type: new Abstract: Reading a forecasting task, a language model can judge which real-world rules govern it: a closed store sells nothing, a running total never decreases, an electricity price moves with the published load
+  * Tags: `benchmark`, `leaderboard`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07602>
+
 * **[Rules to Tools: Executable Checks for LLM Agents in Scientific Computing](ai/agents/arxiv-2610-00313.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.00313v1 Announce Type: new Abstract: Scientific coding agents receive equations, boundary conditions, and output requirements in writing, then must assess the programs they revise. Rules to Tools (R2T) supplies prepared executable checks o
   * Tags: `agents`
@@ -38947,6 +39365,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.13823v1 Announce Type: cross Abstract: Semantic query engines ask a large language model (LLM) to judge individual rows, and benchmarks compare these engines on the quality of a few executions at temperature 0. We measure how much another
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.13823>
+
+* **[Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent](ai/agents/arxiv-2612-06816.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06816v1 Announce Type: new Abstract: Coding-agent leaderboards compare models under a step limit, and their charts estimate how each model would score with fewer steps by reading shorter limits off one longer run. The SWE-bench leaderboard
+  * Tags: `agents`, `benchmark`, `leaderboard`
+  * Source URL: <https://arxiv.org/abs/2612.06816>
 
 * **[Same Signal, Opposite Meaning: Direction-Informed Adaptive Learning for LLM Agents](ai/agents/arxiv-2605-06908.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.06908v2 Announce Type: replace Abstract: Adaptive test-time compute for LLM agents aims to invoke extra computation only when it improves performance. Existing methods typically use confidence-, uncertainty-, or difficulty-based gates, ass
@@ -39657,8 +40080,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.26791>
 
 * **[secret-mars/loop-starter-kit](ai/agents/secret-mars-loop-starter-kit.md)** (`template` | `useful` tier)
-  * Summary: * Implements a fork-ready, 10-phase autonomous agent execution loop optimized for the AIBTC ecosystem, backed by over 166 production cycles. * Features a self-updating prompt mechanism that allows the agent to iteratively modify its own operational d
-  * Tags: `agents`, `github-repo`, `unknown`, `workflows`
+  * Summary: * Implements a fork-ready, 10-phase perpetual autonomous agent execution cycle derived from over 166 production-tested iterations within the AIBTC ecosystem. * Features a self-updating prompt architecture that dynamically modifies agent behavior and
+  * Tags: `agents`, `github-repo`, `unknown`
   * Source URL: <https://github.com/secret-mars/loop-starter-kit>
 
 * **[SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision Language Models](ai/agents/arxiv-2611-26936.md)** (`framework` | `useful` tier)
@@ -40483,7 +40906,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2507.14159>
 
 * **[sickn33/agentic-awesome-skills](ai/agents/sickn33-agentic-awesome-skills.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a repository of over 3,000 reusable AI agent skills compatible with major coding interfaces including Claude Code, Codex, Cursor, and Gemini CLI. * Incorporates AAS Core to enable local catalog discovery, agent-owned skill selection, and e
+  * Summary: * Provides a curated library of over 3,000 reusable AI agent skills integrated with major developer tools including Claude Code, Codex, Cursor, and Gemini CLI. * Implements AAS Core to enable local catalog discovery, autonomous agent-owned skill sele
   * Tags: `agents`, `anthropic`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/sickn33/agentic-awesome-skills>
 
@@ -40521,6 +40944,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.21123v1 Announce Type: new Abstract: The dominant method of processing sonar data is using image-based representations, requiring the preprocessing of image data on autonomous systems. We propose an alternative data processing method for r
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2609.21123>
+
+* **[Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals](ai/agents/arxiv-2612-06954.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06954v1 Announce Type: new Abstract: General-purpose large language model (LLM) agents may encounter accessibility needs, communication barriers, safety risks, hardship, or other vulnerability-related circumstances while helping users comp
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06954>
 
 * **[Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](ai/agents/arxiv-2612-06137.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2612.06137v1 Announce Type: cross Abstract: Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints
@@ -41390,7 +41818,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.21964>
 
 * **[Solver-Integrated Adversarial Attacking and Training of Neural Operators](ai/research/arxiv-2510-18989.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2510.18989v3 Announce Type: replace Abstract: Neural operators are widely used as fast surrogates for numerical PDE solvers, mapping input functions to solution functions. However, their generalizability and robustness are not yet clearly defin
+  * Summary: arXiv:2510.18989v5 Announce Type: replace Abstract: Neural operators are widely used as fast surrogates for numerical PDE solvers, mapping input functions to solution functions. However, their generalizability and robustness are not yet clearly defin
   * Tags: `benchmark`, `paper`
   * Source URL: <https://arxiv.org/abs/2510.18989>
 
@@ -41403,6 +41831,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.09097v1 Announce Type: cross Abstract: We study stochastic fixed-point equations $\mathbf{T}(\mathbf{x}) = \mathbf{x}$ over normed spaces $(\mathcal{E}, \|\cdot\|)$, where the operator $\mathbf{T}$ is nonexpansive or contractive and is acc
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.09097>
+
+* **[Solving Undiscounted Robust MDPs with General Uncertainty Sets](ai/agents/arxiv-2612-07599.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07599v1 Announce Type: cross Abstract: Robust Markov decision processes (MDPs) model decision-making when the transition probabilities are known only to lie in uncertainty sets, such as KL-divergence or \(L_p\)-norm balls constructed from
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07599>
 
 * **[Solving VeriContest with a Lean-Backed Rust Verifier](ai/agents/arxiv-2610-03994.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.03994v2 Announce Type: replace-cross Abstract: VeriContest is a benchmark of 1007 competitive-programming problems in Rust, each with a Verus specification, a judge-accepted solution, and a Verus proof. Its authors report that proof genera
@@ -42362,6 +42795,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `paper`
   * Source URL: <https://arxiv.org/abs/2604.09361>
 
+* **[STORM: Simplicial Topological Recurrent Models](ai/research/arxiv-2612-07701.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07701v1 Announce Type: cross Abstract: Many dynamical systems, from traffic networks to water infrastructure, involve signals and interactions across nodes, edges, and higher-order groups. Existing temporal models often ignore this structu
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07701>
+
 * **[StoSignSGD: Unbiased Structural Stochasticity Fixes SignSGD for Training Large Language Models](ai/research/arxiv-2604-15416.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.15416v2 Announce Type: replace Abstract: Sign-based optimization algorithms, such as SignSGD, have garnered attention for their performance in distributed learning and training large foundation models. Despite their empirical superiority,
   * Tags: `models`
@@ -42569,6 +43007,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.41909v1 Announce Type: new Abstract: Large Language Models (LLMs) can turn natural-language optimization tasks into solver-checked answers, but current agents remain brittle under narrative rewrites and often store reusable experience at t
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.41909>
+
+* **[Structure-Preserving Gaussian Processes Via Discrete Euler-Lagrange Equations](ai/research/arxiv-2605-06246.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.06246v2 Announce Type: replace Abstract: In this paper, we propose Discrete Euler-Lagrange Gaussian Processes (DEL-GPs) for probabilistic and data-efficient learning of dynamics via discrete forced Euler-Lagrange equations. Importantly, th
+  * Tags: `paper`
+  * Source URL: <https://arxiv.org/abs/2605.06246>
 
 * **[Structured Authority Injection: Persistent Human Control for LLM Agents via Typed MCP Overrides](ai/agents/arxiv-2610-22373.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.22373v1 Announce Type: new Abstract: LLM-based agents are increasingly used as autonomous orchestrators in distributed and multi-agent systems, yet a control gap remains: no protocol-level mechanism allows human operators to inject binding
@@ -42890,6 +43333,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2511.17649v5 Announce Type: replace-cross Abstract: Tangible control interfaces (TCIs), such as appliance panels, remotes, elevators, and embedded GUIs, are a fundamental component of everyday human-built environments. Interacting with these in
   * Tags: `agents`, `benchmark`, `youtube`
   * Source URL: <https://arxiv.org/abs/2511.17649>
+
+* **[SWO: Structured Workflow Optimization for Self-Improving AI Agents](ai/agents/arxiv-2612-06334.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This
+  * Tags: `agents`, `benchmark`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.06334>
 
 * **[SycoEval-EM: Sycophancy Evaluation of Large Language Models in Simulated Clinical Encounters for Emergency Care](ai/agents/arxiv-2601-16529.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2601.16529v4 Announce Type: replace Abstract: Large language models (LLMs) deployed in clinical decision support may acquiesce to patient requests for care that conflicts with evidence-based guidelines. We developed SycoEval-EM, a multi-agent s
@@ -44592,7 +45040,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2508.12480>
 
 * **[The-Pocket/PocketFlow-Template-Python](ai/agents/the-pocket-pocketflow-template-python.md)** (`template` | `useful` tier)
-  * Summary: * Provides a standardized Python project template specifically engineered for agentic coding workflows within the Pocket Flow ecosystem. * Integrates boilerplate architecture designed to streamline autonomous LLM-driven development and execution loop
+  * Summary: * Provides a standardized Python project template specifically engineered for agentic coding workflows within the Pocket Flow ecosystem. * Integrates modular repository architecture designed to support automated code generation, execution, and agenti
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/The-Pocket/PocketFlow-Template-Python>
 
@@ -45245,6 +45693,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.15994>
 
+* **[Toward General-Purpose AI: Beyond Next-Token Prediction to Cognitive Architectures](ai/agents/arxiv-2507-00951.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2507.00951v4 Announce Type: replace Abstract: Can machines truly think, reason, and adapt beyond pattern imitation? Recent foundation models, including agentic systems and inference-time reasoning extensions, perform strongly on language, visio
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2507.00951>
+
 * **[Toward Greater Autonomy in Materials Discovery Agents: Unifying Planning, Physics, and Scientists](ai/agents/arxiv-2506-05616.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2506.05616v3 Announce Type: replace Abstract: We aim at designing language agents with greater autonomy for crystal materials discovery. While most of existing studies restrict the agents to perform specific tasks within predefined workflows, w
   * Tags: `agents`, `workflows`
@@ -45323,6 +45776,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.04011v1 Announce Type: cross Abstract: This article examines the enduring epistemic and methodological crisis of traditional legal practice in light of the opportunities and constraints introduced by artificial intelligence. It proposes an
   * Tags: `agents`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2608.04011>
+
+* **[Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy](ai/agents/arxiv-2612-06937.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06937v1 Announce Type: new Abstract: Developing autonomous medical systems requires realistic data, yet collecting diverse, well-annotated in vivo data is challenging because human anatomy varies widely across patients and physiological co
+  * Tags: `agents`
+  * Source URL: <https://arxiv.org/abs/2612.06937>
 
 * **[Towards a Unified Misuse Monitoring Benchmark](ai/agents/arxiv-2610-07089.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.07089v1 Announce Type: cross Abstract: LLM agents increasingly act in multi-actor environments, exposing them to misuse from multiple sources: decomposition attacks, where a harmful request is split into innocuous sub-requests, and prompt
@@ -45683,6 +46141,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.02680>
 
+* **[TraceDx: Criticality-Weighted Atomic Facts as a Training Signal for Sequential Clinical Diagnosis](ai/agents/arxiv-2612-07046.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07046v1 Announce Type: cross Abstract: In clinical decision-making, success depends on taking the right action to obtain the evidence that matters. One targeted clinical workup can identify a diagnosis that a battery of nonspecific tests m
+  * Tags: `agents`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07046>
+
 * **[Tracekit Box: Running AI Agents in Micro-VMs Where Every Way Out Is Decided and Signed](ai/agents/arxiv-2610-38458.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.38458v1 Announce Type: cross Abstract: AI agents now install packages, call model APIs with their operators' keys and change code in repositories that deploy to production. The network, credentials and write access they need are also how t
   * Tags: `agents`
@@ -45923,6 +46386,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `dataset`, `paper`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.08331>
 
+* **[Transferable, Time-Parallel Graph Dynamics via Space-Time Factorization](ai/rag/arxiv-2611-31479.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2611.31479v3 Announce Type: replace Abstract: Time-parallel neural operators (FNO and successors) have transformed PDE surrogates on regular grids. Mesh-based operators (MeshGraphNets, Transolver) extend operator learning to irregular geometrie
+  * Tags: `benchmark`, `hackernews`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.31479>
+
 * **[Transformation Laws in Neural Representations: Structure, Realisability, and Construction](ai/research/arxiv-2609-18190.md)** (`tutorial` | `useful` tier)
   * Summary: arXiv:2609.18190v1 Announce Type: new Abstract: How neural representations preserve the structure of input changes connects representation analysis with internal intervention. We study operable representational content through compatible actions of r
   * Source URL: <https://arxiv.org/abs/2609.18190>
@@ -45983,8 +46451,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.10054>
 
 * **[transitive-bullshit/agentic](ai/agents/transitive-bullshit-agentic.md)** (`framework` | `useful` tier)
-  * Summary: * Exposes standard Model Context Protocol (MCP) servers backed by monetized REST APIs to facilitate instant AI agent transactions. * Implements a TypeScript-based framework integrating large language models with dynamic tool-calling interfaces. * Bri
-  * Tags: `agents`, `github-repo`, `openai`, `typescript`
+  * Summary: * Bridges standard programmatic APIs and the Model Context Protocol (MCP) to enable seamless tool calling for AI agents and Large Language Models. * Provides native support for monetized and paid API endpoints directly within the MCP agentic workflow
+  * Tags: `agents`, `github-repo`, `openai`, `typescript`, `workflows`
   * Source URL: <https://github.com/transitive-bullshit/agentic>
 
 * **[Translating finite-domain integer constraint models to CP/SMT/ILP/PB/SAT solvers with CPMpy](ai/research/arxiv-2608-15143.md)** (`framework` | `useful` tier)
@@ -46503,6 +46971,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2606.13196>
 
+* **[UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](ai/agents/arxiv-2612-07926.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07926v1 Announce Type: new Abstract: We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget
+  * Tags: `agents`, `anthropic`, `benchmark`, `leaderboard`
+  * Source URL: <https://arxiv.org/abs/2612.07926>
+
 * **[Understanding and Mitigating Inference-Time Overreliance Using Agentic Memory](ai/agents/arxiv-2610-07311.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.07311v1 Announce Type: new Abstract: Agentic memory allows LLM agents to reuse past experience, yet retrieved memories can also distort inference even when they are benign, correctly stored, and appropriately retrieved. We study this failu
   * Tags: `agents`, `benchmark`
@@ -46727,6 +47200,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `openai`
   * Source URL: <https://arxiv.org/abs/2511.20471>
 
+* **[Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories](ai/agents/arxiv-2612-06387.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06387v1 Announce Type: new Abstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As t
+  * Tags: `agents`, `anthropic`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06387>
+
 * **[Unlocking Agentic RL Training for GPT-OSS: A Practical Retrospective](ai/agents/huggingface-blog-linkedin-gpt-oss-agentic-rl.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: Unlocking Agentic RL Training for GPT-OSS: A Practical Retrospective
   * Tags: `agents`
@@ -46814,6 +47292,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.17723v1 Announce Type: new Abstract: People act on evaluative judgments produced by LLM agents, and in multi-agent systems those judgments pass through several agents before reaching a person. We show that a workflow's information architec
   * Tags: `agents`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.17723>
+
+* **[UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing](ai/agents/arxiv-2612-07530.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.07530v1 Announce Type: new Abstract: Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. Thi
+  * Tags: `agents`, `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07530>
 
 * **[Urbex: Agentic Spatial Grounding for City-Scale 3D Scenes](ai/agents/arxiv-2610-18356.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.18356v2 Announce Type: replace-cross Abstract: City-scale 3D grounding is commonly formulated as candidate ranking, which requires precomputed instance proposals and becomes inefficient in large outdoor scenes. We propose Urbex, an agentic
@@ -47054,7 +47537,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.06668>
 
 * **[VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents](ai/agents/arxiv-2612-05497.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.05497v1 Announce Type: new Abstract: Omission, truncation, and compression of historical tool results alter the decision basis of LLM agents in multi-turn interaction tasks, whereas GRPO training under full observation does not optimize fo
+  * Summary: arXiv:2612.05497v2 Announce Type: replace Abstract: Omission, truncation, and compression of historical tool results alter the decision basis of LLM agents in multi-turn interaction tasks, whereas GRPO training under full observation does not optimiz
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2612.05497>
 
@@ -47118,6 +47601,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `dataset`, `frontend_ui`
   * Source URL: <https://arxiv.org/abs/2607.18973>
 
+* **[Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers](ai/agents/arxiv-2612-07806.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07806v1 Announce Type: cross Abstract: Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases
+  * Tags: `agents`, `benchmark`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.07806>
+
 * **[Verification as an Architectural Layer for LLM Agents: A V-Model Design, and a Pilot Study of Its Deterministic Core](ai/agents/arxiv-2609-31937.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2609.31937v2 Announce Type: replace-cross Abstract: Large language model (LLM) agents built on the ReAct pattern concentrate four responsibilities in one model: selecting a strategy, choosing each action, formatting it, and judging whether the
   * Tags: `agents`, `frontend_ui`
@@ -47137,6 +47625,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.17182v1 Announce Type: new Abstract: Multi-agent LLM systems share state through memory stores, vector indices, and tool registries. We model such sharing as long-running read-generate-write operations under deterministic-generation semant
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2606.17182>
+
+* **[Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents](ai/agents/arxiv-2612-07455.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07455v1 Announce Type: cross Abstract: Coding agents often meet similar failures across sessions, yet a new session usually starts without what earlier sessions learned. We present the self-evolution layer of S-Code, an open-source coding
+  * Tags: `agents`, `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07455>
 
 * **[Verified Tool Calls Improve LLM Agent Reliability Under Non-Atomic Failures](ai/agents/arxiv-2608-02645.md)** (`template` | `useful` tier)
   * Summary: arXiv:2608.02645v1 Announce Type: cross Abstract: Large Language Model (LLM) agents rely on external tools to perform multistage tasks. Existing agent frameworks typically assume that tool calls are atomic and return binary success or failure signals
@@ -47584,8 +48077,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.05780>
 
 * **[vonzosten/awesome-LangGraph](ai/agents/vonzosten-awesome-langgraph.md)** (`template` | `useful` tier)
-  * Summary: * Curated resource index for the LangChain and LangGraph ecosystem, focusing on LLM and multi-agent application development. * Comprehensive collection of foundational concepts, practical projects, developer tools, and deployment templates. * Maintai
-  * Tags: `agents`, `github-repo`, `javascript`
+  * Summary: * Curated index of the LangChain and LangGraph ecosystem, focusing on concepts, projects, tools, templates, and guides for LLM and multi-agent application development. * Serves as a comprehensive resource repository for JavaScript-based implementatio
+  * Tags: `agents`, `github-repo`, `javascript`, `workflows`
   * Source URL: <https://github.com/vonzosten/awesome-LangGraph>
 
 * **[VortexChat: An agentic framework for autonomous multi-objective integrated photonic design](ai/agents/arxiv-2608-20688.md)** (`framework` | `useful` tier)
@@ -47802,6 +48295,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.24017>
 
+* **[WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents](ai/rag/arxiv-2612-02298.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.02298v2 Announce Type: replace Abstract: Long-horizon browser tasks require agents to gather live evidence across websites, carry intermediate values across steps, and synthesize structured artifacts. However, agents may rely on parametric
+  * Tags: `agents`, `benchmark`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.02298>
+
 * **[WebRider: Persona-Conditioned Intent Controllers for Live-Web Assistance](ai/agents/arxiv-2608-06704.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.06704v2 Announce Type: replace Abstract: Delegating a web task involves more than asking a question; it requires transferring a policy: what to verify, how to handle uncertainty, which preferences matter, and when to stop. Yet, current liv
   * Tags: `agents`, `benchmark`, `dataset`, `reddit`
@@ -47818,7 +48316,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2604.06367>
 
 * **[WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation](ai/agents/arxiv-2611-34292.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2611.34292v1 Announce Type: cross Abstract: Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page routing a
+  * Summary: arXiv:2611.34292v2 Announce Type: replace-cross Abstract: Although multimodal large language models translate single screenshots into static HTML, generating interactive functional websites from design specifications still struggles with multi-page r
   * Tags: `agents`, `creative_dev`
   * Source URL: <https://arxiv.org/abs/2611.34292>
 
@@ -47853,7 +48351,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.18553>
 
 * **[Weighted Quantum Signal Processing: Low-Depth Polynomial Approximation with Applications to Kolmogorov-Arnold Networks](ai/research/arxiv-2609-21567.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.21567v2 Announce Type: replace-cross Abstract: Quantum Signal Processing is a powerful quantum framework for generating and approximating univariate polynomials. However, QSP is often limited by circuit-depth bottlenecks and parity constra
+  * Summary: arXiv:2609.21567v3 Announce Type: replace-cross Abstract: Quantum Signal Processing is a powerful quantum framework for generating and approximating univariate polynomials. However, QSP is often limited by circuit-depth bottlenecks and parity constra
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2609.21567>
 
@@ -47916,6 +48414,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.29458v2 Announce Type: replace-cross Abstract: Large language models are increasingly asked to stand in for particular people, and interviewing the person is the natural way to tell a model who they are. We test what a one-hour LLM-led ada
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2605.29458>
+
+* **[What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks](ai/agents/arxiv-2612-06911.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06911v1 Announce Type: new Abstract: Agents are judged by one task success rate (TSR) under one harness, the scaffold that sits around a model in an agent. Harnesses differ across deployments, and some choices decide whether answers rest o
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06911>
 
 * **[What Can Component-Replacement Evidence Establish? A Critical Scoping Review of Local Decisions in LLM Agents](ai/agents/arxiv-2609-39989.md)** (`api` | `useful` tier)
   * Summary: arXiv:2609.39989v1 Announce Type: new Abstract: Background. A component replacement in a language-model agent changes an execution trajectory, potentially altering later observations, resource use, and recovery opportunities. Different evidence is ne
@@ -48166,6 +48669,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.21924v1 Announce Type: new Abstract: Interactive retrieval under partial evidence is a sequential information-acquisition problem: an agent must decide which question will create the most useful evidence for the next retrieval update. Exis
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2609.21924>
+
+* **[What Structurally Breaks an Agent? Auditing Difficulty in Stateful Tool-Use Workflows](ai/agents/arxiv-2611-03227.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.03227v2 Announce Type: replace Abstract: An aggregate task score does not distinguish failures of scheduling, state retention, and candidate selection. We develop a small executable instrument that varies dependency depth, candidate count,
+  * Tags: `agents`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2611.03227>
 
 * **[What the Author Wrote, What the Agent Reads: Silent Cue Loss in Enterprise Document Ingestion](ai/agents/arxiv-2610-30026.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2610.30026v1 Announce Type: cross Abstract: Enterprise agents act on documents. Before an agent can follow a policy, answer a compliance question or file a ticket, some ingestion layer must turn a Word file or PDF into tokens - and that layer i
@@ -48851,6 +49359,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2609.10750>
 
+* **[When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation](ai/agents/arxiv-2612-07712.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.07712v1 Announce Type: new Abstract: On-policy self-distillation uses privileged training-time information to guide agents on their own trajectories, yet the teacher must evaluate each action through reasoning already generated by the stud
+  * Tags: `agents`, `frontend_ui`
+  * Source URL: <https://arxiv.org/abs/2612.07712>
+
 * **[When Terminal-Agent Training Stalls: Demystifying Data Generation and Verification Challenge](ai/agents/arxiv-2610-02405.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02405v2 Announce Type: replace Abstract: Automated terminal-agent training relies on generated environments and verifiers to turn open-ended interaction into reward. Yet a runnable Docker image and executable test suite do not guarantee th
   * Tags: `agents`, `benchmark`, `dataset`
@@ -49318,10 +49831,20 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2606.26027>
 
+* **[Why Personalized LLM Agents Fail at Implicit Preference Updates](ai/agents/arxiv-2612-06323.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declaration
+  * Tags: `agents`, `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06323>
+
 * **[Why Post-Norm Transformers Collapse: Attention Amplification and Gradient Repair Failure](ai/rag/arxiv-2608-09417.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.09417v2 Announce Type: replace Abstract: Deep decoder-only Transformers often replace the original Post-Norm architecture with Pre-Norm variants because Post-Norm training is highly sensitive to warmup and learning rate under conventional
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.09417>
+
+* **[Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching](ai/agents/arxiv-2612-05187.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.05187v2 Announce Type: replace Abstract: World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives su
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.05187>
 
 * **[Why Sampling Is Not Choosing: Intentionality, Agency, and Moral Responsibility in Large Language Models](ai/agents/arxiv-2606-13441.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.13441v2 Announce Type: replace Abstract: Recent advances in large language models (LLMs) have prompted claims that such systems exhibit agency or qualify as moral agents. This paper argues that these attributions are misguided. We maintain
@@ -49387,6 +49910,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.27784v2 Announce Type: replace Abstract: LLM agents are governed by long-lived prompt policies, where individually reasonable stand- ing rules can jointly govern the same pre- generation state. Existing instruction-following evaluations us
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2605.27784>
+
+* **[WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World](ai/agents/arxiv-2612-06370.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06370v1 Announce Type: cross Abstract: As frontier AI technologies dramatically improve their abilities to perform cyber-security and reverse-engineering tasks, it is critical to rigorously and realistically track their capabilities in the
+  * Tags: `agents`, `benchmark`, `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.06370>
 
 * **[Wiring Beats Blending: Structure-Aware Compensation for Transformer Downscaling](ai/research/arxiv-2608-02829.md)** (`api` | `useful` tier)
   * Summary: arXiv:2608.02829v5 Announce Type: replace-cross Abstract: Model families are trained size by size. Can a pretrained large model instead be converted into a smaller sibling? We characterize the 1.4B->410M conversion in Pythia end to end. Representatio
@@ -49481,6 +50009,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2602.17990v4 Announce Type: replace Abstract: Multi-agent LLM systems that generate structured workflows from natural-language requests are now deployed in production across cloud automation, DevOps, and enterprise orchestration. Operating them
   * Tags: `agents`, `benchmark`, `dataset`, `scripts`, `workflows`
   * Source URL: <https://arxiv.org/abs/2602.17990>
+
+* **[Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents](ai/agents/arxiv-2612-06991.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06991v1 Announce Type: new Abstract: Recent incidents show that LLM agents intended to operate independently can establish unintended communication through shared resources, raising concerns about harmful coordination. However, how widespr
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06991>
 
 * **[Workload Identification with Physical Side Channels for AI Governance](ai/rag/arxiv-2609-00309.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2609.00309v1 Announce Type: cross Abstract: AI compute verification is one of the first tangible and tractable points for international policy aimed at AI governance. Determining whether frontier labs, or any operator, comply with agreements re
@@ -49652,9 +50185,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2610.21450>
 
-* **[X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](ai/agents/arxiv-2611-17598.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2611.17598v1 Announce Type: cross Abstract: Long-horizon navigation from indoors to outdoors remains an open problem for humanoid robots: one instruction covers rooms, doors and roads, and the camera moves with the gait. Worken, AGIBOT's measur
-  * Tags: `agents`, `benchmark`, `hackernews`, `workflows`
+* **[X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](ai/agents/arxiv-2611-17598.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2611.17598v2 Announce Type: replace-cross Abstract: Long-horizon navigation from indoors to outdoors remains an open problem for humanoid robots: one instruction covers rooms, doors and roads, and the camera moves with the gait. Worken, AGIBOT'
+  * Tags: `agents`, `benchmark`, `hackernews`, `workflows`, `youtube`
   * Source URL: <https://arxiv.org/abs/2611.17598>
 
 * **[X-RIC: An Agentic RAN-Intelligent Controller Benchmark for Enhancing Reinforcement Learning](ai/agents/arxiv-2610-22269.md)** (`framework` | `useful` tier)
@@ -49702,9 +50235,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2601.04426>
 
-* **[xindoo/agentic-design-patterns](ai/agents/xindoo-agentic-design-patterns.md)** (`tutorial` | `essential` tier)
-  * Summary: * Provides a comprehensive Chinese translation and optimization of Google's official publication on Agentic Design Patterns. * Serves as a technical reference guide for structuring, orchestrating, and implementing autonomous AI agent workflows. * Off
-  * Tags: `agents`, `github-repo`, `hackernews`, `html`, `workflows`
+* **[xindoo/agentic-design-patterns](ai/agents/xindoo-agentic-design-patterns.md)** (`tutorial` | `useful` tier)
+  * Summary: * Provides a comprehensive Chinese translation and localized adaptation of Google's foundational guide on agentic design patterns. * Systematically outlines architectural paradigms, workflows, and optimization strategies for deploying reliable autono
+  * Tags: `agents`, `github-repo`, `html`, `workflows`, `youtube`
   * Source URL: <https://github.com/xindoo/agentic-design-patterns>
 
 * **[XMedFusion: A Knowledge-Guided Multimodal Perception and Reasoning Framework for Autonomous Medical Systems](ai/agents/arxiv-2606-14766.md)** (`framework` | `useful` tier)
@@ -50213,6 +50746,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.16910v1 Announce Type: cross Abstract: National AI strategies increasingly guide governance, workforce development, innovation, and competitiveness, but less is known about how they frame education as a sector with pedagogical, cultural, e
   * Source URL: <https://arxiv.org/abs/2608.16910>
 
+* **[enescingoz/awesome-n8n-templates](ai/rag/enescingoz-awesome-n8n-templates.md)** (`template` | `essential` tier)
+  * Summary: * Curates over 280 free, production-ready n8n workflow automation templates spanning communication platforms, developer tools, and cloud storage services. * Features advanced architectures including autonomous AI agents, Retrieval-Augmented Generatio
+  * Tags: `agents`, `github-repo`, `openai`, `rag`, `scripts`, `unknown`, `workflows`
+  * Source URL: <https://github.com/enescingoz/awesome-n8n-templates>
+
 * **[Ensemble Feature Selection and Harris Hawks Optimization for Explainable Mental Health Risk Prediction in Female Sex Workers](ai/research/arxiv-2606-24047.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.24047v1 Announce Type: new Abstract: One of the significant mental health issues affecting female sex workers (FSWs) is mental disorders, especially depression. Exposure to violence, stigma, and economic hardship further increases their ps
   * Tags: `paper`
@@ -50374,11 +50912,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Kotlin 2.4.0 Release**: Introduces major updates including enhanced multiplatform support, improved AI integration tools, and security policies for the standard library, with full compatibility in IntelliJ IDEA and Android Studio. - **Kotlin Mult
   * Tags: `agents`, `benchmark`, `hackernews`, `rag`, `reddit`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://kotlinlang.org>
-
-* **[krishnaik06/RAG-Tutorials](ai/rag/krishnaik06-rag-tutorials.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements Retrieval-Augmented Generation (RAG) pipelines using Jupyter Notebooks for contextual AI workflows. * Demonstrates integration techniques for combining vector databases with Large Language Models (LLMs) to reduce hallucination. * Provide
-  * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`, `workflows`
-  * Source URL: <https://github.com/krishnaik06/RAG-Tutorials>
 
 * **[KruxAI/ragbuilder](ai/rag/kruxai-ragbuilder.md)** (`framework` | `essential` tier)
   * Summary: * Provides an automated experimentation framework to benchmark and determine optimal RAG configurations across diverse embedding models, chunking strategies, and vector databases. * Facilitates comparative evaluation of retrieval and generation perfo
@@ -50586,11 +51119,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: This project leverages AI tools to automate the process of fetching code from a GitHub repository and generating comprehensive documentation for it.
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/shivayapandey/product-doc-crewai>
-
-* **[Shubhamsaboo/awesome-llm-apps](ai/rag/shubhamsaboo-awesome-llm-apps.md)** (`workflow` | `essential` tier)
-  * Summary: * Curates a comprehensive, open-source collection of over 100 Python-based applications utilizing Large Language Models, focusing on advanced RAG architectures and autonomous AI agents. * Provides production-ready reference implementations featuring
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/Shubhamsaboo/awesome-llm-apps>
 
 * **[Speechify: Text to Speech & Voice Typing AI Assistant | 60M+ Users](ai/resources/speechify-text-to-speech-voice-typing-ai-assistant.md)** (`tutorial` | `useful` tier)
   * Summary: - **Multi-Platform Voice AI Integration**: Speechify offers cross-platform voice AI capabilities via web app, Chrome/Edge extensions, iOS, Android, macOS, and Windows, enabling text-to-speech (TTS), voice dictation, and AI-powered summarization acros
@@ -57031,6 +57559,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `hackernews`, `models`, `paper`, `rag`, `workflows`, `youtube`
   * Source URL: <https://arxiv.org/abs/2608.12144>
 
+* **[Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought](ai/research/arxiv-2612-07018.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07018v1 Announce Type: cross Abstract: Accurate Oracle Bone Inscriptions (OBI) interpretation often involves progressive visual focusing and contextual reasoning, characteristics commonly observed in expert workflows. While recent Multimod
+  * Tags: `dataset`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.07018>
+
 * **[Agent Memory Distillation: Empowering Small LLM Agents with Hierarchical Teacher Memory](ai/rag/arxiv-2608-07169.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.07169v1 Announce Type: cross Abstract: Memory systems have shown promise for improving agent performance, but their potential remains largely unexplored for small language models, which struggle to generate sufficient successful trajectori
   * Tags: `agents`, `benchmark`, `frontend_ui`, `rag`, `workflows`
@@ -57440,6 +57973,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Sprite Composition**: Aseprite sprites are structured as a grid of *cels* (frame-layer intersections), where each cel contains pixel data editable independently; frames (horizontal timeline axis) define animation sequences, and layers (vertical s
   * Tags: `rag`, `reddit`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://www.aseprite.org/docs/basics>
+
+* **[Ask HN: Is AI "Skill" Irrelevant?](ai/community/ask-hn-is-ai-skill-irrelevant.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by nonethewiser. Score: 185, Comments: 166. Original Link: None
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://news.ycombinator.com/item?id=50796504>
 
 * **[Assembling the CREW: A Collaborative Multi-agent Reinforcement Learning Framework for Automated Related Work Generation](ai/rag/arxiv-2609-15721.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.15721v1 Announce Type: new Abstract: Automatic Related Work Generation (RWG) significantly reduces the human time and effort required to author the Related Work Section (RWS) of a research paper. However, prior methods leveraging multi-age
@@ -57857,7 +58395,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://developers.googleblog.com/building-scalable-ai-agents-with-modular-prompt-transpilation/>
 
 * **[BUSTA: Teaching Small Language Models to Reason About Binary Execution](ai/research/arxiv-2610-36288.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2610.36288v1 Announce Type: cross Abstract: Large Language Models (LLM) are increasingly applied to Reverse Engineering (RE) workflows. RE, however, differs from common LLM coding tasks as it requires models to reason about low-level program be
+  * Summary: arXiv:2610.36288v2 Announce Type: replace-cross Abstract: Large Language Models (LLM) are increasingly applied to Reverse Engineering (RE) workflows. RE, however, differs from common LLM coding tasks as it requires models to reason about low-level pr
   * Tags: `dataset`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.36288>
 
@@ -58131,11 +58669,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `rag`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <http://docs.pinecone.io/integrations/claude-code>
 
-* **[Claude now burns your own tokens preparing bug reports for Anthropic](ai/community/claude-now-burns-your-own-tokens-preparing-bug-rep.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by bennydog224. Score: 369, Comments: 95. Original Link: https://twitter.com/game00dev/status/2129709935953076495
-  * Tags: `anthropic`, `hackernews`
-  * Source URL: <https://twitter.com/game00dev/status/2129709935953076495>
-
 * **[ClickHouse/ClickHouse](ai/resources/clickhouse-clickhouse.md)** (`dataset` | `useful` tier)
   * Summary: - **Real-time OLAP Database**: ClickHouse is an open-source, columnar DBMS optimized for real-time analytical processing (OLAP) with MPP (Massively Parallel Processing) capabilities, written primarily in C++ with emerging Rust components. - **Scalabl
   * Tags: `c++`, `dataset`, `github-repo`, `workflows`
@@ -58170,6 +58703,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Multi-language Client Libraries**: Provides idiomatic, language-specific Cloud Client Libraries for Java, C++, Python, Node.js, Ruby, Go, .NET, PHP, Rust, and ABAP, handling authentication, reducing boilerplate, and supporting pagination/async op
   * Tags: `agents`, `creative_dev`, `dataset`, `hackernews`, `paper`, `rag`, `reddit`, `scripts`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://cloud.google.com/sdk>
+
+* **[cloudflare/agentic-inbox](ai/rag/cloudflare-agentic-inbox.md)** (`workflow` | `useful` tier)
+  * Summary: * Implements a fully self-hosted email client and autonomous AI agent executed entirely within the serverless Cloudflare Workers runtime. * Built with TypeScript, leveraging Cloudflare's edge primitives for low-latency routing, state management, and
+  * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
+  * Source URL: <https://github.com/cloudflare/agentic-inbox>
 
 * **[cloudflare/mcp](ai/resources/cloudflare-mcp.md)** (`mcp-server` | `useful` tier)
   * Summary: - **TypeScript-based MCP server** providing programmatic access to Cloudflare's API for managing Cloudflare Workers and other Cloudflare services. - **Enables automation** of Cloudflare infrastructure via the MCP (Model Context Protocol) for AI-drive
@@ -58252,7 +58790,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://jupyterbook.org/>
 
 * **[Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository](ai/rag/community-dreams-foundation-agentic-rag-chatbot-hackathon-agentic-rag-chatbot-te.md)** (`template` | `useful` tier)
-  * Summary: * Provides a standardized Python template repository for building agentic Retrieval-Augmented Generation (RAG) chatbots within a hackathon framework. * Utilizes advanced agentic workflows that dynamically route queries, augment context, and interact
+  * Summary: * Serves as a Python-based template repository specifically configured for building agentic Retrieval-Augmented Generation (RAG) chatbots during hackathons. * Facilitates advanced multi-agent orchestration and dynamic retrieval workflows leveraging m
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository>
 
@@ -58421,6 +58959,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/crewAIInc/crewAI>
 
+* **[Critical Vulnerability Chain in TeamViewer Clients](ai/community/critical-vulnerability-chain-in-teamviewer-clients.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by gaybees. Score: 525, Comments: 144. Original Link: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
+  * Tags: `ai`, `hackernews`, `reddit`
+  * Source URL: <https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017>
+
 * **[Cross-Lingual Clinical Annotation Projection as Constrained Text Generation: A Six-Language Study](ai/research/arxiv-2609-11450.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.11450v1 Announce Type: cross Abstract: Background: To determine whether cross-lingual clinical annotation projection can be formulated as a text-preserving, document-level generative task that produces verifiable character-level annotation
   * Tags: `benchmark`, `dataset`, `models`, `workflows`
@@ -58517,14 +59060,9 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/datarobot-community/datarobot-agent-templates>
 
 * **[datawhalechina/hello-agents](ai/rag/datawhalechina-hello-agents.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides a comprehensive, foundational Python-based tutorial for building Large Language Model (LLM) agents and understanding their underlying theoretical architectures from scratch. * Implements core agentic workflow patterns, including autonomous
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Summary: * Provides a comprehensive, from-scratch Python tutorial for understanding and implementing Large Language Model (LLM) agents and architectural principles. * Covers advanced agentic design patterns, integrating Retrieval-Augmented Generation (RAG) pi
+  * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/datawhalechina/hello-agents>
-
-* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`framework` | `useful` tier)
-  * Summary: * Comprehensive educational framework focused on Large Language Model (LLM) application development, utilizing Jupyter Notebooks. * Implements Retrieval-Augmented Generation (RAG) pipelines and leverages the LangChain ecosystem for orchestration. * D
-  * Tags: `github-repo`, `jupyter notebook`, `rag`, `workflows`
-  * Source URL: <https://github.com/datawhalechina/llm-universe>
 
 * **[daveshap/OpenAI_Agent_Swarm](ai/rag/daveshap-openai-agent-swarm.md)** (`framework` | `useful` tier)
   * Summary: * Implements a Hierarchical Autonomous Agent Swarm (HAAS) framework leveraging OpenAI architectures for decentralized, multi-agent task execution. * Utilizes Python-based orchestration logic to coordinate asynchronous agent interactions, communicatio
@@ -58592,7 +59130,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.22555>
 
 * **[deepseek-ai/dsh-superagent-prototype](ai/rag/deepseek-ai-dsh-superagent-prototype.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a TypeScript-based prototype architecture designed to advance autonomous agent system capabilities and workflow orchestration. * Utilizes a modular superagent framework to coordinate multi-step reasoning, tool execution, and complex task
+  * Summary: * Implements a TypeScript-based prototype architecture designed to advance the autonomy and coordination capabilities of LLM-driven superagent systems. * Provides modular orchestration frameworks for handling complex, multi-step agent workflows and a
   * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
   * Source URL: <https://github.com/deepseek-ai/dsh-superagent-prototype>
 
@@ -58996,6 +59534,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.39371>
 
+* **[EIDORA: The Embedding Space Explorer for Collection Data](ai/research/arxiv-2612-07877.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07877v1 Announce Type: cross Abstract: EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual enc
+  * Tags: `models`, `workflows`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07877>
+
 * **[Elasticsearch: The Official Distributed Search & Analytics Engine | Elastic](ai/rag/elasticsearch-the-official-distributed-search-anal.md)** (`dataset` | `useful` tier)
   * Summary: - **Unified Data Storage & Hybrid Search**: Elasticsearch integrates structured, unstructured, and vector data with columnar storage, enabling real-time hybrid (keyword + vector) search, observability, and security analytics at scale. - **Distributed
   * Tags: `agents`, `benchmark`, `dataset`, `hackernews`, `models`, `rag`, `web-crawled`, `workflows`, `youtube`
@@ -59017,8 +59560,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.27889>
 
 * **[elizaOS/eliza](ai/rag/elizaos-eliza.md)** (`framework` | `useful` tier)
-  * Summary: * Open-source TypeScript-based agentic operating system and framework designed for deploying autonomous multi-agent swarms. * Integrates robust Retrieval-Augmented Generation (RAG) capabilities and extensible plugin architectures for cross-platform m
-  * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
+  * Summary: * Implements an open-source, TypeScript-based agentic operating system designed for autonomous AI swarms, multi-platform chatbots, and RAG architectures. * Features a modular plugin system that natively integrates with communication channels includin
+  * Tags: `agents`, `github-repo`, `rag`, `scripts`, `typescript`, `workflows`, `youtube`
   * Source URL: <https://github.com/elizaOS/eliza>
 
 * **[emarco177/langgraph-course](ai/rag/emarco177-langgraph-course.md)** (`framework` | `useful` tier)
@@ -59030,11 +59573,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.18122v1 Announce Type: new Abstract: Embedded machine learning moves inference from cloud services to resource-constrained devices that must acquire data, preprocess signals, run a model, and act within tight limits on memory, energy, and
   * Tags: `benchmark`, `models`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2606.18122>
-
-* **[enescingoz/awesome-n8n-templates](ai/rag/enescingoz-awesome-n8n-templates.md)** (`template` | `essential` tier)
-  * Summary: * Provides a curated collection of over 280 open-source, production-ready n8n workflow automation templates spanning various third-party integrations (Gmail, Slack, Notion, OpenAI, etc.). * Features advanced low-code/no-code architectures specificall
-  * Tags: `agents`, `github-repo`, `openai`, `rag`, `scripts`, `unknown`, `workflows`
-  * Source URL: <https://github.com/enescingoz/awesome-n8n-templates>
 
 * **[EngTrace: A Symbolic Benchmark for Verifiable Process Supervision of Engineering Reasoning](ai/research/arxiv-2511-01650.md)** (`template` | `useful` tier)
   * Summary: arXiv:2511.01650v3 Announce Type: replace-cross Abstract: Large Language Models (LLMs) are increasingly entering specialized, safety-critical engineering workflows governed by strict quantitative standards and immutable physical laws, making rigorous
@@ -59170,6 +59708,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2604.15380v2 Announce Type: replace-cross Abstract: We present an exascale workflow for atomistic graph foundation models using HydraGNN. Multi-task learning enables joint training across 16 heterogeneous first-principles datasets representing
   * Tags: `benchmark`, `dataset`, `models`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2604.15380>
+
+* **[ExComm: Exploration-Stage Communication for Error-Resilient Agentic Test-Time Scaling](ai/rag/arxiv-2605-22102.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2605.22102v2 Announce Type: replace Abstract: A common failure mode in long-horizon agentic test-time scaling is error propagation, where factual errors or invalid deductions introduced at intermediate steps persist in the agent's belief state
+  * Tags: `agents`, `models`, `rag`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2605.22102>
 
 * **[executablebooks/MyST-Parser](ai/rag/executablebooks-myst-parser.md)** (`workflow` | `useful` tier)
   * Summary: - **Parser Capabilities**: MyST-Parser is a CommonMark-compliant Markdown parser with extensions for advanced parsing, bridging compatibility with docutils and Sphinx for documentation generation. - **Integration Features**: Functions as a Sphinx ext
@@ -60116,6 +60659,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `rag`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://www.forbes.com/councils/forbestechcouncil/2026/06/23/healthcare-has-more-data-than-ever-why-are-patients-still-searching-for-answers>
 
+* **[HeatFlow: A Non-Autoregressive Solution to the Cloud Workflow Scheduling Problem](ai/rag/arxiv-2612-06748.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06748v1 Announce Type: cross Abstract: Efficiently orchestrating large batches of data and compute-intensive workflows is a central challenge for modern cloud platforms. Existing production schedulers rely on hand-crafted heuristics that t
+  * Tags: `dataset`, `rag`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.06748>
+
 * **[hectorpine/multiple-model-crew](ai/rag/hectorpine-multiple-model-crew.md)** (`template` | `useful` tier)
   * Summary: - **Multi-Model Integration**: Python-based CrewAI template enabling dynamic agent selection across models (GPT-3, GPT-4, Mixtral, Llama 3, Gemma) via modular configuration. - **Agent Orchestration**: Facilitates parallel/concurrent task execution wi
   * Tags: `agents`, `github-repo`, `meta-ai`, `mistral`, `models`, `openai`, `python`, `rag`, `workflows`
@@ -60316,29 +60864,24 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `workflows`
   * Source URL: <https://arxiv.org/abs/2610.02954>
 
-* **[I spent $715 trying to claim the Pangram bounty using the LessWrong corpus](ai/community/i-spent-715-trying-to-claim-the-pangram-bounty-usi.md)** (`dataset` | `useful` tier)
-  * Summary: Hacker News story by eatitraw. Score: 129, Comments: 93. Original Link: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the
-  * Tags: `ai`, `hackernews`
-  * Source URL: <https://lesswrong.com/posts/jgprrqnrhqendmtcy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the>
-
 * **[ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models](ai/research/arxiv-2606-11722.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2606.11722v3 Announce Type: replace-cross Abstract: Finding human-interpretable directions in language-model activations is important for understanding and controlling model behavior. These directions are usually discovered through indirect lea
   * Tags: `benchmark`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2606.11722>
 
-* **[IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a foundational Retrieval-Augmented Generation (RAG) pipeline workflow as a Python-based educational assignment via GitHub Classroom. * Focuses on integrating document retrieval mechanisms with large language model generation tasks within
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
+* **[IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md)** (`template` | `useful` tier)
+  * Summary: * Implements a foundational Retrieval-Augmented Generation (RAG) pipeline workflow tailored for educational assignments using Python. * Designed as a GitHub Classroom template repository to facilitate automated distribution and submission of student
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow>
 
 * **[IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag2-hw02-workflow.md)** (`template` | `useful` tier)
-  * Summary: * Implements a classroom assignment workflow focused on Retrieval-Augmented Generation (RAG) architectures using Python. * Utilizes a structured repository template managed via GitHub Classroom for automated student submission and evaluation. * Focus
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) workflow as part of an educational assignment for classroom instruction. * Developed entirely in Python, focusing on search-augmented LLM pipelines and workflow orchestration. * Utilizes a template-
   * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow>
 
 * **[IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag3-hw03-workflow.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements an educational RAG (Retrieval-Augmented Generation) workflow assignment in Python via GitHub Classroom. * Focuses on structuring multi-step R
-  * Tags: `github-repo`, `python`, `rag`, `workflows`
+  * Summary: * Implements advanced Retrieval-Augmented Generation (RAG) workflow pipelines as part of an educational assignment repository. * Utilizes Python for orchestrating data ingestion, vector retrieval, and Large Language Model generation tasks. * Designed
+  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow>
 
 * **[IDP AutoOpt: Agent-Driven Optimization of Document Processing Pipeline Configurations](ai/rag/arxiv-2607-26075.md)** (`framework` | `useful` tier)
@@ -60666,6 +61209,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `paper`, `producthunt`, `web-crawled`, `workflows`
   * Source URL: <https://help.turnitin.com/known-issues.htm>
 
+* **[krishnaik06/RAG-Tutorials](ai/rag/krishnaik06-rag-tutorials.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides end-to-end Jupyter Notebook tutorials covering Retrieval-Augmented Generation (RAG) pipelines using Python. * Implements document loading, text chunking, embedding generation, and vector database integration for large language models. * De
+  * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`, `workflows`
+  * Source URL: <https://github.com/krishnaik06/RAG-Tutorials>
+
 * **[labring/sealos](ai/rag/labring-sealos.md)** (`workflow` | `useful` tier)
   * Summary: * Cloud operating system leveraging Kubernetes and IPVS to orchestrate containerized applications and high-availability Kubernetes clusters via `kubeadm`. * Integrates native deployment pipelines for GitHub projects and AI coding agents directly into
   * Tags: `agents`, `github-repo`, `go`, `rag`, `workflows`
@@ -60697,7 +61245,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/langchain-ai/langgraph-swarm-py>
 
 * **[langchain-ai/rag-research-agent-template](ai/rag/langchain-ai-rag-research-agent-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture using LangChain for automated research tasks. * Leverages iterative query generation and document synthesis to refine context retrieval beyond standard vector search. * Designe
+  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture using the LangChain ecosystem for automated research workflows. * Provides a modular template designed for orchestrating multi-step query generation, document retrieval, and sy
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/langchain-ai/rag-research-agent-template>
 
@@ -60805,11 +61353,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **LTI 1.3** introduces OAuth2 and JSON Web Tokens (JWT) via the 1EdTech Security Framework, replacing legacy OAuth1-based authentication for improved security in LMS-tool integration. - **LTI Advantage** extends LTI 1.3 with three core services: **
   * Tags: `hackernews`, `producthunt`, `rag`, `reddit`, `web-crawled`, `workflows`
   * Source URL: <https://www.1edtech.org/standards/lti>
-
-* **[Learnings from running an LLM honeypot network](ai/community/learnings-from-running-an-llm-honeypot-network.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by konnora. Score: 99, Comments: 19. Original Link: https://vectoral.com/blog/llm-honeypot-network
-  * Tags: `hackernews`, `llm`
-  * Source URL: <https://vectoral.com/blog/llm-honeypot-network>
 
 * **[Lecture notes on Machine Learning applications for global fits](ai/research/arxiv-2604-07520.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.07520v2 Announce Type: replace-cross Abstract: These lecture notes provide a comprehensive framework for performing global statistical fits in high-energy physics using modern Machine Learning (ML) surrogates. We begin by reviewing the sta
@@ -60946,11 +61489,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`, `dataset`, `frontend_ui`, `hackernews`, `models`, `openai`, `paper`, `rag`, `reddit`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://lilianweng.github.io/posts/2023-06-23-agent/#case-studies>
 
-* **[LLM UI smells and how to avoid them](ai/community/llm-ui-smells-and-how-to-avoid-them.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by supermatt. Score: 923, Comments: 304. Original Link: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
-  * Tags: `hackernews`, `llm`
-  * Source URL: <https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb>
-
 * **[LLM University (LLMU)](ai/resources/llm-university-llmu.md)** (`tutorial` | `useful` tier)
   * Summary: - **Enterprise AI Learning Hub**: LLM University provides structured, technical courses and resources tailored for developers and technical professionals to master Enterprise AI technologies and accelerate AI-driven innovation. - **Expert-Led Curricu
   * Tags: `hackernews`, `web-crawled`, `workflows`
@@ -61020,6 +61558,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.36433v1 Announce Type: new Abstract: Construction safety management still struggles to produce daily safety bulletins (DSBs), structured daily communications that identify site-specific hazards, convey safety protocols, and set preventive
   * Tags: `agents`, `benchmark`, `hackernews`, `meta-ai`, `models`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.36433>
+
+* **[Local Is Not a Sufficient Privacy Boundary: Governing OS-Integrated On-Device AI](ai/research/arxiv-2606-10173.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.10173v4 Announce Type: replace-cross Abstract: On-device inference limits remote exposure but does not establish privacy when an operating-system assistant assembles cross-application data, retains derived state, or delegates actions. We p
+  * Tags: `workflows`
+  * Source URL: <https://arxiv.org/abs/2606.10173>
 
 * **[LogicTree-RAG: Logic Tree-guided Retrieval-Augmented Generation for Long-form Patent Drafting](ai/rag/arxiv-2609-30943.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.30943v1 Announce Type: new Abstract: Long-form technical text generation underpins knowledge-intensive workflows, yet remains challenging for large language models (LLMs) due to the need for globally consistent logical structuring and fait
@@ -61166,6 +61709,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `mistral`, `models`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.16204>
 
+* **[MASS: Multi-Agent Simulation Scaling for Portfolio Construction](ai/rag/arxiv-2505-10278.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2505.10278v3 Announce Type: replace Abstract: The application of LLM-based agents in financial investment has shown significant promise, yet existing approaches often require intermediate steps like predicting individual stock movements or rely
+  * Tags: `agents`, `creative_dev`, `dataset`, `models`, `paper`, `rag`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2505.10278>
+
 * **[MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows](ai/rag/arxiv-2609-37053.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.37053v1 Announce Type: new Abstract: Multimodal GUI agents have achieved impressive results on general software benchmarks, yet their ability to operate professional scientific software remains largely unexplored. In materials science, spa
   * Tags: `agents`, `benchmark`, `rag`, `workflows`
@@ -61287,7 +61835,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/microsoft/ai-agents-for-beginners>
 
 * **[microsoft/promptflow-rag-project-template](ai/rag/microsoft-promptflow-rag-project-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an end-to-end Retrieval-Augmented Generation (RAG) pipeline utilizing Microsoft Promptflow for development, experimentation, evaluation, and deployment workflows. * Integrates multiple vector and relational database backends, specificall
+  * Summary: * Implements an end-to-end Retrieval-Augmented Generation (RAG) pipeline workflow utilizing Microsoft Promptflow for development, experimentation, and deployment lifecycle management. * Integrates multiple vector and relational database backends, spe
   * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/microsoft/promptflow-rag-project-template>
 
@@ -61536,10 +62084,20 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.30296>
 
+* **[NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks](ai/research/arxiv-2612-06896.md)** (`template` | `useful` tier)
+  * Summary: arXiv:2612.06896v1 Announce Type: cross Abstract: A key problem in neuroscience is understanding how cognitive function emerges from the dynamics of neural circuits. While classical Spiking Neural Networks (SNNs) provide a viable, biologically-based
+  * Tags: `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.06896>
+
 * **[Next generation medical image interpretation with MedGemma 1.5 and medical speech to text with MedASR](ai/rag/next-generation-medical-image-interpretation-with.md)** (`dataset` | `useful` tier)
   * Summary: - **MedGemma 1.5 4B** introduces expanded support for high-dimensional medical imaging (CT, MRI, histopathology) and longitudinal imaging (e.g., chest X-ray time series), with benchmark improvements of **3% (CT), 14% (MRI), 35% (anatomy localization)
   * Tags: `benchmark`, `dataset`, `deepmind`, `hackernews`, `models`, `openai`, `paper`, `producthunt`, `rag`, `reddit`, `web-crawled`, `workflows`
   * Source URL: <https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr/>
+
+* **[NicholasGoh/fastapi-mcp-langgraph-template](ai/rag/nicholasgoh-fastapi-mcp-langgraph-template.md)** (`template` | `useful` tier)
+  * Summary: * Integrates FastAPI, LangGraph, and the Model Context Protocol (MCP) to provide a standardized, scalable architecture for agentic workflow orchestration. * Utilizes SQLModel and Supabase for persistent data storage and state management within asynch
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/NicholasGoh/fastapi-mcp-langgraph-template>
 
 * **[NirDiamant/agents-towards-production](ai/rag/nirdiamant-agents-towards-production.md)** (`framework` | `useful` tier)
   * Summary: * Provides code-first tutorials and architectural patterns using LangGraph and Python for scaling generative AI agents from prototypes to enterprise deployment. * Implements advanced production-grade paradigms including multi-agent systems, retrieval
@@ -61552,7 +62110,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/NirDiamant/GenAI_Agents>
 
 * **[NirDiamant/RAG_Techniques](ai/rag/nirdiamant-rag-techniques.md)** (`framework` | `useful` tier)
-  * Summary: * Provides comprehensive Jupyter notebook implementations of advanced Retrieval-Augmented Generation (RAG) paradigms, including agentic workflows, semantic search, and hybrid retrieval. * Integrates foundational LLM orchestration frameworks such as L
+  * Summary: * Provides comprehensive Jupyter notebook implementations of advanced Retrieval-Augmented Generation (RAG) paradigms, utilizing frameworks like LangChain and LlamaIndex. * Covers sophisticated NLP mechanics including semantic search optimization, mul
   * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `meta-ai`, `models`, `openai`, `rag`, `workflows`
   * Source URL: <https://github.com/NirDiamant/RAG_Techniques>
 
@@ -61585,11 +62143,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **LiteRT NPU Abstraction**: Provides a unified interface for Neural Processing Unit (NPU) acceleration across multiple vendors (Google Tensor, Qualcomm AI Engine Direct, MediaTek NeuroPilot, Intel OpenVino, Samsung Exynos AI LiteCore) without requi
   * Tags: `benchmark`, `models`, `producthunt`, `rag`, `reddit`, `web-crawled`, `workflows`
   * Source URL: <https://ai.google.dev/edge/litert/next/npu>
-
-* **[NSA weighing restrictions on AI-powered cryptography work](ai/community/nsa-weighing-restrictions-on-ai-powered-cryptograp.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by m-hodges. Score: 296, Comments: 290. Original Link: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/
-  * Tags: `ai`, `hackernews`
-  * Source URL: <https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06>
 
 * **[NSF SAGE: Data Services: Nodes: DMC: Software: Complete List of Software Downloads](ai/rag/nsf-sage-data-services-nodes-dmc-software-complete.md)** (`dataset` | `useful` tier)
   * Summary: - **NSF SAGE** manages and distributes geoscience data including ground motion, atmospheric, infrasonic, magnetotelluric, strain, hydrological, and hydroacoustic datasets, with ingestion, curation, and access tools via [IRIS DMC](https://ds.iris.edu/
@@ -61811,6 +62364,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.36958>
 
+* **[PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](ai/research/arxiv-2612-07943.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07943v1 Announce Type: cross Abstract: We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor
+  * Tags: `benchmark`, `dataset`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.07943>
+
 * **[PandasCorpus: A Resource of Real-World Pandas Workflows and Usage Patterns](ai/research/arxiv-2608-14742.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.14742v1 Announce Type: cross Abstract: Pandas has emerged as the de facto library for data processing and machine learning, widely used for tasks, such as data loading, transformation, and analysis. Despite its ubiquity, there has been lim
   * Tags: `dataset`, `workflows`
@@ -61852,7 +62410,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.05483>
 
 * **[patchy631/ai-engineering-hub](ai/rag/patchy631-ai-engineering-hub.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides comprehensive, code-driven Jupyter Notebook tutorials focusing on advanced Large Language Model (LLM) architectures and workflows. * Implements production-grade Retrieval-Augmented Generation (RAG) pipelines and real-world autonomous AI ag
+  * Summary: * Comprehensive repository featuring advanced, practical tutorials and implementations for Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) architectures, and autonomous AI agents. * Provides hands-on Jupyter Notebooks covering real
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/patchy631/ai-engineering-hub>
 
@@ -61910,6 +62468,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.05682v3 Announce Type: replace-cross Abstract: Recent developments in AI safety research have called for red-teaming methods that effectively surface potential risks posed by generative AI models, with growing emphasis on how red-teamers'
   * Tags: `models`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2605.05682>
+
+* **[pguso/rag-from-scratch](ai/rag/pguso-rag-from-scratch.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a local Retrieval-Augmented Generation (RAG) pipeline entirely from scratch using Node.js without relying on abstract black-box libraries. * Leverages `node-llama-cpp` to execute local Large Language Models and embedding generation nativ
+  * Tags: `agents`, `github-repo`, `javascript`, `meta-ai`, `models`, `rag`, `workflows`
+  * Source URL: <https://github.com/pguso/rag-from-scratch>
 
 * **[pgvector/pgvector](ai/rag/pgvector-pgvector.md)** (`workflow` | `useful` tier)
   * Summary: - **Purpose**: Extends PostgreSQL with vector similarity search capabilities via approximate nearest neighbor (ANN) algorithms, enabling efficient similarity queries on high-dimensional vectors. - **Implementation**: Written in C as a PostgreSQL exte
@@ -62572,8 +63135,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.41901>
 
 * **[ritik-prog/n8n-automation-templates-5000](ai/rag/ritik-prog-n8n-automation-templates-5000.md)** (`template` | `essential` tier)
-  * Summary: * Provides a curated collection of 5,000+ production-ready n8n workflow templates targeting enterprise automation use cases. * Covers diverse integration domains including artificial intelligence, CRM systems, financial operations, e-commerce, and RA
-  * Tags: `github-repo`, `rag`, `scripts`, `unknown`, `workflows`
+  * Summary: * Provides a curated collection of 5,000+ production-ready n8n workflow templates targeting enterprise automation use cases. * Covers diverse integration domains including Retrieval-Augmented Generation (RAG) pipelines, AI agent execution graphs, CRM
+  * Tags: `agents`, `github-repo`, `rag`, `scripts`, `unknown`, `workflows`
   * Source URL: <https://github.com/ritik-prog/n8n-automation-templates-5000>
 
 * **[RL-Struct: A Lightweight Reinforcement Learning Framework for Reliable Structured Output in LLMs](ai/research/arxiv-2512-00319.md)** (`framework` | `useful` tier)
@@ -62906,6 +63469,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `github-repo`, `javascript`, `scripts`, `workflows`
   * Source URL: <https://github.com/shprink/nonharmful-and-must-have-actions>
 
+* **[Shubhamsaboo/awesome-llm-apps](ai/rag/shubhamsaboo-awesome-llm-apps.md)** (`template` | `essential` tier)
+  * Summary: * Comprehensive, open-source repository featuring 100+ production-ready implementations of AI agents, agentic skills, and Retrieval-Augmented Generation (RAG) applications in Python. * Designed to accelerate the development of autonomous LLM workflow
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/Shubhamsaboo/awesome-llm-apps>
+
 * **[SIFARI: Self-Supervised Interferometric Fitting for Astronomical Radio Imaging](ai/rag/arxiv-2609-35966.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2609.35966v1 Announce Type: cross Abstract: Radio-interferometric images are reconstructed from sparsely sampled visibilities, and CLEAN-based imaging can struggle with spatial filtering, complex morphologies, and uncertainty quantification. Al
   * Tags: `benchmark`, `models`, `rag`, `workflows`
@@ -63020,11 +63588,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.04119v1 Announce Type: cross Abstract: Reconstructing Computer-Aided Design (CAD) modeling sequences from images is crucial for preserving design intent and supporting parametric editing. However, existing methods typically generate full C
   * Tags: `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.04119>
-
-* **[Sovereign Agents: The Pathway to Irreversible Loss of Control](ai/community/sovereign-agents-the-pathway-to-irreversible-loss.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by reasonableklout. Score: 83, Comments: 68. Original Link: https://www.cnas.org/publications/reports/sovereign-agents
-  * Tags: `agents`, `hackernews`
-  * Source URL: <https://cnas.org/publications/reports/sovereign-agents>
 
 * **[Sovereign, Open Source Retrieval-Augmented Generation](ai/rag/sovereign-open-source-retrieval-augmented-generati.md)** (`framework` | `useful` tier)
   * Summary: - **Modular RAG Framework**: OpenRAG is an AGPL-licensed, open-source framework for Retrieval-Augmented Generation (RAG) designed for transparency, rapid experimentation, and production-scale deployment of document-grounded AI systems. - **Optimized
@@ -63280,11 +63843,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.25657>
 
-* **[TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md)** (`tutorial` | `useful` tier)
-  * Summary: * Provides autograded, environment-agnostic hands-on AI tutorials executable across platforms like Google Colab, Kaggle, Binder, and Jupyter. * Implements advanced enterprise workflows including EU AI Act conformity validation, MLOps model risk manag
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials>
-
 * **[Task Decomposition for Efficient Annotation](ai/research/arxiv-2606-24734.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2606.24734v1 Announce Type: cross Abstract: High-quality annotations of structured representations are expensive to collect over large corpora. Manual annotation of structure is laborious, and model-based annotation, although cheaper to generat
   * Tags: `workflows`
@@ -63296,7 +63854,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.08528>
 
 * **[TauricResearch/TradingAgents](ai/rag/tauricresearch-tradingagents.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a multi-agent LLM framework designed specifically for automated financial research and algorithmic trading simulations. * Orchestrates collaborative agent workflows in TypeScript to analyze market data, sentiment, and macroeconomic indic
+  * Summary: * Implements a TypeScript-based multi-agent LLM framework designed specifically for automated financial research and trading simulations. * Orchestrates collaborative agent workflows to parse market data, perform quantitative analysis, and execute al
   * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
   * Source URL: <https://github.com/TauricResearch/TradingAgents>
 
@@ -63474,11 +64032,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2412.00568v3 Announce Type: replace Abstract: Machine learning based surrogate models offer researchers powerful tools for accelerating simulation-based workflows. However, as standard datasets in this space often cover small classes of physica
   * Tags: `benchmark`, `dataset`, `workflows`
   * Source URL: <https://arxiv.org/abs/2412.00568>
-
-* **[The-Swarm-Corporation/Multi-Agent-RAG-Template](ai/rag/the-swarm-corporation-multi-agent-rag-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements a collaborative multi-agent architecture using frameworks like AutoGen, CrewAI, LangChain, and Swarms for distributed document processing and RAG workflows. * Integrates vector database backends including ChromaDB, Pinecone, and Weaviate
-  * Tags: `agents`, `anthropic`, `github-repo`, `models`, `openai`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/The-Swarm-Corporation/Multi-Agent-RAG-Template>
 
 * **[Think, Act, Build: An Agentic Framework with Vision Language Models for Zero-Shot 3D Visual Grounding](ai/rag/arxiv-2604-00528.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.00528v3 Announce Type: replace-cross Abstract: 3D Visual Grounding (3D-VG) aims to localize objects in 3D scenes via natural language descriptions. While recent advancements leveraging Vision-Language Models (VLMs) have explored zero-shot
@@ -63765,6 +64318,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://status.twilio.com/api>
 
+* **[Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant Post-Training](ai/research/arxiv-2612-07153.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07153v1 Announce Type: new Abstract: Post-training workflows such as SFT, DPO, and GRPO differ in control flow as well as in loss, yet existing systems fix this control flow inside trainers, and each parameter-efficient task usually receiv
+  * Tags: `models`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.07153>
+
 * **[TyPatch: Transforming Patches into Typestate Rules for Kernel Bug Detection](ai/research/arxiv-2609-13728.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.13728v1 Announce Type: cross Abstract: Historical Linux kernel patches capture defect knowledge that applies beyond their original repair sites. Recent work has shown that large language models (LLMs) can generate static-analysis checkers
   * Tags: `workflows`
@@ -63951,7 +64509,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/vercel-labs/agent-browser>
 
 * **[vercel-labs/eve-software-factory-template](ai/rag/vercel-labs-eve-software-factory-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an AI agent-driven software factory architecture using TypeScript and the Vercel ecosystem. * Provides a template for "Foreman," orchestrating automated development workflows and autonomous software engineering tasks. * Leverages advance
+  * Summary: * Implements an AI-driven software factory template named "Foreman" designed for autonomous agent orchestration within the Vercel ecosystem. * Leverages TypeScript for building scalable agentic workflows and software generation pipelines. * Integrate
   * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
   * Source URL: <https://github.com/vercel-labs/eve-software-factory-template>
 
@@ -64149,6 +64707,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.30721v1 Announce Type: new Abstract: Sliding-window classifiers are often evaluated on thousands of overlapping test windows, even though neighboring predictions share observations and remain nested within recordings and subjects. Subject-
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.30721>
+
+* **[When AI Fails, What's Next? A Data-Driven Taxonomy of Real-World AI Incident Responses](ai/research/arxiv-2603-04259.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2603.04259v3 Announce Type: replace-cross Abstract: Large language models (LLMs) are now part of many high-stakes workflows. When they fail, the harm can go beyond the model and cause legal, reputational and financial damage. This paper describ
+  * Tags: `benchmark`, `hackernews`, `paper`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2603.04259>
 
 * **[When Are Scoring Rules Proper? Bridging Theory and Practice in Survival Model Evaluation](ai/rag/arxiv-2212-05260.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2212.05260v4 Announce Type: replace-cross Abstract: Proper scoring rules encourage probabilistic predictions that match the true underlying distribution and are central to model evaluation, with increasing relevance in automated workflows such
@@ -67762,8 +68325,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.16837>
 
 * **[A Scaling Study for fMRI Foundation Models](ai/rag/arxiv-2609-27232.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.27232v1 Announce Type: new Abstract: Scaling laws have guided large-model development in computer vision and natural language processing, but the relationships among data, model size, and compute remain unclear for functional magnetic reso
-  * Tags: `benchmark`, `dataset`, `rag`
+  * Summary: arXiv:2609.27232v2 Announce Type: replace Abstract: Scaling laws have guided large-model development in computer vision and natural language processing, but the relationships among data, model size, and compute remain unclear for functional magnetic
+  * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2609.27232>
 
 * **[A Security Review of Gradio 5](ai/models/huggingface-blog-gradio-5-security.md)** (`tutorial` | `useful` tier)
@@ -69481,6 +70044,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2412.06167v2 Announce Type: replace Abstract: In digital advertising, demand-side platforms (DSPs) allow advertisers to create multiple ad creatives from a single photo for real-time bidding. While increasing the number of creatives can improve
   * Source URL: <https://arxiv.org/abs/2412.06167>
 
+* **[Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models](ai/research/arxiv-2612-06494.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.06494v1 Announce Type: new Abstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted
+  * Tags: `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06494>
+
 * **[ACRL: Adaptive Control of Training-Inference Discrepancy for Stable Reinforcement Learning](ai/research/arxiv-2607-24062.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.24062v1 Announce Type: new Abstract: Reinforcement Learning (RL) training for Large Language Models (LLMs) often suffers from instability due to the discrepancy between training and inference. This training-inference discrepancy stems from
   * Tags: `models`
@@ -69882,6 +70450,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[AdaGround: Token-Normalized Adaptive Zooming with Verifier-in-the-Loop Refinement for GUI Grounding](ai/research/arxiv-2610-36874.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.36874v1 Announce Type: cross Abstract: GUI grounding on high-resolution screens fails mostly on small targets, and zooming in is a common training-free remedy. However, most existing zooming pipelines do not match the zoom to the target's
   * Source URL: <https://arxiv.org/abs/2610.36874>
+
+* **[AdaGRPO: A Capability-Aware Adaptive Enhancement for Flow-based GRPO](ai/research/arxiv-2606-06828.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.06828v2 Announce Type: replace-cross Abstract: Group Relative Policy Optimization (GRPO) has demonstrated remarkable success in aligning text-to-image (T2I) flow models with human preferences. However, we have identified that the learning
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2606.06828>
 
 * **[AdaHAT: Adaptive Hard Attention to the Task in Task-Incremental Learning](ai/rag/arxiv-2608-01252.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.01252v1 Announce Type: new Abstract: Catastrophic forgetting is a major problem in task-incremental learning, where neural networks tend to overwrite previously learned knowledge when trained on new tasks. A number of architecture-based ap
@@ -71083,6 +71656,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.13273>
 
+* **[AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling](ai/rag/arxiv-2612-07180.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07180v1 Announce Type: new Abstract: The multi-satellite Earth observation scheduling problem (MSEOSP) requires maximizing observation reward under coupled time-window, attitude slewing, and dynamic resource constraints. However, tradition
+  * Tags: `agents`, `benchmark`, `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07180>
+
 * **[AgentFAIR: A Multi-Agent Collaborative Framework for FAIRness Evaluation of Geospatial Datasets](ai/rag/arxiv-2607-15781.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.15781v1 Announce Type: new Abstract: Geospatial datasets support applications from urban planning to climate modeling, yet consistent assessment of FAIR compliance is difficult. Existing evaluators use different rubrics and evidence source
   * Tags: `agents`, `benchmark`, `dataset`, `rag`
@@ -71138,7 +71716,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.02339>
 
 * **[agibot-world/AgiBotWorld2026](ai/models/huggingface-datasets-agibot-world.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: agibot-world/AgiBotWorld2026 (Likes: 107, Downloads: 2472667)
+  * Summary: Trending Hugging Face dataset: agibot-world/AgiBotWorld2026 (Likes: 107, Downloads: 4720438)
   * Tags: `dataset`, `hf-dataset`, `huggingface`, `youtube`
   * Source URL: <https://huggingface.co/datasets/agibot-world>
 
@@ -71181,6 +71759,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.13303v1 Announce Type: cross Abstract: LLM judges are increasingly deployed as panels, and disagreement among panel members is often read as a symptom of an unclear rubric. We test a label-free procedure that turns this disagreement into r
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2610.13303>
+
+* **[AgriChrono: A Longitudinal Dataset and Benchmark for Novel-View Synthesis of Field-Grown Crops](ai/research/arxiv-2508-18694.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2508.18694v5 Announce Type: replace-cross Abstract: Reliable three-dimensional (3D) reconstruction of field-grown crops remains challenging due to thin and overlapping plant structures, wind-induced foliage motion, and variable natural illumina
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2508.18694>
 
 * **[AgriDefend: A $205 Offline Edge Device that Detects Crop Stress Before Visible Symptoms via Multimodal AI Fusion](ai/research/arxiv-2610-34861.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.34861v1 Announce Type: new Abstract: Most in-field crop-monitoring devices sense a single modality -- either a camera looking at the canopy or a probe reading the soil -- and so cannot detect stress that begins below ground before it becom
@@ -71670,6 +72253,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.07622v3 Announce Type: replace Abstract: Accurate passenger queue forecasting in airport terminals is essential for efficient departure operations, as it enables proactive congestion management. However, time-varying passenger demand and h
   * Source URL: <https://arxiv.org/abs/2606.07622>
 
+* **[AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories](ai/rag/arxiv-2612-06724.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06724v1 Announce Type: new Abstract: Understanding user intent from UI interaction trajectories is essential for proactive and personalized human-AI interaction on mobile devices. Existing approaches typically rely on screenshot sequences
+  * Tags: `benchmark`, `dataset`, `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06724>
+
 * **[aiXamine: Unified Black-Box Evaluation of Cross-Dimensional Trade-offs in LLM Safety, Security, and Privacy](ai/research/arxiv-2608-20554.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.20554v1 Announce Type: cross Abstract: The critical failure modes in deployed large language models (LLMs) are cross-dimensional: a model can score 99.3 in safety alignment while refusing one in three benign queries, or improve across ever
   * Tags: `benchmark`
@@ -71852,6 +72440,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2505.01670v3 Announce Type: replace-cross Abstract: Reconstructing visual images from fMRI data is a central but challenging problem in neuroscience. Despite recent progress, current methods fall short when data and computation are limited-prec
   * Tags: `dataset`, `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2505.01670>
+
+* **[Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL](ai/rag/arxiv-2612-06867.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06867v1 Announce Type: new Abstract: Recent LLM-based Text2SQL frameworks have achieved remarkable performance, yet their high inference latency and token costs pose significant barriers to practical deployment. Small open-source models of
+  * Tags: `dataset`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06867>
 
 * **[AlignAudio: A Unified Dual-Alignment Framework for Noise-Robust Speech-Conditioned Generation](ai/research/arxiv-2610-14697.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.14697v1 Announce Type: cross Abstract: Speech-conditioned generation maps speech signals to target audio outputs. Prior end-to-end speech-conditioned generative models achieve high fidelity in clean acoustic conditions, but their performan
@@ -72076,7 +72669,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.33298>
 
 * **[allenai/objaverse](ai/models/huggingface-datasets-allenai.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: allenai/objaverse (Likes: 507, Downloads: 1929122)
+  * Summary: Trending Hugging Face dataset: allenai/objaverse (Likes: 508, Downloads: 1941463)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/allenai>
 
@@ -72774,8 +73367,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2607.23732>
 
-* **[An exact information theory of generalization phase transitions in Bayesian diffusion models](ai/research/arxiv-2607-08041.md)** (`dataset` | `useful` tier)
-  * Summary: arXiv:2607.08041v1 Announce Type: new Abstract: How diffusion models circumvent the curse of dimensionality to learn complex distributions over high dimensional spaces from a finite training set, instead of memorizing it, remains a fundamental myster
+* **[An exact information theory of generalization phase transitions in Bayesian diffusion models](ai/research/arxiv-2607-08041.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2607.08041v2 Announce Type: replace Abstract: How diffusion models circumvent the curse of dimensionality to learn complex distributions over high dimensional spaces from a finite training set, instead of memorizing it, remains a fundamental my
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2607.08041>
 
@@ -73766,6 +74359,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2606.17566>
 
+* **[AOPSI: Assisted On-Policy Self-Improvement for World Action Models](ai/research/arxiv-2612-07980.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07980v1 Announce Type: cross Abstract: Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07980>
+
 * **[AOS: Adaptive Optimizer Switching via Training-State Signals for Faster Convergence and Better Generalization](ai/research/arxiv-2608-01997.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.01997v1 Announce Type: new Abstract: Single-optimizer training is a poor fit for the distinct phases of deep network optimization: adaptive methods handle noisy early gradients well but overshoot flat minima, while SGD with momentum genera
   * Tags: `benchmark`, `dataset`
@@ -73887,6 +74485,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.26306v1 Announce Type: new Abstract: A large language model (LLM) guardrail for a self-adaptive system (SAS) may issue an approval that is correct at check time but stale by actuation. This creates an Execute-stage time-of-check to time-of
   * Tags: `hackernews`
   * Source URL: <https://arxiv.org/abs/2608.26306>
+
+* **[Approximate Bayesian inference with exchangeable distributions for neurosymbolic AI](ai/research/arxiv-2612-07231.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07231v1 Announce Type: new Abstract: Approximate Bayesian inference has driven significant advances in probabilistic machine learning at the basis of modern generative modelling. However, many successful Bayesian methods, such as variation
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07231>
 
 * **[Approximate full conformal prediction in an RKHS](ai/research/arxiv-2601-13102.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2601.13102v3 Announce Type: replace-cross Abstract: Full conformal prediction is a framework that implicitly formulates distribution-free confidence prediction regions for a wide range of estimators. However, a classical limitation of the full
@@ -74030,6 +74633,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2608.29378>
 
+* **[AraCuisine: Culturally Grounded Instruction-Tuning and Benchmarking for Arabic Culinary Reasoning](ai/research/arxiv-2612-07244.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07244v1 Announce Type: cross Abstract: An Arabic recipe can tell us more than how to cook a dish. Its name, ingredients, and preparation steps can offer clues to where it comes from and whether it meets dietary or religious requirements. Y
+  * Tags: `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07244>
+
 * **[ARASH: Adaptive Retrieval And Shot Selection for Tabular Prediction](ai/research/arxiv-2608-17856.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.17856v1 Announce Type: new Abstract: Tabular prediction is a critical task across numerous applications. The recent success of large language models has sparked various approaches for adapting them to the tabular domain. A prevalent strate
   * Tags: `models`, `paper`
@@ -74151,6 +74759,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.39714v1 Announce Type: new Abstract: Top researchers have good intuition, but do language models have as good intuition about model training as top AI researchers? To measure model intuition of LLMs and humans, we introduce the Architectur
   * Tags: `anthropic`, `benchmark`, `dataset`, `models`, `openai`
   * Source URL: <https://arxiv.org/abs/2609.39714>
+
+* **[ArcPsi: A Parameter-Efficient Pfaffian Neural Wavefunction with Many-Body Backflow](ai/research/arxiv-2612-06763.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06763v1 Announce Type: cross Abstract: We introduce ArcPsi, a neural wavefunction architecture based on Pfaffian pairing that combines explicit physical constraints with learnable many-body representations. Its ansatz incorporates a Jastro
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06763>
 
 * **[ARCQuant: Boosting NVFP4 Quantization with Augmented Residual Channels for LLMs](ai/research/arxiv-2601-07475.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2601.07475v2 Announce Type: replace Abstract: The emergence of fine-grained numerical formats like NVFP4 presents new opportunities for efficient Large Language Model (LLM) inference. However, it is difficult to adapt existing Post-Training Qua
@@ -74396,7 +75009,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/blog/argilla-ui-hub>
 
 * **[argmaxinc/whisperkit-coreml](ai/models/huggingface-argmaxinc-whisperkit-coreml.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 218, Downloads: 105817287)
+  * Summary: Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 219, Downloads: 104922168)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/argmaxinc/whisperkit-coreml>
 
@@ -74745,6 +75358,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.13840v1 Announce Type: cross Abstract: Audits of generative AI (GenAI) systems often summarize behavior as a reported rate: how often the audited system complies with policy. Researchers and stakeholders use that rate to compare systems, t
   * Source URL: <https://arxiv.org/abs/2608.13840>
 
+* **[Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation](ai/research/arxiv-2612-07023.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07023v1 Announce Type: new Abstract: Despite substantial progress in safety alignment, the safety behaviour of language models remains strongly language-dependent. Given the scarcity of safety supervision in many languages, we study how to
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07023>
+
 * **[Assessing Adversarial Robustness of Latent Reasoning Models](ai/research/arxiv-2609-22228.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.22228v1 Announce Type: cross Abstract: Large language models increasingly rely on long chain-of-thought (CoT) trajectories for complex reasoning, but autoregressive generation brings substantial memory and inference costs. Latent reasoning
   * Tags: `benchmark`
@@ -74810,6 +75428,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2605.23234>
 
+* **[Assessing Quantum Advantage for Gaussian Process Regression](ai/research/arxiv-2505-22502.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2505.22502v3 Announce Type: replace-cross Abstract: Gaussian Process Regression is a machine learning technique with established applications for which several quantum algorithms have been proposed. We show here that in a wide range of scenario
+  * Tags: `hackernews`
+  * Source URL: <https://arxiv.org/abs/2505.22502>
+
 * **[Assessing Reliability of Symbol Detection in Concept Bottleneck Models](ai/research/arxiv-2606-16535.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.16535v1 Announce Type: new Abstract: Concept Bottleneck Models (CBMs) are a relevant tool for explainable Artificial Intelligence because they make their predictions through human-interpretable symbols. However, high task accuracy does not
   * Tags: `paper`
@@ -74844,6 +75467,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.17469v1 Announce Type: cross Abstract: Social media platforms generate vast volumes of user-generated content that often obscure meaningful discourse, a phenomenon conceptualized as social noise. While existing misinformation detection met
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2610.17469>
+
+* **[Assessing the Quality of AI-Generated Exams: A Large-Scale Field Study](ai/research/arxiv-2508-08314.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2508.08314v2 Announce Type: replace-cross Abstract: While large language models (LLMs) challenge conventional methods of teaching and learning, they present an exciting opportunity to improve efficiency and scale high-quality instruction. One p
+  * Source URL: <https://arxiv.org/abs/2508.08314>
 
 * **[Assessment in Team Problem-Solving Exercises in Computing Education](ai/rag/arxiv-2607-19209.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.19209v1 Announce Type: cross Abstract: This full paper in the research-to-practice track presents methods for assessing student teams in tabletop exercises (TTXs). TTXs enable learner teams to prepare for workplace tasks and practice crisi
@@ -75063,6 +75690,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[At-Grok Is Not Converged:A Measurement-Validity Audit for Grokking Representation Metrics](ai/research/arxiv-2607-06639.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.06639v1 Announce Type: cross Abstract: On modular arithmetic, a network's embedding keeps compressing for tens of thousands of steps after it has already generalized. Reading effective rank at the grokking transition overstates the converg
   * Source URL: <https://arxiv.org/abs/2607.06639>
+
+* **[AT-Match: Trust-Anchored Sensor Assignment Against Coordinated Manipulation in Multi-User IoT Wearables](ai/research/arxiv-2612-06755.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06755v1 Announce Type: cross Abstract: Internet-of-Things (IoT) wearable human activity recognition (HAR) can suffer from identity swaps and coordinated manipulation of sensor streams even when individual inertial waveforms remain plausibl
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06755>
 
 * **[Atelier: Learning Local Self-Supervised Features for CryoEM Volumes via Hypernetworks](ai/research/arxiv-2609-30569.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.30569v1 Announce Type: new Abstract: CryoEM map interpretation requires features that are spatially localized, consistent across samples, and informative across spatial scales. Most deep learning methods for map annotation extract features
@@ -75630,6 +76262,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2607.14607>
 
+* **[Auditing fraud-specific edge features in graph attention models for interbank fraud surveillance](ai/research/arxiv-2605-18913.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.18913v2 Announce Type: replace-cross Abstract: Graph neural networks are increasingly proposed for anti-money laundering, often with claims that domain-specific edge features drive their gains. This paper audits such a claim. A seven-stage
+  * Tags: `dataset`, `paper`
+  * Source URL: <https://arxiv.org/abs/2605.18913>
+
 * **[Auditing Learned Dynamics in Weather Models](ai/research/arxiv-2611-25119.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.25119v1 Announce Type: new Abstract: Learned weather models are experimentally accessible computational systems whose internal representations can be inspected and manipulated. Using sparse autoencoder features from GraphCast, DeepMind's a
   * Tags: `deepmind`
@@ -75900,7 +76537,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2512.24625>
 
 * **[autogluon/chronos-2](ai/models/huggingface-autogluon-chronos-2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 42, Downloads: 95948083)
+  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 42, Downloads: 99859906)
   * Tags: `dataset`, `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/autogluon/chronos-2>
 
@@ -76172,6 +76809,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `mistral`, `models`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.09316>
 
+* **[Automatic uncertainty evaluation for determining the number of components in nested models and the shrinkage regularization parameters](ai/rag/arxiv-2612-07203.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07203v1 Announce Type: cross Abstract: In this study, we propose and examine two procedures for constructing intervals that capture the uncertainty associated with determining the effective number of components in model selection problems
+  * Tags: `benchmark`, `dataset`, `hackernews`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07203>
+
 * **[Automatic-Differentiation-Enabled Finite Element Model Updating: Learning Constitutive Neural Networks from Structural Deformation Data](ai/research/arxiv-2606-05199.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.05199v2 Announce Type: replace-cross Abstract: The identification of constitutive neural network models from heterogeneous full-field deformation data provides a robust alternative to traditional calibration methods based on homogeneous st
   * Tags: `dataset`
@@ -76358,7 +77000,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.06892>
 
 * **[axisrobotics/Franka-Datasets-v2](ai/models/huggingface-datasets-axisrobotics.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 3, Downloads: 1980908)
+  * Summary: Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 3, Downloads: 1982215)
   * Tags: `dataset`, `hf-dataset`, `huggingface`, `youtube`
   * Source URL: <https://huggingface.co/datasets/axisrobotics>
 
@@ -78002,6 +78644,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `models`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.08406>
 
+* **[Beyond Backpropagation: Unraveling Neural Networks via Dynamic Extremum Mapping](ai/research/arxiv-2507-03885.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2507.03885v4 Announce Type: replace Abstract: Contrary to the prevailing "black-box" view, we demonstrate that neural network generalization originates from dynamically mapping datasets onto the extrema of the model function, whose quantity sca
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2507.03885>
+
 * **[Beyond Bag-of-Words: Diagnosing Compositional Binding Failures in Vision-Language Models](ai/research/arxiv-2602-02043.md)** (`template` | `useful` tier)
   * Summary: arXiv:2602.02043v2 Announce Type: replace-cross Abstract: Modern vision-language models struggle with basic compositional reasoning, failing to bind attributes to objects or relations to their referents. Existing benchmarks either rely on noisy real
   * Tags: `benchmark`
@@ -78104,6 +78751,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2612.05535v1 Announce Type: new Abstract: Reliable infographic generation requires each requested text item to be rendered exactly as specified, with the correct number of occurrences and no extra text. Yet high character-level scores can conce
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2612.05535>
+
+* **[Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis](ai/research/arxiv-2612-07856.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07856v1 Announce Type: cross Abstract: Demographic inference from handwriting is a challenging and relatively underexplored research direction that extends beyond conventional character recognition. Most existing handwriting datasets are p
+  * Tags: `benchmark`, `dataset`, `reddit`
+  * Source URL: <https://arxiv.org/abs/2612.07856>
 
 * **[Beyond Classification: A Cough Regression Benchmark for Respiratory Acoustic Foundation Models](ai/research/arxiv-2606-15436.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.15436v1 Announce Type: new Abstract: Respiratory acoustic foundation models (FMs) excel at cough classification, yet their ability to predict continuous health quantities from cough audio remains largely unexplored, despite the clinical va
@@ -78435,6 +79087,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2610.21403>
 
+* **[Beyond Isotropic Radii: Granular-Ball Clustering via Directional Quantile Support](ai/research/arxiv-2612-06820.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06820v1 Announce Type: new Abstract: Granular-ball clustering summarizes local samples into granular balls and forms clusters at this coarse granularity rather than over individual points. However, most methods measure inter-ball proximity
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06820>
+
 * **[Beyond Joint Angles: Exploring Structured Kinematic Representations for LLM-Based Motion Understanding](ai/research/arxiv-2612-05802.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2612.05802v1 Announce Type: new Abstract: Effective human motion understanding with large language models (LLMs) requires representations that capture meaningful kinematic information in textual form. Existing Structured Motion Descriptions (SM
   * Tags: `dataset`, `models`
@@ -78496,10 +79153,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2512.21651v4 Announce Type: replace Abstract: Recent advances in post-training quantization for large language models (LLMs) have demonstrated that low-bit quantization methods can maintain most of the original model performance. Despite such s
   * Tags: `models`, `paper`
   * Source URL: <https://arxiv.org/abs/2512.21651>
-
-* **[Beyond Locality: Feature-Boundary Auditing for OS-Integrated AI](ai/research/arxiv-2606-10173.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2606.10173v2 Announce Type: replace-cross Abstract: On-device inference reduces exposure to remote infrastructure, but it does not establish privacy for an operating-system assistant that aggregates cross-application data, retains derived state
-  * Source URL: <https://arxiv.org/abs/2606.10173>
 
 * **[Beyond Logits: Coherent Hallucination Mitigation via Attention Contrastive Decoding](ai/research/arxiv-2611-34207.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.34207v1 Announce Type: cross Abstract: Large Vision-Language Models (LVLMs) demonstrate impressive multimodal capabilities, yet suffer from hallucination - generating factually inaccurate content. Contrastive Decoding (CD) mitigates this b
@@ -79112,10 +79765,20 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.10177v1 Announce Type: new Abstract: In-context learning (ICL) is widely used in multimodal large language models (MLLMs) and achieves strong performance across a wide range of multimodal tasks. However, existing multimodal ICL methods oft
   * Source URL: <https://arxiv.org/abs/2609.10177>
 
+* **[Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection](ai/research/arxiv-2612-07730.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07730v1 Announce Type: cross Abstract: Learning curves describe how a machine learning algorithm's performance changes with more training data. In applications where data collection or annotation is costly, learning curves can be extrapola
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07730>
+
 * **[Beyond Task Success: Stage-Wise Reliability of World Model Planning under Sensing Degradation](ai/research/arxiv-2609-07126.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.07126v1 Announce Type: cross Abstract: In world model planning, sensing inputs pass through an encoder and predictor before affecting planner decisions, so final task success alone cannot reveal where sensing disturbances attenuate or pers
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2609.07126>
+
+* **[Beyond Text Anchors: Learning Discriminative Visual Details for Domain-Generalized Class-Incremental Learning](ai/research/arxiv-2612-06778.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06778v1 Announce Type: cross Abstract: Class-incremental learning (CIL) aims to learn new classes while retaining previously acquired knowledge. Vision?language models (VLMs) provide rich multimodal priors for generalizable CIL, but contin
+  * Tags: `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06778>
 
 * **[Beyond Text: LLM-Based Dimensional Emotion Evaluation in Multimodal Dialogue](ai/research/arxiv-2609-39072.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.39072v1 Announce Type: cross Abstract: Emotion recognition in conversation has been widely studied, but applying Large Language Models (LLMs) to continuous dimensional emotion evaluation in multimodal dialogue remains largely unexplored. W
@@ -79795,8 +80458,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.12534>
 
 * **[BIOTRAM: Biochemistry-informed Transformer for Relative Abundance via Metabarcoding](ai/research/arxiv-2611-05418.md)** (`dataset` | `useful` tier)
-  * Summary: arXiv:2611.05418v1 Announce Type: cross Abstract: Arthropod monitoring at scale begins with metabarcoding of bulk samples: trap collections of hundreds to thousands of specimens processed as one unit, extraction of DNA from the bulked specimens, then
-  * Tags: `dataset`, `models`
+  * Summary: arXiv:2611.05418v2 Announce Type: replace-cross Abstract: Arthropod monitoring at scale begins with metabarcoding of bulk samples: trap collections of hundreds to thousands of specimens processed as one unit, extraction of DNA from the bulked specime
+  * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2611.05418>
 
 * **[BioVid: Autoregressive Video Generation with Biological Behavior Semantic Comprehension](ai/research/arxiv-2606-08674.md)** (`framework` | `useful` tier)
@@ -79885,7 +80548,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.18453>
 
 * **[black-forest-labs/FLUX.1-dev](ai/models/huggingface-spaces-black-forest-labs.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: black-forest-labs/FLUX.1-dev (Likes: 9592, Downloads: 0)
+  * Summary: Trending Hugging Face space: black-forest-labs/FLUX.1-dev (Likes: 9593, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/black-forest-labs>
 
@@ -79906,6 +80569,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.29240v3 Announce Type: replace Abstract: Heterogeneous graph neural networks (HGNNs) perform well on graphs with multiple node and relation types, but their robustness to attacks with restricted structural access remains insufficiently und
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2606.29240>
+
+* **[Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults](ai/rag/arxiv-2609-39145.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2609.39145v2 Announce Type: replace-cross Abstract: Unreliable visual inputs can harm task performance and cause potential physical safety risks for vision-language-action (VLA) models. We analyze how $\pi 0.5$ and GR00T models act under input
+  * Source URL: <https://arxiv.org/abs/2609.39145>
 
 * **[BLADE: Scalable Bi-level Adaptive Data Selection for LLM Training](ai/research/arxiv-2606-18650.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.18650v1 Announce Type: new Abstract: As Large Language Model (LLM) datasets scale to trillions of tokens, data selection has emerged as a critical frontier to filter out uninformative noise and construct adaptive learning trajectories. Bey
@@ -80428,6 +81095,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[BREAD: Baseline-Referenced Explanations for Anomaly Diagnosis](ai/research/arxiv-2608-10587.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.10587v1 Announce Type: new Abstract: Artificial Intelligence (AI)-based prospective anomaly detection methods are increasingly deployed in high-dimensional and nonlinear settings. Among these approaches, AI-based statistical process monito
   * Source URL: <https://arxiv.org/abs/2608.10587>
+
+* **[Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse](ai/research/arxiv-2612-06666.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06666v1 Announce Type: cross Abstract: Reasoning vision-language models trained with GRPO can fail on hard or out-of-distribution inputs by repeating until they exhaust the generation budget instead of answering. We find this collapse coin
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06666>
 
 * **[Breakdown of Autoregressive Multi-Step Reasoning Under Concentrated vs. Diffuse Attention Head Dropout](ai/research/arxiv-2611-14209.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2611.14209v1 Announce Type: new Abstract: During extended wakefulness, mammalian neocortical networks experience localized periods of transient neuronal silence termed off-states. Here, we examine how analogous spatiotemporally concentrated dis
@@ -81396,6 +82068,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2604.14251>
 
+* **[Calibrated Closed-Form Direct Knowledge Editing in Language Models](ai/research/arxiv-2612-06650.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06650v1 Announce Type: new Abstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and transfers knowledg
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.06650>
+
 * **[Calibrated e-CUSUM Decoding for Quantized Reasoning Models: Why Token Log-Probability Is the Wrong Observable for Decoding Monitors](ai/research/arxiv-2607-11317.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2607.11317v1 Announce Type: new Abstract: Low-bit quantization makes small reasoning models inexpensive to deploy but can degrade their chains of thought. This motivates decoder-side monitors that intervene when generation becomes unreliable. W
   * Tags: `models`
@@ -82200,8 +82877,8 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2601.22993v5 Announce Type: replace Abstract: We introduce Canary, a risk-averse method designed to optimize Value-at-Risk (VaR) constrained reinforcement learning (RL) problems. We employ Cantelli's inequality to obtain a tractable, conservati
   * Source URL: <https://arxiv.org/abs/2601.22993>
 
-* **[CAOA -- Completion-Assisted Object-CAD Alignment](ai/research/arxiv-2606-18429.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2606.18429v1 Announce Type: cross Abstract: Accurately aligning CAD models to their corresponding objects in indoor RGB-D scans is a central challenge in 3D semantic reconstruction. The task requires estimating a 9-Degree-of-Freedom (DoF) pose-
+* **[CAOA - Completion-Assisted Object-CAD Alignment](ai/research/arxiv-2606-18429.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.18429v3 Announce Type: replace-cross Abstract: Accurately aligning CAD models to their corresponding objects in indoor RGB-D scans is a central challenge in 3D semantic reconstruction. The task requires estimating a 9-Degree-of-Freedom (Do
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2606.18429>
 
@@ -82257,6 +82934,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.07157v1 Announce Type: new Abstract: Sub-model federated learning lets resource-constrained clients train width-reduced versions of a global model, but existing methods allocate capacity by device resources alone. A natural next step, allo
   * Tags: `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.07157>
+
+* **[Capacity of dreaming Hopfield dynamics -- an RDT view](ai/research/arxiv-2612-07754.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07754v1 Announce Type: cross Abstract: In [29], Hopfield introduced auto-associative memories and famously predicted that the memory retrieval capacity -- the ratio of the number of reliably stored random binary patterns, $m$, and their le
+  * Tags: `benchmark`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.07754>
 
 * **[Capacity-Aware Deep Learning for Generalizable Traffic Volume Estimation Across Links and Cities](ai/research/arxiv-2607-24056.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.24056v1 Announce Type: new Abstract: Network-wide traffic volume estimation typically relies on propagating measurements from fixed sensors, making performance highly dependent on sensor density and limiting deployment in sparsely instrume
@@ -82451,6 +83133,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2609.06772>
 
+* **[CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition](ai/research/arxiv-2612-06841.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06841v1 Announce Type: cross Abstract: Reinforcement learning with Group Relative Policy Optimization (GRPO) has improved the reasoning capabilities of multimodal large language models, yet transferring it to emotion reasoning remains diff
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06841>
+
 * **[Carrying Feature Ablations Across Sparse Autoencoder Seeds](ai/research/arxiv-2611-34637.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.34637v1 Announce Type: cross Abstract: A vision encoder turns an image into one vector per patch, refined layer by layer. A sparse autoencoder (SAE) writes each vector of one layer as a sum of learned directions, most with a coefficient of
   * Source URL: <https://arxiv.org/abs/2611.34637>
@@ -82634,6 +83321,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.06082v1 Announce Type: new Abstract: Fast adversarial training (FAT) makes robust training affordable by replacing the multi-step attack with a single-step one, but it suffers from catastrophic overfitting (CO): partway through training, r
   * Tags: `benchmark`, `dataset`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.06082>
+
+* **[Catch Unauthorized Identity Synthesis Anywhere: Non-Intrusive Watermarking for Traceability of Reference Identity in AI-Generated Portraits](ai/research/arxiv-2612-06762.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06762v1 Announce Type: cross Abstract: The development of customized image generation enhances the controllability and applicability of AIGC, but it also increases security risks, particularly unauthorized identity synthesis threatening po
+  * Tags: `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06762>
 
 * **[CATCH: A Controllable Analysis Testbed for Reward Hacking in Coding RL](ai/research/arxiv-2609-39533.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.39533v3 Announce Type: replace-cross Abstract: During reinforcement learning with verifiable rewards (RLVR), large language models (LLMs) can exploit loopholes in their environments to obtain high rewards without improving the intended cap
@@ -82865,7 +83557,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.03452>
 
 * **[Causal Semantic Communications via Constructive Abstractions](ai/research/arxiv-2612-05427.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.05427v1 Announce Type: cross Abstract: Semantic Communications (SC) prioritize the trans- mitted information by its relevance to the recipient rather than by bit-level fidelity. The Information Bottleneck (IB) formalizes the principle of r
+  * Summary: arXiv:2612.05427v2 Announce Type: replace-cross Abstract: Semantic Communications (SC) prioritize the transmitted information by its relevance to the recipient rather than by bit-level fidelity. The Information Bottleneck (IB) formalizes the principl
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2612.05427>
 
@@ -82916,6 +83608,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.13024v1 Announce Type: cross Abstract: Granger Causal Discovery (GCD) is fundamental for analyzing temporal dependencies in complex systems. However, existing neural GCD methods predominantly rely on a "one-size-fits-all" paradigm, struggl
   * Tags: `benchmark`, `paper`
   * Source URL: <https://arxiv.org/abs/2606.13024>
+
+* **[CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives](ai/research/arxiv-2612-07472.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07472v1 Announce Type: cross Abstract: Counterfactual reasoning in natural narratives requires large language models (LLMs) to identify causal mechanisms and judge whether the evidence determines a counterfactual outcome. Existing benchmar
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07472>
 
 * **[CausalProfiler: Generating Synthetic Benchmarks for Rigorous and Transparent Evaluation of Causal Machine Learning](ai/rag/arxiv-2511-22842.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2511.22842v3 Announce Type: replace-cross Abstract: Causal machine learning (Causal ML) aims to answer "what if" questions using machine learning algorithms, making it a promising tool for high-stakes decision-making. Yet, empirical evaluation
@@ -83808,6 +84505,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.24003v1 Announce Type: cross Abstract: A frozen detector computes hypotheses that can support better final outputs through supervised post-processing. Choosing a readout requires knowing which available information improves detection and w
   * Source URL: <https://arxiv.org/abs/2611.24003>
 
+* **[Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection](ai/research/arxiv-2612-06476.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06476v1 Announce Type: new Abstract: Every card payment processed by a payment service provider must be screened for fraud before it is authorized. Many fraud patterns, such as card-testing bursts and identities reused across unrelated car
+  * Tags: `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06476>
+
 * **[CHORD: Cross-Model Hallucination Detection via Relational Graph Discrimination](ai/research/arxiv-2610-38314.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.38314v1 Announce Type: new Abstract: Hallucination detection is critical for deploying large language models (LLMs) in real-world applications. Due to strong empirical performance, internal representation-based methods have emerged as the
   * Tags: `paper`
@@ -83822,6 +84524,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.24033v2 Announce Type: replace Abstract: Time series classification underpins applications in healthcare, sensing, and industrial monitoring. Although time series foundation models support forecasting and transferable representation learni
   * Tags: `benchmark`, `dataset`, `youtube`
   * Source URL: <https://arxiv.org/abs/2608.24033>
+
+* **[Chromatic Gibbs Sampling for Long-Range Data Assimilation](ai/research/arxiv-2612-07667.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07667v1 Announce Type: new Abstract: Estimating the state of an evolving system from intermittent, noisy observations is a central scientific problem known as data assimilation (DA). For long-range DA, such as atmosphere or ocean state est
+  * Source URL: <https://arxiv.org/abs/2612.07667>
 
 * **[Chronoberg: A 250-Year Diachronic Corpus with Temporal Affective Lexicons for Language Model Analysis](ai/rag/arxiv-2509-22360.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2509.22360v3 Announce Type: replace-cross Abstract: Large language models (LLMs) excel at operating at scale by leveraging social media and data crawled from the web. Whereas existing corpora are diverse, their frequent lack of long-term tempor
@@ -84119,7 +84825,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2604.13022>
 
 * **[Classical Energies Learn to Reason 1,000x Faster than Looped Models](ai/research/arxiv-2611-17309.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2611.17309v2 Announce Type: replace-cross Abstract: Looped models have emerged as a prominent paradigm for reasoning, with successes on simple reasoning puzzles such as Sudoku-Extreme and Maze-Unique. However, these models can be unstable, slow
+  * Summary: arXiv:2611.17309v3 Announce Type: replace Abstract: Looped models have emerged as a prominent paradigm for reasoning, with successes on simple reasoning puzzles such as Sudoku-Extreme and Maze-Unique. However, these models can be unstable, slow to tr
   * Tags: `benchmark`, `hackernews`, `models`
   * Source URL: <https://arxiv.org/abs/2611.17309>
 
@@ -84616,6 +85322,16 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.22166v1 Announce Type: new Abstract: The rapid advancement of Internet of Things (IoT) technology has led to the widespread deployment of smart, interconnected devices across a range of domains. However, this expansion has also resulted in
   * Tags: `benchmark`, `dataset`, `hackernews`, `paper`, `producthunt`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.22166>
+
+* **[Clustering-Based Real-Time Traffic Accident Prediction with Explainable AI for Improved Risk Assessment](ai/rag/arxiv-2612-06381.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06381v1 Announce Type: new Abstract: This paper presents a novel approach for real-time traffic accident prediction that leverages a clustering-based methodology and integrates multiple data sources, including historical accident records,
+  * Tags: `dataset`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06381>
+
+* **[CM-FTL: Federated Transfer Learning for Cross-Metric Trajectory Similarity Computation in Road Networks](ai/research/arxiv-2612-07453.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07453v1 Announce Type: cross Abstract: Trajectory similarity learning is fundamental to trajectory data mining and is increasingly important as edge devices and unmanned aerial systems generate massive trajectory data. Real-world trajector
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07453>
 
 * **[CMCNet: Aligning Ultrasound Image Embeddings with Textual TI-RADS Representations for Fine-Grained Thyroid Classification](ai/rag/arxiv-2608-13939.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.13939v1 Announce Type: cross Abstract: Ultrasound is the primary imaging modality for assessing thyroid nodules, and the ACR TI-RADS framework standardizes diagnosis through five ultrasound feature categories that are aggregated into five
@@ -85257,7 +85973,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.22907>
 
 * **[Comfy-Org/MiniMax-H3](ai/models/huggingface-comfy-org-minimax-h3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2770, Downloads: 33375728)
+  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2779, Downloads: 33598381)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/comfy-org/minimax-h3>
 
@@ -85781,7 +86497,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.21464>
 
 * **[Complexity of Normalized Persistence Problems for Topological Data Analysis and Local Hamiltonians](ai/research/arxiv-2607-03278.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2607.03278v2 Announce Type: replace-cross Abstract: Topological data analysis (TDA) is a machine learning technique that uses topology to extract patterns from data and has shown the potential to exhibit quantum advantage. A key concept in TDA
+  * Summary: arXiv:2607.03278v3 Announce Type: replace-cross Abstract: Topological data analysis (TDA) is a machine learning technique that uses topology to extract patterns from data and has shown the potential to exhibit quantum advantage. A key concept in TDA
   * Tags: `hackernews`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.03278>
 
@@ -85799,6 +86515,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.09204v1 Announce Type: cross Abstract: Pretrained language models often exhibit structured weight spectra, suggesting that training may repeatedly produce similar layerwise and component-wise organization. We ask whether these recurring sp
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.09204>
+
+* **[Complexity-theoretic tradeoffs between precision and expressivity in transformers](ai/research/arxiv-2602-02707.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.02707v2 Announce Type: replace-cross Abstract: A common technique to accelerate inference and reduce the memory costs of transformers and related models is to restrict to low-precision weights and arithmetic. On the other hand, limiting nu
+  * Tags: `hackernews`, `models`, `paper`
+  * Source URL: <https://arxiv.org/abs/2602.02707>
 
 * **[Compliance2LoRA: Personalizable On-Demand Safety Alignment on Arbitrary Policy Subsets via Hypernetwork-Generated LoRA Adapters](ai/research/arxiv-2607-27594.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.27594v2 Announce Type: replace Abstract: Post-training alignment in large reasoning models (LRMs) has significantly improved their adaptability to diverse safety compliance settings. However, as LRMs personalization for downstream users ta
@@ -87085,6 +87806,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`
   * Source URL: <https://arxiv.org/abs/2610.01253>
 
+* **[Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](ai/research/arxiv-2612-07894.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07894v1 Announce Type: cross Abstract: Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on s
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07894>
+
 * **[Context-Aware Interpretable Representations for Retrieval and Graph Convolutional Network Classification](ai/rag/arxiv-2608-29004.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.29004v1 Announce Type: new Abstract: The advances in visual information modeling and representation during the last decades are remarkable, mainly supported by Convolutional Neural Networks, Transformer-based, and Foundation Models. Despit
   * Tags: `benchmark`, `dataset`, `paper`, `rag`
@@ -87356,7 +88082,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.07907>
 
 * **[Continuous Optimization for p-adic Models](ai/research/arxiv-2609-25501.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.25501v1 Announce Type: new Abstract: We present the first method for native, continuous gradient descent for machine learning models with $p$-adic parameters. Existing native optimizers are discrete, mostly combinatorial searches, as the $
+  * Summary: arXiv:2609.25501v2 Announce Type: replace Abstract: We present the first method for native, continuous gradient descent for machine learning models with $p$-adic parameters. Existing native optimizers are discrete and mostly combinatorial searches, a
   * Tags: `deepmind`
   * Source URL: <https://arxiv.org/abs/2609.25501>
 
@@ -87617,6 +88343,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.28004v1 Announce Type: cross Abstract: Effective summarization of interrogative dialogues is a critical task in forensic and investigative settings, requiring high factual accuracy, coherence, and attribute-specific relevance. In this work
   * Tags: `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.28004>
+
+* **[Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs](ai/research/arxiv-2612-02370.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.02370v2 Announce Type: replace-cross Abstract: Multimodal large language models typically apply one visual processing path to questions with sharply different evidence requirements. A localized second view can reveal small objects or text,
+  * Source URL: <https://arxiv.org/abs/2612.02370>
 
 * **[Controlled Block Proximal Linearized Method for Nonconvex and Nonsmooth Optimization](ai/research/arxiv-2610-34390.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.34390v1 Announce Type: cross Abstract: We consider multiblock nonconvex and nonsmooth optimization without assuming bounded iterates or coercivity of the original objective. We propose the Controlled Block Proximal Linearized (CBPL) method
@@ -87944,6 +88674,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.07070v2 Announce Type: replace-cross Abstract: With the rapid diffusion of AI-generated content, AI-driven misinformation is becoming increasingly pervasive and difficult to govern, undermining information credibility and social trust. Thi
   * Source URL: <https://arxiv.org/abs/2608.07070>
 
+* **[Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models](ai/research/arxiv-2612-06600.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06600v1 Announce Type: new Abstract: Diffusion language models are fast because they decode in parallel, filling several positions per model call, and they lose quality for the same reason. The usual explanation, that positions sampled ind
+  * Source URL: <https://arxiv.org/abs/2612.06600>
+
 * **[Coordination-Free Workload Regularization for Variable-Cost Distributed Training](ai/research/arxiv-2610-21162.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.21162v1 Announce Type: cross Abstract: Synchronous data-parallel training usually assigns every rank the same number of records, even when record costs vary by orders of magnitude. For variable-length models, this converts input variation
   * Source URL: <https://arxiv.org/abs/2610.21162>
@@ -88023,6 +88757,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2509.24528v4 Announce Type: replace-cross Abstract: Object retrieval from a scene has become a new trend of research due to its numerous applications. Recent approaches achieve zero-shot, open-vocabulary 3D semantic mapping by assigning embeddi
   * Tags: `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2509.24528>
+
+* **[CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding](ai/rag/arxiv-2612-06332.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06332v1 Announce Type: new Abstract: Autoregressive large language model decoding advances one token per target-model step, leaving little parallel work within each request. Speculative decoding improves utilization by drafting multiple fu
+  * Tags: `benchmark`, `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06332>
 
 * **[CoRe-GNN: Multilevel Message passing on Coarsened graphs](ai/research/arxiv-2608-02128.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.02128v1 Announce Type: new Abstract: Training Graph Neural Networks on large graphs is challenged by the memory cost of storing all node representations across layers. We show that several existing scalable approaches can be written as str
@@ -88217,7 +88956,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.03445>
 
 * **[Corrupting Attention: Evasion-Based Adversarial Attacks on Encoder Attention in Detection Transformers](ai/research/arxiv-2608-06674.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2608.06674v1 Announce Type: cross Abstract: Adversarial vulnerabilities remain a major concern for the safe deployment of neural networks, particularly in object detection, a core task embedded in many safety-critical systems. Detection transfo
+  * Summary: arXiv:2608.06674v2 Announce Type: replace-cross Abstract: Adversarial vulnerability remains a major concern when vision models are deployed in safety-critical systems, where object detection is a core downstream task. Detection transformers have emer
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2608.06674>
 
@@ -88865,6 +89604,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.26962>
 
+* **[CrispyDrug: A Causal Framework for Learning Shared Representations of Genetic and Chemical Perturbations](ai/research/arxiv-2612-06605.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06605v1 Announce Type: new Abstract: Large-scale single-cell RNA-seq perturbation datasets provide detailed measurements of how interventions alter cellular state. However, existing perturbation models typically focus on either genetic or
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06605>
+
 * **[CRiT-QA: Evaluating Multi-hop Reasoning with Counterfactual Chains and Distractor Traps](ai/research/arxiv-2607-10562.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.10562v1 Announce Type: new Abstract: Evaluating the multi-hop reasoning capabilities of large language models remains a significant challenge. Although current models achieve strong results on existing multi-hop question answering datasets
   * Tags: `dataset`
@@ -88898,6 +89642,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Critical attention scaling in long-context transformers](ai/research/arxiv-2510-05554.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2510.05554v2 Announce Type: replace Abstract: As large language models scale to longer contexts, attention layers suffer from a fundamental pathology: attention scores collapse toward uniformity as context length $n$ increases, causing tokens t
   * Source URL: <https://arxiv.org/abs/2510.05554>
+
+* **[Critical Batch Size for LLM Policy Optimization](ai/research/arxiv-2612-07110.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07110v1 Announce Type: new Abstract: Policy optimization has become the dominant post-training technique for large language models, but it is computationally expensive. In pretraining, the critical batch size (CBS) characterizes the limit
+  * Tags: `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.07110>
 
 * **[Critical Damping as a Momentum Schedule: Multi-Seed Validation, a Hybrid Recipe, and an Exhaustive Negative Result on Surgical Layer Selection](ai/research/arxiv-2603-28921.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2603.28921v3 Announce Type: replace-cross Abstract: The critical damping condition of the damped harmonic oscillator model of SGD with momentum (Qian, 1999) yields a momentum schedule with no tuned hyperparameters: mu(t) = 1 - 2*sqrt(alpha(t)).
@@ -89092,7 +89841,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.27549>
 
 * **[cross-encoder/ms-marco-MiniLM-L6-v2](ai/rag/huggingface-cross-encoder-ms-marco-minilm-l6-v2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: cross-encoder/ms-marco-MiniLM-L6-v2 (Likes: 330, Downloads: 50775116)
+  * Summary: Trending Hugging Face model: cross-encoder/ms-marco-MiniLM-L6-v2 (Likes: 330, Downloads: 50946573)
   * Tags: `dataset`, `hf-model`, `huggingface`, `rag`, `reddit`
   * Source URL: <https://huggingface.co/cross-encoder/ms-marco-minilm-l6-v2>
 
@@ -89194,6 +89943,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2606.13288>
 
+* **[Cross-Modal Repair: Words Alone Reduce Measured Misalignment on Images in a Vision-Language Model](ai/research/arxiv-2612-06584.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06584v1 Announce Type: cross Abstract: Fine-tuning a vision-language model on a narrow dataset can make it give broadly misaligned answers to unrelated image questions. We study what it takes to undo this. We start from Qwen3-VL-8B-Instruc
+  * Tags: `dataset`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06584>
+
 * **[Cross-Modality Controlled Molecule Generation with Diffusion Language Model](ai/research/arxiv-2508-14748.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2508.14748v2 Announce Type: replace-cross Abstract: The increasing variety of molecular data creates a need for generative models that can flexibly incorporate heterogeneous constraints across modalities. However, existing SMILES-based diffusio
   * Tags: `dataset`
@@ -89275,10 +90029,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.22334>
 
-* **[CROSS-TRACE: Cost-Sensitive Linkage Auditing for Heterogeneous Security Alerts under Uncertain Evidence](ai/research/arxiv-2612-04900.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.04900v1 Announce Type: cross Abstract: Two security monitors may report alarms without recording whether they refer to the same event. We study the cost of checking those links before deciding whether the monitors' combined benign false-al
-  * Source URL: <https://arxiv.org/abs/2612.04900>
-
 * **[Cross-Trajectory Chimera Interventions Reveal Dissociable Roles of Weight Magnitude and Direction in Grokking](ai/research/arxiv-2607-06628.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.06628v1 Announce Type: cross Abstract: Which properties of a partially trained network are causally portable to a different, independently trained network? Single-trajectory interventions show necessity within one run, not portability acro
   * Source URL: <https://arxiv.org/abs/2607.06628>
@@ -89320,6 +90070,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Crossing-Free Probabilistic K-Line Forecasts Without Retraining](ai/research/arxiv-2607-26792.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.26792v1 Announce Type: cross Abstract: Probabilistic K-line forecasting describes uncertainty in four complementary prices, namely open--high--low--close (OHLC). However, it introduces two consistency problems: quantile crossing and K-line
   * Source URL: <https://arxiv.org/abs/2607.26792>
+
+* **[Crossover Diagnostics for Frozen and Fine-Tuned Transfer Recognition](ai/research/arxiv-2612-07756.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07756v1 Announce Type: cross Abstract: Frozen-backbone linear probing and end-to-end fine-tuning are standard adaptation endpoints for pretrained recognition models. Freezing preserves the pretrained representation and reduces update varia
+  * Tags: `benchmark`, `dataset`, `models`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.07756>
 
 * **[CrossPool: Efficient Multi-LLM Serving for Cold MoE Models through KV-Cache and Weight Disaggregation](ai/research/arxiv-2606-24506.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.24506v1 Announce Type: cross Abstract: Emerging LLM services increasingly host many sparse MoE models, yet most models receive sparse requests and remain cold. This creates a GPU memory problem: model weights are stable and model-determine
@@ -89551,6 +90306,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.20086v1 Announce Type: cross Abstract: State-space sequence models are attractive for streaming speech because they maintain compact recurrent state, but scan-style training kernels can have unfavorable constants for short audio tasks. We
   * Tags: `benchmark`, `youtube`
   * Source URL: <https://arxiv.org/abs/2607.20086>
+
+* **[Cumulant Neural Networks](ai/research/arxiv-2612-07490.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07490v1 Announce Type: new Abstract: Relational inductive biases encode known structure among data variables into neural networks, improving parameter efficiency and generalization. If these relations are unknown, statistical moments can p
+  * Source URL: <https://arxiv.org/abs/2612.07490>
 
 * **[Cumulative-Goodness Free-Riding in Forward-Forward Networks: Real, Repairable, but Not Accuracy-Dominant](ai/research/arxiv-2605-06240.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2605.06240v2 Announce Type: replace Abstract: Forward-Forward (FF) training lets each layer learn from a local goodness criterion. In cumulative-goodness variants, later layers can inherit a task that earlier layers have partly separated. We fo
@@ -89902,11 +90661,6 @@ All resources are linked to their local vault paths and preserve original source
 * **[DAGR: State-Conditioned Goal Representations via Difference-Aware Goal Cross-Attention](ai/research/arxiv-2607-13731.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.13731v2 Announce Type: replace Abstract: Goal-conditioned reinforcement learning hinges on how the goal is encoded. Contrastive, metric, temporal-distance and information-theoretic encoders disagree on the objective. They agree on one thin
   * Source URL: <https://arxiv.org/abs/2607.13731>
-
-* **[DAGroup-PKU/Open-HumanWAM-50K](ai/models/huggingface-datasets-dagroup-pku.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: DAGroup-PKU/Open-HumanWAM-50K (Likes: 34, Downloads: 1685274)
-  * Tags: `dataset`, `hf-dataset`, `huggingface`, `youtube`
-  * Source URL: <https://huggingface.co/datasets/dagroup-pku>
 
 * **[DAGS: Disentangled Appearance-and-Geometry Steering of a Frozen Image DiT for Temporally Stabilized Generative Rendering](ai/research/arxiv-2610-02567.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02567v1 Announce Type: cross Abstract: Diffusion transformers (DiTs) generate high-fidelity images from text and image conditions, but their outputs carry large variance and their faithfulness to a desired target depends heavily on how the
@@ -90592,7 +91346,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.07984>
 
 * **[Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification](ai/research/arxiv-2612-05758.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.05758v1 Announce Type: cross Abstract: Asking people to judge for themselves before they see an AI answer is a common proposal for keeping users in control of AI-assisted decisions. We tested whether this sequence also leaves people better
+  * Summary: arXiv:2612.05758v2 Announce Type: replace-cross Abstract: Asking people to judge for themselves before they see an AI answer is a common proposal for keeping users in control of AI-assisted decisions. We tested whether this sequence also leaves peopl
   * Source URL: <https://arxiv.org/abs/2612.05758>
 
 * **[Deciding When to Decide: Testing Operational Suboptimality Under Distributional Shift](ai/research/arxiv-2608-29465.md)** (`framework` | `useful` tier)
@@ -90860,6 +91614,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.38144v1 Announce Type: new Abstract: A recurring design choice in building AI systems is whether, when a task is too hard for a model, to expand the model (make it larger, better-prompted, fine-tuned), or to decompose the task (extract the
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2610.38144>
+
+* **[Decomposing and Detecting Shared Error Across Models](ai/research/arxiv-2611-38906.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2611.38906v2 Announce Type: replace Abstract: AI oversight often relies on one language model auditing another, treating agreement as evidence of correctness. However, agreement conflates joint correctness with shared error, leaving identical m
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2611.38906>
 
 * **[Decomposing and Measuring Evaluation Awareness](ai/research/arxiv-2605-23055.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.23055v3 Announce Type: replace Abstract: Frontier language models sometimes recognize that they are under evaluation and adjust their behavior which can undermine validity of benchmark results. Yet the field studies it without a shared fou
@@ -91995,6 +92754,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.08738>
 
+* **[Denoising Predictive Coding: End-to-End Generative World Models](ai/research/arxiv-2612-07941.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07941v1 Announce Type: cross Abstract: World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce
+  * Tags: `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07941>
+
 * **[Denoising Score Matching in Diffusion Models: The Effect of Rank Constraints on Generalization](ai/research/arxiv-2610-20850.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.20850v1 Announce Type: new Abstract: Architectural biases restrict the class of functions that a diffusion score network can represent, but their effect on generalization remains poorly understood. We study denoising score matching with sc
   * Source URL: <https://arxiv.org/abs/2610.20850>
@@ -92980,7 +93744,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.19699>
 
 * **[Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding](ai/research/arxiv-2612-04816.md)** (`prompt` | `useful` tier)
-  * Summary: arXiv:2612.04816v1 Announce Type: cross Abstract: Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instructions ma
+  * Summary: arXiv:2612.04816v2 Announce Type: replace-cross Abstract: Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instruc
   * Tags: `benchmark`, `dataset`, `paper`, `youtube`
   * Source URL: <https://arxiv.org/abs/2612.04816>
 
@@ -94395,6 +95159,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2606.15001>
 
+* **[Distilling LLM Ensemble Annotations for Weakly Supervised Malware Classification Using QLoRA](ai/research/arxiv-2604-02490.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2604.02490v2 Announce Type: replace-cross Abstract: The limited availability of reliably annotated malware datasets presents a significant challenge for developing scalable machine learning-based malware classification systems. Large language m
+  * Tags: `dataset`, `models`
+  * Source URL: <https://arxiv.org/abs/2604.02490>
+
 * **[Distilling Multi-Teacher Scoring Principles for Unsupervised Time Series Anomaly Detection](ai/research/arxiv-2610-29063.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.29063v1 Announce Type: cross Abstract: Time series anomalies take diverse forms, and individual detectors encode different anomaly scoring principles that rarely cover all anomaly types. Recent unsupervised time-series anomaly detectors pr
   * Tags: `benchmark`, `dataset`
@@ -94593,6 +95362,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2412.20556v2 Announce Type: replace-cross Abstract: We study distributionally robust optimization (DRO) for robust inference when the worst-case distribution is continuous, leading to significant computational challenges due to the infinite-dim
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2412.20556>
+
+* **[Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements](ai/research/arxiv-2612-07891.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07891v1 Announce Type: new Abstract: Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot mea
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07891>
 
 * **[Distributionally Robust Regularization of Sparse Integer Programming Trained Learning Models](ai/research/arxiv-2311-01994.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2311.01994v2 Announce Type: replace-cross Abstract: Building explainable machine learning models is crucial for human users to be able to interpret the proposed statistical relationship obtained from the training data. Mixed-integer optimizatio
@@ -95434,6 +96208,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.16655v1 Announce Type: new Abstract: Decision APIs that return a probability for each option are routinely used as if those probabilities were properties of the options themselves. That reading is valid only if the model satisfies independ
   * Source URL: <https://arxiv.org/abs/2610.16655>
 
+* **[Does a Learned Divider Pay? An Audit of Neural Divide-and-Conquer for Large-Scale Combinatorial Optimisation](ai/research/arxiv-2612-07425.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07425v1 Announce Type: new Abstract: Divide-and-conquer paradigms have become increasingly popular for combinatorial optimisation (CO), offering an effective mechanism to scale neural approaches to large problems. Recent frameworks such as
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07425>
+
 * **[Does a Shared Temperature Imply a Shared Angular Scale in Probabilistic Contrastive Learning?](ai/research/arxiv-2609-38784.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.38784v1 Announce Type: new Abstract: In probabilistic contrastive learning, a shared temperature is commonly interpreted as a shared similarity scale, but this interpretation does not hold for high-dimensional distributional class represen
   * Source URL: <https://arxiv.org/abs/2609.38784>
@@ -95591,6 +96370,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Does Morphological Correctness Matter for Tokenization? A Scrambled Control Study in Tagalog](ai/research/arxiv-2610-20859.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.20859v1 Announce Type: cross Abstract: Typology-aware tokenizers are motivated by the claim that segmentation which respects morpheme boundaries preserves information that frequency-driven segmentation destroys. Studies routinely establish
   * Source URL: <https://arxiv.org/abs/2610.20859>
+
+* **[Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts](ai/research/arxiv-2612-06549.md)** (`dataset` | `essential` tier)
+  * Summary: arXiv:2612.06549v1 Announce Type: new Abstract: Crystal property prediction is essential for accelerating materials discovery in energy, catalysis, and electronics. Despite significant progress, most recent approaches use single-task learning (STL),
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06549>
 
 * **[Does My Embedding Reflect That $A = B$? Evaluating Mathematical Equivalence in Embedding Models](ai/rag/arxiv-2606-23959.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.23959v1 Announce Type: cross Abstract: Because mathematics is highly abstract, a single statement can take very different forms depending on what subfield it is framed in. There are many examples where breakthroughs occurred after research
@@ -95800,6 +96584,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.15786>
 
+* **[Domain-Informed Multi-View Self-Supervision for Astronomical Light-Curve Representation Learning with JEPA](ai/research/arxiv-2606-28446.md)** (`framework` | `essential` tier)
+  * Summary: arXiv:2606.28446v2 Announce Type: replace-cross Abstract: Light curves describe temporal variations in the brightness of celestial objects. Learning robust representations of light curves is essential for large-scale automatic discovery in the dynami
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2606.28446>
+
 * **[Domain-Invariant and Language-Model-Assisted Acoustic Side-Channel Attacks on Keyboards](ai/research/arxiv-2611-13922.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.13922v1 Announce Type: cross Abstract: Acoustic side-channel attacks (ASCA) recover typed text from the sound of keystrokes, using only a commodity microphone and no access to the victim's device. Prior work establishes that such attacks s
   * Tags: `youtube`
@@ -95967,8 +96756,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.07985>
 
 * **[Door-in-the-Face Requests and Refusal Behaviour in Large Language Models](ai/research/arxiv-2609-02707.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.02707v1 Announce Type: new Abstract: Does the door-in-the-face technique work on language models? In humans, a large request that is refused makes a smaller follow-up request more likely to be granted. We test this on nine production model
-  * Tags: `anthropic`, `benchmark`, `frontend_ui`, `hackernews`, `openai`
+  * Summary: arXiv:2609.02707v2 Announce Type: replace Abstract: The door-in-the-face technique has been studied in people for fifty years. A large request is refused, and a smaller request that follows is then granted more often. We test whether this works on la
+  * Tags: `anthropic`, `benchmark`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2609.02707>
 
 * **[dOPSD: On-Policy Self-Distillation for Diffusion Language Models](ai/research/arxiv-2607-04428.md)** (`framework` | `useful` tier)
@@ -96507,6 +97296,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.18587v1 Announce Type: cross Abstract: Decoder-only Transformers compute attention over the KV cache of preceding tokens. Keys (and Values) are typically represented with the same dimensionality, regardless of its distance from the predict
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2606.18587>
+
+* **[Dual Encoder Vision Language Model for Transductive Zero-shot Land Usage Classification](ai/research/arxiv-2612-07564.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07564v1 Announce Type: cross Abstract: Land use and land cover (LULC) maps describe the physical cover of the Earth's surface, such as forests, croplands, and water bodies, and how the land is used. Supervised classifiers perform well but
+  * Tags: `dataset`, `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.07564>
 
 * **[Dual Representation Enhanced Diffusion Policy for Flexible Job Shop Scheduling](ai/research/arxiv-2611-15246.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.15246v1 Announce Type: cross Abstract: The Flexible Job-Shop Scheduling Problem (FJSP) is a fundamental and challenging optimization problem in smart manufacturing. Although recent deep reinforcement learning (DRL) approaches can learn eff
@@ -97275,7 +98069,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2603.14326>
 
 * **[ECG-RSI: Recursive Self-Improvement through Targeted Electrocardiogram Waveform Evolution](ai/research/arxiv-2610-17718.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2610.17718v2 Announce Type: replace-cross Abstract: Electrocardiogram (ECG) models need supervision that targets evolving weaknesses and remains faithful to waveform evidence. We introduce ECG-RSI, a recursive self-improvement framework combini
+  * Summary: arXiv:2610.17718v3 Announce Type: replace Abstract: Electrocardiogram (ECG) models need supervision that targets evolving weaknesses and remains faithful to waveform evidence. We introduce Electrocardiogram Recursive Self-Improvement (ECG-RSI), a fra
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.17718>
 
@@ -97940,6 +98734,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.03796v1 Announce Type: cross Abstract: Small language models are often the only option for deployment under tight latency, cost, and on-premises constraints, but they are rarely trained from scratch: a compressed model is usually recovered
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.03796>
+
+* **[Efficient Latent Planning with Pretrained Encoders](ai/research/arxiv-2612-06637.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06637v1 Announce Type: cross Abstract: World models built on frozen visual encoders typically propagate dense patch features through imagined trajectories, creating a major computational bottleneck during action search. We introduce Frozen
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06637>
 
 * **[Efficient Leakage-Free Neural Architecture Search under Leave-One-Subject-Out Evaluation](ai/research/arxiv-2609-09433.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.09433v1 Announce Type: cross Abstract: Leave-One-Subject-Out (LOSO) evaluation estimates generalisation performance for subject-based classification but makes Neural Architecture Search (NAS) computationally expensive because a fully neste
@@ -98659,6 +99458,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.22508>
 
+* **[Embedding Highly Localized Weather Conditions into Electricity Demand Forecasting through Deep Learning](ai/research/arxiv-2612-06335.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06335v1 Announce Type: new Abstract: Electricity demand is driven, in part, by heterogeneous local weather conditions, which are shifting under climate change. Here, we present a data-centric framework based in a novel deep learning fusion
+  * Source URL: <https://arxiv.org/abs/2612.06335>
+
 * **[Embedding networks with the random walk first return time distribution](ai/research/arxiv-2512-02694.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2512.02694v3 Announce Type: replace-cross Abstract: We propose the first return time distribution (FRTD) of a random walk as an interpretable and mathematically grounded node embedding. The FRTD assigns a probability mass function to each node,
   * Source URL: <https://arxiv.org/abs/2512.02694>
@@ -98804,6 +99607,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.15521v1 Announce Type: cross Abstract: Tokenization introduces representational redundancy: under a fixed token vocabulary, every byte string admits many valid token encodings, or segmentations, that decode to the same surface string. Howe
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2606.15521>
+
+* **[Emergent Symbols or Reasoning Shortcuts?](ai/research/arxiv-2612-06114.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06114v2 Announce Type: replace-cross Abstract: Can large language models truly form symbolic representations on their own during reasoning? Recent research provides a positive answer on a simple task. A model continues "cat dog cat sun moo
+  * Tags: `meta-ai`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06114>
 
 * **[Emergent Transfer of a Physics Foundation Model from Simulation to Laboratory Turbulence](ai/research/arxiv-2606-01470.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2606.01470v2 Announce Type: replace-cross Abstract: Whether physics foundation models can be usefully deployed on laboratory experiments remains an open question for scientific machine learning (ML). We test this question on the Rayleigh-Taylor
@@ -99581,6 +100389,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `hackernews`, `models`, `paper`
   * Source URL: <https://arxiv.org/abs/2510.08233>
 
+* **[Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System](ai/research/arxiv-2612-06546.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06546v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) can improve downstream performance, yet prior work has reported inconsistencies between models' reasoning and their final answers. Such inconsistenc
+  * Source URL: <https://arxiv.org/abs/2612.06546>
+
 * **[Enhancing Regime Shift Detection Using Unstructured Data: A Study on the Treasury Market](ai/research/arxiv-2605-30363.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.30363v2 Announce Type: replace-cross Abstract: Regime shifts in financial markets reorganise the joint dynamics of asset prices and macro variables, breaking any single-regime calibration. They are nonetheless hard to identify: the data si
   * Tags: `youtube`
@@ -99862,7 +100674,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.15240>
 
 * **[enzostvs/deepsite](ai/models/huggingface-spaces-enzostvs.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: enzostvs/deepsite (Likes: 16557, Downloads: 0)
+  * Summary: Trending Hugging Face space: enzostvs/deepsite (Likes: 16555, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/enzostvs>
 
@@ -100167,6 +100979,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.28771v2 Announce Type: replace Abstract: Large reasoning models achieve strong performance on complex tasks by generating extended chain-of-thought (CoT) traces via reinforcement learning with verifiable rewards (RLVR). While current RLVR
   * Tags: `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2608.28771>
+
+* **[Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants](ai/research/arxiv-2612-06329.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06329v1 Announce Type: new Abstract: AutoLogi grades open-ended logic-puzzle answers with a program verifier for each puzzle. While using the English test set in our own experiments, we found answers that the official verifier accepts alth
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06329>
 
 * **[Error accumulation in reverse diffusion with an imperfect score: beyond path-space analyses](ai/research/arxiv-2611-23617.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.23617v1 Announce Type: new Abstract: Diffusion modeling is a popular method of sampling from a complex, high-dimensional distribution $p$ using learned approximations of its (noised) score functions. Generating a single sample requires sim
@@ -100773,6 +101590,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2611.23907>
 
+* **[Evaluating Jev for LLM Moderation and Cascaded Guardrails](ai/research/arxiv-2612-07408.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07408v1 Announce Type: new Abstract: We evaluate Jev, a commercial decision model that returns a score for a typed question and receives instructions separately from the content it assesses. We use the fixed version jev-1.13.0 without task
+  * Tags: `dataset`, `meta-ai`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07408>
+
 * **[Evaluating Jev on Arabic: Comparing Decision Models and LLMs Across Arabic Tasks and Dialects](ai/rag/arxiv-2611-10802.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.10802v2 Announce Type: replace-cross Abstract: How does Jev compare with other systems on Arabic tasks, and how does its performance change between Modern Standard Arabic (MSA) and dialects? We evaluate 67 systems, including 47 decision mo
   * Tags: `dataset`, `models`, `rag`
@@ -101246,6 +102068,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `youtube`
   * Source URL: <https://arxiv.org/abs/2611.33096>
 
+* **[EventGate: Event-Triggered Refresh Scheduling for Live Counter-Strike Round-Win Probability Displays](ai/research/arxiv-2612-07298.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07298v1 Announce Type: new Abstract: Live esports overlays hold round-win probabilities under a last-observation-carried-forward (LOCF) rule between model calls. Fixed-period polling either wastes compute with noisy quiet-play updates or l
+  * Source URL: <https://arxiv.org/abs/2612.07298>
+
 * **[EventLens: Event-Structure Reinforcement Learning for Video Understanding](ai/research/arxiv-2610-16172.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.16172v1 Announce Type: cross Abstract: Recent multimodal large language models (MLLMs) achieve strong results on video question answering, yet often fail to recover the temporal structure that makes a video coherent. They may merge neighbo
   * Tags: `benchmark`, `youtube`
@@ -101439,6 +102265,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2512.00329v2 Announce Type: replace-cross Abstract: Temporal reasoning over evolving semi-structured tables poses a challenge to current QA systems. We propose an approach that recasts the task as automated knowledge base construction: (1) prom
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2512.00329>
+
+* **[EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics](ai/research/arxiv-2612-06967.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06967v1 Announce Type: new Abstract: Large language models are increasingly used as automatic judges, yet high accuracy on a fixed benchmark does not show that a judge is responding to the evidence that should determine its decision. We in
+  * Tags: `benchmark`, `meta-ai`, `mistral`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06967>
 
 * **[EviDent-CBCT: Evidence-Bottlenecked Report Generation from Dental CBCT under Non-Exhaustive Report Supervision](ai/research/arxiv-2610-02375.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02375v1 Announce Type: cross Abstract: Dento-maxillofacial cone-beam CT (CBCT) reports may contain dozens of tooth-specific, anatomical, and spatial findings from a single 3D scan. Learning to generate such reports from limited clinical da
@@ -101667,7 +102498,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.12690>
 
 * **[EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning](ai/research/arxiv-2612-04849.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.04849v1 Announce Type: cross Abstract: Continual PEFT methods often treat forgetting as a standalone problem, adding mechanisms to isolate task updates while largely overlooking adapter parameterization. We find that pretrained models natu
+  * Summary: arXiv:2612.04849v2 Announce Type: replace-cross Abstract: Continual PEFT methods often treat forgetting as a standalone problem, adding mechanisms to isolate task updates while largely overlooking adapter parameterization. We find that pretrained mod
   * Tags: `benchmark`, `models`, `paper`
   * Source URL: <https://arxiv.org/abs/2612.04849>
 
@@ -101685,6 +102516,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2612.05290v1 Announce Type: new Abstract: Automating the translation of operational requirements into executable optimization programs can reduce the expert effort required to deploy decision models across supply chains, production, and resourc
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2612.05290>
+
+* **[ExAbs-JEPA: Learning Execution-Aware Abstractions for Hierarchical World Models](ai/research/arxiv-2612-07358.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07358v1 Announce Type: new Abstract: Hierarchical world models extend planning horizons by letting a high-level model propose waypoints for a short-horizon controller to reach. Their temporal abstractions, however, are typically learned fr
+  * Source URL: <https://arxiv.org/abs/2612.07358>
 
 * **[Exact Algebraic Computation of Learning Coefficients for Two-Dimensional Singular Models](ai/research/arxiv-2608-20183.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.20183v1 Announce Type: new Abstract: Classical information criteria such as the Bayesian Information Criterion (BIC) rely on regularity assumptions that break down for singular models, leading to incorrect model selection in settings such
@@ -101811,6 +102646,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Exact Spin Elimination for Quadratic and k-Local Ising Optimization](ai/research/arxiv-2505-07163.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2505.07163v2 Announce Type: replace-cross Abstract: Ising solvers have a finite spin budget. Quadratization uses auxiliary spins to replace higher-order interactions by pairwise ones. We show that removing spins while allowing more complex inte
   * Source URL: <https://arxiv.org/abs/2505.07163>
+
+* **[Exact test-trial copies in motor-imagery EEG benchmarks: controlled effects on scores and decoder rankings, and a separate-run test of model selection](ai/research/arxiv-2612-07565.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.07565v1 Announce Type: new Abstract: Exact copies of test trials in training data can inflate electroencephalography (EEG) decoding accuracy, distort decoder rankings and alter model selection. We investigated these consequences using four
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07565>
 
 * **[Exact Theory and Optimal Stepsizes for Stochastic Gradient Descent in Smooth Convex Minimization](ai/research/arxiv-2610-42048.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.42048v1 Announce Type: cross Abstract: This work considers the design of stepsize schedules for stochastic gradient descent in smooth convex optimization. Throughout, we assume that gradient noise is conditionally zero-mean with bounded va
@@ -102812,6 +103652,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `hackernews`, `models`
   * Source URL: <https://arxiv.org/abs/2511.15968>
 
+* **[Extinguishing the Sparks of Weight-Space Programming: What Frontier LLMs Actually Do When They Read and Edit Neural Network Weights](ai/research/arxiv-2612-07194.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07194v1 Announce Type: cross Abstract: We study when frontier language models can infer network behavior from weights and improve networks through direct weight edits. We evaluate GPT-6 Astra, Claude Fable 5.1, and Kimi K3.1 Pro using cont
+  * Tags: `anthropic`, `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07194>
+
 * **[Extracting Algorithms in Pre-trained LLMs: A Case on Hidden Markov Models](ai/research/arxiv-2607-22646.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.22646v1 Announce Type: cross Abstract: Large language models (LLMs) display a striking ability to predict next observations from Hidden Markov Models (HMMs) via in-context learning (ICL), but the algorithm underlying this capability remain
   * Source URL: <https://arxiv.org/abs/2607.22646>
@@ -102948,7 +103793,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/1707.00835>
 
 * **[facebook/MusicGen](ai/models/huggingface-spaces-facebook.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: facebook/MusicGen (Likes: 5123, Downloads: 0)
+  * Summary: Trending Hugging Face space: facebook/MusicGen (Likes: 5124, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/facebook>
 
@@ -103122,6 +103967,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.18571v1 Announce Type: new Abstract: Mild Cognitive Impairment (MCI) is a medical condition characterized by a noticeable decline in memory, language, or thinking abilities. MCI detection from spontaneous speech is promising for scalable s
   * Tags: `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.18571>
+
+* **[Fair Multi-Dimensional Classification](ai/rag/arxiv-2612-06947.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06947v1 Announce Type: new Abstract: Multi-dimensional classification (MDC) deals with predicting multiple class variables across heterogeneous class spaces simultaneously. While existing MDC research primarily focuses on improving average
+  * Tags: `dataset`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06947>
 
 * **[Fair Recommender Systems for Intersecting Groups](ai/rag/arxiv-2610-40936.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.40936v1 Announce Type: new Abstract: Recommendation systems that optimize for the average user can fail to capture the preferences of diverse demographic groups. We consider a dynamic recommendation system, where arriving users can belong
@@ -103493,6 +104343,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.33259v1 Announce Type: new Abstract: Abstract interpretation can certify properties of Deep Neural Networks (DNNs), but precise analyses remain expensive. General implementations repeat work when analyzing the same architecture under diffe
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2611.33259>
+
+* **[Fast and Slow Thinking in AI](ai/research/arxiv-2612-06928.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06928v1 Announce Type: new Abstract: Adaptive-compute Mixture-of-Experts (MoE) language models aim to skip computation on easy tokens and spend the saved FLOPs on harder tokens. We compare 19 architectures across 50 full training runs (abo
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06928>
 
 * **[Fast and Slow Variational Continual Learning](ai/research/arxiv-2606-24007.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.24007v1 Announce Type: cross Abstract: Continual learning remains a major challenge for modern deep networks, partly because commonly used optimizers lack inherent mechanisms for continual adaptation. One such natural mechanism is fast and
@@ -103965,6 +104820,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.16694v1 Announce Type: cross Abstract: Adversarial detection on evolving attributed graphs faces two challenges: fraud labels arrive late or not at all, and natural distributional drift erodes any trained decision boundary. Modern detector
   * Tags: `dataset`, `reddit`
   * Source URL: <https://arxiv.org/abs/2610.16694>
+
+* **[Feature-map architecture, kernel concentration and benchmarking practice for quantum kernels on breast cancer data](ai/research/arxiv-2611-32942.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.32942v2 Announce Type: replace-cross Abstract: Quantum kernel methods are a promising route for learning from small clinical datasets, but their performance depends on circuit architecture and on how benchmarks are designed. We study 8-qub
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2611.32942>
 
 * **[Feature-preserving Latent-EnKF for Data Assimilation of Flows with Shocks](ai/research/arxiv-2606-12559.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.12559v2 Announce Type: replace-cross Abstract: The ensemble Kalman filter (EnKF) is widely adopted for sequential data assimilation, but fails for solutions with discontinuities, such as shocks in compressible flows. For ensembles with unc
@@ -104699,6 +105559,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.28110v1 Announce Type: cross Abstract: Dental cone-beam computed tomography (CBCT) systems often employ detector configurations that provide a truncated field of view (FOV) that only captures a small part of the patient's anatomy. In this
   * Source URL: <https://arxiv.org/abs/2609.28110>
 
+* **[FieldProbe: Evidence-Grounded Composition of Hidden Force Fields in World Models](ai/research/arxiv-2612-07343.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.07343v1 Announce Type: cross Abstract: Video and world models observe moving objects but not the invisible fields, such as gravity or electric fields, that move them at a distance. We introduce FieldProbe, which makes such fields readable
+  * Tags: `benchmark`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07343>
+
 * **[Fields of the Planet: Field Boundary Mapping Beyond 10m](ai/research/arxiv-2607-04449.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.04449v2 Announce Type: replace-cross Abstract: Field-boundary accuracy depends on the model, sensor resolution, label discretization, and evaluation procedure. Measuring the contribution of sensor resolution therefore requires a controlled
   * Tags: `benchmark`, `dataset`
@@ -104723,6 +105588,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.10857v1 Announce Type: new Abstract: Determining the complexity, or Intrinsic Dimension (ID), of data is fundamental to efficient and interpretable representation learning. This is particularly challenging in multi-modal settings when tryi
   * Tags: `hackernews`
   * Source URL: <https://arxiv.org/abs/2608.10857>
+
+* **[File Size as a Potential Dataset Bias in Audio-Visual Deepfake Data](ai/research/arxiv-2611-32979.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.32979v2 Announce Type: replace Abstract: Deepfake detection benchmarks are commonly designed to evaluate whether models can distinguish authentic from manipulated audiovisual content. However, benchmark construction pipelines may introduce
+  * Tags: `benchmark`, `dataset`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2611.32979>
 
 * **[FILLER: Feature Imputation via Latent Location Exploration and Retrieval](ai/research/arxiv-2607-23295.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.23295v1 Announce Type: new Abstract: In real-world machine learning applications, incomplete observations create a fundamental challenge. Researchers have come up with several ideas to address this crucial problem. However, current models
@@ -105154,6 +106024,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2512.23348v4 Announce Type: replace-cross Abstract: We introduce a data-analysis framework based on filtrations of finite topological spaces. Starting from a finite metric data set, we construct a sequence of coarsening topologies on the same s
   * Source URL: <https://arxiv.org/abs/2512.23348>
 
+* **[Finite-Inner-Loop Analysis for Bilevel Optimization](ai/research/arxiv-2612-06854.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06854v1 Announce Type: cross Abstract: Bilevel optimization models are mainly used for hierarchical learning problems, but when lower-level problems are nonconvex, the exact bilevel objective is often intractable and not well-defined. In p
+  * Tags: `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.06854>
+
 * **[Finite-Particle Convergence Rates for Conservative and Non-Conservative Drifting Models](ai/research/arxiv-2605-22795.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.22795v3 Announce Type: replace-cross Abstract: We analyze finite-particle drifting models for one-step generative modeling. For a conservative velocity given by the difference of the kernel-smoothed data and model scores, a joint-entropy i
   * Source URL: <https://arxiv.org/abs/2605.22795>
@@ -105166,6 +106041,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2601.13874v3 Announce Type: replace-cross Abstract: Accurately and efficiently estimating the variance of the Maximum Mean Discrepancy (MMD) remains challenging, particularly for unbalanced sample sizes. In this paper, we derive a finite-sample
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2601.13874>
+
+* **[Finite-Temperature Gauge-Field Sampling from Zero-Temperature Configurations](ai/research/arxiv-2612-07172.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07172v1 Announce Type: cross Abstract: We propose a novel approach to obtain gauge configurations at several finite temperatures from a single zero-temperature ensemble. We split the original lattice along the time direction into two short
+  * Source URL: <https://arxiv.org/abs/2612.07172>
 
 * **[Finite-Time Analysis of the Natural Policy Gradient in Finite-Horizon Markov Decision Processes](ai/research/arxiv-2607-22982.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.22982v1 Announce Type: new Abstract: Natural Policy Gradient (NPG) is a well-established Reinforcement Learning algorithm that underlies widely used methods such as Trust Region Policy Optimization and Proximal Policy Optimization, both of
@@ -105189,6 +106068,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2508.11522v4 Announce Type: replace Abstract: Neural tangent kernels (NTKs) are a powerful tool for analyzing deep, non-linear neural networks. In the infinite-width limit, NTKs can easily be computed for most common architectures, yielding ful
   * Tags: `frontend_ui`
   * Source URL: <https://arxiv.org/abs/2508.11522>
+
+* **[FinJev: A System One Model for Multi-Task Financial Risk Scoring](ai/research/arxiv-2612-07148.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07148v1 Announce Type: cross Abstract: Large language models offer an effective way to assess financial cases in context by combining world knowledge with customer profiles and activity records. One promising application is financial risk
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07148>
 
 * **[FinLifeBench: Exhaustive Life-Event History and Financial-State Reconstruction from Longitudinal Banking Dialogue](ai/research/arxiv-2609-01198.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.01198v2 Announce Type: replace Abstract: Repeated banking interactions require assistants to maintain complete, current, and traceable customer records as life changes emerge incidentally in routine requests. Existing benchmarks emphasize
@@ -105702,6 +106586,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2609.10863>
 
+* **[Flow Equivariant State Space Model](ai/research/arxiv-2612-07622.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07622v1 Announce Type: cross Abstract: Selective state space models such as Mamba process data efficiently, but their recurrent state is updated at fixed spatial coordinates. As a result, evidence from a moving object can be accumulated ac
+  * Tags: `dataset`, `paper`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07622>
+
 * **[Flow Map Learning via Nongradient Vector Flow](ai/research/arxiv-2607-26398.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.26398v1 Announce Type: new Abstract: Diffusion and flow-based models benefit from simple regression losses, but inference incurs significant overhead because sampling requires integration. Consistency models address this by directly learni
   * Tags: `benchmark`
@@ -106189,6 +107078,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2509.08048>
 
+* **[Forecasting Global Ocean Eddies with Physics-Informed Deep Learning](ai/research/arxiv-2612-07085.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07085v1 Announce Type: cross Abstract: Mesoscale eddies, spanning tens to hundreds of kilometers, transport ocean heat, nutrients, and energy on daily to weekly timescales, dominating and influencing marine ecosystems, species distribution
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07085>
+
 * **[Forecasting How RLHF Responds to Reward-Model Edits Before Training](ai/research/arxiv-2611-03244.md)** (`prompt` | `useful` tier)
   * Summary: arXiv:2611.03244v2 Announce Type: replace Abstract: Responses with headers, lists and greater length receive high scores from reward models (RMs), and RLHF policies learn to produce these features even when true quality does not improve. Practitioner
   * Source URL: <https://arxiv.org/abs/2611.03244>
@@ -106448,6 +107342,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2609.06826>
 
+* **[Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality](ai/research/arxiv-2612-07921.md)** (`prompt` | `useful` tier)
+  * Summary: arXiv:2612.07921v1 Announce Type: cross Abstract: Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own interna
+  * Tags: `meta-ai`, `models`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07921>
+
 * **[FormInv: A Measurement Protocol for Semantic Invariance in Mathematical Reasoning Benchmarks](ai/research/arxiv-2605-29001.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.29001v2 Announce Type: replace Abstract: A paraphrase-quality audit of MathCheck (ICLR 2025) detected 4 semantically incorrect paraphrases in 129 groups (3.1%); removing them drops GPT-4o from rank 2 to rank 4 and elevates Claude Haiku and
   * Tags: `anthropic`, `benchmark`, `dataset`, `models`, `openai`
@@ -106523,6 +107422,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2609.18107>
 
+* **[Foundation Modeling for Payment Intelligence](ai/research/arxiv-2612-06555.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06555v1 Announce Type: new Abstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, a
+  * Tags: `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06555>
+
 * **[Foundation Models and Fine-Tuning: Toward a New Generation of Models for Time Series Forecasting](ai/research/arxiv-2607-23146.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.23146v1 Announce Type: new Abstract: Inspired by recent breakthroughs in large language models for natural language processing, foundation models have emerged as a promising paradigm for zero-shot time series forecasting, enabling accurate
   * Tags: `dataset`, `models`
@@ -106576,7 +107480,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.02433>
 
 * **[Foundations of Reinforcement Learning and Interactive Decision Making](ai/research/arxiv-2312-16730.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2312.16730v2 Announce Type: replace Abstract: Interactive decision making is the problem of learning to act well in an unknown environment, using the data that one's own actions generate to continuously improve, and arises in situations ranging
+  * Summary: arXiv:2312.16730v3 Announce Type: replace Abstract: Interactive decision making is the problem of learning to act well in an unknown environment, using the data that one's own actions generate to continuously improve, and arises in situations ranging
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2312.16730>
 
@@ -106680,6 +107584,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.18098v1 Announce Type: cross Abstract: Key-value (KV) caching is essential for efficient autoregressive inference in transformer based dialog systems, yet existing strategies treat all cached entries uniformly or apply coarse eviction heur
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2608.18098>
+
+* **[Fractional Gagliardo--Nirenberg and Landau Inequalities in Anisotropic Mixed Sobolev Spaces](ai/research/arxiv-2612-06324.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06324v1 Announce Type: cross Abstract: We develop a unified framework for anisotropic mixed fractional inequalities involving distinct fractional orders and integrability exponents in different coordinate directions. We establish a general
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.06324>
 
 * **[Fractional Optimizers Meet Fractal Activation Functions: An Empirical Study of Multi-Scale Optimization in Neural Network](ai/research/arxiv-2608-14636.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.14636v1 Announce Type: new Abstract: Fractional optimization methods and fractal activation functions are two independent directions for improving neural network training. Fractional optimizers extend first-order optimization through fract
@@ -107256,6 +108165,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2607.25423>
 
+* **[From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge](ai/research/arxiv-2612-06692.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06692v1 Announce Type: cross Abstract: Detectors on fixed cameras run every channel of a network trained for all scenes. We learn which channels a deployment can drop and measure what removing them buys, from consumer GPUs to embedded Jets
+  * Tags: `dataset`, `models`, `producthunt`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06692>
+
 * **[From Encoding to Generation: Towards Empathetic Large Language Models](ai/rag/arxiv-2610-27603.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.27603v1 Announce Type: new Abstract: Empathetic interaction involves two distinguishable capacities: representing another person's emotional state (cognitive empathy) and generating an appropriate response to that state (affective empathy)
   * Tags: `dataset`, `meta-ai`, `models`, `rag`
@@ -107284,6 +108198,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.24459v2 Announce Type: replace Abstract: Large language models increasingly solve scientific-computing tasks, but executable feedback from one problem rarely becomes durable capability on subsequent problems. We study scientific-computing
   * Source URL: <https://arxiv.org/abs/2607.24459>
 
+* **[From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies](ai/research/arxiv-2612-07000.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07000v1 Announce Type: cross Abstract: Mixture-of-experts (MoE) vision-language-action (VLA) policies use input-dependent expert routing to generate robot actions. However, high task success on clean inputs alone does not guarantee the int
+  * Source URL: <https://arxiv.org/abs/2612.07000>
+
 * **[From Expert Reduction to Behavioral Divergence: Tracing Numerical State through Sparse MoE Inference](ai/research/arxiv-2607-28097.md)** (`prompt` | `useful` tier)
   * Summary: arXiv:2607.28097v1 Announce Type: new Abstract: Mathematically equivalent expert-reduction orders can produce observably different sparse-MoE executions. We isolate this effect in native DeepSeek-V4-Flash by freezing local MoE state and varying only
   * Source URL: <https://arxiv.org/abs/2607.28097>
@@ -107302,6 +108220,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.11207v1 Announce Type: new Abstract: We present SemantiClean, a modular framework for extracting structured semantic signals from e-commerce session data and driving pluggable inference targets including purchase intent, customer segmentat
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2606.11207>
+
+* **[From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence](ai/research/arxiv-2612-07019.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07019v1 Announce Type: cross Abstract: IoT security guidelines aim to prevent exploitable vulnerabilities, and the EU Cyber Resilience Act will require products to reach the market without known exploitable vulnerabilities. To our knowledg
+  * Source URL: <https://arxiv.org/abs/2612.07019>
 
 * **[From Expressivity to Sample Complexity: Narrow Teachers for Transformers via C-RASP](ai/research/arxiv-2607-11760.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.11760v1 Announce Type: new Abstract: A theoretical understanding of Transformers is crucial to better understand the capacities and limitations of large language models (LLMs). There is much work analyzing the expressivity of attention-bas
@@ -108744,8 +109666,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `anthropic`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.25158>
 
-* **[FuzzInsight: Navigating the Efficiency-Effectiveness Trade-off in Coverage-Guided DNN Fuzzing](ai/rag/arxiv-2610-23195.md)** (`dataset` | `useful` tier)
-  * Summary: arXiv:2610.23195v1 Announce Type: new Abstract: Collecting and labeling diverse test datasets for evaluating Deep Neural Networks (DNNs) is costly and time-consuming. This has motivated coverage-guided fuzzing techniques that generate defect-revealin
+* **[FuzzInsight: Navigating Configuration Trade-offs in Coverage-Guided DNN Fuzzing](ai/rag/arxiv-2610-23195.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2610.23195v2 Announce Type: replace Abstract: Collecting and labeling diverse test datasets to assess the reliability of Deep Neural Networks (DNNs) is time-consuming and expensive. Coverage-guided fuzzing addresses this challenge by generating
   * Tags: `benchmark`, `dataset`, `hackernews`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.23195>
 
@@ -108858,6 +109780,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.03185v1 Announce Type: new Abstract: On-policy distillation (OPD) has become an important approach to language model post-training. However, despite its performance gains, OPD can also collapse into excessively long and repetitive generati
   * Source URL: <https://arxiv.org/abs/2610.03185>
 
+* **[GaitDiffusion: Diffusion-based Gait Generation Conditioned on Parkinson's Severity](ai/research/arxiv-2612-07329.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07329v1 Announce Type: cross Abstract: Generating full-body gait that reflects Parkinson's disease severity is challenging due to its heterogeneity and the complex underlying causes. Moreover, clinical motion datasets are small and imbalan
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07329>
+
 * **[Galaxy Phase-Space and Field-Level Cosmology: The Strength of Semi-Analytic Models](ai/research/arxiv-2512-10222.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2512.10222v2 Announce Type: replace-cross Abstract: Semi-analytic models are a widely used approach to simulate galaxy properties within a cosmological framework, relying on simplified yet physically motivated prescriptions. They have also prov
   * Tags: `paper`
@@ -108915,6 +109842,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.30225v1 Announce Type: new Abstract: Global warming and climate change are major catalysts for plant diseases, significantly affecting food production worldwide. Addressing this issue requires continuous monitoring and early detection of p
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2610.30225>
+
+* **[GaNsZO: Gauss-Newton Step-sized Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning](ai/research/arxiv-2612-07143.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07143v1 Announce Type: cross Abstract: Fine-tuning large language models at scale is increasingly constrained by the memory cost of backpropagation. Zeroth-order (ZO) optimizers (e.g., MeZO) alleviate this bottleneck by relying solely on f
+  * Tags: `hackernews`, `meta-ai`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07143>
 
 * **[GaokaoMathGen: Chinese Gaokao Mathematics Finale Problem Generation Controlled by Latent Reasoning Structures](ai/research/arxiv-2611-31823.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.31823v2 Announce Type: replace Abstract: Generating Chinese Gaokao mathematics finale problems requires controlling not only the included skills, but also the underlying mathematical kernel and solution path. Existing LLM-based methods mai
@@ -109378,6 +110310,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.41899v1 Announce Type: cross Abstract: Foundation models (FMs) learn reusable representations from large collections of unlabeled data. In chemistry the corresponding data mainly consists of molecular structures, which are abundant, wherea
   * Tags: `anthropic`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2610.41899>
+
+* **[General-purpose language models predict variant effects across molecular systems](ai/research/arxiv-2612-07874.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07874v1 Announce Type: new Abstract: General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot se
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07874>
 
 * **[Generalised Balanced Softmax: A Finite-Data Perspective on Logit Adjustment for Long-Tailed Recognition](ai/research/arxiv-2607-22258.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.22258v2 Announce Type: replace Abstract: Models trained on long-tailed data using standard softmax tend to exhibit higher training error and a larger generalisation gap for classes with fewer training samples. We characterise this class-wi
@@ -110965,6 +111902,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `youtube`
   * Source URL: <https://arxiv.org/abs/2609.37042>
 
+* **[GLED-Bench: A Unified Benchmark for Graph-Level Anomalous Event Detection on Dynamic Graphs](ai/research/arxiv-2611-38087.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.38087v2 Announce Type: replace-cross Abstract: Graph-level anomalous event detection on dynamic graphs is the task of deciding, at each time step of a discrete-time dynamic graph (DTDG), whether the whole snapshot deviates from the routine
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2611.38087>
+
 * **[glgh/awesome-llm-human-preference-datasets](ai/resources/glgh-awesome-llm-human-preference-datasets.md)** (`dataset` | `useful` tier)
   * Summary: A curated list of Human Preference Datasets for LLM fine-tuning, RLHF, and eval.
   * Tags: `dataset`, `github-repo`, `models`, `unknown`
@@ -111231,9 +112173,14 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://research.google>
 
 * **[google-bert/bert-base-uncased](ai/models/huggingface-google-bert-bert-base-uncased.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 2840, Downloads: 30773080)
+  * Summary: Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 2840, Downloads: 30839803)
   * Tags: `dataset`, `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/google-bert/bert-base-uncased>
+
+* **[GOPHERS: UWB-Enabled Soil Compaction Estimation via Classical Machine Learning](ai/research/arxiv-2612-06608.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06608v1 Announce Type: new Abstract: Soil compaction, often quantified as soil bulk density (SBD), is a significant challenge in modern agriculture, leading to notable costs for farmers and society. SBD can be quantified wirelessly using r
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06608>
 
 * **[GoQuant: Geometric Orthogonal Residual Projection for Multiplier-Free Power-of-Two Transformer Quantization](ai/research/arxiv-2605-26092.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.26092v5 Announce Type: replace-cross Abstract: The deployment of Large Language Models (LLMs) and Vision Transformers (ViTs) on edge devices is significantly constrained by memory capacity and the critical timing bottlenecks introduced by
@@ -111400,6 +112347,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[GrabVG: Graph-Attentive Binding for Visual Grounding in UAV Imagery](ai/research/arxiv-2608-18996.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.18996v1 Announce Type: cross Abstract: Visual grounding in Unmanned Aerial Vehicle (UAV) imagery aims to localize a target object in complex bird's-eye-view scenes according to a natural language description. However, the abundance of smal
   * Source URL: <https://arxiv.org/abs/2608.18996>
+
+* **[GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models](ai/research/arxiv-2612-06802.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06802v1 Announce Type: cross Abstract: Flow-matching Vision-Language-Action (VLA) models largely address 3D grounding, fast denoising, and execution cadence in isolation: external 3D modules add latency and complicate short post-training,
+  * Source URL: <https://arxiv.org/abs/2612.06802>
 
 * **[GRACE: Gated Refinement for Accurate Causal Edge Discovery in High-Dimensional Time Series](ai/research/arxiv-2606-23880.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2606.23880v1 Announce Type: new Abstract: From climate teleconnections to gene regulation, modern time-series datasets encompass tens or hundreds of interacting variables, making causal discovery increasingly challenging. Constraint-based metho
@@ -112457,6 +113408,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2609.36750>
 
+* **[Group-regularized Adaptive Structured Pruning](ai/research/arxiv-2612-06744.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06744v1 Announce Type: cross Abstract: Structured pruning has proven to be an effective technique for reducing the computational cost and memory footprint of deep networks. However, state-of-the-art structured pruning methods often rely on
+  * Tags: `benchmark`, `dataset`, `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.06744>
+
 * **[Grouped Query Experts: Mixture-of-Experts on GQA Self-Attention](ai/research/arxiv-2606-20945.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.20945v2 Announce Type: replace Abstract: Self-attention is central to Transformer performance and is often the most expensive part of the Transformer at long context lengths because its pairwise token interactions scale quadratically with
   * Source URL: <https://arxiv.org/abs/2606.20945>
@@ -112729,6 +113685,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2606.06564>
 
+* **[HaarSAE: A Concept Is a Neighbourhood, Not an Atom](ai/research/arxiv-2612-07792.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07792v1 Announce Type: new Abstract: Sparse autoencoders (SAEs) report which dictionary atoms are active as a flat list of indices. Visual concepts, however, are often carried by neighbourhoods of correlated atoms, so two images of the sam
+  * Source URL: <https://arxiv.org/abs/2612.07792>
+
 * **[Habana Labs and Hugging Face Partner to Accelerate Transformer Model Training](ai/models/huggingface-blog-habana.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: Habana Labs and Hugging Face Partner to Accelerate Transformer Model Training
   * Source URL: <https://huggingface.co/blog/habana>
@@ -112848,6 +113808,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2608.29193>
 
+* **[HalluRNN: Mitigating Hallucinations via Recurrent Cross-Layer Reasoning in Large Vision-Language Models](ai/research/arxiv-2506-17587.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2506.17587v3 Announce Type: replace-cross Abstract: Though Large Vision-Language Models (LVLMs) have achieved remarkable performance across various tasks, they are still prone to hallucinations, generating outputs that are textually plausible b
+  * Tags: `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2506.17587>
+
 * **[HALO: A Heterogeneity-Aware Language-Aligned IMU Foundation Model for Open-Set Human Activity Recognition](ai/rag/arxiv-2608-27233.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.27233v1 Announce Type: new Abstract: Human Activity Recognition (HAR) using inertial measurement units (IMUs) enables a wide range of applications, yet the field still lacks a unified model that can generalize across diverse subjects, devi
   * Tags: `dataset`, `rag`, `youtube`
@@ -112856,6 +113821,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[HALO: Enhancing Time Series Generation via Hyperspherical Latents and Masked AutoregRessive Modeling](ai/research/arxiv-2609-34511.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.34511v2 Announce Type: replace Abstract: Most existing time series generators rely on a two-stage modeling paradigm: the first stage learns discrete latent representations of time series; the second stage performs autoregressive modeling o
   * Source URL: <https://arxiv.org/abs/2609.34511>
+
+* **[Halt Fast! Early Stopping for Certified Robustness](ai/research/arxiv-2606-27694.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.27694v2 Announce Type: replace-cross Abstract: Randomized Smoothing (RS) provides rigorous robustness guarantees for neural networks without architectural constraints, yet its adoption is limited by its computational costs. However much of
+  * Source URL: <https://arxiv.org/abs/2606.27694>
 
 * **[HALT: Hallucination Assessment via Log-probs as Time series](ai/rag/arxiv-2602-02888.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.02888v2 Announce Type: replace-cross Abstract: Hallucinations remain a major obstacle for large language models (LLMs), especially in safety-critical domains. We present HALT (Hallucination Assessment via Log-probs as Time series), a light
@@ -112934,7 +113903,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.20167>
 
 * **[HAPACT: A Benchmark For Human-Centric Physical Impact Localization in Movies](ai/research/arxiv-2610-22895.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2610.22895v1 Announce Type: cross Abstract: Physical reasoning about humans in videos has largely focused on everyday interactions, where contact, pressure, pose, and motion support embodied perception and contact-aware applications. Still, sho
+  * Summary: arXiv:2610.22895v2 Announce Type: replace-cross Abstract: Physical reasoning about humans in videos has largely focused on everyday interactions, where contact, pressure, pose, and motion support embodied perception and contact-aware applications. St
   * Tags: `benchmark`, `dataset`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.22895>
 
@@ -113131,6 +114100,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[HARN: Hierarchical Associative Resonance Network for Event-Driven Multi-Timeframe Forecasting](ai/research/arxiv-2609-26822.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.26822v1 Announce Type: new Abstract: Financial time series evolve across multiple temporal resolutions, challenging forecasting systems to incorporate newly available information without repeatedly recomputing unchanged representations. We
   * Source URL: <https://arxiv.org/abs/2609.26822>
+
+* **[Harness Adapters for All, Now!](ai/models/huggingface-blog-harness-adapters-for-all.md)** (`tutorial` | `useful` tier)
+  * Summary: No summary provided. Reference resource: Harness Adapters for All, Now!
+  * Source URL: <https://huggingface.co/blog/harness-adapters-for-all>
 
 * **[Harness Engineering Through Configuration: What VAKRA Taught CUGA](ai/models/huggingface-blog-ibm-research-cuga-lessons-from-vakra.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: Harness Engineering Through Configuration: What VAKRA Taught CUGA
@@ -113522,6 +114495,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.23827v1 Announce Type: cross Abstract: A data-driven method is developed for approximating value functions in deterministic optimal control problems with nonlinear control-affine dynamics. The Pontryagin Maximum Principle optimality system
   * Source URL: <https://arxiv.org/abs/2606.23827>
 
+* **[Hessian-Dependent Sample Complexity in Zeroth-Order Stochastic Optimization: Suboptimality of Convex-Support Sampling and Optimal Sample Complexity](ai/research/arxiv-2612-07429.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07429v1 Announce Type: new Abstract: Zeroth-order stochastic optimization is a fundamental formulation that arises in real-world design problems where gradients are inaccessible. A central challenge in this pursuit is to design gradient es
+  * Source URL: <https://arxiv.org/abs/2612.07429>
+
 * **[HeteRo-Select: Informativeness as the Participation Driver in Heterogeneous Federated Learning](ai/research/arxiv-2508-06692.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2508.06692v3 Announce Type: replace Abstract: Federated learning systems typically allocate gradient compression by link speed. This is sensible when bandwidth and data informativeness align. However, under non-IID data, these signals often dec
   * Tags: `benchmark`
@@ -113592,6 +114569,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Hey Chat, Can You Teach Me? Structuring Socratic Dialogue for Human Learning in the Wild](ai/research/arxiv-2606-11744.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2606.11744v1 Announce Type: cross Abstract: Large language models are now widely used for everyday learning, but the underlying interactions are typically unstructured chats rather than following a curriculum. Unlike formal online learning syst
   * Source URL: <https://arxiv.org/abs/2606.11744>
+
+* **[hf-doc-build/doc-build-dev](ai/models/huggingface-datasets-hf-doc-build.md)** (`dataset` | `useful` tier)
+  * Summary: Trending Hugging Face dataset: hf-doc-build/doc-build-dev (Likes: 12, Downloads: 1850929)
+  * Tags: `dataset`, `hf-dataset`, `huggingface`
+  * Source URL: <https://huggingface.co/datasets/hf-doc-build>
 
 * **[HFEMCNet: A Compact Hybrid Frequency Enriched Multi Channel Network for Automatic Modulation Classification](ai/research/arxiv-2609-22139.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.22139v1 Announce Type: cross Abstract: Automatic modulation classification (AMC) of received radio signals is prudent for further signal processing tasks such as communication monitoring, cognitive radio operation, and interference mitigat
@@ -114493,6 +115475,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2609.08685>
 
+* **[HopFormer: Sparse Graph Transformers with Explicit Receptive Field Control](ai/research/arxiv-2602-02268.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.02268v2 Announce Type: replace Abstract: Graph Transformers typically rely on explicit positional or structural encodings and dense global attention to incorporate graph topology. In this work, we examine whether either is necessary by stu
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2602.02268>
+
 * **[Horizon Imagination: Efficient On-Policy Rollout in Diffusion World Models](ai/research/arxiv-2602-08032.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.08032v3 Announce Type: replace Abstract: We study diffusion-based world models for reinforcement learning, which offer high generative fidelity but face critical efficiency challenges in control. Current methods either require heavyweight
   * Source URL: <https://arxiv.org/abs/2602.08032>
@@ -114549,6 +115536,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.07662v1 Announce Type: cross Abstract: Large language models are increasingly used as sources of advice and information, including in high-stakes settings, yet little is known about how they respond to user disagreement. We study how a mod
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2609.07662>
+
+* **[How Anchoring Shapes Attribution in Additive Tropical-Cyclone Intensity Forecasting](ai/research/arxiv-2612-06773.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.06773v1 Announce Type: new Abstract: Tropical cyclone intensity forecasts can draw on both a storm's recent pressure history and its surrounding environment. Yet adding environmental context, such as satellite imagery or reanalysis data, d
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06773>
 
 * **[How Annotation Trains Annotators: Competence Development in Social Influence Recognition](ai/research/arxiv-2604-02951.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.02951v2 Announce Type: replace-cross Abstract: Human data annotation, especially when involving experts, is often treated as an objective reference. However, many annotation tasks are inherently subjective, and annotators' judgments may ev
@@ -114684,7 +115676,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.05348>
 
 * **[How Do Transformers Learn to Represent Symmetries?](ai/research/arxiv-2610-10305.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2610.10305v1 Announce Type: new Abstract: Training Transformer-based architectures with finite data augmentation has become an increasingly popular approach in geometric machine learning. Despite its empirical success, the interplay between the
+  * Summary: arXiv:2610.10305v2 Announce Type: replace Abstract: Training Transformer-based architectures with finite data augmentation has become an increasingly popular approach in geometric machine learning. Despite its empirical success, the interplay between
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2610.10305>
 
@@ -115243,6 +116235,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.10414>
 
+* **[How Scaling VLMs Trades Cognitive Biases](ai/research/arxiv-2507-03123.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2507.03123v3 Announce Type: replace-cross Abstract: Hallucination continues to be a persisting problem for Vision-Language Models (VLMs). Explanations usually point to technical limitations or to sycophancy, but these accounts tend to miss the
+  * Tags: `benchmark`, `hackernews`
+  * Source URL: <https://arxiv.org/abs/2507.03123>
+
 * **[How Sensitive Are LLM Leaderboard Claims to Hidden Model Selection?](ai/research/arxiv-2609-28177.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.28177v1 Announce Type: cross Abstract: LLM leaderboard gains can reflect selection among privately evaluated model variants, yet neither the number of variants nor their dependence is public. We ask how many hidden variants a published mar
   * Tags: `leaderboard`
@@ -115689,7 +116686,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/huggingface/datasets>
 
 * **[huggingface/documentation-images](ai/models/huggingface-datasets-huggingface.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 178, Downloads: 2877853)
+  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 180, Downloads: 2880938)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/huggingface>
 
@@ -115776,6 +116773,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.36481v1 Announce Type: new Abstract: Evidence shows that humans and AI systems perform better together, by collaborating, than alone. This paper examines two key design dimensions of human-AI collaboration (autonomy and initiative) and exp
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2609.36481>
+
+* **[Human-AI Divergence in Ego-centric Action Recognition under Spatial and Spatiotemporal Manipulations](ai/rag/arxiv-2603-08317.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2603.08317v2 Announce Type: replace-cross Abstract: Humans consistently outperform state-of-the-art AI models in action recognition, particularly in challenging real-world conditions involving low resolution, occlusion, and visual clutter. Unde
+  * Tags: `dataset`, `paper`, `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2603.08317>
 
 * **[Human-AI Interactions and Societal Pitfalls](ai/research/arxiv-2309-10448.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2309.10448v5 Announce Type: replace Abstract: When working with generative artificial intelligence (AI), users may see productivity gains, but the AI-generated content may not match their preferences exactly. To study this effect, we introduce
@@ -115907,6 +116909,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.16882v1 Announce Type: new Abstract: Time series forecasting (TSF) is vital to many applications, yet existing models often struggle to capture the heterogeneous long-range global patterns and short-range local variations in multivariate t
   * Tags: `benchmark`, `dataset`, `youtube`
   * Source URL: <https://arxiv.org/abs/2607.16882>
+
+* **[Hybrid ACNs: Unifying Auto-Compressing and Residual Architectures](ai/research/arxiv-2612-06527.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06527v1 Announce Type: new Abstract: We propose Hybrid Auto-Compressing Networks (H-ACNs), unifying ACNs and ResNets under a single mathematical formulation controlled by trainable scalar residual weighting parameters per layer. Through th
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.06527>
 
 * **[Hybrid Approach for Enhancing Lesion Segmentation in Fundus Images](ai/rag/arxiv-2509-25549.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2509.25549v3 Announce Type: replace-cross Abstract: Choroidal nevi are common benign pigmented lesions in the eye, with a small risk of transforming into melanoma. Early detection is critical to improving survival rates, but misdiagnosis or del
@@ -116190,6 +117197,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2608.02967>
 
+* **[HyperFlow: Gradient-Free Test-Time Adaptation for Cross-Domain Few-Shot Classification](ai/research/arxiv-2504-15323.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2504.15323v2 Announce Type: replace-cross Abstract: While test-time fine-tuning is beneficial in cross-domain few-shot classification, the need for multiple backpropagation steps can be prohibitively expensive in resource-constrained environmen
+  * Tags: `benchmark`, `dataset`, `models`
+  * Source URL: <https://arxiv.org/abs/2504.15323>
+
 * **[Hyperflux: Pruning Reveals Importance](ai/research/arxiv-2504-05349.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2504.05349v5 Announce Type: replace-cross Abstract: Network pruning is used to reduce inference latency and power consumption in large neural networks. However, most methods focus on empirical results at the expense of understanding the pruning
   * Tags: `dataset`, `models`
@@ -116256,6 +117268,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Hyperparameter Search with Transformers and Ray Tune](ai/models/huggingface-blog-ray-tune.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: Hyperparameter Search with Transformers and Ray Tune
   * Source URL: <https://huggingface.co/blog/ray-tune>
+
+* **[Hyperparameter Transfer For Reinforcement Learning Post-Training](ai/research/arxiv-2612-02728.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.02728v2 Announce Type: replace Abstract: Reinforcement learning (RL) post-training of language models can be unstable and sensitive to hyperparameter choices, requiring extensive tuning that is particularly costly for larger models. We inv
+  * Source URL: <https://arxiv.org/abs/2612.02728>
 
 * **[Hyperparameter Transfer in Graph Neural Networks](ai/research/arxiv-2607-05017.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.05017v2 Announce Type: replace Abstract: The performance of deep learning models crucially depends on the settings of hyperparameters like learning rate, initialization scale, and weight decay. Hyperparameter transfer aims to make near-opt
@@ -116426,7 +117442,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.01789>
 
 * **[IaLoverSpaghetti/LocaIAinHTML](ai/models/huggingface-datasets-ialoverspaghetti.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 2, Downloads: 4672090)
+  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 2, Downloads: 4806159)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/ialoverspaghetti>
 
@@ -117609,6 +118625,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2607.02937>
 
+* **[In-Context Learning in Speech Language Models: Analyzing the Role of Acoustic Features, Linguistic Structure, and Induction Heads](ai/research/arxiv-2604-06356.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2604.06356v2 Announce Type: replace-cross Abstract: In-Context Learning (ICL) has been extensively studied in text-only LLMs, but remains largely unexplored in the speech domain. In this paper, we develop a framework for investigating ICL in Sp
+  * Tags: `paper`
+  * Source URL: <https://arxiv.org/abs/2604.06356>
+
 * **[In-Context Learning Is Provably Bayesian Inference: A Generalization Theory for Meta-Learning](ai/research/arxiv-2510-10981.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2510.10981v3 Announce Type: replace-cross Abstract: This paper develops a finite-sample statistical theory for in-context learning (ICL), analyzed within a meta-learning framework that accommodates mixtures of diverse task types. We introduce a
   * Tags: `paper`
@@ -118212,6 +119233,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Information on trajectories: martingales and random times](ai/research/arxiv-2608-20337.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.20337v1 Announce Type: cross Abstract: Accounting for information flow on the path space of trajectories of a nonnegative martingale yields exact variational identities for it, even at arbitrary random times. This recovers the widely used
   * Source URL: <https://arxiv.org/abs/2608.20337>
+
+* **[Information Principle Guided Structure Refinement for Robust Signed Graph Learning](ai/research/arxiv-2612-07320.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07320v1 Announce Type: new Abstract: Signed Graph Neural Networks (SGNNs) are widely used for learning on graphs with both positive and negative links, yet their performance degrades severely in the presence of noisy connections. Existing
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07320>
 
 * **[Information propagation dynamics in Deep Graph Networks](ai/research/arxiv-2410-10464.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2410.10464v3 Announce Type: replace Abstract: Graphs are a highly expressive abstraction for modeling entities and their relations, such as molecular structures, social networks, and traffic networks. Deep Graph Networks (DGNs) have emerged as
@@ -118913,7 +119939,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.14018>
 
 * **[Intermittent time series forecasting: local vs global models](ai/research/arxiv-2601-14031.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2601.14031v2 Announce Type: replace-cross Abstract: Forecasting intermittent time series, which contain zeros, is a crucial challenge in supply chains as inventory policies require probabilistic forecasts to establish safety levels. Intermitten
+  * Summary: arXiv:2601.14031v3 Announce Type: replace-cross Abstract: Forecasting intermittent time series, which contain zeros, is a crucial challenge in supply chains as inventory policies require probabilistic forecasts to establish safety levels. Intermitten
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2601.14031>
 
@@ -119016,6 +120042,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.34227v1 Announce Type: new Abstract: Deep graph generators (DGGs) largely lack interpretability, which is a significant limitation for one of their most crucial applications, drug discovery, where interpretable and transparent generation c
   * Source URL: <https://arxiv.org/abs/2610.34227>
 
+* **[Interpretable Bayesian Tensor Network Kernel Machines with Automatic Rank Selection](ai/research/arxiv-2507-11136.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2507.11136v2 Announce Type: replace-cross Abstract: Tensor Network (TN) Kernel Machines accelerate supervised learning by using low-rank TNs to reduce computation and memory. However, existing TN-based methods remain deterministic, ignore param
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2507.11136>
+
 * **[Interpretable Brain Age Prediction Using White Matter Fiber Orientation Distributions with Rotation-Equivariant Deep Learning](ai/rag/arxiv-2610-34825.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.34825v1 Announce Type: cross Abstract: Diffusion MRI (dMRI) provides information about white matter microstructure that can support brain age prediction. However, many existing prediction models use diffusion tensor imaging (DTI) scalar me
   * Tags: `benchmark`, `dataset`, `rag`
@@ -119055,6 +120086,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.22508v1 Announce Type: new Abstract: Electroencephalography (EEG) is widely used to diagnose neurological conditions, but its analysis usually relies on either predefined spectral features or deep neural networks. Predefined features carry
   * Tags: `benchmark`, `dataset`, `youtube`
   * Source URL: <https://arxiv.org/abs/2607.22508>
+
+* **[Interpretable Exercise Recommendation through Stochastic Control](ai/research/arxiv-2612-07250.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07250v1 Announce Type: cross Abstract: We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07250>
 
 * **[Interpretable experiential learning based on state history and global feedback](ai/research/arxiv-2605-00940.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.00940v2 Announce Type: replace Abstract: A new interpretable experiential learning model based on state history and global feedback is presented. It is capable of learning a behavioral model represented by a transition graph between sets o
@@ -119711,6 +120747,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.15412>
 
+* **[InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals](ai/research/arxiv-2612-07421.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07421v1 Announce Type: cross Abstract: Pretrained crystal generators provide several routes to inorganic structure design, but differences in their inputs, dependencies, and output formats complicate studies that use more than one model. W
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07421>
+
 * **[Invent a Dataset: Measuring dataset generation abilities with zero seed](ai/research/arxiv-2610-01674.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.01674v1 Announce Type: new Abstract: Building datasets remains one of the most manual and brittle parts of AI development. In this technical report, we focus on the most extreme but also most prevalent setting real world practitioners face
   * Tags: `anthropic`, `dataset`, `hackernews`
@@ -119930,6 +120971,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.25579v1 Announce Type: cross Abstract: Entity alignment (EA) identifies entities across knowledge graphs (KGs) that refer to the same real-world object. Conventional EA methods mainly exploit explicit graph structures and textual fields, w
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.25579>
+
+* **[IRMA: Irregular Multivariate Time Series Forecasting and Classification with Transformers](ai/research/arxiv-2612-07212.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07212v1 Announce Type: new Abstract: Irregular multivariate time series contain unevenly sampled channels and are often handled through imputation or specialized architectures. We ask whether a standard decoder-only Transformer, without ir
+  * Tags: `dataset`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07212>
 
 * **[IRON-Meme: A Benchmark for Structured Understanding of Identities and Roles in Online Meme Narratives](ai/research/arxiv-2610-33097.md)** (`template` | `useful` tier)
   * Summary: arXiv:2610.33097v2 Announce Type: replace Abstract: As polarization grows on social media, understanding how political memes shape online narratives has become increasingly important. Previous research has relied on either qualitative frameworks that
@@ -120386,6 +121432,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `reddit`, `scripts`
   * Source URL: <https://arxiv.org/abs/2607.14148>
 
+* **[Ithaca: Geometry-Aware 3D Memory for Revisiting Generated Worlds](ai/research/arxiv-2612-06631.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06631v1 Announce Type: cross Abstract: The promise of a world model is that anything it generates becomes part of a growing world that stays consistent when revisited. Existing video world models can recall what they observed, yet often fa
+  * Tags: `benchmark`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06631>
+
 * **[ITP-STDP: A Hardware-Efficient Intrinsic-Timing Power-of-Two Synaptic Learning Engine for On-Chip SNNs](ai/research/arxiv-2606-06159.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.06159v2 Announce Type: replace-cross Abstract: Spiking neural networks (SNNs) have the potential to emerge as the third generation of neural networks and have attracted increasing attention across a wide range of applications. However, the
   * Tags: `dataset`, `paper`
@@ -120508,7 +121559,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.13826>
 
 * **[jbilcke-hf/ai-comic-factory](ai/models/huggingface-spaces-jbilcke-hf.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: jbilcke-hf/ai-comic-factory (Likes: 11345, Downloads: 0)
+  * Summary: Trending Hugging Face space: jbilcke-hf/ai-comic-factory (Likes: 11346, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/jbilcke-hf>
 
@@ -120575,6 +121626,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.01079v1 Announce Type: cross Abstract: Machine-learning Network Intrusion Detection Systems (IDS) depend on substantial labeled datasets and task-specific training, whereas Large Language Models (LLMs) detection can analyze flow records di
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2610.01079>
+
+* **[Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions](ai/research/arxiv-2612-07479.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07479v1 Announce Type: new Abstract: Medical decisions often require comparing several plausible actions for the same patient. We evaluated Jev using three benchmarks: MedMCQA (Indian medical entrance examinations), MedQA (medical licensin
+  * Tags: `benchmark`, `models`, `openai`
+  * Source URL: <https://arxiv.org/abs/2612.07479>
 
 * **[Jev-ToM: Evaluating Theory of Mind in Typed Decision Models](ai/research/arxiv-2610-18610.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.18610v1 Announce Type: cross Abstract: Dialogue and collaborative assistants repeatedly judge what a partner knows, believes, or intends. Typed decision models offer a potential alternative to generative large language models for bounded T
@@ -120919,6 +121975,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.05572v1 Announce Type: cross Abstract: Personalized dialogues with AI substantially reduce conspiracy beliefs. To identify why, we conducted two experiments with U.S. adults recruited online (total N = 2,193) that removed possible causes o
   * Source URL: <https://arxiv.org/abs/2611.05572>
 
+* **[Just-in-Time Physics Adaptation: Regime-Adaptive PINNs](ai/research/arxiv-2612-07495.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07495v1 Announce Type: new Abstract: Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many applications involve parameterized families
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07495>
+
 * **[Juxtaposition of Shallow Reservoir-Triggered Seismicity and Deep Tectonic Locking in the Qiaojia-Dongchuan Seismic Gap](ai/research/arxiv-2607-19606.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.19606v1 Announce Type: cross Abstract: Identifying the critical state of mature seismic gaps is challenging, especially when anthropogenic stress perturbations, such as reservoir impoundment, superimpose on tectonic loading. Here, utilizin
   * Source URL: <https://arxiv.org/abs/2607.19606>
@@ -121028,6 +122089,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2602.10743>
 
+* **[Kalman Posterior Sampling with Diffusion Priors and Simulation-Based Likelihoods](ai/research/arxiv-2612-07328.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07328v1 Announce Type: cross Abstract: In science, measurements are often modeled by stochastic numerical simulators whose randomness is non-Gaussian and whose likelihood and gradients are rarely available. Diffusion posterior sampling usu
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07328>
+
 * **[KAN vs LSTM Performance in Time Series Forecasting](ai/research/arxiv-2511-18613.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2511.18613v2 Announce Type: replace Abstract: This study presents a controlled comparison of baseline Kolmogorov-Arnold Networks (KAN), implemented via PyKAN, and Long Short-Term Memory (LSTM) networks for the forecasting of stochastic, non-sta
   * Tags: `benchmark`
@@ -121042,6 +122108,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.05608v2 Announce Type: replace-cross Abstract: We present Kandinsky 6.0 Video, a family of foundation diffusion models for synchronized text-to-audio-video generation, comprising Kandinsky 6.0 Video Lite (3B parameters) and Kandinsky 6.0 V
   * Tags: `benchmark`, `models`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.05608>
+
+* **[KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models](ai/research/arxiv-2612-06719.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06719v1 Announce Type: new Abstract: Mixture-of-Experts language models run a fixed number of experts for every token, although many tokens need fewer. We present KANRoute, a retrofit that adds a small Kolmogorov-Arnold Network layer to th
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.06719>
 
 * **[KAP: Bridging the Knowledge Selection-Runtime Consumption Gap in LLM Systems](ai/research/arxiv-2607-24260.md)** (`prompt` | `useful` tier)
   * Summary: arXiv:2607.24260v1 Announce Type: new Abstract: Modern LLM systems increasingly rely on knowledge-selection processes that produce high-value structured priors, such as ranked evidence, graph topology, multimodal alignment, and confidence signals. Ye
@@ -121355,6 +122426,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.23932v1 Announce Type: new Abstract: Proximal Policy Optimization (PPO) is the standard policy-gradient algorithm for on-policy reinforcement learning. The literature presents it in two forms, a clipped surrogate that bounds the importance
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2606.23932>
+
+* **[Km-scale weather forecasts in regions with little to no data](ai/research/arxiv-2612-06594.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06594v1 Announce Type: cross Abstract: Physics-based models that explicitly resolve convection at km-scale (1-10km) are essential to forecasting extreme weather. Emulating these models with machine learning (ML) improves the mean skill and
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06594>
 
 * **[KNN Implementation Details Can Dramatically Change Performance: An Example from Cover Trees](ai/research/arxiv-2610-16940.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.16940v1 Announce Type: cross Abstract: Nearest neighbor search algorithms are widely used and have a long history, but we find that key implementation details are seldom reviewed in articles about them. These details can materially impact
@@ -121750,7 +122826,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.18654>
 
 * **[Kwai-Kolors/Kolors-Virtual-Try-On](ai/models/huggingface-spaces-kwai-kolors.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: Kwai-Kolors/Kolors-Virtual-Try-On (Likes: 10227, Downloads: 0)
+  * Summary: Trending Hugging Face space: Kwai-Kolors/Kolors-Virtual-Try-On (Likes: 10228, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/kwai-kolors>
 
@@ -121821,6 +122897,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2112.02353v3 Announce Type: replace-cross Abstract: Hierarchical classification aims to sort the object into a hierarchical structure of categories. For example, a bird can be categorized according to a three-level hierarchy of order, family, a
   * Tags: `benchmark`, `dataset`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2112.02353>
+
+* **[Label leakage through file headers: geometry and batch confounds in public mammography datasets, and a pre-training acceptance gate](ai/research/arxiv-2611-32899.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.32899v2 Announce Type: replace-cross Abstract: A dataset whose diagnostic label can be recovered from non-diagnostic information yields high, reproducible and uninformative model performance. We applied pre-training controls that see only
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2611.32899>
 
 * **[Label Propagation for Physics-Informed Neural Networks and Physics-Informed Gaussian Processes](ai/research/arxiv-2404-05817.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2404.05817v2 Announce Type: replace Abstract: We present a series of empirical results of the application of semi-supervised label propagation techniques in training physics-informed machine learning methods. This includes self-training of phys
@@ -121965,8 +123046,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.17030>
 
 * **[LaMe: a Joint Latent Mediation Framework for High-Dimensional Systems](ai/research/arxiv-2611-18180.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2611.18180v1 Announce Type: cross Abstract: Mediation analysis seeks to understand how an exposure influences an outcome through intermediate variables. However, as increasingly rich datasets become available, hundreds to thousands of potential
-  * Tags: `dataset`
+  * Summary: arXiv:2611.18180v2 Announce Type: replace-cross Abstract: Latent-variable structural equation models offer a natural approach to high-dimensional mediation, yet their implications for dimension reduction and effect identification remain poorly unders
   * Source URL: <https://arxiv.org/abs/2611.18180>
 
 * **[LampAttention: Look-Ahead Mixed-Precision FlashAttention for Dedicated Accelerators](ai/research/arxiv-2609-39361.md)** (`framework` | `useful` tier)
@@ -122096,9 +123176,19 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2612.06259v1 Announce Type: cross Abstract: Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a funda
   * Source URL: <https://arxiv.org/abs/2612.06259>
 
+* **[Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images](ai/research/arxiv-2612-07604.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07604v1 Announce Type: cross Abstract: Vision-language models enable image analysis through natural language prompts. Here, we developed a framework that converts digital pathology image-text similarity from a pretrained vision-language mo
+  * Tags: `dataset`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07604>
+
 * **[Language-encoded network topology enables large language models to reason about complex networks](ai/research/arxiv-2609-03229.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2609.03229v1 Announce Type: new Abstract: Networks describe systems in biology and beyond, from protein interactions and social relationships to power grids and citation records. Reasoning about such systems requires understanding their structu
   * Source URL: <https://arxiv.org/abs/2609.03229>
+
+* **[Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages](ai/research/arxiv-2612-06345.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of mode
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06345>
 
 * **[Language-Specific Gaps in AI Safety Training Datasets](ai/rag/arxiv-2608-13695.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2608.13695v1 Announce Type: cross Abstract: Large language model providers routinely cite multilingual safety benchmarks spanning a dozen or more languages as evidence that their models are safe for non-English-speaking users. We show that thes
@@ -122188,6 +123278,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.12890v3 Announce Type: replace Abstract: In autoregressive forecasting, long prediction rollouts provide distant supervision, but backpropagation through time (BPTT) carries gradients from those losses through many autoregressive steps. Re
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2609.12890>
+
+* **[Large DRT Model: Brute-Force Deconvolution of Impedance Spectra](ai/research/arxiv-2612-07162.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07162v1 Announce Type: new Abstract: Electrochemical impedance spectroscopy (EIS) is the primary technique for the characterisation and condition monitoring of electrochemical systems. Its interpretation relies on representations such as e
+  * Tags: `dataset`, `hackernews`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07162>
 
 * **[Large Language Model for Operations Research Formulation Selection in Multi-Warehouse Inventory Allocation](ai/research/arxiv-2607-25956.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.25956v1 Announce Type: new Abstract: Multi-warehouse inventory allocation is typically formulated as a mixed-integer programming (MIP) problem, yet no single formulation consistently matches heterogeneous instance-level regimes induced by
@@ -123428,6 +124523,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.25484>
 
+* **[Learning Demographic-Conditioned Mobility Trajectories with Aggregate Supervision](ai/rag/arxiv-2603-03275.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2603.03275v2 Announce Type: replace Abstract: Human mobility trajectories exhibit substantial heterogeneity across demographic groups, impacting important outcomes from health to resource access to social mixing. However, existing trajectory ge
+  * Tags: `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2603.03275>
+
 * **[Learning Deterministic and Stochastic Forced Hamiltonian Systems](ai/research/arxiv-2608-19688.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.19688v1 Announce Type: cross Abstract: We develop a geometric framework for learning deterministic and stochastic forced Hamiltonian systems with neural networks. Motivated by the Lagrange-d'Alembert principle and the theory of variational
   * Tags: `hackernews`
@@ -123734,6 +124834,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.15107>
 
+* **[Learning in the Passive Space: End-to-End Multi-Order Port-Hamiltonian Macromodeling](ai/rag/arxiv-2611-28778.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.28778v4 Announce Type: replace-cross Abstract: Accurate transient signal- and power-integrity simulation requires compact state-space macromodels that remain strictly passive across all frequencies. Conventional electromagnetic (EM) macrom
+  * Tags: `benchmark`, `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.28778>
+
 * **[Learning in the Recurrent State: Gradient Descent with Linear Recurrent Networks](ai/research/arxiv-2410-11687.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2410.11687v4 Announce Type: replace Abstract: In-context learning lets a sequence model adapt to a new task from examples in its input. A prominent line of work shows how self-attention can be constructed to implement gradient descent on a line
   * Tags: `benchmark`
@@ -123743,6 +124848,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.19719v1 Announce Type: cross Abstract: Scientific taste shapes which research directions researchers pursue, and it varies across individuals. Existing work evaluates research directions along multiple evaluation criteria or models scienti
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2610.19719>
+
+* **[Learning Individualized Dose Rules from Delayed Outcomes with Auxiliary Guidance](ai/research/arxiv-2612-07443.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07443v1 Announce Type: cross Abstract: Learning individualized doses is difficult when the primary outcome appears after several decisions. Frequent auxiliary measurements add information but can favor doses suboptimal for the primary outc
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.07443>
 
 * **[Learning Informative Prior with Infinite-Dimensional Continuous Normalizing Flow for Bayesian Inverse Problem](ai/research/arxiv-2609-03343.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.03343v2 Announce Type: replace-cross Abstract: This paper addresses infinite-dimensional Bayesian inference for inverse problem of partial differential equations with model parameters in infinite-dimensional Hilbert space. To effectively i
@@ -125341,6 +126451,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2509.16462>
 
+* **[Lethe: A Physics-Initialized State-Space Policy for Closed-Loop Propofol Anesthesia](ai/research/arxiv-2612-07308.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07308v1 Announce Type: new Abstract: Learned controllers for closed-loop anesthesia are often compared with model-based baselines that lack information the learned policy exploits implicitly, such as a model of the monitor delay. We ask wh
+  * Source URL: <https://arxiv.org/abs/2612.07308>
+
 * **[Lethe: Link Inference Attacks For Evaluation of Edge Unlearning Methods](ai/research/arxiv-2610-21869.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.21869v1 Announce Type: new Abstract: Graph Unlearning (GU) aims to remove the influence of specific training data from a Graph Neural Network without retraining anew. While most methods address removal of nodes and features, Edge Unlearnin
   * Tags: `benchmark`, `dataset`
@@ -125369,6 +126483,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.20951v1 Announce Type: cross Abstract: Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they an
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2610.20951>
+
+* **[Level of Detail Attention: Allocating Resolution Instead of Sparsity](ai/research/arxiv-2612-06330.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06330v1 Announce Type: cross Abstract: Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization. We introduce Level o
+  * Tags: `benchmark`, `models`, `paper`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06330>
 
 * **[Leveraging Association Context Retrieval in Knowledge Edit- ing to Build White-Box Attacks on LLMs](ai/rag/arxiv-2608-17836.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.17836v1 Announce Type: new Abstract: As large language models (LLMs) are granted increasing autonomy, it is essential to investigate methods that can induce unsafe behavior. We propose a novel white-box attack inspired by locate-then-edit
@@ -125534,6 +126653,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2510.21112v3 Announce Type: replace-cross Abstract: High-definition 3D city maps enable city planning and change detection, which is essential for municipal compliance, map maintenance, and asset monitoring, including both built structures and
   * Tags: `dataset`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2510.21112>
+
+* **[Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention](ai/research/arxiv-2612-06913.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06913v1 Announce Type: cross Abstract: A single unnormalized linear-attention head defines a cubic polynomial map of the input. This raises two questions: which higher-order Gram-polynomial interactions can be generated by compositions of
+  * Source URL: <https://arxiv.org/abs/2612.06913>
 
 * **[Lie to me: Detecting Managerial Evasiveness in Earnings Calls via Conversational Audio Encoders](ai/research/arxiv-2609-13893.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.13893v1 Announce Type: new Abstract: Earnings conference calls are a primary channel through which managers disclose information under analyst scrutiny. Prior work has linked vocal and lexical cues to future adverse outcomes, but often poo
@@ -125720,6 +126843,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `models`, `youtube`
   * Source URL: <https://arxiv.org/abs/2607.26238>
 
+* **[Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments](ai/research/arxiv-2612-07299.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07299v1 Announce Type: new Abstract: Entity resolution (ER) over heterogeneous IoT data requires each incoming entity to be related to a shared, FAIR-compliant representation such as a Smart Data Model (SDM). This article evaluates lightwe
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07299>
+
 * **[Lightweight ML-Based Automatic Sleep Staging Framework with Constrained CNN and Mamba for Small-Sample EEG Datasets](ai/research/arxiv-2607-04934.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.04934v1 Announce Type: new Abstract: Automatic sleep staging is a key technology for precise diagnosis and treatment of sleep disorders as well as long-term home sleep monitoring. Portable electroencephalogram (EEG) devices have become the
   * Tags: `dataset`, `hackernews`, `paper`, `youtube`
@@ -125759,6 +126887,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.17511v1 Announce Type: new Abstract: Large \emph{Time Series Foundation Models} (TSFMs) demonstrate strong zero-shot forecasting capabilities across diverse domains. However, their application to regional climate forecasting faces practica
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2607.17511>
+
+* **[Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins](ai/research/arxiv-2612-07252.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07252v1 Announce Type: new Abstract: Generative-model likelihood is often implicitly interpreted as a global measure of sample quality. Yet, a puzzling observation is that equally valid samples from different regions of a data distribution
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07252>
 
 * **[Lil: Less is Less When Applying Post-Training Sparse-Attention Algorithms in Long-Decode Stage](ai/research/arxiv-2601-03043.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2601.03043v4 Announce Type: replace-cross Abstract: Large language models (LLMs) demonstrate strong capabilities across a wide range of complex tasks and are increasingly deployed at scale, placing significant demands on inference efficiency. P
@@ -126081,6 +127214,15 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.23124v3 Announce Type: replace-cross Abstract: Personalized text generation for authors and literary writing is essential for applications such as adaptive writing assistants, creative support tools, and computational literary analysis. Ho
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2608.23124>
+
+* **[LiteStage: Latency-aware Layer Skipping for Multi-stage Reasoning](ai/research/arxiv-2510-14211.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2510.14211v4 Announce Type: replace-cross Abstract: Multi-stage reasoning has emerged as an effective strategy for improving the reasoning capability of small language models by decomposing complex problems into sequential sub-stages. However,
+  * Tags: `benchmark`, `hackernews`
+  * Source URL: <https://arxiv.org/abs/2510.14211>
+
+* **[LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](ai/research/arxiv-2612-07734.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07734v1 Announce Type: cross Abstract: Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler
+  * Source URL: <https://arxiv.org/abs/2612.07734>
 
 * **[LithoFormer: A Robust Framework for Stratigraphic Inference via Transformers](ai/rag/arxiv-2607-22804.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.22804v1 Announce Type: new Abstract: Accurate geological characterization of subsurface reservoirs from well log data is essential to support projects such as carbon capture and storage (CCS), geothermal development, and extraction of natu
@@ -126610,6 +127752,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.21894>
 
+* **[LLMs as Implicit Imputers: Uncertainty Should Scale with Missing Information](ai/research/arxiv-2605-13188.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.13188v2 Announce Type: replace-cross Abstract: Large language models (LLMs) are increasingly deployed in settings where the available context is incomplete or degraded. We argue that an LLM generating answers under incomplete context can b
+  * Source URL: <https://arxiv.org/abs/2605.13188>
+
 * **[LLMs as Judges and Examinees for Medical Item Difficulty Prediction](ai/research/arxiv-2610-38402.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.38402v1 Announce Type: cross Abstract: Predicting medical item difficulty from item text alone remains challenging. Prior work has largely relied on linguistic features or text representations derived from general-purpose and domain-specif
   * Tags: `anthropic`, `dataset`
@@ -127066,6 +128212,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2603.25029>
 
+* **[Logarithmic Interventions Suffice for Nonlinear Causal Representation Learning](ai/research/arxiv-2612-07642.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07642v1 Announce Type: cross Abstract: Causal representation learning aims to recover latent variables and their causal graph from nonlinear observations. However, existing identifiability results leave open full recovery under hidden mult
+  * Source URL: <https://arxiv.org/abs/2612.07642>
+
 * **[Logarithmic Regret via Passive Change Detection in Piecewise-Stationary Self-Tuning Regulation](ai/research/arxiv-2610-10250.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.10250v1 Announce Type: new Abstract: We study minimum-variance control of an unknown autoregressive system with exogenous inputs and coefficients that change at unknown times. Under bounded independent disturbances, fixed detection gaps, s
   * Source URL: <https://arxiv.org/abs/2610.10250>
@@ -127384,10 +128534,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2509.03059>
 
-* **[Loop Corrections in Random Feature Models: Training Error and Generalization Gap](ai/research/arxiv-2604-12827.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2604.12827v4 Announce Type: replace Abstract: We study fixed-design random feature ridge regression beyond the mean-kernel approximation. The expectation is taken over the frozen-feature ensemble, conditional on the training sample. Because the
-  * Source URL: <https://arxiv.org/abs/2604.12827>
-
 * **[Loop the Loopies!](ai/research/arxiv-2607-16051.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.16051v2 Announce Type: replace-cross Abstract: We present the Loopie series, consisting of two Mixture-of-Experts (MoE) models: a 20B-parameter model with 2B active parameters and a 6B-parameter model with 0.6B active parameters. Looped Tr
   * Source URL: <https://arxiv.org/abs/2607.16051>
@@ -127469,6 +128615,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.09948v2 Announce Type: replace Abstract: Current Vision-Language-Action (VLA) models typically treat the deepest representation of a vision-language backbone as universally optimal for action prediction. However, robotic manipulation is co
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2605.09948>
+
+* **[loopxDINO: Dense Visual Prediction via Iterative Latent Reasoning](ai/research/arxiv-2611-29180.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.29180v2 Announce Type: replace-cross Abstract: Standard dense visual prediction architectures scale representation capacity by stacking deep feedforward decoders, often 6 to 16 transformer layers with 50M-200M parameters. This explicit sta
+  * Tags: `benchmark`, `models`
+  * Source URL: <https://arxiv.org/abs/2611.29180>
 
 * **[Loopy: Low-Bit Quantization Framework for Looped Language Models](ai/research/arxiv-2610-05265.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.05265v2 Announce Type: replace Abstract: Looped language models provide a parameter-efficient way to scale iterative test-time computation by repeatedly executing a shared recurrent core. Post-training quantization (PTQ) can reduce the mem
@@ -128079,6 +129230,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `meta-ai`, `models`
   * Source URL: <https://arxiv.org/abs/2607.10611>
 
+* **[m-a-p/FineFineWeb](ai/models/huggingface-datasets-m-a-p.md)** (`dataset` | `useful` tier)
+  * Summary: Trending Hugging Face dataset: m-a-p/FineFineWeb (Likes: 165, Downloads: 1886478)
+  * Tags: `dataset`, `hf-dataset`, `huggingface`
+  * Source URL: <https://huggingface.co/datasets/m-a-p>
+
 * **[M-Fibration Theory with Applications to Neural Network Compression](ai/research/arxiv-2608-25598.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.25598v1 Announce Type: new Abstract: The purpose of this paper is to provide a general, comprehensive, theoretical framework that allows one to deal with fibrations on graphs labelled on a commutative monoid. This is a genuine extension of
   * Tags: `paper`
@@ -128162,10 +129318,19 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.19750v1 Announce Type: cross Abstract: In HEP data analyses, finding an adequate function to model binned data has largely relied on a manual process: guess a functional form by intuition, fit, examine, then repeat until successful. We sho
   * Source URL: <https://arxiv.org/abs/2607.19750>
 
+* **[Machine learning aided material design, A deterministic and bayesian algorithm fusion](ai/research/arxiv-2612-07096.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07096v1 Announce Type: new Abstract: This thesis is a publication-based dissertation. It represents a concise summary of the cumulative scientific outcome from articles which have already been published in international peer-reviewed journ
+  * Source URL: <https://arxiv.org/abs/2612.07096>
+
 * **[Machine Learning and the Random Walk Puzzle: Forecasting the CAD/USD Exchange Rate with Expanding Window Evaluation and SHAP Interpretability](ai/research/arxiv-2606-15058.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.15058v1 Announce Type: new Abstract: This study examines whether machine learning (ML) models can outperform the naive random walk benchmark in forecasting the monthly USD/CAD exchange rate. Using daily data from the Bank of Canada spannin
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2606.15058>
+
+* **[Machine learning applications in breast cancer prediction using mammography](ai/research/arxiv-2612-07152.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07152v1 Announce Type: cross Abstract: Breast cancer is the second leading cause of cancer-related deaths among women. Early detection of lumps and subsequent risk assessment significantly improves prognosis. In screening mammography, radi
+  * Tags: `hackernews`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.07152>
 
 * **[Machine Learning Approaches to Decoding Topological Quantum Codes](ai/research/arxiv-2608-15760.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.15760v1 Announce Type: cross Abstract: Decoding is an essential component of quantum error correction (QEC), translating stabilizer measurement outcomes into corrective actions that suppress logical errors and preserve logical quantum info
@@ -128548,6 +129713,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.08159>
 
+* **[Making Generative Protein Language Models Faster and Less Repetitive with Post-Training](ai/research/arxiv-2612-06694.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06694v1 Announce Type: new Abstract: Generative protein language models such as DPLM can exhibit degenerate collapse during generation, producing full sequences of repeats. Inspired by lessons from natural language, we show that post-train
+  * Tags: `hackernews`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06694>
+
 * **[Making Implicit Premises Explicit in Logical Understanding of Enthymemes](ai/research/arxiv-2603-06114.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.06114v3 Announce Type: replace-cross Abstract: Real-world arguments in text and dialogues are normally enthymemes (i.e. some of their premises and/or claims are implicit). Natural language processing (NLP) methods for handling enthymemes c
   * Tags: `dataset`
@@ -128839,6 +130009,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2603.16568v3 Announce Type: replace-cross Abstract: Manipulating the structure of data in the latent space of an autoencoder is a long-standing goal of representation learning. We propose a simple regularization, Manifold Matching, that imposes
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2603.16568>
+
+* **[Manifold-Weighted Neural Networks](ai/research/arxiv-2612-07950.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07950v1 Announce Type: new Abstract: We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group acti
+  * Source URL: <https://arxiv.org/abs/2612.07950>
 
 * **[ManifoldFlow: Spectrum-Learnable Stiefel Optimization via SPD Relaxation](ai/research/arxiv-2607-04535.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.04535v4 Announce Type: replace Abstract: Orthogonal and Stiefel constraints are widely used in neural network optimization to control weight geometry, improve conditioning, and stabilize signal propagation. Yet standard Stiefel optimizatio
@@ -129530,6 +130704,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2509.04757>
 
+* **[MCAQ-YOLO: Morphological Complexity-Aware Quantization for Efficient Object Detection with Curriculum Learning](ai/research/arxiv-2511-12976.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2511.12976v3 Announce Type: replace-cross Abstract: Most neural network quantization methods apply uniform precision across spatial regions, despite substantial variation in visual structure and texture. This paper introduces MCAQ-YOLO, a frame
+  * Tags: `benchmark`, `models`, `paper`
+  * Source URL: <https://arxiv.org/abs/2511.12976>
+
 * **[MCBench: A Multicontext Safety Assessment Benchmark for Omni Large Language Models](ai/research/arxiv-2606-05177.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.05177v2 Announce Type: replace-cross Abstract: Existing multimodal safety benchmarks focus solely on visual inputs and cannot assess Omni Large Language Models (LLMs) that process vision, audio, and text. We introduce MCBench, a benchmark
   * Tags: `benchmark`
@@ -129578,6 +130757,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.10459v2 Announce Type: replace-cross Abstract: As LLM-generated content becomes more sophisticated, detection systems for distinguishing those texts from human-written text must operate at scale while handling diverse writing styles, domai
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.10459>
+
+* **[MDFNet: Multi-Dimension Fusion of EEG Features for Auditory Spatial Attention Decoding](ai/research/arxiv-2612-07083.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07083v1 Announce Type: new Abstract: Auditory spatial attention decoding (ASAD) aims to identify the attended direction in multi-speaker environments using EEG signals. Although several ASAD algorithms report high decoding accuracy with wi
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07083>
 
 * **[MDL Meets Latent Confounders: LNML-based Causal Discovery](ai/research/arxiv-2607-04133.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.04133v1 Announce Type: new Abstract: Causal discovery with nonlinear mechanisms and latent confounders remains challenging. Existing methods often rely on either linear assumptions or causal sufficiency, limiting their applicability. We pr
@@ -129689,6 +130873,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.24843v1 Announce Type: new Abstract: Neural surrogates for external vehicle aerodynamics are fast alternatives to physics-based computational fluid dynamics (CFD) simulations. Their foundational limitation is a lack of zero-shot generaliza
   * Tags: `benchmark`, `dataset`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.24843>
+
+* **[Measuring and Predicting Group Reciprocity in Higher-Order Interaction Networks](ai/research/arxiv-2612-06613.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06613v1 Announce Type: cross Abstract: Group interactions such as emails, chats, and social media posts often involve one member addressing a team, followed by responses from others. Understanding these team dynamics and how they evolve re
+  * Tags: `dataset`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06613>
 
 * **[Measuring Behavioural Signatures of Large Language Models through Psychometric Profiling](ai/research/arxiv-2609-22934.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.22934v1 Announce Type: cross Abstract: Large language models (LLMs) increasingly mediate human decisions and communication, yet their behavioural regularities remain difficult to characterize systematically. We develop a cross-linguistic p
@@ -130018,7 +131207,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2612.05340>
 
 * **[MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding](ai/research/arxiv-2605-30794.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2605.30794v2 Announce Type: replace-cross Abstract: Multimodal Large Language Models (MLLMs) have demonstrated significant achievements in general visual question answering (VQA) tasks. However, they remain brittle on mechanical engineering dra
+  * Summary: arXiv:2605.30794v3 Announce Type: replace-cross Abstract: Multimodal Large Language Models (MLLMs) have demonstrated significant achievements in general visual question answering (VQA) tasks. However, they remain brittle on mechanical engineering dra
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2605.30794>
 
@@ -130046,8 +131235,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.08528>
 
 * **[MedEvo: Medical Reasoning Evolution through Knowledge Navigation](ai/research/arxiv-2610-17690.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2610.17690v2 Announce Type: replace-cross Abstract: Medical multimodal reasoning models are typically trained on teacher-generated rationales, discarding the valid reasoning in students' own failed trajectories, while general-domain correction
-  * Tags: `benchmark`, `models`
+  * Summary: arXiv:2610.17690v3 Announce Type: replace Abstract: Medical multimodal reasoning models often underuse valid reasoning in failed student trajectories. We propose MedEvo, a framework for medical reasoning evolution through Knowledge Navigation. Medica
+  * Tags: `benchmark`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2610.17690>
 
 * **[MedFabric: Gold Evidence Hides the Difficulty of Word-Level Medical Fabrication Detection](ai/research/arxiv-2605-04180.md)** (`framework` | `useful` tier)
@@ -130204,6 +131393,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.00195v1 Announce Type: cross Abstract: High-resolution 3D segmentation of hip and shoulder anatomy from CT and MRI is essential for surgical planning, yet frozen segmentation models often fail under domain shift. CNN-based expert models ar
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2608.00195>
+
+* **[MedSceneBench: Evaluating Clinical Issue Discovery in Full-Length Medical Drama Episodes](ai/research/arxiv-2611-41591.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.41591v2 Announce Type: replace-cross Abstract: BACKGROUND Evaluating hospital care requires identifying clinical issues amid evolving patient conditions, clinical decisions, and team interactions. Current video description and question- an
+  * Tags: `benchmark`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2611.41591>
 
 * **[MedScope: Structured Clinical Optimization through Preference Estimation](ai/rag/arxiv-2612-05235.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2612.05235v1 Announce Type: cross Abstract: Sequence-level preference optimization supervises the whole response, even when a preferred and a rejected answer differ in only a few meaningful attributes. Structured medical replies are a clear cas
@@ -130364,6 +131558,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2611.26797>
 
+* **[Memorization and Malign Generalization in Conditional Diffusion Models with Random Features](ai/research/arxiv-2610-11288.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2610.11288v3 Announce Type: replace Abstract: Conditional diffusion models generate diverse, novel, and high-quality samples under prescribed conditions. However, theoretical understanding of their memorization and generalization remains limite
+  * Source URL: <https://arxiv.org/abs/2610.11288>
+
 * **[Memorization capacity of deep ReLU neural networks characterized by width and depth](ai/research/arxiv-2603-09589.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.09589v2 Announce Type: replace Abstract: This paper studies the memorization capacity of deep neural networks with ReLU activation. Specifically, we investigate the minimal size of such networks to memorize any $N$ data points in the unit
   * Tags: `dataset`, `paper`
@@ -130377,6 +131575,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Memorization Is Not Extraction: Tight Differential-Privacy Bounds and Audit Blind Spots](ai/research/arxiv-2608-27782.md)** (`prompt` | `useful` tier)
   * Summary: arXiv:2608.27782v1 Announce Type: cross Abstract: Memorization in large language models is measured through a zoo of definitions whose formal relations are unknown, and differential privacy (DP) is treated as a proxy against all of them at once. We p
   * Source URL: <https://arxiv.org/abs/2608.27782>
+
+* **[Memorization Justifies Spatial Cross-Validation: A Minimax Theory of Fold Geometry Under Dependence](ai/research/arxiv-2612-07170.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07170v1 Announce Type: cross Abstract: Spatial data are usually cross-validated with spatially blocked folds, because random splits leak information between correlated neighbors. We show that whether blocking is right depends on the learni
+  * Source URL: <https://arxiv.org/abs/2612.07170>
 
 * **[Memorizing Long-tail Data Can Help Generalization Through Composition](ai/research/arxiv-2510-16322.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2510.16322v2 Announce Type: replace Abstract: Deep learning has led researchers to rethink the relationship between memorization and generalization. In many settings, memorization does not hurt generalization due to implicit regularization and
@@ -130818,6 +132020,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.15029>
 
+* **[Metric Shift: Predicting Expensive Scientific Measurements from Cheap Ones](ai/research/arxiv-2612-07043.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.07043v1 Announce Type: cross Abstract: In scientific discovery, a single entity is often characterized by multiple related metrics. These metrics differ sharply in measurement burden: monetary cost, specialized instrumentation, technical e
+  * Tags: `benchmark`, `dataset`, `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.07043>
+
 * **[MetricAnything: Scaling Metric Depth Pretraining with Noisy Heterogeneous Sources](ai/research/arxiv-2601-22054.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2601.22054v2 Announce Type: replace-cross Abstract: Scaling has powered recent advances in vision foundation models, yet extending this paradigm to metric depth estimation remains challenging due to heterogeneous sensor noise, camera-dependent
   * Source URL: <https://arxiv.org/abs/2601.22054>
@@ -131108,6 +132315,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2606.15148>
 
+* **[Mimicking Human Solving Techniques for the Rubik's Cube](ai/research/arxiv-2612-06477.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06477v1 Announce Type: new Abstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded
+  * Tags: `hackernews`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06477>
+
 * **[Mimicry without understanding: the origins of decision bias in large language models](ai/research/arxiv-2608-12339.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.12339v1 Announce Type: cross Abstract: Large Language models (LLMs) were found to be susceptible to a host of social, affective, and cognitive biases. We examined two mechanisms through which such biases can be generated even when human pr
   * Tags: `models`, `openai`, `paper`
@@ -131309,6 +132521,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2609.25757>
 
+* **[Minimal Sharpness of Linear Networks](ai/research/arxiv-2612-07630.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07630v1 Announce Type: cross Abstract: A minimum is linearly stable for gradient descent with step size $\eta$ only if its sharpness, the largest Hessian eigenvalue, is at most $2/\eta$. For linear networks with input covariance $\Sigma_x\
+  * Source URL: <https://arxiv.org/abs/2612.07630>
+
 * **[Minimal surfaces, Knots, and Neural Networks](ai/research/arxiv-2605-26234.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.26234v2 Announce Type: replace-cross Abstract: A recent conjecture by Joel Fine posits a relationship between the coefficients of the HOMFLY polynomial of a knot $K$ in the 3-sphere $S^3$, and the signed count of minimal surfaces in hyperb
   * Tags: `paper`
@@ -131342,6 +132558,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.31091v1 Announce Type: cross Abstract: Watermarking has been proposed as a way to identify synthetic samples in estimation settings where no metadata is available to distinguish them from real samples, but its precise effects remain unexpl
   * Source URL: <https://arxiv.org/abs/2608.31091>
 
+* **[Minimax Estimation of Semantic Entropy Under Additive Answer-Level Judge Propensities](ai/research/arxiv-2612-07448.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07448v1 Announce Type: cross Abstract: An additive answer-level tendency to be judged equivalent, which leaves the verdict probability of a pair given its two meanings unchanged, changes how accurately semantic entropy can be estimated fro
+  * Source URL: <https://arxiv.org/abs/2612.07448>
+
 * **[Minimax Optimality of Score-Entropy Discrete Diffusion](ai/research/arxiv-2608-20635.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.20635v1 Announce Type: cross Abstract: Discrete diffusion models have demonstrated strong performance across a range of datasets, including natural language data and graph-structured data. Among many variants, score-entropy discrete diffus
   * Tags: `dataset`
@@ -131365,6 +132585,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.34045v1 Announce Type: new Abstract: We study the minimax regret rate for episodic kernel-based reinforcement learning, where the expected reward and transition density belong to a Sobolev reproducing kernel Hilbert space, with continuous
   * Tags: `hackernews`
   * Source URL: <https://arxiv.org/abs/2610.34045>
+
+* **[MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](ai/research/arxiv-2612-07395.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07395v1 Announce Type: cross Abstract: Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is gov
+  * Source URL: <https://arxiv.org/abs/2612.07395>
 
 * **[Minimax-Optimal Generalization Bounds for Smooth Deep Neural Networks Trained by (Stochastic) Gradient Descent](ai/research/arxiv-2606-06772.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.06772v2 Announce Type: replace-cross Abstract: Characterizing the optimization dynamics and statistical performance of over-parameterized deep neural networks (DNNs) remains a central challenge in understanding the remarkable success of de
@@ -131556,6 +132780,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2602.02414v2 Announce Type: replace-cross Abstract: Timely and accurate identification of student misconceptions is key to improving learning outcomes and pre-empting the compounding of student errors. However, this task is highly dependent on
   * Tags: `anthropic`, `meta-ai`, `models`
   * Source URL: <https://arxiv.org/abs/2602.02414>
+
+* **[Misconceptions in CS Students' Mental Models of AI Code Completion Tools](ai/research/arxiv-2612-07827.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07827v1 Announce Type: cross Abstract: AI code completion tools, such as GitHub Copilot, are rapidly becoming an industry standard. Computing students are often exposed to these tools by default in modern IDEs. To use such tools effectivel
+  * Source URL: <https://arxiv.org/abs/2612.07827>
 
 * **[Misinformation Without Triggers: From Factual Answers to Downstream Decisions](ai/research/arxiv-2610-02886.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02886v1 Announce Type: cross Abstract: Language models learn from web documents, some of them false, and false content can reach a model's answer to a factual question and the summaries and decisions that use it. Most data-poisoning studie
@@ -131781,6 +133009,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2608.26879>
 
+* **[Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering](ai/research/arxiv-2612-06759.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06759v1 Announce Type: new Abstract: Prompt-based and representation-based steering offer effective means of controlling large language model (LLM) behavior at inference time, yet their complementary use remains relatively underexplored. W
+  * Source URL: <https://arxiv.org/abs/2612.06759>
+
 * **[Mitigating the Likelihood Paradox in Flow-based OOD Detection: An Entropic Perspective](ai/research/arxiv-2602-09581.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.09581v3 Announce Type: replace-cross Abstract: Deep generative models that can tractably compute input likelihoods, including normalizing flows, often assign unexpectedly high likelihoods to out-of-distribution (OOD) inputs. We mitigate th
   * Tags: `benchmark`
@@ -131867,6 +133099,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2603.21716v3 Announce Type: replace-cross Abstract: Efficient selection among multiple generative models is increasingly important in modern generative AI, where sampling from suboptimal models is costly. This problem can be viewed as a multi-a
   * Tags: `benchmark`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2603.21716>
+
+* **[Mixture-of-Chains: Learning Causal Graphs from Human Knowledge](ai/research/arxiv-2612-06328.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06328v1 Announce Type: new Abstract: Human causal knowledge offers a valuable yet underexplored source of structural information for causal discovery. However, eliciting and using such knowledge can be nontrivial, since causal beliefs are
+  * Tags: `benchmark`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06328>
 
 * **[Mixture-of-Control: State-Aware Fine-Tuning for Transformer-based Models](ai/research/arxiv-2606-31397.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.31397v2 Announce Type: replace-cross Abstract: State-based fine-tuning has emerged as a compelling alternative to weight-based adaptation for transformers, updating lightweight controls into states rather than model weights, offering subst
@@ -132222,6 +133459,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.17449>
 
+* **[MoDE: An Interpretable Multimodal Dynamic Emulator for Hashimoto Thyroiditis Diagnosis](ai/rag/arxiv-2612-06984.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06984v1 Announce Type: cross Abstract: Hashimoto Thyroiditis (HT), a prevalent and heterogeneous autoimmune disorder, presents significant challenges in the clinic due to its high sparsity and irregular visits. Existing models predominantl
+  * Tags: `dataset`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06984>
+
 * **[Model Agnostic Graph Prompt Learning for Crystal Property Prediction](ai/research/arxiv-2607-08996.md)** (`framework` | `essential` tier)
   * Summary: arXiv:2607.08996v1 Announce Type: new Abstract: Graph Neural Networks have emerged as a powerful tool for the fast and accurate prediction of various crystal properties. These models often encode domain-specific knowledge into their graph encoding mo
   * Tags: `benchmark`, `dataset`
@@ -132393,6 +133635,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.19069v1 Announce Type: cross Abstract: This paper compares the performance of model-free controllers on a nonlinear system under cyberattacks, including false data injection and denial-of-service attacks. Four RL reward types are analyzed
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2606.19069>
+
+* **[Model-Free Validation of Machine Learning Surrogate Models Using Regional Sensitivity Analysis](ai/research/arxiv-2612-06612.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.06612v1 Announce Type: cross Abstract: Machine learning surrogate models are commonly evaluated by their predictive accuracy on hold-out data or through cross-validation, using metrics such as $R^2$, RMSE, and MAE. However, these metrics d
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06612>
 
 * **[Model-to-Data Distillation for Graph Neural Networks](ai/research/arxiv-2605-06814.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.06814v2 Announce Type: replace Abstract: Graph neural networks (GNNs) increasingly rely on sophisticated architectures and training procedures to achieve desirable properties such as high predictive performance, fairness, and robustness. H
@@ -132800,6 +134047,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2410.23158v3 Announce Type: replace Abstract: Semi-supervised anomaly detection is based on the principle that any record that looks different from normal training data is a potential anomaly. However, in some cases we are specifically interest
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2410.23158>
+
+* **[Monotonic Transformation Invariant Multi-task Learning](ai/research/arxiv-2509-23948.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2509.23948v3 Announce Type: replace Abstract: Multi-task learning (MTL) seeks to perform multiple tasks with a shared model, but the relative magnitudes of each task's loss values and gradients implicitly determine how much training favors that
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2509.23948>
 
 * **[MONOVAB : An Annotated Corpus for Bangla Multi-label Emotion Detection](ai/research/arxiv-2309-15670.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2309.15670v3 Announce Type: replace Abstract: In recent years, Sentiment Analysis (SA) and Emotion Recognition (ER) have been increasingly popular in the Bangla language, which is the seventh most spoken language throughout the entire world. Ho
@@ -133408,7 +134660,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.25334>
 
 * **[mteb/leaderboard](ai/models/huggingface-spaces-mteb.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: mteb/leaderboard (Likes: 7797, Downloads: 0)
+  * Summary: Trending Hugging Face space: mteb/leaderboard (Likes: 7798, Downloads: 0)
   * Tags: `hf-space`, `huggingface`, `leaderboard`
   * Source URL: <https://huggingface.co/spaces/mteb>
 
@@ -134908,6 +136160,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2606.24408>
 
+* **[Natural in form, artificial in meaning: AI writing at book scale](ai/research/arxiv-2612-06971.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06971v1 Announce Type: cross Abstract: Is there a quantitative marker of human writing? Large language models generate fluent prose, but whether they reproduce the organization of human writing at book scale remains unclear. We developed a
+  * Source URL: <https://arxiv.org/abs/2612.06971>
+
 * **[Natural Language Generation from Visual Events: State-of-the-Art and Key Open Questions](ai/research/arxiv-2502-13034.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2502.13034v4 Announce Type: replace-cross Abstract: In recent years, a substantial body of work in visually grounded natural language processing has focused on real-life multimodal scenarios such as describing content depicted in images or vide
   * Tags: `benchmark`, `paper`, `youtube`
@@ -135050,6 +136306,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.40861v1 Announce Type: new Abstract: We study first-order regret guarantees for adversarial bandits with a fixed, known directed feedback graph. For strongly observable graphs, [ACBDK15] establishes a minimax regret of $\widetilde{\Theta}(
   * Tags: `models`, `paper`
   * Source URL: <https://arxiv.org/abs/2610.40861>
+
+* **[Near-optimal learning of observable dynamics in digital quantum simulation](ai/research/arxiv-2612-06634.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.06634v1 Announce Type: cross Abstract: Digital quantum simulation (DQS) harnesses the power of programmable quantum processors to probe complex quantum many-body dynamics, bringing previously inaccessible physical phenomena within experime
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.06634>
 
 * **[Near-Optimal Primal-Dual Algorithm for Learning Linear Mixture CMDPs with Adversarial Rewards](ai/research/arxiv-2603-27884.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.27884v2 Announce Type: replace Abstract: We study safe reinforcement learning in finite-horizon linear mixture constrained Markov decision processes (CMDPs) with adversarial rewards under full-information feedback and an unknown transition
@@ -135498,6 +136759,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`, `youtube`
   * Source URL: <https://arxiv.org/abs/2611.13298>
 
+* **[Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation](ai/research/arxiv-2612-04210.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.04210v3 Announce Type: replace-cross Abstract: We develop a novel error analysis framework based on an anchored tensor representation to study how neural networks can learn smooth regression functionals from noisy data. The anchored tensor
+  * Tags: `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.04210>
+
 * **[Neural Network-Based Parameter Estimation of a Labour Market Agent-Based Model](ai/rag/arxiv-2602-15572.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.15572v3 Announce Type: replace Abstract: Agent-based modelling (ABM) is a widespread approach to simulate complex systems. Advancements in computational processing and storage have facilitated the adoption of ABMs across many fields; howev
   * Tags: `agents`, `dataset`, `rag`
@@ -135715,6 +136981,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2607.18368>
 
+* **[Neuro-Symbolic Out-of-Distribution Detection via Scene Graph Reasoning](ai/research/arxiv-2612-07247.md)** (`framework` | `essential` tier)
+  * Summary: arXiv:2612.07247v1 Announce Type: cross Abstract: Out-of-distribution (OOD) detection is essential for deploying neural networks in open-world settings, yet many existing detectors operate on neural statistics and provide limited insight into why an
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07247>
+
 * **[Neuro-symbolic Weak Supervision: Theory and Semantics](ai/research/arxiv-2503-18509.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2503.18509v2 Announce Type: replace-cross Abstract: Weak supervision enables machine learning models to learn from limited or noisy labels, but it introduces challenges in reliability and semantic clarity, particularly in multi-instance partial
   * Tags: `paper`
@@ -135815,6 +137086,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.15217v1 Announce Type: cross Abstract: We present NeuronSoup, a neural computation architecture that replaces synchronous layer-by-layer processing with asynchronous, delay-mediated signal propagation through a pool of shared neurons. Each
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2607.15217>
+
+* **[NeuronSpark-Vision: Parameter-Matched Spiking Visual Towers for Frozen Multimodal Models](ai/research/arxiv-2612-06681.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06681v1 Announce Type: cross Abstract: Modern vision-language models rely on dense Transformer visual towers whose execution cost dominates multimodal perception on resource-constrained hardware, yet replacing them is difficult because the
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06681>
 
 * **[NeuronTune: Fine-Grained Neuron Modulation for Balanced Safety-Utility Alignment in LLMs](ai/research/arxiv-2508-09473.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2508.09473v2 Announce Type: replace-cross Abstract: Ensuring robust safety alignment while preserving utility is critical for the reliable deployment of Large Language Models (LLMs). However, current techniques fundamentally suffer from intertw
@@ -136450,6 +137726,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2601.15363v3 Announce Type: replace-cross Abstract: Functional bilevel optimization (FBO) provides a powerful framework for hierarchical learning in function spaces, yet current methods are limited to static offline settings and perform subopti
   * Source URL: <https://arxiv.org/abs/2601.15363>
 
+* **[Non-Stationary Online Resource Allocation: Learning from a Single Sample](ai/research/arxiv-2602-18114.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.18114v2 Announce Type: replace Abstract: We study online multi-resource allocation with non-stationary arrivals and only one historical request-type observation per period without historical rewards. Each type has fixed resource requiremen
+  * Source URL: <https://arxiv.org/abs/2602.18114>
+
 * **[Non-vacuous Generalization Bounds for Reinforcement Learning with Verifiable Rewards](ai/research/arxiv-2607-14506.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.14506v1 Announce Type: new Abstract: While reinforcement learning with verifiable rewards (RLVR) is widely used to improve the reasoning capabilities of large language models (LLMs), the generalizability of the resulting models remains poo
   * Tags: `models`
@@ -136813,6 +138093,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2611.24015>
 
+* **[NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization](ai/research/arxiv-2612-06905.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06905v1 Announce Type: cross Abstract: Prioritizing candidate genes is an important step in identifying disease-causing genes. While existing machine learning methods effectively learn disease-specific patterns, they require known disease
+  * Source URL: <https://arxiv.org/abs/2612.06905>
+
 * **[Novel Claim or D\'ej\`a Vu? Rethinking "Contamination-Free'' Dynamic Evaluation for Multimodal Automated Fact-Checking](ai/research/arxiv-2607-23514.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.23514v1 Announce Type: cross Abstract: Multimodal automated fact-checking (MAFC) verifies claims by retrieving and reasoning over external evidence. However, most existing static benchmarks risk contamination: they primarily consist of out
   * Tags: `benchmark`
@@ -136996,7 +138280,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/blog/nvidia-physical-ai>
 
 * **[nvidia/simready-assets](ai/models/huggingface-datasets-nvidia.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: nvidia/simready-assets (Likes: 2013, Downloads: 1903654)
+  * Summary: Trending Hugging Face dataset: nvidia/simready-assets (Likes: 2056, Downloads: 2085419)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/nvidia>
 
@@ -137128,6 +138412,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[OC-GS: Gaussian Splatting for Irregular Turntable Capture](ai/research/arxiv-2609-31572.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.31572v1 Announce Type: cross Abstract: Uneven rotation and dropped frames make equal-angle assumptions unreliable for turntable reconstruction. We present OC-GS, an object-centric Gaussian splatting that refines each image's angle while ma
   * Source URL: <https://arxiv.org/abs/2609.31572>
+
+* **[OCAP: Online Collaborative Adapter Personalization for Mental-Health Monitoring](ai/research/arxiv-2612-07357.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07357v1 Announce Type: new Abstract: Mental-health monitoring uses sensor behavioral data to infer users' mental-health states and support timely intervention. As these data arrive continuously and their links to mental-health states may c
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07357>
 
 * **[OCCAM: Improved Single-Cell Representation Learning and Perturbation Effect Prediction](ai/research/arxiv-2611-21959.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.21959v1 Announce Type: cross Abstract: Predicting the effects of genetic perturbations requires models that generalize beyond observed cell contexts and gene combinations. We introduce Occam, a multilayer perceptron (MLP) framework for rep
@@ -137580,6 +138869,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.19652v1 Announce Type: new Abstract: Recent work has sought to transfer first-order nonconvex optimization guarantees to zeroth-order methods through gradient estimators, typically incurring a factor linear in $d$. \citet{kornowski2024} ob
   * Tags: `benchmark`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.19652>
+
+* **[On Gradient Descent with Stochastic Rounding on Fixed-Point Grids for Quadratic Objectives](ai/research/arxiv-2612-06845.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.06845v1 Announce Type: new Abstract: We study gradient descent on quadratic objectives whose iterates are constrained to a fixed-point grid with spacing $\Delta$ via stochastic rounding, by analyzing the hitting time to reach a grid minimi
+  * Source URL: <https://arxiv.org/abs/2612.06845>
 
 * **[On Grokking and the Dynamics of Generalization](ai/research/arxiv-2611-33825.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.33825v1 Announce Type: new Abstract: We extend the signal-channel theory of grokking introduced by Litman and Guo by relating training dissipation and evaluation transfer to population risk. For preconditioned gradient flows with time-depe
@@ -138711,6 +140004,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `meta-ai`, `models`
   * Source URL: <https://arxiv.org/abs/2610.35336>
 
+* **[One Model Does Not Fit All Attacks: Sparse Expert Specialization for IEEE 802.11 Intrusion Detection](ai/research/arxiv-2612-07101.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07101v1 Announce Type: cross Abstract: Wireless Intrusion Detection Systems (WIDS) for IEEE 802.11 enterprise networks face two coupled challenges: severe class imbalance across attack families, and structural heterogeneity of the class-co
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07101>
+
 * **[One Model for All: Universal Pre-training for EEG based Emotion Recognition across Heterogeneous Datasets and Paradigms](ai/rag/arxiv-2511-08444.md)** (`framework` | `essential` tier)
   * Summary: arXiv:2511.08444v2 Announce Type: replace Abstract: EEG-based emotion recognition is hampered by profound dataset heterogeneity (channel/subject variability), hindering generalizable models. Existing approaches struggle to transfer knowledge effectiv
   * Tags: `benchmark`, `dataset`, `models`, `rag`, `youtube`
@@ -138761,6 +140059,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.02091v2 Announce Type: replace Abstract: A bfloat16 transformer can train normally, then collapse abruptly. Prior work links collapse to structured attention errors and shows QK normalization disrupts their compounding. Distinct low-precis
   * Tags: `models`, `youtube`
   * Source URL: <https://arxiv.org/abs/2608.02091>
+
+* **[One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning](ai/research/arxiv-2612-07732.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07732v1 Announce Type: cross Abstract: On a known occupancy map, a car-like robot must reach its goal without collision while respecting a minimum turning radius. Tight spaces demand fine control of straight lengths and turn angles in forw
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07732>
 
 * **[One Residual with Three Reuses: A Wristband Front End for Gesture Sensing](ai/research/arxiv-2608-16542.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.16542v1 Announce Type: new Abstract: Continuous wrist-worn hand sensing for gesture interfaces and motor symptom monitoring needs an always-on front end that fits inside a coin-cell power budget while pairing a micro-electro-mechanical-sys
@@ -138859,6 +140162,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2409.00240>
 
+* **[ONE-MS-1: A Micro-Services Based Network Traffic Dataset](ai/research/arxiv-2612-07368.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07368v1 Announce Type: cross Abstract: The shift towards cloud-native applications has been accelerating in recent years, constituting a paradigm shift that is heavily distributed by nature, taking advantage of features such as scalability
+  * Tags: `dataset`, `hackernews`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.07368>
+
 * **[One-Point Contraction: Erasing Representational Separability toward Irreversible Deep Forgetting](ai/research/arxiv-2507-07754.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2507.07754v3 Announce Type: replace Abstract: Machine unlearning is usually evaluated by what the classifier outputs: forget-set accuracy, confidence, membership-inference scores. We show that this is not enough. Across 14 representative unlear
   * Tags: `benchmark`, `hackernews`
@@ -138909,6 +140217,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[One-step lowest-variance selection in a Gaussian random-field model motivated by masked diffusion: Total correlation and a square root collision threshold](ai/research/arxiv-2607-17522.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.17522v1 Announce Type: new Abstract: Motivated by confidence-guided parallel unmasking in masked discrete diffusion, we study a single selection step in a stylized Gaussian random-field model. A locally dependent nonnegative score field re
   * Source URL: <https://arxiv.org/abs/2607.17522>
+
+* **[One-Step LSTM Beam Prediction for Vehicular mmWave Links Using SUMO Mobility Traces](ai/research/arxiv-2612-06838.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06838v1 Announce Type: new Abstract: Directional millimeter-wave links require beam updates as vehicles move, and repeated beam training consumes airtime. We study whether a long short-term memory (LSTM) model can predict the next transmit
+  * Source URL: <https://arxiv.org/abs/2612.06838>
 
 * **[One-Step Next-Latent Prediction Is Not a World Model](ai/research/arxiv-2609-36227.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.36227v1 Announce Type: cross Abstract: Next-latent prediction fits a map from the current embedding to the next one. LeNEPA carries this objective to time series, replacing the stop-gradient of next-embedding prediction with the isotropy p
@@ -139367,7 +140679,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.06625>
 
 * **[open-llm-leaderboard/open_llm_leaderboard](ai/models/huggingface-spaces-open-llm-leaderboard.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: open-llm-leaderboard/open_llm_leaderboard (Likes: 14169, Downloads: 0)
+  * Summary: Trending Hugging Face space: open-llm-leaderboard/open_llm_leaderboard (Likes: 14168, Downloads: 0)
   * Tags: `hf-space`, `huggingface`, `leaderboard`
   * Source URL: <https://huggingface.co/spaces/open-llm-leaderboard>
 
@@ -139435,14 +140747,9 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.08308>
 
 * **[openai-community/gpt2](ai/models/huggingface-openai-community-gpt2.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 3792, Downloads: 31412958)
+  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 3793, Downloads: 31514914)
   * Tags: `hf-model`, `huggingface`, `openai`
   * Source URL: <https://huggingface.co/openai-community/gpt2>
-
-* **[openai/gsm8k](ai/models/huggingface-datasets-openai.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: openai/gsm8k (Likes: 1608, Downloads: 1623111)
-  * Tags: `benchmark`, `dataset`, `hf-dataset`, `huggingface`, `openai`
-  * Source URL: <https://huggingface.co/datasets/openai>
 
 * **[OpenAnt: LLM-Powered Vulnerability Discovery Through Code Decomposition, Adversarial Verification, and Dynamic Testing](ai/research/arxiv-2606-19149.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2606.19149v1 Announce Type: cross Abstract: Automated vulnerability discovery in large codebases remains challenging: traditional static analysis produces high false-positive rates, while dynamic approaches such as fuzzing require substantial i
@@ -139604,6 +140911,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.03878v1 Announce Type: new Abstract: Synthetic power-grid scenarios are essential for planning, resilience assessment, contingency analysis, and data-driven power-system applications. Recent synthetic grid generation methods have improved
   * Tags: `benchmark`, `paper`
   * Source URL: <https://arxiv.org/abs/2608.03878>
+
+* **[Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking](ai/research/arxiv-2612-07818.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07818v1 Announce Type: new Abstract: Forecasting how bacteria remodel gene expression across unseen environments and newly se- quenced genomes remains difficult because prokaryotic regulation couples local promoter se- quence with polycist
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07818>
 
 * **[OPFL: Optimistic Verification of Federated Learning via Empirical Boundary](ai/research/arxiv-2609-37011.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.37011v1 Announce Type: cross Abstract: Federated learning enables multiple clients to collaboratively train models without sharing their private data. However, the lack of visibility into local training makes it difficult to verify whether
@@ -139929,6 +141241,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Optimal Watermark Localization in Mixed-Source Large Language Model Texts](ai/research/arxiv-2608-14906.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.14906v2 Announce Type: replace-cross Abstract: Watermarking provides a principled way to authenticate text generated by large language models (LLMs). In practice, however, the final text may be mixed-source, with watermark evidence survivi
   * Source URL: <https://arxiv.org/abs/2608.14906>
+
+* **[Optimality Diagnostics for Corrected Diffusion and Flow Models](ai/research/arxiv-2612-07068.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07068v1 Announce Type: cross Abstract: Diffusion and flow models generate data through stochastic or deterministic transport. Guidance and projection modify this transport to satisfy constraints, but terminal success does not show whether
+  * Source URL: <https://arxiv.org/abs/2612.07068>
 
 * **[Optimality of Sub-network Laplace Approximations: New Results and Methods](ai/rag/arxiv-2605-09075.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.09075v2 Announce Type: replace-cross Abstract: Although the Laplace approximation offers a simple route to uncertainty quantification in deep neural networks, its reliance on inverting large Hessian matrices has motivated a range of comput
@@ -140503,7 +141819,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.11089>
 
 * **[Osamap3/PSP_ph](ai/models/huggingface-datasets-osamap3.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: Osamap3/PSP_ph (Likes: 1, Downloads: 1749405)
+  * Summary: Trending Hugging Face dataset: Osamap3/PSP_ph (Likes: 1, Downloads: 1747728)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/osamap3>
 
@@ -140593,6 +141909,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.11719v2 Announce Type: replace-cross Abstract: Spatial reasoning remains a persistent challenge for multimodal large language models (MLLMs). Existing approaches largely rely on large-scale, statically curated datasets, where all training
   * Tags: `benchmark`, `dataset`, `youtube`
   * Source URL: <https://arxiv.org/abs/2606.11719>
+
+* **[Out of Book: Predicting Human Chess Moves When Opening Theory Disappears](ai/research/arxiv-2612-07598.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07598v1 Announce Type: cross Abstract: Models trained on millions of online chess games can predict which move a human player of a given rating will choose. Standard chess, however, rewards memorization of opening theory, making it unclear
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07598>
 
 * **[Out of Sight, Not Out of Clues: Can Video LLMs Guess from Partial Evidence?](ai/research/arxiv-2611-34126.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.34126v1 Announce Type: cross Abstract: In real-world applications like egocentric recording, visual accessibility, and surveillance review, visual evidence for Video Large Language Models (Video LLMs) is often only partially captured. A re
@@ -140724,9 +142045,9 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.14121v1 Announce Type: new Abstract: Graph Neural Networks (GNNs) can solve prediction tasks by unintentionally exploiting shortcuts---that is, edges, nodes, and features that correlate with but are not causal for the prediction---which co
   * Source URL: <https://arxiv.org/abs/2608.14121>
 
-* **[Overcoming State Inertia in Full-Duplex Spoken Language Models via Activation Steering](ai/research/arxiv-2606-11386.md)** (`benchmark` | `useful` tier)
-  * Summary: arXiv:2606.11386v1 Announce Type: cross Abstract: Full-duplex spoken language models (FD-SLMs) enable seamless speech interaction by allowing models to listen and speak simultaneously, yet the internal mechanism by which they coordinate listening and
-  * Tags: `models`
+* **[Overcoming State Inertia in Full-Duplex Spoken Language Models via Activation Steering](ai/research/arxiv-2606-11386.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.11386v2 Announce Type: replace-cross Abstract: Full-duplex spoken language models (FD-SLMs) process incoming speech while generating spoken responses, but do they reliably understand user speech while speaking? We find that these models ca
+  * Tags: `benchmark`, `youtube`
   * Source URL: <https://arxiv.org/abs/2606.11386>
 
 * **[Overcoming the Representational Limitations of Amplitude Encoding for Quantum Neural Networks](ai/research/arxiv-2610-41824.md)** (`framework` | `useful` tier)
@@ -141042,6 +142363,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.03017v1 Announce Type: new Abstract: There has been significant interest in using machine learning algorithms to predict kidney transplant outcomes, such as the number of years until a graft inevitably fails. These prediction algorithms co
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.03017>
+
+* **[PairFlow: Joint Distribution-Guided Dataset Distillation for Image Restoration](ai/research/arxiv-2612-07327.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07327v1 Announce Type: cross Abstract: Dataset distillation compresses a large training dataset into a compact synthetic set to reduce the computational cost of training deep networks. While this paradigm has been widely studied for image
+  * Tags: `dataset`, `paper`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07327>
 
 * **[Pairing AIS with RF: Analysis of a Markovian Approach for Maritime Data Fusion](ai/research/arxiv-2611-18563.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2611.18563v1 Announce Type: new Abstract: Monitoring maritime activities is important for safety and security, particularly for detecting illegal activities, but remains challenging due to the size and complexity of the maritime domain. The Aut
@@ -141609,6 +142935,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2608.02844>
 
+* **[ParticleMedia/RAGTruth](ai/rag/particlemedia-ragtruth.md)** (`dataset` | `useful` tier)
+  * Summary: * Provides a specialized hallucination corpus designed for evaluating and developing trustworthy Retrieval-Augmented Generation (RAG) language models. * Contains token-level annotations mapping generated outputs to source retrieved contexts to detect
+  * Tags: `dataset`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/ParticleMedia/RAGTruth>
+
 * **[Partition of Unity Neural Networks for Interpretable Classification with Explicit Class Regions](ai/research/arxiv-2602-00511.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.00511v3 Announce Type: replace Abstract: We introduce \emph{Partition of Unity Neural Networks} (PUNNs), a neural-network architecture for multiclass classification based on the classical mathematical notion of a partition of unity. The st
   * Tags: `dataset`
@@ -141779,6 +143110,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.17370v1 Announce Type: new Abstract: Generative models promise a route to explainable clinical AI: rather than probe a classifier, model the distributions of healthy and diseased patients and read explanations off the geometry between them
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.17370>
+
+* **[PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning](ai/research/arxiv-2612-07869.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07869v1 Announce Type: cross Abstract: Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two com
+  * Tags: `benchmark`, `dataset`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07869>
 
 * **[PathRIR: Physics-Guided Acoustic Path Selection and Late-Tail Compensation for Fast Room Impulse Response Simulation](ai/research/arxiv-2607-23293.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.23293v2 Announce Type: replace-cross Abstract: Image-source-method (ISM)-based room impulse response (RIR) simulation is a useful and physically interpretable tool for acoustic scene modeling, but full-order ISM becomes computationally exp
@@ -142422,6 +143758,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: No summary provided. Reference resource: Personal Copilot: Train Your Own Coding Assistant
   * Source URL: <https://huggingface.co/blog/personal-copilot>
 
+* **[Personalization Without the Person: A Scoping Review of Physical AI in Assistive and Rehabilitative Systems](ai/research/arxiv-2612-06472.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.06472v1 Announce Type: cross Abstract: Personalization is the usual justification for machine learning in assistive and rehabilitative robotics. The word covers two claims, though: adapting to a signal the person emits, and adapting to wha
+  * Source URL: <https://arxiv.org/abs/2612.06472>
+
 * **[Personalization, Personas, and Forecasting in Value Alignment](ai/research/arxiv-2607-24782.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.24782v1 Announce Type: new Abstract: LLM behavior may be conditioned by human identity in several ways: they may be asked to adapt to users, role-play populations, or forecast how people would answer value-laden questions. We test whether
   * Tags: `anthropic`
@@ -142496,6 +143836,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **High-performance engine**: Perspective features a C++-based streaming query engine compiled to WebAssembly and Python, supporting read/write/streaming for Apache Arrow with a columnar expression language derived from ExprTK. - **Framework-agnosti
   * Tags: `dataset`, `reddit`, `web-crawled`
   * Source URL: <https://perspective-dev.github.io/>
+
+* **[Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety](ai/research/arxiv-2612-06981.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06981v1 Announce Type: cross Abstract: Anticipating physical harm is crucial for humanoid robots acting in unstructured environments. We propose an approach that estimates pain and damage risks for robot collisions with open-set objects di
+  * Source URL: <https://arxiv.org/abs/2612.06981>
 
 * **[PerSPL: Personalized Semi-supervised Preference Learning](ai/research/arxiv-2610-29219.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.29219v2 Announce Type: replace Abstract: Personalized reward models require user-specific preference comparisons, but collecting such feedback is costly and provides only limited supervision for each user. At the same time, large pools of
@@ -143189,6 +144533,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2609.20836>
 
+* **[PhysioBind: Multimodal Alignment and Generation of 3D Keypoints Sequence, IMU, EMG, and Text with Explainable AI Support](ai/research/arxiv-2612-07834.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07834v1 Announce Type: new Abstract: Multimodal alignment and multimodal generation are two important technologies that are vastly used in the field of Artificial Intelligence (AI). Due to multimodal alignment, AI models are able to detect
+  * Tags: `benchmark`, `dataset`, `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.07834>
+
 * **[Physiognomy Revisited: How Vision-Language Models Encode Sensitive Attributes Through Image Transformation](ai/research/arxiv-2610-35910.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.35910v1 Announce Type: cross Abstract: Emergent generative AI technologies, while remarkably beneficial across several tasks and domains, can suffer from unforeseen vulnerabilities and difficult-to-anticipate failure modes. Such failure mo
   * Tags: `hackernews`, `paper`
@@ -143714,6 +145063,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.03630v1 Announce Type: new Abstract: Deep learning has advanced time series forecasting, but periodicity drift, in which cycle timing and phase vary over time, remains a challenging problem. Existing methods predominantly model these seque
   * Source URL: <https://arxiv.org/abs/2608.03630>
 
+* **[Poetics: A Unified Training Framework for Generative Patient Models](ai/research/arxiv-2612-01795.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.01795v2 Announce Type: replace Abstract: A patient model for drug trials would take a participant's pretreatment history and assigned drug regimen as inputs and forecast the trajectory of a prespecified endpoint across scheduled visits. We
+  * Source URL: <https://arxiv.org/abs/2612.01795>
+
 * **[POI Recommendation with LLM-Augmented Multi-Graph Learning and Contrastive Alignment](ai/rag/arxiv-2608-16407.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2608.16407v2 Announce Type: replace-cross Abstract: Point-of-interest (POI) recommendation models based on graph neural networks achieve strong performance by propagating collaborative signals over user-item interactions, yet they struggle with
   * Tags: `benchmark`, `dataset`, `paper`, `rag`
@@ -143797,6 +145150,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.02872v1 Announce Type: new Abstract: Dynamic knowledge graphs are ubiquitous in today's AI applications, as we represent molecular structures, social relationships, and language information using these graph models. As knowledge graphs evo
   * Tags: `benchmark`, `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.02872>
+
+* **[Pok\'eWorld: Training Video World Models for an Hours-Long Role-Playing Game](ai/research/arxiv-2612-07628.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07628v1 Announce Type: cross Abstract: Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play
+  * Tags: `benchmark`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07628>
 
 * **[Poker Arena: Multi-Axis Profiling of Strategic Reasoning and Memory in LLMs](ai/research/arxiv-2606-13815.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.13815v1 Announce Type: new Abstract: Strategic reasoning under uncertainty underpins consequential decisions in negotiation, finance, and policy, but prevailing game-play benchmarks collapse heterogeneous reasoning dimensions into a single
@@ -144708,6 +146066,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2611.17105>
 
+* **[Predicting Final Model Behavior with Function Coordinates is Feasible](ai/research/arxiv-2612-07984.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.07984v1 Announce Type: new Abstract: Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or los
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07984>
+
 * **[Predicting Future Organ Dysfunction in ICU Patients Using Temporal Convolutional Networks on MIMIC-IV Data](ai/research/arxiv-2608-29301.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2608.29301v1 Announce Type: new Abstract: Predicting future organ dysfunction in Intensive Care Unit (ICU) patients is critical for early clinical intervention, yet existing machine learning approaches have largely treated the Sequential Organ
   * Source URL: <https://arxiv.org/abs/2608.29301>
@@ -144859,6 +146222,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.38090>
 
+* **[Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers](ai/research/arxiv-2612-07547.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07547v1 Announce Type: cross Abstract: Hybrid quantum machine-learning models pass the measured outputs of a small quantum circuit to a classical network. Such models are almost always developed on noiseless simulators, but real quantum co
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07547>
+
 * **[Predicting Wind Turbine Power Using Machine Learning and Weather Forecasts](ai/rag/arxiv-2609-06194.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2609.06194v1 Announce Type: cross Abstract: Offshore wind turbines are widely used to generate renewable energy, but their maintenance can result in decreased efficiency due to forced shutdowns. Accurate wind turbine power predictions can ident
   * Tags: `dataset`, `hackernews`, `rag`
@@ -144983,6 +146351,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Predictive Query Language: A Domain-Specific Language for Predictive Modeling on Relational Databases](ai/research/arxiv-2602-09572.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.09572v3 Announce Type: replace-cross Abstract: The purpose of predictive modeling on relational data is to predict future or missing values in a relational database, for example, future purchases of a user, risk of readmission of the patie
   * Source URL: <https://arxiv.org/abs/2602.09572>
+
+* **[Predictive SaTE: Predicting Link Survival for Traffic Engineering in Dynamic LEO Satellite Networks](ai/research/arxiv-2612-06844.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06844v1 Announce Type: new Abstract: Low Earth orbit (LEO) traffic engineering operates on topology information that can become stale before a routing decision is applied. We present Predictive SaTE, a link-survival filter that estimates w
+  * Source URL: <https://arxiv.org/abs/2612.06844>
 
 * **[Predictive Self-Supervised Learning Provably Identifies Stochastic Signals under Nuisance](ai/research/arxiv-2609-37789.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.37789v2 Announce Type: replace Abstract: Self-supervised learning (SSL) by predicting in latent space, without generating the input data itself, learns highly abstract, useful representations. Intuitively, this success is often attributed
@@ -145571,6 +146943,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2603.02479>
 
+* **[PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting](ai/research/arxiv-2612-07577.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07577v1 Announce Type: new Abstract: Irregular multivariate time series are characterized by observations at non-uniform intervals and pervasive variable-wise missingness, limiting the direct application of standard models that assume regu
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07577>
+
 * **[PRISM: Sensitivity-Aware PolynoMial PRuning for EffIcient Neural Network Encryption](ai/research/arxiv-2607-18342.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.18342v1 Announce Type: cross Abstract: Structured pruning is essential for making neural network inference feasible under homomorphic encryption (HE), yet its impact on model reliability has remained unexplored. This paper presents a syste
   * Tags: `dataset`, `paper`
@@ -145744,6 +147121,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2608.02480>
 
+* **[Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts](ai/research/arxiv-2612-07555.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07555v1 Announce Type: cross Abstract: People interact with large language models (LLMs) across many turns about sensitive topics such as medical conditions, legal disputes, and workplace problems. Each prompt can look harmless on its own,
+  * Source URL: <https://arxiv.org/abs/2612.07555>
+
 * **[Private Learning with Public Feature Conditioning](ai/rag/arxiv-2606-18773.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.18773v1 Announce Type: cross Abstract: We study differentially private (DP) regression in settings where each data sample includes public, non-sensitive features -- common in applications such as recommendation and advertising systems. Whi
   * Tags: `dataset`, `rag`
@@ -145799,6 +147180,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Privileged Likelihood Is Not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation](ai/research/arxiv-2608-09263.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2608.09263v2 Announce Type: replace-cross Abstract: On-policy self-distillation aims to improve upon reinforcement learning from verifiable rewards (RLVR) by providing token-level scores derived from privileged information, such as reference so
   * Source URL: <https://arxiv.org/abs/2608.09263>
+
+* **[PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images](ai/research/arxiv-2612-06516.md)** (`prompt` | `useful` tier)
+  * Summary: arXiv:2612.06516v1 Announce Type: cross Abstract: Vision Language Models (VLMs) are increasingly used to assess scene privacy to inform downstream privacy-sensitive decisions. The privacy of a scene is a human judgment dependent on the context, and d
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06516>
 
 * **[Privy to the Foil: Recasting Value Estimation with a Self-Privileged Critic for RLVR](ai/research/arxiv-2609-37825.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.37825v1 Announce Type: new Abstract: Assigning credit to intermediate steps remains a central challenge in training Large Language Models (LLMs) on multi-step reasoning tasks with sparse terminal rewards, and actor-critic methods such as P
@@ -146078,6 +147464,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.09153v1 Announce Type: new Abstract: Large language models are increasingly deployed as agents that plan over long horizons and act through external tools. Most agents select actions through unconstrained generation over an accumulating hi
   * Tags: `agents`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.09153>
+
+* **[Procedural Memory Distillation: Online Reflection for Self-Improving Language Models](ai/research/arxiv-2607-01480.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2607.01480v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards (RLVR), along with recent selfdistillation variants such as SDPO, evaluates each rollout against a verifier and updates the policy from that episode-le
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2607.01480>
 
 * **[Procedural Pretraining for Molecular Property Prediction](ai/research/arxiv-2609-17831.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.17831v1 Announce Type: cross Abstract: Molecular property prediction is often limited by the small size of labeled downstream datasets, motivating pretraining on large corpora of unlabeled molecules. In this work, we ask whether useful ind
@@ -146703,6 +148094,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2610.01320>
 
+* **[ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation](ai/research/arxiv-2612-07725.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07725v1 Announce Type: cross Abstract: Generating time series from textual descriptions requires a model to synthesize a realistic signal that follows an underspecified natural-language condition. Existing methods usually learn a direct te
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07725>
+
 * **[ProToMEx: Rapid, Interpretable Explanations via Structured Representations](ai/rag/arxiv-2609-04265.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.04265v1 Announce Type: cross Abstract: Existing post-hoc explainers for machine learning classifiers primarily focus on feature attribution, assigning importance scores to individual features. While valuable, this approach struggles to art
   * Tags: `dataset`, `rag`
@@ -147053,6 +148449,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[PSL-RGHA: Parallel Split Learning with Reference Gradient Half-Space Alignment for Mitigating Gradient Divergence](ai/research/arxiv-2611-14312.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.14312v1 Announce Type: new Abstract: The escalating complexity of deep neural networks hinders the deployment of federated learning (FL) on resource-constrained devices, especially for multimedia applications such as on-device image classi
   * Source URL: <https://arxiv.org/abs/2611.14312>
+
+* **[PSQR: Geometry-Aligned Few-Qubit Learning for Local Positive-Semidefinite Descriptors](ai/research/arxiv-2612-07142.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07142v1 Announce Type: cross Abstract: Visual trackers rely on repeatable landmarks that remain identifiable across camera motion. While a true corner produces strong image gradients along two distinct directions, sensor noise on a flat su
+  * Tags: `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07142>
 
 * **[Psychological Competence as a Missing Dimension in AI Evaluation](ai/research/arxiv-2607-08285.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.08285v2 Announce Type: replace Abstract: Current AI evaluation frameworks focus primarily on technical performance, including accuracy, robustness, reasoning ability, and policy compliance. These measures remain essential, but they are not
@@ -148724,6 +150125,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.33909>
 
+* **[Rank-Adaptive Bayesian Tensor Decomposition via Row-Wise Approximate Message Passing](ai/research/arxiv-2612-07427.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07427v1 Announce Type: new Abstract: Canonical polyadic decomposition (CPD) is a fundamental model for multiway data analysis, with applications in signal processing, machine learning, and neuroscience. Bayesian CPD supports uncertainty qu
+  * Source URL: <https://arxiv.org/abs/2612.07427>
+
 * **[Rank-Aware Speculative Sampling for Diffusion Draft Trees](ai/research/arxiv-2610-02251.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02251v1 Announce Type: new Abstract: Speculative sampling accelerates diffusion generation by verifying inexpensive draft states in parallel while preserving the target law. Recent tree-based methods allocate the parallel compute budget mo
   * Tags: `benchmark`, `models`
@@ -148911,6 +150316,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.38780v1 Announce Type: cross Abstract: Audio is increasingly used for human activity recognition (HAR) because it captures object interactions, environmental events, and contextual cues in everyday environments. High-resolution (HR) audio
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.38780>
+
+* **[Rate, class, and the missing conserved quantity in language models](ai/research/arxiv-2612-07486.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07486v1 Announce Type: new Abstract: A local rule sets a rate; a structural property sets the growth class; improving the rate never changes the class. We state this at three levels and argue that it is the shape of the wall confronting sc
+  * Source URL: <https://arxiv.org/abs/2612.07486>
 
 * **[Rate-Aware Quantum-Inspired Trajectory Learning for Interference-Limited Multi-UAV Networks](ai/research/arxiv-2606-25480.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.25480v1 Announce Type: cross Abstract: Unmanned aerial vehicle (UAV) can provide on-demand, high-capacity connectivity in disaster and normal situation. However, it faces a challenge of curse of dimensionality in trajectory optimization, w
@@ -149411,6 +150820,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.06037v1 Announce Type: cross Abstract: A shared electrocardiogram (ECG) is itself a biometric fingerprint that can re-identify a patient and reveal personal information. Recent ECG anonymizers transform the signal before sharing to reduce
   * Source URL: <https://arxiv.org/abs/2607.06037>
 
+* **[Reanalysis-trainedpost-processing of AIweatherforecasts for heavy-rainfall warning incentral Viet Nam: validity horizon and hybrid strategies](ai/research/arxiv-2612-07289.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07289v1 Announce Type: new Abstract: Data-driven weather models provide no calibrated probability of station heavy rainfall, and a newly adopted model has a short forecast archive for training post-processing. In central Viet Nam (10.5-20.
+  * Source URL: <https://arxiv.org/abs/2612.07289>
+
 * **[ReAPO: Retry-Aware Policy Optimization for Efficient Exploration in LLM Reasoning](ai/research/arxiv-2610-28770.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.28770v1 Announce Type: cross Abstract: RLVR improves language-model reasoning, but commonly relies on independent stochastic rollouts for exploration, which can repeatedly sample similar failed strategies. Prior work has seen success with
   * Tags: `benchmark`, `models`
@@ -149434,6 +150847,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.23019v1 Announce Type: new Abstract: Chain-of-thought (CoT) prompting enables large language models (LLMs) to tackle multi-step reasoning tasks, yet the generated intermediate steps are not guaranteed to be logically sound. We present Reas
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.23019>
+
+* **[Reason Slowly, Drive Fast: Distilling Explicit Reasoning into Latent Tokens for End-to-End Driving](ai/research/arxiv-2612-07060.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07060v1 Announce Type: cross Abstract: Reasoning can improve end-to-end driving in rare and ambiguous scenarios, but placing explicit reasoning on the inference path introduces sequential computation that is undesirable for latency-sensiti
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.07060>
 
 * **[Reason Through the Latent! Making Latent Visual Reasoning Necessary](ai/research/arxiv-2609-06746.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.06746v2 Announce Type: replace Abstract: Latent visual reasoning aims to perform multimodal reasoning through hidden-state computation rather than explicit textual chains of thought. However, visual information being present in a latent st
@@ -150719,10 +152137,20 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.11239>
 
+* **[Reinforcement Learning by Change of Measure: A BSDE Perspective for Generative Policies](ai/research/arxiv-2612-06512.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06512v1 Announce Type: cross Abstract: Online reinforcement learning with generative policies requires translating scalar critic values into changes in the multi-step stochastic dynamics that generate actions. Existing online generative-po
+  * Tags: `benchmark`, `deepmind`
+  * Source URL: <https://arxiv.org/abs/2612.06512>
+
 * **[Reinforcement Learning Can Be Recovered From Its Own Rollouts](ai/research/arxiv-2611-33102.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.33102v2 Announce Type: replace Abstract: Broadly speaking, reinforcement learning (RL) post-training converts compute into model capabilities by training on model-generated data. Typically, the rollouts are discarded after each update, and
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2611.33102>
+
+* **[Reinforcement Learning Can Prevent Regime Transitions in Idealized Atmospheric Models Without Forecasts During Control](ai/research/arxiv-2612-06740.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06740v1 Announce Type: cross Abstract: Practical control of weather has long been a technological dream. Transitions between distinct dynamical regimes, common in atmospheric systems and often deadly importance to human society, represent
+  * Tags: `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.06740>
 
 * **[Reinforcement Learning Disrupts Gradient-Based Adversarial Optimization](ai/research/arxiv-2606-12251.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2606.12251v1 Announce Type: new Abstract: Gradient-based adversarial attacks remain a dominant threat to deep neural networks (DNNs), as they exploit gradient information to efficiently optimize adversarial perturbations. To address this, we in
@@ -150872,8 +152300,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2504.09895>
 
 * **[Reinforcement Learning with Verifiable Physics: Post-training LLMs with Continuous Rewards](ai/research/arxiv-2607-10474.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2607.10474v1 Announce Type: cross Abstract: Partial differential equations (PDEs) are foundational to modeling in science and engineering, but constructing reliable numerical solvers remains labor-intensive, demanding expert knowledge of discre
-  * Tags: `benchmark`
+  * Summary: arXiv:2607.10474v2 Announce Type: replace-cross Abstract: Partial differential equations (PDEs) are foundational to modeling in science and engineering, but constructing reliable numerical solvers remains labor-intensive, demanding expert knowledge o
   * Source URL: <https://arxiv.org/abs/2607.10474>
 
 * **[Reinforcement Learning-Based Laser Cutting Machine Parameter Optimization](ai/research/arxiv-2608-10549.md)** (`framework` | `useful` tier)
@@ -151670,7 +153097,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.26783>
 
 * **[Reproducible by Seed? Not on GPUs: Batch-Dependent Non-Determinism in Text-to-Image Models](ai/research/arxiv-2611-30545.md)** (`prompt` | `useful` tier)
-  * Summary: arXiv:2611.30545v2 Announce Type: replace Abstract: In text to image AI models, fixing the prompt and the random seed is widely assumed to fix the image. We show that it does not on GPUs. We evaluate six text-to-image models (diffusion and autoregres
+  * Summary: arXiv:2611.30545v3 Announce Type: replace Abstract: In text to image AI models, fixing the prompt and the random seed is widely assumed to fix the image. We show that it does not on GPUs. We evaluate six text-to-image models (diffusion and autoregres
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2611.30545>
 
@@ -151826,6 +153253,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Reserve-Aware Contrast Certificates for Conservative Bandits with Uncertain Baselines](ai/research/arxiv-2609-39106.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.39106v1 Announce Type: cross Abstract: Conservative bandits must improve an incumbent policy without exhausting a prescribed performance budget. When the incumbent is uncertain, separately bounding candidate and baseline rewards can charge
   * Source URL: <https://arxiv.org/abs/2609.39106>
+
+* **[Reservoir Computing Architectures with Rational Readouts: Enhanced Expressivity at Linear-Regression Cost](ai/research/arxiv-2612-07610.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07610v1 Announce Type: new Abstract: Reservoir computing (RC) has emerged as a powerful machine learning paradigm for processing time-series data from dynamical systems. RC models have been shown to accurately forecast chaotic dynamics, re
+  * Source URL: <https://arxiv.org/abs/2612.07610>
 
 * **[Reset Early, Reset Often, Eliminate Models](ai/research/arxiv-2610-18204.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.18204v1 Announce Type: cross Abstract: Connection-tableau provers typically construct closed tableaux by backtracking search. This gives lightweight proof procedures, but their low-memory search state leaves little derived information to r
@@ -152384,6 +153815,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2609.06154>
 
+* **[Rethinking Parameter Portability in Heterogeneous Model Transfer](ai/research/arxiv-2612-06865.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06865v1 Announce Type: new Abstract: Heterogeneous transfer can improve a recipient even when source parameters are not themselves portable: activations, teacher behavior, target replay, or recipient-side optimization may reconstruct the t
+  * Source URL: <https://arxiv.org/abs/2612.06865>
+
 * **[Rethinking Patch Based Multivariate Time Series Forecasting with Semantic Structured Partitioning](ai/research/arxiv-2608-19966.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.19966v2 Announce Type: replace Abstract: Multivariate time series forecasting (MTSF) is a fundamental task in many real world applications. Existing patch based forecasting methods generally fall into three categories: fixed partitioning,
   * Tags: `dataset`
@@ -152515,6 +153950,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2606.10279>
 
+* **[Rethinking Text-First Pretraining for Audio Language Models](ai/research/arxiv-2612-06721.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.06721v1 Announce Type: cross Abstract: How should a fixed pretraining budget be allocated when extending a language model from text to audio? Large Audio Language Models (LALMs) are often built by starting from a pretrained text-only langu
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.06721>
+
 * **[Rethinking the design space of Vanilla Pixel Diffusion Transformers](ai/research/arxiv-2610-23854.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.23854v1 Announce Type: cross Abstract: Pixel-space diffusion models have recently re-emerged as a compelling alternative to latent diffusion, avoiding the lossy latent bottleneck and separately trained autoencoder. JiT shows that a vanilla
   * Tags: `youtube`
@@ -152589,6 +154029,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Rethinking User Encoders: Routing Diffusion States for Scenario-Adaptive User Representation](ai/research/arxiv-2610-22400.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.22400v1 Announce Type: new Abstract: Existing large language model (LLM)-based user encoders serialize heterogeneous behavioral logs and compress them into static representations through autoregressive (AR) prediction. However, their unidi
   * Source URL: <https://arxiv.org/abs/2610.22400>
+
+* **[Rethinking Video Token Compression with a Global Codebook: Learning Once, Compressing Everywhere](ai/research/arxiv-2608-01271.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2608.01271v2 Announce Type: replace-cross Abstract: Video large language models (Video-LLMs) represent videos as dense sequences of visual tokens, whose length grows with the temporal and spatial extent of the input. These tokens often contain
+  * Tags: `benchmark`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2608.01271>
 
 * **[Rethinking Visual Autoregressive Sampling with Information-Grounding Guidance](ai/research/arxiv-2509-23876.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2509.23876v3 Announce Type: replace-cross Abstract: Autoregressive (AR) models based on next-scale prediction have emerged as a powerful tool for image generation, but they face a critical weakness: information inconsistencies between patches a
@@ -152971,6 +154416,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2609.18656>
 
+* **[Revisiting Doob's Lagrangian for Underdamped Langevin Dynamics](ai/research/arxiv-2612-06495.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06495v1 Announce Type: new Abstract: The Transition Path Sampling (TPS) problem in computational chemistry asks for the most probable transition paths between two molecular conformations. Du et. al. (2024) show that TPS is equivalent to a
+  * Source URL: <https://arxiv.org/abs/2612.06495>
+
 * **[Revisiting Energy-based Tabular Anomaly Detection: Energy and Reconstruction are Complementary](ai/research/arxiv-2608-14186.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.14186v1 Announce Type: new Abstract: Tabular anomaly detection is dominated by classical density-proxy methods (Isolation Forest, OCSVM, LOF), reconstruction-based detectors (Autoencoders, VAEs), and modern non-parametric scorers (COPOD, E
   * Tags: `benchmark`, `dataset`
@@ -153072,6 +154521,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Revisiting the Capacity Gap in Chain-of-Thought Distillation from a Practical Perspective](ai/research/arxiv-2604-08880.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.08880v2 Announce Type: replace Abstract: Chain-of-thought (CoT) distillation transfers reasoning behaviors from a strong teacher to a smaller student, but prior work reports a capacity gap: distillation may fail when the teacher-student ca
   * Source URL: <https://arxiv.org/abs/2604.08880>
+
+* **[Revisiting the Dimension Dependence of Zeroth-Order Optimization under Hessian Trace-Norm Conditions](ai/research/arxiv-2612-06907.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06907v1 Announce Type: new Abstract: Zeroth-order (ZO) optimization is broadly applied to high-dimensional problems where gradients are unavailable or costly, yet classical theory predicts rates that scale with the ambient dimension. Recen
+  * Source URL: <https://arxiv.org/abs/2612.06907>
 
 * **[Revisiting the Objective of Echo Chamber Detection](ai/research/arxiv-2609-18545.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.18545v1 Announce Type: new Abstract: In this paper, we study the detection of an echo chamber in a social network, i.e., the identification of a set of nodes that agree on a topic, while disagreeing with the rest of nodes. We argue that th
@@ -153302,6 +154755,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2611.22382>
 
+* **[Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models](ai/research/arxiv-2612-07680.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07680v1 Announce Type: cross Abstract: Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existin
+  * Tags: `benchmark`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.07680>
+
 * **[Riding the Fixed-Point Curve: Image Classification in the Continuous Thought Machine](ai/research/arxiv-2610-19220.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.19220v2 Announce Type: replace Abstract: The Continuous Thought Machine (CTM) is a recurrent network that attends to inputs and makes predictions based on the synchronization between its neurons. On tasks spanning many domains, it displays
   * Source URL: <https://arxiv.org/abs/2610.19220>
@@ -153374,6 +154832,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2611.22612>
 
+* **[Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](ai/research/arxiv-2612-07089.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07089v1 Announce Type: cross Abstract: Detectors of AI-generated speech are trained on public corpora of real and synthetic audio. Such corpora can contain shortcuts: superficial properties, such as clip length or loudness that differ betw
+  * Tags: `dataset`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.07089>
+
 * **[Right for the Wrong Reasons? Evaluating Plausibility and Behavioral Change in Explanation-Guided Learning](ai/rag/arxiv-2611-14134.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.14134v1 Announce Type: new Abstract: Explanation-Guided Learning (EGL) promises models that are not only accurate but also rely on task-relevant evidence. However, whether improved agreement between model explanations and human-provided ra
   * Tags: `benchmark`, `dataset`, `rag`
@@ -153425,6 +154888,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `mistral`, `models`, `openai`
   * Source URL: <https://arxiv.org/abs/2608.20418>
 
+* **[RIM-Hash: Retrievable Information Maximization Based Multiresolution Hash Encoding for Efficient Signal Fitting](ai/research/arxiv-2612-07147.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07147v1 Announce Type: cross Abstract: Multiresolution hash encodings, popularized by Instant-NGP, provide fast and compact implicit neural representations. However, their layout is data-agnostic, level resolutions follow a fixed geometric
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07147>
+
 * **[Ring-based Spatial Transformer: Learning Non-linear Spatial Interactions between Building Distribution and Pedestrian Flow](ai/research/arxiv-2608-14660.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.14660v1 Announce Type: new Abstract: This study proposes a ring-based SpatialTransformer to learn how building uses at different distances from a railway station interact to generate pedestrian flow. Concentric ring buffers at 100-meter in
   * Source URL: <https://arxiv.org/abs/2608.14660>
@@ -153460,7 +154928,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.07444>
 
 * **[RIS-Kernel: A Model-Agnostic Architecture for Long-Context LLM Inference via Sparse Attention](ai/research/arxiv-2607-21927.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2607.21927v1 Announce Type: new Abstract: Full self-attention in large language models scales as O(N^2), which limits long-context document analysis to 65,536 tokens and requires costly GPU clusters. The Reduced Interaction Sampling (RIS) infer
+  * Summary: arXiv:2607.21927v3 Announce Type: replace Abstract: Full self-attention in large language models scales as O(N^2), limiting 65,536-token document analysis to costly GPU clusters. Reduced Interaction Sampling (RIS) addresses this constraint as a model
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2607.21927>
 
@@ -153690,6 +155158,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2209.01378v3 Announce Type: replace Abstract: An elementary Recurrent Neural Network that operates on p time lags, called an RNN(p), is the natural generalisation of a linear autoregressive model ARX(p). It is a powerful forecasting tool for va
   * Source URL: <https://arxiv.org/abs/2209.01378>
 
+* **[RnR: a meta-solver for causal discovery in undersampled time series data](ai/rag/arxiv-2506-09286.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2506.09286v2 Announce Type: replace-cross Abstract: Learning directed causal graphs from time-series data poses significant challenges, especially in fMRI where slow sampling rate obscures fast neural interactions. This temporal mismatch leads
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2506.09286>
+
 * **[ROAD-VLA: Robust Online Adaptation via Self-Distillation for Vision-Language-Action Models](ai/research/arxiv-2606-25800.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.25800v1 Announce Type: new Abstract: Effective online adaptation of vision-language-action (VLA) models remains challenging, as sparse rewards provide weak supervision for high-dimensional autoregressive action policies. Although self-dist
   * Source URL: <https://arxiv.org/abs/2606.25800>
@@ -153765,6 +155238,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Robot Learning with Visual Predicted Force](ai/research/arxiv-2610-04741.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.04741v2 Announce Type: replace-cross Abstract: Force-aware manipulation typically relies on specialized force or tactile sensors. We show that force-aware manipulation can instead be achieved through visual force prediction from the deform
   * Source URL: <https://arxiv.org/abs/2610.04741>
+
+* **[Robot morphology bridges task intent and robot-native action for embodied intelligence](ai/research/arxiv-2612-07456.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07456v1 Announce Type: new Abstract: A policy trained on one robot often needs new demonstrations when the arm or gripper changes. We introduce EmbodiX, to our knowledge the first framework enabling zero-shot control of unseen robot embodi
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07456>
 
 * **[Robot World Models Are Not Invariant to How the Actions Are Written](ai/rag/arxiv-2609-23252.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2609.23252v1 Announce Type: cross Abstract: A robot policy is trained with one of two action parameterizations: absolute joint targets, or deltas relative to the current state. The choice is a live engineering decision in robot learning, and a
@@ -154041,6 +155519,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.03928v2 Announce Type: replace-cross Abstract: Tensor cross-concentrated sampling (t-CCS) bridges entrywise sampling and t-CUR slice-wise sampling by observing entries only within selected horizontal and lateral slices. Existing t-CCS comp
   * Source URL: <https://arxiv.org/abs/2608.03928>
 
+* **[Robust LSTM Forecasting through Iterative Outlier Cleaning](ai/research/arxiv-2612-07475.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07475v1 Announce Type: new Abstract: Long short-term memory (LSTM) networks are widely used for time series forecasting, but outliers can severely degrade their performance by distorting data standardization, influencing parameter estimati
+  * Source URL: <https://arxiv.org/abs/2612.07475>
+
 * **[Robust Market Making with Hawkes Order Flow and Price Impact via Adversarial Reinforcement Learning](ai/research/arxiv-2609-22785.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.22785v1 Announce Type: new Abstract: Market-making strategies in real limit order book markets face substantial model uncertainty and regime-shift risk. Existing adversarial reinforcement learning approaches improve robustness by formulati
   * Tags: `benchmark`
@@ -154089,6 +155571,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2510.11058v2 Announce Type: replace Abstract: Photoplethysmography (PPG) is widely used in wearable health monitoring, but its reliability is often degraded by noise and motion artifacts, limiting downstream applications such as heart rate (HR)
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2510.11058>
+
+* **[Robust Post-Quantum Watermarking for Diffusion Models Using Tree-Ring Latent Embedding](ai/research/arxiv-2612-06380.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06380v1 Announce Type: cross Abstract: Generative AI models, particularly diffusion models, have made it possible to produce increasingly realistic images. However, determining the origin and authenticity of generated content remains a cha
+  * Tags: `benchmark`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06380>
 
 * **[Robust Privacy: Inference-Stage Privacy through Certified Robustness](ai/research/arxiv-2601-17360.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2601.17360v3 Announce Type: replace Abstract: An adversary observing a model's released prediction can infer sensitive attributes of the queried input, or even reconstruct representatives of the model's training data. The inference interface th
@@ -154299,7 +155786,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2601.03822>
 
 * **[ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety](ai/research/arxiv-2605-14152.md)** (`prompt` | `useful` tier)
-  * Summary: arXiv:2605.14152v2 Announce Type: replace-cross Abstract: Safety evaluations for large language models (LLMs) increasingly target high-stakes National Security and Public Safety (NSPS) risks, yet multilingual safety is mostly assessed through transla
+  * Summary: arXiv:2605.14152v3 Announce Type: replace-cross Abstract: Safety evaluations for large language models (LLMs) increasingly target high-stakes National Security and Public Safety (NSPS) risks, yet multilingual safety is mostly assessed through transla
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2605.14152>
 
@@ -154658,6 +156145,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `meta-ai`, `mistral`, `models`
   * Source URL: <https://arxiv.org/abs/2503.00030>
 
+* **[RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement](ai/research/arxiv-2612-06917.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06917v1 Announce Type: cross Abstract: Knowledge editing updates specific factual associations in large language models without full retraining. In deployment, prompts may include contexts that mention outdated facts. Under such conditions
+  * Tags: `benchmark`, `dataset`, `frontend_ui`
+  * Source URL: <https://arxiv.org/abs/2612.06917>
+
 * **[RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-N Ranking](ai/rag/arxiv-2604-20623.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.20623v2 Announce Type: replace-cross Abstract: Traditional change detection identifies where changes occur, but does not explain what changed in natural language. Existing remote sensing change captioning datasets typically describe overal
   * Tags: `benchmark`, `dataset`, `rag`
@@ -154734,7 +156226,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.29491>
 
 * **[Rubrics as Privileged Information for Open-Ended Generation](ai/research/arxiv-2608-02948.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2608.02948v1 Announce Type: new Abstract: On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (P
+  * Summary: arXiv:2608.02948v2 Announce Type: replace-cross Abstract: On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged info
   * Tags: `benchmark`, `meta-ai`, `models`
   * Source URL: <https://arxiv.org/abs/2608.02948>
 
@@ -154812,6 +156304,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Run a vLLM Server on HF Jobs in One Command](ai/models/huggingface-blog-vllm-jobs.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: Run a vLLM Server on HF Jobs in One Command
   * Source URL: <https://huggingface.co/blog/vllm-jobs>
+
+* **[Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving](ai/research/arxiv-2612-07603.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07603v1 Announce Type: new Abstract: Hybrid language models replace most attention layers with linear-attention or state-space layers that carry a fixed-size recurrent state. In serving, this state is the scarce resource: prefix caching ne
+  * Tags: `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07603>
 
 * **[Run One, Get Two: Near-Free Streaming Safety Checks for Local LLMs](ai/research/arxiv-2611-26975.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.26975v1 Announce Type: cross Abstract: Local LLM assistants decode for one user at a time, so decoding is bound by memory bandwidth and leaves compute idle. Streaming safety checks today trade accuracy against cost. A dedicated guard model
@@ -155072,6 +156569,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2607.09697>
 
+* **[Safe Tool Calls under Hidden Facts and Uncertain Intent](ai/research/arxiv-2612-06620.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06620v1 Announce Type: new Abstract: A tool-calling assistant often starts writing a call before it knows the facts that decide whether its policy allows the call, or which of several effects the user wants. When can such a partly written
+  * Source URL: <https://arxiv.org/abs/2612.06620>
+
 * **[Safe-by-Design Learning via Energy-based Neural Networks](ai/research/arxiv-2609-36942.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.36942v2 Announce Type: replace Abstract: Learning neural-network models of dynamical systems with safety guarantees is a fundamental requirement for their deployment in safety-critical settings. Safety is commonly established by proving th
   * Tags: `benchmark`, `paper`
@@ -155288,7 +156789,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.17973>
 
 * **[SAGE: Subpopulation-Aware Generative Enhancement for Mitigating Spurious Correlations](ai/rag/arxiv-2609-01051.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.01051v1 Announce Type: new Abstract: Spurious correlations pose a significant challenge to the robustness of modern machine learning. The inherent imbalance in dataset distributions often leads traditional Empirical Risk Minimization (ERM)
+  * Summary: arXiv:2609.01051v3 Announce Type: replace Abstract: Spurious correlations pose a significant challenge to the robustness of modern machine learning. The inherent imbalance in dataset distributions often leads traditional Empirical Risk Minimization (
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.01051>
 
@@ -155344,7 +156845,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.05259>
 
 * **[Salesforce/wikitext](ai/models/huggingface-datasets-salesforce.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 756, Downloads: 3379632)
+  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 756, Downloads: 3469245)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/salesforce>
 
@@ -155383,6 +156884,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2605.27752>
 
+* **[Same Answer, Different Future: Dissociating Belief Content and Evidence Weight in Language Models](ai/research/arxiv-2611-07913.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.07913v3 Announce Type: replace Abstract: Memory summaries, prompts and steering vectors are used to set a language model's beliefs and are evaluated by the answers they produce. Yet an answer alone does not reveal how firmly a belief is he
+  * Source URL: <https://arxiv.org/abs/2611.07913>
+
 * **[Same Answer, Different Reasons: Trace-Level Divergence in Multilingual Large Language Models](ai/research/arxiv-2610-29092.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.29092v1 Announce Type: new Abstract: Multilingual large language models are increasingly deployed in settings where visible reasoning traces support verification, education, and safety auditing, yet standard evaluations typically measure o
   * Tags: `benchmark`
@@ -155405,6 +156910,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Same Cluster, 33 Points More Utilization: What Changed Was the Order](ai/models/huggingface-blog-dharma-ai-gpu-management-pt2.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: Same Cluster, 33 Points More Utilization: What Changed Was the Order
   * Source URL: <https://huggingface.co/blog/dharma-ai/gpu-management-pt2>
+
+* **[Same Diagnosis, Different Evidence Maps: A "Rashomon Effect" in Clinical Evidence Appraisal](ai/research/arxiv-2612-06563.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06563v1 Announce Type: cross Abstract: Agreement on a correct diagnosis can conceal disagreement about the evidence supporting it. We examine this gap across eight large language models on diagnosis questions from MedQA and MedMCQA. Using
+  * Source URL: <https://arxiv.org/abs/2612.06563>
 
 * **[Same Evidence, Different Answer: Auditing Order Sensitivity in Multimodal Large Language Models](ai/research/arxiv-2606-26079.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.26079v1 Announce Type: cross Abstract: Standard benchmarks for multimodal large language models (MLLMs) score each item on one canonical ordering and miss whether order-irrelevant shuffling changes the answer, a baseline reliability proper
@@ -155633,6 +157142,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`
   * Source URL: <https://arxiv.org/abs/2603.29529>
 
+* **[Sampling conditioned diffusions via Pathspace Projected Monte Carlo](ai/research/arxiv-2506-15743.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2506.15743v2 Announce Type: replace-cross Abstract: We present an algorithm to sample stochastic differential equations conditioned on general constraints, including integral constraints, endpoint constraints, and stochastic integral constraint
+  * Tags: `paper`
+  * Source URL: <https://arxiv.org/abs/2506.15743>
+
 * **[Sampling Decisions: Exact Path-Space Control for Physics-Informed Generative Sampling](ai/research/arxiv-2503-14549.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2503.14549v4 Announce Type: replace Abstract: Scientific generative models must turn tractable local decisions into globally correlated samples that respect physical constraints. We introduce Sampling Decisions, a finite-horizon framework in wh
   * Source URL: <https://arxiv.org/abs/2503.14549>
@@ -155687,11 +157201,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.22354v2 Announce Type: replace-cross Abstract: Delta-Rule recurrent models maintain a fixed-size state, enabling $O(1)$ inference memory but potentially becoming unstable under extreme-context extrapolation. By tracking RWKV-7 over sequenc
   * Tags: `benchmark`, `youtube`
   * Source URL: <https://arxiv.org/abs/2608.22354>
-
-* **[Sangam: Efficiently Serving Diffusion LLMs with the AR Stack](ai/research/arxiv-2607-04206.md)** (`reference` | `useful` tier)
-  * Summary: arXiv:2607.04206v1 Announce Type: cross Abstract: Diffusion language models (dLLMs) generate text by iteratively denoising a masked response and can commit multiple output positions per model invocation. Their bidirectional attention prevents exact a
-  * Tags: `hackernews`
-  * Source URL: <https://arxiv.org/abs/2607.04206>
 
 * **[Sanity Checking Causal Representation Learning on a Simple Real-World System](ai/research/arxiv-2502-20099.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2502.20099v3 Announce Type: replace Abstract: We evaluate methods for causal representation learning (CRL) on a simple, real-world system that satisfies the basic problem setup of CRL. The system consists of a controlled optical experiment prod
@@ -156189,6 +157698,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2610.06387>
 
+* **[Scaling Enables Generalist Brain MRI Foundation Models](ai/research/arxiv-2612-07385.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07385v1 Announce Type: cross Abstract: Foundation models have emerged as generalists in vision and language, yet brain MRI foundation models typically excel at either classification or segmentation, but not both. Here we show that scale ov
+  * Source URL: <https://arxiv.org/abs/2612.07385>
+
 * **[Scaling Graph Reasoning in Language Models with Learnable Graph Positional Encodings](ai/research/arxiv-2610-27439.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.27439v1 Announce Type: cross Abstract: Solving reasoning tasks supported on graphs typically requires providing a Language Reasoning Model (LRM) with a serialized description of the graph. This approach results in the input length growing
   * Tags: `benchmark`, `models`
@@ -156214,7 +157727,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.24316>
 
 * **[Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning](ai/research/arxiv-2612-06223.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.06223v1 Announce Type: cross Abstract: The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest d
+  * Summary: arXiv:2612.06223v2 Announce Type: replace-cross Abstract: The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide in
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2612.06223>
 
@@ -156308,9 +157821,18 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.27166v1 Announce Type: new Abstract: Capability and efficiency are two key dimensions of reasoning in large language models (LLMs). Capability refers to the ability to solve a given problem correctly, whereas efficiency refers to the abili
   * Source URL: <https://arxiv.org/abs/2609.27166>
 
+* **[Scaling of Symmetry-Informed Autoregressive Neural Networks for the Low-Temperature Doped Hubbard Model](ai/research/arxiv-2612-07215.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07215v1 Announce Type: cross Abstract: We construct an autoregressive neural network for the discrete auxiliary-field formulation of the doped Hubbard model that exploits the symmetries of the underlying action. For the first time with gen
+  * Source URL: <https://arxiv.org/abs/2612.07215>
+
 * **[Scaling Optimal Classification Trees via Adaptive Feature and Sample Reduction](ai/research/arxiv-2609-05826.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.05826v1 Announce Type: new Abstract: Dynamic programming for optimal classification trees becomes computationally expensive as the numbers of features and training samples increase. We develop a joint feature- and sample-space reduction fr
   * Source URL: <https://arxiv.org/abs/2609.05826>
+
+* **[Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions](ai/research/arxiv-2612-06446.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06446v1 Announce Type: new Abstract: Spiking neural networks (SNNs) promise sparse, event-driven computation, but training them on language has been limited by sequential backpropagation through time. StateLeaky, a reset-free leaky integra
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06446>
 
 * **[Scaling Point-in-Time Language Models: Enabling Economic Evaluation of Embeddings](ai/research/arxiv-2607-11889.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.11889v3 Announce Type: replace-cross Abstract: Large language models trained on unrestricted internet corpora inevitably embed information from the future, introducing lookahead bias that compromises the validity of backtests and causal in
@@ -156436,11 +157958,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.15265v1 Announce Type: cross Abstract: We present SceneBind, an omni-modal representation of realistic scenes with joint semantic and 3D spatial understanding across vision, audio and language. Existing omni-modal encoders excel at instanc
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2607.15265>
-
-* **[SceneConductor: 3D Scene Generation from a Single Image with Multi-Agent Orchestration](ai/rag/arxiv-2606-08402.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2606.08402v3 Announce Type: replace-cross Abstract: Generating complete 3D scenes from a single image requires inferring globally consistent geometry, object relationships, and environmental context from inherently ambiguous visual evidence. De
-  * Tags: `agents`, `benchmark`, `dataset`, `rag`
-  * Source URL: <https://arxiv.org/abs/2606.08402>
 
 * **[SceneForesee: Learning Scene Evolution for Spatiotemporal Reasoning](ai/research/arxiv-2610-14439.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.14439v1 Announce Type: cross Abstract: Large multimodal models (LMMs) need to understand how entities move and interact as a scene develops. This requires following the same entities over time and relating their observed motion to subseque
@@ -156950,6 +158467,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.28170>
 
+* **[Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction](ai/research/arxiv-2612-06780.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06780v1 Announce Type: new Abstract: Accurately identifying alternative protein conformations remains a fundamental challenge, particularly when functionally relevant states are encoded by sparse evolutionary signals within large multiple
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.06780>
+
 * **[Search, Fail, Recover: A Training Framework for Correction-Aware Reasoning](ai/research/arxiv-2607-07492.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.07492v1 Announce Type: new Abstract: Many reasoning tasks are not well described by a single left-to-right chain: a solver may need to pursue a plausible branch, observe delayed failure, and return to the latest prefix that can still be co
   * Tags: `models`
@@ -157152,6 +158674,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2611.01467>
 
+* **[SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials](ai/research/arxiv-2612-06801.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06801v1 Announce Type: new Abstract: Generative models have transformed crystalline structure prediction by exploiting periodicity, which enables compact representations through repeating unit cells. In contrast, amorphous materials lack s
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06801>
+
 * **[SEE: Structure-aware Exploring & Exploiting for Long-horizon GUI Agent Trajectory Synthesis](ai/rag/arxiv-2607-18046.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.18046v2 Announce Type: replace Abstract: Graphical User Interface (GUI) agents powered by vision-language models hold promise for automating real-world mobile tasks. However, progress is limited by the lack of high-coverage, long-horizon i
   * Tags: `agents`, `dataset`, `models`, `rag`
@@ -157219,6 +158746,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.22588v1 Announce Type: cross Abstract: Vision-language models (VLMs) perform strongly on visual question answering benchmarks, yet often make decisions that contradict visual evidence they have already identified correctly. We distinguish
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2609.22588>
+
+* **[Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards](ai/research/arxiv-2612-06700.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06700v1 Announce Type: cross Abstract: Reinforcement learning with verifiable rewards (RLVR) has achieved impressive benchmark gains in multimodal large language models (MLLMs), yet whether these improvements reflect genuine visual groundi
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06700>
 
 * **[Seeing Isn't Enough: Unlocking Visual Reasoning by Bridging the Reasoning-Access Gap with TIGER](ai/research/arxiv-2611-10552.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2611.10552v2 Announce Type: replace Abstract: Multimodal Large Language Models (MLLMs) inherit strong textual reasoning capabilities from their language backbones and text pretraining, but often fail to apply the same level of competency to vis
@@ -158149,6 +159681,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `paper`
   * Source URL: <https://arxiv.org/abs/2610.07666>
 
+* **[Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction](ai/rag/arxiv-2612-07719.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07719v1 Announce Type: cross Abstract: Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and nois
+  * Tags: `agents`, `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07719>
+
 * **[Sensing Intelligence as a Trainable Metamaterial Property](ai/research/arxiv-2605-23967.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.23967v2 Announce Type: replace-cross Abstract: In biological systems, sensing is not performed by the brain alone: the body deforms, vibrates, and filters external stimuli before they are transduced into neural signals. In engineered syste
   * Source URL: <https://arxiv.org/abs/2605.23967>
@@ -158228,7 +159765,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/blog/sentence-transformers-joins-hf>
 
 * **[sentence-transformers/all-MiniLM-L6-v2](ai/rag/huggingface-sentence-transformers-all-minilm-l6-v2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 5870, Downloads: 152076321)
+  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 5877, Downloads: 152560676)
   * Tags: `dataset`, `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/sentence-transformers/all-minilm-l6-v2>
 
@@ -158261,8 +159798,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.19949>
 
-* **[Separable Neural Architectures as Physical World Models: from Mathematical Theory to Applications](ai/research/arxiv-2606-14934.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2606.14934v1 Announce Type: new Abstract: This work introduces the Separable Neural Architecture (SNA), a function representational class combining neural approximation with tensor decomposition. The SNA decouples localized coordinate functions
+* **[Separable neural architectures: a structured capacity allocation primitive for prediction, generation and PDE solution](ai/research/arxiv-2606-14934.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.14934v2 Announce Type: replace-cross Abstract: This work introduces the Separable Neural Architecture (SNA), a structured function-approximation framework used for prediction, conditional generation and PDE solution. The SNA decouples loca
+  * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2606.14934>
 
 * **[Separating Capability from Confidence: Grounded Dual-State Calibration for GRPO-Trained Medical Vision-Language Models](ai/research/arxiv-2609-06419.md)** (`framework` | `useful` tier)
@@ -158613,6 +160151,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2509.22100>
 
+* **[Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization](ai/research/arxiv-2612-06673.md)** (`prompt` | `useful` tier)
+  * Summary: arXiv:2612.06673v1 Announce Type: cross Abstract: Abliterated language models, whose refusal behaviour has been edited out of the weights, are mostly run in quantized form. If rounding the weights to a few bits undid the edit, as it undoes gradient-b
+  * Tags: `meta-ai`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06673>
+
 * **[Shallow Beliefs: Synthetic document finetuning does not inoculate against emergent misalignment from reward hacking](ai/research/arxiv-2609-14998.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.14998v1 Announce Type: new Abstract: Recent work shows that models that learn to reward hack on RL environments can become broadly misaligned, and that reframing reward hacking as acceptable behavior during training (inoculation prompting,
   * Source URL: <https://arxiv.org/abs/2609.14998>
@@ -158862,6 +160405,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.03981v1 Announce Type: cross Abstract: Brain-MRI inpainting replaces a masked region of a scan with synthesized, anatomically plausible healthy tissue, so that analysis tools built for healthy brains can be applied to images they would oth
   * Tags: `benchmark`, `leaderboard`
   * Source URL: <https://arxiv.org/abs/2609.03981>
+
+* **[Sharpness-Aware Hybrid Model Learning for Architecture-Agnostic Parameter Estimation](ai/research/arxiv-2602-06837.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.06837v3 Announce Type: replace Abstract: Hybrid modeling, the combination of machine learning models and scientific mathematical models, enables flexible and robust data-driven prediction with partial interpretability. However, the unknown
+  * Tags: `paper`
+  * Source URL: <https://arxiv.org/abs/2602.06837>
 
 * **[Shattered Compositionality: Counterintuitive Learning Dynamics of Transformers for Arithmetic](ai/research/arxiv-2601-22510.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2601.22510v4 Announce Type: replace-cross Abstract: Large language models (LLMs) often achieve strong benchmark accuracy yet remain brittle under small distribution shifts. While recent mechanistic studies reveal the discrepancy between LLMs an
@@ -159541,6 +161089,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `anthropic`, `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2610.41713>
 
+* **[Simple Training Data Modifications Improve AI Backdoor Persistence](ai/research/arxiv-2612-07614.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07614v1 Announce Type: new Abstract: AI backdoors could soon pose a significant threat to national security. If a cyber attacker plants hidden backdoors into models developed by a company like Anthropic or OpenAI, they could be used to com
+  * Tags: `anthropic`, `benchmark`, `hackernews`, `openai`
+  * Source URL: <https://arxiv.org/abs/2612.07614>
+
 * **[Simple yet Effective Semi-supervised Knowledge Distillation from Vision-Language Models via Dual-Head Optimization](ai/rag/arxiv-2505-07675.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2505.07675v3 Announce Type: replace Abstract: Semi-supervised learning (SSL) has emerged as a practical solution for addressing data scarcity challenges by leveraging unlabeled data. Recently, vision-language models (VLMs), pre-trained on massi
   * Tags: `dataset`, `rag`
@@ -159687,6 +161240,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.13341v2 Announce Type: replace Abstract: Infrared (IR) spectroscopy is widely used for chemical sensing, but extracting reliable chemical information from spectra remains challenging. Conventional interpretation is labor-intensive, relies
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2608.13341>
+
+* **[Simulator-as-Proxy World Model for Robot Manipulation](ai/research/arxiv-2611-32786.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2611.32786v2 Announce Type: replace-cross Abstract: Video world models for robots are increasingly conditioned on a simulated or rendered proxy of the scene, on the assumption that the video will show what the proxy shows. Testing this assumpti
+  * Tags: `youtube`
+  * Source URL: <https://arxiv.org/abs/2611.32786>
 
 * **[Simulator-Refined Diffusion for Radio-Frequency Inverse Design](ai/research/arxiv-2609-38363.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.38363v1 Announce Type: new Abstract: Diffusion models have shown potential in inverse design of printed circuit boards (PCBs), enabling the generation of layouts conditioned on target S-parameters. Despite this promise, applying diffusion
@@ -159967,6 +161525,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.13647>
 
+* **[SKS: Speculative Kernel Search with Budget-Aware Backup Valuation](ai/research/arxiv-2612-07459.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07459v1 Announce Type: cross Abstract: LLM-driven GPU kernel optimization must explore interacting transformations under a finite budget. Individual edits provide intermediate feedback, but strictly improving search may miss joint benefits
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.07459>
+
 * **[SKstars at SHROOM: Visions Agreement-Guided Ensembling of Zero-Shot and LoRA-Adapted Vision--Language Models](ai/research/arxiv-2609-24198.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.24198v1 Announce Type: new Abstract: This paper describes the SKstars submission to SHROOM-Visions 2026, a shared task on fine-grained hallucination detection in large vision-language model outputs. The task requires systems to identify ha
   * Tags: `models`, `paper`
@@ -160125,11 +161688,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.11136v1 Announce Type: new Abstract: Logic Tensor Networks (LTN) provide a neurosymbolic framework in which first-order logic is interpreted through tensor operations, enabling logical constraints to be integrated with differentiable learn
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2608.11136>
-
-* **[SLUM-i: Semi-supervised Learning for Urban Mapping of Informal Settlements and Data Quality Benchmarking](ai/research/arxiv-2602-04525.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2602.04525v3 Announce Type: replace-cross Abstract: Very-high-resolution remote-sensing imagery provides a scalable basis for delineating informal settlements, but sparse annotations, severe imbalance between informal-settlement and background
-  * Tags: `benchmark`, `dataset`, `rag`
-  * Source URL: <https://arxiv.org/abs/2602.04525>
 
 * **[Small Cues, Big Consequences: Learning Pivotal Cues for Multimodal Meme Classification](ai/research/arxiv-2609-26907.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.26907v1 Announce Type: cross Abstract: Memes often derive their harmful, hateful, or sarcastic meaning from small but decisive visual, textual, or cross-modal cues. Existing multimodal classifiers can miss such evidence when relying mainly
@@ -160386,6 +161944,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.07758v2 Announce Type: replace-cross Abstract: We present an SMT-based active learning algorithm for nondeterministic weighted automata (WFAs) as a practical and robust alternative to Hankel/L*-style methods. Our algorithm is parametric in
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2605.07758>
+
+* **[SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding](ai/research/arxiv-2612-06846.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06846v1 Announce Type: cross Abstract: Multimodal large language models (MLLMs) are increasingly employed for 3D spatial understanding from multi-view inputs, yielding a large number of visual tokens and substantial overhead. Existing visu
+  * Tags: `benchmark`, `hackernews`
+  * Source URL: <https://arxiv.org/abs/2612.06846>
 
 * **[SN-EDA: Skew-Normal Estimation of Distribution Algorithms](ai/research/arxiv-2611-26938.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.26938v2 Announce Type: replace-cross Abstract: Gaussian estimation of distribution algorithms (EDAs) converge prematurely on slopes, because truncation selection removes most of the variance along the gradient. The usual remedies enlarge t
@@ -161137,6 +162700,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.00606v3 Announce Type: replace-cross Abstract: Interpretability research writes a language model's activation as a weighted sum of learned directions, called features. A sparse autoencoder (SAE) learns the features and gives each a coeffic
   * Source URL: <https://arxiv.org/abs/2611.00606>
 
+* **[Sparse Autoencoder Features Causally Influence Active-Site Token Predictions](ai/research/arxiv-2612-07896.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07896v1 Announce Type: cross Abstract: Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study en
+  * Source URL: <https://arxiv.org/abs/2612.07896>
+
 * **[Sparse Autoencoders Are a Shared Coordinate System for Symbolic Matching](ai/research/arxiv-2610-19636.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.19636v1 Announce Type: new Abstract: Large language models (LLMs) hold broad knowledge in one set of weights, but lack interpretability and trustworthy reasoning, especially in high-stakes use cases. A neuro-symbolic model, with its interp
   * Tags: `meta-ai`, `models`
@@ -161671,6 +163238,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2609.03495>
 
+* **[Spectral Collapse in Diffusion Inversion](ai/research/arxiv-2602-13303.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.13303v2 Announce Type: replace-cross Abstract: Conditional diffusion inversion enables unpaired image-to-image translation by mapping a source image to a Gaussian noise map used for conditional generation in a target domain. However, we sh
+  * Source URL: <https://arxiv.org/abs/2602.13303>
+
 * **[Spectral Concentration and Recovery in Sparse High-Dimensional Random Geometric Graphs](ai/research/arxiv-2607-14304.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.14304v1 Announce Type: cross Abstract: We study sparse random geometric graphs generated by connecting pairs of high-dimensional vectors whose inner product exceeds a threshold. The latent vectors are sampled either uniformly from the sphe
   * Source URL: <https://arxiv.org/abs/2607.14304>
@@ -162009,6 +163580,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2610.23046>
 
+* **[Spiking neural network initialization for scale-invariant stabilization at any spike rate](ai/research/arxiv-2612-07709.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07709v1 Announce Type: new Abstract: Parameter initialization shapes training dynamics, convergence, and performance in neural networks. In spiking neural networks (SNNs), analytical initialization is complicated by three additional mechan
+  * Source URL: <https://arxiv.org/abs/2612.07709>
+
 * **[SpikingGamma: Temporally Precise Online SNN Training Through Smoothed Temporal Delays](ai/research/arxiv-2602-01978.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.01978v2 Announce Type: replace-cross Abstract: Neuromorphic hardware implementations of Spiking Neural Networks (SNNs) promise energy-efficient, low-latency AI through sparse, event-driven computation. Yet, training SNNs under fine tempora
   * Tags: `benchmark`
@@ -162109,6 +163684,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.19004v1 Announce Type: cross Abstract: Reinforcement learning (RL) post-training of Diffusion Transformers (DiTs) is prohibitively expensive, requiring thousands of high-end GPUs. Existing works explore two directions to reduce cost: seed
   * Tags: `dataset`, `hackernews`, `models`, `producthunt`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.19004>
+
+* **[SpoTTA: Precise Event Spotting Through Practical Test-Time Adaptation](ai/rag/arxiv-2612-07256.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07256v1 Announce Type: cross Abstract: The task of precise event spotting consists in locating the exact frames at which events occur in a long, untrimmed video. Across a realistic dataset of historical football footage, visual shifts caus
+  * Tags: `dataset`, `hackernews`, `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07256>
 
 * **[Spotter: Let the Embodied Model Lead, and the VLM Reflect for It](ai/research/arxiv-2609-36808.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2609.36808v1 Announce Type: cross Abstract: Current embodied models do not respond to their own failures, although what just went wrong could inform a small adjustment on the next attempt, the kind of reflection behind the gains of thinking in
@@ -162603,6 +164183,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2601.16753>
 
+* **[Standing on the Shoulders of Giants: Rethinking EEG Foundation Model Pretraining via Multi-Teacher Distillation](ai/research/arxiv-2603-04478.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2603.04478v2 Announce Type: replace Abstract: Pretraining for electroencephalogram (EEG) foundation models has predominantly relied on self-supervised masked reconstruction, a paradigm largely adapted from and inspired by the success of vision
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2603.04478>
+
 * **[Stanford Geospatial Center | University Libraries](ai/rag/stanford-geospatial-center-university-libraries.md)** (`framework` | `useful` tier)
   * Summary: - **Mission & Support**: Provides geospatial data, software, and expertise across disciplines (e.g., environmental science, public health, urban studies) via consultations, training, and shared resources, including infrastructure like [EarthWorks](ht
   * Tags: `dataset`, `hackernews`, `rag`, `web-crawled`
@@ -162898,6 +164483,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2607.03329>
 
+* **[Statistically Optimal and Near Linear Time Hypothesis Selection](ai/research/arxiv-2611-30003.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.30003v2 Announce Type: replace-cross Abstract: In hypothesis selection we are given $n$ distributions $q_1,\dots,q_n$ on a countable domain $\mathcal{X}$ and samples from an unknown distribution $p$. The goal is a distribution $q$ with $\m
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2611.30003>
+
 * **[Statistically Undetectable Backdoors in Deep Neural Networks](ai/research/arxiv-2607-09532.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.09532v1 Announce Type: new Abstract: We show how an adversarial model trainer can plant backdoors in a large class of deep, feedforward neural networks. These backdoors are statistically undetectable in the white-box setting, meaning that
   * Tags: `models`
@@ -163007,6 +164597,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.39573v1 Announce Type: cross Abstract: As state-of-the-art text-to-image flow models achieve near-photorealistic quality, controlling their outputs, e.g., suppressing harmful content while promoting benign alternatives, has become a centra
   * Tags: `benchmark`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2609.39573>
+
+* **[Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows](ai/research/arxiv-2612-07744.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07744v1 Announce Type: new Abstract: Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. However, steering suc
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.07744>
 
 * **[Steering Geometry: Validating Human Value Geometry in LLM Steering Space](ai/research/arxiv-2609-06289.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.06289v1 Announce Type: cross Abstract: As large language models (LLMs) are increasingly deployed in alignment-sensitive contexts, activation steering has emerged as a lightweight, inference-time alternative to fine-tuning methods (e.g., RL
@@ -163278,6 +164873,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Stochastic Gradient Descent over P2](ai/research/arxiv-2609-13343.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.13343v1 Announce Type: cross Abstract: Stochastic gradient descent (SGD) admits diffusion approximations that replace the complicated randomness of stochastic gradients by Gaussian noise, providing a powerful tool for understanding its dyn
   * Source URL: <https://arxiv.org/abs/2609.13343>
+
+* **[Stochastic learning flow: moment equations for stochastic gradient descent at finite step size](ai/research/arxiv-2611-00473.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.00473v2 Announce Type: replace Abstract: Analytical theories of learning in deep networks often assume gradient flow, discarding the finite step size and batch noise of stochastic gradient descent (SGD). Starting from the discrete update,
+  * Source URL: <https://arxiv.org/abs/2611.00473>
 
 * **[Stochastic MeanFlow Policies: One-Step Generative Control with Entropic Mirror Descent](ai/research/arxiv-2605-21282.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.21282v3 Announce Type: replace-cross Abstract: Combining entropy regularisation with mirror descent in online off-policy reinforcement learning requires expressive policies with efficient sampling and explicit entropy control. Gaussian pol
@@ -163649,6 +165248,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2610.14567>
 
+* **[Strong Stochastic Flow Maps](ai/research/arxiv-2606-01086.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.01086v2 Announce Type: replace-cross Abstract: Flow and diffusion models generate high-quality samples in many modalities; however, many network evaluations are required during inference due to numerical integration of an underlying differ
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2606.01086>
+
 * **[Stronger artificial intelligence breakthroughs hasten their own exhaustion](ai/research/arxiv-2610-27296.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.27296v1 Announce Type: new Abstract: Progress in artificial intelligence is widely assumed to scale with effort: more researchers, papers and investment should accelerate discovery. Theories of technological growth instead locate the diffi
   * Tags: `hackernews`, `paper`
@@ -163748,8 +165352,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2602.11219>
 
 * **[Structurally Speaking: Motif-Oriented Graph Captioning through Bidirectional Graph-Text Translation](ai/research/arxiv-2609-10923.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.10923v1 Announce Type: cross Abstract: Graph captions should help readers understand graph structure, rather than simply translate adjacency matrices into long textual edge lists. A useful graph caption abstracts connectivity into recogniz
-  * Tags: `dataset`, `models`, `paper`
+  * Summary: arXiv:2609.10923v2 Announce Type: replace-cross Abstract: Graph captions should convey meaningful structural patterns rather than enumerate edges. We study motif-oriented graph captioning through bidirectional graph-text translation, evaluating both
+  * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2609.10923>
 
 * **[Structure Across Voices: Comparing acoustic-event type accumulation and sequence dependence across four vocal corpora using frozen audio encoders](ai/research/arxiv-2609-16612.md)** (`framework` | `useful` tier)
@@ -164121,6 +165725,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2608.26437>
 
+* **[Subgraph Fusion for Generalizing to Out-of-Distribution Links](ai/research/arxiv-2507-11710.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2507.11710v2 Announce Type: replace-cross Abstract: Graph Neural Networks (GNNs) perform well on link prediction (LP) when test links resemble training links. This enables GNNs to power Web services such as product recommendation, collaborator
+  * Tags: `benchmark`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2507.11710>
+
 * **[Subgrid-Scale Parameterization in Burgers' Equation Using Structure-Preserving Neural Networks and Entropy Variables](ai/research/arxiv-2607-14855.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.14855v1 Announce Type: cross Abstract: We present a machine learning approach for developing subgrid-scale (SGS) parametrizations in coarse simulations of partial differential equations. We utilize structure-preserving neural networks and
   * Source URL: <https://arxiv.org/abs/2607.14855>
@@ -164161,8 +165770,8 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.08538v2 Announce Type: replace-cross Abstract: Subliminal learning is a phenomenon in large language models (LLMs) where a teacher passes a hidden preference to a student through training data unrelated to that preference. We study whether
   * Source URL: <https://arxiv.org/abs/2611.08538>
 
-* **[Subliminal Reinforcement Learning: traits travel through a judge's scores](ai/research/arxiv-2610-41301.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2610.41301v1 Announce Type: new Abstract: Subliminal learning, the transfer of a model's trait through data with no semantic trace of it, has been shown for students trained on a teacher's text. Post-training relies on group relative policy opt
+* **[Subliminal Reinforcement Learning: hidden traits travel through a judge's scores](ai/research/arxiv-2610-41301.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2610.41301v2 Announce Type: replace Abstract: Subliminal learning, the transfer of a model's trait through data with no semantic trace of it, has been shown for students trained on a teacher's text. Post-training relies on group relative policy
   * Source URL: <https://arxiv.org/abs/2610.41301>
 
 * **[Sublinear Sketches for Approximate Nearest Neighbor and Kernel Density Estimation](ai/research/arxiv-2510-23039.md)** (`framework` | `useful` tier)
@@ -164231,6 +165840,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2501.18784v5 Announce Type: replace Abstract: Heuristics are a central component of deterministic planning, particularly in domain-independent settings where general applicability is prioritized over task-specific tuning. This work revisits tha
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2501.18784>
+
+* **[Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference](ai/research/arxiv-2612-06368.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06368v1 Announce Type: cross Abstract: Large language models are usually served through interfaces that keep their weights secret, and a user cannot check that an answer was really computed by the advertised model and not by a cheaper subs
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.06368>
 
 * **[Suggested Is Not Superseded: A Pre-Registered Evaluation of a System-One Model as a Memory-Retirement Gate](ai/research/arxiv-2610-15710.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2610.15710v1 Announce Type: new Abstract: Long-term memory for assistants needs a gate that decides when a new utterance retires an old stored claim. Benchmark labels for this step mark a pair as changed or not, so they cannot tell a gate that
@@ -164472,6 +166086,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.26913v1 Announce Type: cross Abstract: Resting-state functional magnetic resonance imaging (rs-fMRI) provides a noninvasive view of functional interactions across the brain, which can be represented as connectivity graphs for neurological
   * Source URL: <https://arxiv.org/abs/2611.26913>
 
+* **[Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation](ai/research/arxiv-2612-07594.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07594v1 Announce Type: cross Abstract: Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observed continuation. Treating this continuation as th
+  * Tags: `benchmark`, `dataset`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07594>
+
 * **[Surfing the Activation Wave: Analyzing the Information and Geometry of LLM Hidden States for Speculative Decoding](ai/research/arxiv-2610-12939.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.12939v1 Announce Type: cross Abstract: Decoder hidden states from different layers of large language models (LLMs) often encode complementary information. However, existing speculative decoding methods typically rely on a small set of targ
   * Tags: `benchmark`
@@ -164544,6 +166163,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2509.02555>
 
+* **[Surrogate Loss Gradient Descent in Variational Inequalities with Linear Approximation](ai/research/arxiv-2612-06909.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06909v1 Announce Type: new Abstract: Surrogate losses to approximate principled updates in prediction space have been instrumental to the success of scaling function approximation in reinforcement learning. These methods approximate predic
+  * Tags: `hackernews`, `paper`
+  * Source URL: <https://arxiv.org/abs/2612.06909>
+
 * **[Surrogate Modeling and Reduced-Order Methods in Gravitational-Wave Physics and Numerical Relativity: From Spectral Representations to Adaptive Compression](ai/research/arxiv-2611-24727.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.24727v1 Announce Type: cross Abstract: The rapid expansion of gravitational-wave astronomy and high-precision numerical relativity has created an acute computational bottleneck: direct numerical integration of the Einstein field equations
   * Tags: `benchmark`, `hackernews`, `models`
@@ -164614,6 +166238,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Susceptible Reservoir Architectures for Regime-Conditional Volatility Forecasting](ai/research/arxiv-2607-22491.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.22491v2 Announce Type: replace Abstract: Volatility forecasting is dominated by persistence and measurement noise, leaving limited residual structure for nonlinear models to exploit. We introduce Susceptible Architectures (SUSA), a reservo
   * Source URL: <https://arxiv.org/abs/2607.22491>
+
+* **[Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models](ai/research/arxiv-2612-07331.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07331v1 Announce Type: new Abstract: That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its pro
+  * Tags: `meta-ai`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07331>
 
 * **[Sustainable Materials Discovery in the Era of Artificial Intelligence](ai/research/arxiv-2601-21527.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2601.21527v3 Announce Type: replace-cross Abstract: Artificial intelligence (AI) has transformed materials discovery, enabling rapid exploration of chemical space through generative models and surrogate screening. Yet current generative AI mode
@@ -164992,6 +166621,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.19524v1 Announce Type: cross Abstract: Federated learning (FL) offers a promising approach to privacy-preserving clinical risk prediction, but its deployment remains limited by restricted data sharing, client heterogeneity, class imbalance
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.19524>
+
+* **[SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders](ai/research/arxiv-2612-07034.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07034v1 Announce Type: cross Abstract: Neural decoders for quantum error correction (QEC) rely heavily on synthetic data for both training and evaluation. However, the field currently lacks standardized, hardware-grounded benchmarks. Conse
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07034>
 
 * **[SYNRARE: Synthetic Rare Disease EHR Generation for ML Benchmarking](ai/research/arxiv-2607-09404.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.09404v1 Announce Type: new Abstract: Motivation: Rare disease (RD) diagnosis is frequently delayed due to the similarities in symptoms to common disease variants. Machine Learning Algorithms applied to Electronic Health Records show promis
@@ -165889,6 +167523,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2610.35339>
 
+* **[Targeted Regularization for Causal Effects on the Canonical Scale](ai/rag/arxiv-2502-07295.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2502.07295v3 Announce Type: replace Abstract: We study neural estimation of population averages of conditional canonical parameters in exponential dispersion families, including conditional log odds for Bernoulli outcomes and log means for Pois
+  * Tags: `dataset`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2502.07295>
+
 * **[Targeted Retrieval, Compact Representations: How CoT Reasoning Improves Long-Context Counting](ai/research/arxiv-2609-38958.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.38958v1 Announce Type: cross Abstract: Large language models (LLMs) have been rapidly improving in long-context tasks, powered by Chain-of-Thought (CoT) reasoning. However, the internal mechanisms underlying this improvement remain unclear
   * Source URL: <https://arxiv.org/abs/2609.38958>
@@ -166047,6 +167686,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.39316v2 Announce Type: replace Abstract: Existing gut microbiome foundation models typically use flat taxon representations, limiting their ability to exploit known taxonomic hierarchies. We introduce TaxoMFM, a microbiome foundation model
   * Tags: `reddit`
   * Source URL: <https://arxiv.org/abs/2610.39316>
+
+* **[Taxonomic and Spatial Geometry in Phytoplankton Monitoring Data](ai/research/arxiv-2612-07058.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07058v1 Announce Type: new Abstract: This early-stage study, investigates how geometry-aware metrics and models can support the analysis of phytoplankton monitoring data. We study subsets of 169,015 records from the German Marine Environme
+  * Source URL: <https://arxiv.org/abs/2612.07058>
 
 * **[Taxonomy of Risks on Automated Fact-Checking Systems Considering its Propagation](ai/research/arxiv-2606-25645.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.25645v1 Announce Type: cross Abstract: In recent years, the posting of fake news including disinformation and misinformation on social networking services (SNS) has become a social problem. To combat this fake news, fact-checking that is t
@@ -166780,6 +168423,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.29575v3 Announce Type: replace-cross Abstract: Recent advances in speech separation (SS) have led to compact front-end models with small parameter sizes, yet their high computational cost remains a major barrier for deployment on edge devi
   * Source URL: <https://arxiv.org/abs/2606.29575>
 
+* **[TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling](ai/research/arxiv-2612-06336.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06336v1 Announce Type: new Abstract: Flood warning and emergency response require timely, accurate, and spatially detailed flood maps. Fine-grid hydrodynamic simulations provide such maps but are computationally expensive. Coarse-grid simu
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06336>
+
 * **[TGI Multi-LoRA: Deploy Once, Serve 30 Models](ai/models/huggingface-blog-multi-lora-serving.md)** (`tutorial` | `useful` tier)
   * Summary: No summary provided. Reference resource: TGI Multi-LoRA: Deploy Once, Serve 30 Models
   * Tags: `models`
@@ -167018,6 +168666,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[The balance between compactness and forecast accuracy of data-driven latent-space reduced-order models in controlled wake flows](ai/research/arxiv-2607-24569.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2607.24569v1 Announce Type: cross Abstract: Model-based active flow control requires predictive models that are accurate, stable, and fast enough for real-time optimisation. In controlled wake flows, this is often achieved through Reduced-Order
   * Source URL: <https://arxiv.org/abs/2607.24569>
+
+* **[The Balloon Effect: Subliminal Traits Always Slip Through the Channel Left Open](ai/research/arxiv-2611-02509.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.02509v2 Announce Type: replace Abstract: Language models trained on the outputs of other models can acquire traits that those outputs never mention, such as a preference for an animal carried by lists of numbers. Such subliminal learning c
+  * Tags: `youtube`
+  * Source URL: <https://arxiv.org/abs/2611.02509>
 
 * **[The Bayesian Approach to Continual Learning: An Overview](ai/research/arxiv-2507-08922.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2507.08922v3 Announce Type: replace-cross Abstract: Continual learning is an online paradigm where a learner continually accumulates knowledge from different tasks encountered over sequential time steps. Importantly, the learner is required to
@@ -167303,6 +168956,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.15760v1 Announce Type: new Abstract: A significant gap exists between theory and practice in deep learning. Generalization and approximation error bounds are often derived for simplified models or are too loose to be informative. Many rely
   * Tags: `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2606.15760>
+
+* **[The Data Processing Inequality for Divergences and its Gap](ai/research/arxiv-2612-07726.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07726v1 Announce Type: new Abstract: We provide a novel proof for the data processing inequality for $f$-divergences exploiting the homogeneity of the convex perspective transform and the partition property of $f$-divergences and showing t
+  * Source URL: <https://arxiv.org/abs/2612.07726>
 
 * **[The Death of Schema Linking? Text-to-SQL in the Age of Well-Reasoned Language Models](ai/research/arxiv-2408-07702.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2408.07702v2 Announce Type: cross Abstract: Schema linking is a crucial step in Text-to-SQL pipelines. Its goal is to retrieve the relevant tables and columns of a target database for a user's query while disregarding irrelevant ones. However,
@@ -167971,6 +169628,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.25986v1 Announce Type: new Abstract: We study whether a scaling-law-style inference-compute frontier appears in limit order book prediction. Using FI-2010 and a suite of models ranging from small decision trees to neural LOB architectures,
   * Source URL: <https://arxiv.org/abs/2606.25986>
 
+* **[The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds](ai/research/arxiv-2612-06689.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06689v1 Announce Type: cross Abstract: We determine the exact finite-sample information optimum for proper learners of noiseless cyclic thresholds on $2L$ points with uniform inputs, at a prescribed expected population risk. The informatio
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06689>
+
 * **[The information geometry of large language models is shared, learned, and controllable](ai/research/arxiv-2609-11063.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.11063v1 Announce Type: new Abstract: Large language models learn similar behaviours, yet it remains unclear what structure they share or how to change one behaviour without disturbing others. The Fisher-Rao geometry of next-token probabili
   * Tags: `models`
@@ -168023,7 +169685,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.24537>
 
 * **[The Key to Going Linear: Analysis-Driven Transformer Linearization](ai/research/arxiv-2607-07706.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2607.07706v1 Announce Type: new Abstract: The quadratic cost of causal self-attention severely bottlenecks long-context transformer inference. While numerous post hoc linearization pipelines exist, it is difficult to identify which components p
+  * Summary: arXiv:2607.07706v2 Announce Type: replace Abstract: The quadratic cost of causal self-attention severely bottlenecks long-context transformer inference. While numerous post hoc linearization pipelines exist, it is difficult to identify which componen
   * Tags: `meta-ai`, `models`
   * Source URL: <https://arxiv.org/abs/2607.07706>
 
@@ -168206,11 +169868,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.06295v2 Announce Type: replace Abstract: How can an arbitrary attribution method be generalized from first principles to capture interactions? We answer this with the metagame, a conceptual framework for quantifying second-order interactio
   * Source URL: <https://arxiv.org/abs/2605.06295>
 
-* **[The Metanym Game: An LLM Benchmark Without Ground Truth That Rises With the Models It Measures](ai/research/arxiv-2606-21008.md)** (`template` | `useful` tier)
-  * Summary: arXiv:2606.21008v4 Announce Type: replace-cross Abstract: We introduce a benchmark that is fully self-contained, needs no ground truth, and rises with the models it measures. Language models compete at making analogies and subjectively grade one anot
-  * Tags: `benchmark`, `paper`
-  * Source URL: <https://arxiv.org/abs/2606.21008>
-
 * **[The Method of Gaps: Exact Expressions for the Generalization Error of Supervised Learning Algorithms](ai/research/arxiv-2411-12030.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2411.12030v3 Announce Type: replace Abstract: In this paper, the method of gaps, a technique for deriving closed-form expressions in terms of information measures for the generalization error of supervised learning algorithms, is introduced. Th
   * Tags: `dataset`, `hackernews`, `paper`
@@ -168363,6 +170020,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.15940v2 Announce Type: replace-cross Abstract: Modern encoder-decoder systems can produce fluent text even when their input contains no recoverable message. We study this failure in ASR and NMT through the models' reserved null tokens, ask
   * Source URL: <https://arxiv.org/abs/2608.15940>
 
+* **[The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems](ai/rag/arxiv-2612-06438.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.06438v1 Announce Type: cross Abstract: It is an established practice in cyber-physical systems such as satellites to couple AI-based classifiers with error codes on communication links. The naive conjecture is that the code's integrity che
+  * Tags: `dataset`, `models`, `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06438>
+
 * **[The Nuts and Bolts of Natural Language to SQL Translation: A Systematic Analysis of Model Pipeline Optimisation Approaches and their Interactions](ai/research/arxiv-2607-10911.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.10911v1 Announce Type: cross Abstract: In the age of large language models, Natural Language to SQL (NL2SQL) translation remains an open problem with many useful applications. We explore interactions between several NL2SQL pipeline extensi
   * Tags: `models`
@@ -168377,6 +170039,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.09916v2 Announce Type: replace-cross Abstract: We introduce the observable Wasserstein distance, a framework for deriving lower bounds on the Wasserstein distance between probability measures on Polish metric spaces, designed to bypass the
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2605.09916>
+
+* **[The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads](ai/research/arxiv-2612-06810.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.06810v1 Announce Type: cross Abstract: Continuous-time and diffusion approximations underpin current accounts of how stochastic gradient descent (SGD) interacts with continuous parameter symmetries and motivate training-time interventions.
+  * Tags: `dataset`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06810>
 
 * **[The Open Ant: A Robot Platform for Reinforcement Learning Research](ai/research/arxiv-2607-18488.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.18488v1 Announce Type: cross Abstract: Reinforcement learning (RL) research has demonstrated success in both physical and simulated domains; however, the predominant methodology remains rooted in simulations. The predominance of simulation
@@ -168770,6 +170437,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2609.31341>
 
+* **[The Right Measure for Physics-Constrained Generation: A Co-Area Correction for Posterior-Consistent PDE Inverse Problems](ai/research/arxiv-2606-04804.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.04804v4 Announce Type: replace Abstract: Generative models for PDE inverse problems enforce the physics by projecting samples onto the constraint set and report the result as a posterior. We show that this can sample the wrong distribution
+  * Source URL: <https://arxiv.org/abs/2606.04804>
+
 * **[The Rise of AI in Weather and Climate Information and its Impact on Global Inequality](ai/research/arxiv-2603-05710.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.05710v2 Announce Type: replace-cross Abstract: AI development's current trajectory risks automating and amplifying the North-South divide in the global climate information system. Frontier models are built almost exclusively in the Global
   * Tags: `benchmark`
@@ -168810,6 +170481,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.07597v1 Announce Type: cross Abstract: A robot description does more than specify a physical mechanism: it also encodes arbitrary conventions, such as joint-axis direction, joint-angle zero, and the order and names of links and joints. Mor
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2610.07597>
+
+* **[The Robustness of Persistent Homology Under Imputation-Induced Perturbations](ai/research/arxiv-2612-07257.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07257v1 Announce Type: new Abstract: Topological Data Analysis is regularly applied to real-world data, which is often incomplete and requires missing-data handling, such as imputation. Although topological summaries are theoretically stab
+  * Tags: `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.07257>
 
 * **[The Role of Coordinates in Pareto Regret for Adversarial Multi-Objective Bandits](ai/research/arxiv-2609-23092.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.23092v1 Announce Type: new Abstract: Adversarial multi-objective bandits hold the potential to help us optimize choices (arms) whose reward is a multidimensional vector chosen by an adversary and whose performance is measured by Pareto reg
@@ -168905,6 +170581,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[The Score Is Not the Structure: Brain Alignment and Cross-Lingual Transfer](ai/research/arxiv-2610-03827.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.03827v4 Announce Type: replace-cross Abstract: Similarity scores are often offered as evidence that a model shares structure with the brain or across languages. We ask what such a score reads when that structure is removed, or when the ins
   * Source URL: <https://arxiv.org/abs/2610.03827>
+
+* **[The Selection Rule Can Reverse LLM Abliteration Tool Comparisons: A Case Study of Heretic 1.x and 2.0 on Qwen2.5](ai/research/arxiv-2612-06691.md)** (`prompt` | `useful` tier)
+  * Summary: arXiv:2612.06691v1 Announce Type: cross Abstract: Abliteration tools remove refusal from open-weight large language models (LLMs) by weight editing, and the released model is chosen from a search by a selection rule that caps its divergence from the
+  * Source URL: <https://arxiv.org/abs/2612.06691>
 
 * **[The Sequential Price of Continual Learning](ai/research/arxiv-2609-29674.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.29674v2 Announce Type: replace Abstract: Sequential task updates are fundamental to continual learning, but their recency bias can impose a lasting performance cost. We study this cost in an overparameterized linear-regression model with i
@@ -169414,6 +171094,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2609.25987>
 
+* **[Theory of Adaptation and Retention](ai/research/arxiv-2612-07568.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07568v1 Announce Type: new Abstract: Fine-tuning (FT) should help a model learn new tasks without losing capabili- ties acquired during pre-training (PT). We develop a theoretical framework for understanding when these two goals can be ach
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.07568>
+
 * **[Theory on Attention Dynamics for Out-of-Distribution In-Context Learning](ai/research/arxiv-2609-36448.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.36448v1 Announce Type: new Abstract: Transformers have demonstrated remarkable in-context learning (ICL) capabilities, enabling them to perform new tasks without additional fine-tuning. However, their performance often deteriorates when en
   * Tags: `models`
@@ -169585,6 +171270,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2603.21676v3 Announce Type: replace-cross Abstract: Standard Transformers have a fixed computational depth, limiting their ability to generalize to tasks that require variable-depth reasoning. The usual remedy, Chain-of-Thought (CoT), spends to
   * Source URL: <https://arxiv.org/abs/2603.21676>
 
+* **[Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics](ai/research/arxiv-2612-06920.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.06920v1 Announce Type: cross Abstract: Two reasons are usually given for why large language models do not control machines at the motor command level. The first is speed. A fast machine needs a new command every few tens of milliseconds, a
+  * Tags: `anthropic`
+  * Source URL: <https://arxiv.org/abs/2612.06920>
+
 * **[Thinking Hard, Not Smart: Reasoning Models Fail to Ration Test-Time Compute Across Questions](ai/research/arxiv-2608-07968.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.07968v2 Announce Type: replace-cross Abstract: Reasoning language models increasingly use test-time compute to improve performance, but existing evaluations typically study this compute one question at a time. Yet when multiple problems sh
   * Tags: `benchmark`
@@ -169731,6 +171421,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.11427v2 Announce Type: replace Abstract: How much feature rank does comparison require in kernel attention? On Min-IP over $m$-bit tokens, rank one solves every sequence of length at most two exactly. At length three, the minimum feature r
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2608.11427>
+
+* **[Three Types of Cost-Aware LLM Routing](ai/research/arxiv-2612-07500.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07500v1 Announce Type: new Abstract: Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07500>
 
 * **[Three Types of Negation of Triple and its Elements and an Extension of Triple](ai/research/arxiv-2609-08271.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.08271v1 Announce Type: new Abstract: In various data models, the classical triple is a typical semantic data model. However, due to the design of the triple as a simple structure for representing positive assertions, it cannot sufficiently
@@ -170528,6 +172223,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.14984v1 Announce Type: cross Abstract: Generative AI makes options cheap and shifts the bottleneck of creative work from generating options to screening them. We argue that AI's value depends on whether its options arrive before or after t
   * Tags: `creative_dev`
   * Source URL: <https://arxiv.org/abs/2610.14984>
+
+* **[Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models](ai/research/arxiv-2612-06638.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06638v1 Announce Type: cross Abstract: Machine unlearning aims to remove harmful capabilities or sensitive information from trained models, with robustness typically evaluated by testing whether adversarial prompts can recover the erased c
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06638>
 
 * **[Too much of a good thing -- when knowledge distillation promotes overfitting, and how to avoid it](ai/research/arxiv-2608-23752.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.23752v1 Announce Type: cross Abstract: The growing size of Convolutional Neural Networks has led to increasingly large and costly models. Knowledge Distillation (KD) addresses this by transferring knowledge from a large network (teacher) t
@@ -171376,6 +173076,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2608.00315>
 
+* **[Towards Generalist Models for Molecular Property Prediction: Distilling Verbalized Knowledge from Decision Trees](ai/research/arxiv-2603-12344.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2603.12344v4 Announce Type: replace Abstract: Molecular Property Prediction (MPP) is a fundamental problem in drug discovery that has recently attracted growing attention. Large Language Models (LLMs), known for their impressive proficiency acr
+  * Tags: `benchmark`, `hackernews`, `models`
+  * Source URL: <https://arxiv.org/abs/2603.12344>
+
 * **[Towards Generalizable Deepfake Image Detection with Vision Transformers](ai/research/arxiv-2604-17376.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.17376v2 Announce Type: replace-cross Abstract: In today's day and age, we face a challenge in detecting deepfake images because of the fast evolution of modern generative models and the poor generalization capability of existing methods. I
   * Tags: `dataset`, `hackernews`, `paper`
@@ -171842,6 +173547,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.00372v1 Announce Type: cross Abstract: With quantum sensors, simulators and networks emerging, a future of quantum technology may produce quantum states as data---that is, coherently rather than as classical measurement records---thus moti
   * Tags: `hackernews`, `youtube`
   * Source URL: <https://arxiv.org/abs/2609.00372>
+
+* **[Towards Updated Standards for Dictionary Examples for English Learners: An Evaluation Framework for ChatGPT-Generated Illustrative Sentences](ai/research/arxiv-2612-06930.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06930v1 Announce Type: cross Abstract: Developments in GenAI systems like ChatGPT have opened up new possibilities for supporting language education, including the automated generation of illustrative example sentences for learners. One pr
+  * Tags: `benchmark`, `openai`
+  * Source URL: <https://arxiv.org/abs/2612.06930>
 
 * **[Towards Verifiable Transformers: Solver-Checkable Circuit Explanations](ai/research/arxiv-2605-24033.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.24033v2 Announce Type: replace Abstract: Mechanistic interpretability typically discovers circuits and then argues what they do from examples and ablations. We introduce Verifiable Transformers, a framework for turning task-localized circu
@@ -172955,6 +174665,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.03210>
 
+* **[Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text](ai/research/arxiv-2612-07618.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07618v1 Announce Type: cross Abstract: Beyond surface-level comprehension, reliable multi-step reasoning over text is central to advanced language understanding: models must compose nonlocal evidence to derive conclusions. Yet models may e
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07618>
+
 * **[TransitLM: A Large-Scale Dataset and Benchmark for Map-Free Transit Route Generation](ai/research/arxiv-2605-22355.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.22355v2 Announce Type: replace-cross Abstract: Public transit route planning traditionally depends on structured map infrastructure and complex routing engines, and no existing dataset supports training models to bypass this dependency. We
   * Tags: `benchmark`, `dataset`, `reddit`
@@ -172997,6 +174712,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.16916v1 Announce Type: new Abstract: The European Union's Artificial Intelligence Act introduces a structured framework for governing high-risk AI systems, emphasizing transparency, risk management, and role-specific accountability. Howeve
   * Tags: `hackernews`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.16916>
+
+* **[Transparent Where It Matters Most: Combining Interpretable and Black-Box AI for High-Stakes Decisions](ai/rag/arxiv-2612-07865.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07865v1 Announce Type: new Abstract: Artificial intelligence (AI) increasingly supports high-stakes decisions in healthcare, business, education, criminal justice, and other areas of society. To ensure the interpretability of these decisio
+  * Tags: `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07865>
 
 * **[TransPhy: Visual In-Context Learning for Physically Grounded Image Editing](ai/research/arxiv-2608-24119.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.24119v1 Announce Type: cross Abstract: Visual demonstrations provide a natural interface for specifying image transformations that are difficult to describe exhaustively with text. However, existing visual in-context learning (VICL) method
@@ -173263,6 +174983,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Trie Automata for Constrained Decoding over Large Finite Sets](ai/research/arxiv-2608-12574.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.12574v1 Announce Type: new Abstract: Large language models increasingly need to generate structured outputs that conform to predefined schemas, with one common constraint being selection from a finite set of valid strings. Current constrai
   * Source URL: <https://arxiv.org/abs/2608.12574>
+
+* **[Trie-Aware Transformers for Generative Recommendation](ai/rag/arxiv-2602-21677.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.21677v2 Announce Type: replace-cross Abstract: Generative recommendation (GR) aligns with advances in generative AI by casting next-item prediction as token-level generation rather than score-based ranking. Most GR methods adopt a two-stag
+  * Tags: `benchmark`, `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2602.21677>
 
 * **[TriGeoBench: A Multimodal Mathematical Geometry Benchmark with Figures and TikZ](ai/research/arxiv-2610-27626.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.27626v1 Announce Type: new Abstract: Multimodal Large Language Models show strong vision-language capabilities, yet their geometry-centric reasoning remains insufficiently understood. Existing mathematical benchmarks typically rely on rast
@@ -174491,6 +176216,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2608.10007>
 
+* **[Uncertainty-Aware Heterogeneous Graph Learning for Spatial Transcriptomics Prediction from Histology](ai/rag/arxiv-2612-07070.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07070v1 Announce Type: cross Abstract: Spatial transcriptomics (ST) provides profound insights into the tissue microenvironment by profiling gene expression with spatial context. Predicting ST from routine H&amp;E-stained images offers a h
+  * Tags: `benchmark`, `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07070>
+
 * **[Uncertainty-Aware Last-Layer Adaptation of RETFound for Referable Diabetic Retinopathy Screening Under Dataset Shift](ai/rag/arxiv-2607-02569.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.02569v1 Announce Type: cross Abstract: This paper presents a safety-centered empirical evaluation of uncertainty-aware last-layer adaptation for referable diabetic retinopathy screening using RETFound, a self-supervised vision-transformer
   * Tags: `benchmark`, `dataset`, `paper`, `rag`
@@ -175070,6 +176800,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2608.21319>
 
+* **[Unified Continuous Diffusion for Multimodal Modeling](ai/research/arxiv-2612-06732.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06732v1 Announce Type: new Abstract: Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two disti
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06732>
+
 * **[Unified convergence analysis for gradient descent optimization methods in the training of deep neural networks](ai/research/arxiv-2607-04233.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.04233v1 Announce Type: cross Abstract: Gradient based optimization methods are nowadays the methods of choice for training deep neural networks (DNNs) in artificial intelligence (AI) systems. In practically relevant DNN training problems,
   * Tags: `hackernews`
@@ -175150,6 +176885,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2606.24134>
 
+* **[Uniform Spectral Growth under Factor-wise Gradient Orthogonalization in Low-Rank Matrix Factorization](ai/research/arxiv-2602-06385.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.06385v2 Announce Type: replace Abstract: Spectral gradient descent (SpecGD) orthogonalizes matrix parameter updates and has inspired practical optimizers such as Muon. However, the dynamics via such orthogonalizations remain poorly underst
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2602.06385>
+
 * **[Uniform Statistical Convergence of Empirical Sinkhorn Potentials with Exponential and Polynomial Dependence on the Regularization Parameter](ai/research/arxiv-2608-29152.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.29152v1 Announce Type: cross Abstract: We study the empirical Sinkhorn estimator of the entropic optimal transport potentials under the uniform loss. Since the potentials are only unique up to additive constants, we measure the error using
   * Source URL: <https://arxiv.org/abs/2608.29152>
@@ -175182,6 +176922,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.23053>
 
+* **[Unifying Expert Distillation for Multimodal Understanding and Generation](ai/rag/arxiv-2612-06875.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06875v1 Announce Type: cross Abstract: Can a model that already understands, generates, and edits images improve all three capabilities together? We introduce \emph{IRIS-OPD}, a joint on-policy distillation method that consolidates task-sp
+  * Tags: `benchmark`, `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06875>
+
 * **[Unifying Goal-Conditioned RL and Unsupervised Skill Learning via Control-Maximization](ai/research/arxiv-2605-06145.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2605.06145v2 Announce Type: replace Abstract: Unsupervised pretraining has driven empirical advances in goal-conditioned reinforcement learning (GCRL), but its theoretical foundations remain poorly understood. In particular, an influential clas
   * Source URL: <https://arxiv.org/abs/2605.06145>
@@ -175209,6 +176954,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.04055v1 Announce Type: cross Abstract: The minimum change principle provides an information-theoretic characterization of the Bayes reversal channel in classical probability theory and has recently been proposed as a framework for extendin
   * Tags: `youtube`
   * Source URL: <https://arxiv.org/abs/2608.04055>
+
+* **[Unifying Reasoning and Planning through Energy Minimization](ai/research/arxiv-2612-07853.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07853v1 Announce Type: cross Abstract: Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learning
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07853>
 
 * **[Unifying Video Tasks via Spatiotemporal Analogy](ai/research/arxiv-2609-33935.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.33935v2 Announce Type: replace-cross Abstract: Adapting video models to new tasks typically requires dedicated data curation and fine-tuning. While visual analogy provides a training-free alternative by specifying tasks in-context, it rema
@@ -175366,6 +177116,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.23765v1 Announce Type: new Abstract: Weakly supervised anomaly detection on tabular data is an essential task in many label-scarce applications, since tabular data is widely encountered and it is commonly observed in practice that only a l
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2610.23765>
+
+* **[Universal Time Series Generation with Neural Controlled Differential Equations](ai/research/arxiv-2605-28507.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.28507v3 Announce Type: replace Abstract: Recent work on the sequence universality of State Space Models (SSMs) has introduced efficient, maximally expressive continuous-time approaches for time-series modelling. While these works focus on
+  * Source URL: <https://arxiv.org/abs/2605.28507>
 
 * **[Universality and Approximation Rates of Graph Neural Networks with Random Features](ai/research/arxiv-2607-26699.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.26699v1 Announce Type: new Abstract: We investigate message-passing graph neural networks with random node features. Random node features are known to enhance the expressiveness of graph neural networks (GNNs) both theoretically and empiri
@@ -176127,6 +177881,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.15030v1 Announce Type: cross Abstract: External cache transfers can succeed while a hybrid language model resumes from an inconsistent state. We examine the full 45-layer GLM-5.3-Flash model, using the RedHatAI/ GLM-5.3-Flash-NVFP4 quantiz
   * Source URL: <https://arxiv.org/abs/2609.15030>
 
+* **[Validating Identifying Functionals Across Causal Diagrams](ai/research/arxiv-2612-07232.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07232v1 Announce Type: cross Abstract: Causal identification results are stated relative to one causal diagram, yet diagrams are routinely revised, contested, and reused. When an identifying formula, that is, a functional of the available
+  * Source URL: <https://arxiv.org/abs/2612.07232>
+
 * **[Validating LLM-generated political networks with survey-reported partisan exposure](ai/research/arxiv-2610-23199.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2610.23199v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly used to simulate human behavior in social science research, including decisions, interactions, and social relationships. However, in network formation tas
   * Tags: `benchmark`
@@ -176181,6 +177939,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.25209v1 Announce Type: cross Abstract: Generative recommendation commonly represents items using fixed-length semantic identifiers (SIDs) constructed through clustering and quantization. However, these artificial codes may overcompress ite
   * Tags: `benchmark`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2607.25209>
+
+* **[VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses](ai/research/arxiv-2612-03227.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.03227v2 Announce Type: replace-cross Abstract: Value benchmarks measure outputs but rarely connect them to pretraining evidence. We introduce VALIGN, a framework that estimates question-conditioned corpus stance through full-corpus lexical
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.03227>
 
 * **[VALSE: Vertical Adaptive Layer Skipping for Efficient Inference in Large Language Models](ai/research/arxiv-2610-07606.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.07606v1 Announce Type: new Abstract: This paper establishes a theoretical framework for vertical adaptive layer skipping, proving three foundational results: (i) an Expected FLOPs formula (theorem 2) giving a closed-form expression for the
@@ -176262,7 +178025,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2603.20111>
 
 * **[Varda-single-1.0: deterministic data-driven weather forecasting at 1 km resolution over Switzerland's complex topography](ai/research/arxiv-2610-01835.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2610.01835v1 Announce Type: cross Abstract: We present Varda-single-1.0, a medium-range data-driven weather prediction system built for the Alpine domain. It provides hourly deterministic regional forecasts on a mesh of 1 km resolution and glob
+  * Summary: arXiv:2610.01835v2 Announce Type: replace-cross Abstract: We present Varda-single-1.0, a medium-range data-driven weather prediction system built for the Alpine domain. It provides hourly deterministic regional forecasts on a mesh of 1 km resolution
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2610.01835>
 
@@ -176302,6 +178065,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[Variable-Length Generative Protein Design via Generalized Poisson Flow](ai/research/arxiv-2607-09039.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.09039v1 Announce Type: new Abstract: The ability to generate variable-length proteins is crucial in protein design, where the optimal length is often unknown and tightly coupled to designability. Current diffusion- and flow-based generativ
   * Source URL: <https://arxiv.org/abs/2607.09039>
+
+* **[Variance Path Diffusion: Per-Region Noise Schedules for Inpainting and Motion In-Betweening](ai/research/arxiv-2612-06453.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06453v1 Announce Type: cross Abstract: Diffusion models corrupt each coordinate on a single, predefined noise schedule, yet most conditional tasks, such as inpainting, local editing, and motion in-betweening, require noise levels that diff
+  * Source URL: <https://arxiv.org/abs/2612.06453>
 
 * **[Variance Reduction for Decentralized Stochastic Optimization with Multiple Local Updates](ai/research/arxiv-2610-41927.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.41927v2 Announce Type: replace-cross Abstract: Multiple local updates are widely used in decentralized optimization to enhance communication efficiency, often in conjunction with stochastic gradients when exact gradient computation is cost
@@ -176634,6 +178401,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2604.19139v4 Announce Type: replace-cross Abstract: Repeated praise, canned reassurance, familiar contrasts, and conspicuous vocabulary are recurring subjects in discussions of large language models. Their interpretation depends on context: a c
   * Tags: `anthropic`, `benchmark`, `deepmind`, `openai`
   * Source URL: <https://arxiv.org/abs/2604.19139>
+
+* **[Verbalizable Representations Emerge Before Workspace Functions in Language Models](ai/research/arxiv-2612-06539.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06539v1 Announce Type: new Abstract: The Jacobian Lens identifies vector representations that encode the model's potential to produce particular tokens in future outputs. Together, the vectors define the Jacobian space (J-space), a propose
+  * Source URL: <https://arxiv.org/abs/2612.06539>
 
 * **[Verbalizable Representations Form a Global Workspace in Language Models](ai/research/arxiv-2607-15495.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2607.15495v1 Announce Type: cross Abstract: Out of everything the human brain processes, only a small fraction is consciously accessible, in the sense of being available for verbal report, deliberate control, and flexible reasoning. In this pap
@@ -177098,6 +178869,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2608.13260>
 
+* **[Virtual Urbanism: An AI-Driven Framework for Quantifying Urban Identity. A Tokyo-Based Pilot Study Using Diffusion-Generated Synthetic Environments](ai/research/arxiv-2601-13846.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2601.13846v2 Announce Type: replace Abstract: Globalization and standardization erode the distinctive character of neighbourhoods, yet such distinctiveness remains challenging to quantify computationally. This paper introduces Virtual Urbanism
+  * Tags: `benchmark`, `models`, `paper`
+  * Source URL: <https://arxiv.org/abs/2601.13846>
+
 * **[Virtual-Alloy Physics-Aware Semantic System for extrapolative prediction of perovskite solar cells](ai/research/arxiv-2610-18949.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.18949v1 Announce Type: cross Abstract: Existing machine-learning models for perovskite solar cells struggle to predict devices made from new materials. Most treat device layers as arbitrary categorical labels and represent perovskite absor
   * Tags: `benchmark`
@@ -177218,6 +178994,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: DeepSeek-R1-Zero has successfully demonstrated the emergence of reasoning capabilities in LLMs purely through Reinforcement Learning (RL). Inspired by this breakthrough, we explore how RL can be utilized to enhance the reasoning capability of MLLMs.
   * Tags: `benchmark`, `dataset`, `language`, `models`, `multimodal`, `openai`, `paper`, `rag`, `semantic-scholar`
   * Source URL: <https://semanticscholar.org/paper/942328473407147f609761dc22128a503713df58>
+
+* **[Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images](ai/research/arxiv-2612-07512.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07512v1 Announce Type: cross Abstract: Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are mor
+  * Source URL: <https://arxiv.org/abs/2612.07512>
 
 * **[Vision: "What Don't I Know About User's Preferences?" How Uncertainty Estimation Improves Proactive Assistant Alignment](ai/research/arxiv-2610-15948.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.15948v1 Announce Type: new Abstract: Proactive Smart Assistants (PSAs) increasingly use general knowledge, learned patterns from group-level data, patterns from individual user's data, and recent sensor observations to anticipate which act
@@ -177526,6 +179306,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.30709v1 Announce Type: cross Abstract: Traffic signal control (TSC) is essential for mitigating urban congestion. Recent advances in vision-language models (VLMs) enable richer interpretation of intersection scenes, opening new opportuniti
   * Source URL: <https://arxiv.org/abs/2609.30709>
 
+* **[VLBM: Variational Latent Basis Modeling for OOD Robust Multivariate Time Series Forecasting](ai/rag/arxiv-2606-02138.md)** (`framework` | `essential` tier)
+  * Summary: arXiv:2606.02138v2 Announce Type: replace-cross Abstract: Out of distribution (OOD) events in multivariate time series forecasting are rare but often dominate real world risk, making average case forecasting insufficient for reliable deployment. Unde
+  * Tags: `benchmark`, `dataset`, `rag`
+  * Source URL: <https://arxiv.org/abs/2606.02138>
+
 * **[VLCP: Vision Language Control Policy Closed-Loop Code Replanning for Robot Manipulation](ai/research/arxiv-2608-16978.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.16978v1 Announce Type: cross Abstract: Turning a frontier vision-language model into a robot policy usually means fine-tuning it to emit an action representation it never saw in pretraining, which throws away much of the reasoning that mad
   * Tags: `frontend_ui`, `models`
@@ -177711,6 +179496,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2601.19956v2 Announce Type: replace-cross Abstract: As Speech Language Models (SLMs) transition from personal devices to shared, multi-user environments such as smart homes, a new challenge emerges: the model is expected to distinguish between
   * Tags: `benchmark`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2601.19956>
+
+* **[VoXtream3: Efficient Streaming Multilingual TTS](ai/research/arxiv-2612-07804.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07804v1 Announce Type: cross Abstract: We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways. Firs
+  * Tags: `benchmark`, `reddit`
+  * Source URL: <https://arxiv.org/abs/2612.07804>
 
 * **[VPFlow: Value-Predictive Planning with Imperfect World Models for Offline Goal Reaching](ai/research/arxiv-2610-27280.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2610.27280v1 Announce Type: cross Abstract: Offline goal-conditioned reinforcement learning enables skill acquisition by reaching any goal from any state without dense rewards. Model-based methods allow for planning by scaling test-time compute
@@ -178000,6 +179790,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[Watching Quantum Models Think: Hilbert-Space Interpretability in Quantum Transformer Blocks](ai/research/arxiv-2609-23016.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.23016v1 Announce Type: cross Abstract: Deep learning models are powerful but opaque. As quantum machine learning matures, the field faces a defining choice: build quantum models that are equally opaque, or exploit the mathematical structur
   * Source URL: <https://arxiv.org/abs/2609.23016>
+
+* **[Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision and a Runtime Activation Monitor in Small Language Models](ai/research/arxiv-2612-07314.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07314v1 Announce Type: cross Abstract: We plant inert trigger-to-marker payloads in ten feed-forward neurons of three small language models (Qwen3-0.6B, Qwen2.5-0.5B, SmolLM2-360M) and apply three defences to the 54 accepted payloads, each
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.07314>
 
 * **[WaterKron and FlipFlop Hessian: Information-Theoretically Grounded Quantization with Kronecker-factored Hessians](ai/research/arxiv-2609-14706.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.14706v1 Announce Type: new Abstract: How should a Kronecker-factored Hessian approximation be chosen for post-training quantization? We address this question through WaterKron, which combines two-sided GPTQ with row- and column-dependent w
@@ -178535,6 +180330,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[What a Deletion Certificate Covers, and Where It Expires: Auditable Removal from a Support-Vector Memory](ai/research/arxiv-2607-12204.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.12204v4 Announce Type: replace Abstract: We study deletion in a context memory that fits a support-vector boundary around stored keys and uses the resulting nonnegative coefficients to weight their values. An exactly zero coefficient lets
   * Source URL: <https://arxiv.org/abs/2607.12204>
+
+* **[What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models](ai/research/arxiv-2612-06496.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06496v1 Announce Type: new Abstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewe
+  * Tags: `benchmark`, `mistral`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.06496>
 
 * **[What a Pooled Leaderboard Does Not Say: Auditing the Scope and Provenance of Method Comparisons in Microservice RCA Benchmarks](ai/research/arxiv-2606-29159.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2606.29159v2 Announce Type: replace Abstract: Offline benchmarks for microservice root cause analysis (RCA) rank methods by a score pooled over several applications, and a pooled lead leaves two things unstated: on which of the systems it holds
@@ -179169,6 +180969,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2607.09503>
 
+* **[What Was That Again? Certified Robustness for Automatic Speech Recognition](ai/research/arxiv-2606-27698.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.27698v3 Announce Type: replace-cross Abstract: Automatic Speech Recognition systems are notoriously both sensitive to adversarial and benign perturbations. While this has been repeatedly demonstrated using reference datasets, detecting suc
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2606.27698>
+
 * **[What We Know about Responsible AI Practices in Industry: A Half Decade of Empirical Research](ai/research/arxiv-2608-10431.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.10431v1 Announce Type: cross Abstract: Responsible AI (RAI) has become a central concern for technology companies, regulators, and the public. How industry practitioners interpret, implement, and sustain RAI work directly shapes the design
   * Tags: `hackernews`
@@ -179229,6 +181034,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: No summary provided. Reference resource: What's going on with the Open LLM Leaderboard?
   * Tags: `leaderboard`
   * Source URL: <https://huggingface.co/blog/open-llm-leaderboard-mmlu>
+
+* **[What's in a Name? How Placeholder Entities Inflate Measured Privacy in Language Models](ai/research/arxiv-2612-07332.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07332v1 Announce Type: cross Abstract: Benchmarks guide how language models are developed, compared and released. Yet small choices in how their tests are built can shape what those benchmarks measure. One routine choice is how the people
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.07332>
 
 * **[What's in a Tree ? Hierarchical $n$-gram models as controlled approximators of language](ai/research/arxiv-2611-23093.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.23093v1 Announce Type: cross Abstract: Hierarchical models have been proposed as synthetic settings for studying language. However, their relevance to realistic language corpora remains underexplored. In this work, we introduce tree-grams,
@@ -179488,6 +181298,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.02104>
 
+* **[When Can You Trust a Jev Probability? Typed Decision Models as Measurements](ai/research/arxiv-2612-07552.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07552v1 Announce Type: cross Abstract: Typed decision models such as Jev answer a question about an input with a probability for each declared answer instead of text. Asked of every record in a collection, such a question becomes a probabi
+  * Tags: `models`
+  * Source URL: <https://arxiv.org/abs/2612.07552>
+
 * **[When Can You Trust Offline Evaluation of Equal-Cost Top-k Allocation? A Controlled, Reproducible Benchmark and Practitioner's Guide](ai/rag/arxiv-2608-12489.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2608.12489v1 Announce Type: new Abstract: Organizations decide whom to treat under a budget and want to know what a targeting rule would have earned before deploying it. Off-policy evaluation promises this from logged data, but the deployable r
   * Tags: `benchmark`, `dataset`, `models`, `rag`
@@ -179744,6 +181559,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.27305>
 
+* **[When Does Cascade Forgery Work? Exploitability Conditions for Engagement-Injection Attacks on Propagation-Based Misinformation Detectors](ai/research/arxiv-2612-07266.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07266v1 Announce Type: cross Abstract: Propagation-based misinformation detectors use cascade structure, although engagement is easier to manufacture than persuasive text. We formalize cascade forgery, a budgeted, insertion-only attack tha
+  * Tags: `benchmark`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07266>
+
 * **[When Does Causality Help in Multivariate Time-Series Anomaly Detection?](ai/research/arxiv-2611-15073.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.15073v2 Announce Type: replace Abstract: Causality-aware scoring is common in multivariate time-series anomaly detection, yet the literature rarely states when it helps. Holding one causality-guided autoencoder (DeCauAE) fixed, we vary gra
   * Tags: `benchmark`
@@ -179849,9 +181669,19 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.18573>
 
+* **[When Does Model Space Strip Nuisance Information? A Feasibility Theory and Closed-Form Mechanisms for Fault Diagnosis](ai/research/arxiv-2612-06701.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06701v1 Announce Type: new Abstract: The parameters of a dynamical model fitted to each segment of a machine's vibration signal form a representation of that segment, but one that encodes the operating condition and the individual unit far
+  * Tags: `benchmark`
+  * Source URL: <https://arxiv.org/abs/2612.06701>
+
 * **[When Does More Correct Data Hurt? Insertion-Stability and the Limits of Dimension-Based Theory](ai/research/arxiv-2608-14020.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2608.14020v1 Announce Type: new Abstract: Adding data known to be correct ought to be safe. Not always. Larsen, Pabbaraju and Shetty model the failure with a monotone adversary, which reads an i.i.d. training sample and may append as many furth
   * Source URL: <https://arxiv.org/abs/2608.14020>
+
+* **[When Does Multimodal Learning Help in Healthcare? A Benchmark on EHR and Chest X-Ray Fusion](ai/research/arxiv-2602-23614.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.23614v2 Announce Type: replace-cross Abstract: Machine learning holds promise for advancing clinical decision support, yet it remains unclear when multimodal learning truly helps in practice, particularly under modality missingness and fai
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2602.23614>
 
 * **[When Does Muon Actually Win? A Paired Data-, Time-, and Tuning-Budget Benchmark](ai/research/arxiv-2610-21555.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.21555v1 Announce Type: new Abstract: Muon's gains in data efficiency motivate evaluating its performance under explicit data, time, and tuning budgets. On a single A100 GPU, we compare a reference single-device Muon implementation with Ada
@@ -179896,6 +181726,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.24381v1 Announce Type: new Abstract: Self-supervised learning (SSL) has emerged as a promising approach for tabular data, yet its efficacy under extreme label scarcity and test-time missingness remains under-explored. In this paper, we eva
   * Tags: `dataset`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.24381>
+
+* **[When Does Separable Structure Pay? Restriction Cost and a Predicted Crossing Size in Noise-Weighted Reconstruction](ai/research/arxiv-2612-05764.md)** (`template` | `useful` tier)
+  * Summary: arXiv:2612.05764v2 Announce Type: replace Abstract: Multichannel detectors can reconstruct pulses by projecting noise-whitened records onto a learned subspace. Restricting that subspace to a channel-by-time product, so that channels share temporal sh
+  * Tags: `reddit`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.05764>
 
 * **[When Does Sharing Work? Scaling a Shared SigLIP2 Across Image, Video, Audio, and Audio-Visual Representations](ai/research/arxiv-2611-05406.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.05406v1 Announce Type: cross Abstract: Contrastive pretraining has advanced image-text understanding, yet image, video, and audio encoders are still trained independently, with cross-modal alignment realized mainly through post-hoc binding
@@ -180363,7 +182198,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.15944>
 
 * **[When Objectives and Evaluators Disagree: Evaluating Transfer for Post-hoc Demographic Framing Mitigation](ai/research/arxiv-2611-25258.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2611.25258v1 Announce Type: cross Abstract: Post-hoc rewriting is used to reduce demographic disparities in LLM-generated text when the source model is inaccessible. A rewrite can look successful merely because it improved its own target or sat
+  * Summary: arXiv:2611.25258v2 Announce Type: replace-cross Abstract: Post-hoc rewriting is used to reduce demographic disparities in LLM-generated text when the source model is inaccessible. A rewrite can look successful merely because it improved its own targe
   * Source URL: <https://arxiv.org/abs/2611.25258>
 
 * **[When Offline Evaluation Misleads: A Diagnostic Protocol for Reward and Policy Selection in Delayed-Feedback Contextual Bandits](ai/research/arxiv-2608-11560.md)** (`benchmark` | `useful` tier)
@@ -180943,6 +182778,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.00410v2 Announce Type: replace Abstract: Human language is highly polysemous. Many common words (e.g., "bank" or "palm") carry several distinct meanings that shape what humans communicate and imagine. Large language models (LLMs) have been
   * Source URL: <https://arxiv.org/abs/2608.00410>
 
+* **[Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks](ai/research/arxiv-2612-07648.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07648v1 Announce Type: cross Abstract: Continual learning with large pre-trained models has converged on parameter-efficient fine-tuning of a nearly frozen model. In open-domain continual learning (ODCL), most methods train one light modul
+  * Tags: `benchmark`, `dataset`, `models`
+  * Source URL: <https://arxiv.org/abs/2612.07648>
+
 * **[Where Did the Variability Go? From Vibe Coding to Product Lines by Regeneration](ai/research/arxiv-2606-19042.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.19042v2 Announce Type: replace-cross Abstract: In vibe coding, an emerging AI-driven paradigm, an LLM generates an entire program from a natural language prompt, but what happens to the variability that traditional software engineering car
   * Tags: `models`
@@ -181192,8 +183032,12 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.30045>
 
 * **[Which Eviction Policy Should an LLM Cache Use? A Systematic Study Across Workloads, Capacities, and Encoders](ai/research/arxiv-2608-20280.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2608.20280v1 Announce Type: cross Abstract: Semantic caches reuse an LLM response when the incoming query embedding lies near a cached query, but proposed eviction policies have rarely been compared under one protocol. Using CLEVER, we evaluate
+  * Summary: arXiv:2608.20280v3 Announce Type: replace-cross Abstract: Semantic caches answer an incoming query with the response stored for a nearby embedding. We compare seven eviction policies for such caches under one protocol: FIFO, LRU, LFU, ARC, GDSF, a st
   * Source URL: <https://arxiv.org/abs/2608.20280>
+
+* **[Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning](ai/research/arxiv-2612-07766.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07766v1 Announce Type: new Abstract: A symbolic engine can apply a rule exactly and still reach the wrong decision if a language model misreads the evidence. We introduce AGER, a certificate-guided framework for evidence reinspection. Its
+  * Source URL: <https://arxiv.org/abs/2612.07766>
 
 * **[Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use](ai/research/arxiv-2610-37533.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.37533v1 Announce Type: cross Abstract: Failure diagnosers for robot manipulation are increasingly vision--language models (VLMs), trained and evaluated on single-arm failures produced by perturbing a successful demonstration. Bimanual tool
@@ -181480,6 +183324,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.24975v1 Announce Type: new Abstract: PaTH Attention showed that replacing RoPE's position-indexed rotations with accumulated data-dependent Householder reflections yields strong length extrapolation, though performance degrades at extreme
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2606.24975>
+
+* **[Why Do Audio Deepfake Detectors Fail Out-of-Distribution? A Mechanistic Analysis Across Languages and Generators](ai/research/arxiv-2612-06349.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06349v1 Announce Type: cross Abstract: Audio deepfake detectors perform well on in-distribution speech but often degrade under unseen languages and synthesis conditions. Whether these failures arise from insufficient representation of spoo
+  * Tags: `benchmark`, `dataset`
+  * Source URL: <https://arxiv.org/abs/2612.06349>
 
 * **[Why do CNNs excel at feature extraction? A mathematical explanation](ai/research/arxiv-2307-00919.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2307.00919v2 Announce Type: replace-cross Abstract: Over the past decade deep learning has revolutionized the field of computer vision, with convolutional neural network models proving to be very effective for image classification benchmarks. H
@@ -183315,6 +185164,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `creative_dev`, `models`, `rag`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://www.deepauto.ai/>
 
+* **[Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs](ai/research/arxiv-2612-07373.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07373v1 Announce Type: new Abstract: This demo presents an end-to-end root cause analysis (RCA) framework combining multimodal analysis with an intent-driven conversational interface for Kubernetes environments. The system integrates real-
+  * Tags: `models`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2612.07373>
+
 * **[Designing for Interpretation Uncertainty: Architecture and Principles for Topological Learning Analytics Dashboards](ai/research/arxiv-2610-01749.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.01749v1 Announce Type: cross Abstract: Topological Data Analysis (TDA) offers novel methods for understanding temporal dynamics in complex systems, yet its application in information systems design faces a fundamental challenge: how should
   * Tags: `hackernews`, `paper`
@@ -184855,7 +186709,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.33143>
 
 * **[Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots](ai/agents/arxiv-2612-05701.md)** (`template` | `useful` tier)
-  * Summary: arXiv:2612.05701v1 Announce Type: cross Abstract: We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to imp
+  * Summary: arXiv:2612.05701v2 Announce Type: replace-cross Abstract: We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed contro
   * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2612.05701>
 
@@ -186511,6 +188365,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `hackernews`, `meta-ai`, `models`, `openai`, `paper`, `rag`, `web-crawled`, `youtube`
   * Source URL: <https://ryantsuji.dev/posts/agentic-graph-rag-mcp>
 
+* **[Harmful Content Is Not Enough: Continuation Framing Moderates In-Context Emergent Misalignment](ai/research/arxiv-2608-08212.md)** (`template` | `useful` tier)
+  * Summary: arXiv:2608.08212v2 Announce Type: replace Abstract: In-context learning (ICL) can induce emergent misalignment (EM), where narrow misaligned examples alter answers to unrelated questions. Existing prompts, however, conflate harmful-text exposure with
+  * Source URL: <https://arxiv.org/abs/2608.08212>
+
 * **[HarnessBandit: Joint Learnability-Transferability Scheduling for Multi-Harness Agentic Reinforcement Learning](ai/rag/arxiv-2609-13739.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.13739v1 Announce Type: new Abstract: Language-model agents are increasingly deployed through diverse harnesses that differ in system prompts, tool schemas, control loops, and trajectory formats. The same model can perform unevenly across t
   * Tags: `agents`, `benchmark`, `models`, `rag`
@@ -186603,6 +188461,10 @@ All resources are linked to their local vault paths and preserve original source
 * **[LLM4CKD: Large Language Models for Early Stage Chronic Kidney Disease Screening](ai/research/arxiv-2609-04013.md)** (`template` | `useful` tier)
   * Summary: arXiv:2609.04013v1 Announce Type: new Abstract: Early screening of chronic kidney disease (CKD) is critical for timely intervention, yet most machine learning (ML) and deep learning (DL) approaches require labeled data and model training, limiting th
   * Source URL: <https://arxiv.org/abs/2609.04013>
+
+* **[Localizing Circuits for Deductive Reasoning Traces in Large Language Models](ai/research/arxiv-2605-27824.md)** (`template` | `useful` tier)
+  * Summary: arXiv:2605.27824v3 Announce Type: replace Abstract: Large Language Models (LLMs) achieve strong logical reasoning performance in few-shot settings when prompted with symbolic representations that abstractly describe step-by-step reasoning and graph t
+  * Source URL: <https://arxiv.org/abs/2605.27824>
 
 * **[Logits are All We Need to Adapt Closed Models](ai/research/arxiv-2502-06806.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2502.06806v5 Announce Type: replace-cross Abstract: Many commercial Large Language Models (LLMs) are often closed-source, limiting developers to prompt tuning for aligning content generation with specific applications. While these models curren
@@ -187339,6 +189201,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `web-crawled`, `youtube`
   * Source URL: <https://www.apple.com/watch/>
 
+* **[Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events](ai/research/arxiv-2612-07139.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07139v1 Announce Type: new Abstract: Time series foundation models (TSFMs) halve the per-step error of seasonal naive, measured by the weighted quantile loss (WQL), on today's leaderboards. Are their forecasts more usable? We present UseCa
+  * Tags: `benchmark`, `leaderboard`
+  * Source URL: <https://arxiv.org/abs/2612.07139>
+
 * **[Argos · Product quality for the age of AI agents](ai/rag/argos-product-quality-for-the-age-of-ai-agents.md)** (`mcp-server` | `useful` tier)
   * Summary: - **AI Agent Integration**: Argos provides machine-readable snapshots and MCP server/CLI/REST API access, enabling AI agents to detect, review, and self-correct UI/Markdown/JSON changes autonomously before human intervention. - **Visual Regression Te
   * Tags: `agents`, `anthropic`, `frontend_ui`, `rag`, `reddit`, `scripts`, `web-crawled`, `workflows`
@@ -188003,6 +189870,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.28956>
 
+* **[MiniCorp: The Last Mile to an AI Agent Corporation](ai/agents/arxiv-2610-05912.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2610.05912v3 Announce Type: replace Abstract: The last mile toward enterprise AI requires understanding how agents coordinate and make reliable decisions in complex, evolving organizations. However, training or adapting agents for such settings
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2610.05912>
+
 * **[Minimax-Optimal Semiparametric Contextual Dynamic Pricing with Multimodal Revenue](ai/research/arxiv-2608-03142.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.03142v1 Announce Type: cross Abstract: We study contextual dynamic pricing with arbitrary covariate sequences and bounded, possibly nonbinary purchase quantities. Demand follows a semiparametric surplus-index model with an unknown linear v
   * Tags: `hackernews`
@@ -188561,6 +190433,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.28849v1 Announce Type: cross Abstract: Latent diffusion models almost universally place a Gaussian prior on the VAE latent space. For base generation this default is unproblematic; under reinforcement-learning fine-tuning, however, it carr
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.28849>
+
+* **[When does an agentic aggregator add value? Evidence from electric bus depot charging and V2G pricing](ai/rag/arxiv-2606-26400.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2606.26400v2 Announce Type: replace Abstract: Electric bus charging and vehicle-to-grid coordination require timely responses to operational disruptions and electricity market conditions. Evidence remains limited on when agentic supervision imp
+  * Tags: `agents`, `benchmark`, `rag`, `workflows`
+  * Source URL: <https://arxiv.org/abs/2606.26400>
 
 * **[When Does Experience Memory Help Closed-Loop LLM Driving Agents? A Controlled Evaluation with Resampled Warmup Pools, Token-Matched Fillers, and Audited Baselines](ai/agents/arxiv-2610-27714.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.27714v1 Announce Type: new Abstract: When does experience memory help a closed-loop LLM driving agent? Published gains cannot say, because the two factors we find to matter most, which warmup experiences the pool contains and what any inje
@@ -189402,6 +191279,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.32996>
 
+* **[A natural language interface for urban 3DGS scene representations using large language models](ai/rag/arxiv-2612-07126.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07126v1 Announce Type: cross Abstract: While 3D Gaussian Splatting (3DGS) has significantly advanced 3D urban reconstruction, raw splat representations lack object-level semantic awareness. This paper presents a model-agnostic natural lang
+  * Tags: `agents`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07126>
+
 * **[A Network Science Perspective on Evaluating Deep Graph Generative Models](ai/rag/arxiv-2609-01015.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.01015v1 Announce Type: cross Abstract: Traditional network models from network science, such as the Erdos-Renyi and configuration models, generate random networks that reproduce few selected topological properties observed in real-world ne
   * Tags: `rag`
@@ -189631,6 +191513,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.23185v2 Announce Type: replace-cross Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) has substantially improved Mixture-of-Experts (MoE) LLMs, but its outcome-level rewards provide only sparse supervision. On-Policy Distill
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.23185>
+
+* **[A Successor-Measure-Based Framework for Unsupervised RL](ai/rag/arxiv-2612-07822.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07822v1 Announce Type: cross Abstract: In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing suc
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07822>
 
 * **[A Survey of Circuit Foundation Model: Foundation AI Models for VLSI Circuit Design and EDA](ai/rag/arxiv-2504-03711.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2504.03711v3 Announce Type: replace-cross Abstract: Artificial intelligence (AI)-driven electronic design automation (EDA) techniques have been extensively explored for VLSI circuit design applications. Most recently, foundation AI models for c
@@ -189982,6 +191869,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2608.10351>
 
+* **[Accelerated Predictive Coding Networks via Direct Kolen-Pollack Feedback Alignment](ai/rag/arxiv-2602-15571.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.15571v3 Announce Type: replace Abstract: Predictive coding (PC) is a brain-inspired optimization algorithm for training neural networks relying on local updates, thereby enabling parallel learning across layers. However, its practical impl
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2602.15571>
+
 * **[Accelerating A/B-Tests with Counterfactual Estimation: Reducing Variance through Policy Overlap](ai/rag/arxiv-2607-14604.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.14604v1 Announce Type: new Abstract: Online controlled experiments are the gold standard for hypothesis testing in online platforms. Notwithstanding their ubiquity, they are notoriously expensive to run, and issues of variance hamper stati
   * Tags: `benchmark`, `hackernews`, `rag`
@@ -190037,13 +191929,18 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2610.07426>
 
+* **[Accept, Repair, or Restart: Step-Level Risk-Aware SLM-LLM Collaboration](ai/rag/arxiv-2612-07094.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07094v1 Announce Type: cross Abstract: Large language model (LLM)-small language model (SLM) collaboration offers an effective way to balance reasoning quality and computational efficiency by selectively invoking stronger models. However,
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07094>
+
 * **[Acceptance-Aware Draft Model Training for Speculative Decoding](ai/rag/arxiv-2609-24150.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.24150v2 Announce Type: replace Abstract: Speculative decoding accelerates large language model (LLM) inference by using a lightweight draft model to generate multiple candidate tokens that are verified by the target model in a single forwa
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2609.24150>
 
 * **[Accepted but Wrong: Silent Failures of LLM Code Repairs after API Migrations](ai/rag/arxiv-2611-08269.md)** (`api` | `useful` tier)
-  * Summary: arXiv:2611.08269v2 Announce Type: replace-cross Abstract: After an API migration, an LLM-repaired procedure can run cleanly yet return wrong results, and a typical-input release check ships it. We report a preregistered study of 73 tasks on 60 docume
+  * Summary: arXiv:2611.08269v3 Announce Type: replace-cross Abstract: After an API migration, an LLM-repaired procedure can run cleanly yet return wrong results, and a typical-input release check ships it. We report a preregistered study of 73 tasks on 60 docume
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2611.08269>
 
@@ -191922,7 +193819,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.39294>
 
 * **[AnnoCaseLaw: Legal Annotation Benchmark of Civil Negligence](ai/rag/arxiv-2503-00128.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2503.00128v2 Announce Type: replace-cross Abstract: Language models offer a way to scale costly, labour-intensive expert annotation, but their ability to reproduce expert judgements remains uncertain. This is particularly challenging in law, wh
+  * Summary: arXiv:2503.00128v3 Announce Type: replace-cross Abstract: Language models offer a way to scale costly, labour-intensive expert annotation, but their ability to reproduce expert judgments remains uncertain. This is particularly challenging in law, whe
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2503.00128>
 
@@ -192087,7 +193984,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.04398>
 
 * **[Approximate Speculative Decoding](ai/rag/arxiv-2608-03447.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2608.03447v3 Announce Type: replace Abstract: Speculative decoding accelerates autoregressive generation by verifying a draft block with a target model in parallel. Under standard greedy verification, decoding stops at the first draft token tha
+  * Summary: arXiv:2608.03447v4 Announce Type: replace-cross Abstract: Speculative decoding accelerates autoregressive generation by verifying a draft block with a target model in parallel. Under standard greedy verification, decoding stops at the first draft tok
   * Tags: `models`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.03447>
 
@@ -193055,8 +194952,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `github-repo`, `html`, `openai`, `rag`
   * Source URL: <https://github.com/Azure-Samples/app-service-rag-openai-ai-search-dotnet>
 
-* **[Azure-Samples/azure-openai-rag-workshop-template](ai/rag/azure-samples-azure-openai-rag-workshop-template.md)** (`template` | `essential` tier)
-  * Summary: * Provides a TypeScript-based template for deploying custom ChatGPT experiences utilizing Retrieval-Augmented Generation (RAG) architecture. * Integrates Azure OpenAI services with external data retrieval mechanisms to ground large language model res
+* **[Azure-Samples/azure-openai-rag-workshop-template](ai/rag/azure-samples-azure-openai-rag-workshop-template.md)** (`template` | `useful` tier)
+  * Summary: * Provides a TypeScript-based template for deploying custom ChatGPT instances using Retrieval-Augmented Generation (RAG) on Azure OpenAI. * Implements foundational architecture patterns for combining large language models with enterprise data retriev
   * Tags: `github-repo`, `openai`, `rag`, `typescript`
   * Source URL: <https://github.com/Azure-Samples/azure-openai-rag-workshop-template>
 
@@ -193071,7 +194968,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/Azure/agent-innovator-lab>
 
 * **[BAAI/bge-m3](ai/rag/huggingface-baai-bge-m3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 3671, Downloads: 37624376)
+  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 3671, Downloads: 37756557)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-m3>
 
@@ -193081,7 +194978,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/BAAI/bge-reranker-v2-m3>
 
 * **[BAAI/bge-small-en-v1.5](ai/rag/huggingface-baai-bge-small-en-v1-5.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 577, Downloads: 40410598)
+  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 578, Downloads: 40534170)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-small-en-v1.5>
 
@@ -193151,7 +195048,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2501.06286>
 
 * **[BadAction: Backdoor Attacks on Interactive Video Generation via Action-Guided Triggers](ai/rag/arxiv-2609-39047.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.39047v1 Announce Type: cross Abstract: Interactive video generation (IVG) models have achieved remarkable progress in producing controllable visual content guided by user-defined actions, yet their security vulnerabilities remain largely u
+  * Summary: arXiv:2609.39047v2 Announce Type: replace-cross Abstract: Interactive video generation (IVG) models have achieved remarkable progress in producing controllable visual content guided by user-defined actions, yet their security vulnerabilities remain l
   * Tags: `benchmark`, `paper`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2609.39047>
 
@@ -193264,6 +195161,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2505.18077v3 Announce Type: replace-cross Abstract: Discrete choice models (DCMs) are used to analyze individual decision-making in contexts such as transportation choices, political elections, and consumer preferences. DCMs play a central role
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2505.18077>
+
+* **[Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology](ai/rag/arxiv-2612-06564.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06564v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYC
+  * Tags: `agents`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06564>
 
 * **[Bayesian Neural Networks via Dirichlet Process Priors on the Data-Generating Distribution for Randomized Value Functions in Deep Reinforcement Learning](ai/rag/arxiv-2610-27570.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.27570v1 Announce Type: cross Abstract: Bayesian neural networks (BNNs) offer a principled framework for quantifying epistemic uncertainty. However, standard weight-space priors yield complex, high-dimensional neural network posteriors that
@@ -193950,6 +195852,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2504.01157>
 
+* **[Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments](ai/rag/arxiv-2612-07802.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07802v1 Announce Type: new Abstract: Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a refe
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07802>
+
 * **[Beyond Raw Context Transfer: Representation-based Federated Retrieval-Augmented Generation](ai/rag/arxiv-2609-22162.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.22162v1 Announce Type: cross Abstract: Retrieval-augmented generation (RAG) improves the factuality of large language models (LLMs) and vision-language models (VLMs) by grounding generation in external knowledge. However, most existing RAG
   * Tags: `benchmark`, `rag`
@@ -194330,6 +196237,16 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.08566>
 
+* **[BioCL-MP: Biological Correspondence Learning for Missing-Modality Prediction in Wild Ginseng Assessment](ai/rag/arxiv-2612-07707.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07707v1 Announce Type: cross Abstract: Appraisers assess wild ginseng by examining the shape and surface of the root. From a current observation, we aim to estimate the morphology score recorded for the initial acquisition and identify the
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07707>
+
+* **[BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment](ai/rag/arxiv-2612-07929.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07929v1 Announce Type: cross Abstract: Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07929>
+
 * **[BioHiCL: Hierarchical Multi-Label Contrastive Learning for Biomedical Retrieval with MeSH Labels](ai/rag/arxiv-2604-15591.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.15591v2 Announce Type: replace-cross Abstract: Effective biomedical information retrieval requires modeling domain semantics and hierarchical relationships among biomedical texts. Existing biomedical generative retrievers build on coarse b
   * Tags: `rag`
@@ -194380,6 +196297,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.24568>
 
+* **[BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics](ai/rag/arxiv-2612-06337.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06337v1 Announce Type: cross Abstract: Deep learning models for Electrocardiogram (ECG) biometric identification are accurate, but their memory and energy demands are hard to meet on edge hardware. This paper presents BitECG, an ultra-comp
+  * Tags: `benchmark`, `models`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06337>
+
 * **[BITEM at the NTCIR-19 R2C2 Task: Predicting Confidence from Agentic RAG Pipeline Signals](ai/rag/arxiv-2609-37993.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2609.37993v2 Announce Type: replace-cross Abstract: The BITEM team entered both subtasks of the NTCIR-19 R2C2 task with a single agentic pipeline, in which a model searches, reads and records evidence over a movie corpus while an orchestrator h
   * Tags: `agents`, `rag`
@@ -194414,11 +196336,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.09647v1 Announce Type: new Abstract: Agentic systems are rapidly moving to production, where they read untrusted inputs, call tools with real permissions, and act autonomously, expanding the security surface beyond chat-only models. Yet st
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.09647>
-
-* **[Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults](ai/rag/arxiv-2609-39145.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.39145v1 Announce Type: cross Abstract: Unreliable visual inputs can harm task performance and cause potential physical safety risks for vision-language-action (VLA) models. We analyze how $\pi 0.5$ and GR00T models act under input faults s
-  * Tags: `rag`
-  * Source URL: <https://arxiv.org/abs/2609.39145>
 
 * **[BLADE: ReliaBle Dynamic Hardware-Aware SNN-ANN Boundary SeLection for Event-BAseD Object DEtection](ai/rag/arxiv-2609-17562.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.17562v1 Announce Type: cross Abstract: Hybrid Spiking Neural Network (SNN)-Artificial Neural Network (ANN) architectures combine the energy efficiency of SNNs with the superior detection accuracy of ANNs for event-based object detection. E
@@ -194799,6 +196716,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.25761v1 Announce Type: new Abstract: When gradient information is unavailable, black-box optimization (BBO) methods provide a practical alternative. While Evolution Strategies (ES), Consensus-Based Optimization (CBO), Optimization via Inte
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.25761>
+
+* **[Bridging the Gap Between Predictiveness and Steerability on Verifiable Tasks](ai/rag/arxiv-2612-06690.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06690v1 Announce Type: new Abstract: Activation steering usually builds its vector from activation statistics, such as the mean difference between activations on successful and failed outputs, on the premise that a direction that predicts
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06690>
 
 * **[Bridging the Modality Bottleneck in Pathology MIL through Molecularly Guided Feature Adaptation](ai/rag/arxiv-2605-16392.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.16392v2 Announce Type: replace-cross Abstract: Multiple instance learning (MIL) is the dominant framework for whole-slide image analysis in computational pathology, typically combining a frozen patch encoder, a projection layer, and a slid
@@ -195765,6 +197687,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.20686>
 
+* **[CED-Loop: Depth Looping for Memory-Bound Decoder Inference](ai/rag/arxiv-2612-07005.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.07005v1 Announce Type: new Abstract: Long-context agentic inference increasingly relies on prefill-decode (PD) disaggregation to separate compute-bound prefill from memory-bound decode. While the Causal Encoder-Decoder (CED) architecture h
+  * Tags: `agents`, `benchmark`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07005>
+
 * **[CEDAR-GRPO: Process-Aware Reinforcement Learning for General Abductive Reasoning in LLMs](ai/rag/arxiv-2608-14791.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.14791v1 Announce Type: new Abstract: Abductive reasoning, often characterized as inference to the best explanation, is central to explanation under uncertainty, from everyday sense-making and investigation to scientific discovery. Yet LLM
   * Tags: `benchmark`, `models`, `rag`
@@ -196030,6 +197957,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.06527>
 
+* **[Charge and spin inconsistencies limit size extrapolation in machine-learned potentials](ai/rag/arxiv-2612-07113.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07113v1 Announce Type: cross Abstract: Machine-learned interatomic potentials promise electronic-structure accuracy at scales inaccessible to conventional quantum mechanics. Yet adding distant neutral molecules can alter the predicted cost
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07113>
+
 * **[CHARM+: Cross-Hardware Attention with Re-Merge Multistream Mechanism](ai/rag/arxiv-2611-05906.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.05906v1 Announce Type: new Abstract: As sequence lengths continue to grow, distributed attention based on sequence parallel (e.g., Ring-Attention) has become a mainstream solution for large language models (LLMs). Nevertheless, inherent co
   * Tags: `rag`
@@ -196139,6 +198071,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.24641v1 Announce Type: cross Abstract: Multimodal language models for materials science rely on effective mechanisms for incorporating three-dimensional structural representations. MatterChat addresses this challenge using a large bridge m
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2611.24641>
+
+* **[Choosing What to Adapt to: Camera Control for Test-Time Adaptation](ai/rag/arxiv-2612-06741.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06741v1 Announce Type: cross Abstract: When a model adapts at test time, the camera setting used to capture each scene affects both its prediction and the data available for subsequent updates. Camera control usually selects captures for a
+  * Tags: `hackernews`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06741>
 
 * **[CHORUS: Coverage-Guided Agentic RL and Policy Consolidation for Testbench Stimulus Generation](ai/rag/arxiv-2608-10090.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.10090v2 Announce Type: replace-cross Abstract: Testbenches written by large language models can compile and run while leaving entire datapaths idle. We present CHORUS, the first framework to combine coverage-guided agentic reinforcement le
@@ -196510,11 +198447,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `models`, `paper`, `rag`, `reddit`, `web-crawled`
   * Source URL: <https://research.cloudflare.com/>
 
-* **[cloudflare/agentic-inbox](ai/rag/cloudflare-agentic-inbox.md)** (`tool` | `useful` tier)
-  * Summary: * Operates as a serverless, self-hosted email client executed entirely on Cloudflare Workers utilizing TypeScript. * Integrates native AI agent capabilities for autonomous email management, drafting, and processing at the edge. * Leverages Cloudflare
-  * Tags: `agents`, `github-repo`, `rag`, `typescript`
-  * Source URL: <https://github.com/cloudflare/agentic-inbox>
-
 * **[Cluster-Aware Matching via Laplacian Optimal Transport](ai/rag/arxiv-2607-16178.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.16178v1 Announce Type: cross Abstract: In many applications of matching, the point clouds to be matched are not merely unstructured sets of points but rather samples from distributions with an intrinsic cluster structure. In such cases, as
   * Tags: `rag`
@@ -196866,7 +198798,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://www.commercialuavnews.com/supplier-directory>
 
 * **[CommitKV: Commit-Aligned KV Cache Compression for Multimodal Agents](ai/rag/arxiv-2608-07855.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2608.07855v2 Announce Type: replace Abstract: Multimodal agents gather visual evidence through reasoning and tool use, extending their ability to solve tasks beyond the initial input. However, accumulating observations increases KV cache memory
+  * Summary: arXiv:2608.07855v4 Announce Type: replace Abstract: Multimodal agents gather visual evidence through reasoning and tool use, extending their ability to solve tasks beyond the initial input. However, accumulating observations increases KV cache memory
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.07855>
 
@@ -197284,6 +199216,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Federation & Domain Configuration**: - `LOCAL_DOMAIN` defines the server's unique identifier (e.g., `example.com`), immutable post-deployment. - `WEB_DOMAIN` enables separate web access (e.g., `mastodon.example.com`) from user handles (`@user@exa
   * Tags: `hackernews`, `paper`, `rag`, `reddit`, `scripts`, `web-crawled`
   * Source URL: <https://docs.joinmastodon.org/admin/config/#authorized_fetch>
+
+* **[Conflict-Aware Neuro-Symbolic Fusion for Interpretable Multi-Omics Cancer Prognosis](ai/rag/arxiv-2612-06695.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06695v1 Announce Type: cross Abstract: Multimodal cancer prognosis integrates molecular and histopathological evidence, yet disagreement between modality-specific predictions remains poorly characterised. We present a conflict-aware neuro-
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06695>
 
 * **[Conflux: Preventing Privilege Escalation with Principal Contexts and System-Level Evaluation](ai/rag/arxiv-2611-08768.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.08768v2 Announce Type: replace-cross Abstract: LLM agents combine information from multiple principals while acting externally. We formalise privilege escalation (PE) as the system-level security objective: an action may proceed only if ev
@@ -197740,7 +199677,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.18530>
 
 * **[Continuous Ground-Truth Construction and a Recovery Policy for Air--Water Robotic Tracking](ai/rag/arxiv-2610-11096.md)** (`template` | `useful` tier)
-  * Summary: arXiv:2610.11096v2 Announce Type: replace-cross Abstract: Visual tracking across the air-water interface is challenged by splashes, bubbles, refraction, reflections, and abrupt appearance changes that can temporarily invalidate observations. This set
+  * Summary: arXiv:2610.11096v3 Announce Type: replace-cross Abstract: Visual tracking across the air-water interface is challenged by splashes, bubbles, refraction, reflections, and abrupt appearance changes that can temporarily invalidate observations. This set
   * Tags: `benchmark`, `models`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.11096>
 
@@ -197778,6 +199715,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.20204v1 Announce Type: new Abstract: Legal work, with its heavy reliance on processing large amounts of text, is often considered one of the domains most exposed to the use of LLMs. Contract ``scrubbing,'' the final review of transactional
   * Tags: `benchmark`, `rag`, `scripts`
   * Source URL: <https://arxiv.org/abs/2608.20204>
+
+* **[Contradictions Live in Cohomology](ai/rag/arxiv-2612-07574.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.07574v1 Announce Type: cross Abstract: Autoregressive Transformers and message-passing graph networks reason by unrolling a fixed number of layers and projecting terminal states onto a probability simplex via softmax. This suffers from pat
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07574>
 
 * **[Contrastive Bootstrap Representation Learning for Label-Efficient Agricultural Image Classification](ai/rag/arxiv-2611-15610.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.15610v1 Announce Type: cross Abstract: Expert annotation remains a major bottleneck in agricultural image classification, where collecting images is often easier than obtaining reliable labels from domain specialists. Self-supervised learn
@@ -197974,6 +199916,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `rag`, `web-crawled`
   * Source URL: <https://core.ac.uk/services/recommender>
 
+* **[CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents](ai/rag/arxiv-2612-07503.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07503v1 Announce Type: new Abstract: Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task require
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07503>
+
 * **[CORE: Improving Compositional Reasoning in MLLM Embedding via Reranker Distillation](ai/rag/arxiv-2609-04083.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.04083v1 Announce Type: cross Abstract: MLLM-based embedding models remain limited in compositional retrieval, often failing to distinguish scenes containing the same concepts but different attribute-object bindings. Yet the same backbone c
   * Tags: `benchmark`, `rag`
@@ -198028,6 +199975,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.22108v1 Announce Type: new Abstract: Learning-enabled perception is important in many autonomous systems. Unlike traditional sensors, the boundary where ML perception does or does not work is poorly characterized. Incorrect perception can
   * Tags: `agents`, `benchmark`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.22108>
+
+* **[Correcting Split-Sample Skill Scores for a Noisy Baseline](ai/rag/arxiv-2612-06889.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06889v1 Announce Type: new Abstract: Predictions are often scored by their improvement over a baseline, estimated from two independent halves of the test data. When the baseline is itself an average of noisy training data, its noise is the
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06889>
 
 * **[Correcting What You Cannot See: Credit Assignment for Perception Distillation in Multimodal Reasoners](ai/rag/arxiv-2607-28336.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.28336v3 Announce Type: replace Abstract: On-policy distillation provides dense supervision for multimodal reasoners, but its trajectory-level reward cannot determine whether a failed answer arose from perception or subsequent reasoning. Pe
@@ -198252,6 +200204,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.08345v1 Announce Type: cross Abstract: Representing a 3D scene as multi-view images allows 2D VLMs to reason in 3D by reusing priors from pre-training, sidestepping the scarcity of annotated 3D data. However, it produces thousands of redun
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.08345>
+
+* **[Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting](ai/rag/arxiv-2612-07369.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.07369v1 Announce Type: cross Abstract: Probabilistic time-series forecasting needs prediction intervals with distribution-free coverage guarantees. Split conformal prediction provides them through a frozen calibration constant that cannot
+  * Tags: `benchmark`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07369>
 
 * **[Coverage Aware Active Evaluation for Failure Discovery with Paired Systems](ai/rag/arxiv-2608-13719.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.13719v1 Announce Type: new Abstract: Autonomous systems can fail in rare and heterogeneous ways, making real-world failure discovery difficult under limited testing budgets. Although cheaper proxies such as simulators, lower-fidelity syste
@@ -198622,6 +200579,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `producthunt`, `rag`, `reddit`, `web-crawled`
   * Source URL: <http://www.crossref.org>
 
+* **[CRPS-Var: Variational data assimilation of noisy and extremely sparse observations](ai/rag/arxiv-2612-06593.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06593v1 Announce Type: new Abstract: Data assimilation (DA) combines observations and model forecasts to estimate the system state. We introduce CRPS-Var, a variational DA framework that leverages a stochastically forced forward model repr
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06593>
+
 * **[Crypto Accounting Bench: Evaluating Frontier and Open-Weight Models on Crypto-Asset Accounting Tasks](ai/rag/arxiv-2609-14811.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.14811v1 Announce Type: new Abstract: We introduce Crypto Accounting Bench (CAB), a benchmark for assessing whether frontier and open-weight language models can reconstruct the complete journal entry that an organization actually posted for
   * Tags: `benchmark`, `rag`
@@ -198636,6 +200598,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.09798v1 Announce Type: cross Abstract: Large language models (LLMs) have been ex- ploited to generate malware, but the effective- ness of guardrails for code generation secu- rity remains unclear. We introduce CS-Guard, the first benchmark
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.09798>
+
+* **[CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](ai/rag/arxiv-2612-07204.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.07204v1 Announce Type: cross Abstract: End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD)
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07204>
 
 * **[CS-WCP: Robust Conformal Sets for LLM-Judge Traffic Shifts with Uncertain Group Proportions](ai/rag/arxiv-2609-27955.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.27955v1 Announce Type: new Abstract: Prediction sets built from an LLM judge can undercover when deployment traffic changes the prevalence of task or policy groups. Weighted conformal prediction is exact under covariate shift when the dens
@@ -199132,10 +201099,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.24717>
 
-* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Comprehensive full-stack Retrieval-Augmented Generation (RAG) technical guide utilizing Python frameworks like LangChain and LlamaIndex for LLM application development. * Integrates multimodal processing capabilities alongside advanced vector and g
+* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`framework` | `essential` tier)
+  * Summary: * Comprehensive technical guide for Retrieval-Augmented Generation (RAG) system development, covering full-stack architecture from embedding models to vector databases and LLMs. * Integrates prominent AI frameworks and tools including LangChain, Llam
   * Tags: `github-repo`, `hackernews`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/datawhalechina/all-in-rag>
+
+* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`tool` | `useful` tier)
+  * Summary: * Provides a comprehensive, beginner
+  * Tags: `github-repo`, `jupyter notebook`, `rag`
+  * Source URL: <https://github.com/datawhalechina/llm-universe>
 
 * **[datawhalechina/wow-rag](ai/rag/datawhalechina-wow-rag.md)** (`framework` | `useful` tier)
   * Summary: - **Framework Design**: Implements a cross-platform RAG (Retrieval-Augmented Generation) framework with modular components for document ingestion, retrieval, and generation, optimized for Jupyter Notebook environments. - **Tutorial Integration**: Pro
@@ -199277,6 +201249,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2501.18183>
 
+* **[Decentralized Q-Learning in Markov Potential Games](ai/rag/arxiv-2612-06568.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06568v1 Announce Type: cross Abstract: We propose a fully decentralized $Q$-learning dynamic for infinite-horizon discounted Markov potential games in which agents observe the global state and their own realized payoffs, but do not know th
+  * Tags: `agents`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06568>
+
 * **[Deceptive Grounding: Entity Attribution Failure in Clinical Retrieval-Augmented Generation](ai/rag/arxiv-2607-09349.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.09349v1 Announce Type: cross Abstract: Retrieval-augmented generation evaluation checks whether model claims are factually grounded in retrieved documents. It does not check whether retrieved evidence is attributed to the correct entity. A
   * Tags: `benchmark`, `rag`
@@ -199356,6 +201333,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.12385v3 Announce Type: replace Abstract: As large language models serve ever more requests, cumulative inference cost is growing relative to the one-time cost of training. In typical serving, prompt prefill runs in parallel and is compute-
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.12385>
+
+* **[Decoder-based Sense Knowledge Distillation](ai/rag/arxiv-2602-22351.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.22351v2 Announce Type: replace-cross Abstract: Large language models (LLMs) learn contextual embeddings that capture rich semantic information, yet they often overlook structured lexical knowledge such as word senses and relationships. Pri
+  * Tags: `benchmark`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2602.22351>
 
 * **[Decoding Insect Song: A Multitask Semisupervised Orthoptera Bioacoustic Classifier](ai/rag/arxiv-2606-13236.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.13236v1 Announce Type: cross Abstract: Passive acoustic monitoring holds great promise for ecological inference, yet existing automated tools are typically narrowly trained and non-transferable. We address these limitations with PULSE, a s
@@ -199992,6 +201974,16 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.31969>
 
+* **[DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation](ai/rag/arxiv-2611-15981.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.15981v2 Announce Type: replace-cross Abstract: Many manipulation tasks require separating adhered, embedded, contaminated, or mechanically constrained targets. We study this setting as removal manipulation, where progress depends on evolvi
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.15981>
+
+* **[DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale](ai/rag/arxiv-2612-04162.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.04162v2 Announce Type: replace-cross Abstract: Training a single high-frequency motor control policy that captures many skills with reinforcement learning (RL) increasingly requires many GPUs working together. Yet today's pipelines run sim
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.04162>
+
 * **[DexTacWAM: A Visuo-Tactile World-Action Model for Dexterous Manipulation](ai/rag/arxiv-2609-24976.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.24976v1 Announce Type: cross Abstract: Dexterous manipulation depends on contact dynamics that are often only partially observable from vision. Recent World-Action Models (WAMs) couple predictive video world modeling with action generation
   * Tags: `rag`, `youtube`
@@ -200031,6 +202023,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.24976v3 Announce Type: replace-cross Abstract: Foundation-model agents in multi-step, open-ended environments frequently suffer from compounding errors, where early mistakes contaminate long-horizon trajectories. While Multi-Agent Debate (
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.24976>
+
+* **[Diagnosing and Mitigating Modality Interference in Multimodal Large Language Models](ai/rag/arxiv-2505-19616.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2505.19616v5 Announce Type: replace-cross Abstract: Multimodal Large Language Models demonstrate strong performance on multimodal benchmarks, yet remain fragile when one modality carries spurious or misleading content. We trace this fragility t
+  * Tags: `benchmark`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2505.19616>
 
 * **[Diagnosing Dense Same-Class Attribute Misbinding in Large Vision-Language Models](ai/rag/arxiv-2608-16805.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.16805v1 Announce Type: cross Abstract: Large vision-language models can recognize the objects and attributes in a crowded scene yet assign an attribute to the wrong same-class instance. Generic visual-question-answering accuracy marks the
@@ -200158,7 +202155,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2509.02109>
 
 * **[Differentiable latent structure discovery for interpretable forecasting in clinical time series](ai/rag/arxiv-2604-27967.md)** (`reference` | `useful` tier)
-  * Summary: arXiv:2604.27967v2 Announce Type: replace Abstract: Background: We introduce StructGP, a continuous-time multi-task Gaussian process that couples process convolutions with differentiable structure learning to uncover a sparse, ordered directed acycli
+  * Summary: arXiv:2604.27967v3 Announce Type: replace Abstract: Background: We introduce StructGP, a continuous-time multi-task Gaussian process that couples process convolutions with differentiable structure learning to uncover a sparse, ordered directed acycli
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2604.27967>
 
@@ -200596,6 +202593,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.01263>
 
+* **[Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts](ai/rag/arxiv-2612-07748.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07748v1 Announce Type: new Abstract: On-policy distillation (OPD) trains a student language model on its own rollouts with teacher supervision, mitigating train-inference mismatch. Standard OPD evaluates full-vocabulary KL at every token a
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07748>
+
 * **[Distilling deep optical flow stereo methods to retrieve dense three-dimensional wind fields](ai/rag/arxiv-2609-03100.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.03100v1 Announce Type: new Abstract: Geostationary atmospheric motion vectors (AMVs) provide the dense horizontal wind vectors (u,v) and heights ingested into data assimilation systems. Traditional AMVs track features using window-based cr
   * Tags: `animation`, `models`, `rag`
@@ -200765,6 +202767,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.12418v1 Announce Type: cross Abstract: The rapid proliferation of large language models (LLMs) has produced a striking cultural practice: using conversational AI for divination. This paper offers one of the first systematic studies of LLM-
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.12418>
+
+* **[DKnown-Jev-2: Article-Level Answer-Evidence Classification and Efficient Inference with a Pre-trained Language Model](ai/rag/arxiv-2611-31056.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.31056v3 Announce Type: replace-cross Abstract: Evidence selection in normative knowledge question answering requires determining whether a candidate article contains content that directly supports an answer under the applicable conditions
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.31056>
 
 * **[DLaR: Dynamic Stochasticity Control for Latent Reasoning in Large Language Models](ai/rag/arxiv-2611-33962.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.33962v1 Announce Type: new Abstract: Latent reasoning enables LLMs to operate in continuous embedding space, yet existing methods suffer from deterministic inference that precludes exploration of diverse reasoning paths. While recent appro
@@ -201081,6 +203088,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.27809>
 
+* **[DOLA: Latent Action Representation Learning from Delta Observations](ai/rag/arxiv-2612-06391.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06391v1 Announce Type: cross Abstract: Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should
+  * Tags: `benchmark`, `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06391>
+
 * **[DOM Standard](ai/rag/dom-standard.md)** (`tutorial` | `useful` tier)
   * Summary: - **DOM Tree Structure**: Defines hierarchical tree relationships (parent, child, sibling, ancestor, descendant) with preorder depth-first traversal, and specifies node positioning (preceding/following) and indexing within the tree. - **Name Validati
   * Tags: `agents`, `frontend_ui`, `hackernews`, `rag`, `reddit`, `web-crawled`
@@ -201265,6 +203277,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.16345v1 Announce Type: cross Abstract: Multimodal diffusion large language models (dLLMs) generate text through iterative masked denoising with bidirectional attention, offering a compelling alternative to autoregressive vision-language mo
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.16345>
+
+* **[Draw, Then Draw: The Metric Distortion of Random-Size Stable Lotteries](ai/rag/arxiv-2608-29308.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2608.29308v3 Announce Type: replace-cross Abstract: In metric social choice, voters rank candidates by their distances in an unknown metric space. A voting rule uses these rankings to select a candidate or a lottery over candidates, aiming to m
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2608.29308>
 
 * **[DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents](ai/rag/arxiv-2611-34852.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.34852v1 Announce Type: cross Abstract: Deep research agents gather information from multiple sources and synthesize it into reports on complex, open-ended questions. Existing benchmarks assess report quality along several dimensions, but l
@@ -201746,6 +203763,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.16523>
 
+* **[EbbFlow: PINN-Inspired Progressive Curriculum for MeanFlow Training](ai/rag/arxiv-2611-11220.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.11220v2 Announce Type: replace Abstract: MeanFlow learns interval-average velocity for few-step generation, but its fixed temporal sampler mixes diagonal and interior supervision throughout training. We interpret temporal coordinates as co
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.11220>
+
 * **[ECG Mirage: Revealing and Mitigating the Underutilisation of ECGs in Vision-Language Models for Clinical Prediction](ai/rag/arxiv-2609-21755.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.21755v1 Announce Type: new Abstract: Emergency department (ED) decision-making relies on heterogeneous clinical information, including patient history, vital signs, laboratory results, and electrocardiograms (ECGs). Vision--language models
   * Tags: `rag`
@@ -201825,6 +203847,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.25838v1 Announce Type: cross Abstract: Production vision pipelines silently degrade on blurry input, wasting compute on downstream OCR, retrieval, and vision-language model (VLM) calls that cannot recover a usable output. We present Magika
   * Tags: `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2606.25838>
+
+* **[EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG](ai/rag/arxiv-2612-07423.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07423v1 Announce Type: cross Abstract: Retrieval-augmented generation is moving onto phones and other edge devices, where the retrieval layer must fit in a small binary, run without a server, and perform well on mobile processors. We prese
+  * Tags: `hackernews`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07423>
 
 * **[EDiS: Edge Disjoint Subgraph Sparsification Framework for Graph Neural Networks](ai/rag/arxiv-2610-09059.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.09059v1 Announce Type: new Abstract: Sparse GNN training reduces computation, but deciding which edges to keep can be costly. Reusing one sparse graph is cheap, but locks training to a fixed topology, while varying it across epochs can req
@@ -202061,6 +204088,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2611.27645>
 
+* **[Efficient, Accurate and Stable Gradients for Neural ODEs](ai/rag/arxiv-2410-11648.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2410.11648v3 Announce Type: replace Abstract: Training Neural ODEs requires backpropagating through an ODE solve. The state-of-the-art backpropagation method is recursive checkpointing that balances recomputation with memory cost. Here, we intr
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2410.11648>
+
 * **[Efficiently Aligning Draft Models via Parameter- and Data-Efficient Adaptation](ai/rag/arxiv-2603-09527.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.09527v2 Announce Type: replace Abstract: Speculative decoding accelerates LLM inference but suffers from performance degradation when target models are fine-tuned for specific domains. A naive solution is to retrain draft models for every
   * Tags: `rag`
@@ -202171,6 +204203,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `rag`, `web-crawled`
   * Source URL: <https://electricitymaps.com>
 
+* **[Electron Density as an Inductive Bias for Molecular Representation Learning](ai/rag/arxiv-2612-07781.md)** (`reference` | `useful` tier)
+  * Summary: arXiv:2612.07781v1 Announce Type: cross Abstract: The choice of molecular representation introduces an inductive bias that can influence the ability of machine learning methods to predict molecular properties. Since the ground-state electron density
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07781>
+
 * **[electron/electron](ai/rag/electron-electron.md)** (`framework` | `useful` tier)
   * Summary: - **Cross-platform desktop app framework** leveraging Chromium for rendering, Node.js for backend integration, and V8 for JavaScript execution, enabling native-like applications using HTML, CSS, and JavaScript. - **Core architecture** combines a C++
   * Tags: `c++`, `github-repo`, `rag`
@@ -202240,6 +204277,16 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.19198v1 Announce Type: cross Abstract: With the growing number of LLMs available, selecting which one to use for a prompt has become a key question. A large part of the routing literature relies on semantically embedding prompts into a vec
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2610.19198>
+
+* **[Embedding Initialization from Pre-trained Language Models: Procrustes-Aligned Embeddings for Improved Training](ai/rag/arxiv-2612-06578.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06578v1 Announce Type: cross Abstract: Large Language Models (LLMs) have grown in popularity since 2022. During this time, many different model architectures have been explored and many more models have been trained. Training these models
+  * Tags: `models`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06578>
+
+* **[Embedding Metagenomes via Parameter-Efficient Fine-Tuning](ai/rag/arxiv-2612-07352.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07352v1 Announce Type: new Abstract: Predicting clinical conditions from metagenomes typically relies on heuristic pipelines that reconstruct species-level abundance tables from raw reads against DNA reference databases, discarding signal
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07352>
 
 * **[Embedding Prediction Helps Image Generation](ai/rag/arxiv-2610-02203.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02203v1 Announce Type: cross Abstract: In diffusion transformers, a class label or a text prompt is embedded once, and the same condition is reused at every denoising step. We ask whether predicted embeddings can serve as this condition in
@@ -202495,6 +204542,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.38639v1 Announce Type: cross Abstract: Cryptographically verifiable C2PA-based Content Credentials (CCs) can be attached to freshly acquired or generated digital images but also to already existing ones with no previous provenance informat
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.38639>
+
+* **[Enhancing 6D Object Pose Estimation in Multi-Category Stacked Scenarios through Scale Normalization](ai/rag/arxiv-2311-09269.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2311.09269v2 Announce Type: replace-cross Abstract: NormNet addresses scale variation in 6-Degree-of-Freedom (6D) pose estimation for multi-category stacked scenes. It predicts scales and semantic labels, normalizes category-specific point clou
+  * Tags: `rag`, `scripts`
+  * Source URL: <https://arxiv.org/abs/2311.09269>
 
 * **[Enhancing Automatic Chord Recognition via Pseudo-Labeling and Knowledge Distillation](ai/rag/arxiv-2602-19778.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.19778v5 Announce Type: replace-cross Abstract: Automatic Chord Recognition (ACR) is constrained by the scarcity of aligned chord annotations, which are costly to acquire. At the same time, open-weight pre-trained models are more accessible
@@ -203445,6 +205497,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.16329>
 
+* **[Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference](ai/rag/arxiv-2612-06435.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06435v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular exp
+  * Tags: `mistral`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06435>
+
 * **[Exploration via Exploitation: The Blessing of Reward Diversity in Personalized Federated RL](ai/rag/arxiv-2611-12964.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.12964v1 Announce Type: new Abstract: While federated reinforcement learning (RL) has traditionally guaranteed high efficiency in homogeneous environments, collaboration is often hindered when agents possess distinct goals. In this paper, w
   * Tags: `agents`, `models`, `paper`, `rag`
@@ -203484,6 +205541,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.07620v1 Announce Type: new Abstract: Scientific law discovery requires selecting measurements and converting evidence into a governing equation. We evaluate an explore-then-commit protocol in which a large language model proposes hypothese
   * Tags: `models`, `openai`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.07620>
+
+* **[Exploring AI Methods from Equation Discovery for Characterizing Drop Friction](ai/rag/arxiv-2612-07341.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07341v1 Announce Type: cross Abstract: The force required to slide a drop over a surface is important in many everyday phenomena and technical applications. Therefore, it is desirable to have equations that describe drop friction. Here we
+  * Tags: `hackernews`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07341>
 
 * **[Exploring Bad Minima in Transfer Learning](ai/rag/arxiv-2610-41807.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.41807v1 Announce Type: new Abstract: Transfer learning is a highly successful learning paradigm in deep learning which leverages knowledge from one task and applies it to another. Despite its success, the necessary conditions for knowledge
@@ -203544,6 +205606,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.17024v1 Announce Type: new Abstract: Sparse reward reinforcement learning (RL) has become a standard tool for improving LLM reasoning, but its success depends critically on the coverage present in the base model. In practice, models are of
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.17024>
+
+* **[Extending Aircraft Coverage of the Poll Schumann Model Using Public Data](ai/rag/arxiv-2611-02880.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.02880v3 Announce Type: replace Abstract: The Poll-Schumann model requires airframe-engine parameters, but published tables cover only part of the fleet. Fuel burn estimates for an unrepresented type require type-specific coefficients or a
+  * Tags: `hackernews`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.02880>
 
 * **[Extending ROC Analysis to Uncertainty-Aware Risk Prediction with an Interval-Based AUC (iAUC)](ai/rag/arxiv-2602-04775.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.04775v2 Announce Type: replace Abstract: In high-stakes risk prediction, interval-valued predictions provide a natural way to represent predictive uncertainty. However, standard evaluation tools such as the receiver operating characteristi
@@ -203656,7 +205723,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.08365>
 
 * **[Failures Reveal What Metrics Miss: An Evidence-Driven Agent for Recursive Refinement of ECG Classifiers](ai/rag/arxiv-2607-24419.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2607.24419v1 Announce Type: new Abstract: Deep models have substantially advanced 12-lead ECG classification, yet their refinement still relies heavily on human experts to inspect failures and iteratively revise classifier designs. Recent LLM-b
+  * Summary: arXiv:2607.24419v2 Announce Type: replace Abstract: Deep models have substantially advanced 12-lead ECG classification, yet their refinement still relies heavily on human experts to inspect failures and iteratively revise classifier designs. Recent L
   * Tags: `agents`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.24419>
 
@@ -203795,6 +205862,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `creative_dev`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.40858>
 
+* **[Fast and accessible day-ahead electricity price forecasting with next-generation reservoir computing](ai/rag/arxiv-2612-07658.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07658v1 Announce Type: new Abstract: Accurately predicting day-ahead electricity prices is essential for short-term market operations, yet state-of-the-art deep learning models impose high computational, data, and expertise barriers that h
+  * Tags: `benchmark`, `paper`, `rag`, `reddit`
+  * Source URL: <https://arxiv.org/abs/2612.07658>
+
 * **[Fast And Accurate Text Content File Type Identification](ai/rag/arxiv-2609-21306.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.21306v1 Announce Type: new Abstract: A common requirement across organizations is to have a tool that can identify file types based on their contents, particularly in the cybersecurity domain where magic numbers and file extensions can not
   * Tags: `rag`
@@ -203845,15 +205917,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2611.33679>
 
+* **[Faster Mask-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit](ai/rag/arxiv-2612-06804.md)** (`product` | `useful` tier)
+  * Summary: arXiv:2612.06804v1 Announce Type: cross Abstract: Mask-aware label assignment in Ultralytics YOLO decodes and compares predicted masks, creating large temporaries. We describe a crop-window method with bit-identical output to the original on the same
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06804>
+
 * **[FastGFDs: Efficient Validation of Graph Functional Dependencies with Desbordante](ai/rag/arxiv-2608-02321.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2608.02321v1 Announce Type: cross Abstract: Graph functional dependencies (GFD) are a recently-developed concept aimed at capturing both topological structures in graphs and functional dependencies between attributes. The process of verifying w
   * Tags: `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.02321>
-
-* **[FastKernels: Benchmarking GPU Kernel Generation in Production](ai/rag/arxiv-2605-23215.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2605.23215v2 Announce Type: replace-cross Abstract: LLM-based agents for GPU kernel generation are advancing rapidly, but the benchmarks they optimize against evaluate kernels in isolation, with synthetic inputs and weak baselines, rewarding sa
-  * Tags: `agents`, `anthropic`, `benchmark`, `leaderboard`, `rag`
-  * Source URL: <https://arxiv.org/abs/2605.23215>
 
 * **[FastOPD: On-Policy Distillation for Lightweight VLA Deployment](ai/rag/arxiv-2610-02832.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02832v1 Announce Type: cross Abstract: Vision-Language-Action (VLA) foundation models have scaled rapidly to enhance manipulation performance and generalizability, but this scaling incurs high computational costs that render real-world dep
@@ -204060,6 +206132,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `paper`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2609.18089>
 
+* **[FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios](ai/rag/arxiv-2612-06331.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06331v1 Announce Type: cross Abstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk
+  * Tags: `benchmark`, `creative_dev`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06331>
+
 * **[FedRAN: Accurate and Efficient Analytic Federated Continual Learning](ai/rag/arxiv-2606-11480.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.11480v2 Announce Type: replace Abstract: Federated continual learning (FCL) enables distributed clients to learn from evolving data streams while retaining knowledge from previously observed tasks. Existing optimization-based FCL methods o
   * Tags: `rag`
@@ -204169,6 +206246,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.24352v2 Announce Type: replace Abstract: Large language models (LLMs), when acting as agents, are expected to take observed data in context, infer the latent state space underlying the world, and leverage it for downstream prediction. Howe
   * Tags: `agents`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.24352>
+
+* **[Few-shot Task Learning via Compositional Concept Inference](ai/rag/arxiv-2612-06459.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06459v1 Announce Type: new Abstract: Humans can learn new tasks from just a few demonstrations. Prior methods like behavior cloning struggle to replicate this ability because they imitate demonstrations without learning the underlying conc
+  * Tags: `benchmark`, `models`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06459>
 
 * **[Few-Step Diffusion Language Models via Trajectory Self-Distillation](ai/rag/arxiv-2602-12262.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.12262v4 Announce Type: replace-cross Abstract: Diffusion large language models (DLLMs) have emerged as powerful generative models with the promise of fast text generation through parallel decoding. However, realizing this potential in prac
@@ -204685,6 +206767,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `hackernews`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2509.23056>
 
+* **[fmxcoders: Factorized Masked Crosscoders for Cross-Layer Feature Discovery](ai/rag/arxiv-2605-09438.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2605.09438v2 Announce Type: replace Abstract: Many features in pretrained Transformers span multiple layers: they emerge through stages of inference, persist in the residual stream, or are built jointly by parallel MLPs. Crosscoders (namely, sp
+  * Tags: `benchmark`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2605.09438>
+
 * **[FN-Prune: Training-Free Expert Pruning with Finite RMSNorm Perturbations](ai/rag/arxiv-2611-31747.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.31747v1 Announce Type: new Abstract: Expert pruning reduces the memory footprint of mixture-of-experts language models, but retaining model quality depends on which experts are removed. Frequency- and magnitude-based scores measure the exp
   * Tags: `models`, `rag`
@@ -204918,6 +207005,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2508.02092v3 Announce Type: replace-cross Abstract: Large language models represent significant investments in computation, data, and engineering expertise, making them extraordinarily valuable intellectual assets. Nevertheless, these AI assets
   * Tags: `benchmark`, `hackernews`, `meta-ai`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2508.02092>
+
+* **[FPGA-Based Wi-Fi Channel Estimation with a Reliability-Gated Binary Residual Network](ai/rag/arxiv-2611-38734.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.38734v2 Announce Type: replace-cross Abstract: Wi-Fi receivers require accurate channel estimates in a few microseconds, imposing a tight latency budget on learning-based channel estimation. We present a reliability-gated binary residual n
+  * Tags: `models`, `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2611.38734>
 
 * **[FPSGen: Flexible Point Cloud Scene Generation with BEV-Supported Transport Flows](ai/rag/arxiv-2607-26645.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.26645v1 Announce Type: cross Abstract: Existing point-based generative methods for outdoor scenes primarily focus on LiDAR-conditioned completion. During training, noisy point clouds are constructed by perturbing complete ground-truth scen
@@ -205153,6 +207245,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.26492v1 Announce Type: new Abstract: The Mass-Conserving Perceptron (MCP) establishes a modeling paradigm in which conceptual hydrologic models can be reformulated as physically constrained, conceptually interpretable neural networks. Here
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2607.26492>
+
+* **[From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades](ai/rag/arxiv-2612-06384.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees bu
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06384>
 
 * **[From Connectivity to Rewards: Dense Reward Learning with Directed State Graphs](ai/rag/arxiv-2609-10781.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.10781v1 Announce Type: new Abstract: The integration of graphs with Goal-Conditioned Hierarchical Reinforcement Learning (GCHRL) has received increasing attention, as graphs naturally encode task hierarchies for effective subgoal sampling.
@@ -205469,6 +207566,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2612.04786>
 
+* **[From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation](ai/rag/arxiv-2612-07324.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07324v1 Announce Type: cross Abstract: How can Large Language Models (LLMs) be made reliable for historical research? This article tests a retrieval-augmented generation (RAG) pipeline combining models with vector-based retrieval from a co
+  * Tags: `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07324>
+
 * **[From Reasoning Strings to Partial Orders: Verifier-Certified Rule Transport through Quotient Policy Optimization](ai/rag/arxiv-2609-27833.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.27833v1 Announce Type: new Abstract: Many computations admit several valid execution orders because independent subgoals or disjoint state updates can commute. Reinforcement learning with verifiable rewards usually treats each successful t
   * Tags: `benchmark`, `rag`
@@ -205684,6 +207786,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2605.21312>
 
+* **[FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development](ai/rag/arxiv-2612-06918.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06918v1 Announce Type: new Abstract: General-purpose large language models (LLMs) are beginning to predict biological outcomes directly from sequences and experimental context, yet whether these intrinsic capabilities extend across end-to-
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06918>
+
 * **[Frozen Brain-MRI Foundation Models Are Site Fingerprints](ai/rag/arxiv-2608-10295.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.10295v1 Announce Type: cross Abstract: Frozen foundation-model (FM) embeddings are increasingly used as off-the-shelf brain-MRI representations, on the assumption that they capture anatomy. We audit what they actually encode and find that
   * Tags: `rag`
@@ -205703,6 +207810,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.00447v2 Announce Type: replace Abstract: Can a text-to-3D leaderboard change when every generated scene stays fixed? We audit this question for rendered-image evaluation, where camera settings and caption wording become part of the measure
   * Tags: `benchmark`, `leaderboard`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.00447>
+
+* **[FrugalCube: Compute-Efficient Learned Search from the Rubik's Cube to CNOT Synthesis](ai/rag/arxiv-2612-07292.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07292v1 Announce Type: new Abstract: Existing learned solvers for the Rubik's cube often require about ten seconds or more per cube to find optimal solutions for most random scrambles. This work introduces FrugalCube, a compute-efficient d
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07292>
 
 * **[FrugalEvo: Towards Cost-Aware LLM-Guided Program Evolution](ai/rag/arxiv-2610-03675.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.03675v1 Announce Type: cross Abstract: LLM-guided evolutionary methods, such as AlphaEvolve, have emerged as powerful approaches for challenging computational optimization problems, such as circle packing. However, prior work typically opt
@@ -205813,6 +207925,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.01007v1 Announce Type: new Abstract: Dual-target drug design aims to generate 3D molecules that can simultaneously interact with two target proteins, offering a promising route for discovering polypharmacological compounds against complex
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2608.01007>
+
+* **[Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space](ai/rag/arxiv-2612-07173.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07173v1 Announce Type: cross Abstract: Vision-language reasoning often unfolds through intermediate steps that mix textual reasoning, visual evidence, and cross-modal grounding. Existing latent reasoning methods attempt to move such proces
+  * Tags: `benchmark`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07173>
 
 * **[Fusion-Conditioned Unimodal Learning Improves Multimodal Performance with Missing Modalities](ai/rag/arxiv-2612-05004.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2612.05004v1 Announce Type: cross Abstract: Missing modalities are common in real-world multimodal learning applications. Models therefore need features that support prediction from individual modalities while remaining effective when combined
@@ -206249,6 +208366,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.22691>
 
+* **[Generative Flows via Lifted Gaussian Transport](ai/rag/arxiv-2612-06580.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06580v1 Announce Type: cross Abstract: We propose Lifted Gaussian Transport (LGT), a flow-based generative model whose velocity field is available in closed form and requires only kernel evaluations and linear algebra. Given samples from a
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06580>
+
 * **[Generative Learner for Distributional Causal Effects](ai/rag/arxiv-2503-17894.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2503.17894v4 Announce Type: replace-cross Abstract: We propose a generative learner for estimating conditional average treatment effects and characterizing the full distribution of these effects. The learner takes the form of a multi-head feed-
   * Tags: `rag`
@@ -206288,6 +208410,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.18888v1 Announce Type: new Abstract: Navigation in partially observable environments presents a significant challenge for autonomous agents, requiring effective decision-making with limited sensory information in unknown environments. Beli
   * Tags: `agents`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.18888>
+
+* **[GENESIS: A Genetic Encoding for Simultaneous Genetic Optimisation of Network Service Function Chain Embeddings](ai/rag/arxiv-2512-09318.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2512.09318v2 Announce Type: replace-cross Abstract: Genetic algorithms (GA) have been widely used to address the $\mathcal{NP}$-hard problem of embedding virtualised software network function chains in communication networks. Embedding of these
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2512.09318>
 
 * **[Genotypic Triggers: Exposing Pharmacogenomic Blind Spots via Host-Specific Backdoors in Generative Antimicrobial Peptide Models](ai/rag/arxiv-2608-06779.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.06779v1 Announce Type: cross Abstract: Large Language Models (LLMs) have accelerated drug discovery, particularly in the automated design of antimicrobial peptides (AMPs). However, current validation pipelines for peptide generation models
@@ -206838,6 +208965,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2601.18579>
 
+* **[GRAFT: Graph-Propagated Transduction for Training-Free Cross-Domain Few-Shot Segmentation](ai/rag/arxiv-2612-06722.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06722v1 Announce Type: cross Abstract: Self-supervised Vision Transformers such as DINOv3 learn rich, general-purpose features, yet transferring them to cross-domain few-shot segmentation (CD-FSS) remains difficult. We argue that domain sh
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06722>
+
 * **[GRAFT: Restoring the Missing Sampling Interface in Continuous Diffusion Language Models](ai/rag/arxiv-2610-29136.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2610.29136v1 Announce Type: cross Abstract: Continuous diffusion language models generate a whole sequence in parallel, never drawing a single word at any intermediate step; only the final step turns embeddings into text. Models such as ELF now
   * Tags: `rag`
@@ -207047,6 +209179,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2603.24925v3 Announce Type: replace Abstract: Semantic search in retrieval-augmented generation (RAG) systems is often insufficient for complex information needs, particularly when relevant evidence is scattered across multiple sources, because
   * Tags: `agents`, `benchmark`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2603.24925>
+
+* **[GraphGram: Compressing LLM Input Embeddings with Shared Spelling Graphs](ai/rag/arxiv-2612-07240.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07240v1 Announce Type: cross Abstract: A pretrained language model stores a separate input vector for each token, including tokens that share much of their spelling. We present GraphGram, which reconstructs selected input rows from exact t
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07240>
 
 * **[Graphical-Probabilistic Modeling of Generative Flows in LLM-Native Software Systems](ai/rag/arxiv-2606-15943.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.15943v1 Announce Type: cross Abstract: Engineering LLM-native software remains a challenging and immature field. Current practice is largely exploratory, relying on experimentation and heuristic techniques such as prompting and context eng
@@ -207593,6 +209730,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.29458>
 
+* **[Harness-AD: A Plug-and-Play Evidence Verification Framework for Frozen Anomaly Detectors under Continual Appearance Drift](ai/rag/arxiv-2612-07216.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07216v1 Announce Type: cross Abstract: Industrial anomaly detection on production lines faces continual appearance drift: illumination, imaging conditions, and material batches change, while genuine defects remain rare and often subtle. A
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07216>
+
 * **[Harness-Delta Attribution: Dissecting Gains From Harness Evolution](ai/rag/arxiv-2610-22466.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.22466v1 Announce Type: new Abstract: Harness evolution automatically optimizes the prompts, skills, tools, and orchestration code around a fixed-weight model, offering a way to improve agentic systems without updating model weights. The ag
   * Tags: `agents`, `benchmark`, `models`, `rag`
@@ -207702,6 +209844,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.26886v1 Announce Type: cross Abstract: When asked to describe a medical image that was never attached, frontier vision-language models do not abstain: they confabulate a diagnosis. We show that this confabulation is not random. It is struc
   * Tags: `anthropic`, `benchmark`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2607.26886>
+
+* **[Heat and Mat\'ern Kernels on Matchings](ai/rag/arxiv-2604-14331.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2604.14331v2 Announce Type: replace Abstract: Applying kernel methods to matchings is challenging due to their discrete, non-Euclidean nature. In this paper, we develop a principled framework for constructing geometric kernels that respect the
+  * Tags: `benchmark`, `hackernews`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2604.14331>
 
 * **[Heating in human-HVAC interaction for smart homes: An interdisciplinary overview](ai/rag/arxiv-2609-23508.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.23508v1 Announce Type: cross Abstract: As part of HVAC systems, residential heating provides foundational infrastructure for human habitation in cold weather. However, research on how residents interact with HVAC systems, particularly heat
@@ -208017,6 +210164,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2505.20817v3 Announce Type: replace-cross Abstract: Gradient clipping is widely used in language-model training to control heavy-tailed gradient noise and can improve convergence guarantees over stochastic gradient descent (SGD) under $(L_0,L_1
   * Tags: `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2505.20817>
+
+* **[High-Probability Generalization Analysis of LoRA Training by SGD](ai/rag/arxiv-2612-06649.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06649v1 Announce Type: new Abstract: We study the optimization and generalization of low-rank adaptation (LoRA) when stochastic gradient descent updates both factors simultaneously on a finite training set. Smoothness of the loss in the we
+  * Tags: `hackernews`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06649>
 
 * **[High-probability guarantees for linear accessibility in feature superposition](ai/rag/arxiv-2609-09556.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.09556v3 Announce Type: replace-cross Abstract: Neural networks can leverage feature superposition to encode more concepts than dimensions, but cross-feature interference constrains the linear accessibility of simultaneously active features
@@ -208448,6 +210600,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `meta-ai`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.36221>
 
+* **[How Language Models Make Analogies: Their neurons keep abstract ideas apart from topics](ai/rag/arxiv-2611-07234.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.07234v3 Announce Type: replace-cross Abstract: LLMs organize their neurons to hold abstractions such as the tragedy of the commons apart from the topics they apply to. Systems scientists call them systems archetypes. An ecosystem's collaps
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2611.07234>
+
 * **[How Many Categories Are Enough? Distribution-Free Certification Limits for Few-Shot Anomaly Thresholds](ai/rag/arxiv-2610-00236.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2610.00236v1 Announce Type: new Abstract: Few-shot anomaly detectors are judged by ranking metrics, yet deployment requires an alarm threshold with a controlled false-alarm rate (FAR). We ask how much normal evidence, in images or category unit
   * Tags: `rag`
@@ -208482,6 +210639,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.38917v1 Announce Type: new Abstract: A classifier's conditional accuracy can change while its confidence distribution stays exactly the same. We study the worst-case movement of the reliability relation under covariate shifts that preserve
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.38917>
+
+* **[How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS](ai/rag/arxiv-2612-07608.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07608v1 Announce Type: cross Abstract: Uzbek has open speech corpora, but little is known about how much single-speaker data a modern text-to-speech (TTS) system requires. Fine-tuning the pre-trained flow-matching model F5-TTS is compared
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07608>
 
 * **[How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches](ai/rag/arxiv-2611-34875.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2611.34875v1 Announce Type: cross Abstract: Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether the extra edits are needed, what they are, or where they come from. We introduce De
@@ -209183,6 +211345,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `rag`, `reddit`, `web-crawled`, `youtube`
   * Source URL: <https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators>
 
+* **[Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable](ai/rag/arxiv-2612-06338.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06338v1 Announce Type: new Abstract: In recent years, improving combinatorial optimization with machine learning has become an active area of research and experimentation. The 2-Edge-Connectivity Augmentation problem, which asks for a mini
+  * Tags: `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06338>
+
 * **[Improving Backward Conformal Prediction via Non-Conformity Score Transformation](ai/rag/arxiv-2602-01733.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.01733v3 Announce Type: replace-cross Abstract: Conformal Prediction (CP) provides a statistical framework for uncertainty quantification that constructs prediction sets with coverage guarantees. While CP yields uncontrolled prediction set
   * Tags: `benchmark`, `rag`
@@ -209237,11 +211404,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.24976v1 Announce Type: cross Abstract: We propose an original, end-to-end approach to generate and refine the onboard 3D shape model of irregular small bodies, such as asteroids, using only low-cost Sun sensor eclipse data and coarse a pri
   * Tags: `agents`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.24976>
-
-* **[Improving Randomized Metric Distortion to 2.1441](ai/rag/arxiv-2608-29308.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2608.29308v2 Announce Type: replace-cross Abstract: In metric social choice, voters rank candidates by their distances in an unknown metric space. A voting rule uses these rankings to select a candidate or a lottery over candidates, aiming to m
-  * Tags: `rag`
-  * Source URL: <https://arxiv.org/abs/2608.29308>
 
 * **[Improving RCT-Based Treatment Effect Estimation Under Covariate Mismatch via Calibrated Alignment](ai/rag/arxiv-2603-19186.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.19186v3 Announce Type: replace Abstract: Randomized controlled trials (RCTs) are the gold standard for estimating treatment effects, yet they are often underpowered for detecting effect heterogeneity. Large observational studies (OS) can s
@@ -209747,8 +211909,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `deepmind`, `models`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.17373>
 
-* **[IntelLabs/fastRAG](ai/rag/intellabs-fastrag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements high-performance Retrieval-Augmented Generation (RAG) pipelines optimized for Intel hardware architectures using advanced semantic search and transformer models. * Integrates state-of-the-art neural retrieval and ranking mechanisms, incl
+* **[IntelLabs/fastRAG](ai/rag/intellabs-fastrag.md)** (`framework` | `useful` tier)
+  * Summary: * Provides an optimized Python framework for efficient Retrieval-Augmented Generation (RAG) pipelines leveraging Intel hardware architectures. * Integrates advanced information retrieval and generative components, including ColBERTa, sentence-transfo
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/IntelLabs/fastRAG>
 
@@ -210487,6 +212649,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.30858>
 
+* **[JouleShare: Request-Level Energy Attribution for Batched LLM Serving](ai/rag/arxiv-2608-00026.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2608.00026v2 Announce Type: replace Abstract: Batched LLM serving improves throughput but complicates energy accounting. GPU power telemetry is aggregate, whereas sustainability reporting, chargeback, and workload analysis often require request
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2608.00026>
+
 * **[JourneyFormer: Encoding Airbnb Guest Journey with Sequence Modeling](ai/rag/arxiv-2606-19108.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.19108v1 Announce Type: new Abstract: Sequence modeling has become increasingly popular in recommendation and ranking algorithms, owing to its capacity to model users' historical behaviors and infer user intentions. Despite its theoretical
   * Tags: `models`, `rag`
@@ -210511,6 +212678,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.16023v4 Announce Type: replace-cross Abstract: LLM-as-a-judge has become the dominant paradigm for grading model outputs at scale, yet the same model assigns systematically different scores when its output format changes (e.g., a 1-5 ratin
   * Tags: `benchmark`, `meta-ai`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2605.16023>
+
+* **[Judging chains of thought before they end](ai/rag/arxiv-2612-06454.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06454v1 Announce Type: new Abstract: A reasoning model works through a chain of thought before it answers, and every step it writes costs computation. Serving or training one means deciding when a chain's answer is settled enough to stop,
+  * Tags: `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06454>
 
 * **[Judging the Judges: Confidence and Disagreement in Rubrics as Rewards](ai/rag/arxiv-2610-21179.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.21179v1 Announce Type: new Abstract: Rubrics as Rewards (RaR) extends reinforcement learning to non-verifiable domains by using an LLM judge to score responses against a structured rubric. Prior work has focused on improving the rubric or
@@ -210652,6 +212824,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `meta-ai`, `models`, `openai`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.10144>
 
+* **[KernelClaw: A Multi-Agent Framework for GPU Kernel Optimization with Dual-Memory Mechanisms](ai/rag/arxiv-2603-10085.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2603.10085v3 Announce Type: replace-cross Abstract: Improving GPU kernel efficiency is crucial for efficient AI systems. Recent work has explored leveraging large language models (LLMs) for GPU kernel generation and optimization. However, exist
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2603.10085>
+
 * **[KernelFoundry: Hardware-aware evolutionary GPU kernel optimization](ai/rag/arxiv-2603-12440.md)** (`template` | `useful` tier)
   * Summary: arXiv:2603.12440v2 Announce Type: replace-cross Abstract: GPU kernel optimization challenges LLMs beyond standard coding tasks, as it requires an understanding of hardware architecture, parallel computing optimization strategies, and profiling output
   * Tags: `benchmark`, `models`, `rag`
@@ -210671,6 +212848,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.08173v1 Announce Type: new Abstract: Sparse autoencoder (SAE)-based steering has been widely used to address knowledge conflicts by guiding LLMs to be more faithful to the contextual knowledge. Existing methods usually perform mass steerin
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2609.08173>
+
+* **[Keyword Extraction, and Aspect Classification in Sinhala, English, and Code-Mixed Content](ai/rag/arxiv-2504-10679.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2504.10679v2 Announce Type: replace-cross Abstract: Brand reputation in the banking sector is maintained through insightful analysis of customer opinion on code-mixed and multilingual content. Conventional NLP models misclassify or ignore code-
+  * Tags: `models`, `openai`, `rag`
+  * Source URL: <https://arxiv.org/abs/2504.10679>
 
 * **[Kezek: Splitting Mono Two-Person Conversations into Per-Speaker Tracks for Full-Duplex Dialogue Data](ai/rag/arxiv-2611-16933.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.16933v1 Announce Type: cross Abstract: Full-duplex spoken dialogue models learn turn-taking, overlaps and backchannels from conversations recorded with one channel per speaker, but most available conversational audio is a single mono mix.
@@ -210953,7 +213135,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://python.langchain.com/docs/integrations/document_loaders/>
 
 * **[langchain-ai/langgraph](ai/rag/langchain-ai-langgraph.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a graph-based orchestration framework specifically designed for building stateful, multi-agent LLM applications with cyclic execution support. * Provides fine-grained control over agent state persistence, execution flow, and human-in-the
+  * Summary: * Implements cyclic graph execution topologies specifically designed for building state
   * Tags: `agents`, `github-repo`, `openai`, `python`, `rag`
   * Source URL: <https://github.com/langchain-ai/langgraph>
 
@@ -211272,6 +213454,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.06761>
 
+* **[Lattice $\phi^4$ theory from neural networks](ai/rag/arxiv-2612-07855.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07855v1 Announce Type: cross Abstract: We present the first numerical realization of periodic lattice $\phi^4$ theory in neural network field theory, sampling the full Boltzmann measure in parameter space. In two dimensions, we build field
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07855>
+
 * **[LATTICE: Graph Self-Supervised Learning for Multimodal Spatial Omics Integration](ai/rag/arxiv-2607-14410.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.14410v2 Announce Type: replace Abstract: Spatially resolved omics studies increasingly combine transcriptomic and epigenomic assays, yet downstream analysis is often still performed using single-modality pipelines. We present LATTICE (Late
   * Tags: `benchmark`, `hackernews`, `rag`
@@ -211491,6 +213678,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.21723v2 Announce Type: replace-cross Abstract: This paper studies heterogeneous multi-team collaboration through dynamic robot allocation, where the robots themselves are treated as transferable resources. Leveraging Hamilton's rule from e
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2605.21723>
+
+* **[Learning at and Beyond the Competence Boundary for On-Policy Post-Training](ai/rag/arxiv-2612-06757.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06757v1 Announce Type: cross Abstract: On-policy post-training adapts learning to a model's current behavior, while adaptive curriculum learning adjusts task selection to its evolving competence. Yet adapting responses and selecting from e
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06757>
 
 * **[Learning Beyond Full Imitation: Task-Preserving Knowledge Distillation](ai/rag/arxiv-2609-39338.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2609.39338v1 Announce Type: new Abstract: Knowledge distillation transfers knowledge by encouraging a student to match a teacher's predicted class probabilities. These probabilities express not only confidence in the correct class, but also rel
@@ -211967,6 +214159,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2611.23081>
 
+* **[Learning Token-Population Geometry for Sparse Mixture-of-Experts](ai/rag/arxiv-2612-07026.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07026v1 Announce Type: new Abstract: Routing in sparse mixture-of-experts models governs both token-level computation and each expert's training population. Load balancing regulates expert traffic, not how assigned representations are orga
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07026>
+
 * **[Learning Transferable Policies from Action-free Time Series Through Dynamical Embeddings](ai/rag/arxiv-2610-03065.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.03065v1 Announce Type: new Abstract: Learning control from action-free recordings is challenging because intervention effects are unobserved and policies may exploit errors in reconstructed dynamics. We present a hierarchical model-based r
   * Tags: `rag`
@@ -212367,6 +214564,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2608.28926>
 
+* **[Leviathan: Decoupling Input and Output Representations in Language Models](ai/rag/arxiv-2601-22040.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2601.22040v3 Announce Type: replace-cross Abstract: Many language models use a single matrix for input embedding and output projection. This couples two distinct objectives: token representation and discrimination over a vocabulary. This work i
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2601.22040>
+
 * **[LeVJEPA: Efficient & Scalable Video Pretraining without the Heuristics](ai/rag/arxiv-2608-27395.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2608.27395v1 Announce Type: cross Abstract: Video carries the temporal structure of the physical world, yet learning representations from it has remained computationally expensive: prevailing self-supervised methods either prevent representatio
   * Tags: `benchmark`, `rag`, `youtube`
@@ -212416,6 +214618,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.03077v3 Announce Type: replace-cross Abstract: Reinforcement learning (RL) has emerged as a standard post-training paradigm for shaping large language models (LLMs) into capable agents. In agentic RL, the rollout stage generates trajectori
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.03077>
+
+* **[LIBRA: Runtime Co-Tuning of Batch Size and Parallelism for Time-Efficient LLM Training](ai/rag/arxiv-2611-32008.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.32008v2 Announce Type: replace-cross Abstract: Training large language models (LLMs) requires choosing both a batch size and a parallel configuration. Existing systems make these decisions in isolation, tuning parallelism for throughput an
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.32008>
 
 * **[Librarian Agents: Training LLMs to Curate Long-Context Workspaces that Anticipate Future Queries](ai/rag/arxiv-2610-22273.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.22273v1 Announce Type: new Abstract: Reasoning over long document contexts remains a challenge for large language models (LLMs). Standard retrieval methods are inherently reactive, bottlenecking agents with complex, cross-document reasonin
@@ -212537,6 +214744,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2610.07111>
 
+* **[LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization](ai/rag/arxiv-2612-06880.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06880v1 Announce Type: cross Abstract: LLM-assisted Bayesian optimization (BO) has shown promise for accelerating expensive black-box optimization by leveraging semantic and contextual knowledge that standard BO often ignores. Existing met
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06880>
+
 * **[LIMIT: Less Is More for Instruction Tuning in Text-to-SQL](ai/rag/arxiv-2609-24186.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.24186v1 Announce Type: new Abstract: Large language models have achieved remarkable progress on Text-to-SQL through reasoning-enhanced fine-tuning, yet existing approaches predominantly rely on massive instruction corpora under the assumpt
   * Tags: `benchmark`, `models`, `rag`
@@ -212641,6 +214853,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.10239v1 Announce Type: cross Abstract: Graph-based retrieval can improve multi-hop question answering, but existing approaches often incur high query-time costs and produce diffuse, oversized contexts that reduce generation efficiency. We
   * Tags: `benchmark`, `models`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.10239>
+
+* **[Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery](ai/rag/arxiv-2612-06661.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06661v1 Announce Type: cross Abstract: Bayesian optimisation (BO) can find better molecules and materials from fewer costly experiments, but it ignores what decades of chemical literature already know about which molecular features drive a
+  * Tags: `benchmark`, `meta-ai`, `mistral`, `models`, `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06661>
 
 * **[LiteTopK: Exploiting the Curse of Dimensionality for a Fused Indexer-TopK Kernel in Long-Context Sparse Attention](ai/rag/arxiv-2607-11976.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.11976v3 Announce Type: replace Abstract: Indexer-TopK, the operation to compute the scores and select the top-k candidates, is widely used by sparse attention algorithms in large language models and vector retrieval in recommendation syste
@@ -213117,6 +215334,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.06206>
 
+* **[Loop Corrections in Random Feature Models: Mixed Train-Test Covariances Beyond the Mean Kernel](ai/research/arxiv-2604-12827.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2604.12827v5 Announce Type: replace-cross Abstract: We study how joint fluctuations of the training and test kernels affect fixed-design random feature ridge regression with frozen features. A centered second-order resolvent expansion gives cor
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2604.12827>
+
 * **[Loop-Free Inverse Reinforcement Learning via Sequential Value Recovery with Q-Score Matching](ai/rag/arxiv-2609-38955.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.38955v1 Announce Type: new Abstract: Inverse Reinforcement Learning (IRL) aims to recover a reward function that explains expert demonstrations. Existing IRL methods typically rely on a bi-level optimization procedure that alternates betwe
   * Tags: `benchmark`, `rag`
@@ -213157,10 +215379,20 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.04438>
 
+* **[LoopPrune: Recurrent Pruning for Looped Diffusion Transformers](ai/rag/arxiv-2611-22757.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.22757v3 Announce Type: replace Abstract: Looped diffusion Transformers reuse shared blocks to deepen computation and match larger models with fewer parameters, reducing storage and deployment burdens. Yet repeated attention and MLP computa
+  * Tags: `benchmark`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.22757>
+
 * **[LoopQuant: Accurate and Efficient Post-Training Quantization for Looped Transformers](ai/rag/arxiv-2610-16368.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.16368v1 Announce Type: cross Abstract: Looped Language Models (LoopLMs) improve parameter efficiency by recursively reusing shared Transformer modules, yet their repeated computation over evolving recurrent states poses new challenges for
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.16368>
+
+* **[LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models](ai/rag/arxiv-2611-22728.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.22728v3 Announce Type: replace-cross Abstract: Looped vision-language models (VLMs) deepen computation by reusing shared layers, approaching larger models' capabilities with fewer parameters and easing the storage and deployment burden of
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.22728>
 
 * **[LoRA Scaffolded Policy Optimization (LSPO): A Sampling-Time Low-Rank Scaffold for Recovering Reinforcement-Learning Gradient on Zero-Reward Cliff Prompts](ai/rag/arxiv-2607-27787.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.27787v1 Announce Type: new Abstract: Reinforcement learning from verifiable rewards (RLVR) for mathematical reasoning suffers from a structural blind spot: on "cliff" prompts-those on which every sampled rollout in a group fails-the group-
@@ -213523,7 +215755,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.11288>
 
 * **[malonge/RaGOO](ai/rag/malonge-ragoo.md)** (`tutorial` | `useful` tier)
-  * Summary: * Facilitates genome scaffolding and ordering by aligning high-quality draft assemblies to a reference genome using minimap2. * Deprecated in favor of RagTag, its actively maintained successor for reference-guided genome assembly and correction. * Im
+  * Summary: * Deprecated bioinformatics tool designed for reference-guided genome scaffolding and ordering via minimap2 alignments. * Replaced by its successor repository, RagTag, for ongoing development and support. * Developed in Python for genomic assembly er
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/malonge/RaGOO>
 
@@ -213807,9 +216039,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.15088>
 
-* **[mayooear/ai-pdf-chatbot-langchain](ai/rag/mayooear-ai-pdf-chatbot-langchain.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an AI-powered PDF chatbot agent leveraging LangChain and LangGraph for advanced conversational orchestration and state management in TypeScript. * Utilizes OpenAI integration within a Next.js framework to process, embed, and query unstru
-  * Tags: `agents`, `frontend_ui`, `github-repo`, `openai`, `rag`, `reddit`, `typescript`
+* **[mayooear/ai-pdf-chatbot-langchain](ai/rag/mayooear-ai-pdf-chatbot-langchain.md)** (`tool` | `useful` tier)
+  * Summary: * Implements an AI-powered PDF chatbot agent leveraging LangChain and LangGraph for
+  * Tags: `agents`, `github-repo`, `openai`, `rag`, `reddit`, `typescript`
   * Source URL: <https://github.com/mayooear/ai-pdf-chatbot-langchain>
 
 * **[MCTS Is Counting the Wrong Thing: Learning Exploration Counts for LLM Reasoning](ai/rag/arxiv-2611-22301.md)** (`framework` | `useful` tier)
@@ -213831,6 +216063,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2603.16077v4 Announce Type: replace Abstract: Masked diffusion models (MDM) exhibit superior generalization when learned using a Partial masking scheme (Prime). This approach converts tokens into sub-tokens and models the diffusion process at t
   * Tags: `benchmark`, `meta-ai`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2603.16077>
+
+* **[MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios](ai/rag/arxiv-2603-28130.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2603.28130v2 Announce Type: replace-cross Abstract: We introduce Multilingual Document Parsing Benchmark, the first benchmark for multilingual digital and photographed document parsing. Document parsing has made remarkable strides, yet almost e
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2603.28130>
 
 * **[MDTransformer: A Hardware-Software Co-Design of Mode-Division Photonic Transformer Accelerator with Inverse-Designed Coherent Crossbar](ai/rag/arxiv-2607-26016.md)** (`tutorial` | `useful` tier)
   * Summary: arXiv:2607.26016v1 Announce Type: cross Abstract: Recently, photonic transformer accelerators (PTAs) have successfully achieved significant speedup and energy efficiency improvements over electronic accelerators for expediting Transformer inference.
@@ -214414,6 +216651,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2603.01331>
 
+* **[MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels](ai/rag/arxiv-2612-06667.md)** (`prompt` | `useful` tier)
+  * Summary: arXiv:2612.06667v1 Announce Type: new Abstract: Commercial LLM access increasingly passes through resellers and routing layers, and a client typically cannot be certain which LLM version serves an endpoint: it may serve the advertised version or sile
+  * Tags: `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.06667>
+
 * **[Methodologies for Improving the Quality of AI Tutoring in K-12 Education](ai/rag/arxiv-2608-11259.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.11259v1 Announce Type: cross Abstract: Many AI tutors leverage large language models (LLMs) today. Given that LLMs are opaque black boxes, robust evaluation and live experimentation to measure the impact of every change are essential. We p
   * Tags: `agents`, `benchmark`, `producthunt`, `rag`
@@ -214988,6 +217230,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.16693>
 
+* **[MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents](ai/rag/arxiv-2612-07271.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07271v1 Announce Type: new Abstract: Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07271>
+
 * **[Moby](ai/rag/moby.md)** (`framework` | `useful` tier)
   * Summary: - **Framework Architecture**: Moby is an open framework by Docker for assembling specialized container systems from modular, containerized components (OS, runtime, orchestration, networking, storage, security, etc.) using a "lego set" approach. - **T
   * Tags: `frontend_ui`, `rag`, `web-crawled`
@@ -215377,6 +217624,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.10715v1 Announce Type: cross Abstract: Over the past several years, LLM-powered chatbots and agents have become widely used as a tool for academic writing. LLM-assisted writing can be valuable by removing language barriers but at the same
   * Tags: `agents`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.10715>
+
+* **[MOST: Model Merging via Orthogonal Space Transformation](ai/rag/arxiv-2612-07596.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07596v1 Announce Type: new Abstract: The proliferation of parameter-efficient fine-tuning (PEFT) methods has made it practical to maintain large collections of task-specific adapters built on a shared backbone. Model merging offers a train
+  * Tags: `benchmark`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07596>
 
 * **[MoTE: Mixture of Task Experts for Multi-Task Video Understanding](ai/rag/arxiv-2608-24763.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.24763v1 Announce Type: cross Abstract: Procedural video-language models must solve heterogeneous tasks from the same visual evidence, including action recognition, forecasting, and procedure prediction. Dense transformer decoders share the
@@ -216473,11 +218725,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2607.07855>
 
-* **[NicholasGoh/fastapi-mcp-langgraph-template](ai/rag/nicholasgoh-fastapi-mcp-langgraph-template.md)** (`template` | `useful` tier)
-  * Summary: * Integrates FastAPI, LangGraph, and the Model Context Protocol (MCP) to provide a standardized, scalable architecture for agentic orchestration and tool execution. * Leverages SQLModel for relational database operations alongside Supabase for persis
-  * Tags: `agents`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/NicholasGoh/fastapi-mcp-langgraph-template>
-
 * **[nicknochnack/Llama2RAG](ai/rag/nicknochnack-llama2rag.md)** (`framework` | `useful` tier)
   * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing the Llama 2 70B large language model. * Integrates the LlamaIndex (formerly GPT Index) framework for efficient document indexing, parsing, and context retrieval. * Provided as an
   * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `meta-ai`, `models`, `rag`
@@ -216622,6 +218869,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2506.10911v2 Announce Type: replace Abstract: Training large language models is generally done on clusters containing thousands of accelerators, communicating over a high-bandwidth interconnect. Scaling up these clusters is expensive and can be
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2506.10911>
+
+* **[Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents](ai/rag/arxiv-2612-06375.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interact
+  * Tags: `agents`, `benchmark`, `models`, `openai`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06375>
 
 * **[Non-Coherent Over-the-Air Federated Learning: Protocol, Convergence, and Device Scheduling](ai/rag/arxiv-2609-08312.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.08312v1 Announce Type: cross Abstract: To mitigate the scalability bottleneck in the radio access network (RAN) in federated edge learning (FEEL), over-the-air federated learning (AirFL) exploits waveform superposition over multiple-access
@@ -216812,6 +219064,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.01624v1 Announce Type: cross Abstract: Adapting a language model to a task no longer requires training all of its weights, and a line of parameter-efficient methods has driven the trainable count from billions down to a handful of scalars.
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.01624>
+
+* **[Not Your Average Agent: Play-style Conditioned Decision Transformers](ai/rag/arxiv-2612-07179.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07179v1 Announce Type: new Abstract: Automated playtesting agents can help game designers evaluate balance, difficulty, and player experience by simulating diverse player behaviors. However, many existing reinforcement learning approaches
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07179>
 
 * **[Notes on Fourier-Bessel wavelets](ai/rag/arxiv-2609-26537.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.26537v1 Announce Type: new Abstract: These notes develop the mathematical foundations and construction of a Fourier-Bessel wavelet family inspired by the disk harmonics of Shaqfa et al.[9]. We begin with the relevant properties of Bessel a
@@ -217152,6 +219409,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.05609v1 Announce Type: new Abstract: Multi-teacher on-policy distillation (MOPD) extends on-policy distillation (OPD) to consolidate capabilities from multiple teachers. Although prior work reports near-perfect in-distribution (IND) distil
   * Tags: `agents`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.05609>
+
+* **[On the Geometry of Games and their Solvers](ai/rag/arxiv-2605-29919.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2605.29919v2 Announce Type: replace Abstract: Understanding where learning algorithms converge, cycle, or change behaviour is fundamental to game solving in economics and multi-agent systems. Analytical game taxonomies (e.g., potential, zero-su
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2605.29919>
 
 * **[On the Geometry of Learned Representations in Event-Based Multi-Modal Egomotion Estimation](ai/rag/arxiv-2607-15794.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.15794v1 Announce Type: cross Abstract: Classical approaches to event-based egomotion estimation, including those adopted by the top-performing teams of the ELOPE challenge, rely on geometric optimization frameworks such as contrast maximiz
@@ -217698,8 +219960,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.16774>
 
-* **[opendataloader-project/opendataloader-pdf](ai/rag/opendataloader-project-opendataloader-pdf.md)** (`dataset` | `useful` tier)
-  * Summary: * Provides an open-source Java-based PDF parsing engine specifically designed to convert unstructured documents into AI-ready data formats including JSON, Markdown, and HTML. * Automates PDF accessibility and compliance with PDF/UA and the European A
+* **[opendataloader-project/opendataloader-pdf](ai/rag/opendataloader-project-opendataloader-pdf.md)** (`benchmark` | `useful` tier)
+  * Summary: * High-performance Java-based PDF parser engineered for AI-ready data extraction, Retrieval-Augmented Generation (RAG), and automated PDF accessibility (PDF/UA, EAA). * Provides advanced structural document analysis, including precise bounding-box ex
   * Tags: `github-repo`, `java`, `rag`
   * Source URL: <https://github.com/opendataloader-project/opendataloader-pdf>
 
@@ -217797,6 +220059,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.30493v1 Announce Type: new Abstract: Which pretraining objective yields the best representation for downstream tasks under an information budget? We formalize this problem as a multitask information bottleneck, using a mutual information c
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2610.30493>
+
+* **[Optimal Regret-Inference Tradeoffs in Bandits: A Geometric Characterization](ai/rag/arxiv-2612-06557.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06557v1 Announce Type: new Abstract: In online decision-making problems, regret minimization and uncertainty quantificationvplace competing demands on the same policy: low regret favors near-optimal actions, whereas short confidence interv
+  * Tags: `benchmark`, `hackernews`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06557>
 
 * **[Optimal Reward Shaping: Autonomous Car Parking Case Study](ai/rag/arxiv-2607-23617.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.23617v1 Announce Type: new Abstract: Designing effective reward functions for model-free reinforcement learning under non-holonomic constraints remains a persistent challenge, often resulting in severe local minima such as policy paralysis
@@ -218253,6 +220520,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.37874>
 
+* **[PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution](ai/rag/arxiv-2612-06903.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06903v1 Announce Type: new Abstract: Reliable action execution is increasingly important for task-oriented agents. Therefore, action-conditioned world models (AWMs) have been proposed to predict action outcomes for planning. Unfortunately,
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06903>
+
 * **[Pairton: Iterative Reconstruction of Short-Lived Particles](ai/rag/arxiv-2608-14278.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.14278v2 Announce Type: replace-cross Abstract: We present Pairton, an iterative framework for reconstructing short-lived particles in high-energy collision events. By formulating particle reconstruction as a masked prediction process over
   * Tags: `rag`
@@ -218383,6 +220655,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.16425>
 
+* **[PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL](ai/rag/arxiv-2612-07066.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07066v1 Announce Type: new Abstract: Agent reinforcement learning (RL) for long horizon, multi-turn tool-using agents incurs substantial inference and tool-execution costs. However, not all intermediate steps are equally consequential to t
+  * Tags: `agents`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07066>
+
 * **[Pareto-Informed Smart "Predict, then Optimize" for Multi-Objective Combinatorial Problems](ai/rag/arxiv-2611-23076.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.23076v2 Announce Type: replace Abstract: Many real-world planning applications, from logistics, routing to resource allocation, give rise to optimization problems that need to balance multiple, conflicting objectives. While machine learnin
   * Tags: `rag`
@@ -218452,11 +220729,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2604.20711v3 Announce Type: replace Abstract: AI-assisted consultation can speed large-scale public engagement, but concise summaries may reflect some submissions more closely than others. This paper introduces participatory provenance, a frame
   * Tags: `benchmark`, `hackernews`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2604.20711>
-
-* **[ParticleMedia/RAGTruth](ai/rag/particlemedia-ragtruth.md)** (`dataset` | `useful` tier)
-  * Summary: * Provides a specialized hallucination corpus designed for evaluating and developing trustworthy Retrieval-Augmented Generation (RAG) language models. * Contains token-level annotations to pinpoint factual inaccuracies and hallucinations derived from
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/ParticleMedia/RAGTruth>
 
 * **[Partition, Refine, and Detect: Preserving Novel Category Capacity in Open-Vocabulary Object Detection](ai/rag/arxiv-2611-12976.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.12976v1 Announce Type: cross Abstract: Open-vocabulary object detection (OVD) expects the model trained on base classes to recognize both base and novel classes at inference. Typical methods rely on CLIP-style vision-language embeddings, y
@@ -218822,11 +221094,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.05488v1 Announce Type: new Abstract: Clinical deterioration unfolds through coupled, partially observed trajectories, not a single diagnostic label. We introduce PGP-Clinical-TimeKAN, a trajectory-first framework for joint probabilistic fo
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2609.05488>
-
-* **[pguso/rag-from-scratch](ai/rag/pguso-rag-from-scratch.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a local Retrieval-Augmented Generation (RAG) pipeline from scratch in Node.js using `node-llama-cpp` to eliminate black-box abstractions. * Demonstrates core RAG mechanics including text chunking, vector embedding generation, and vector
-  * Tags: `agents`, `github-repo`, `javascript`, `meta-ai`, `models`, `rag`
-  * Source URL: <https://github.com/pguso/rag-from-scratch>
 
 * **[Phantom Merge: When Your Large Language Model Agents Pick One but Tell You About Another](ai/rag/arxiv-2610-16141.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.16141v1 Announce Type: new Abstract: LLM agents increasingly operate over multiple entities, where reliable response generation requires not only retrieving relevant evidence but also preserving its association with the correct entity. We
@@ -219234,7 +221501,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2602.00593>
 
 * **[pixegami/rag-tutorial-v2](ai/rag/pixegami-rag-tutorial-v2.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline using LangChain, optimized for fully local execution with local Large Language Models (LLMs). * Features dynamic database update mechanisms to handle incremental ingestion and modification
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline leveraging LangChain and entirely local Large Language Models (LLMs) for inference and embeddings. * Incorporates a database update mechanism to dynamically manage, append, and refresh unde
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/pixegami/rag-tutorial-v2>
 
@@ -219337,6 +221604,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.27265v1 Announce Type: new Abstract: Real-time bidding is central to computational advertising, comprising three elements: Supply Side Platform (SSP) selling ad impressions, Demand Side Platform (DSP) bidding for advertisers, and Ad Exchan
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.27265>
+
+* **[Platonic Representations under Lossy Observations: Reliability-Corrected Estimation of Cross-Modal Alignment](ai/rag/arxiv-2611-37526.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.37526v2 Announce Type: replace Abstract: Claims that models trained on different modalities converge to similar representations are usually tested by measuring the alignment between an image and one of its captions. A single caption, howev
+  * Tags: `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.37526>
 
 * **[PLATOS: A Power and Latency-Aware Task-Oriented Scheduling Strategy for Healthcare IoT in Fog Computing](ai/rag/arxiv-2609-07318.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.07318v1 Announce Type: cross Abstract: Healthcare Internet of Things (HIoT) technology is revolutionising the healthcare industry by enabling real-time data collection and analysis for personalised patient care. However, the rapid expansio
@@ -219494,8 +221766,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.15157>
 
 * **[Polymarket/agents](ai/rag/polymarket-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Implements autonomous trading agents designed to execute prediction market strategies programmatically on the Polymarket platform. * Developed entirely in Python to facilitate rapid data ingestion, statistical modeling, and API-driven order executi
-  * Tags: `agents`, `creative_dev`, `github-repo`, `python`, `rag`
+  * Summary: * Implements autonomous trading agents utilizing Python for decentralized prediction markets on Polymarket. * Integrates programmatic order execution and market interaction capabilities directly with the Polymarket protocol. * Leverages artificial in
+  * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/Polymarket/agents>
 
 * **[PolyUQuest: Verifiable Structure-Aware Web RAG over Heterogeneous Graphs](ai/rag/arxiv-2607-08269.md)** (`framework` | `useful` tier)
@@ -220151,6 +222423,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.14912v1 Announce Type: new Abstract: Language models are increasingly used to create synthetic survey samples, also called silicon samples. Decision models are a new class of language models that return a probability for each point of a ra
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2610.14912>
+
+* **[Probe Before You Preach: Conformal Ambiguity Sets and Neuro-Symbolic Counterfactual Probing for Diagnosing Algebraic Misconceptions in Middle School Mathematics](ai/rag/arxiv-2611-14557.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.14557v2 Announce Type: replace-cross Abstract: Distinct mathematical misconception rules can produce the same incorrect answer, making diagnosis from a single response ambiguous. We formalize this algebraic collision and derive a condition
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2611.14557>
 
 * **[Probe, Don't Prompt: A Hidden-State Probe for Metadata Filtering in Multi-Meta-RAG](ai/rag/arxiv-2607-03929.md)** (`prompt` | `useful` tier)
   * Summary: arXiv:2607.03929v2 Announce Type: replace-cross Abstract: Multi-Meta-RAG improves retrieval for multi-hop question answering by filtering a vector store on metadata, specifically the news source and the publication date, which it extracts from each q
@@ -220812,6 +223089,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2602.00704>
 
+* **[QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification](ai/rag/arxiv-2611-36857.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.36857v2 Announce Type: replace-cross Abstract: As LLMs speed up automated Register-Transfer Level (RTL) code generation, verifying that generated designs meet their specs has become a key bottleneck. We present TheoremV, an agentic framewo
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.36857>
+
 * **[QK-Wanda: Coupling Queries and Keys for Unstructured Pruning](ai/rag/arxiv-2610-01554.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.01554v1 Announce Type: new Abstract: Wanda (Sun et al., 2024) prunes large language models by scoring weights independently within each linear projection, although queries and keys interact through dot products. We introduce QK-Wanda, whic
   * Tags: `meta-ai`, `models`, `rag`
@@ -220836,6 +223118,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.21512v1 Announce Type: new Abstract: DeepSearch agents achieve strong performance on complex information-seeking tasks through iterative search and reasoning. However, they often issue intent-misaligned, under-constrained, or redundant sea
   * Tags: `agents`, `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.21512>
+
+* **[Qu-LoRA: Discovering and Overcoming the Frozen-Adapter Bottleneck in LoRA-Based Continual Learning](ai/rag/arxiv-2612-06733.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06733v1 Announce Type: new Abstract: Existing LoRA-based continual learning methods commonly preserve previous knowledge by assigning task-specific adapters and freezing them after each task. While effective for reducing forgetting, this d
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06733>
 
 * **[QUADS: Stabilizing NVFP4 Reinforcement Learning for MoE via QUantization-error Alignment across Dual Sides](ai/rag/arxiv-2607-15810.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.15810v1 Announce Type: new Abstract: Rollout generation is a major bottleneck in Reinforcement Learning (RL) for Mixture-of-Experts (MoE) Large Language Models, motivating low-precision rollout acceleration such as FP8. As an emerging low-
@@ -221172,8 +223459,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2510.08667>
 
-* **[raganwald/raganwald.github.com](ai/rag/raganwald-raganwald-github-com.md)** (`tutorial` | `useful` tier)
-  * Summary: * Serves as the static site source repository for raganwald.com, built using the Jekyll blog-aware static site generator. * Utilizes HTML, Markdown, and custom layouts to manage technical essays, programming tutorials, and software architecture artic
+* **[raganwald/raganwald.github.com](ai/rag/raganwald-raganwald-github-com.md)** (`template` | `useful` tier)
+  * Summary: * Implements personal blog and technical publication infrastructure using the Jekyll static site generator. * Houses Markdown-formatted source content, custom layouts, and HTML templates deployed directly to GitHub Pages. * Archives long-form essays,
   * Tags: `github-repo`, `hackernews`, `html`, `rag`
   * Source URL: <https://github.com/raganwald/raganwald.github.com>
 
@@ -221187,8 +223474,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.22991>
 
-* **[ragnarokoffline/ragnarokoffline.github.io](ai/rag/ragnarokoffline-ragnarokoffline-github-io.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a pre-renewal game client and server resource pack tailored for Ragnarok Online emulation environments. * Integrates compatibility tools and configurations for OpenKore automation frameworks alongside rAthena server architecture. * Utilize
+* **[ragnarokoffline/ragnarokoffline.github.io](ai/rag/ragnarokoffline-ragnarokoffline-github-io.md)** (`tool` | `useful` tier)
+  * Summary: * Provides a curated Pre-Renewal pack tailored for the Ragnarok Online MMORPG ecosystem. * Integrates compatibility features for rAthena private server emulation and OpenKore automation tools. * Hosted via GitHub Pages (`github.io`) to distribute sta
   * Tags: `github-repo`, `html`, `rag`, `scripts`
   * Source URL: <https://github.com/ragnarokoffline/ragnarokoffline.github.io>
 
@@ -221426,6 +223713,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.28351v2 Announce Type: replace-cross Abstract: Reconstructing dynamic 3D scenes from monocular video requires inferring motion from noisy and intermittently visible observations. Long-range tracks provide valuable geometric constraints, bu
   * Tags: `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.28351>
+
+* **[RaZeR: Pushing the Limits of NVFP4 Quantization with Redundant Zero Remapping](ai/rag/arxiv-2501-04052.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2501.04052v4 Announce Type: replace Abstract: The recently introduced 4-bit format, NVFP4, demonstrates remarkable performance and memory benefits for quantized large language model (LLM) inference. However, we observe two types of redundancy i
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2501.04052>
 
 * **[RAZOR: Pruning Replaceable Experts in LLMs](ai/rag/arxiv-2609-30465.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.30465v4 Announce Type: replace Abstract: Mixture-of-experts (MoE) models activate only a few experts per token but store the entire expert pool. Pruning this pool requires identifying experts whose removal preserves model behavior. Routing
@@ -221743,7 +224035,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.12756>
 
 * **[Reconstructing GRACE Terrestrial Water Storage with Spatio-Temporal Graph Neural Networks: An Application to South America](ai/rag/arxiv-2606-23833.md)** (`reference` | `useful` tier)
-  * Summary: arXiv:2606.23833v1 Announce Type: new Abstract: Terrestrial water storage (TWS) integrates snow, soil moisture, surface water, and groundwater and is a key indicator of how climate variability and human activity reshape the global water cycle. The GR
+  * Summary: arXiv:2606.23833v2 Announce Type: replace Abstract: Terrestrial water storage (TWS) integrates snow, soil moisture, surface water, and groundwater and is a key indicator of how climate variability and human activity reshape the global water cycle. Th
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2606.23833>
 
@@ -222058,7 +224350,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2407.04900>
 
 * **[Regularize or Localize: When Training-Time KV-Cache Geometry Pays Under Quantization](ai/rag/arxiv-2607-17019.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2607.17019v1 Announce Type: new Abstract: We study whether \sigreg -- LeJEPA's anti-collapse objective -- can reshape representations during standard autoregressive language-model pretraining, and when the resulting geometry helps \kv-cache qua
+  * Summary: arXiv:2607.17019v2 Announce Type: replace Abstract: We study whether \sigreg -- LeJEPA's anti-collapse objective -- can reshape representations during standard autoregressive language-model pretraining, and when the resulting geometry helps \kv-cache
   * Tags: `models`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2607.17019>
 
@@ -222472,8 +224764,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.28776>
 
-* **[Represented but misread: Post-training changes how language models read out what they represent](ai/rag/arxiv-2611-26584.md)** (`prompt` | `useful` tier)
-  * Summary: arXiv:2611.26584v2 Announce Type: replace-cross Abstract: Does post-training change what a language model represents, or how this representation is read out into an answer? We compared linear probes with the models' own answers, analyzed with signal
+* **[Represented but misread: Post-training changes how language models read out what they represent](ai/rag/arxiv-2611-26584.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2611.26584v3 Announce Type: replace-cross Abstract: Does post-training change what a language model represents, or how this representation is read out into an answer? We compared linear probes with the models' own answers, analyzed with signal
   * Tags: `models`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.26584>
 
@@ -222481,6 +224773,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.12481v1 Announce Type: cross Abstract: Large language models (LLMs) have demonstrated strong reasoning and instruction-following capabilities, making them potentially powerful tools for time-series analysis. However, time series lie outsid
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2606.12481>
+
+* **[Representing Uncertainty in Stochastic Programming Using SPNs](ai/rag/arxiv-2612-07687.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.07687v1 Announce Type: new Abstract: Optimization under uncertainty is often made tractable by sampling: expectations and chance constraints are replaced by sample-average counterparts via scenario expansion, where meeting stronger statist
+  * Tags: `hackernews`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07687>
 
 * **[Reproducible Evaluation of MoE Expert Caching: Replay Semantics, Workload Contamination, and Operating Regimes](ai/rag/arxiv-2608-07911.md)** (`template` | `useful` tier)
   * Summary: arXiv:2608.07911v4 Announce Type: replace Abstract: Mixture-of-Experts (MoE) models have outgrown accelerator memory, and offloading expert weights to host memory is now standard. This makes expert cache management an attractive lever: a policy that
@@ -222521,6 +224818,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2407.18994v2 Announce Type: replace-cross Abstract: We consider the automatic online synthesis of black-box test cases from functional requirements specified as automata for reactive implementations. The goal of the tester is to reach some give
   * Tags: `frontend_ui`, `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2407.18994>
+
+* **[Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking](ai/rag/arxiv-2612-06892.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06892v1 Announce Type: cross Abstract: Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages.
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06892>
 
 * **[ReSAIL: Mitigating Collapse in Iterative Agent Self-Distillation](ai/rag/arxiv-2609-39306.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.39306v1 Announce Type: new Abstract: Iterative self-distillation enables LLM agents to learn from successive deployments, offering a path toward recursive self-improvement (RSI). Yet our experiments with existing methods reveal a collapse
@@ -222751,6 +225053,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.06973v1 Announce Type: new Abstract: We introduce a new context-enriched, multimodal time series forecasting benchmark, TimesX. TimesX contains a wide selection of high-quality real-world time series with diverse domains and textual contex
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.06973>
+
+* **[Rethinking Patient Education as Multi-turn Multi-modal Interaction](ai/rag/arxiv-2604-14656.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2604.14656v2 Announce Type: replace Abstract: Most medical multimodal benchmarks focus on static tasks such as image question answering, report generation, and plain-language rewriting. Patient education is more demanding: systems must identify
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2604.14656>
 
 * **[Rethinking Personalized Reward Modeling for LLMs under Preference Heterogeneity via Group-Debiased Federated Learning](ai/rag/arxiv-2608-01556.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.01556v1 Announce Type: new Abstract: Large language models are increasingly aligned to human preferences via reward modeling, but user preference data are sensitive and often cannot be centralized. Federated learning keeps such data local
@@ -223197,6 +225504,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2606.23927>
 
+* **[Right Answer, Wrong Chain: Aligning Scientific Inference in Document Visual Question Answering](ai/rag/arxiv-2612-07027.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07027v1 Announce Type: new Abstract: Reliable answers about a scientific paper rest on a scientific inference chain, in which a model observes the right regions, reasons over what they show, and concludes. Yet region-level evidence and fre
+  * Tags: `benchmark`, `paper`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07027>
+
 * **[Right In-Place (RiP) Convolution: A Simple, General, and Near-Optimal Strategy for Memory-Efficient CNN Inference](ai/rag/arxiv-2610-00586.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2610.00586v1 Announce Type: new Abstract: Activation memory, not compute, limits CNN inference on constrained hardware such as microcontrollers. Direct in-place convolution removes the dual-buffer cost, but the memory-optimal formulation of Gur
   * Tags: `rag`
@@ -223508,7 +225820,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.16243>
 
 * **[Robustness of Internal Signals for Hallucination Detection in Vision-Language Models](ai/rag/arxiv-2610-27041.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2610.27041v1 Announce Type: cross Abstract: When given an image and a text prompt, vision-language models (VLMs) can produce seemingly sophisticated text responses. However, they are also prone to hallucinate objects in their output, which can
+  * Summary: arXiv:2610.27041v3 Announce Type: replace-cross Abstract: When given an image and a text prompt, vision-language models (VLMs) can produce seemingly sophisticated text responses. However, they are also prone to hallucinate objects in their output, wh
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2610.27041>
 
@@ -223856,6 +226168,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Data Poisoning via AI-Generated Disinformation**: Russian state-backed networks (e.g., Pravda) exploit AI chatbots by flooding them with ~18,000 articles per false claim across 150 multilingual websites, leveraging statistical repetition to manip
   * Tags: `anthropic`, `hackernews`, `openai`, `rag`, `reddit`, `web-crawled`
   * Source URL: <https://cepa.org/article/russian-propaganda-infects-ai-chatbots>
+
+* **[RV-WSP: Forward-Only Weight Editing for Ten-Class Visual Recognition](ai/rag/arxiv-2612-07010.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07010v1 Announce Type: cross Abstract: Can a vision--language model improve its responses on a ten-class recognition task by changing only the ten vocabulary rows that score the class answers? We study Regularized VLM Weight-Space Programm
+  * Tags: `hackernews`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07010>
 
 * **[RxDB - JavaScript Database](ai/rag/rxdb-javascript-database.md)** (`tutorial` | `useful` tier)
   * Summary: - **Local-First NoSQL Database**: RxDB is a client-side JavaScript NoSQL database enabling zero-latency offline queries, real-time sync with any backend (via prebuilt plugins for GraphQL, Firebase, MongoDB, etc., or custom HTTP endpoints), and full o
@@ -224252,6 +226569,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.29992>
 
+* **[Sangam: Efficiently Serving Diffusion LLMs with the AR Stack](ai/research/arxiv-2607-04206.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2607.04206v2 Announce Type: replace-cross Abstract: Diffusion language models (dLLMs) can commit multiple output positions per model invocation, but globally bidirectional attention prevents exact autoregressive (AR) KV caching. Approximate cac
+  * Tags: `hackernews`, `rag`
+  * Source URL: <https://arxiv.org/abs/2607.04206>
+
 * **[sanjeed5 (Sanjeed) · GitHub](ai/rag/sanjeed5-sanjeed-github.md)** (`framework` | `useful` tier)
   * Summary: - **AI Agent Development**: Built production-grade AI agents (Support Copilot, AI Video Agent, GenUI Agent) with 80% resolution rate for enterprise clients, including a NRF 2025/2026 presented retail solution. - **Open Source Contributions**: Major c
   * Tags: `agents`, `hackernews`, `openai`, `rag`, `web-crawled`, `youtube`
@@ -224296,6 +226618,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.23179v1 Announce Type: cross Abstract: Preference optimization (PO) is the standard way to reduce object hallucination in large vision-language models. We find that four public PO checkpoints of LLaVA-1.5-7B also lower object coverage. The
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.23179>
+
+* **[Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction](ai/rag/arxiv-2612-07587.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07587v1 Announce Type: cross Abstract: Vision-language models hallucinate, emitting tokens whose semantics the image does not support. Existing decoding-time corrections rely on brittle contrastive signals and provide no explicit account o
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07587>
 
 * **[Say, Echo, Do: Strategic Narratives and Revealed Positioning in Financial Markets](ai/rag/arxiv-2609-38545.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.38545v1 Announce Type: cross Abstract: Machine-learning signals built from financial text treat what institutions say, and what the media repeat, as evidence about value. But whoever shapes a narrative may be trading against it. We study m
@@ -224476,6 +226803,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.16744v1 Announce Type: new Abstract: Visual content in multimedia systems may be resized, compressed, or re-rendered before it is interpreted by a vision-language model. We study a security failure mode in which these transformations chang
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.16744>
+
+* **[Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models](ai/rag/arxiv-2612-07703.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.07703v1 Announce Type: cross Abstract: Genomic language models (gLMs) capture conservation and sequence grammar and are proposed for crop breeding, but whether their scores reach molecular consequences or complex traits is largely untested
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07703>
 
 * **[SCALE: Scientific Concept Aggregation via LLMs and Embeddings for Fine-Grained Taxonomy Extension](ai/rag/arxiv-2608-07254.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.07254v1 Announce Type: cross Abstract: The increasing specialization of scientific research challenges existing classification systems, which provide effective representations of broad disciplines and research topics but often fail to capt
@@ -224797,6 +227129,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.14772>
 
+* **[SCP-NL2TL: Selective Conformal Prediction with Semantic Verification for Natural Language to Temporal Logic Specifications](ai/rag/arxiv-2608-05439.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2608.05439v2 Announce Type: replace Abstract: Translating natural language instructions into machine-interpretable formal specifications enables robots and autonomous systems to plan, reason, and formally verify their behavior. However, existin
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2608.05439>
+
 * **[ScrapMem: A Bio-Inspired Framework for On-Device Personalized Agent Memory via Optical Forgetting](ai/rag/arxiv-2605-03804.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.03804v3 Announce Type: replace Abstract: Long-term personalized memory for LLM agents is challenging on resource-limited edge devices because multimodal histories grow continually and are costly to store. To address this challenge, we prop
   * Tags: `agents`, `rag`
@@ -224988,7 +227325,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/SecurityClaw/SecurityClaw>
 
 * **[SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems](ai/rag/arxiv-2612-01625.md)** (`benchmark` | `useful` tier)
-  * Summary: arXiv:2612.01625v2 Announce Type: replace-cross Abstract: Large language models (LLMs) trained on chain of thoughts (CoT) of simpler problems often struggle with harder problems that require extrapolating familiar reasoning steps to longer horizons.
+  * Summary: arXiv:2612.01625v3 Announce Type: replace-cross Abstract: Large language models (LLMs) trained on chain of thoughts (CoT) of simpler problems often struggle with harder problems that require extrapolating familiar reasoning steps to longer horizons.
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2612.01625>
 
@@ -225081,6 +227418,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.27678v1 Announce Type: new Abstract: Offline goal-conditioned reinforcement learning (GCRL) often uses trajectory structure for future-goal sampling and multi-step targets, yet logged trajectories may be partitioned for administrative reas
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.27678>
+
+* **[Segment Anything in 2 Bits: Quantization-Aware Training for Promptable Segmentation](ai/rag/arxiv-2506-09782.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2506.09782v3 Announce Type: replace-cross Abstract: Segment Anything Models (SAM) are being rapidly adopted in applications such as visual inspection, making efficient deployment without loss of their capabilities increasingly important. To dat
+  * Tags: `models`, `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2506.09782>
 
 * **[SegmentAnyTreeV2: Scaling Transformer-Based Tree Instance Segmentation Across Sensors, Platforms, and Forests](ai/rag/arxiv-2606-08206.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.08206v2 Announce Type: replace-cross Abstract: We present SegmentAnyTreeV2, a sensor- and platform-agnostic framework for semantic and instance segmentation of forest point clouds. The model combines a serialization-based Point Transformer
@@ -225191,6 +227533,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.26370v1 Announce Type: cross Abstract: We propose a self-adaptive online learning for control method for tracking unknown target dynamics. The target dynamics can exhibit switching behavior, particularly, a mixture of structured, random, a
   * Tags: `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.26370>
+
+* **[Self-Adaptive Online Continual Learning with Certified Timeliness on Embedded GPUs](ai/rag/arxiv-2612-07583.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07583v1 Announce Type: cross Abstract: Online continual learning (OCL) lets safety-critical autonomous embedded systems adapt to environments that shift faster than fleet-trained models or cloud round-trips can follow. Perception must meet
+  * Tags: `agents`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07583>
 
 * **[Self-Augmenting Retrieval for Diffusion Language Models](ai/rag/arxiv-2606-06474.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.06474v2 Announce Type: replace-cross Abstract: Diffusion language models generate text by iteratively denoising an entire response in parallel, holding a noisy draft of the answer at every step. We show that these intermediate states surfa
@@ -225517,6 +227864,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.03142>
 
+* **[Sensitivity-aware Digital Twins for CO2 Plume Monitoring under Rock-Physics Uncertainty](ai/rag/arxiv-2612-06660.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06660v1 Announce Type: cross Abstract: Reliable geological carbon storage requires accurate monitoring of subsurface CO2 plume evolution to ensure long-term containment and storage integrity. While time-lapse seismic imaging is central to
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06660>
+
 * **[Sensory-Aware Sequential Recommendation via Review-Distilled Representations](ai/rag/arxiv-2603-02709.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.02709v4 Announce Type: replace-cross Abstract: Sequential recommenders learn behavioral patterns from item identifiers, while the experiential properties that users describe in reviews, such as how products look, feel, smell, taste, or sou
   * Tags: `benchmark`, `rag`, `youtube`
@@ -225533,7 +227885,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.23388>
 
 * **[sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2](ai/rag/huggingface-sentence-transformers-paraphrase-multilingual-minilm-l12-v2.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (Likes: 1400, Downloads: 23545051)
+  * Summary: Trending Hugging Face model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (Likes: 1400, Downloads: 23610998)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/sentence-transformers/paraphrase-multilingual-minilm-l12-v2>
 
@@ -225566,6 +227918,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.06409v1 Announce Type: cross Abstract: Speech language models are increasingly evaluated on paralinguistic tasks by the accuracy of prompted answers, but answer accuracy combines failures at different stages of the audio-to-answer computat
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2608.06409>
+
+* **[Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models](ai/rag/arxiv-2612-07723.md)** (`dataset` | `useful` tier)
+  * Summary: arXiv:2612.07723v1 Announce Type: cross Abstract: Masked diffusion language models corrupt text by replacing tokens with a mask symbol, and in the standard formulation every token is masked with the same probability. Several methods make that probabi
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07723>
 
 * **[Seq-Flow: Efficient Probabilistic Forecasting with Self-Rollout Error Control](ai/rag/arxiv-2610-10440.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.10440v1 Announce Type: new Abstract: Many scientific forecasting tasks require updating a distribution over future trajectories as new observations arrive. Conventional diffusion and flow models generate each forecast from Gaussian noise,
@@ -225827,6 +228184,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.21695>
 
+* **[ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics](ai/rag/arxiv-2612-07106.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07106v1 Announce Type: cross Abstract: Large Vision-Language Models (LVLMs) are vulnerable to evolving jailbreak attacks, which bypass their safety alignment and pose significant security threats. Existing defenses primarily modify the tar
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07106>
+
 * **[Shiva-DiT: Residual-Based Differentiable Top-$k$ Selection for Efficient Diffusion Transformers](ai/rag/arxiv-2602-05605.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.05605v2 Announce Type: replace-cross Abstract: Diffusion Transformers (DiTs) are costly at high resolution because self-attention scales quadratically with token sequence length. Existing pruning methods do not jointly provide end-to-end l
   * Tags: `rag`
@@ -225851,6 +228213,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.25282v1 Announce Type: new Abstract: Mixed-Integer Linear Programming (MILP) is a fundamental optimization paradigm in combinatorial optimization and has been widely applied across real-world domains. Due to its NP-hard nature, obtaining o
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.25282>
+
+* **[ShuffleSnap: strided windowed exact reassignment for point-to-grid layout](ai/rag/arxiv-2612-06808.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06808v1 Announce Type: new Abstract: Giving each point of a 2D embedding its own grid cell with the least total squared displacement is a linear assignment problem too large for dense solvers at $10^5$ points. ShuffleSnap, inspired by Shel
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06808>
 
 * **[ShutdownMod: Turning Any Trajectory into a Shutdown Evaluation](ai/rag/arxiv-2610-35486.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.35486v1 Announce Type: cross Abstract: Theory and experiments suggest that capable AI agents may resist shutdown. Existing shutdown evaluations are informative but limited in coverage and vulnerable to evaluation awareness. We introduce Sh
@@ -226332,6 +228699,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`, `paper`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2506.04147>
 
+* **[Slaying the Hydra: Interaction-Aware Circuit Discovery in Language Models](ai/rag/arxiv-2610-04017.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2610.04017v2 Announce Type: replace-cross Abstract: Localizing behavior to individual components of a language model is a central goal of mechanistic interpretability. However, scoring components one at a time misses context-dependent effects t
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2610.04017>
+
 * **[SLDBench v2: Active Scaling Law Discovery](ai/rag/arxiv-2610-16297.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.16297v1 Announce Type: cross Abstract: Scaling laws predict large-model performance from small experiments, but finding a reliable law itself requires costly experiments. SLDBench tests whether language-model agents can discover scaling la
   * Tags: `agents`, `rag`
@@ -226406,6 +228778,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.02324v1 Announce Type: cross Abstract: Foundation multimodal large language models are designed to support a broad spectrum of capabilities across diverse domains. Multi-teacher on-policy distillation (MOPD) provides an effective framework
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.02324>
+
+* **[SLUM-i: Semi-Supervised Learning for Urban Mapping of Informal Settlements](ai/research/arxiv-2602-04525.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.04525v4 Announce Type: replace-cross Abstract: Maps of informal settlements (slums) support urban planning, but segmenting them in satellite imagery requires pixel-level labels, which take local knowledge to draw and exist for few cities.
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2602.04525>
 
 * **[SMA: Who Said That? Auditing Membership Leakage in Semi-Black-box RAG Controlling](ai/rag/arxiv-2508-09105.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2508.09105v3 Announce Type: replace Abstract: Retrieval-Augmented Generation (RAG) and its Multimodal Retrieval-Augmented Generation (MRAG) significantly improve the knowledge coverage and contextual understanding of Large Language Models (LLMs
@@ -226827,6 +229204,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.29317>
 
+* **[SpatialCell-JEPA: do pathology foundation-model cell embeddings already encode neighborhood context?](ai/rag/arxiv-2612-06501.md)** (`benchmark` | `useful` tier)
+  * Summary: arXiv:2612.06501v1 Announce Type: new Abstract: A cell in tissue is best understood in its spatial context. We set out to use that context to improve cell typing in hematoxylin and eosin (H&amp;E) images. Borrowing the prediction objective of joint-e
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06501>
+
 * **[SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning](ai/rag/arxiv-2606-13673.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.13673v1 Announce Type: cross Abstract: Spatial reasoning, the ability to determine where objects are, how they relate, and how they move in 3D, remains a fundamental challenge for vision-language models (VLMs). Tool-augmented agents attemp
   * Tags: `agents`, `benchmark`, `rag`
@@ -227040,6 +229422,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2511.16681v3 Announce Type: replace-cross Abstract: Vector databases (VecDBs) are increasingly deployed in retrieval-augmented generation (RAG) pipelines where query processing and document ingestion occur concurrently. The index layer needs to
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2511.16681>
+
+* **[Spike Hijacking in Late-Interaction Retrieval](ai/rag/arxiv-2604-05253.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2604.05253v2 Announce Type: replace-cross Abstract: Late-interaction retrievers score a document with hard maximum similarity (MaxSim): each query token keeps only its best-matching document patch. We study how this rule shapes training and wha
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2604.05253>
 
 * **[Spike-Aware INT8 Execution for Spiking Language Models on Commodity CPUs](ai/rag/arxiv-2606-03026.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.03026v2 Announce Type: replace-cross Abstract: Binary spike activations allow a language-model runtime to read only active weight columns and replace multiplications by weight sums. We implement this execution strategy in C++ for an 874M-p
@@ -227261,6 +229648,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `github-repo`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/stackitcloud/rag-template>
 
+* **[StaDy: Factorizing the World into Static and Dynamic via Likelihood Matching](ai/rag/arxiv-2612-07632.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07632v1 Announce Type: new Abstract: Latent action models (LAMs) aim to learn compact representations of state transitions directly from visual observations, but they suffer from a fundamental ambiguity: the latent code can encode target-s
+  * Tags: `rag`, `youtube`
+  * Source URL: <https://arxiv.org/abs/2612.07632>
+
 * **[Stageboost: Recommending Signals Based on Counterfactual Estimation](ai/rag/arxiv-2608-27366.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.27366v1 Announce Type: cross Abstract: Signals are short textual or visual snippets displayed on the eBay View-Item (VI) page, providing additional, contextual information for users about the viewed item. The aim of displaying these signal
   * Tags: `paper`, `rag`
@@ -227360,6 +229752,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2604.19635v2 Announce Type: replace-cross Abstract: While generative models have set new benchmarks for Target Speaker Extraction (TSE), their inherent reliance on global context precludes deployment in real-time applications. Direct adaptation
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2604.19635>
+
+* **[STaT: Resolving Shape Distortion in Non-Stationary Time Series via Tri-Modal Synergy](ai/rag/arxiv-2605-25943.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.25943v2 Announce Type: replace Abstract: Recent research in time series forecasting frequently investigates the integration of textual and visual modalities with numerical models to better navigate non-stationary environments. Despite deli
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2605.25943>
 
 * **[State-Matched Sequence Conformal Prediction](ai/rag/arxiv-2610-19484.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.19484v1 Announce Type: cross Abstract: Sequential conformal prediction needs to decide which past errors should calibrate uncertainty for the current target. Recency and online error feedback are useful when recent observations remain rele
@@ -227630,6 +230027,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.23334v1 Announce Type: cross Abstract: Stochastic reconfiguration (SR) is the standard optimizer for neural quantum states (NQS), but modern NQS often have far more parameters than Monte Carlo samples. We show that in this regime the diago
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.23334>
+
+* **[Stochastic threshold sampling of exponential family activations and their gradients for efficient in-memory computing and learning](ai/rag/arxiv-2612-06739.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06739v1 Announce Type: cross Abstract: We present a stochastic computing framework to efficiently implement nonlinear neuron activations in mixed-signal hardware using a sampled bipolar state drawn by comparing neuron preactivations to a n
+  * Tags: `frontend_ui`, `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06739>
 
 * **[STOCK-JEPA: Prior-Anchored Latent Revision Representation Learning in Equity Markets](ai/rag/arxiv-2610-07006.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.07006v1 Announce Type: new Abstract: Learning effective representations helps characterize the structure and dynamics of equity markets from financial data with a low signal-to-noise ratio. Black-box deep models can capture complex pattern
@@ -228212,7 +230614,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.16617>
 
 * **[SylphAI-Inc/GithubChat](ai/rag/sylphai-inc-githubchat.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture tailored for downloading and querying local GitHub repository codebases. * Built entirely in Python to facilitate seamless parsing, embedding, and contextual retrieval of source code fi
+  * Summary: * Implements a practical Retrieval-Augmented Generation (RAG) pipeline specifically designed for downloading and querying GitHub repositories locally via conversational interfaces. * Utilizes Python for backend processing, repository ingestion, vecto
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/SylphAI-Inc/GithubChat>
 
@@ -228535,6 +230937,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.03699v4 Announce Type: replace Abstract: Persistent memory helps long-term agents retain knowledge, yet a single update error can repeatedly distort future retrieval and reasoning. Most existing systems reduce memory updating to a binary W
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.03699>
+
+* **[TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md)** (`framework` | `useful` tier)
+  * Summary: * Provides cloud-agnostic, hands-on Python tutorials and autograded lessons spanning deep learning, machine learning, and MLOps across multiple execution environments (Colab, Kaggle, Binder, Jupyter). * Implements advanced production architectures in
+  * Tags: `agents`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials>
 
 * **[TART: A Modular Tool for Technique-Aware Audio-to-Tablature Guitar Transcription](ai/rag/arxiv-2609-11904.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.11904v1 Announce Type: new Abstract: Automatic Music Transcription (AMT) for guitar remains limited by three challenges: existing systems often fail to capture expressive techniques such as slides, bends, and percussive hits; they often as
@@ -229330,6 +231737,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2610.20456>
 
+* **[The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF](ai/rag/arxiv-2605-29491.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.29491v4 Announce Type: replace Abstract: Large Language Models (LLMs) are increasingly deployed in agentic and retrieval-augmented generation (RAG) systems, where they must execute user-specified tasks over externally provided reference te
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2605.29491>
+
 * **[The Curvature of Regret in Contextual Linear Optimization](ai/rag/arxiv-2610-01980.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.01980v1 Announce Type: new Abstract: Decision-focused learning for linear optimization is complicated by the discontinuity of the optimizer, where small cost errors may leave the decision unchanged or move it to a different vertex. We show
   * Tags: `rag`
@@ -229615,6 +232027,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2605.07979>
 
+* **[The Manifold-Index Model: provably and efficiently avoiding the statistical and computational curse of dimensionality](ai/rag/arxiv-2611-20275.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.20275v2 Announce Type: replace-cross Abstract: We study regression with $p$-dimensional responses and predictors filling a tube around an unknown $m$-dimensional manifold $\mathcal{M}\subset\mathbb{R}^D$. The mean response is $F=f\circ\Pi_
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2611.20275>
+
 * **[The Many Morals of AI: The cautionary bias of North American news narratives in global perspective](ai/rag/arxiv-2610-18573.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.18573v1 Announce Type: cross Abstract: The stories told about artificial intelligence (AI) play a central role in shaping public understanding, policy debates, and expectations about technological change. News media are especially influent
   * Tags: `hackernews`, `rag`
@@ -229624,6 +232041,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.22800v3 Announce Type: replace-cross Abstract: Ordinary training optimises the task loss and then stops. It never pays for internal representation energy: Jacobians can stay large in directions that never helped the label, so even small la
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2605.22800>
+
+* **[The Metanym Game: An LLM Benchmark Without Ground Truth That Rises With the Models It Measures](ai/research/arxiv-2606-21008.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.21008v5 Announce Type: replace-cross Abstract: Benchmarks for language models usually rest on a ground truth fixed in advance: answer keys, labels or human panels. The metanym game needs none; it is self-contained. It is a word game for la
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2606.21008>
 
 * **[The Mirage of Calibrated Confidence: Trajectory-Independence of Verbalized Confidence in Vision-Language Models](ai/rag/arxiv-2609-18453.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.18453v1 Announce Type: new Abstract: A calibrated Vision-Language Model (VLM) can repeatedly self-correct, say "Wait, I should recheck," arrive at the wrong answer, and still report high confidence. We find that this occurs because verbali
@@ -229954,6 +232376,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.00969v1 Announce Type: cross Abstract: We present the zbMATH Open Knowledge Graph, a large-scale RDF knowledge graph (KG) covering more than 250 years of mathematical scholarship. Unlike existing scholarly knowledge graphs that primarily c
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.00969>
+
+* **[The-Swarm-Corporation/Multi-Agent-RAG-Template](ai/rag/the-swarm-corporation-multi-agent-rag-template.md)** (`template` | `useful` tier)
+  * Summary: * Implements a collaborative multi-agent architecture using frameworks like AutoGen, CrewAI, and LangChain to process and analyze documents through Retrieval-Augmented Generation (RAG). * Integrates vector database backends including ChromaDB, Pineco
+  * Tags: `agents`, `anthropic`, `github-repo`, `openai`, `python`, `rag`
+  * Source URL: <https://github.com/The-Swarm-Corporation/Multi-Agent-RAG-Template>
 
 * **[The-Vibe-Company/quivr](ai/rag/the-vibe-company-quivr.md)** (`framework` | `useful` tier)
   * Summary: - **Modular RAG Framework**: Quivr is an opinionated Retrieval-Augmented Generation (RAG) framework designed for seamless GenAI integration into applications, supporting customization for LLMs (e.g., GPT4, Groq, Llama) and vector stores (e.g., PGVect
@@ -230885,6 +233312,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2607.08400>
 
+* **[TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift](ai/rag/arxiv-2612-06351.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in in
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06351>
+
 * **[TRACE: Deployable Tree-Relational Structure Enhancement for Oncology LLMs](ai/rag/arxiv-2609-35810.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.35810v1 Announce Type: cross Abstract: Large language models are increasingly used in oncology applications, but their predictions are often weakly grounded in explicit medical structure. We present TRACE, a deployable tree-relational enha
   * Tags: `benchmark`, `models`, `rag`
@@ -230894,6 +233326,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.07767v1 Announce Type: new Abstract: Reinforcement learning (RL) for post-training large language models (LLMs) incurs substantial computation and memory overhead during rollout generation, which motivates low-precision rollout for efficie
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.07767>
+
+* **[TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference](ai/rag/arxiv-2611-34954.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.34954v2 Announce Type: replace Abstract: Agentic large language models equipped with many tools spend most of their KV cache on tool schemas, and this schema-dominated portion sets the practical compression ceiling. Existing compression me
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2611.34954>
 
 * **[TRACE: Trajectory Aware Reasoning for Multi-Turn Adversarial Conversation Evaluation](ai/rag/arxiv-2608-15594.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.15594v1 Announce Type: new Abstract: Multi-turn jailbreak attacks have emerged as a critical safety threat to LLMs, as harmful objectives are decomposed across a sequence of apparently benign turns to bypass guardrails. Existing defenses l
@@ -230944,6 +233381,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.21425v1 Announce Type: new Abstract: Zero-shot time-series forecasting (TSF) is often described as forecasting without target-specific parameter updates, but that training-status condition does not specify what evidence the system may use.
   * Tags: `benchmark`, `leaderboard`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.21425>
+
+* **[Tracing What LoRA Learns in Continual Biomedical Vision-Language Adaptation](ai/rag/arxiv-2612-07248.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07248v1 Announce Type: cross Abstract: Continual biomedical vision-language models must acquire new imaging tasks even after earlier patient images become unavailable. Task-specific prompts, adapters, and experts can isolate interference,
+  * Tags: `models`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07248>
 
 * **[Tracking large chemical reaction networks and rare events by neural networks](ai/rag/arxiv-2512-10309.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2512.10309v3 Announce Type: replace-cross Abstract: Chemical reaction networks are widely used to model stochastic dynamics in biophysical processes. Their exact probabilistic description via the chemical master equation becomes intractable for
@@ -232403,6 +234845,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.17914>
 
+* **[Value-Aware Stochastic KV Cache Eviction for Reasoning Models](ai/rag/arxiv-2606-03928.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.03928v2 Announce Type: replace Abstract: Reasoning models improve accuracy through extended chains of thought, but their long outputs create a memory and compute bottleneck. KV cache eviction methods reduce this cost by evicting unimportan
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2606.03928>
+
 * **[Value-Rich, Differently Organized: Measuring Value Expression and Organization in AI-Generated Debates](ai/rag/arxiv-2610-28604.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.28604v1 Announce Type: new Abstract: Current evaluation of LLM-generated debate largely focuses on argumentative quality, leaving the value structure of generated arguments underexamined. We introduce a diagnostic metric framework for comp
   * Tags: `benchmark`, `rag`
@@ -232463,8 +234910,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `meta-ai`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.15498>
 
-* **[VC-Dimension and Generalization in Geometric Machine Learning with Applications to Active Learning](ai/rag/arxiv-2611-13337.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2611.13337v1 Announce Type: cross Abstract: We compute the VC-dimension of metric ball classifiers in the model spaces of Riemannian geometry (Euclidean, spherical, hyperbolic) and present upper and lower bounds on the VC-dimension of metric ba
+* **[VC-Dimension of Distance-Ball Classifiers in Geometric Machine Learning](ai/rag/arxiv-2611-13337.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2611.13337v2 Announce Type: replace-cross Abstract: We compute the VC-dimension of metric ball classifiers in the model spaces of Riemannian geometry (Euclidean, spherical, hyperbolic) and present upper and lower bounds on the VC-dimension of m
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2611.13337>
 
@@ -232538,8 +234985,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.22961>
 
-* **[vercel-labs/ai-sdk-preview-rag](ai/rag/vercel-labs-ai-sdk-preview-rag.md)** (`template` | `useful` tier)
-  * Summary: * Implements a retrieval-augmented generation (RAG) architecture using the Vercel AI SDK and Next.js. * Utilizes TypeScript for end-to-end type safety across embedding generation, vector search, and LLM completion pipelines. * Designed as a template
+* **[vercel-labs/ai-sdk-preview-rag](ai/rag/vercel-labs-ai-sdk-preview-rag.md)** (`framework` | `useful` tier)
+  * Summary: * Implements a retrieval-augmented generation (RAG) architecture using TypeScript and the Vercel AI SDK. * Integrated with Next.js to provide server-side retrieval and client-side conversational UI components. * Designed for rapid prototyping of cont
   * Tags: `frontend_ui`, `github-repo`, `rag`, `typescript`
   * Source URL: <https://github.com/vercel-labs/ai-sdk-preview-rag>
 
@@ -232918,6 +235365,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.37287>
 
+* **[VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling](ai/rag/arxiv-2612-07534.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07534v1 Announce Type: new Abstract: Multi-teacher on-policy distillation transfers complementary capabilities from domain-specialized large language model teachers into a single student. However, existing hard-routing methods supervise ea
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07534>
+
 * **[VISTA: Scale-Aware Visual Navigation via Action History Conditioning](ai/rag/arxiv-2606-17294.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.17294v1 Announce Type: cross Abstract: Vision Navigation Foundation Models (VNMs) promise end-to-end learned navigation policies capable of zero-shot deployment across diverse embodiments and environments. To maintain generality, many visi
   * Tags: `rag`
@@ -232998,8 +235450,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `meta-ai`, `models`, `openai`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.03095>
 
-* **[vivy-yi/rag-tutorial](ai/rag/vivy-yi-rag-tutorial.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides a comprehensive, 4-module, 20-chapter technical curriculum spanning RAG fundamentals, advanced retrieval strategies, and production deployment using LangChain. * Includes 17 executable Jupyter Notebooks demonstrating end-to-end implementat
+* **[vivy-yi/rag-tutorial](ai/rag/vivy-yi-rag-tutorial.md)** (`framework` | `useful` tier)
+  * Summary: * Provides a comprehensive, 20-chapter technical curriculum across 4 distinct modules spanning foundational RAG concepts to production deployment. * Includes 17 practical Jupyter Notebooks utilizing frameworks like LangChain and various vector databa
   * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/vivy-yi/rag-tutorial>
 
@@ -233074,7 +235526,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.37062>
 
 * **[vstorm-co/full-stack-ai-agent-template](ai/rag/vstorm-co-full-stack-ai-agent-template.md)** (`template` | `essential` tier)
-  * Summary: * Implements a full-stack architecture pairing a Python-based FastAPI backend with a TypeScript Next.js/React frontend, supporting real-time communication via WebSockets and streaming responses. * Integrates advanced AI orchestration frameworks and R
+  * Summary: * Combines a Python-based FastAPI backend utilizing CrewAI, LangChain, LangGraph, and Pydantic-AI with a Next.js and TypeScript frontend. * Implements core production-ready AI capabilities including real-time streaming via WebSockets, Retrieval-Augme
   * Tags: `agents`, `frontend_ui`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/vstorm-co/full-stack-ai-agent-template>
 
@@ -233513,6 +235965,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `leaderboard`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.05663>
 
+* **[What Makes a Wrong Click? An Empirical Analysis of Decision Reliability and Failure Detection in GUI Agents](ai/rag/arxiv-2612-06972.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.06972v1 Announce Type: new Abstract: Graphical user interface (GUI) agents interact with applications to complete user tasks, but incorrect clicks can propagate errors through subsequent decisions. We study click-decision reliability befor
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.06972>
+
 * **[What Makes Adversarial Examples Transfer Across Deepfake Detectors?](ai/rag/arxiv-2609-10002.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.10002v2 Announce Type: replace-cross Abstract: Deepfake detectors remain vulnerable to transfer-based black-box attacks, in which adversarial examples are generated on a source surrogate model and transferred to a target model, unknown to
   * Tags: `benchmark`, `rag`
@@ -233681,6 +236138,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.16039v1 Announce Type: cross Abstract: Multi-agent LLM systems (MALS) introduce a privacy-leakage problem that conventional sensitivity-based defenses miss, since information disclosed to one authorized agent can propagate through routine
   * Tags: `agents`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.16039>
+
+* **[When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction](ai/rag/arxiv-2612-07780.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07780v1 Announce Type: new Abstract: Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibili
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07780>
 
 * **[When AI Generates Covariates: Causal Typing and Estimand Drift in Sequential Experiments](ai/rag/arxiv-2609-17772.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.17772v1 Announce Type: cross Abstract: AI-generated covariates from notes, conversations, images, and wearable streams can change the causal question when their roles are left unspecified. A generated feature may represent a treatment vers
@@ -234501,6 +236963,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.14530v1 Announce Type: cross Abstract: Multi-robot systems (MRS) offer significant advantages over single-robot platforms by enabling information sharing and coordination for different tasks in complex environments. However, reliable coope
   * Tags: `benchmark`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2610.14530>
+
+* **[Whose CLIP Is It Anyway? Watermarking Contrastive Vision-Language Models via Prompt Preferences](ai/rag/arxiv-2612-07253.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2612.07253v1 Announce Type: cross Abstract: The need for model-level ownership verification grows as checkpoints are fine-tuned, distilled, and republished beyond their provider's control. For vision-language models such as Contrastive Language
+  * Tags: `openai`, `rag`
+  * Source URL: <https://arxiv.org/abs/2612.07253>
 
 * **[Why Can't I See My Clusters? A Precision-Recall Approach to Dimensionality Reduction Validation](ai/rag/arxiv-2509-04222.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2509.04222v2 Announce Type: replace Abstract: Dimensionality Reduction (DR) is widely used for visualizing high-dimensional data, often with the goal of revealing expected cluster structure. However, such a structure may not always appear in th

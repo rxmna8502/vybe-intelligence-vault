@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/Agentic-LanggraphCrash-course
-collected_at: '2026-12-07T14:03:43.048275+05:30'
+collected_at: '2026-12-08T07:52:23.925392+05:30'
 published_at: '2026-12-02T18:45:29Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-06-18T17:08:17Z'
 pushed_at: '2025-08-02T11:48:08Z'
 resource_id: github:krishnaik06/agentic-langgraphcrash-course
-first_seen: '2026-12-07T14:03:43.048275+05:30'
-last_seen: '2026-12-07T14:03:43.048275+05:30'
-last_checked: '2026-12-07T14:03:43.048275+05:30'
+first_seen: '2026-12-08T07:52:23.925392+05:30'
+last_seen: '2026-12-08T07:52:23.925392+05:30'
+last_checked: '2026-12-08T07:52:23.925392+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements educational Jupyter Notebooks focused on building stateful, multi-actor applications using the LangGraph framework.
-* Demonstrates the orchestration of agentic workflows, cyclic graphs, and state management primitives.
-* Provides hands-on examples for structuring LLM-based agents capable of dynamic tool calling and decision-making loops.
+* Implements stateful, multi-agent workflow orchestration utilizing LangGraph abstractions for cyclic graph execution.
+* Utilizes Jupyter Notebooks to demonstrate programmatic definition of nodes, conditional edges, and state management in agentic architectures.
+* Facilitates the development of autonomous decision-making pipelines incorporating iterative reasoning loops and tool integration.
 
 ## Why It Matters
 

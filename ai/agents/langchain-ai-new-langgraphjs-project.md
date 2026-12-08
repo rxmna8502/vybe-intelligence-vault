@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/new-langgraphjs-project
-collected_at: '2026-12-07T14:03:33.040066+05:30'
+collected_at: '2026-12-08T07:52:13.996099+05:30'
 published_at: '2026-12-03T09:55:22Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-09-17T00:58:59Z'
 pushed_at: '2026-12-07T07:18:26Z'
 resource_id: github:langchain-ai/new-langgraphjs-project
-first_seen: '2026-12-07T14:03:33.040066+05:30'
-last_seen: '2026-12-07T14:03:33.040066+05:30'
-last_checked: '2026-12-07T14:03:33.040066+05:30'
+first_seen: '2026-12-08T07:52:13.996099+05:30'
+last_seen: '2026-12-08T07:52:13.996099+05:30'
+last_checked: '2026-12-08T07:52:13.996099+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Serves as an empty project template specifically for initializing TypeScript-based LangGraph.js applications.
-* Integrates core configuration structures required for deploying and orchestrating stateful, multi-actor agent workflows in JavaScript/TypeScript environments.
-* Standardizes repository setup and dependency management for the LangGraph ecosystem under the LangChain organization.
+* Provides an empty TypeScript project template specifically structured for building LangGraph.js applications.
+* Standardizes initialization and configuration workflows for stateful, multi-actor agent architectures in JavaScript and TypeScript.
+* Integrates native dependencies and project scaffolding required for deploying graphs to the LangGraph execution environment.
 
 ## Why It Matters
 

@@ -4,14 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/react-agent
-collected_at: '2026-12-07T04:29:53.411875+05:30'
-published_at: '2026-11-26T18:03:16Z'
+collected_at: '2026-12-08T07:52:04.037068+05:30'
+published_at: '2026-12-07T21:38:57Z'
 tags:
 - agents
 - frontend_ui
 - github-repo
 - python
-stars: 863
+- workflows
+stars: 864
 language: Python
 status: active
 license: MIT
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-08-21T19:57:32Z'
 pushed_at: '2026-12-06T10:25:14Z'
 resource_id: github:langchain-ai/react-agent
-first_seen: '2026-12-07T04:29:53.411875+05:30'
-last_seen: '2026-12-07T04:29:53.411875+05:30'
-last_checked: '2026-12-07T04:29:53.411875+05:30'
+first_seen: '2026-12-08T07:52:04.037068+05:30'
+last_seen: '2026-12-08T07:52:04.037068+05:30'
+last_checked: '2026-12-08T07:52:04.037068+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a foundational ReAct (Reasoning and Acting) agent architecture utilizing the LangGraph framework in Python.
-* Provides a standardized, production-ready template designed for orchestrating cyclical LLM reasoning loops and tool execution.
-* Integrates state management and graph-based control flows specifically tailored for building dynamic agentic applications.
+* Implements a foundational Reason-Act (ReAct) agent workflow utilizing the LangGraph framework in Python.
+* Designed as a standardized template for orchestrating cyclical LLM reasoning and tool-execution loops.
+* Facilitates state management and graph-based execution control for autonomous agent decision-making.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 863
-- Forks: 705
+- Stars: 864
+- Forks: 704
 - Language: Python
 - Topics: langgraph, langgraph-python, langgraph-template
-- Last Updated: 2026-11-26T18:03:16Z
+- Last Updated: 2026-12-07T21:38:57Z
 - License: MIT
 - Archived: No
 - Created At: 2024-08-21T19:57:32Z

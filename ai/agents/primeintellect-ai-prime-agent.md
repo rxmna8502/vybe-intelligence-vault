@@ -4,24 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/PrimeIntellect-ai/prime-agent
-collected_at: '2026-12-06T07:26:09.651829+05:30'
-published_at: '2026-12-05T23:49:37Z'
+collected_at: '2026-12-08T07:51:53.984432+05:30'
+published_at: '2026-12-08T01:48:01Z'
 tags:
 - agents
 - github-repo
 - rust
 - workflows
-stars: 23025
+stars: 23049
 language: Rust
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2026-05-08T01:42:41Z'
-pushed_at: '2026-12-05T17:57:56Z'
+pushed_at: '2026-12-08T01:31:33Z'
 resource_id: github:primeintellect-ai/prime-agent
-first_seen: '2026-12-06T07:26:09.651829+05:30'
-last_seen: '2026-12-06T07:26:09.651829+05:30'
-last_checked: '2026-12-06T07:26:09.651829+05:30'
+first_seen: '2026-12-08T07:51:53.984432+05:30'
+last_seen: '2026-12-08T07:51:53.984432+05:30'
+last_checked: '2026-12-08T07:51:53.984432+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a recursive language model (RLM) architecture designed for autonomous, long-running coding workflows and self-improvement loops.
-* Built entirely in Rust to ensure high performance, memory safety, and efficient execution during complex, multi-step programmatic tasks.
-* Features integrated state management and execution engines optimized for iterative code generation, debugging, and verification.
+* Implements a self-improving Recursive Language Model (RLM) architecture optimized for continuous adaptation in autonomous coding workflows.
+* Designed for long-running autonomous execution, maintaining state, context, and iterative task refinement over extended operational windows.
+* Developed in Rust to ensure memory safety, high-concurrency performance, and low-latency system integration for resource-intensive agent loops.
 
 ## Why It Matters
 
@@ -40,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: PrimeIntellect-ai
-- Stars: 23025
-- Forks: 2539
+- Stars: 23049
+- Forks: 2542
 - Language: Rust
 - Topics: None
-- Last Updated: 2026-12-05T23:49:37Z
+- Last Updated: 2026-12-08T01:48:01Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2026-05-08T01:42:41Z
-- Pushed At: 2026-12-05T17:57:56Z
+- Pushed At: 2026-12-08T01:31:33Z
 
 ## Possible Use Cases
 

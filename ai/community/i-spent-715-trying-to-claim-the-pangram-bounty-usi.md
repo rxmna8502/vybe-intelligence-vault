@@ -13,13 +13,14 @@ collected_at: '2026-12-07T13:59:00.265243+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:i-spent-715-trying-to-claim-the-pangram-bounty-usi
 first_seen: '2026-12-07T13:59:00.265243+05:30'
 last_seen: '2026-12-07T13:59:00.265243+05:30'
 last_checked: '2026-12-07T13:59:00.265243+05:30'
 health_score: 100
 ---
+
 
 # I spent $715 trying to claim the Pangram bounty using the LessWrong corpus
 

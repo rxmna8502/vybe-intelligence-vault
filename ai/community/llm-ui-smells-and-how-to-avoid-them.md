@@ -13,13 +13,14 @@ collected_at: '2026-12-07T13:59:03.068858+05:30'
 tags:
 - hackernews
 - llm
-status: active
+status: inactive
 resource_id: hackernews:llm-ui-smells-and-how-to-avoid-them
 first_seen: '2026-12-07T04:25:17.740734+05:30'
 last_seen: '2026-12-07T13:59:03.068858+05:30'
 last_checked: '2026-12-07T13:59:03.068858+05:30'
 health_score: 100
 ---
+
 
 # LLM UI smells and how to avoid them
 
