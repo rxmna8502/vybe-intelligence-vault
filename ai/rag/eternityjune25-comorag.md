@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/EternityJune25/ComoRAG
-collected_at: '2026-12-05T22:55:22.787401+05:30'
+collected_at: '2026-12-08T21:14:12.400831+05:30'
 published_at: '2026-12-02T08:15:13Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-08-18T09:12:16Z'
 pushed_at: '2025-08-28T14:34:38Z'
 resource_id: github:eternityjune25/comorag
-first_seen: '2026-12-05T22:55:22.787401+05:30'
-last_seen: '2026-12-05T22:55:22.787401+05:30'
-last_checked: '2026-12-05T22:55:22.787401+05:30'
+first_seen: '2026-12-08T21:14:12.400831+05:30'
+last_seen: '2026-12-08T21:14:12.400831+05:30'
+last_checked: '2026-12-08T21:14:12.400831+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a cognitive-inspired memory-organized Retrieval-Augmented Generation (ComoRAG) architecture tailored for stateful long narrative reasoning.
-* Designed to manage and reason over extended contexts by structuring retrieved and internal states analogously to cognitive memory models.
-* Targeted at complex, multi-step narrative comprehension tasks requiring persistent state tracking across long-form documents.
+* Implements a cognitive-inspired memory-organized architecture (ComoRAG) designed specifically for stateful long narrative reasoning tasks.
+* Leverages structured memory organization to manage and track complex state dynamics across extended textual contexts.
+* Targets state-of-the-art retrieval-augmented generation limitations in handling long-form, multi-step narrative dependencies.
 
 ## Why It Matters
 

@@ -1,6 +1,6 @@
 # Vybe AI Intelligence Synthesis Report
 
-Generated at: `2026-12-08T15:52:03.354307+05:30`
+Generated at: `2026-12-08T21:34:44.702648+05:30`
 
 ## Executive Summary
 
@@ -8,33 +8,39 @@ This report summarizes the major shifts, new entries, and delta movements across
 
 ## ✨ New Discoveries
 
-- **[CATEGORY] - ** - Score: `0` in category `` ([File](../.github/ISSUE_TEMPLATE/category-request.md))
+- **Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures** - Score: `532` in category `ai/community` ([Link](https://twitter.com/__alpoge__/status/2130080183470411888)) ([File](../ai/community/alpoge-claims-proofs-for-abc-vojta-and-other-major.md))
+- **Trust no single read: repairing 40-year-old Apple II floppies by majority vote** - Score: `40` in category `ai/community` ([Link](https://norsewanderer.com/blog/blogdsk7.html)) ([File](../ai/community/trust-no-single-read-repairing-40-year-old-apple-i.md))
+- **Robonomics/autonomous_agent_template** - Score: `0` in category `ai/agents` ([Link](https://github.com/robonomics/autonomous_agent_template)) ([File](../ai/agents/robonomics-autonomous-agent-template.md))
+- **0sec-labs/0security** - Score: `0` in category `ai/agents` ([Link](https://github.com/0sec-labs/0security)) ([File](../ai/agents/0sec-labs-0security.md))
+- **yzfly/awesome-context-engineering** - Score: `0` in category `ai/agents` ([Link](https://github.com/yzfly/awesome-context-engineering)) ([File](../ai/agents/yzfly-awesome-context-engineering.md))
+- **HKUDS/DeepTutor** - Score: `0` in category `ai/rag` ([Link](https://github.com/hkuds/deeptutor)) ([File](../ai/rag/hkuds-deeptutor.md))
+- **Post-quantum SSH on the Hub** - Score: `0` in category `ai/models` ([Link](https://huggingface.co/blog/ssh-post-quantum)) ([File](../ai/models/huggingface-blog-ssh-post-quantum.md))
 
 ## Top Trending Resources
 
-- **Emergent Symbols or Reasoning Shortcuts?** - Score: `0` (0), Rank Change: `+144` ([File](../ai/research/arxiv-2612-06114.md))
-- **Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation** - Score: `0` (0), Rank Change: `+144` ([File](../ai/research/arxiv-2612-04210.md))
-- **DexScale: A Disaggregated, Live-Editable Framework for Continual Robot Learning at Scale** - Score: `0` (0), Rank Change: `+144` ([File](../ai/rag/arxiv-2612-04162.md))
-- **Joint Adversarial-Reactive Diffusion for Safety-Critical Scenario Generation** - Score: `0` (0), Rank Change: `+144` ([File](../ai/agents/arxiv-2612-01195.md))
-- **Feature-map architecture, kernel concentration and benchmarking practice for quantum kernels on breast cancer data** - Score: `0` (0), Rank Change: `+144` ([File](../ai/research/arxiv-2611-32942.md))
-- **Label leakage through file headers: geometry and batch confounds in public mammography datasets, and a pre-training acceptance gate** - Score: `0` (0), Rank Change: `+144` ([File](../ai/research/arxiv-2611-32899.md))
-- **Simulator-as-Proxy World Model for Robot Manipulation** - Score: `0` (0), Rank Change: `+144` ([File](../ai/research/arxiv-2611-32786.md))
-- **LIBRA: Runtime Co-Tuning of Batch Size and Parallelism for Time-Efficient LLM Training** - Score: `0` (0), Rank Change: `+144` ([File](../ai/rag/arxiv-2611-32008.md))
-- **Statistically Optimal and Near Linear Time Hypothesis Selection** - Score: `0` (0), Rank Change: `+144` ([File](../ai/research/arxiv-2611-30003.md))
-- **Learning in the Passive Space: End-to-End Multi-Order Port-Hamiltonian Macromodeling** - Score: `0` (0), Rank Change: `+144` ([File](../ai/rag/arxiv-2611-28778.md))
+- **Ask HN: Is AI "Skill" Irrelevant?** - Score: `441` (+256), Rank Change: `0` ([File](../ai/community/ask-hn-is-ai-skill-irrelevant.md))
+- **crewAIInc/crewAI-tools** - Score: `0` (0), Rank Change: `+1660` ([File](../ai/agents/crewaiinc-crewai-tools.md))
+- **AgentOps-AI/agentops** - Score: `0` (0), Rank Change: `+1658` ([File](../ai/agents/agentops-ai-agentops.md))
+- **adongwanai/AgentGuide** - Score: `0` (0), Rank Change: `+1660` ([File](../ai/rag/adongwanai-agentguide.md))
+- **strnad/CrewAI-Studio** - Score: `0` (0), Rank Change: `+1658` ([File](../ai/agents/strnad-crewai-studio.md))
+- **The-Swarm-Corporation/Multi-Agent-Template-App** - Score: `0` (0), Rank Change: `+1662` ([File](../ai/agents/the-swarm-corporation-multi-agent-template-app.md))
+- **infranodus/crewai-infranodus-templates** - Score: `0` (0), Rank Change: `+1660` ([File](../ai/rag/infranodus-crewai-infranodus-templates.md))
+- **muhammad-uzair-yasin/CrewAi_starter_template** - Score: `0` (0), Rank Change: `+1658` ([File](../ai/agents/muhammad-uzair-yasin-crewai-starter-template.md))
+- **datarobot-community/datarobot-agent-templates** - Score: `0` (0), Rank Change: `+1824` ([File](../ai/rag/datarobot-community-datarobot-agent-templates.md))
+- **masumi-network/crewai-masumi-quickstart-template** - Score: `0` (0), Rank Change: `+1659` ([File](../ai/agents/masumi-network-crewai-masumi-quickstart-template.md))
 
 ## 🚀 Fastest Rising Tools
 
-- **infiniflow/ragflow** - (Rank Change: `+28001`) ([File](../ai/rag/infiniflow-ragflow-2.md))
-- **stanford-oval/storm** - (Rank Change: `+17218`) ([File](../ai/rag/stanford-oval-storm.md))
-- **lancedb/vectordb-recipes** - (Rank Change: `+1089`) ([File](../ai/rag/lancedb-vectordb-recipes.md))
-- **daveshap/OpenAI_Agent_Swarm** - (Rank Change: `+1089`) ([File](../ai/rag/daveshap-openai-agent-swarm.md))
-- **mvanhorn/clawdbot-skill-manus** - (Rank Change: `+1089`) ([File](../ai/agents/mvanhorn-clawdbot-skill-manus.md))
-- **ai-boost/awesome-harness-engineering** - (Rank Change: `+1089`) ([File](../ai/agents/ai-boost-awesome-harness-engineering.md))
-- **shanraisshan/codex-cli-best-practice** - (Rank Change: `+1089`) ([File](../ai/agents/shanraisshan-codex-cli-best-practice.md))
-- **MuhammadUsmanGM/claude-code-best-practices** - (Rank Change: `+1089`) ([File](../ai/agents/muhammadusmangm-claude-code-best-practices.md))
-- **viktoriasemaan/multi-agent** - (Rank Change: `+1089`) ([File](../ai/agents/viktoriasemaan-multi-agent.md))
-- **oracle-devrel/oracle-ai-developer-hub** - (Rank Change: `+1089`) ([File](../ai/rag/oracle-devrel-oracle-ai-developer-hub.md))
+- **daimon111/daimon-template** - (Rank Change: `+12951`) ([File](../ai/agents/daimon111-daimon-template.md))
+- **reworkd/AgentGPT** - (Rank Change: `+6065`) ([File](../ai/rag/reworkd-agentgpt.md))
+- **EvanThomasLuke/Awesome-AI-Hacking-Agents** - (Rank Change: `+5469`) ([File](../ai/agents/evanthomasluke-awesome-ai-hacking-agents.md))
+- **whobot-ai/awesome-voice-agents** - (Rank Change: `+2126`) ([File](../ai/agents/whobot-ai-awesome-voice-agents.md))
+- **datarobot-community/datarobot-agent-templates** - (Rank Change: `+1824`) ([File](../ai/rag/datarobot-community-datarobot-agent-templates.md))
+- **Fosowl/agenticSeek** - (Rank Change: `+1799`) ([File](../ai/rag/fosowl-agenticseek.md))
+- **AvdLee/SwiftUI-Agent-Skill** - (Rank Change: `+1758`) ([File](../ai/agents/avdlee-swiftui-agent-skill.md))
+- **coleam00/ottomator-agents** - (Rank Change: `+1738`) ([File](../ai/agents/coleam00-ottomator-agents.md))
+- **BrandPeng/Langchain1.0-Langgraph1.0-Learning** - (Rank Change: `+1712`) ([File](../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md))
+- **elder-plinius/T3MP3ST** - (Rank Change: `+1698`) ([File](../ai/rag/elder-plinius-t3mp3st.md))
 
 ## 🔄 Essential Tier Transitions
 
@@ -45,5 +51,4 @@ No resources left the Essential tier in this run.
 
 ## 💤 Recently Inactive Resources
 
-No recently active resources transitioned to inactive.
-
+- **Critical Vulnerability Chain in TeamViewer Clients** (Category: `ai/community`) ([File](../ai/community/critical-vulnerability-chain-in-teamviewer-clients.md))

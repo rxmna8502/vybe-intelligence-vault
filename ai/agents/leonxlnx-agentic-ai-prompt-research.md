@@ -4,24 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Leonxlnx/agentic-ai-prompt-research
-collected_at: '2026-12-07T14:02:47.983345+05:30'
-published_at: '2026-12-05T11:32:35Z'
+collected_at: '2026-12-08T21:15:37.594483+05:30'
+published_at: '2026-12-08T03:29:00Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - unknown
 - workflows
-stars: 2572
+stars: 2576
 language: Unknown
 status: active
 archived: false
 created_at: '2026-03-31T11:47:04Z'
 pushed_at: '2026-03-31T19:04:33Z'
 resource_id: github:leonxlnx/agentic-ai-prompt-research
-first_seen: '2026-12-07T14:02:47.983345+05:30'
-last_seen: '2026-12-07T14:02:47.983345+05:30'
-last_checked: '2026-12-07T14:02:47.983345+05:30'
+first_seen: '2026-12-08T21:15:37.594483+05:30'
+last_seen: '2026-12-08T21:15:37.594483+05:30'
+last_checked: '2026-12-08T21:15:37.594483+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Reconstructs foundational system prompt patterns and behavioral instructions utilized by modern agentic AI coding assistants.
-* Analyzes multi-agent coordination strategies, workflow orchestration, and tool-use integration mechanisms.
-* Evaluates security classification frameworks, boundary enforcement, and prompt injection vulnerabilities within autonomous coding environments.
+* Reconstructs and analyzes proprietary system prompts and internal mechanics of advanced agentic AI coding assistants like Claude.
+* Details multi-agent coordination frameworks, task delegation patterns, and reasoning loops used for automated software engineering.
+* Establishes security classification frameworks for evaluating prompt vulnerabilities and execution boundaries in agentic workflows.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Leonxlnx
-- Stars: 2572
+- Stars: 2576
 - Forks: 1037
 - Language: Unknown
 - Topics: agentic-ai, ai-research, claude, prompt-engineering, system-prompts
-- Last Updated: 2026-12-05T11:32:35Z
+- Last Updated: 2026-12-08T03:29:00Z
 - Archived: No
 - Created At: 2026-03-31T11:47:04Z
 - Pushed At: 2026-03-31T19:04:33Z

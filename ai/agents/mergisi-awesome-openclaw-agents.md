@@ -4,15 +4,16 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mergisi/awesome-openclaw-agents
-collected_at: '2026-12-07T14:01:52.964875+05:30'
-published_at: '2026-12-07T03:49:06Z'
+collected_at: '2026-12-08T21:14:42.423915+05:30'
+published_at: '2026-12-07T14:36:08Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - html
 - scripts
-stars: 4101
+- workflows
+stars: 4100
 language: HTML
 status: active
 license: MIT
@@ -20,9 +21,9 @@ archived: false
 created_at: '2026-02-05T10:51:17Z'
 pushed_at: '2026-11-04T11:24:53Z'
 resource_id: github:mergisi/awesome-openclaw-agents
-first_seen: '2026-12-07T14:01:52.964875+05:30'
-last_seen: '2026-12-07T14:01:52.964875+05:30'
-last_checked: '2026-12-07T14:01:52.964875+05:30'
+first_seen: '2026-12-08T21:14:42.423915+05:30'
+last_seen: '2026-12-08T21:14:42.423915+05:30'
+last_checked: '2026-12-08T21:14:42.423915+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides 197 production-ready AI agent templates for OpenClaw spanning 24 distinct operational categories.
-* Utilizes `SOUL.md` configuration files to define agent behaviors, system prompts, and execution parameters.
-* Integrates multi-agent orchestration, Model Context Protocol (MCP) servers, and Dockerized deployment pipelines.
+* Provides 197 production-ready AI agent templates configured via `SOUL.md` files across 24 distinct automation categories.
+* Integrates directly with the OpenClaw multi-agent execution environment, supporting containerized deployment via Docker.
+* Utilizes Anthropic Claude models and the Model Context Protocol (MCP) to drive complex, multi-agent workflows and Telegram bot interfaces.
 
 ## Why It Matters
 
@@ -41,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: mergisi
-- Stars: 4101
-- Forks: 655
+- Stars: 4100
+- Forks: 654
 - Language: HTML
 - Topics: ai-agent-templates, ai-agents, ai-automation, anthropic, automation, awesome, awesome-list, claude, community-agents, crewclaw, docker, llm, mcp, multi-agent, no-code, openclaw, productivity, soul-md, submit-your-agent, telegram-bot
-- Last Updated: 2026-12-07T03:49:06Z
+- Last Updated: 2026-12-07T14:36:08Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-05T10:51:17Z

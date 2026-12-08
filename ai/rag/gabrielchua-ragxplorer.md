@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-07T14:00:22.913460+05:30'
+collected_at: '2026-12-08T21:13:12.370918+05:30'
 published_at: '2026-12-05T01:07:20Z'
 tags:
 - github-repo
-- hackernews
 - jupyter notebook
 - rag
 stars: 1220
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-07T14:00:22.913460+05:30'
-last_seen: '2026-12-07T14:00:22.913460+05:30'
-last_checked: '2026-12-07T14:00:22.913460+05:30'
+first_seen: '2026-12-08T21:13:12.370918+05:30'
+last_seen: '2026-12-08T21:13:12.370918+05:30'
+last_checked: '2026-12-08T21:13:12.370918+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an interactive Streamlit-based user interface for visualizing Retrieval-Augmented Generation (RAG) vector spaces and data pipelines.
-* Utilizes dimensionality reduction techniques to map high-dimensional document embeddings into interpretable 2D/3D scatter plots.
-* Facilitates debugging and optimization of retrieval systems by allowing developers to inspect semantic relationships between queries and corpus chunks.
+* Provides an interactive Streamlit and Python-based interface for visualizing Retrieval-Augmented Generation (RAG) vector spaces and embedding distributions.
+* Evaluates semantic retrieval mechanics by mapping query vectors against embedded document corpora in low-dimensional space.
+* Facilitates debugging and optimization of chunking strategies, embedding models, and retrieval relevance thresholds for LLM pipelines.
 
 ## Why It Matters
 

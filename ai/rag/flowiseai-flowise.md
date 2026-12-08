@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FlowiseAI/Flowise
-collected_at: '2026-12-07T14:02:58.099171+05:30'
-published_at: '2026-12-07T04:49:13Z'
+collected_at: '2026-12-08T21:15:52.553527+05:30'
+published_at: '2026-12-08T13:20:39Z'
 tags:
 - agents
 - frontend_ui
@@ -23,9 +23,9 @@ archived: true
 created_at: '2023-03-31T12:23:09Z'
 pushed_at: '2026-08-13T12:38:19Z'
 resource_id: github:flowiseai/flowise
-first_seen: '2026-12-07T14:02:58.099171+05:30'
-last_seen: '2026-12-07T14:02:58.099171+05:30'
-last_checked: '2026-12-07T14:02:58.099171+05:30'
+first_seen: '2026-12-08T21:15:52.553527+05:30'
+last_seen: '2026-12-08T21:15:52.553527+05:30'
+last_checked: '2026-12-08T21:15:52.553527+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Utilizes a low-code/no-code graphical interface built with React and TypeScript for visually constructing agentic AI workflows and multi-agent systems.
-* Integrates directly with LangChain to orchestrate large language models, retrieval-augmented generation (RAG) pipelines, and memory components.
-* Enables rapid prototyping and deployment of automated chat interfaces and complex LLM-driven execution loops.
+* Provides a low-code, visual interface built with React and TypeScript for orchestrating Large Language Model (LLM) workflows and multi-agent systems.
+* Integrates natively with LangChain to abstract complex programmatic chains, memory management, and prompt engineering into modular UI components.
+* Facilitates rapid deployment of customized retrieval-augmented generation (RAG) pipelines, chat applications, and autonomous agentic workflows.
 
 ## Why It Matters
 
@@ -45,10 +45,10 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: FlowiseAI
 - Stars: 55606
-- Forks: 25081
+- Forks: 25080
 - Language: TypeScript
 - Topics: agentic-ai, agentic-workflow, agents, artificial-intelligence, chatbot, chatgpt, javascript, langchain, large-language-models, low-code, multiagent-systems, no-code, openai, rag, react, typescript, workflow-automation
-- Last Updated: 2026-12-07T04:49:13Z
+- Last Updated: 2026-12-08T13:20:39Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2023-03-31T12:23:09Z

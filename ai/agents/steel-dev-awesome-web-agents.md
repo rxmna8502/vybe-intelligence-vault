@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/steel-dev/awesome-web-agents
-collected_at: '2026-12-07T14:02:28.057266+05:30'
+collected_at: '2026-12-08T21:15:17.577777+05:30'
 published_at: '2026-12-07T03:57:54Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-03-06T05:23:47Z'
 pushed_at: '2026-11-10T20:42:56Z'
 resource_id: github:steel-dev/awesome-web-agents
-first_seen: '2026-12-07T14:02:28.057266+05:30'
-last_seen: '2026-12-07T14:02:28.057266+05:30'
-last_checked: '2026-12-07T14:02:28.057266+05:30'
+first_seen: '2026-12-08T21:15:17.577777+05:30'
+last_seen: '2026-12-08T21:15:17.577777+05:30'
+last_checked: '2026-12-08T21:15:17.577777+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,7 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of frameworks, tools, and benchmarks designed for developing and evaluating autonomous AI web agents.
-* Focuses on browser automation, Large Language Model (LLM) integration, and web-based execution environments.
-* Serves as a centralized resource for tracking state-of-the-art libraries and methodologies in web navigation and interaction automation.
+* Cur
 
 ## Why It Matters
 

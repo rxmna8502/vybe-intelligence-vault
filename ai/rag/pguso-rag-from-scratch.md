@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/rag-from-scratch
-collected_at: '2026-12-08T07:48:43.853359+05:30'
-published_at: '2026-12-07T17:11:45Z'
+collected_at: '2026-12-08T21:12:51.977991+05:30'
+published_at: '2026-12-08T14:54:53Z'
 tags:
 - agents
 - github-repo
@@ -22,9 +22,9 @@ archived: false
 created_at: '2025-10-27T16:19:58Z'
 pushed_at: '2026-03-11T11:44:33Z'
 resource_id: github:pguso/rag-from-scratch
-first_seen: '2026-12-08T07:48:43.853359+05:30'
-last_seen: '2026-12-08T07:48:43.853359+05:30'
-last_checked: '2026-12-08T07:48:43.853359+05:30'
+first_seen: '2026-12-08T21:12:51.977991+05:30'
+last_seen: '2026-12-08T21:12:51.977991+05:30'
+last_checked: '2026-12-08T21:12:51.977991+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a local Retrieval-Augmented Generation (RAG) pipeline entirely from scratch using Node.js without relying on abstract black-box libraries.
-* Leverages `node-llama-cpp` to execute local Large Language Models and embedding generation natively.
-* Covers core RAG mechanics including vector search algorithms, contextual retrieval, and context-augmented generation workflows.
+* Implements a complete Retrieval-Augmented Generation (RAG) pipeline from scratch in JavaScript without relying on high-level orchestration abstractions or black-box frameworks.
+* Leverages `node-llama-cpp` to execute local Large Language Models (LLMs) and embeddings directly within a Node.js runtime environment.
+* Provides low-level educational implementations of core RAG primitives, including vector search, embedding generation, context augmentation, and agentic workflows.
 
 ## Why It Matters
 
@@ -47,7 +47,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 199
 - Language: JavaScript
 - Topics: agents, ai-agents, educational, llm, node-llama-cpp, nodejs, rag, rag-chatbot, rag-pipeline, tutorial
-- Last Updated: 2026-12-07T17:11:45Z
+- Last Updated: 2026-12-08T14:54:53Z
 - License: MIT
 - Archived: No
 - Created At: 2025-10-27T16:19:58Z

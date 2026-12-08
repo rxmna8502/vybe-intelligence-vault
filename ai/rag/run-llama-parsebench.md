@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/run-llama/ParseBench
-collected_at: '2026-12-07T14:02:33.001332+05:30'
-published_at: '2026-12-07T03:11:48Z'
+collected_at: '2026-12-08T21:15:22.549551+05:30'
+published_at: '2026-12-07T10:44:29Z'
 tags:
 - agents
 - benchmark
@@ -14,17 +14,18 @@ tags:
 - models
 - python
 - rag
-stars: 667
+- workflows
+stars: 668
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-04-10T20:46:33Z'
-pushed_at: '2026-12-07T07:48:23Z'
+pushed_at: '2026-12-08T07:49:51Z'
 resource_id: github:run-llama/parsebench
-first_seen: '2026-12-07T14:02:33.001332+05:30'
-last_seen: '2026-12-07T14:02:33.001332+05:30'
-last_checked: '2026-12-07T14:02:33.001332+05:30'
+first_seen: '2026-12-08T21:15:22.549551+05:30'
+last_seen: '2026-12-08T21:15:22.549551+05:30'
+last_checked: '2026-12-08T21:15:22.549551+05:30'
 health_score: 100
 ---
 
@@ -32,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates document parsing, OCR, and table extraction capabilities specifically designed for AI agents and vision-language models.
-* Provides a standardized benchmarking framework integrated with LlamaIndex for quantifying PDF and document parsing performance.
-* Implements automated evaluation metrics tailored for machine learning models processing complex, unstructured document layouts.
+* Provides a rigorous benchmarking suite specifically designed to evaluate AI agents and Vision-Language Models on complex document parsing tasks.
+* Focuses on rigorous assessment of critical capabilities including structured OCR, multi-modal PDF parsing, and high-fidelity table extraction.
+* Integrates directly with the LlamaIndex ecosystem to streamline machine learning workflows and automated performance evaluation for document AI pipelines.
 
 ## Why It Matters
 
@@ -43,15 +44,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: run-llama
-- Stars: 667
-- Forks: 153
+- Stars: 668
+- Forks: 155
 - Language: Python
 - Topics: benchmark, document-ai, document-parsing, evaluation, llamaindex, llm, machine-learning, ocr, pdf-parsing, table-extraction, vision-language-models
-- Last Updated: 2026-12-07T03:11:48Z
+- Last Updated: 2026-12-07T10:44:29Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-10T20:46:33Z
-- Pushed At: 2026-12-07T07:48:23Z
+- Pushed At: 2026-12-08T07:49:51Z
 
 ## Possible Use Cases
 

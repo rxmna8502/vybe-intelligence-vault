@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gptme/gptme-agent-template
-collected_at: '2026-12-07T14:03:03.018785+05:30'
+collected_at: '2026-12-08T21:15:52.614105+05:30'
 published_at: '2026-11-29T16:25:09Z'
 tags:
 - agents
@@ -12,16 +12,17 @@ tags:
 - github-repo
 - python
 - scripts
+- workflows
 stars: 58
 language: Python
 status: active
 archived: false
 created_at: '2024-11-21T09:16:40Z'
-pushed_at: '2026-12-02T21:43:09Z'
+pushed_at: '2026-12-08T02:41:15Z'
 resource_id: github:gptme/gptme-agent-template
-first_seen: '2026-12-07T14:03:03.018785+05:30'
-last_seen: '2026-12-07T14:03:03.018785+05:30'
-last_checked: '2026-12-07T14:03:03.018785+05:30'
+first_seen: '2026-12-08T21:15:52.614105+05:30'
+last_seen: '2026-12-08T21:15:52.614105+05:30'
+last_checked: '2026-12-08T21:15:52.614105+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized workspace template for deploying persistent, autonomous AI agents capable of executing development, research, and automation tasks.
-* Integrates with the `gptme` ecosystem to support advanced capabilities such as computer use, persistent memory management, and multi-tool orchestration.
-* Designed for Python-based environments to streamline the instantiation of self-directed agents that learn and interact programmatically.
+* Provides a standardized workspace template for deploying persistent, autonomous agents via the `gptme` ecosystem.
+* Supports advanced AI workflows including software building, active learning, web research, and computer-use automation.
+* Incorporates persistent memory capabilities to maintain state, context, and continuity across multiple execution sessions.
 
 ## Why It Matters
 
@@ -47,7 +48,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Last Updated: 2026-11-29T16:25:09Z
 - Archived: No
 - Created At: 2024-11-21T09:16:40Z
-- Pushed At: 2026-12-02T21:43:09Z
+- Pushed At: 2026-12-08T02:41:15Z
 
 ## Possible Use Cases
 

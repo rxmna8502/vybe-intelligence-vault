@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/SciPhi-AI/R2R
-collected_at: '2026-12-05T22:55:17.827080+05:30'
-published_at: '2026-12-05T13:20:27Z'
+collected_at: '2026-12-08T21:14:07.514974+05:30'
+published_at: '2026-12-08T12:51:59Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
-stars: 8124
+stars: 8129
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-02-12T03:24:27Z'
 pushed_at: '2025-11-07T01:02:44Z'
 resource_id: github:sciphi-ai/r2r
-first_seen: '2026-12-05T22:55:17.827080+05:30'
-last_seen: '2026-12-05T22:55:17.827080+05:30'
-last_checked: '2026-12-05T22:55:17.827080+05:30'
+first_seen: '2026-12-08T21:14:07.514974+05:30'
+last_seen: '2026-12-08T21:14:07.514974+05:30'
+last_checked: '2026-12-08T21:14:07.514974+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an agentic Retrieval-Augmented Generation (RAG) architecture exposed via a production-ready RESTful API.
-* Provides scalable vector search and retrieval-augmented question-answering pipelines optimized for large language models.
-* Built entirely in Python to facilitate integration, custom orchestration, and deployment of advanced search systems.
+* Implements an agentic Retrieval-Augmented Generation (RAG) architecture with support for autonomous multi-step reasoning and dynamic tool execution.
+* Provides a production-ready, RESTful API backend designed for scalable integration of state-of-the-art large language models and vector search.
+* Offers comprehensive pipeline orchestration for ingestion, chunking, embedding generation, and advanced retrieval-based question-answering in Python.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: SciPhi-AI
-- Stars: 8124
-- Forks: 661
+- Stars: 8129
+- Forks: 664
 - Language: Python
 - Topics: artificial-intelligence, large-language-models, python, question-answering, rag, retrieval-augmented-generation, retrieval-systems, search
-- Last Updated: 2026-12-05T13:20:27Z
+- Last Updated: 2026-12-08T12:51:59Z
 - License: MIT
 - Archived: No
 - Created At: 2024-02-12T03:24:27Z

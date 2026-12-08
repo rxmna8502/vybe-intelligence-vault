@@ -4,14 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TatarinBlack/ai-runtime-security-sandbox
-collected_at: '2026-12-05T22:55:07.800956+05:30'
-published_at: '2026-09-30T03:52:50Z'
+collected_at: '2026-12-08T21:13:57.440386+05:30'
+published_at: '2026-12-07T13:10:32Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
-stars: 34
+- workflows
+stars: 35
 language: Python
 status: active
 license: MIT
@@ -19,9 +20,9 @@ archived: false
 created_at: '2026-07-11T11:39:26Z'
 pushed_at: '2026-08-24T12:26:04Z'
 resource_id: github:tatarinblack/ai-runtime-security-sandbox
-first_seen: '2026-12-05T22:55:07.800956+05:30'
-last_seen: '2026-12-05T22:55:07.800956+05:30'
-last_checked: '2026-12-05T22:55:07.800956+05:30'
+first_seen: '2026-12-08T21:13:57.440386+05:30'
+last_seen: '2026-12-08T21:13:57.440386+05:30'
+last_checked: '2026-12-08T21:13:57.440386+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a live RAG chatbot security sandbox to demonstrate runtime vulnerabilities including prompt injection, tool abuse, and excessive agency.
-* Provides a Python-based testing environment for analyzing and mitigating security risks in AI agent architectures.
-* Simulates unauthorized data access and command execution vectors within retrieval-augmented generation pipelines.
+* Implements a live RAG chatbot security demonstration focusing on runtime vulnerabilities such as prompt injection, tool abuse, and excessive agency.
+* Provides a Python-based sandbox environment to test and evaluate AI application behavior under adversarial conditions.
+* Simulates unauthorized function execution and data exfiltration vectors within agentic LLM workflows.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: TatarinBlack
-- Stars: 34
+- Stars: 35
 - Forks: 25
 - Language: Python
 - Topics: None
-- Last Updated: 2026-09-30T03:52:50Z
+- Last Updated: 2026-12-07T13:10:32Z
 - License: MIT
 - Archived: No
 - Created At: 2026-07-11T11:39:26Z

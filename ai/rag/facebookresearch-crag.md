@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-05T22:54:52.832532+05:30'
+collected_at: '2026-12-08T21:13:47.516052+05:30'
 published_at: '2026-12-03T14:24:58Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-05T22:54:52.832532+05:30'
-last_seen: '2026-12-05T22:54:52.832532+05:30'
-last_checked: '2026-12-05T22:54:52.832532+05:30'
+first_seen: '2026-12-08T21:13:47.516052+05:30'
+last_seen: '2026-12-08T21:13:47.516052+05:30'
+last_checked: '2026-12-08T21:13:47.516052+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems to test factual accuracy and robustness across diverse knowledge domains.
-* Evaluates end-to-end RAG pipeline performance by simulating realistic web search scenarios, noisy retrieval results, and complex factual reasoning tasks.
-* Utilizes standardized metrics to assess the interaction between retriever relevance and generator hallucination mitigation in large language models.
+* Provides a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems across diverse domains and question types.
+* Incorporates web-scale knowledge retrieval tasks to rigorously test the robustness, factuality, and hallucination rates of language model pipelines.
+* Evaluates end-to-end RAG performance by decoupling retrieval accuracy from generation quality using standardized metrics.
 
 ## Why It Matters
 

@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FudanDNN-NLP/RAG
-collected_at: '2026-12-07T14:00:37.960170+05:30'
+collected_at: '2026-12-08T21:13:27.414835+05:30'
 published_at: '2026-11-19T06:54:12Z'
 tags:
 - benchmark
-- dataset
 - github-repo
 - paper
 - python
@@ -21,9 +20,9 @@ archived: false
 created_at: '2024-06-29T13:07:50Z'
 pushed_at: '2024-12-21T07:32:41Z'
 resource_id: github:fudandnn-nlp/rag
-first_seen: '2026-12-07T14:00:37.960170+05:30'
-last_seen: '2026-12-07T14:00:37.960170+05:30'
-last_checked: '2026-12-07T14:00:37.960170+05:30'
+first_seen: '2026-12-08T21:13:27.414835+05:30'
+last_seen: '2026-12-08T21:13:27.414835+05:30'
+last_checked: '2026-12-08T21:13:27.414835+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the systematic evaluation framework from "Searching for Best Practices in Retrieval-Augmented Generation" (EMNLP 2024).
-* Provides reproducible Python pipelines for optimizing and benchmarking modular RAG components across diverse datasets.
-* Analyzes the impact of varying retrieval strategies, chunking granularities, and generator configurations on downstream generation performance.
+* Implements the systematic evaluation framework from "Searching for Best Practices in Retrieval-Augmented Generation" (EMNLP 2024) to optimize RAG pipeline configurations.
+* Provides modular Python implementations for benchmarking various retrieval, reranking, and generation strategies across NLP tasks.
+* Explores empirical combinations of chunking strategies, embedding models, and LLM integration parameters to maximize downstream generation accuracy.
 
 ## Why It Matters
 

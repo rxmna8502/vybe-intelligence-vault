@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/RAG-Tutorials
-collected_at: '2026-12-08T07:48:38.805346+05:30'
-published_at: '2026-12-07T08:49:26Z'
+collected_at: '2026-12-08T21:12:46.763078+05:30'
+published_at: '2026-12-08T08:39:18Z'
 tags:
 - github-repo
 - hackernews
 - jupyter notebook
 - rag
 - workflows
-stars: 525
+stars: 526
 language: Jupyter Notebook
 status: active
 license: GPL-3.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-09-03T03:41:25Z'
 pushed_at: '2026-04-03T17:43:05Z'
 resource_id: github:krishnaik06/rag-tutorials
-first_seen: '2026-12-08T07:48:38.805346+05:30'
-last_seen: '2026-12-08T07:48:38.805346+05:30'
-last_checked: '2026-12-08T07:48:38.805346+05:30'
+first_seen: '2026-12-08T21:12:46.763078+05:30'
+last_seen: '2026-12-08T21:12:46.763078+05:30'
+last_checked: '2026-12-08T21:12:46.763078+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides end-to-end Jupyter Notebook tutorials covering Retrieval-Augmented Generation (RAG) pipelines using Python.
-* Implements document loading, text chunking, embedding generation, and vector database integration for large language models.
-* Demonstrates query processing and context retrieval workflows to enhance LLM response accuracy and reduce hallucinations.
+* Provides hands-on Jupyter Notebook tutorials implementing Retrieval-Augmented Generation (RAG) architectures.
+* Demonstrates integration pipelines connecting large language models with external vector databases and retrieval mechanisms.
+* Serves as a practical reference implementation for context-aware text generation and semantic search workflows.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: krishnaik06
-- Stars: 525
-- Forks: 466
+- Stars: 526
+- Forks: 467
 - Language: Jupyter Notebook
 - Topics: None
-- Last Updated: 2026-12-07T08:49:26Z
+- Last Updated: 2026-12-08T08:39:18Z
 - License: GPL-3.0
 - Archived: No
 - Created At: 2025-09-03T03:41:25Z

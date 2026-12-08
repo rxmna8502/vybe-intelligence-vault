@@ -4,25 +4,25 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/langgraph
-collected_at: '2026-12-08T07:52:18.996578+05:30'
-published_at: '2026-12-08T02:13:27Z'
+collected_at: '2026-12-08T21:16:27.586673+05:30'
+published_at: '2026-12-08T15:28:52Z'
 tags:
 - agents
 - github-repo
 - openai
 - python
 - rag
-stars: 45971
+stars: 45998
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2023-08-09T18:33:12Z'
-pushed_at: '2026-12-08T00:40:53Z'
+pushed_at: '2026-12-08T13:37:47Z'
 resource_id: github:langchain-ai/langgraph
-first_seen: '2026-12-08T07:52:18.996578+05:30'
-last_seen: '2026-12-08T07:52:18.996578+05:30'
-last_checked: '2026-12-08T07:52:18.996578+05:30'
+first_seen: '2026-12-08T21:16:27.586673+05:30'
+last_seen: '2026-12-08T21:16:27.586673+05:30'
+last_checked: '2026-12-08T21:16:27.586673+05:30'
 health_score: 100
 ---
 
@@ -30,7 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements cyclic graph execution topologies specifically designed for building state
+* Provides a graph-based orchestration framework specifically designed for building stateful, resilient, and multi-agent LLM applications.
+* Features native support for cyclical execution flows, persistent state management, and human-in-the-loop interaction patterns.
+* Integrates tightly with the broader LangChain ecosystem while offering fine-grained control over execution steps, error recovery, and parallel agent coordination.
 
 ## Why It Matters
 
@@ -39,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 45971
-- Forks: 7975
+- Stars: 45998
+- Forks: 7981
 - Language: Python
 - Topics: agents, ai, ai-agents, chatgpt, deepagents, enterprise, framework, gemini, generative-ai, langchain, langgraph, llm, multiagent, open-source, openai, pydantic, python, rag
-- Last Updated: 2026-12-08T02:13:27Z
+- Last Updated: 2026-12-08T15:28:52Z
 - License: MIT
 - Archived: No
 - Created At: 2023-08-09T18:33:12Z
-- Pushed At: 2026-12-08T00:40:53Z
+- Pushed At: 2026-12-08T13:37:47Z
 
 ## Possible Use Cases
 

@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/eve-software-factory-template
-collected_at: '2026-12-08T07:51:28.984705+05:30'
+collected_at: '2026-12-08T21:15:42.545914+05:30'
 published_at: '2026-12-06T20:35:22Z'
 tags:
 - agents
 - github-repo
 - rag
+- scripts
 - typescript
 - workflows
 stars: 1213
@@ -20,9 +21,9 @@ archived: false
 created_at: '2026-08-12T12:34:43Z'
 pushed_at: '2026-11-25T02:24:54Z'
 resource_id: github:vercel-labs/eve-software-factory-template
-first_seen: '2026-12-08T07:51:28.984705+05:30'
-last_seen: '2026-12-08T07:51:28.984705+05:30'
-last_checked: '2026-12-08T07:51:28.984705+05:30'
+first_seen: '2026-12-08T21:15:42.545914+05:30'
+last_seen: '2026-12-08T21:15:42.545914+05:30'
+last_checked: '2026-12-08T21:15:42.545914+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an AI-driven software factory template named "Foreman" designed for autonomous agent orchestration within the Vercel ecosystem.
-* Leverages TypeScript for building scalable agentic workflows and software generation pipelines.
-* Integrates specialized tooling for automated development tasks managed through autonomous
+* Implements an autonomous AI agent template named "Foreman" designed to orchestrate software development workflows within the Eve Software Factory ecosystem.
+* Built using TypeScript to interface with modern serverless and edge primitives optimized for Vercel deployment infrastructure.
+* Leverages agentic automation patterns to streamline repository management, code generation, and CI/CD pipelines.
 
 ## Why It Matters
 

@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/scaleapi/rsi-benchmark
-collected_at: '2026-12-05T22:56:37.910307+05:30'
-published_at: '2026-12-04T10:21:27Z'
+collected_at: '2026-12-08T21:15:27.553383+05:30'
+published_at: '2026-12-08T12:17:07Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - python
-stars: 159
+stars: 163
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-07-30T14:53:49Z'
 pushed_at: '2026-12-01T21:48:53Z'
 resource_id: github:scaleapi/rsi-benchmark
-first_seen: '2026-12-05T22:56:37.910307+05:30'
-last_seen: '2026-12-05T22:56:37.910307+05:30'
-last_checked: '2026-12-05T22:56:37.910307+05:30'
+first_seen: '2026-12-08T21:15:27.553383+05:30'
+last_seen: '2026-12-08T21:15:27.553383+05:30'
+last_checked: '2026-12-08T21:15:27.553383+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates AI agent capabilities for advancing recursive self-improvement (RSI) and automated AI research and development (R&D).
-* Provides a standardized benchmarking framework implemented in Python to measure progress in agentic autonomy.
-* Tracks performance metrics targeted at assessing whether models can independently design, execute, and iterate on ML engineering tasks.
+* Evaluates whether AI agents possess the capabilities required to independently advance artificial intelligence research and development (AI R&D).
+* Implements a benchmarking framework utilizing Python to test autonomous agent performance on complex research tasks.
+* Developed and maintained by Scale AI to measure progress toward recursive self-improvement in AI systems.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: scaleapi
-- Stars: 159
-- Forks: 68
+- Stars: 163
+- Forks: 69
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-04T10:21:27Z
+- Last Updated: 2026-12-08T12:17:07Z
 - License: MIT
 - Archived: No
 - Created At: 2026-07-30T14:53:49Z

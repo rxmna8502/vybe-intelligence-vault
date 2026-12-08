@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/raga-ai-hub/raga-llm-hub
-collected_at: '2026-12-05T22:55:07.840512+05:30'
+collected_at: '2026-12-08T21:13:57.472767+05:30'
 published_at: '2026-11-18T09:49:55Z'
 tags:
 - benchmark
 - github-repo
 - python
 - rag
-- workflows
 stars: 114
 language: Python
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-03-02T18:32:13Z'
 pushed_at: '2024-09-09T10:53:31Z'
 resource_id: github:raga-ai-hub/raga-llm-hub
-first_seen: '2026-12-05T22:55:07.840512+05:30'
-last_seen: '2026-12-05T22:55:07.840512+05:30'
-last_checked: '2026-12-05T22:55:07.840512+05:30'
+first_seen: '2026-12-08T21:13:57.472767+05:30'
+last_seen: '2026-12-08T21:13:57.472767+05:30'
+last_checked: '2026-12-08T21:13:57.472767+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a comprehensive framework for Large Language Model (LLM) evaluation, benchmarking model performance, accuracy, and behavioral metrics.
-* Provides runtime security guardrails to detect, filter, and mitigate vulnerabilities such as prompt injection, data leakage, and toxic outputs.
-* Integrates MLOps workflows for continuous LLM monitoring, debugging, and safety compliance across production deployments.
+* Provides a comprehensive Python framework for Large Language Model (LLM) evaluation, real-time guardrails, and security auditing within MLOps pipelines.
+* Focuses on automated assessment of LLM reliability, robustness, and safety vulnerabilities across diverse enterprise deployment scenarios.
+* Integrates tracking and mitigation strategies for prompt injection, hallucinations, toxicity, and data leakage in production environments.
 
 ## Why It Matters
 

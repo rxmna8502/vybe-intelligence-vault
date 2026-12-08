@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/raganwald/raganwald.github.com
-collected_at: '2026-12-08T07:48:28.577444+05:30'
+collected_at: '2026-12-08T21:12:36.782355+05:30'
 published_at: '2026-07-08T15:07:53Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2012-02-19T03:15:00Z'
 pushed_at: '2026-07-08T15:06:30Z'
 resource_id: github:raganwald/raganwald.github.com
-first_seen: '2026-12-08T07:48:28.577444+05:30'
-last_seen: '2026-12-08T07:48:28.577444+05:30'
-last_checked: '2026-12-08T07:48:28.577444+05:30'
+first_seen: '2026-12-08T21:12:36.782355+05:30'
+last_seen: '2026-12-08T21:12:36.782355+05:30'
+last_checked: '2026-12-08T21:12:36.782355+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements personal blog and technical publication infrastructure using the Jekyll static site generator.
-* Houses Markdown-formatted source content, custom layouts, and HTML templates deployed directly to GitHub Pages.
-* Archives long-form essays, code examples, and functional programming concepts authored by Reginald Braithwaite.
+* Functions as the Jekyll-based static site source repository for raganwald.com.
+* Contains raw HTML, markdown, and asset files compiled into the author's published technical blog posts and essays.
+* Configured for GitHub Pages deployment to host content directly from the master repository branch.
 
 ## Why It Matters
 

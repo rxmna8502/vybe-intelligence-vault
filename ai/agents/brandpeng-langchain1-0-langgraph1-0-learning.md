@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning
-collected_at: '2026-12-07T04:30:13.419127+05:30'
-published_at: '2026-12-06T11:12:06Z'
+collected_at: '2026-12-08T21:16:32.584019+05:30'
+published_at: '2026-12-07T08:29:20Z'
 tags:
 - agents
 - github-repo
 - python
 - workflows
-stars: 708
+stars: 707
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-12-13T13:19:40Z'
 pushed_at: '2026-10-07T13:16:41Z'
 resource_id: github:brandpeng/langchain1.0-langgraph1.0-learning
-first_seen: '2026-12-07T04:30:13.419127+05:30'
-last_seen: '2026-12-07T04:30:13.419127+05:30'
-last_checked: '2026-12-07T04:30:13.419127+05:30'
+first_seen: '2026-12-08T21:16:32.584019+05:30'
+last_seen: '2026-12-08T21:16:32.584019+05:30'
+last_checked: '2026-12-08T21:16:32.584019+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, production-oriented learning path for agent development using LangChain 1.0 and LangGraph 1.0.
-* Covers foundational orchestration primitives up to advanced, multi-agent state graph architectures in Python.
-* Implements end-to-end practical projects demonstrating deterministic and probabilistic workflow design.
+* Implements structured learning paths and practical projects for developing AI agents using LangChain 1.0 and LangGraph 1.0.
+* Covers core architectural concepts ranging from foundational agent primitives to advanced graph-based orchestration in Python.
+* Designed as a comprehensive developer resource for building stateful, multi-agent LLM workflows.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: BrandPeng
-- Stars: 708
+- Stars: 707
 - Forks: 128
 - Language: Python
 - Topics: agent, langchain, langgraph
-- Last Updated: 2026-12-06T11:12:06Z
+- Last Updated: 2026-12-07T08:29:20Z
 - License: MIT
 - Archived: No
 - Created At: 2025-12-13T13:19:40Z

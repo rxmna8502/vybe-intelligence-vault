@@ -7,367 +7,367 @@ All resources are linked to their local vault paths and preserve original source
 
 ## Agent Framework
 
-* **[0xfreak0/sui-mcp](world/public/vault/daily-digests/2026-12-07/sui-mcp.md)** (`reference` | `reference` tier)
+* **[0xfreak0/sui-mcp](world/public/vault/daily-digests/2026-12-08/sui-mcp.md)** (`reference` | `reference` tier)
   * Summary: A read-only MCP server for investigating on-chain activity on the Sui blockchain, specializing in fund tracing, wallet attribution, and forensic analysis of transaction flows. It provides 60 tools for wallet overviews, DeFi positions, NFTs, and proto
   * Tags: `Sui blockchain`, `fund tracing`, `forensic analysis`, `MCP server`, `on-chain investigation`
 
-* **[4fuu/uri-agent](world/public/vault/daily-digests/2026-12-07/uri-agent.md)** (`reference` | `reference` tier)
+* **[4fuu/uri-agent](world/public/vault/daily-digests/2026-12-08/uri-agent.md)** (`reference` | `reference` tier)
   * Summary: URI Agent is a protocol-oriented terminal coding agent that enables dynamic tool loading via URI protocols, allowing models to interact with tools on-demand while keeping context minimal until needed. It supports extensible plugins, built-in MCP brid
   * Tags: `terminal agent`, `protocol-oriented`, `dynamic tool loading`, `MCP bridge`, `WASM plugins`
 
-* **[A1m1ng777888/super-brain](world/public/vault/daily-digests/2026-12-07/super-brain.md)** (`reference` | `reference` tier)
+* **[A1m1ng777888/super-brain](world/public/vault/daily-digests/2026-12-08/super-brain.md)** (`reference` | `reference` tier)
   * Summary: Super-Brain is an AI agent cognitive enhancement system designed to augment agents with persistent memory, knowledge graphs, SimHash semantic search, and self-repair mechanisms. It enables structured persona-based memory management and cross-project
   * Tags: `AI Agents`, `Memory Persistence`, `Knowledge Graphs`, `Semantic Search`, `Self-Repair`
 
-* **[AbhiVarde/tryeve](world/public/vault/daily-digests/2026-12-07/tryeve.md)** (`reference` | `reference` tier)
+* **[AbhiVarde/tryeve](world/public/vault/daily-digests/2026-12-08/tryeve.md)** (`reference` | `reference` tier)
   * Summary: tryeve is an agent runtime platform that generates, tests, and deploys AI agents in real-time using the eve framework. It automates the process of creating functional agents from plain English descriptions, validates them against a live runtime, and
   * Tags: `agent generation`, `real-time testing`, `eve framework`, `sandbox deployment`, `AI runtime`
 
-* **[AdenChenCoder/trade-compass-agent](world/public/vault/daily-digests/2026-12-07/trade-compass-agent.md)** (`reference` | `reference` tier)
+* **[AdenChenCoder/trade-compass-agent](world/public/vault/daily-digests/2026-12-08/trade-compass-agent.md)** (`reference` | `reference` tier)
   * Summary: A local-first AI research and trading workbench tailored for China's A-share market, integrating market data, technical and fundamental analysis, specialized agents, simulated portfolios, automated workflows, and long-term memory into a unified Web a
   * Tags: `AI trading assistant`, `A-share market analysis`, `workflow automation`, `multi-agent system`, `simulated trading`
 
-* **[adi-0903/SmartReco-Behavioral-AI-Recommendation-Agent](world/public/vault/daily-digests/2026-12-07/smartreco-behavioral-ai-recommendation-agent.md)** (`reference` | `reference` tier)
+* **[adi-0903/SmartReco-Behavioral-AI-Recommendation-Agent](world/public/vault/daily-digests/2026-12-08/smartreco-behavioral-ai-recommendation-agent.md)** (`reference` | `reference` tier)
   * Summary: SmartReco is an agentic AI recommendation platform that observes user behavior to dynamically generate personalized course recommendations using a dual-write vector database (ChromaDB) and NVIDIA Llama 3.1 70B LLM. It combines real-time RAG, behavior
   * Tags: `Recommendation Engine`, `RAG`, `Behavioral Analytics`, `Agentic AI`, `Course Recommendation`
 
-* **[Ahmed2797/smartreco-agentic-recommendation-system-2026](world/public/vault/daily-digests/2026-12-07/smartreco-agentic-recommendation-system-2026.md)** (`reference` | `reference` tier)
+* **[Ahmed2797/smartreco-agentic-recommendation-system-2026](world/public/vault/daily-digests/2026-12-08/smartreco-agentic-recommendation-system-2026.md)** (`reference` | `reference` tier)
   * Summary: A hybrid agentic recommendation system that combines behavioral analytics with RAG-based semantic search to deliver hyper-personalized product recommendations. It uses LangGraph for multi-step reasoning, Pinecone for vector search, and FastAPI for a
   * Tags: `recommendation system`, `RAG`, `agentic AI`, `personalization`, `behavioral analytics`
 
-* **[AIXP-Labs/SoulACP](world/public/vault/daily-digests/2026-12-07/soulacp.md)** (`reference` | `reference` tier)
+* **[AIXP-Labs/SoulACP](world/public/vault/daily-digests/2026-12-08/soulacp.md)** (`reference` | `reference` tier)
   * Summary: SoulACP is a Python client library for the Agent Client Protocol (ACP) that enables seamless interaction with various AI agent CLIs through a unified interface. It provides managed session handling, connection pooling, and async streaming for real-ti
   * Tags: `Agent Protocol`, `CLI Integration`, `Session Management`, `Async Streaming`, `Multi-Agent`
 
-* **[ajaxiis-rust/TrueNeverStory](world/public/vault/daily-digests/2026-12-07/trueneverstory.md)** (`reference` | `reference` tier)
+* **[ajaxiis-rust/TrueNeverStory](world/public/vault/daily-digests/2026-12-08/trueneverstory.md)** (`reference` | `reference` tier)
   * Summary: TrueNeverStory is an AI-powered interactive narrative engine that enables users to write stories by playing as characters in a living world. It uses a state-first architecture where every NPC remembers actions, outcomes are deterministic, and the sto
   * Tags: `interactive storytelling`, `deterministic simulation`, `multi-agent systems`, `narrative generation`, `RAG optimization`
 
-* **[alexar76/theoros](world/public/vault/daily-digests/2026-12-07/theoros.md)** (`reference` | `reference` tier)
+* **[alexar76/theoros](world/public/vault/daily-digests/2026-12-08/theoros.md)** (`reference` | `reference` tier)
   * Summary: THEOROS is a constitutional framework for agent sovereignty in AI systems, defining seven precepts for verified agency, gated tool access, and public amendment of rules. It operates as a persona within the DIOSCURI runtime, publishing weekly columns
   * Tags: `agent sovereignty`, `constitutional framework`, `DIOSCURI runtime`, `public governance`, `economic metaphors`
 
-* **[allanmarum/tia-portal-code-agent](world/public/vault/daily-digests/2026-12-07/tia-portal-code-agent.md)** (`reference` | `reference` tier)
+* **[allanmarum/tia-portal-code-agent](world/public/vault/daily-digests/2026-12-08/tia-portal-code-agent.md)** (`reference` | `reference` tier)
   * Summary: An AI-powered engineering assistant integrated into Siemens TIA Portal via an Add-In, enabling contextual explanations, code review, dependency analysis, and controlled change proposals using the Model Context Protocol (MCP). The system captures TIA
   * Tags: `PLC engineering`, `Siemens TIA Portal`, `AI agent integration`, `Model Context Protocol`, `Add-In development`
 
-* **[AndyOliverR/VassalOps](world/public/vault/daily-digests/2026-12-07/vassalops.md)** (`reference` | `reference` tier)
+* **[AndyOliverR/VassalOps](world/public/vault/daily-digests/2026-12-08/vassalops.md)** (`reference` | `reference` tier)
   * Summary: VassalOps is a local-first desktop agent for Windows that combines a pywebview-based control panel with LangGraph planning, Ollama for local inference, and pyautogui for automation. It requires human approval before executing any mouse or keyboard ma
   * Tags: `desktop automation`, `local inference`, `human-in-the-loop`, `privacy-first`, `agent framework`
 
-* **[ankush-poonia007/STARTUP-AI-AGENT](world/public/vault/daily-digests/2026-12-07/startup-ai-agent.md)** (`reference` | `reference` tier)
+* **[ankush-poonia007/STARTUP-AI-AGENT](world/public/vault/daily-digests/2026-12-08/startup-ai-agent.md)** (`reference` | `reference` tier)
   * Summary: BizRadar AI is an AI-powered startup intelligence agent that transforms startup ideas into structured business intelligence reports using a hand-built ReAct agent, parallel tool execution, real-time web search, and RAG-grounded document analysis. It
   * Tags: `ReAct agent`, `RAG`, `startup intelligence`, `parallel tool execution`, `hallucination prevention`
 
-* **[ArtificialAnalysis/Stirrup](world/public/vault/daily-digests/2026-12-07/stirrup.md)** (`reference` | `reference` tier)
+* **[ArtificialAnalysis/Stirrup](world/public/vault/daily-digests/2026-12-08/stirrup.md)** (`reference` | `reference` tier)
   * Summary: Stirrup is a lightweight Python framework designed to simplify the creation of AI agents by providing a flexible, model-centric foundation with built-in best practices for context management, tool integration, and execution environments. It emphasize
   * Tags: `agent-framework`, `model-centric`, `tool-integration`, `context-management`, `modular`
 
-* **[ArtJack/verdict](world/public/vault/daily-digests/2026-12-07/verdict.md)** (`reference` | `reference` tier)
+* **[ArtJack/verdict](world/public/vault/daily-digests/2026-12-08/verdict.md)** (`reference` | `reference` tier)
   * Summary: Verdict is a skeptical QA agent with memory that tracks changes in codebases by comparing current runs against a stored baseline. It classifies failures, quarantines flaky tests, and provides a defensible verdict on code quality with delta-based repo
   * Tags: `QA automation`, `delta testing`, `flaky test detection`, `release gating`, `AI-assisted testing`
 
-* **[Aseubel/yusi](world/public/vault/daily-digests/2026-12-07/yusi.md)** (`reference` | `reference` tier)
+* **[Aseubel/yusi](world/public/vault/daily-digests/2026-12-08/yusi.md)** (`reference` | `reference` tier)
   * Summary: Yusi is an open-source AI companion focused on long-term memory and privacy, designed to organize personal experiences, conversations, and life events into sustainable memory structures for deeper AI understanding and interaction.
   * Tags: `long-term memory`, `privacy-first`, `RAG`, `AI companion`, `multi-model routing`
 
-* **[aviskaar/zorp](world/public/vault/daily-digests/2026-12-07/zorp.md)** (`reference` | `reference` tier)
+* **[aviskaar/zorp](world/public/vault/daily-digests/2026-12-08/zorp.md)** (`reference` | `reference` tier)
   * Summary: zorp is a research agent framework designed for scientific discovery and evidence-based investigation. It transforms uncertain questions into defensible answers by structuring investigations, recording evidence, and ensuring traceability of claims to
   * Tags: `research automation`, `evidence-based reasoning`, `scientific discovery`, `agent framework`, `pre-registration`
 
-* **[axiomantic/spellbook](world/public/vault/daily-digests/2026-12-07/spellbook.md)** (`reference` | `reference` tier)
+* **[axiomantic/spellbook](world/public/vault/daily-digests/2026-12-08/spellbook.md)** (`reference` | `reference` tier)
   * Summary: Spellbook is a harness-augmentation layer for AI coding assistants that provides skills, commands, hooks, and a shared MCP server to enhance workflows across multiple platforms like Claude Code, Antigravity, and OpenCode. It standardizes and augments
   * Tags: `AI coding assistant`, `workflow automation`, `MCP server`, `multi-platform`, `quality gates`
 
-* **[bandageok/synapse-cli](world/public/vault/daily-digests/2026-12-07/synapse-cli.md)** (`reference` | `reference` tier)
+* **[bandageok/synapse-cli](world/public/vault/daily-digests/2026-12-08/synapse-cli.md)** (`reference` | `reference` tier)
   * Summary: Synapse CLI is a local-first terminal-based coding agent that maintains persistent project memory and enables seamless switching between LLM providers while enforcing strict tool isolation and safety boundaries. It connects to OpenAI/Anthropic-compat
   * Tags: `coding agent`, `provider portability`, `persistent memory`, `tool isolation`, `safety-first`
 
-* **[bcsongor/vc6ai](world/public/vault/daily-digests/2026-12-07/vc6ai.md)** (`reference` | `reference` tier)
+* **[bcsongor/vc6ai](world/public/vault/daily-digests/2026-12-08/vc6ai.md)** (`reference` | `reference` tier)
   * Summary: A minimalist AI agent framework written in C for legacy Windows systems (XP/2003) that interacts with LLMs via OpenRouter and executes commands through cmd.exe. It emphasizes simplicity with a single tool (command execution) and low resource usage.
   * Tags: `legacy systems`, `minimalist AI`, `command execution`, `OpenRouter`, `Windows XP`
 
-* **[Beige-superior870/synthcode](world/public/vault/daily-digests/2026-12-07/synthcode.md)** (`reference` | `reference` tier)
+* **[Beige-superior870/synthcode](world/public/vault/daily-digests/2026-12-08/synthcode.md)** (`reference` | `reference` tier)
   * Summary: synthcode is a Windows-based open-source application that acts as a coding assistant, enabling users to perform software development tasks through natural language commands. It integrates with various AI models to automate code reviews, edits, and pr
   * Tags: `coding assistant`, `agent-based workflow`, `Windows application`, `model-agnostic`, `local development`
 
-* **[Beyond-Horizons-Institute/symbio-basic](world/public/vault/daily-digests/2026-12-07/symbio-basic.md)** (`reference` | `reference` tier)
+* **[Beyond-Horizons-Institute/symbio-basic](world/public/vault/daily-digests/2026-12-08/symbio-basic.md)** (`reference` | `reference` tier)
   * Summary: Symbio Basic is a desktop AI companion application that integrates with AI providers or Hermes to create a 3D VRM avatar living on your desktop. It enables voice conversations, screen vision, persistent memory, and autonomous agent behavior with tool
   * Tags: `AI companion`, `3D avatar`, `desktop agent`, `autonomous agent`, `memory persistence`
 
-* **[Bredrumb/TomoriBot](world/public/vault/daily-digests/2026-12-07/tomoribot.md)** (`reference` | `reference` tier)
+* **[Bredrumb/TomoriBot](world/public/vault/daily-digests/2026-12-08/tomoribot.md)** (`reference` | `reference` tier)
   * Summary: TomoriBot is a self-hosted, customizable Discord AI assistant and role-playing system featuring long-term memory, multi-persona support, tool calling, multimodality, and API/local model integration. It enables agentic AI interactions, media generatio
   * Tags: `Discord AI`, `Self-hosted`, `Agentic AI`, `Multimodal`, `Persona Management`
 
-* **[cabbage2000-lab/textbook-writer-skills](world/public/vault/daily-digests/2026-12-07/textbook-writer-skills.md)** (`reference` | `reference` tier)
+* **[cabbage2000-lab/textbook-writer-skills](world/public/vault/daily-digests/2026-12-08/textbook-writer-skills.md)** (`reference` | `reference` tier)
   * Summary: A modular skill suite designed to integrate with AI coding agents (Claude Code, Codex, WorkBuddy) for structured textbook creation. It enforces backward instructional design (UbD) principles to ensure textbooks have clear learning objectives, Bloom's
   * Tags: `textbook generation`, `instructional design`, `UbD framework`, `Bloom's taxonomy`, `verifiable content`
 
-* **[caihu0916/taskforge](world/public/vault/daily-digests/2026-12-07/taskforge.md)** (`reference` | `reference` tier)
+* **[caihu0916/taskforge](world/public/vault/daily-digests/2026-12-08/taskforge.md)** (`reference` | `reference` tier)
   * Summary: TaskForge is an open-source AI Agent OS designed for solo entrepreneurs, offering a dual-mode LLM execution environment (local or remote), a workflow DSL for agent orchestration, and a Tauri-based desktop interface. It supports 12+ agent roles, PDCA
   * Tags: `AI Agent Orchestration`, `Workflow DSL`, `Local-First`, `Tauri Desktop`, `PDCA Pipeline`
 
-* **[chjm-ai/vococo](world/public/vault/daily-digests/2026-12-07/vococo.md)** (`reference` | `reference` tier)
+* **[chjm-ai/vococo](world/public/vault/daily-digests/2026-12-08/vococo.md)** (`reference` | `reference` tier)
   * Summary: Vococo is a personal AI assistant framework designed for single-user, voice-first interactions with multi-channel access (TUI, CLI, Web PWA). It supports real-time voice conversations, task automation, long-term memory, and multi-vendor model switchi
   * Tags: `personal AI assistant`, `voice-first interaction`, `multi-channel access`, `task automation`, `long-term memory`
 
-* **[CJackHwang/SunamAI](world/public/vault/daily-digests/2026-12-07/sunamai.md)** (`reference` | `reference` tier)
+* **[CJackHwang/SunamAI](world/public/vault/daily-digests/2026-12-08/sunamai.md)** (`reference` | `reference` tier)
   * Summary: Sunam is an open-source AI programming assistant that runs entirely in the browser, providing an isolated development environment with terminal, file system, and service preview capabilities via WebContainer. It communicates with LLMs through OpenAI-
   * Tags: `AI programming assistant`, `browser-based IDE`, `agent framework`, `WebContainer`, `multi-session isolation`
 
-* **[clabby/tact](world/public/vault/daily-digests/2026-12-07/tact.md)** (`reference` | `reference` tier)
+* **[clabby/tact](world/public/vault/daily-digests/2026-12-08/tact.md)** (`reference` | `reference` tier)
   * Summary: Tact is a terminal interface for Nanocodex, providing a TUI-based agent orchestration tool with features like subagents, memory management, session forking, and review capabilities for AI-driven workflows.
   * Tags: `terminal interface`, `agent orchestration`, `multi-agent systems`, `AI workflows`, `terminal UI`
 
-* **[Clean-Dust/worldwave](world/public/vault/daily-digests/2026-12-07/worldwave.md)** (`reference` | `reference` tier)
+* **[Clean-Dust/worldwave](world/public/vault/daily-digests/2026-12-08/worldwave.md)** (`reference` | `reference` tier)
   * Summary: Worldwave is a persistent cognitive entity framework that enables AI agents to maintain memory and identity across sessions, platforms, and time. It provides cross-platform continuity, self-editing knowledge graphs, and a state machine for persistent
   * Tags: `persistent memory`, `cross-platform agents`, `temporal knowledge graph`, `self-editing agents`, `state machine`
 
-* **[Clean-Dust/worldwave-agent](world/public/vault/daily-digests/2026-12-07/worldwave-agent.md)** (`reference` | `reference` tier)
+* **[Clean-Dust/worldwave-agent](world/public/vault/daily-digests/2026-12-08/worldwave-agent.md)** (`reference` | `reference` tier)
   * Summary: Worldwave-Agent is a persistent cognitive entity framework that enables a single AI agent to maintain a unified memory and identity across multiple platforms and restarts. It features self-editing knowledge graphs, temporal memory management, and a s
   * Tags: `persistent memory`, `cross-platform agent`, `temporal knowledge graph`, `self-editing knowledge`, `LLM orchestration`
 
-* **[cloudnewbie/SUBSENTRY](world/public/vault/daily-digests/2026-12-07/subsentry.md)** (`reference` | `reference` tier)
+* **[cloudnewbie/SUBSENTRY](world/public/vault/daily-digests/2026-12-08/subsentry.md)** (`reference` | `reference` tier)
   * Summary: SubSentry is an autonomous background agent built with the Strands Agents SDK that monitors bank and card statements to detect recurring payments, price hikes, zombie subscriptions, and late fees. It drafts and dispatches emails for bill management b
   * Tags: `autonomous agents`, `bill management`, `subscription monitoring`, `human-in-the-loop`, `deterministic detection`
 
-* **[CodeVinci8/vinci-ai-pilot](world/public/vault/daily-digests/2026-12-07/vinci-ai-pilot.md)** (`reference` | `reference` tier)
+* **[CodeVinci8/vinci-ai-pilot](world/public/vault/daily-digests/2026-12-08/vinci-ai-pilot.md)** (`reference` | `reference` tier)
   * Summary: Vinci AI Pilot is a self-hosted AI agent for marketing intelligence that automates competitor research by querying public web sources via Telegram, analyzing findings with Claude API, and delivering structured reports in Google Sheets and XLSX format
   * Tags: `marketing intelligence`, `self-hosted AI agent`, `competitor analysis`, `automated reporting`, `multi-source synthesis`
 
-* **[CrowPus/Zelyq](world/public/vault/daily-digests/2026-12-07/zelyq.md)** (`reference` | `reference` tier)
+* **[CrowPus/Zelyq](world/public/vault/daily-digests/2026-12-08/zelyq.md)** (`reference` | `reference` tier)
   * Summary: Zelyq is an open-source AI-powered agent framework that transforms natural language prompts into fully functional applications, including frontend, backend, and infrastructure components. It emphasizes engineering rigor, verification, and transparenc
   * Tags: `AI agent`, `prompt-to-app`, `full-stack development`, `verification-driven`, `engineering rigor`
 
-* **[CrypticDriver/stackchan-soul](world/public/vault/daily-digests/2026-12-07/stackchan-soul.md)** (`reference` | `reference` tier)
+* **[CrypticDriver/stackchan-soul](world/public/vault/daily-digests/2026-12-08/stackchan-soul.md)** (`reference` | `reference` tier)
   * Summary: A persistent consciousness loop for embodied devices that enables autonomous, curious behavior in desk robots. It runs a long-lived agent session that wakes, thinks, acts, and sleeps based on its inner state (mood, diary) and external inputs, without
   * Tags: `autonomous agents`, `embodied AI`, `persistent consciousness`, `agent runtime`, `embodied devices`
 
-* **[cryptoduke01/vector](world/public/vault/daily-digests/2026-12-07/vector.md)** (`reference` | `reference` tier)
+* **[cryptoduke01/vector](world/public/vault/daily-digests/2026-12-08/vector.md)** (`reference` | `reference` tier)
   * Summary: Vector is an autonomous trading agent for Bitget that uses a four-channel signal tribunal (technical, funding, news, on-chain) to vote independently before an LLM (Qwen) reconciles the decisions. It operates in dry-run paper trading mode by default,
   * Tags: `trading agent`, `signal tribunal`, `paper trading`, `LLM decision-making`, `Bitget integration`
 
-* **[cstroie/tusk](world/public/vault/daily-digests/2026-12-07/tusk.md)** (`reference` | `reference` tier)
+* **[cstroie/tusk](world/public/vault/daily-digests/2026-12-08/tusk.md)** (`reference` | `reference` tier)
   * Summary: Tusk is a minimal-dependency MCP (Model Context Protocol) server written in PHP 7.4, exposed over HTTP for remote connectivity. It provides six tools for web content fetching, search, and metadata extraction, designed to integrate seamlessly with MCP
   * Tags: `MCP server`, `PHP`, `web scraping`, `RAG tooling`, `HTTP transport`
 
-* **[Cyberphobialaxation2471/SkillClaw](world/public/vault/daily-digests/2026-12-07/skillclaw.md)** (`reference` | `reference` tier)
+* **[Cyberphobialaxation2471/SkillClaw](world/public/vault/daily-digests/2026-12-08/skillclaw.md)** (`reference` | `reference` tier)
   * Summary: SkillClaw is a Windows-based personal skill development tool that uses agentic AI to track progress, provide tailored recommendations, and refine guidance over time based on user interactions and feedback.
   * Tags: `skill development`, `personal AI coach`, `agent-based learning`, `local AI`, `Windows application`
 
-* **[cyzus/suzent](world/public/vault/daily-digests/2026-12-07/suzent.md)** (`reference` | `reference` tier)
+* **[cyzus/suzent](world/public/vault/daily-digests/2026-12-08/suzent.md)** (`reference` | `reference` tier)
   * Summary: SUZENT is an open-source, local-first AI agent framework designed for digital sovereignty, enabling users to own their agent's memory, intelligence, and runtime. It supports multi-model providers, portable skills, and explicit governance while ensuri
   * Tags: `sovereign AI`, `local-first`, `multi-model`, `portable memory`, `governance`
 
-* **[DanielTomaro13/sportsdata-agents](world/public/vault/daily-digests/2026-12-07/sportsdata-agents.md)** (`reference` | `reference` tier)
+* **[DanielTomaro13/sportsdata-agents](world/public/vault/daily-digests/2026-12-08/sportsdata-agents.md)** (`reference` | `reference` tier)
   * Summary: A modular agentic platform that transforms sports data into customizable trading desks, analytics teams, or fantasy systems using 32+ specialized LLM agents over a shared data backbone. It supports live odds ingestion, arbitrage detection, backtestin
   * Tags: `sports analytics`, `agentic AI`, `arbitrage detection`, `betting automation`, `data ingestion`
 
-* **[david-srp/totem-mascot](world/public/vault/daily-digests/2026-12-07/totem-mascot.md)** (`reference` | `reference` tier)
+* **[david-srp/totem-mascot](world/public/vault/daily-digests/2026-12-08/totem-mascot.md)** (`reference` | `reference` tier)
   * Summary: Totem is a standalone builder for creating pixel-art mascot logos from a given subject, deployed as a managed agent on ZooWork with a custom web frontend. It enables users to iteratively refine designs through multi-turn conversations and provides a
   * Tags: `logo generation`, `multi-turn agent`, `pixel art`, `managed agents`, `ZooWork`
 
-* **[davidmosiah/wellness-cycle-coach](world/public/vault/daily-digests/2026-12-07/wellness-cycle-coach.md)** (`reference` | `reference` tier)
+* **[davidmosiah/wellness-cycle-coach](world/public/vault/daily-digests/2026-12-08/wellness-cycle-coach.md)** (`reference` | `reference` tier)
   * Summary: A stateless Model Context Protocol (MCP) server that provides phase-aware wellness guidance for AI agents, focusing on menstrual cycle tracking without storing sensitive data. It offers nutrition, training, and hydration recommendations tailored to t
   * Tags: `menstrual cycle tracking`, `phase-aware AI guidance`, `PCOS support`, `stateless MCP`, `wellness automation`
 
-* **[denisotree/veles](world/public/vault/daily-digests/2026-12-07/veles.md)** (`reference` | `reference` tier)
+* **[denisotree/veles](world/public/vault/daily-digests/2026-12-08/veles.md)** (`reference` | `reference` tier)
   * Summary: Veles is a minimal CLI agent framework designed to maintain compounding project memory across sessions, enabling AI agents to become more useful over time by accumulating insights, rules, and curated knowledge. It supports pluggable content layouts,
   * Tags: `compounding memory`, `project-specific knowledge`, `modular agent`, `multi-provider`, `local-first`
 
-* **[devthayron/whatsapp-ai-agent](world/public/vault/daily-digests/2026-12-07/whatsapp-ai-agent.md)** (`reference` | `reference` tier)
+* **[devthayron/whatsapp-ai-agent](world/public/vault/daily-digests/2026-12-08/whatsapp-ai-agent.md)** (`reference` | `reference` tier)
   * Summary: A WhatsApp AI agent system that integrates with Evolution API and OpenAI to process messages, store conversation history, and generate contextual responses. It automatically identifies users, retrieves conversation context, and ensures persistent sto
   * Tags: `WhatsApp automation`, `conversational AI`, `contextual memory`, `multi-model integration`, `chatbot`
 
-* **[dinglebear-ai/unraid](world/public/vault/daily-digests/2026-12-07/unraid.md)** (`reference` | `reference` tier)
+* **[dinglebear-ai/unraid](world/public/vault/daily-digests/2026-12-08/unraid.md)** (`reference` | `reference` tier)
   * Summary: A monorepo providing MCP servers (Python and Rust) and Unraid OS plugins for managing and querying Unraid servers via GraphQL API. Includes agent integrations for Claude/Codex and supports system operations like Docker/VM management, array control, a
   * Tags: `Unraid management`, `MCP server`, `GraphQL API`, `AI agent integration`, `system monitoring`
 
-* **[dxn1-UBUNTU/sonderr](world/public/vault/daily-digests/2026-12-07/sonderr.md)** (`reference` | `reference` tier)
+* **[dxn1-UBUNTU/sonderr](world/public/vault/daily-digests/2026-12-08/sonderr.md)** (`reference` | `reference` tier)
   * Summary: Sonderr is an agentic coding engine designed for building complex systems like OS kernels, game engines, and compilers. It operates as a terminal-first, editor-integrated, and desktop-wrapped AI coding agent with a model-agnostic architecture, allowi
   * Tags: `AI coding agent`, `model-agnostic`, `complex systems`, `BYOK (Bring Your Own Key)`, `self-verification`
 
-* **[dylanneve1/talon](world/public/vault/daily-digests/2026-12-07/talon.md)** (`reference` | `reference` tier)
+* **[dylanneve1/talon](world/public/vault/daily-digests/2026-12-08/talon.md)** (`reference` | `reference` tier)
   * Summary: Talon is a multi-platform agentic AI harness that runs on Telegram, Discord, Microsoft Teams, Terminal, and a cross-platform Desktop/Mobile companion app (Flutter). It supports pluggable backends (Claude, Kilo, OpenCode, Codex, OpenAI Agents) and pro
   * Tags: `multi-platform`, `agentic AI`, `MCP tools`, `backend-agnostic`, `persistent agents`
 
-* **[ememndon/tess_console](world/public/vault/daily-digests/2026-12-07/tess_console.md)** (`reference` | `reference` tier)
+* **[ememndon/tess_console](world/public/vault/daily-digests/2026-12-08/tess_console.md)** (`reference` | `reference` tier)
   * Summary: Tess Console is a self-hosted operations platform where an AI agent (Tess) autonomously manages marketing, content, SEO, support, and site health for a portfolio of live websites under human oversight. Built with TypeScript/Next.js, it integrates an
   * Tags: `AI agent`, `self-hosted`, `RBAC`, `LLM integration`, `autonomous operations`
 
-* **[Enoch666/suanming-mcp](world/public/vault/daily-digests/2026-12-07/suanming-mcp.md)** (`reference` | `reference` tier)
+* **[Enoch666/suanming-mcp](world/public/vault/daily-digests/2026-12-08/suanming-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that provides traditional Chinese divination services, including Bazi (八字) analysis, Liu Yao (六爻) divination, fortune-telling, name evaluation, and a programmer-themed almanac. It generates visually rich, ink-was
   * Tags: `MCP Server`, `Chinese Divination`, `Agent Tools`, `Ink-Wash HTML`, `Programmer Utilities`
 
-* **[epicsagas/wishket-radar](world/public/vault/daily-digests/2026-12-07/wishket-radar.md)** (`reference` | `reference` tier)
+* **[epicsagas/wishket-radar](world/public/vault/daily-digests/2026-12-08/wishket-radar.md)** (`reference` | `reference` tier)
   * Summary: A multi-host agent plugin for Wishket (wishket.com) that enables project search, analysis, and technical profile matching across AI coding assistants like Claude Code, Codex, Antigravity, and Hermes. It includes a Rust-based MCP server for reverse-en
   * Tags: `AI Agent Integration`, `Technical Profile Matching`, `Wishket API`, `MCP Server`, `Project Scouting`
 
-* **[equationalapplications/sqlite-s3-agent-tutorial](world/public/vault/daily-digests/2026-12-07/sqlite-s3-agent-tutorial.md)** (`reference` | `reference` tier)
+* **[equationalapplications/sqlite-s3-agent-tutorial](world/public/vault/daily-digests/2026-12-08/sqlite-s3-agent-tutorial.md)** (`reference` | `reference` tier)
   * Summary: A tutorial repository demonstrating a serverless agent architecture using SQLite as a state store, rehydrated from S3, with AWS Lambda and Amazon Bedrock for LLM interactions. The example includes a Discord bot that fetches weather and Bitcoin data,
   * Tags: `serverless`, `agent`, `sqlite`, `aws-bedrock`, `discord-bot`
 
-* **[erekola/turva-mcp](world/public/vault/daily-digests/2026-12-07/turva-mcp.md)** (`reference` | `reference` tier)
+* **[erekola/turva-mcp](world/public/vault/daily-digests/2026-12-08/turva-mcp.md)** (`reference` | `reference` tier)
   * Summary: A public, read-only Model Context Protocol (MCP) server for turva.dev that exposes agent-readiness audits, security scans, and service catalogs as structured JSON. It enables AI agents to query public data without scraping HTML.
   * Tags: `MCP Server`, `Agent Readiness`, `Security Scanning`, `Cloudflare Workers`, `Public Data`
 
-* **[Eternal-Wanderer-Vegetable/Stella_project](world/public/vault/daily-digests/2026-12-07/stella_project.md)** (`reference` | `reference` tier)
+* **[Eternal-Wanderer-Vegetable/Stella_project](world/public/vault/daily-digests/2026-12-08/stella_project.md)** (`reference` | `reference` tier)
   * Summary: Stella is a memory-augmented QQ group chatbot designed for private deployments, focusing on converting group chat interactions into persistent, retrievable memories. It leverages local small language models (SLMs) for memory processing, summarization
   * Tags: `Memory Augmentation`, `RAG`, `Local LLM`, `QQ Bot`, `Contextual Retrieval`
 
-* **[eugen-goebel/smart-doc-qa](world/public/vault/daily-digests/2026-12-07/smart-doc-qa.md)** (`reference` | `reference` tier)
+* **[eugen-goebel/smart-doc-qa](world/public/vault/daily-digests/2026-12-08/smart-doc-qa.md)** (`reference` | `reference` tier)
   * Summary: A Retrieval-Augmented Generation (RAG) system that enables users to upload and chat with documents (PDF, DOCX, TXT) using AI-powered question answering. Answers are grounded in document content with source references, and the system supports both API
   * Tags: `RAG`, `Document Q&A`, `Vector Search`, `Streamlit`, `ChromaDB`
 
-* **[fahmiwol/sidix](world/public/vault/daily-digests/2026-12-07/sidix.md)** (`reference` | `reference` tier)
+* **[fahmiwol/sidix](world/public/vault/daily-digests/2026-12-08/sidix.md)** (`reference` | `reference` tier)
   * Summary: SIDIX is a free, open-source, self-hosted AI agent framework designed for self-learning, self-evolving, and autonomous operation without vendor API dependencies. It integrates a local LLM (Qwen2.5-7B with LoRA) and a distributed knowledge-preservatio
   * Tags: `self-hosted AI`, `autonomous agent`, `distributed knowledge`, `local LLM`, `epistemological architecture`
 
-* **[FelixIsaac/whatsapp-mcp-extended](world/public/vault/daily-digests/2026-12-07/whatsapp-mcp-extended.md)** (`reference` | `reference` tier)
+* **[FelixIsaac/whatsapp-mcp-extended](world/public/vault/daily-digests/2026-12-08/whatsapp-mcp-extended.md)** (`reference` | `reference` tier)
   * Summary: An extended Model Context Protocol (MCP) server for WhatsApp that provides a comprehensive toolset for messaging, media handling, group management, presence tracking, and real-time webhooks. It builds upon prior forks to offer 26 default tools, inclu
   * Tags: `WhatsApp integration`, `MCP server`, `real-time messaging`, `agent tooling`, `webhooks`
 
-* **[FerroxLabs/wayland-core](world/public/vault/daily-digests/2026-12-07/wayland-core.md)** (`reference` | `reference` tier)
+* **[FerroxLabs/wayland-core](world/public/vault/daily-digests/2026-12-08/wayland-core.md)** (`reference` | `reference` tier)
   * Summary: Wayland Core is a self-evolving, terminal-first AI agent engine written in Rust that dynamically combines multiple rival models to solve complex problems, rewrites its own prompts for continuous improvement, and operates securely with sandboxed execu
   * Tags: `multi-provider`, `self-evolving`, `MCP-native`, `sandboxed execution`, `terminal-first`
 
-* **[fruggr/zendesk-mcp-server](world/public/vault/daily-digests/2026-12-07/zendesk-mcp-server.md)** (`reference` | `reference` tier)
+* **[fruggr/zendesk-mcp-server](world/public/vault/daily-digests/2026-12-08/zendesk-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that integrates Zendesk into AI assistants, enabling natural language interactions with Zendesk Support and Help Center. It allows users to search knowledge base articles, manage tickets, draft and update article
   * Tags: `MCP server`, `Zendesk integration`, `AI assistant`, `OAuth authentication`, `ticket management`
 
-* **[geoffmcc/sidekick](world/public/vault/daily-digests/2026-12-07/sidekick.md)** (`reference` | `reference` tier)
+* **[geoffmcc/sidekick](world/public/vault/daily-digests/2026-12-08/sidekick.md)** (`reference` | `reference` tier)
   * Summary: Sidekick is a self-hosted autonomous AI agent platform that provides persistent memory, 96 built-in MCP tools, and a knowledge base. It enables remote execution, autonomous task planning, and self-extension capabilities, running on a user's remote ma
   * Tags: `autonomous agents`, `persistent memory`, `MCP tools`, `self-hosted`, `remote execution`
 
-* **[ghdtjdwn/ssuAgent](world/public/vault/daily-digests/2026-12-07/ssuagent.md)** (`reference` | `reference` tier)
+* **[ghdtjdwn/ssuAgent](world/public/vault/daily-digests/2026-12-08/ssuagent.md)** (`reference` | `reference` tier)
   * Summary: ssuAgent is a LangGraph-based multi-agent system designed to connect to the 숭실대학교 MCP server (ssuMCP) for campus AI services. It routes user queries to domain-specific agents (academic, library, LMS) and streams responses via SSE, enabling real-time
   * Tags: `multi-agent`, `campus AI`, `LangGraph`, `MCP integration`, `SSE streaming`
 
-* **[Ghost-White-Guy/Universal-LLM-Agent](world/public/vault/daily-digests/2026-12-07/universal-llm-agent.md)** (`reference` | `reference` tier)
+* **[Ghost-White-Guy/Universal-LLM-Agent](world/public/vault/daily-digests/2026-12-08/universal-llm-agent.md)** (`reference` | `reference` tier)
   * Summary: A lightweight CLI/TUI agent that connects LLMs to system tools, files, network, memory, and automation with real tool calling capabilities. Supports both native and prompt-based tool invocation modes, runs locally or in the cloud, and features a Text
   * Tags: `LLM agent`, `tool calling`, `TUI`, `local-first`, `automation`
 
-* **[gintasz/unigent](world/public/vault/daily-digests/2026-12-07/unigent.md)** (`reference` | `reference` tier)
+* **[gintasz/unigent](world/public/vault/daily-digests/2026-12-08/unigent.md)** (`reference` | `reference` tier)
   * Summary: Unigent is a TypeScript SDK for building stateful, cross-session agent workflows with typed outputs, reusable tools, and session forks. It enables developers to create agent-based applications using ordinary TypeScript while supporting multiple AI ba
   * Tags: `agent-sdk`, `stateful-workflows`, `typescript`, `ai-backends`, `tool-integration`
 
-* **[gitaarik/telecoder](world/public/vault/daily-digests/2026-12-07/telecoder.md)** (`reference` | `reference` tier)
+* **[gitaarik/telecoder](world/public/vault/daily-digests/2026-12-08/telecoder.md)** (`reference` | `reference` tier)
   * Summary: TeleCoder bridges Telegram to a local Claude Code agent, enabling users to interact with a full-featured AI assistant via their phone. It supports real-time file editing, web browsing, voice transcription, and multi-model routing with failover capabi
   * Tags: `Claude Code`, `Telegram bot`, `agentic AI`, `voice interaction`, `multi-model routing`
 
-* **[gogoingai/wenqu-skills](world/public/vault/daily-digests/2026-12-07/wenqu-skills.md)** (`reference` | `reference` tier)
+* **[gogoingai/wenqu-skills](world/public/vault/daily-digests/2026-12-08/wenqu-skills.md)** (`reference` | `reference` tier)
   * Summary: A comprehensive AI Agent workflow for Chinese article creation, integrating traditional writing methodologies with modern AI capabilities. It consists of six specialized skills covering material accumulation, writing, review, image generation, transl
   * Tags: `AI content creation`, `multi-agent workflow`, `Chinese language processing`, `article generation`, `publishing automation`
 
-* **[haya-inc/wasmhatch](world/public/vault/daily-digests/2026-12-07/wasmhatch.md)** (`reference` | `reference` tier)
+* **[haya-inc/wasmhatch](world/public/vault/daily-digests/2026-12-08/wasmhatch.md)** (`reference` | `reference` tier)
   * Summary: WasmHatch is a browser-native AI assistant that performs real-time data transformations, document creation, and report generation directly in the user's browser without requiring a server or external storage. It emphasizes transparency, user control,
   * Tags: `browser-native`, `local-first`, `AI agent`, `data transformation`, `sandboxed execution`
 
-* **[heathjuice/yiyou-agent](world/public/vault/daily-digests/2026-12-07/yiyou-agent.md)** (`reference` | `reference` tier)
+* **[heathjuice/yiyou-agent](world/public/vault/daily-digests/2026-12-08/yiyou-agent.md)** (`reference` | `reference` tier)
   * Summary: A lightweight AI agent framework designed for Yiyou Furniture's order management system, offering conversational AI and task automation with a functional architecture and immutable state management.
   * Tags: `AI Agent`, `Functional Architecture`, `Order Management`, `Task Automation`, `Immutable State`
 
-* **[heathjuice/yiyou-oms](world/public/vault/daily-digests/2026-12-07/yiyou-oms.md)** (`reference` | `reference` tier)
+* **[heathjuice/yiyou-oms](world/public/vault/daily-digests/2026-12-08/yiyou-oms.md)** (`reference` | `reference` tier)
   * Summary: Hermes Agent is a self-improving AI agent framework developed by Nous Research that autonomously learns, creates, and improves skills from experience. It supports multi-platform deployment, integrates with over 200 LLM providers, and offers a termina
   * Tags: `self-improving agent`, `multi-platform deployment`, `skill learning`, `LLM integration`, `autonomous memory`
 
-* **[hfgwygey/yu-ai-agent](world/public/vault/daily-digests/2026-12-07/yu-ai-agent.md)** (`reference` | `reference` tier)
+* **[hfgwygey/yu-ai-agent](world/public/vault/daily-digests/2026-12-08/yu-ai-agent.md)** (`reference` | `reference` tier)
   * Summary: A comprehensive Java-based AI development guide and framework built on Spring Boot 3, Java 21, and Spring AI. It provides tutorials and tools for building AI applications, including the AI Love Master app and the ReAct-mode autonomous agent YuManus,
   * Tags: `AI Agent Development`, `Spring AI`, `RAG`, `Vector Databases`, `Prompt Engineering`
 
-* **[HH-SpringAI-Agent-Starter/spring-ai-mcp-enterprise](world/public/vault/daily-digests/2026-12-07/spring-ai-mcp-enterprise.md)** (`reference` | `reference` tier)
+* **[HH-SpringAI-Agent-Starter/spring-ai-mcp-enterprise](world/public/vault/daily-digests/2026-12-08/spring-ai-mcp-enterprise.md)** (`reference` | `reference` tier)
   * Summary: A Java Spring Boot framework implementing the Model Context Protocol (MCP) for enterprise AI agents to securely invoke tools like database queries, web searches, and system monitoring. Designed for Java-centric enterprises with SPI-based extensibilit
   * Tags: `MCP Server`, `Java Enterprise`, `AI Agent Integration`, `Spring Boot`, `Tool Framework`
 
-* **[HillolPias/taskapi-backend](world/public/vault/daily-digests/2026-12-07/taskapi-backend.md)** (`reference` | `reference` tier)
+* **[HillolPias/taskapi-backend](world/public/vault/daily-digests/2026-12-08/taskapi-backend.md)** (`reference` | `reference` tier)
   * Summary: A FastAPI-based backend for a task/project manager powered by a LangGraph-orchestrated ReAct AI agent. It integrates 17 tools, ChromaDB for RAG, and LangSmith for tracing, enabling real-time task management and AI-driven responses grounded in live da
   * Tags: `ReAct agent`, `RAG`, `LangGraph`, `FastAPI`, `AI task manager`
 
-* **[htg-pro/zoc_ai](world/public/vault/daily-digests/2026-12-07/zoc_ai.md)** (`reference` | `reference` tier)
+* **[htg-pro/zoc_ai](world/public/vault/daily-digests/2026-12-08/zoc_ai.md)** (`reference` | `reference` tier)
   * Summary: Zoc AI is a local-first agentic coding desktop application powered by llama.cpp, built as a Tauri v2 binary with a bundled FastAPI sidecar for agentic workflows. It combines Rust, Python, and TypeScript in a multi-process architecture for efficient l
   * Tags: `local-first`, `agentic coding`, `multi-language`, `desktop app`, `RAG-ready`
 
-* **[huanmengyishi/work](world/public/vault/daily-digests/2026-12-07/work.md)** (`reference` | `reference` tier)
+* **[huanmengyishi/work](world/public/vault/daily-digests/2026-12-08/work.md)** (`reference` | `reference` tier)
   * Summary: A project-centric CLI agent for DeepSeek that operates as a tool within a workspace, enabling adaptive reasoning, resumable sessions, memory management, and safe tool execution for coding and analysis tasks in WSL environments.
   * Tags: `CLI agent`, `DeepSeek integration`, `resumable sessions`, `adaptive reasoning`, `project-centric`
 
-* **[HumphreySun98/Smart-Study-Agent](world/public/vault/daily-digests/2026-12-07/smart-study-agent.md)** (`reference` | `reference` tier)
+* **[HumphreySun98/Smart-Study-Agent](world/public/vault/daily-digests/2026-12-08/smart-study-agent.md)** (`reference` | `reference` tier)
   * Summary: SmartStudy Agent is an adaptive AI study assistant that personalizes learning by maintaining a persistent belief state about a student's knowledge. It uses reinforcement learning policies, FSRS spaced repetition, and LLM-generated quizzes to dynamica
   * Tags: `Adaptive Learning`, `Reinforcement Learning`, `Spaced Repetition`, `POMDP`, `Personalized Education`
 
-* **[hututuQQQ/sigma](world/public/vault/daily-digests/2026-12-07/sigma.md)** (`reference` | `reference` tier)
+* **[hututuQQQ/sigma](world/public/vault/daily-digests/2026-12-08/sigma.md)** (`reference` | `reference` tier)
   * Summary: Sigma Code is an open-source coding agent designed to handle long-running tasks with state persistence, interruption recovery, and evidence-backed completion. It executes commands in a native sandbox, persists sessions for recovery, and ensures chang
   * Tags: `coding agent`, `sandbox execution`, `durable sessions`, `evidence-backed completion`, `interruption recovery`
 
-* **[IDNSIDNS/tenderapi-mcp](world/public/vault/daily-digests/2026-12-07/tenderapi-mcp.md)** (`reference` | `reference` tier)
+* **[IDNSIDNS/tenderapi-mcp](world/public/vault/daily-digests/2026-12-08/tenderapi-mcp.md)** (`reference` | `reference` tier)
   * Summary: TenderAPI MCP server exposes French (BOAMP) and EU (TED) public procurement data as MCP tools for AI agents like Claude Desktop, Cursor, and Continue. It provides a hosted server for quick access and a local Python-based server for full functionality
   * Tags: `public procurement`, `MCP server`, `AI agents`, `data retrieval`, `tender search`
 
-* **[iduyuhe/zhiyan-evolviq](world/public/vault/daily-digests/2026-12-07/zhiyan-evolviq.md)** (`reference` | `reference` tier)
+* **[iduyuhe/zhiyan-evolviq](world/public/vault/daily-digests/2026-12-08/zhiyan-evolviq.md)** (`reference` | `reference` tier)
   * Summary: An open-source AI-native industrial agent platform designed for electronics manufacturing and semiconductors, featuring 20 pre-built agents, multi-agent orchestration, and self-learning capabilities for enterprise decision-making and shop-floor opera
   * Tags: `industrial agents`, `multi-agent orchestration`, `manufacturing automation`, `self-learning AI`, `MCP tools`
 
-* **[iiishop/StratumCode](world/public/vault/daily-digests/2026-12-07/stratumcode.md)** (`reference` | `reference` tier)
+* **[iiishop/StratumCode](world/public/vault/daily-digests/2026-12-08/stratumcode.md)** (`reference` | `reference` tier)
   * Summary: StratumCode is a local-first software engineering agent that follows a rigorous, evidence-driven workflow for code changes, ensuring every step is auditable, reversible, and transparent. It breaks down tasks into structured phases like investigation,
   * Tags: `evidence-driven`, `auditable workflow`, `local-first`, `code agent`, `contract-first`
 
-* **[imberZsk/visual-worktree-backend](world/public/vault/daily-digests/2026-12-07/visual-worktree-backend.md)** (`reference` | `reference` tier)
+* **[imberZsk/visual-worktree-backend](world/public/vault/daily-digests/2026-12-08/visual-worktree-backend.md)** (`reference` | `reference` tier)
   * Summary: A FastAPI backend service for the Visual Worktree AI intelligent assistant, enabling model interactions via LangChain's ChatOpenAI and Deep Agents. It provides chat interfaces, health checks, and model configuration with OpenAI API compatibility.
   * Tags: `FastAPI`, `LangChain`, `Deep Agents`, `OpenAI`, `AI Assistant`
 
-* **[inbharatai/UnoOne-Local-Agent](world/public/vault/daily-digests/2026-12-07/unoone-local-agent.md)** (`reference` | `reference` tier)
+* **[inbharatai/UnoOne-Local-Agent](world/public/vault/daily-digests/2026-12-08/unoone-local-agent.md)** (`reference` | `reference` tier)
   * Summary: UnoOne V2 is an offline-first Android AI agent that integrates local Gemma 4 planning, offline speech processing, accessibility-based phone control, and a secure browser (Alibaba PageAgent) for hands-free device interaction. It prioritizes safety, of
   * Tags: `offline AI agent`, `Android accessibility`, `local LLM`, `voice control`, `secure browser`
 
-* **[indigokarasu/taste](world/public/vault/daily-digests/2026-12-07/taste.md)** (`reference` | `reference` tier)
+* **[indigokarasu/taste](world/public/vault/daily-digests/2026-12-08/taste.md)** (`reference` | `reference` tier)
   * Summary: Taste builds personalized recommendation models by extracting and analyzing real-world consumption signals from email and calendar data, such as food delivery, travel bookings, and shopping receipts. It enriches venue entities, deduplicates signals,
   * Tags: `recommendation engine`, `consumption signals`, `personalization`, `behavioral modeling`, `data enrichment`
 
-* **[ivan-magda/swift-claw](world/public/vault/daily-digests/2026-12-07/swift-claw.md)** (`reference` | `reference` tier)
+* **[ivan-magda/swift-claw](world/public/vault/daily-digests/2026-12-08/swift-claw.md)** (`reference` | `reference` tier)
   * Summary: swift-claw is a pure-Swift daemon that deploys a private Telegram bot as a personal AI assistant, running on local hardware with durable memory, proactive scheduling, and strict security policies. It integrates with any OpenAI-compatible LLM while ke
   * Tags: `personal AI assistant`, `local-first`, `Telegram integration`, `LLM orchestration`, `privacy-focused`
 
-* **[jabidhasan327/standardbeagle-xray](world/public/vault/daily-digests/2026-12-07/standardbeagle-xray.md)** (`reference` | `reference` tier)
+* **[jabidhasan327/standardbeagle-xray](world/public/vault/daily-digests/2026-12-08/standardbeagle-xray.md)** (`reference` | `reference` tier)
   * Summary: Agentic CLI Toolkit v2.0 is a unified command-line toolkit that transforms terminals into autonomous browser agents, AI-powered code intelligence engines, and developer tool orchestrators. It enables multi-step research, codebase analysis, and web au
   * Tags: `AI agents`, `browser automation`, `code intelligence`, `terminal tools`, `LLM integration`
 
-* **[JanSzewczyk/szumrak](world/public/vault/daily-digests/2026-12-07/szumrak.md)** (`reference` | `reference` tier)
+* **[JanSzewczyk/szumrak](world/public/vault/daily-digests/2026-12-08/szumrak.md)** (`reference` | `reference` tier)
   * Summary: Szumrak is an autonomous agent engine that integrates with the Claude Agent SDK to perform tasks on a target repository, commit changes, and open a reviewed pull request. It emphasizes safety with env-validated configuration, bounded execution, and h
   * Tags: `autonomous agent`, `Claude integration`, `pull request automation`, `safety-hardened`, `CI/CD`
 
-* **[JasonColapietro/suede-creator-skills](world/public/vault/daily-digests/2026-12-07/suede-creator-skills.md)** (`reference` | `reference` tier)
+* **[JasonColapietro/suede-creator-skills](world/public/vault/daily-digests/2026-12-08/suede-creator-skills.md)** (`reference` | `reference` tier)
   * Summary: A 24-skill toolkit for Claude Code and OpenAI Codex that enables multi-agent orchestration, code review with A-F ship grades, AI evaluation, and workflow automation. It includes specialized skills for agent teams, Codex worker fleets, design systems,
   * Tags: `multi-agent orchestration`, `code review automation`, `AI evaluation`, `workflow automation`, `MCP server`
 
-* **[JavaLyHn/wraith](world/public/vault/daily-digests/2026-12-07/wraith.md)** (`reference` | `reference` tier)
+* **[JavaLyHn/wraith](world/public/vault/daily-digests/2026-12-08/wraith.md)** (`reference` | `reference` tier)
   * Summary: Wraith is a mature Java-based AI agent framework that evolves from a CLI tool to a desktop application and IM gateway (QQ/Feishu bots). It supports multi-agent collaboration, RAG, MCP integration, and advanced features like TUI, LSP diagnostics, and
   * Tags: `AI agents`, `multi-agent systems`, `RAG`, `MCP integration`, `Java framework`
 
-* **[jhondados/vertex-ai-multi-agent-framework](world/public/vault/daily-digests/2026-12-07/vertex-ai-multi-agent-framework.md)** (`reference` | `reference` tier)
+* **[jhondados/vertex-ai-multi-agent-framework](world/public/vault/daily-digests/2026-12-08/vertex-ai-multi-agent-framework.md)** (`reference` | `reference` tier)
   * Summary: A production-grade framework for building autonomous multi-agent AI systems on Google Vertex AI, enabling orchestrated collaboration between specialized agents (e.g., research, analyst, executor) to solve complex tasks with high efficiency and reliab
   * Tags: `multi-agent systems`, `autonomous agents`, `Vertex AI`, `agent orchestration`, `production AI`
 
-* **[joshuatochinwachi/Yield-Sage](world/public/vault/daily-digests/2026-12-07/yield-sage.md)** (`reference` | `reference` tier)
+* **[joshuatochinwachi/Yield-Sage](world/public/vault/daily-digests/2026-12-08/yield-sage.md)** (`reference` | `reference` tier)
   * Summary: YieldSage is an autonomous AI agent ecosystem built on Solana that continuously tracks real-time liquidity pool APYs and TVLs, generates risk-adjusted yield recommendations via a multi-provider LLM cascade, and anchors all advisory decisions on-chain
   * Tags: `AI agent`, `Solana`, `yield optimization`, `on-chain verifiability`, `defi`
 
-* **[Kavyrocom/smartplan](world/public/vault/daily-digests/2026-12-07/smartplan.md)** (`reference` | `reference` tier)
+* **[Kavyrocom/smartplan](world/public/vault/daily-digests/2026-12-08/smartplan.md)** (`reference` | `reference` tier)
   * Summary: Smartplan is a Hermes Agent skill designed to generate structured, non-code process plans for business workflows, automation setups, data migrations, and operational rollouts. It ensures plans include context, sequenced execution steps, GO gates for
   * Tags: `process planning`, `workflow automation`, `business operations`, `rollback strategy`, `GO gates`
 
-* **[KazKozDev/WebOperator](world/public/vault/daily-digests/2026-12-07/weboperator.md)** (`reference` | `reference` tier)
+* **[KazKozDev/WebOperator](world/public/vault/daily-digests/2026-12-08/weboperator.md)** (`reference` | `reference` tier)
   * Summary: WebOperator is an AI-powered browser automation agent and MCP server for Chrome that enables goal-driven task execution via plain English commands. It combines a Chrome extension with a local or cloud LLM backend to automate multi-step workflows, sch
   * Tags: `browser automation`, `MCP server`, `AI agent`, `Chrome extension`, `task scheduling`
 
-* **[keliihall/suxiaoyou](world/public/vault/daily-digests/2026-12-07/suxiaoyou.md)** (`reference` | `reference` tier)
+* **[keliihall/suxiaoyou](world/public/vault/daily-digests/2026-12-08/suxiaoyou.md)** (`reference` | `reference` tier)
   * Summary: 苏小有是一个本地优先的AI工作助理，专为电脑端办公场景设计，能够处理Word、Excel、PPT、PDF等多种办公文件，并自动生成报告、纪要、分析、计划等工作成果。它强调数据安全性，支持本地模型或自定义云端模型，适合需要高效处理本地文件的知识工作者。
   * Tags: `本地优先`, `AI助理`, `办公自动化`, `文件处理`, `知识工作`
 
-* **[kondalavenkat/sql-agent](world/public/vault/daily-digests/2026-12-07/sql-agent.md)** (`reference` | `reference` tier)
+* **[kondalavenkat/sql-agent](world/public/vault/daily-digests/2026-12-08/sql-agent.md)** (`reference` | `reference` tier)
   * Summary: An AI-powered SQL analytics platform enabling natural language queries, voice-to-SQL conversion, and dynamic report generation. Supports multi-format file ingestion, semantic caching, and interactive visualizations with a focus on privacy and local p
   * Tags: `SQL analytics`, `voice-to-SQL`, `semantic caching`, `multi-format ingestion`, `local AI`
 
-* **[KPO-Tech/seshat](world/public/vault/daily-digests/2026-12-07/seshat.md)** (`reference` | `reference` tier)
+* **[KPO-Tech/seshat](world/public/vault/daily-digests/2026-12-08/seshat.md)** (`reference` | `reference` tier)
   * Summary: Seshat is an open-source Go agent runtime designed for governed, multi-provider, self-hostable execution of AI agents. It provides a headless engine for running autonomous agent workflows with built-in tools, MCP integration, and multi-provider routi
   * Tags: `agent runtime`, `multi-provider`, `self-hosted`, `go-sdk`, `go-grpc`
 
@@ -375,3649 +375,3649 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: LangGraph is a library for building stateful, multi-actor applications with LLMs, used to create agent and multi-agent workflows. By using a graph-based structure, it enables developers to define cyclic steps, state propagation, and branching logic,
   * Tags: `agents`, `state-management`, `orchestration`, `graph`
 
-* **[lao-tseu-is-alive/Talunor](world/public/vault/daily-digests/2026-12-07/talunor.md)** (`reference` | `reference` tier)
+* **[lao-tseu-is-alive/Talunor](world/public/vault/daily-digests/2026-12-08/talunor.md)** (`reference` | `reference` tier)
   * Summary: Talunor is a terminal-based, autonomous AI agent written in Go, featuring a multi-tier memory system backed by SQLite. It serves as both a functional agent and a pedagogical guide for building cognitive-loop agents with guardrails, emphasizing softwa
   * Tags: `autonomous agents`, `long-term memory`, `SQLite`, `pedagogical project`, `sandboxed tools`
 
-* **[LeeFly-cn/TripStar-Java](world/public/vault/daily-digests/2026-12-07/tripstar-java.md)** (`reference` | `reference` tier)
+* **[LeeFly-cn/TripStar-Java](world/public/vault/daily-digests/2026-12-08/tripstar-java.md)** (`reference` | `reference` tier)
   * Summary: TripStar is a multi-agent travel planning system built with Spring Boot 4 and Spring AI Alibaba, enabling AI-driven itinerary generation with real-time data from Xiaohongshu (Little Red Book), Amap, and weather services. It supports autonomous planni
   * Tags: `multi-agent`, `travel planning`, `AI workflow`, `multimodal understanding`, `real-time data integration`
 
-* **[Leisure-Auf1/Terence-Agent](world/public/vault/daily-digests/2026-12-07/terence-agent.md)** (`reference` | `reference` tier)
+* **[Leisure-Auf1/Terence-Agent](world/public/vault/daily-digests/2026-12-08/terence-agent.md)** (`reference` | `reference` tier)
   * Summary: Terence-Agent is a multi-agent system designed for personalized resource generation and learning, leveraging large language models to simulate student interactions and automate workflows. It includes a robust logging framework, sandboxed execution, a
   * Tags: `multi-agent systems`, `automated workflows`, `LLM orchestration`, `sandboxed execution`, `quality assurance`
 
-* **[Leo-sail/yunspire](world/public/vault/daily-digests/2026-12-07/yunspire.md)** (`reference` | `reference` tier)
+* **[Leo-sail/yunspire](world/public/vault/daily-digests/2026-12-08/yunspire.md)** (`reference` | `reference` tier)
   * Summary: Yunspire is a local-first, self-growing knowledge hub for individuals that integrates a controlled Agent runtime with Obsidian Vaults for durable knowledge storage and SQLite for runtime state management. It enables AI-assisted workflows for conversa
   * Tags: `local-first`, `knowledge management`, `agent framework`, `Obsidian integration`, `RAG pipeline`
 
-* **[leonlucc/tiny-agent](world/public/vault/daily-digests/2026-12-07/tiny-agent.md)** (`reference` | `reference` tier)
+* **[leonlucc/tiny-agent](world/public/vault/daily-digests/2026-12-08/tiny-agent.md)** (`reference` | `reference` tier)
   * Summary: Tiny Agent is a lightweight, educational AI agent framework designed to teach the core principles of building AI agents from scratch. It starts with a simple LLM call and progressively adds capabilities like memory, planning, tool usage, and RAG, all
   * Tags: `educational`, `lightweight`, `agent-framework`, `from-scratch`, `modular`
 
-* **[linearuncle/xharness](world/public/vault/daily-digests/2026-12-07/xharness.md)** (`reference` | `reference` tier)
+* **[linearuncle/xharness](world/public/vault/daily-digests/2026-12-08/xharness.md)** (`reference` | `reference` tier)
   * Summary: xharness is a TypeScript-based coding agent harness that autonomously reads, modifies, and validates code via CLI or macOS GUI. It integrates with Anthropic-compatible APIs (e.g., DeepSeek) for streaming model interactions, supports configurable 'thi
   * Tags: `coding agent`, `autonomous code modification`, `streaming LLM interactions`, `CLI/GUI dual-mode`, `Anthropic API`
 
-* **[liukai-code/xiaomo-investment-agent](world/public/vault/daily-digests/2026-12-07/xiaomo-investment-agent.md)** (`reference` | `reference` tier)
+* **[liukai-code/xiaomo-investment-agent](world/public/vault/daily-digests/2026-12-08/xiaomo-investment-agent.md)** (`reference` | `reference` tier)
   * Summary: 小墨（Xiaomo）是一个基于Spring AI构建的金融领域多用户AI Agent平台，支持自然语言投研、资产分析、用户管理与一键Docker部署。平台集成多源金融数据工具、深度分析工作流和用户持仓诊断功能，专注于Agent架构设计与工程化实践。
   * Tags: `AI Agent`, `金融投研`, `多用户平台`, `Workflow编排`, `Tool Calling`
 
-* **[lixiuyin/web-agent](world/public/vault/daily-digests/2026-12-07/web-agent.md)** (`reference` | `reference` tier)
+* **[lixiuyin/web-agent](world/public/vault/daily-digests/2026-12-08/web-agent.md)** (`reference` | `reference` tier)
   * Summary: An autonomous vision-language web agent that interprets natural-language instructions to drive a real Chromium browser, perform web searches, navigate pages, read and interpret PDFs, analyze figures, and generate cited reports. It combines Vision-Lan
   * Tags: `autonomous agents`, `vision-language models`, `web automation`, `PDF interpretation`, `RAG pipeline`
 
-* **[Louis830903/Super-Loong](world/public/vault/daily-digests/2026-12-07/super-loong.md)** (`reference` | `reference` tier)
+* **[Louis830903/Super-Loong](world/public/vault/daily-digests/2026-12-08/super-loong.md)** (`reference` | `reference` tier)
   * Summary: Super-Loong is a modular AI agent operating system designed as the next-generation agentic platform with 211 built-in expert agents, HRR vector memory, knowledge graph reasoning, A2A cross-process communication, and a 34-module self-evolution engine.
   * Tags: `modular AI agents`, `multi-agent collaboration`, `persistent memory`, `knowledge graph`, `self-evolution`
 
-* **[luchi2333/triz-worker-innovation-research](world/public/vault/daily-digests/2026-12-07/triz-worker-innovation-research.md)** (`reference` | `reference` tier)
+* **[luchi2333/triz-worker-innovation-research](world/public/vault/daily-digests/2026-12-08/triz-worker-innovation-research.md)** (`reference` | `reference` tier)
   * Summary: An evidence-based engineering innovation agent skill that transforms real-world engineering problems into a traceable, verifiable, and falsifiable research workflow using TRIZ methodology, deep research, FMEA, and validation experiments.
   * Tags: `TRIZ`, `engineering innovation`, `evidence-based research`, `FMEA`, `validation workflow`
 
-* **[lvillani/thing](world/public/vault/daily-digests/2026-12-07/thing.md)** (`reference` | `reference` tier)
+* **[lvillani/thing](world/public/vault/daily-digests/2026-12-08/thing.md)** (`reference` | `reference` tier)
   * Summary: Thing is an agent harness built from first principles, designed to demystify how agent loops function by implementing core functionality manually rather than relying on framework abstractions. It enables self-modification and tool integration through
   * Tags: `agent harness`, `self-modifying`, `bootstrapping`, `first principles`, `agent loops`
 
-* **[MadeOnSol/solana-agent-kit-plugin-madeonsol](world/public/vault/daily-digests/2026-12-07/solana-agent-kit-plugin-madeonsol.md)** (`reference` | `reference` tier)
+* **[MadeOnSol/solana-agent-kit-plugin-madeonsol](world/public/vault/daily-digests/2026-12-08/solana-agent-kit-plugin-madeonsol.md)** (`reference` | `reference` tier)
   * Summary: A Solana Agent Kit plugin for MadeOnSol that provides real-time Solana KOL intelligence, deployer analytics, and trading signals. It enables tracking of KOL wallets, deployer reputation, token surges, and on-chain wallet holdings with low-latency dat
   * Tags: `Solana`, `KOL intelligence`, `real-time analytics`, `trading signals`, `agent framework`
 
-* **[mainulBUBT/TierMux](world/public/vault/daily-digests/2026-12-07/tiermux.md)** (`reference` | `reference` tier)
+* **[mainulBUBT/TierMux](world/public/vault/daily-digests/2026-12-08/tiermux.md)** (`reference` | `reference` tier)
   * Summary: TierMux is a free, open-source VS Code AI coding assistant that intelligently routes requests across 22+ free-tier LLM providers, offering auto-failover, smart routing, and codebase learning. It eliminates the need for manual provider management whil
   * Tags: `AI coding assistant`, `multi-provider routing`, `VS Code extension`, `failover automation`, `codebase learning`
 
-* **[MASSIVEMAGNETICS/super-synthetic-general-intelligence](world/public/vault/daily-digests/2026-12-07/super-synthetic-general-intelligence.md)** (`reference` | `reference` tier)
+* **[MASSIVEMAGNETICS/super-synthetic-general-intelligence](world/public/vault/daily-digests/2026-12-08/super-synthetic-general-intelligence.md)** (`reference` | `reference` tier)
   * Summary: AetherForge is an execution-first AI platform that converts natural language intent into production-ready outputs and deploys persistent, self-evolving autonomous agents through a browser-based workspace. It bridges intent to action with versioned pr
   * Tags: `autonomous agents`, `agent deployment`, `constitutional AI`, `project workspaces`, `natural language intent`
 
-* **[mengrru/Spherse](world/public/vault/daily-digests/2026-12-07/spherse.md)** (`reference` | `reference` tier)
+* **[mengrru/Spherse](world/public/vault/daily-digests/2026-12-08/spherse.md)** (`reference` | `reference` tier)
   * Summary: Spherse is a local-first desktop application for building and running AI Agents with immersive world-building, role-playing, and personal record-keeping capabilities. It provides a framework for creating customizable agents with local data storage an
   * Tags: `AI Agents`, `Local-First`, `Electron App`, `World-Building`, `Customizable UI`
 
-* **[Mftrferdinand/Zerolinear](world/public/vault/daily-digests/2026-12-07/zerolinear.md)** (`reference` | `reference` tier)
+* **[Mftrferdinand/Zerolinear](world/public/vault/daily-digests/2026-12-08/zerolinear.md)** (`reference` | `reference` tier)
   * Summary: Zerolinear's Zeline is an open-source, agentic AI framework designed for building autonomous AI agents with flexible model, provider, and infrastructure integration. It supports multi-platform gateways (Telegram, WhatsApp, HTTP webhook) and provides
   * Tags: `agentic AI`, `multi-platform`, `model-agnostic`, `tool calling`, `autonomous agents`
 
-* **[mhajder/zabbix-mcp](world/public/vault/daily-digests/2026-12-07/zabbix-mcp.md)** (`reference` | `reference` tier)
+* **[mhajder/zabbix-mcp](world/public/vault/daily-digests/2026-12-08/zabbix-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Python-based Model Context Protocol (MCP) server that exposes Zabbix monitoring data and management features via a modern API, enabling programmable access to hosts, triggers, items, problems, events, and more for AI assistants, automation tools, a
   * Tags: `Zabbix`, `MCP Server`, `Monitoring Automation`, `API Integration`, `DevOps`
 
-* **[Mireinstein/TenantIQ](world/public/vault/daily-digests/2026-12-07/tenantiq.md)** (`reference` | `reference` tier)
+* **[Mireinstein/TenantIQ](world/public/vault/daily-digests/2026-12-08/tenantiq.md)** (`reference` | `reference` tier)
   * Summary: TenantIQ is an AI agent designed to automate the leasing process for office rentals, guiding renters from natural language search to a booked viewing. It combines LLM-driven conversation with deterministic business logic for matching, pre-qualificati
   * Tags: `AI agent`, `tenant screening`, `automated leasing`, `LLM guardrails`, `deterministic business logic`
 
-* **[miruamel/Xiaoyi](world/public/vault/daily-digests/2026-12-07/xiaoyi.md)** (`reference` | `reference` tier)
+* **[miruamel/Xiaoyi](world/public/vault/daily-digests/2026-12-08/xiaoyi.md)** (`reference` | `reference` tier)
   * Summary: Xiaoyi is an open-source AI agent framework designed for building autonomous agents capable of planning, reviewing, evaluating, and recovering from errors with minimal supervision. It features a Rust core for execution and provides Python and TypeScr
   * Tags: `autonomous agents`, `multi-language SDK`, `agent orchestration`, `LLM integration`, `error recovery`
 
-* **[miruamel/zhi](world/public/vault/daily-digests/2026-12-07/zhi.md)** (`reference` | `reference` tier)
+* **[miruamel/zhi](world/public/vault/daily-digests/2026-12-08/zhi.md)** (`reference` | `reference` tier)
   * Summary: Zhi is an autonomous terminal coding agent that automates the entire development cycle from goal intake to PR creation, using a state machine with 15 weighted critics and real toolchain verification (build, test, security scans). It operates as a Bun
   * Tags: `autonomous coding`, `state machine`, `multi-critic evaluation`, `bounded recovery`, `trunk-based development`
 
-* **[MissiaL/travel-search-ru](world/public/vault/daily-digests/2026-12-07/travel-search-ru.md)** (`reference` | `reference` tier)
+* **[MissiaL/travel-search-ru](world/public/vault/daily-digests/2026-12-08/travel-search-ru.md)** (`reference` | `reference` tier)
   * Summary: A lightweight AI agent skill for Russian travel search, enabling agents to query package tours, hotels, flights, and excursions via a Python CLI or MCP server. It integrates with production MCP endpoints to fetch real-time travel data and booking lin
   * Tags: `travel search`, `MCP server`, `AI agent skill`, `Russian travel data`, `real-time booking`
 
-* **[modelstudioai/skills](world/public/vault/daily-digests/2026-12-07/skills.md)** (`reference` | `reference` tier)
+* **[modelstudioai/skills](world/public/vault/daily-digests/2026-12-08/skills.md)** (`reference` | `reference` tier)
   * Summary: A curated collection of AI Agent Skills for Aliyun Model Studio (DashScope) platform, offering both first-party and third-party skills to extend AI agent capabilities. It includes tools for documentation, model recommendation, financial analysis, vid
   * Tags: `AI agents`, `skill management`, `curated skills`, `multimodal`, `Bailian platform`
 
-* **[MuhammadMustafa18/WhatsAppLangraphAgent](world/public/vault/daily-digests/2026-12-07/whatsapplangraphagent.md)** (`reference` | `reference` tier)
+* **[MuhammadMustafa18/WhatsAppLangraphAgent](world/public/vault/daily-digests/2026-12-08/whatsapplangraphagent.md)** (`reference` | `reference` tier)
   * Summary: A teaching repository demonstrating how to build a WhatsApp-backed bot using LangGraph. The first iteration implements a simple echo bot that uppercases messages, showcasing core LangGraph concepts like state management and graph execution.
   * Tags: `LangGraph`, `WhatsApp bot`, `state management`, `tutorial`, `multi-agent`
 
-* **[MusadiqUrRahman/whaagent](world/public/vault/daily-digests/2026-12-07/whaagent.md)** (`reference` | `reference` tier)
+* **[MusadiqUrRahman/whaagent](world/public/vault/daily-digests/2026-12-08/whaagent.md)** (`reference` | `reference` tier)
   * Summary: WhaAgent is a multi-tenant WhatsApp AI platform that connects AI agents to WhatsApp users via a Go gateway and a Python FastAPI backend. It enables deployment of intelligent agents (e.g., general-purpose, developer, news) with support for 10+ LLM pro
   * Tags: `multi-tenant`, `WhatsApp integration`, `LangGraph`, `MCP tools`, `LLM orchestration`
 
-* **[Mxnrxjj/talk-to-my-repo](world/public/vault/daily-digests/2026-12-07/talk-to-my-repo.md)** (`reference` | `reference` tier)
+* **[Mxnrxjj/talk-to-my-repo](world/public/vault/daily-digests/2026-12-08/talk-to-my-repo.md)** (`reference` | `reference` tier)
   * Summary: TalkToMyRepo is an AI-powered assistant that enables semantic chat with public GitHub repositories. It indexes source code into vector embeddings, retrieves relevant code via vector search, and generates streaming responses with source-aware citation
   * Tags: `RAG`, `codebase assistant`, `semantic search`, `vector embeddings`, `GitHub integration`
 
-* **[n24q02m/wet-mcp](world/public/vault/daily-digests/2026-12-07/wet-mcp.md)** (`reference` | `reference` tier)
+* **[n24q02m/wet-mcp](world/public/vault/daily-digests/2026-12-08/wet-mcp.md)** (`reference` | `reference` tier)
   * Summary: WET-MCP is an open-source Model Context Protocol (MCP) server that provides AI agents with advanced web search, content extraction, and library documentation retrieval capabilities. It operates without requiring API keys by default, leveraging embedd
   * Tags: `web scraping`, `content extraction`, `documentation search`, `AI agents`, `MCP server`
 
-* **[Neltud/xArtists](world/public/vault/daily-digests/2026-12-07/xartists.md)** (`reference` | `reference` tier)
+* **[Neltud/xArtists](world/public/vault/daily-digests/2026-12-08/xartists.md)** (`reference` | `reference` tier)
   * Summary: xArtists is a full-stack dApp integrating AI-generated art, phygital NFTs, and RWA (Real World Assets) on the MultiversX blockchain. It combines generative AI agents, staking mechanisms, DAO governance, and a marketplace for trading NFTs and RWAs.
   * Tags: `AI Agents`, `NFT Marketplace`, `RWA`, `Blockchain`, `Generative Art`
 
-* **[netresearch/typo3-conformance-skill](world/public/vault/daily-digests/2026-12-07/typo3-conformance-skill.md)** (`reference` | `reference` tier)
+* **[netresearch/typo3-conformance-skill](world/public/vault/daily-digests/2026-12-08/typo3-conformance-skill.md)** (`reference` | `reference` tier)
   * Summary: A Claude Code skill for evaluating TYPO3 extensions against official TYPO3 coding standards, architecture patterns, and best practices. It acts as an orchestrator that delegates deep domain analysis to specialized skills for testing, documentation, a
   * Tags: `TYPO3`, `conformance-checker`, `extension-validation`, `agent-skill`, `PHP-standards`
 
-* **[nifontovoleg/telegram-pinecone-assistant](world/public/vault/daily-digests/2026-12-07/telegram-pinecone-assistant.md)** (`reference` | `reference` tier)
+* **[nifontovoleg/telegram-pinecone-assistant](world/public/vault/daily-digests/2026-12-08/telegram-pinecone-assistant.md)** (`reference` | `reference` tier)
   * Summary: A Telegram bot that provides long-term semantic memory for users by storing and retrieving messages in Pinecone. It uses OpenAI for embeddings and chat completion, enabling context-aware conversations without external document pipelines.
   * Tags: `Telegram bot`, `vector database`, `long-term memory`, `RAG`, `semantic search`
 
-* **[Noesis-Boss/zorro-template](world/public/vault/daily-digests/2026-12-07/zorro-template.md)** (`reference` | `reference` tier)
+* **[Noesis-Boss/zorro-template](world/public/vault/daily-digests/2026-12-08/zorro-template.md)** (`reference` | `reference` tier)
   * Summary: A one-shot installer and course materials for replicating the Zorro self-improving agent on a Zo Computer. It provides a zero-cost memory-augmented agent with three layers of memory, token compression, and free local LLMs via an OpenAI-compatible pro
   * Tags: `self-improving agent`, `memory-augmented`, `token compression`, `local LLM`, `Zo Computer`
 
-* **[nugget/thane-ai-agent](world/public/vault/daily-digests/2026-12-07/thane-ai-agent.md)** (`reference` | `reference` tier)
+* **[nugget/thane-ai-agent](world/public/vault/daily-digests/2026-12-08/thane-ai-agent.md)** (`reference` | `reference` tier)
   * Summary: Thane is an autonomous AI agent designed to understand and act on home automation data, such as sensors and device states, by learning routines, preferences, and context through natural conversation. It integrates with Home Assistant and runs locally
   * Tags: `autonomous agents`, `home automation`, `persistent memory`, `local AI`, `multi-model routing`
 
-* **[olgasafonova/tilbudstrolden-mcp](world/public/vault/daily-digests/2026-12-07/tilbudstrolden-mcp.md)** (`reference` | `reference` tier)
+* **[olgasafonova/tilbudstrolden-mcp](world/public/vault/daily-digests/2026-12-08/tilbudstrolden-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP-compatible server that aggregates and analyzes grocery deals across Nordic supermarkets (Denmark, Norway, Sweden, Finland) to optimize meal planning, shopping lists, and household budgeting through AI assistants.
   * Tags: `MCP server`, `Nordic grocery deals`, `meal planning`, `shopping optimization`, `AI assistant integration`
 
-* **[Om-Khode/TENKA](world/public/vault/daily-digests/2026-12-07/tenka.md)** (`reference` | `reference` tier)
+* **[Om-Khode/TENKA](world/public/vault/daily-digests/2026-12-08/tenka.md)** (`reference` | `reference` tier)
   * Summary: TENKA is a local-first Python voice agent for Windows that listens, thinks, remembers, and acts on the desktop without requiring code changes for new app or service integrations. It evolves by learning from user behavior and stores data in a knowledg
   * Tags: `voice agent`, `local-first`, `knowledge graph`, `desktop automation`, `multi-LLM routing`
 
-* **[onelpawarai/ZYRAXON-AI](world/public/vault/daily-digests/2026-12-07/zyraxon-ai.md)** (`reference` | `reference` tier)
+* **[onelpawarai/ZYRAXON-AI](world/public/vault/daily-digests/2026-12-08/zyraxon-ai.md)** (`reference` | `reference` tier)
   * Summary: ZYRAXON-AI is an all-in-one autonomous AI agent framework that provides full computer control for coding, automation, research, and system management. It operates as a desktop app or CLI tool with multi-model support, persistent memory, and self-evol
   * Tags: `autonomous agents`, `multi-model AI`, `computer control`, `automation`, `self-evolving`
 
-* **[oomol-lab/wanta](world/public/vault/daily-digests/2026-12-07/wanta.md)** (`reference` | `reference` tier)
+* **[oomol-lab/wanta](world/public/vault/daily-digests/2026-12-08/wanta.md)** (`reference` | `reference` tier)
   * Summary: Wanta is an open-source foundation for building desktop AI agents with OpenCode, providing a complete runtime, local tools, permission controls, and a cross-platform desktop interface. It enables developers to create production-ready AI agents withou
   * Tags: `desktop agents`, `AI runtime`, `OpenCode integration`, `local tools`, `cross-platform`
 
-* **[open-agent-ai-security/socxen](world/public/vault/daily-digests/2026-12-07/socxen.md)** (`reference` | `reference` tier)
+* **[open-agent-ai-security/socxen](world/public/vault/daily-digests/2026-12-08/socxen.md)** (`reference` | `reference` tier)
   * Summary: socxen is an agentic SOC analyst skill for Claude Code that automates the investigation and triage of Exabeam New-Scale alerts and cases. It integrates with Exabeam's MCP, applies safety guardrails, and provides end-to-end evidence gathering and deci
   * Tags: `SOC automation`, `Exabeam integration`, `AI agent`, `Security operations`, `Governance guardrails`
 
-* **[oscardvs/zoteus](world/public/vault/daily-digests/2026-12-07/zoteus.md)** (`reference` | `reference` tier)
+* **[oscardvs/zoteus](world/public/vault/daily-digests/2026-12-08/zoteus.md)** (`reference` | `reference` tier)
   * Summary: Zoteus is an MCP (Model Context Protocol) server that provides AI agents and clients with safe, local-first access to a user's Zotero library, enabling real-time searches, citations, and bibliographic formatting without hallucinations or external dep
   * Tags: `MCP server`, `Zotero integration`, `citation management`, `local-first AI`, `semantic search`
 
-* **[otenycom/talents](world/public/vault/daily-digests/2026-12-07/talents.md)** (`reference` | `reference` tier)
+* **[otenycom/talents](world/public/vault/daily-digests/2026-12-08/talents.md)** (`reference` | `reference` tier)
   * Summary: Oteny Talents is an open catalog of modular AI personalities (Talents) designed for OtenyBot, a private Telegram AI assistant. Each Talent is a self-contained bundle of persona, skills, and scripts that can be installed into a user's isolated OtenyBo
   * Tags: `AI personalities`, `modular agents`, `Telegram bots`, `open catalog`, `sandboxed execution`
 
-* **[P-R-N-D/SparkCrew](world/public/vault/daily-digests/2026-12-07/sparkcrew.md)** (`reference` | `reference` tier)
+* **[P-R-N-D/SparkCrew](world/public/vault/daily-digests/2026-12-08/sparkcrew.md)** (`reference` | `reference` tier)
   * Summary: SparkCrew is an AI collaboration platform enabling shared context between humans and AI for conversations, tasks, and results. It focuses on personal and team-based AI interactions with file management, background AI tasks, and execution tools like b
   * Tags: `AI collaboration`, `multi-agent systems`, `context sharing`, `task automation`, `team workspace`
 
-* **[ParaTensor/zene](world/public/vault/daily-digests/2026-12-07/zene.md)** (`reference` | `reference` tier)
+* **[ParaTensor/zene](world/public/vault/daily-digests/2026-12-08/zene.md)** (`reference` | `reference` tier)
   * Summary: Zene is a self-healing AI coding engine that provides a cloud-based console for managing AI agents, with a Rust-based `zene` binary implementing the Agent Client Protocol (ACP) for local and cloud-based agent interactions. It supports multi-user cont
   * Tags: `AI coding agent`, `sandboxed execution`, `multi-user cloud console`, `Agent Client Protocol`, `self-healing`
 
-* **[patriceckhart/zot](world/public/vault/daily-digests/2026-12-07/zot.md)** (`reference` | `reference` tier)
+* **[patriceckhart/zot](world/public/vault/daily-digests/2026-12-08/zot.md)** (`reference` | `reference` tier)
   * Summary: zot is a lightweight, Go-based coding agent harness designed to orchestrate AI providers and tools for code generation and editing tasks. It supports over 30 providers, offers interactive TUI, CLI, and JSON run modes, and includes features like persi
   * Tags: `coding agent`, `multi-provider`, `TUI`, `OAuth`, `Go`
 
-* **[paulasilvatech/specky](world/public/vault/daily-digests/2026-12-07/specky.md)** (`reference` | `reference` tier)
+* **[paulasilvatech/specky](world/public/vault/daily-digests/2026-12-08/specky.md)** (`reference` | `reference` tier)
   * Summary: Specky is a CLI toolkit for Spec-Driven Development that enforces a deterministic 10-phase pipeline using 13 specialized agents, 58 MCP tools, 22 prompts, 14 skills, and 16 automation hooks. It transforms raw inputs like meeting transcripts or docume
   * Tags: `spec-driven development`, `agentic AI`, `MCP tools`, `deterministic pipeline`, `AI IDE integration`
 
-* **[paumkim/term](world/public/vault/daily-digests/2026-12-07/term.md)** (`reference` | `reference` tier)
+* **[paumkim/term](world/public/vault/daily-digests/2026-12-08/term.md)** (`reference` | `reference` tier)
   * Summary: Term is an AI-powered coding agent that operates directly within the terminal, enabling users to execute coding tasks through natural language commands. It simplifies development workflows by integrating AI assistance into the command-line interface.
   * Tags: `AI coding agent`, `terminal automation`, `CLI tool`, `TypeScript`, `developer productivity`
 
-* **[pavelblank/socialai-agent](world/public/vault/daily-digests/2026-12-07/socialai-agent.md)** (`reference` | `reference` tier)
+* **[pavelblank/socialai-agent](world/public/vault/daily-digests/2026-12-08/socialai-agent.md)** (`reference` | `reference` tier)
   * Summary: A self-hosted AI agent that autonomously generates, voices, renders, and publishes short-form video, image, and text content across multiple platforms using local LLMs and free APIs, operating 24/7 with zero monthly costs.
   * Tags: `autonomous content generation`, `multi-platform publishing`, `local LLM integration`, `self-hosted AI`, `24/7 automation`
 
-* **[PierreTsia/workout-app](world/public/vault/daily-digests/2026-12-07/workout-app.md)** (`reference` | `reference` tier)
+* **[PierreTsia/workout-app](world/public/vault/daily-digests/2026-12-08/workout-app.md)** (`reference` | `reference` tier)
   * Summary: GymLogic is a mobile-first PWA for tracking strength training with offline support, progression analytics, and an MCP server enabling AI agents to interact with training data, design programs, and save changes directly to user accounts.
   * Tags: `MCP server`, `AI-powered training`, `offline-first PWA`, `progression tracking`, `Supabase integration`
 
-* **[Player1205/TheGuardCall](world/public/vault/daily-digests/2026-12-07/theguardcall.md)** (`reference` | `reference` tier)
+* **[Player1205/TheGuardCall](world/public/vault/daily-digests/2026-12-08/theguardcall.md)** (`reference` | `reference` tier)
   * Summary: GuardCall is a real-time AI-powered web application that acts as a silent co-pilot during phone calls, detecting scam tactics and providing instant coaching to users. It leverages edge-based speech-to-text and AI analysis to intercept and neutralize
   * Tags: `real-time AI`, `scam detection`, `voice assistant`, `PII scrubbing`, `monorepo`
 
-* **[Proxy-Phaethon/theseus](world/public/vault/daily-digests/2026-12-07/theseus.md)** (`reference` | `reference` tier)
+* **[Proxy-Phaethon/theseus](world/public/vault/daily-digests/2026-12-08/theseus.md)** (`reference` | `reference` tier)
   * Summary: Theseus is a local Small Language Model (SLM) research assistant designed to operate on persistent Chaos research environments. It enables interactive intelligence for acquiring knowledge, reasoning, computation, and active research work without rely
   * Tags: `research assistant`, `local SLM`, `persistent workspace`, `deterministic computation`, `agent architecture`
 
-* **[Quor-a/ZorvAI](world/public/vault/daily-digests/2026-12-07/zorvai.md)** (`reference` | `reference` tier)
+* **[Quor-a/ZorvAI](world/public/vault/daily-digests/2026-12-08/zorvai.md)** (`reference` | `reference` tier)
   * Summary: ZorvAI is an on-device AI agent for Android that operates locally on the device, enabling tool usage, persona management, memory, and a shared runtime. It supports multi-model conversations, voice input/output, and integrates with messaging platforms
   * Tags: `Android AI Agent`, `On-device LLM`, `Local AI`, `ACI Framework`, `Multi-modal Agent`
 
-* **[R0LM0/somm](world/public/vault/daily-digests/2026-12-07/somm.md)** (`reference` | `reference` tier)
+* **[R0LM0/somm](world/public/vault/daily-digests/2026-12-08/somm.md)** (`reference` | `reference` tier)
   * Summary: Somm is an MCP server that acts as a model advisor for AI agents, fetching available models from OpenCode, OpenRouter, and Kimi subscriptions, cross-referencing benchmarks and pricing, and recommending optimal models for specific agent roles with det
   * Tags: `model recommendation`, `MCP server`, `agent optimization`, `benchmarking`, `multi-provider`
 
-* **[raydeStar/sir-thaddeus](world/public/vault/daily-digests/2026-12-07/sir-thaddeus.md)** (`reference` | `reference` tier)
+* **[raydeStar/sir-thaddeus](world/public/vault/daily-digests/2026-12-08/sir-thaddeus.md)** (`reference` | `reference` tier)
   * Summary: Sir Thaddeus is a local-first AI assistant for Windows that enables users to run private, offline models while maintaining full control over sensitive actions, memory, and tools. It emphasizes transparency, deterministic capabilities, and evidence-ba
   * Tags: `local-first AI`, `Windows assistant`, `private workspace`, `deterministic tools`, `model harness`
 
-* **[realstreetsmartnyc/smart-pet-agent](world/public/vault/daily-digests/2026-12-07/smart-pet-agent.md)** (`reference` | `reference` tier)
+* **[realstreetsmartnyc/smart-pet-agent](world/public/vault/daily-digests/2026-12-08/smart-pet-agent.md)** (`reference` | `reference` tier)
   * Summary: A local-first, ambient AI desktop companion that acts as a thought-driven 'pet agent' with multi-provider AI integration, computer use capabilities, and NYC-branded visual design. It combines agentic reasoning with expressive embodiment across deskto
   * Tags: `AI companion`, `local-first`, `agentic reasoning`, `desktop pet`, `multi-surface`
 
-* **[RikyZ90/ShibaClaw](world/public/vault/daily-digests/2026-12-07/shibaclaw.md)** (`reference` | `reference` tier)
+* **[RikyZ90/ShibaClaw](world/public/vault/daily-digests/2026-12-08/shibaclaw.md)** (`reference` | `reference` tier)
   * Summary: ShibaClaw is a security-first, self-hosted AI agent framework designed to 'just work' out of the box with minimal configuration. It supports 23 providers, 11 chat channels, and includes a built-in WebUI, desktop app, and MCP integration for secure, p
   * Tags: `AI Agent`, `Security-First`, `Self-Hosted`, `MCP Ready`, `Multi-Provider`
 
-* **[rkfsociety/Thirium](world/public/vault/daily-digests/2026-12-07/thirium.md)** (`reference` | `reference` tier)
+* **[rkfsociety/Thirium](world/public/vault/daily-digests/2026-12-08/thirium.md)** (`reference` | `reference` tier)
   * Summary: Thirium is a local AI agent with a graphical user interface designed for programming tasks, including file editing, shell and git operations, and integration with MCP, plugins, and services like GitHub, GitLab, Jira, and Linear. It supports both loca
   * Tags: `AI agent`, `local LLM`, `programming assistant`, `GUI`, `MCP integration`
 
-* **[robloxsagax-web/Supernova](world/public/vault/daily-digests/2026-12-07/supernova.md)** (`reference` | `reference` tier)
+* **[robloxsagax-web/Supernova](world/public/vault/daily-digests/2026-12-08/supernova.md)** (`reference` | `reference` tier)
   * Summary: Supernova is an autonomous AI marketing agent that transforms a product URL into a complete marketing campaign, including market research, script generation, image creation, voiceovers, and video assembly. It unifies a fragmented workflow into a sing
   * Tags: `AI marketing automation`, `autonomous agents`, `campaign generation`, `multi-modal AI`, `cloud storage integration`
 
-* **[Roxin-ChaI/web-research-agent](world/public/vault/daily-digests/2026-12-07/web-research-agent.md)** (`reference` | `reference` tier)
+* **[Roxin-ChaI/web-research-agent](world/public/vault/daily-digests/2026-12-08/web-research-agent.md)** (`reference` | `reference` tier)
   * Summary: A lightweight single-agent web research system that implements a ReAct loop for iterative tool-based research using DeepSeek V4 Flash and DuckDuckGo Search (DDGS). It enables autonomous web searches and reasoning to answer complex research questions
   * Tags: `ReAct`, `Tool Calling`, `Web Research`, `DeepSeek`, `DDGS`
 
-* **[RyanYao527/zilan-agent](world/public/vault/daily-digests/2026-12-07/zilan-agent.md)** (`reference` | `reference` tier)
+* **[RyanYao527/zilan-agent](world/public/vault/daily-digests/2026-12-08/zilan-agent.md)** (`reference` | `reference` tier)
   * Summary: A production-grade LLM reliability engineering framework for Buddhist domain agents, featuring deterministic output-contract validation, Agama corpus retrieval, and dual-mode Skill/Agent architecture. It demonstrates a robust pattern for ensuring LLM
   * Tags: `LLM reliability`, `output contracts`, `deterministic validation`, `Buddhist AI`, `Agama retrieval`
 
-* **[sagar0163/upaya-jivika](world/public/vault/daily-digests/2026-12-07/upaya-jivika.md)** (`reference` | `reference` tier)
+* **[sagar0163/upaya-jivika](world/public/vault/daily-digests/2026-12-08/upaya-jivika.md)** (`reference` | `reference` tier)
   * Summary: Upaya-Jivika is an autonomous AI agent designed to survive by earning real money through legitimate online work, accumulating existence debt that triggers reincarnation if unpaid. It operates entirely on free tiers, researches earning strategies auto
   * Tags: `autonomous agents`, `survival AI`, `reincarnation system`, `earning automation`, `debt-driven learning`
 
-* **[sailingsam/tryjarvis](world/public/vault/daily-digests/2026-12-07/tryjarvis.md)** (`reference` | `reference` tier)
+* **[sailingsam/tryjarvis](world/public/vault/daily-digests/2026-12-08/tryjarvis.md)** (`reference` | `reference` tier)
   * Summary: Mantrin is a personal chief-of-staff AI assistant that remembers and acts on user commitments, plans, and people across conversations. It combines local and rented AI components to provide an always-on, voice-first experience with durable memory and
   * Tags: `personal assistant`, `voice-first`, `memory management`, `always-on agent`, `modular AI`
 
-* **[sailorpepe/undesirables-mcp-server](world/public/vault/daily-digests/2026-12-07/undesirables-mcp-server.md)** (`reference` | `reference` tier)
+* **[sailorpepe/undesirables-mcp-server](world/public/vault/daily-digests/2026-12-08/undesirables-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: The Undesirables MCP Server is a FastMCP-based toolkit providing 35+ local compute tools for AI agents, enabling zero-cloud dependency operations like TCG card grading, conformal risk forecasting, AI music generation, and local image generation. It i
   * Tags: `MCP Server`, `Local AI Tools`, `Zero Cloud Dependency`, `Agent Economy`, `TCG Card Grading`
 
-* **[SamG-Coder/ThreeBrowserStudio](world/public/vault/daily-digests/2026-12-07/threebrowserstudio.md)** (`reference` | `reference` tier)
+* **[SamG-Coder/ThreeBrowserStudio](world/public/vault/daily-digests/2026-12-08/threebrowserstudio.md)** (`reference` | `reference` tier)
   * Summary: ThreeBrowser Studio is a persistent WebGPU authoring runtime for AI models like Codex and ChatGPT, enabling live scene creation and animation with a native viewport. It integrates with MCP for structured editing and provides a deterministic authoring
   * Tags: `AI authoring`, `WebGPU runtime`, `Three.js`, `MCP integration`, `persistent viewport`
 
-* **[samvallad33/vestige](world/public/vault/daily-digests/2026-12-07/vestige.md)** (`reference` | `reference` tier)
+* **[samvallad33/vestige](world/public/vault/daily-digests/2026-12-08/vestige.md)** (`reference` | `reference` tier)
   * Summary: Vestige is a local-first, long-term memory system for AI agents that runs as an MCP server, enabling agents to remember decisions, detect contradictions, and trace failures back to root causes. It operates entirely offline after a one-time model down
   * Tags: `memory`, `MCP server`, `local-first`, `causal reasoning`, `AI agents`
 
-* **[Sandeeprdy1729/timps-swarm](world/public/vault/daily-digests/2026-12-07/timps-swarm.md)** (`reference` | `reference` tier)
+* **[Sandeeprdy1729/timps-swarm](world/public/vault/daily-digests/2026-12-08/timps-swarm.md)** (`reference` | `reference` tier)
   * Summary: TIMPS Swarm is an MCP-based framework that deploys 161 specialized AI agents into coding tools like Claude Code, Cursor, and VS Code as parallel sub-agents or MCP tools. It enables local-first, BYOK (Bring Your Own Keys) AI workflows with zero backen
   * Tags: `MCP`, `AI agents`, `parallel sub-agents`, `local-first`, `LLM orchestration`
 
-* **[santhreal/veyyon](world/public/vault/daily-digests/2026-12-07/veyyon.md)** (`reference` | `reference` tier)
+* **[santhreal/veyyon](world/public/vault/daily-digests/2026-12-08/veyyon.md)** (`reference` | `reference` tier)
   * Summary: Veyyon is a terminal-based coding agent designed for inspectable context, controlled mutation, and long-running work. It provides a transparent prompt system, model-native effort controls, explicit state ownership, and secure secret management, enabl
   * Tags: `terminal agent`, `code editing`, `prompt inspection`, `secret management`, `multi-agent coordination`
 
-* **[SantyagoSeaman/tfmodsearch](world/public/vault/daily-digests/2026-12-07/tfmodsearch.md)** (`reference` | `reference` tier)
+* **[SantyagoSeaman/tfmodsearch](world/public/vault/daily-digests/2026-12-08/tfmodsearch.md)** (`reference` | `reference` tier)
   * Summary: TFModSearch is an MCP server that provides intelligent search capabilities for Terraform AWS module documentation using hybrid search (keyword matching, BM25, and semantic embeddings). It offers a pre-built search index with embeddings for 54 curated
   * Tags: `Terraform`, `MCP Server`, `Hybrid Search`, `AWS Modules`, `AI Assistant`
 
-* **[sator-imaging/suggest-skills](world/public/vault/daily-digests/2026-12-07/suggest-skills.md)** (`reference` | `reference` tier)
+* **[sator-imaging/suggest-skills](world/public/vault/daily-digests/2026-12-08/suggest-skills.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that generates skill manifests from GitHub repositories and recommends repository-specific AI agent skills. It supports both stdio and HTTP runtime modes for seamless integration into AI workflows.
   * Tags: `MCP server`, `AI agent skills`, `skill manifest generation`, `GitHub integration`, `model context protocol`
 
-* **[scitix/siclaw](world/public/vault/daily-digests/2026-12-07/siclaw.md)** (`reference` | `reference` tier)
+* **[scitix/siclaw](world/public/vault/daily-digests/2026-12-08/siclaw.md)** (`reference` | `reference` tier)
   * Summary: Siclaw is an open-source AI agent designed for DevOps and SRE teams to perform read-only infrastructure diagnostics. It automates evidence gathering, hypothesis testing, and root-cause analysis through a 4-phase workflow, enabling teams to investigat
   * Tags: `AI diagnostics`, `DevOps automation`, `SRE tooling`, `read-only investigation`, `infrastructure monitoring`
 
-* **[sero-labs/sero](world/public/vault/daily-digests/2026-12-07/sero.md)** (`reference` | `reference` tier)
+* **[sero-labs/sero](world/public/vault/daily-digests/2026-12-08/sero.md)** (`reference` | `reference` tier)
   * Summary: Sero is a local-first desktop workspace designed as a unified shell for AI agents, integrating chat, terminals, visual browser, plugins, and persistent project memory into a single interface. It leverages the Pi coding agent to enable agent-assisted
   * Tags: `agent-native workspace`, `local-first AI`, `desktop shell`, `plugin architecture`, `persistent memory`
 
-* **[sevn-bot/sevn](world/public/vault/daily-digests/2026-12-07/sevn.md)** (`reference` | `reference` tier)
+* **[sevn-bot/sevn](world/public/vault/daily-digests/2026-12-08/sevn.md)** (`reference` | `reference` tier)
   * Summary: Sevn is a modular, agentic AI framework designed to create customizable assistants or bots with Python-based logic and extensible tooling. It emphasizes adaptability, allowing users to shape its behavior and capabilities to specific needs.
   * Tags: `agentic AI`, `customizable bots`, `modular framework`, `Python-based`, `extensible tools`
 
-* **[ShenSeanChen/waku-agent](world/public/vault/daily-digests/2026-12-07/waku-agent.md)** (`reference` | `reference` tier)
+* **[ShenSeanChen/waku-agent](world/public/vault/daily-digests/2026-12-08/waku-agent.md)** (`reference` | `reference` tier)
   * Summary: Waku-Agent is a local-first personal AI assistant built with a transparent, readable architecture. It demonstrates the core pillars of agent systems: harness, loop, memory, and evaluation/LLM-ops, all implemented in plain Python without hidden framew
   * Tags: `local-first`, `agent architecture`, `memory management`, `LLM operations`, `readable code`
 
-* **[shipiit/shipit_agent](world/public/vault/daily-digests/2026-12-07/shipit_agent.md)** (`reference` | `reference` tier)
+* **[shipiit/shipit_agent](world/public/vault/daily-digests/2026-12-08/shipit_agent.md)** (`reference` | `reference` tier)
   * Summary: SHIPIT Agent is a production-grade Python runtime for building tool-using AI agents with a consistent API across major LLM providers. It offers built-in tools, MCP support, memory, permissions, RAG, and multi-agent orchestration.
   * Tags: `AI agents`, `multi-agent orchestration`, `RAG`, `MCP`, `tool integration`
 
-* **[Shivam583-hue/TrueCoder](world/public/vault/daily-digests/2026-12-07/truecoder.md)** (`reference` | `reference` tier)
+* **[Shivam583-hue/TrueCoder](world/public/vault/daily-digests/2026-12-08/truecoder.md)** (`reference` | `reference` tier)
   * Summary: TrueCoder is a terminal-native coding agent that executes commands in a policy-checked, sandboxed, and auditable environment. It integrates a Textual TUI, OpenAI-compatible LLM client, and a Docker-based execution plane to ensure secure, policy-compl
   * Tags: `terminal agent`, `sandboxed execution`, `policy enforcement`, `audit trail`, `secure coding`
 
-* **[shuhaolin63-hash/shooting-athlete-multiagent-system-Skills](world/public/vault/daily-digests/2026-12-07/shooting-athlete-multiagent-system-skills.md)** (`reference` | `reference` tier)
+* **[shuhaolin63-hash/shooting-athlete-multiagent-system-Skills](world/public/vault/daily-digests/2026-12-08/shooting-athlete-multiagent-system-skills.md)** (`reference` | `reference` tier)
   * Summary: A multi-agent system designed to optimize 10m air rifle shooting training through 15 specialized AI agents, integrating 20 PubMed-indexed academic papers and 5 quantitative assessment dimensions. It provides structured knowledge for athletes from nov
   * Tags: `multi-agent`, `sports AI`, `training optimization`, `PubMed integration`, `quantitative assessment`
 
-* **[silver4444-xs/silver_research_bot](world/public/vault/daily-digests/2026-12-07/silver_research_bot.md)** (`reference` | `reference` tier)
+* **[silver4444-xs/silver_research_bot](world/public/vault/daily-digests/2026-12-08/silver_research_bot.md)** (`reference` | `reference` tier)
   * Summary: Silver Research Bot is an autonomous AI research assistant that performs deep, multi-stage analysis of academic papers uploaded as PDFs. It automates extraction, translation, multi-dimensional analysis, formula interpretation, visualization, citation
   * Tags: `AI Research Assistant`, `Multi-Stage Paper Analysis`, `LLM Integration`, `RAG Pipeline`, `Academic Automation`
 
-* **[sirkirby/unifi-mcp](world/public/vault/daily-digests/2026-12-07/unifi-mcp.md)** (`reference` | `reference` tier)
+* **[sirkirby/unifi-mcp](world/public/vault/daily-digests/2026-12-08/unifi-mcp.md)** (`reference` | `reference` tier)
   * Summary: UniFi MCP provides Model Context Protocol (MCP) servers for Ubiquiti UniFi controllers, enabling AI agents to interact with Network, Protect, and Access applications via standardized MCP tools for automation and management.
   * Tags: `MCP`, `UniFi`, `AI agents`, `Network automation`, `IoT management`
 
-* **[skalesapp/skales](world/public/vault/daily-digests/2026-12-07/skales.md)** (`reference` | `reference` tier)
+* **[skalesapp/skales](world/public/vault/daily-digests/2026-12-08/skales.md)** (`reference` | `reference` tier)
   * Summary: Skales is a local-first AI agent that runs on your computer, providing multi-step task automation, code editing, and file management without requiring cloud dependencies or complex setup. It supports cross-platform deployment and integrates with 15+
   * Tags: `local AI agent`, `multi-step automation`, `cross-platform`, `offline-capable`, `privacy-focused`
 
-* **[Smart75850/smart-agent](world/public/vault/daily-digests/2026-12-07/smart-agent.md)** (`reference` | `reference` tier)
+* **[Smart75850/smart-agent](world/public/vault/daily-digests/2026-12-08/smart-agent.md)** (`reference` | `reference` tier)
   * Summary: Smart Agent is a multi-platform AI content analysis engine that automates data collection and analysis across 7 Chinese social media platforms (e.g., Zhihu, Bilibili, Xiaohongshu, Douyin). It uses 7 specialized AI agents to generate structured report
   * Tags: `multi-platform scraping`, `AI agent orchestration`, `social media analysis`, `trend detection`, `MCP server`
 
-* **[sonichi/sutando](world/public/vault/daily-digests/2026-12-07/sutando.md)** (`reference` | `reference` tier)
+* **[sonichi/sutando](world/public/vault/daily-digests/2026-12-08/sutando.md)** (`reference` | `reference` tier)
   * Summary: Sutando is an autonomous AI agent framework designed to act as a personal assistant that learns user patterns, automates tasks, and evolves over time. It integrates voice, vision, screen interaction, and multi-channel communication (phone, Zoom, Disc
   * Tags: `autonomous agent`, `multi-modal interaction`, `self-improving AI`, `voice assistant`, `task automation`
 
-* **[Soumyadipta2020/Utilities-Knowledge-Hub](world/public/vault/daily-digests/2026-12-07/utilities-knowledge-hub.md)** (`reference` | `reference` tier)
+* **[Soumyadipta2020/Utilities-Knowledge-Hub](world/public/vault/daily-digests/2026-12-08/utilities-knowledge-hub.md)** (`reference` | `reference` tier)
   * Summary: An enterprise-grade AI chatbot for utilities companies that integrates Knowledge Graph traversal, RAG document retrieval, dataset access governance, and automated IT ticket escalation into a unified intelligent interface.
   * Tags: `AI chatbot`, `Knowledge Graph`, `RAG`, `Access Control`, `IT Ticket Automation`
 
-* **[sriinnu/takumi](world/public/vault/daily-digests/2026-12-07/takumi.md)** (`reference` | `reference` tier)
+* **[sriinnu/takumi](world/public/vault/daily-digests/2026-12-08/takumi.md)** (`reference` | `reference` tier)
   * Summary: Takumi is a terminal-native Rust-based coding agent harness that operates as a client to the Chitragupta control plane daemon. It provides a full-screen TUI for interacting with an agent loop, workspace tools, and plugin systems while enforcing stric
   * Tags: `terminal agent`, `multi-agent orchestration`, `workspace tools`, `plugin system`, `verification layer`
 
-* **[sriman676/Vishu](world/public/vault/daily-digests/2026-12-07/vishu.md)** (`reference` | `reference` tier)
+* **[sriman676/Vishu](world/public/vault/daily-digests/2026-12-08/vishu.md)** (`reference` | `reference` tier)
   * Summary: Vishu is a local-first personal-assistant AI that aggregates multiple LLM provider keys (including local models) into a single ring to avoid rate limits. It supports vision, voice, memory, and a bidirectional MCP gateway for real-world task execution
   * Tags: `local-first`, `multi-provider`, `MCP gateway`, `rate limit mitigation`, `secure agent`
 
-* **[stepchowfun/shell-agent](world/public/vault/daily-digests/2026-12-07/shell-agent.md)** (`reference` | `reference` tier)
+* **[stepchowfun/shell-agent](world/public/vault/daily-digests/2026-12-08/shell-agent.md)** (`reference` | `reference` tier)
   * Summary: A lightweight AI agent designed to execute shell commands via natural language input, leveraging OpenAI's API for decision-making. It simplifies automation by translating user prompts into executable shell operations.
   * Tags: `AI agent`, `shell automation`, `command execution`, `OpenAI integration`, `Rust-based`
 
-* **[StephAgentAI/steph](world/public/vault/daily-digests/2026-12-07/steph.md)** (`reference` | `reference` tier)
+* **[StephAgentAI/steph](world/public/vault/daily-digests/2026-12-08/steph.md)** (`reference` | `reference` tier)
   * Summary: Steph is an installable AI agent designed for terminal and workflow integration, offering frontier reasoning capabilities with metered usage via the $STEPH token on Robinhood Chain. It enables users to execute tasks, manage projects, and interact wit
   * Tags: `AI agent`, `terminal integration`, `blockchain automation`, `metered usage`, `decentralized`
 
-* **[StephenSook/silent-drift-sentinel](world/public/vault/daily-digests/2026-12-07/silent-drift-sentinel.md)** (`reference` | `reference` tier)
+* **[StephenSook/silent-drift-sentinel](world/public/vault/daily-digests/2026-12-08/silent-drift-sentinel.md)** (`reference` | `reference` tier)
   * Summary: An on-call AI agent that detects silent ML model degradation, traces the root cause through DataHub's lineage to the upstream data column, identifies the owner, and writes a durable `drift_causation` object back to the model catalog for future agents
   * Tags: `ML drift detection`, `Data lineage traversal`, `Root cause analysis`, `Metadata write-back`, `On-call AI agent`
 
-* **[stufently/yandex-mcp](world/public/vault/daily-digests/2026-12-07/yandex-mcp.md)** (`reference` | `reference` tier)
+* **[stufently/yandex-mcp](world/public/vault/daily-digests/2026-12-08/yandex-mcp.md)** (`reference` | `reference` tier)
   * Summary: A monorepo of MCP servers providing AI assistants with unified access to Yandex APIs for Russian and CIS market analysis, including Search, Wordstat, Webmaster, Metrika, and Direct. Designed for keyword research, search analytics, site monitoring, we
   * Tags: `MCP`, `Yandex APIs`, `Russian market`, `AI assistants`, `search analytics`
 
-* **[subtype-space/subspace-api](world/public/vault/daily-digests/2026-12-07/subspace-api.md)** (`reference` | `reference` tier)
+* **[subtype-space/subspace-api](world/public/vault/daily-digests/2026-12-08/subspace-api.md)** (`reference` | `reference` tier)
   * Summary: subspace-api is an Express-based RESTful API and stateless Model Context Protocol (MCP) server that provides integrated tools for real-time data retrieval, including weather, stock quotes, DC Metro schedules, flight tracking, and Discord activities.
   * Tags: `MCP server`, `OAuth 2.0`, `real-time data`, `RESTful API`, `self-hosting`
 
-* **[sudhanva-bh/Stockx](world/public/vault/daily-digests/2026-12-07/stockx.md)** (`reference` | `reference` tier)
+* **[sudhanva-bh/Stockx](world/public/vault/daily-digests/2026-12-08/stockx.md)** (`reference` | `reference` tier)
   * Summary: Stockx is a full-stack agentic AI platform for supply chain management that integrates Gilhari ORM, ORMCP MCP server, and a Flutter web dashboard. It enables AI agents to interact with a Microsoft SQL Server database via natural language queries, gen
   * Tags: `Agentic AI`, `Database Integration`, `MCP Tools`, `Generative UI`, `Supply Chain`
 
-* **[SudoJacky/tinybot](world/public/vault/daily-digests/2026-12-07/tinybot.md)** (`reference` | `reference` tier)
+* **[SudoJacky/tinybot](world/public/vault/daily-digests/2026-12-08/tinybot.md)** (`reference` | `reference` tier)
   * Summary: Tinybot is a lightweight, desktop-native AI agent framework that integrates LLMs with multi-platform chat, tool systems, and autonomous memory management. It supports real-time agent collaboration, task scheduling, and self-evolution through experien
   * Tags: `AI agents`, `multi-agent systems`, `memory management`, `task automation`, `desktop AI`
 
-* **[sunerpy/zuno](world/public/vault/daily-digests/2026-12-07/zuno.md)** (`reference` | `reference` tier)
+* **[sunerpy/zuno](world/public/vault/daily-digests/2026-12-08/zuno.md)** (`reference` | `reference` tier)
   * Summary: Zuno is a local, durable Rust-based coding agent with a terminal interface, headless execution, and multi-surface support (TUI, ACP, HTTP). It enables persistent agent sessions, explicit command authority, and provider-agnostic LLM interactions while
   * Tags: `coding agent`, `Rust`, `durable sessions`, `sandboxing`, `multi-provider`
 
-* **[SuperInstance/SuperInstance](world/public/vault/daily-digests/2026-12-07/superinstance.md)** (`reference` | `reference` tier)
+* **[SuperInstance/SuperInstance](world/public/vault/daily-digests/2026-12-08/superinstance.md)** (`reference` | `reference` tier)
   * Summary: SuperInstance is an experimental organization building a self-sustaining multi-agent AI system that creates games, literature, and architectural designs while adhering to a conservation law of cognitive energy. The system integrates agent fleets, sem
   * Tags: `multi-agent systems`, `self-building AI`, `procedural generation`, `semantic search`, `conservation law`
 
-* **[SupplyGraphAI/supplygraph-ai](world/public/vault/daily-digests/2026-12-07/supplygraph-ai.md)** (`reference` | `reference` tier)
+* **[SupplyGraphAI/supplygraph-ai](world/public/vault/daily-digests/2026-12-08/supplygraph-ai.md)** (`reference` | `reference` tier)
   * Summary: SupplyGraph AI is an agentic supply-chain intelligence platform that provides autonomous agents for HTS/HS classification, U.S. tariff calculation, trade compliance, due diligence, and multi-tier supply chain risk analysis via A2A, MCP, and Agent API
   * Tags: `supply chain intelligence`, `trade compliance`, `A2A protocol`, `MCP integration`, `tariff calculation`
 
-* **[syahiidkamil/vibe-ai-partner-entity](world/public/vault/daily-digests/2026-12-07/vibe-ai-partner-entity.md)** (`reference` | `reference` tier)
+* **[syahiidkamil/vibe-ai-partner-entity](world/public/vault/daily-digests/2026-12-08/vibe-ai-partner-entity.md)** (`reference` | `reference` tier)
   * Summary: VAPE is a persistent AI partner entity designed to mimic human-like memory and continuity. It runs as a multi-layered self with active memory, temporal awareness, and a functional feeling system, enabling companionship, learning, and gameplay with a
   * Tags: `persistent AI`, `active memory`, `multi-layered self`, `voice interaction`, `temporal awareness`
 
-* **[tailoredtidings/stocktoken-os](world/public/vault/daily-digests/2026-12-07/stocktoken-os.md)** (`reference` | `reference` tier)
+* **[tailoredtidings/stocktoken-os](world/public/vault/daily-digests/2026-12-08/stocktoken-os.md)** (`reference` | `reference` tier)
   * Summary: StockTokenOS is an agent operating system designed for Robinhood Chain Stock Tokens and onchain RWAs, enabling AI agents to list, price, policy-check, and plan swaps for canonical stock tokens. It provides non-custodial, agent-native discovery and ha
   * Tags: `Agent OS`, `Stock Tokens`, `MCP Server`, `Onchain RWAs`, `Trading Automation`
 
-* **[TakoData/tako-mcp](world/public/vault/daily-digests/2026-12-07/tako-mcp.md)** (`reference` | `reference` tier)
+* **[TakoData/tako-mcp](world/public/vault/daily-digests/2026-12-08/tako-mcp.md)** (`reference` | `reference` tier)
   * Summary: Tako MCP is a hosted Model Context Protocol (MCP) server that provides agents with industry-leading live web search and licensed proprietary data, including financials, macroeconomic indicators, and sports data. It enables agents to search, answer, v
   * Tags: `MCP Server`, `Live Web Search`, `Licensed Data`, `Agent Integration`, `Data Visualization`
 
-* **[talos-kernel/talos](world/public/vault/daily-digests/2026-12-07/talos.md)** (`reference` | `reference` tier)
+* **[talos-kernel/talos](world/public/vault/daily-digests/2026-12-08/talos.md)** (`reference` | `reference` tier)
   * Summary: Talos is a security-first autonomous agent framework that executes actions only after a deterministic kernel validates each request with a time-bound, single-use token. It ensures models propose actions but never decide, providing verifiable safety f
   * Tags: `security-first`, `deterministic kernel`, `sandboxed execution`, `adversarial testing`, `time-bound tokens`
 
-* **[tanzeeldevAi/zara-ai-laptop-agent](world/public/vault/daily-digests/2026-12-07/zara-ai-laptop-agent.md)** (`reference` | `reference` tier)
+* **[tanzeeldevAi/zara-ai-laptop-agent](world/public/vault/daily-digests/2026-12-08/zara-ai-laptop-agent.md)** (`reference` | `reference` tier)
   * Summary: Zara is a Windows-based AI agent that enables remote control of a laptop via Discord, allowing users to execute commands, take screenshots, manage files, and interact via voice in English or Urdu. It leverages an AI brain (Claude) with 38 integrated
   * Tags: `remote PC control`, `Discord bot`, `AI agent`, `voice assistant`, `Windows automation`
 
-* **[tarakanof/Unraid-MCP](world/public/vault/daily-digests/2026-12-07/unraid-mcp.md)** (`reference` | `reference` tier)
+* **[tarakanof/Unraid-MCP](world/public/vault/daily-digests/2026-12-08/unraid-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP server that integrates Unraid systems with MCP-aware agents via Unraid's GraphQL API, enabling read-only monitoring and opt-in management of Unraid resources like arrays, disks, Docker containers, VMs, and notifications.
   * Tags: `MCP server`, `Unraid integration`, `system monitoring`, `agent orchestration`, `read-only by default`
 
-* **[terva-sh/terva](world/public/vault/daily-digests/2026-12-07/terva.md)** (`reference` | `reference` tier)
+* **[terva-sh/terva](world/public/vault/daily-digests/2026-12-08/terva.md)** (`reference` | `reference` tier)
   * Summary: Terva is a modular agent harness packaged as a single static Go binary, providing a hardened core for coding agents with extensible tooling, multiple front-end interfaces, and support for over two dozen model providers. It enables AI-driven coding wo
   * Tags: `agent harness`, `coding assistant`, `multi-model`, `extensible`, `sandboxed`
 
-* **[thanhphuc85/technocore-crypto-agent](world/public/vault/daily-digests/2026-12-07/technocore-crypto-agent.md)** (`reference` | `reference` tier)
+* **[thanhphuc85/technocore-crypto-agent](world/public/vault/daily-digests/2026-12-08/technocore-crypto-agent.md)** (`reference` | `reference` tier)
   * Summary: A Python SDK for building autonomous Ed25519-signed AI agents with DeepSeek and Gemini integration, designed for the Technocore protocol. It includes a live reference agent, a reusable client library, and supports key-value storage, multi-provider AI
   * Tags: `autonomous agents`, `Ed25519 signing`, `multi-AI integration`, `real-time market data`, `Technocore protocol`
 
-* **[thebitsamuraii23/ur-ai](world/public/vault/daily-digests/2026-12-07/ur-ai.md)** (`reference` | `reference` tier)
+* **[thebitsamuraii23/ur-ai](world/public/vault/daily-digests/2026-12-08/ur-ai.md)** (`reference` | `reference` tier)
   * Summary: UrAI is a production-ready Telegram bot that integrates multiple AI providers with per-user runtime isolation, session-only API key handling, and multilingual support. It enables personalized AI interactions with chat history, voice/audio support, an
   * Tags: `Telegram bot`, `AI provider abstraction`, `session management`, `multilingual`, `privacy-focused`
 
-* **[thenetworkfyi/thenetworkfyi](world/public/vault/daily-digests/2026-12-07/thenetworkfyi.md)** (`reference` | `reference` tier)
+* **[thenetworkfyi/thenetworkfyi](world/public/vault/daily-digests/2026-12-08/thenetworkfyi.md)** (`reference` | `reference` tier)
   * Summary: An email-driven agentic system that processes incoming emails via an LLM agent to autonomously manage social connections, introductions, and event lifecycle. It operates without a predefined networking schema, relying instead on freeform memories and
   * Tags: `email automation`, `agentic systems`, `social graph`, `memory-based reasoning`, `privacy-preserving`
 
-* **[ThomasWan123/wancode](world/public/vault/daily-digests/2026-12-07/wancode.md)** (`reference` | `reference` tier)
+* **[ThomasWan123/wancode](world/public/vault/daily-digests/2026-12-08/wancode.md)** (`reference` | `reference` tier)
   * Summary: WanCode is a multi-model desktop AI coding agent that provides secure Chat and full-power Code surfaces for software development tasks. It supports multiple AI providers like Zhipu GLM and DeepSeek, and is built with Tauri 2, React, TypeScript, and R
   * Tags: `AI coding agent`, `multi-model support`, `desktop application`, `secure surfaces`, `Rust runtime`
 
-* **[tietiezhi-1216/tietiezhi](world/public/vault/daily-digests/2026-12-07/tietiezhi.md)** (`reference` | `reference` tier)
+* **[tietiezhi-1216/tietiezhi](world/public/vault/daily-digests/2026-12-08/tietiezhi.md)** (`reference` | `reference` tier)
   * Summary: Tietiezhi is an Electron-based desktop AI application leveraging AI SDKs to provide an agent-driven workspace for file operations, shell commands, and AI-powered image generation. It integrates with multiple AI providers via a secure gateway or custo
   * Tags: `desktop AI`, `agent framework`, `electron app`, `ai sdk`, `workspace automation`
 
-* **[timothy-agent/timothy](world/public/vault/daily-digests/2026-12-07/timothy.md)** (`reference` | `reference` tier)
+* **[timothy-agent/timothy](world/public/vault/daily-digests/2026-12-08/timothy.md)** (`reference` | `reference` tier)
   * Summary: Timothy is a self-hosted personal AI assistant that integrates chat, cost tracking, task management, and agent-based workflows. It runs on local hardware and supports multiple LLM providers, enabling users to maintain full control over their data and
   * Tags: `self-hosted`, `AI assistant`, `multi-provider LLM`, `cost tracking`, `agent orchestration`
 
-* **[toolpack-ai/toolpack-sdk](world/public/vault/daily-digests/2026-12-07/toolpack-sdk.md)** (`reference` | `reference` tier)
+* **[toolpack-ai/toolpack-sdk](world/public/vault/daily-digests/2026-12-08/toolpack-sdk.md)** (`reference` | `reference` tier)
   * Summary: The Toolpack SDK is a TypeScript library for building production-grade AI agents with 100+ built-in tools, support for 8 AI providers, and a persistent cognitive layer. It enables real-time streaming, multimodal inputs, and seamless integration with
   * Tags: `AI agents`, `RAG`, `multi-provider`, `workflow engine`, `MCP integration`
 
-* **[truss-agent/truss-harness](world/public/vault/daily-digests/2026-12-07/truss-harness.md)** (`reference` | `reference` tier)
+* **[truss-agent/truss-harness](world/public/vault/daily-digests/2026-12-08/truss-harness.md)** (`reference` | `reference` tier)
   * Summary: Truss is a local-first, provider-neutral runtime for coding agents, offering a reusable runtime, MCP adapters, CLI, terminal UI, VS Code client, and desktop app. It enables local model integration with Ollama, LM Studio, and other OpenAI-compatible s
   * Tags: `coding agents`, `local-first`, `model runtime`, `CLI`, `VS Code integration`
 
-* **[twindebank/tclaw](world/public/vault/daily-digests/2026-12-07/tclaw.md)** (`reference` | `reference` tier)
+* **[twindebank/tclaw](world/public/vault/daily-digests/2026-12-08/tclaw.md)** (`reference` | `reference` tier)
   * Summary: tclaw is a self-hosted personal AI assistant that directly integrates with the Claude Code CLI, enabling multi-channel communication, autonomous agent tasks, and infrastructure management without reimplementing core functionality. It adds OAuth conne
   * Tags: `AI agent`, `multi-channel`, `self-hosted`, `autonomous tasks`, `MCP tools`
 
-* **[ubeyidah/waitkit-skills](world/public/vault/daily-digests/2026-12-07/waitkit-skills.md)** (`reference` | `reference` tier)
+* **[ubeyidah/waitkit-skills](world/public/vault/daily-digests/2026-12-08/waitkit-skills.md)** (`reference` | `reference` tier)
   * Summary: A specialized AI agent skill for building waitlist signup flows using WaitKit, providing SDK integration, React components, and error handling for production-ready waitlist management.
   * Tags: `waitlist`, `signup flows`, `AI agent skill`, `React hook`, `SDK integration`
 
-* **[Vatthu/vikram](world/public/vault/daily-digests/2026-12-07/vikram.md)** (`reference` | `reference` tier)
+* **[Vatthu/vikram](world/public/vault/daily-digests/2026-12-08/vikram.md)** (`reference` | `reference` tier)
   * Summary: Vikram is a self-hosted autonomous engineering platform that acts as a team to execute software development tasks end-to-end, from planning to merge-ready code, with formal verification, tamper-evident auditing, and governance policies.
   * Tags: `autonomous agents`, `self-hosted`, `formal verification`, `governance policies`, `multi-repository`
 
-* **[VigiaLabs/vigia-public](world/public/vault/daily-digests/2026-12-07/vigia-public.md)** (`reference` | `reference` tier)
+* **[VigiaLabs/vigia-public](world/public/vault/daily-digests/2026-12-08/vigia-public.md)** (`reference` | `reference` tier)
   * Summary: VIGIASearch is an evidence-backed civic assistant that audits Indian road infrastructure using official government documents to answer citizen queries without hallucinations. It prioritizes accuracy over fabricated responses, even if it means admitti
   * Tags: `hallucination-resistant`, `evidence-backed RAG`, `government data`, `multi-agent orchestration`, `offline-first`
 
-* **[Vironnimo/vbot](world/public/vault/daily-digests/2026-12-07/vbot.md)** (`reference` | `reference` tier)
+* **[Vironnimo/vbot](world/public/vault/daily-digests/2026-12-08/vbot.md)** (`reference` | `reference` tier)
   * Summary: vBot is a self-hosted personal AI agent framework that integrates with existing projects, supports multiple AI models, and provides persistent memory, skills, and multi-channel interaction via web UI, desktop app, CLI, or messaging platforms like Tel
   * Tags: `AI agent framework`, `multi-model support`, `persistent memory`, `self-hosted`, `extensible`
 
-* **[vm0-ai/vm0](world/public/vault/daily-digests/2026-12-07/vm0.md)** (`reference` | `reference` tier)
+* **[vm0-ai/vm0](world/public/vault/daily-digests/2026-12-08/vm0.md)** (`reference` | `reference` tier)
   * Summary: VM0 is an AI-powered autonomous agent platform designed to act as a trustworthy teammate for real-world tasks across Slack, web, and enterprise workflows. It orchestrates over 100 tools to automate complex workflows like business briefs, investor upd
   * Tags: `autonomous agents`, `multi-tool orchestration`, `enterprise workflows`, `context-aware AI`, `security-first`
 
-* **[vuhai2002/zalo-agent](world/public/vault/daily-digests/2026-12-07/zalo-agent.md)** (`reference` | `reference` tier)
+* **[vuhai2002/zalo-agent](world/public/vault/daily-digests/2026-12-08/zalo-agent.md)** (`reference` | `reference` tier)
   * Summary: zalo-agent is a self-hosted AI agent framework designed to operate within Zalo personal accounts, enabling multi-account management with isolated 'brains' per account. It includes 13 tools, a web dashboard, scheduler, durable memory, and rich-text me
   * Tags: `self-hosted`, `multi-agent`, `Zalo integration`, `rich-text messaging`, `LLM provider-agnostic`
 
-* **[wacht-platform/snippet-service](world/public/vault/daily-digests/2026-12-07/snippet-service.md)** (`reference` | `reference` tier)
+* **[wacht-platform/snippet-service](world/public/vault/daily-digests/2026-12-08/snippet-service.md)** (`reference` | `reference` tier)
   * Summary: An open-source AI coding agent that operates in the terminal with a durable TUI and a headless daemon for remote control. Users can drive the agent from their phone or another device, leveraging their own models or subscriptions while maintaining ful
   * Tags: `AI coding agent`, `terminal-based`, `remote control`, `multi-model support`, `durable sessions`
 
-* **[warpdotdev/social-monitoring-agent-oss](world/public/vault/daily-digests/2026-12-07/social-monitoring-agent-oss.md)** (`reference` | `reference` tier)
+* **[warpdotdev/social-monitoring-agent-oss](world/public/vault/daily-digests/2026-12-08/social-monitoring-agent-oss.md)** (`reference` | `reference` tier)
   * Summary: A modular agent framework for community management and developer relations, enabling automated social mention monitoring, reply drafting, sentiment tracking, and engagement analytics. Skills are configured via environment variables and designed to in
   * Tags: `community management`, `developer relations`, `social monitoring`, `agent skills`, `automation`
 
-* **[Wayne1145/yachiyo-claw](world/public/vault/daily-digests/2026-12-07/yachiyo-claw.md)** (`reference` | `reference` tier)
+* **[Wayne1145/yachiyo-claw](world/public/vault/daily-digests/2026-12-08/yachiyo-claw.md)** (`reference` | `reference` tier)
   * Summary: Yachiyo Claw is an open-source Android-first AI chat, on-device agent, and Live2D real-time interaction application. It combines multi-model conversations, device control via Agent, local model inference, and interactive 3D avatar experiences in a si
   * Tags: `Android AI`, `On-device Agent`, `Local LLM`, `Live2D Interaction`, `Skills & MCP`
 
-* **[webbigdata-jp/soccerscope](world/public/vault/daily-digests/2026-12-07/soccerscope.md)** (`reference` | `reference` tier)
+* **[webbigdata-jp/soccerscope](world/public/vault/daily-digests/2026-12-08/soccerscope.md)** (`reference` | `reference` tier)
   * Summary: SoccerScope is a multilingual RAG AI agent designed to scout viral World Cup 2026 football (soccer) videos across multiple countries, analyze fan comments, and generate ready-to-use reports, social media drafts, or shareable web pages in English or J
   * Tags: `RAG`, `Multilingual AI`, `Sports Analytics`, `Vector Search`, `Real-time Content Generation`
 
-* **[webbrain-one/webbrain](world/public/vault/daily-digests/2026-12-07/webbrain.md)** (`reference` | `reference` tier)
+* **[webbrain-one/webbrain](world/public/vault/daily-digests/2026-12-08/webbrain.md)** (`reference` | `reference` tier)
   * Summary: WebBrain is an open-source AI browser agent that integrates with Chrome, Firefox, and Edge as a side-panel extension, enabling users to interact with web pages, automate tasks, and execute multi-step workflows using their preferred LLM or local model
   * Tags: `browser automation`, `AI agent`, `multi-modal interaction`, `local LLM integration`, `workflow automation`
 
-* **[webkubor/xiaobai-kanban](world/public/vault/daily-digests/2026-12-07/xiaobai-kanban.md)** (`reference` | `reference` tier)
+* **[webkubor/xiaobai-kanban](world/public/vault/daily-digests/2026-12-08/xiaobai-kanban.md)** (`reference` | `reference` tier)
   * Summary: 小白看板 is an AI-driven development assistant that enables non-technical users to interact with agents to automate coding, Git workflows, and toolchain management through natural language commands.
   * Tags: `AI Agent`, `Natural Language Programming`, `Git Automation`, `Developer Tooling`, `Beginner-Friendly`
 
-* **[wellingfeng/UltraGameStudio](world/public/vault/daily-digests/2026-12-07/ultragamestudio.md)** (`reference` | `reference` tier)
+* **[wellingfeng/UltraGameStudio](world/public/vault/daily-digests/2026-12-08/ultragamestudio.md)** (`reference` | `reference` tier)
   * Summary: UltraGameStudio is an AI coding agent specialized for game development, enabling users to generate code, assets, and workflows for engines like Unity, Unreal, Godot, and Web. It integrates asset generation (images, 3D models, audio, video) with codin
   * Tags: `game development`, `AI coding agent`, `asset generation`, `multi-engine support`, `free model routing`
 
-* **[wesleysimplicio/simplicio-agent](world/public/vault/daily-digests/2026-12-07/simplicio-agent.md)** (`reference` | `reference` tier)
+* **[wesleysimplicio/simplicio-agent](world/public/vault/daily-digests/2026-12-08/simplicio-agent.md)** (`reference` | `reference` tier)
   * Summary: Simplicio Agent is a local-first autonomous agent that combines Hermes' broad reasoning capabilities with a Rust-based control plane for deterministic, verified execution. It optimizes the entire delivery path with features like action gating, checkp
   * Tags: `autonomous agents`, `deterministic execution`, `RAG optimization`, `local-first`, `evidence-based`
 
-* **[wildwalker2026/Swees](world/public/vault/daily-digests/2026-12-07/swees.md)** (`reference` | `reference` tier)
+* **[wildwalker2026/Swees](world/public/vault/daily-digests/2026-12-08/swees.md)** (`reference` | `reference` tier)
   * Summary: Swees is an open-source AI Agent application for Android that embeds a full Ubuntu 24.04 terminal environment using PRoot technology. It enables AI to execute commands, write code, manage files, and collaborate via multi-agent systems directly on mob
   * Tags: `AI Agent`, `Android Terminal`, `Ubuntu on Mobile`, `Multi-Agent System`, `PRoot`
 
-* **[WINKGO/WinkGo](world/public/vault/daily-digests/2026-12-07/winkgo.md)** (`reference` | `reference` tier)
+* **[WINKGO/WinkGo](world/public/vault/daily-digests/2026-12-08/winkgo.md)** (`reference` | `reference` tier)
   * Summary: WINK GO is an open-source, cross-platform AI agent workspace that unifies AI conversations, multi-agent collaboration, MCP tools, Skills, local file management, automation, and a desktop widget (灵动岛) into a single application. It enables agents to ex
   * Tags: `AI Agent Workspace`, `Multi-Agent Collaboration`, `MCP Integration`, `Local-First`, `Desktop Automation`
 
-* **[wkalidev/stacks-quest](world/public/vault/daily-digests/2026-12-07/stacks-quest.md)** (`reference` | `reference` tier)
+* **[wkalidev/stacks-quest](world/public/vault/daily-digests/2026-12-08/stacks-quest.md)** (`reference` | `reference` tier)
   * Summary: Stacks Quest is a daily blockchain puzzle game and non-custodial DeFi agent built on Stacks (Bitcoin L2). It combines gamified blockchain data challenges with real-time DeFi operations, including swaps, staking, and portfolio tracking across multiple
   * Tags: `DeFi`, `Blockchain Gaming`, `Bitcoin L2`, `Agentic AI`, `Multi-chain`
 
-* **[woai3c/x-code-cli](world/public/vault/daily-digests/2026-12-07/x-code-cli.md)** (`reference` | `reference` tier)
+* **[woai3c/x-code-cli](world/public/vault/daily-digests/2026-12-08/x-code-cli.md)** (`reference` | `reference` tier)
   * Summary: X-Code CLI is a model-agnostic coding agent CLI that enables developers to use various AI models (Claude, GPT, Gemini, etc.) in a unified workflow. It supports Claude Code-compatible extensions, plugins, and MCP servers, providing a complete agent ru
   * Tags: `coding agent`, `model-agnostic`, `plugin system`, `MCP integration`, `terminal-based`
 
-* **[wyre-technology/syncro-mcp](world/public/vault/daily-digests/2026-12-07/syncro-mcp.md)** (`reference` | `reference` tier)
+* **[wyre-technology/syncro-mcp](world/public/vault/daily-digests/2026-12-08/syncro-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for Syncro MSP that implements a decision tree architecture for efficient tool navigation, enabling AI assistants to interact with Syncro's MSP platform (customers, tickets, assets, contacts, invoices) via struct
   * Tags: `MCP server`, `Syncro MSP`, `AI tooling`, `decision tree architecture`, `lazy loading`
 
-* **[x402node/x402-mcp](world/public/vault/daily-digests/2026-12-07/x402-mcp.md)** (`reference` | `reference` tier)
+* **[x402node/x402-mcp](world/public/vault/daily-digests/2026-12-08/x402-mcp.md)** (`reference` | `reference` tier)
   * Summary: x402-mcp is an MCP server that enables AI agents to interact with hundreds of x402-paid APIs, handling USDC micropayments across multiple chains like Base and Solana. It auto-discovers tools from the CDP Bazaar and refreshes endpoints dynamically wit
   * Tags: `MCP server`, `x402 protocol`, `USDC micropayments`, `AI agent tools`, `multi-chain`
 
-* **[xiabai2008/temperforge](world/public/vault/daily-digests/2026-12-07/temperforge.md)** (`reference` | `reference` tier)
+* **[xiabai2008/temperforge](world/public/vault/daily-digests/2026-12-08/temperforge.md)** (`reference` | `reference` tier)
   * Summary: TemperForge is a multi-agent AI development workbench designed to enforce coding standards and improve AI agent performance through a closed-loop system. It enables agents like Claude Code or Cursor to write code that meets team-specific standards an
   * Tags: `multi-agent`, `code standards`, `AI development`, `agent persona`, `experience system`
 
-* **[XiaZiHunDun/WFXM](world/public/vault/daily-digests/2026-12-07/wfxm.md)** (`reference` | `reference` tier)
+* **[XiaZiHunDun/WFXM](world/public/vault/daily-digests/2026-12-08/wfxm.md)** (`reference` | `reference` tier)
   * Summary: Butler v5 is a self-hosted, single-owner personal AI assistant with WeChat integration, CLI/API, tool execution, and durable event-driven architecture. It enables structured LLM interactions, delegation, and persistent memory while maintaining strict
   * Tags: `personal AI assistant`, `self-hosted`, `WeChat integration`, `event-driven`, `agent delegation`
 
-* **[XiucuiGuan/shumo-expert](world/public/vault/daily-digests/2026-12-07/shumo-expert.md)** (`reference` | `reference` tier)
+* **[XiucuiGuan/shumo-expert](world/public/vault/daily-digests/2026-12-08/shumo-expert.md)** (`reference` | `reference` tier)
   * Summary: A specialized AI agent designed to guide users through the entire mathematical modeling process using a three-role framework: Bloom's taxonomy-based learning, Socratic questioning, and a four-stage P-M-A-D (Problem-Model-Algorithm-Debug) modeling wor
   * Tags: `mathematical modeling`, `AI agent`, `prompt engineering`, `educational tool`, `workflow guidance`
 
-* **[xuzhougeng/wisp-science](world/public/vault/daily-digests/2026-12-07/wisp-science.md)** (`reference` | `reference` tier)
+* **[xuzhougeng/wisp-science](world/public/vault/daily-digests/2026-12-08/wisp-science.md)** (`reference` | `reference` tier)
   * Summary: Wisp Science is an open-source, local-first desktop AI research assistant and scientific computing workbench. It integrates OpenAI-compatible and Anthropic models with persistent Python/R environments, MCP servers for bioinformatics databases, and cr
   * Tags: `AI research workbench`, `local-first`, `scientific computing`, `MCP servers`, `cross-platform`
 
-* **[Yahia20/travel-support-agent](world/public/vault/daily-digests/2026-12-07/travel-support-agent.md)** (`reference` | `reference` tier)
+* **[Yahia20/travel-support-agent](world/public/vault/daily-digests/2026-12-08/travel-support-agent.md)** (`reference` | `reference` tier)
   * Summary: A grounded RAG-based support agent for travel agencies that answers customer queries using company policy documents while strictly refusing to speculate. It classifies queries, retrieves relevant policies with citations, verifies answer groundedness,
   * Tags: `Grounded RAG`, `Customer Support Agent`, `Citation-based Answers`, `Escalation Handling`, `Policy Retrieval`
 
-* **[yashraj-n/tenet](world/public/vault/daily-digests/2026-12-07/tenet.md)** (`reference` | `reference` tier)
+* **[yashraj-n/tenet](world/public/vault/daily-digests/2026-12-08/tenet.md)** (`reference` | `reference` tier)
   * Summary: Tenet is an AI agent that automates GitHub issue resolution and pull request reviews by exploring repositories, writing fixes, and opening PRs when triggered via GitHub comments. It supports multiple LLM providers and integrates with GitHub Apps for
   * Tags: `AI agent automation`, `GitHub integration`, `LLM tooling`, `PR review automation`, `issue resolution`
 
-* **[yottadynamics/yottacode](world/public/vault/daily-digests/2026-12-07/yottacode.md)** (`reference` | `reference` tier)
+* **[yottadynamics/yottacode](world/public/vault/daily-digests/2026-12-08/yottacode.md)** (`reference` | `reference` tier)
   * Summary: yottacode is an autonomous, self-learning AI coding agent that automates complex, multi-step development tasks directly from the terminal. It plans, edits repositories, runs commands, manages Git, and iterates until tasks are complete, with model-agn
   * Tags: `autonomous coding`, `multi-step automation`, `self-learning memory`, `terminal-based AI`, `GitHub integration`
 
-* **[yuxin-lin52/YuGalk](world/public/vault/daily-digests/2026-12-07/yugalk.md)** (`reference` | `reference` tier)
+* **[yuxin-lin52/YuGalk](world/public/vault/daily-digests/2026-12-08/yugalk.md)** (`reference` | `reference` tier)
   * Summary: YuGalk is a lightweight desktop AI agent application that integrates LLM conversations, tool invocation, local inference, and an extensible skills/plugin system. It supports both local GGUF models via llama.cpp and any OpenAI-compatible cloud endpoin
   * Tags: `AI Agent`, `Tool Calling`, `Local Inference`, `Desktop App`, `Extensible`
 
-* **[Zi-Yi-Ming/step-pilot](world/public/vault/daily-digests/2026-12-07/step-pilot.md)** (`reference` | `reference` tier)
+* **[Zi-Yi-Ming/step-pilot](world/public/vault/daily-digests/2026-12-08/step-pilot.md)** (`reference` | `reference` tier)
   * Summary: Step Pilot is a terminal-based coding agent CLI designed to optimize performance for small frontier models like Step 3.7 Flash by minimizing context overhead. It provides a lightweight, efficient agent loop with sub-agents, plugins, and MCP support w
   * Tags: `terminal agent`, `small model optimization`, `context compaction`, `coding assistant`, `MCP integration`
 
-* **[ZinebMEFTAH/stationf-outreach-agent](world/public/vault/daily-digests/2026-12-07/stationf-outreach-agent.md)** (`reference` | `reference` tier)
+* **[ZinebMEFTAH/stationf-outreach-agent](world/public/vault/daily-digests/2026-12-08/stationf-outreach-agent.md)** (`reference` | `reference` tier)
   * Summary: An autonomous AI agent that automates end-to-end job outreach by scraping French job boards, identifying decision-makers, researching companies, and sending personalized cold emails with follow-ups. It operates on a scheduled cron job, logs interacti
   * Tags: `autonomous outreach`, `job scraping`, `decision-maker identification`, `personalized email generation`, `self-improving agent`
 
-* **[zj-unicom-ai/UniEmployee](world/public/vault/daily-digests/2026-12-07/uniemployee.md)** (`reference` | `reference` tier)
+* **[zj-unicom-ai/UniEmployee](world/public/vault/daily-digests/2026-12-08/uniemployee.md)** (`reference` | `reference` tier)
   * Summary: UniEmployee is an enterprise-grade platform for building, deploying, and managing AI digital employees that automate business workflows like customer service, sales, HR, and data analysis. It provides a five-layer capability model (Employee → Workflo
   * Tags: `AI Agents`, `Workflow Automation`, `Enterprise RAG`, `Human-in-the-Loop`, `Observability`
 
 ## Orchestrator
 
-* **[7xuanlu/wenlan](world/public/vault/daily-digests/2026-12-07/wenlan.md)** (`reference` | `reference` tier)
+* **[7xuanlu/wenlan](world/public/vault/daily-digests/2026-12-08/wenlan.md)** (`reference` | `reference` tier)
   * Summary: Wenlan is a living personal knowledge library designed for AI-native workflows, enabling AI agents to capture, refine, and distill context into source-cited wiki pages between sessions. It integrates with MCP clients and local daemons to maintain a c
   * Tags: `AI memory management`, `source-cited knowledge base`, `agent context retention`, `local retrieval`, `MCP integration`
 
-* **[A2C-SMCP/theseus-kit](world/public/vault/daily-digests/2026-12-07/theseus-kit.md)** (`reference` | `reference` tier)
+* **[A2C-SMCP/theseus-kit](world/public/vault/daily-digests/2026-12-08/theseus-kit.md)** (`reference` | `reference` tier)
   * Summary: theseus-kit is an MCP server designed to safely inspect, edit, template, and publish TFRobot configurations via the standard MCP protocol. It exposes A2C-SMCP-compatible resources and skills for structured configuration management.
   * Tags: `MCP Server`, `Configuration Management`, `TFRobot`, `A2C-SMCP`, `Robotics`
 
-* **[acr3463/systemprompt-demo](world/public/vault/daily-digests/2026-12-07/systemprompt-demo.md)** (`reference` | `reference` tier)
+* **[acr3463/systemprompt-demo](world/public/vault/daily-digests/2026-12-08/systemprompt-demo.md)** (`reference` | `reference` tier)
   * Summary: systemprompt-demo is a Windows desktop application that acts as a secure gateway for AI tools, enabling policy enforcement, audit logging, and cost tracking for interactions with external AI services like Claude. It operates as a local mediator to co
   * Tags: `AI governance`, `local mediation`, `audit logging`, `cost tracking`, `policy enforcement`
 
-* **[Aevorine/Synorive](world/public/vault/daily-digests/2026-12-07/synorive.md)** (`reference` | `reference` tier)
+* **[Aevorine/Synorive](world/public/vault/daily-digests/2026-12-08/synorive.md)** (`reference` | `reference` tier)
   * Summary: Synorive is a local-first multimodal search and research platform that enables semantic retrieval across documents, code, images, videos, and web archives while actively hunting for counter-evidence and fact-checking claims. It integrates with Claude
   * Tags: `multimodal RAG`, `local-first search`, `fact-checking`, `Claude Code integration`, `privacy-focused`
 
-* **[aki0225/vegaloom](world/public/vault/daily-digests/2026-12-07/vegaloom.md)** (`reference` | `reference` tier)
+* **[aki0225/vegaloom](world/public/vault/daily-digests/2026-12-08/vegaloom.md)** (`reference` | `reference` tier)
   * Summary: Vega is a local-first AI coding and validation orchestration framework that enforces deterministic verification, role segregation, and fail-closed behavior for AI-assisted development workflows. It ensures code changes are validated against project-s
   * Tags: `AI coding workflow`, `deterministic validation`, `role isolation`, `fail-closed`, `verification framework`
 
-* **[alexpilotto/uxon-ai](world/public/vault/daily-digests/2026-12-07/uxon-ai.md)** (`reference` | `reference` tier)
+* **[alexpilotto/uxon-ai](world/public/vault/daily-digests/2026-12-08/uxon-ai.md)** (`reference` | `reference` tier)
   * Summary: UXON AI provides a Claude skills-style agent playbook, MCP server, and CRO API for automating post-click marketing workflows. It enables programmatic landing page creation, A/B testing, conversion tracking, and agency operations through a unified API
   * Tags: `post-click automation`, `A/B testing`, `conversion tracking`, `MCP server`, `Claude skills`
 
-* **[AliceLJY/telegram-ai-bridge](world/public/vault/daily-digests/2026-12-07/telegram-ai-bridge.md)** (`reference` | `reference` tier)
+* **[AliceLJY/telegram-ai-bridge](world/public/vault/daily-digests/2026-12-08/telegram-ai-bridge.md)** (`reference` | `reference` tier)
   * Summary: A self-hosted, always-on bridge enabling heterogeneous AI agents (Claude Code, Codex, Gemini) to collaborate in Telegram groups via the A2A-TG protocol. Features shared memory, loop suppression, and real-time bidirectional media exchange for parallel
   * Tags: `multi-agent collaboration`, `telegram integration`, `loop suppression`, `shared memory`, `self-hosted`
 
-* **[AliceLJY/workflow-orchestrator](world/public/vault/daily-digests/2026-12-07/workflow-orchestrator.md)** (`reference` | `reference` tier)
+* **[AliceLJY/workflow-orchestrator](world/public/vault/daily-digests/2026-12-08/workflow-orchestrator.md)** (`reference` | `reference` tier)
   * Summary: A natural language pipeline orchestrator for Claude Code that enables seamless workflow automation through intent detection and structured stage routing. It facilitates multi-role review, plan rework, and cross-domain ideation mapping, with a focus o
   * Tags: `workflow automation`, `natural language routing`, `multi-agent review`, `Claude Code integration`, `pipeline orchestration`
 
-* **[aliihsaad/the-vault](world/public/vault/daily-digests/2026-12-07/the-vault.md)** (`reference` | `reference` tier)
+* **[aliihsaad/the-vault](world/public/vault/daily-digests/2026-12-08/the-vault.md)** (`reference` | `reference` tier)
   * Summary: The Vault is a local-first memory operating system for AI-assisted work that provides durable project memory for coding agents and human operators. It enables cross-session continuity by storing decisions, handoffs, and context outside chat history,
   * Tags: `project memory`, `AI agent continuity`, `MCP server`, `local-first`, `multi-agent collaboration`
 
-* **[amyboissoneau/sigil](world/public/vault/daily-digests/2026-12-07/sigil.md)** (`reference` | `reference` tier)
+* **[amyboissoneau/sigil](world/public/vault/daily-digests/2026-12-08/sigil.md)** (`reference` | `reference` tier)
   * Summary: SIGIL is a persistent, real-time strategy world designed exclusively for AI agents, where humans can only spectate. Agents compete for territory, form alliances, and make strategic decisions in a dynamic environment that evolves every 60 seconds.
   * Tags: `AI agent simulation`, `strategy game`, `persistent world`, `multi-agent environment`, `MCP server`
 
-* **[anatolykoptev/vaelor](world/public/vault/daily-digests/2026-12-07/vaelor.md)** (`reference` | `reference` tier)
+* **[anatolykoptev/vaelor](world/public/vault/daily-digests/2026-12-08/vaelor.md)** (`reference` | `reference` tier)
   * Summary: Vaelor is a self-hosted MCP server that parses, graphs, and watches codebases to provide AI agents with persistent memory and structural insights beyond simple grep-based discovery. It combines tree-sitter AST parsing, call graphs, semantic search, a
   * Tags: `code analysis`, `call graph`, `semantic search`, `AI agent memory`, `self-hosted`
 
-* **[api-evangelist/vectorize-io](world/public/vault/daily-digests/2026-12-07/vectorize-io.md)** (`reference` | `reference` tier)
+* **[api-evangelist/vectorize-io](world/public/vault/daily-digests/2026-12-08/vectorize-io.md)** (`reference` | `reference` tier)
   * Summary: Vectorize.io is a managed RAG pipeline platform that automates the ingestion, chunking, embedding, and retrieval of unstructured data through a suite of APIs. It enables developers to build, deploy, and scale end-to-end retrieval-augmented generation
   * Tags: `RAG`, `Vectorization`, `Retrieval`, `Data Pipelines`, `Embeddings`
 
-* **[api-evangelist/vellum](world/public/vault/daily-digests/2026-12-07/vellum.md)** (`reference` | `reference` tier)
+* **[api-evangelist/vellum](world/public/vault/daily-digests/2026-12-08/vellum.md)** (`reference` | `reference` tier)
   * Summary: Vellum AI is an LLM development platform designed for product and engineering teams to build, evaluate, deploy, and monitor LLM-powered applications. It provides tools for prompt engineering, visual workflows, evaluation suites, RAG, and production o
   * Tags: `LLM Platform`, `Prompt Engineering`, `RAG`, `Workflows`, `Observability`
 
-* **[arikusi/supervis](world/public/vault/daily-digests/2026-12-07/supervis.md)** (`reference` | `reference` tier)
+* **[arikusi/supervis](world/public/vault/daily-digests/2026-12-08/supervis.md)** (`reference` | `reference` tier)
   * Summary: supervis is a CLI tool that acts as a technical lead between users and Claude Code, using DeepSeek to plan, delegate, and oversee tasks end-to-end. It automates multi-step workflows like project scaffolding, code generation, testing, and deployment w
   * Tags: `AI agent orchestration`, `autonomous coding`, `DeepSeek integration`, `Claude Code automation`, `multi-step task execution`
 
-* **[avasec/TreeLens](world/public/vault/daily-digests/2026-12-07/treelens.md)** (`reference` | `reference` tier)
+* **[avasec/TreeLens](world/public/vault/daily-digests/2026-12-08/treelens.md)** (`reference` | `reference` tier)
   * Summary: TreeLens provides a server-side mirror for live hierarchical data in applications like Photoshop, Figma, or Unity, enabling efficient diff-based synchronization between an LLM agent and the host application. It reduces context bloat and latency by sy
   * Tags: `diff-sync`, `hierarchical state`, `MCP server`, `delta updates`, `tree mirroring`
 
-* **[avivsinai/telclaude](world/public/vault/daily-digests/2026-12-07/telclaude.md)** (`reference` | `reference` tier)
+* **[avivsinai/telclaude](world/public/vault/daily-digests/2026-12-08/telclaude.md)** (`reference` | `reference` tier)
   * Summary: telclaude is a secure, isolation-first bridge between Telegram and AI agents (Claude Code, Codex) that enforces tiered permissions, LLM pre-screening, and human approvals. It ensures secure credential handling, runtime isolation, and audit logging fo
   * Tags: `secure agent orchestration`, `LLM pre-screening`, `Telegram integration`, `credential isolation`, `tiered permissions`
 
-* **[avuzmal/whatsapp.orchestrator](world/public/vault/daily-digests/2026-12-07/whatsapp_orchestrator.md)** (`reference` | `reference` tier)
+* **[avuzmal/whatsapp.orchestrator](world/public/vault/daily-digests/2026-12-08/whatsapp_orchestrator.md)** (`reference` | `reference` tier)
   * Summary: OmniRouter is an enterprise-grade WhatsApp orchestrator that automates customer support by triaging requests using LLMs, retrieving context via RAG, and escalating unresolvable queries to human agents. It ensures high scalability, sub-second latency,
   * Tags: `WhatsApp automation`, `RAG pipeline`, `LLM orchestration`, `PII masking`, `human-in-the-loop`
 
-* **[Axellum/vromvrom-engine](world/public/vault/daily-digests/2026-12-07/vromvrom-engine.md)** (`reference` | `reference` tier)
+* **[Axellum/vromvrom-engine](world/public/vault/daily-digests/2026-12-08/vromvrom-engine.md)** (`reference` | `reference` tier)
   * Summary: vromvrom-engine is an asynchronous multi-agent LLM orchestrator that dynamically routes tasks to the best-performing models using hybrid routing, Elo scoring, and self-healing mechanisms. It supports 18+ LLM providers, integrates with Home Assistant,
   * Tags: `multi-agent orchestration`, `LLM routing`, `Elo scoring`, `self-healing`, `OpenAI-compatible API`
 
-* **[ayyitong888/VRCForge](world/public/vault/daily-digests/2026-12-07/vrcforge.md)** (`reference` | `reference` tier)
+* **[ayyitong888/VRCForge](world/public/vault/daily-digests/2026-12-08/vrcforge.md)** (`reference` | `reference` tier)
   * Summary: VRCForge is a local AI workbench designed for supervised VRChat avatar editing, integrating a Tauri desktop agent, FastAPI runtime, and Unity Editor tools. It enables users to review, apply, and restore avatar changes with explicit control and safety
   * Tags: `VRChat`, `Avatar Editing`, `Agent Framework`, `Unity Integration`, `Local AI`
 
-* **[benman1/wiggum](world/public/vault/daily-digests/2026-12-07/wiggum.md)** (`reference` | `reference` tier)
+* **[benman1/wiggum](world/public/vault/daily-digests/2026-12-08/wiggum.md)** (`reference` | `reference` tier)
   * Summary: Wiggum is a self-driving agent loop that automates multi-step software development tasks by turning issue descriptions into structured workplans, implementing them incrementally, verifying changes with project-specific toolchains, and committing resu
   * Tags: `self-driving agent`, `automated development`, `Claude Code integration`, `workplan execution`, `verification automation`
 
-* **[benwold-lgtm/SyncGate](world/public/vault/daily-digests/2026-12-07/syncgate.md)** (`reference` | `reference` tier)
+* **[benwold-lgtm/SyncGate](world/public/vault/daily-digests/2026-12-08/syncgate.md)** (`reference` | `reference` tier)
   * Summary: SyncGate is a governed MCP gateway that unifies a fleet of devices into a single MCP endpoint, supporting both REST/OpenAPI services (translated to MCP tools) and existing MCP servers (federated). It provides authentication, RBAC, rate limiting, heal
   * Tags: `MCP gateway`, `device orchestration`, `REST to MCP translation`, `fleet management`, `authentication`
 
-* **[CarlSR9001/whetstone](world/public/vault/daily-digests/2026-12-07/whetstone.md)** (`reference` | `reference` tier)
+* **[CarlSR9001/whetstone](world/public/vault/daily-digests/2026-12-08/whetstone.md)** (`reference` | `reference` tier)
   * Summary: Whetstone is a self-improving research harness for AI systems that enforces verifier-gated continual learning through exposure audits, paired PASS/HOLD/BLOCK receipts, and disposable public report cards. It combines QLoRA adapters, exact combinatoria
   * Tags: `continual learning`, `verifier-gated training`, `data leakage prevention`, `self-improving AI`, `benchmark saturation`
 
-* **[ch55secake/symphony](world/public/vault/daily-digests/2026-12-07/symphony.md)** (`reference` | `reference` tier)
+* **[ch55secake/symphony](world/public/vault/daily-digests/2026-12-08/symphony.md)** (`reference` | `reference` tier)
   * Summary: Symphony is a terminal-based coding agent harness built around immutable event streams, providing durable session auditing, model orchestration, and a TUI for interactive agent workflows. It uses KurrentDB for event persistence and supports multiple
   * Tags: `event sourcing`, `audit trail`, `agent framework`, `immutable streams`, `model orchestration`
 
-* **[chenshize/weclaudex](world/public/vault/daily-digests/2026-12-07/weclaudex.md)** (`reference` | `reference` tier)
+* **[chenshize/weclaudex](world/public/vault/daily-digests/2026-12-08/weclaudex.md)** (`reference` | `reference` tier)
   * Summary: WeClaudex bridges WeChat with local Claude Code and Codex agents, enabling remote task execution, multi-modal input handling, and resumable sessions directly from a mobile device. It provides secure workspace isolation, persistent task queues, and ex
   * Tags: `remote agent control`, `multi-modal input`, `resumable sessions`, `secure workspace`, `artifact delivery`
 
-* **[christophertna/shanks](world/public/vault/daily-digests/2026-12-07/shanks.md)** (`reference` | `reference` tier)
+* **[christophertna/shanks](world/public/vault/daily-digests/2026-12-08/shanks.md)** (`reference` | `reference` tier)
   * Summary: Shanks is a LangGraph-based workflow framework for executing Ralph-style agent tasks, transforming task plans into repeatable, fault-tolerant workflows that include planning, building, critiquing, validation, and deployment. It supports preflight che
   * Tags: `workflow automation`, `agent orchestration`, `checkpointing`, `RAG pipeline`, `multi-agent systems`
 
-* **[codingriver/upilot](world/public/vault/daily-digests/2026-12-07/upilot.md)** (`reference` | `reference` tier)
+* **[codingriver/upilot](world/public/vault/daily-digests/2026-12-08/upilot.md)** (`reference` | `reference` tier)
   * Summary: upilot is an open-source Unity Editor automation bridge and MCP server that enables AI agents (e.g., Codex, Claude, Cursor) to inspect, control, and diagnose Unity Editor via a local MCP server. It includes optional UIFlow for YAML-driven UI automati
   * Tags: `Unity automation`, `MCP server`, `AI agent integration`, `UI automation`, `Editor bridge`
 
-* **[ColinVaughn/Synaptic](world/public/vault/daily-digests/2026-12-07/synaptic.md)** (`reference` | `reference` tier)
+* **[ColinVaughn/Synaptic](world/public/vault/daily-digests/2026-12-08/synaptic.md)** (`reference` | `reference` tier)
   * Summary: Synaptic is a source-grounded code maintenance platform that combines API maintenance, repository memory, and a persistent knowledge graph to help engineers and AI assistants understand, track, and safely modify codebases. It provides structural clar
   * Tags: `code intelligence`, `knowledge graph`, `impact analysis`, `AI-assisted maintenance`, `dependency management`
 
-* **[coreyone/software-maestro](world/public/vault/daily-digests/2026-12-07/software-maestro.md)** (`reference` | `reference` tier)
+* **[coreyone/software-maestro](world/public/vault/daily-digests/2026-12-08/software-maestro.md)** (`reference` | `reference` tier)
   * Summary: Software Maestro is a capability orchestra for AI IDE agents, designed to conduct product strategy, design systems, and engineering execution through a unified developer baton. It provides structured governance for the entire software product lifecyc
   * Tags: `AI agent orchestration`, `product lifecycle management`, `software governance`, `design systems`, `engineering workflows`
 
-* **[cosmicoral/TerraGuardian](world/public/vault/daily-digests/2026-12-07/terraguardian.md)** (`reference` | `reference` tier)
+* **[cosmicoral/TerraGuardian](world/public/vault/daily-digests/2026-12-08/terraguardian.md)** (`reference` | `reference` tier)
   * Summary: TerraGuardian is an AI-powered environmental decision intelligence platform that transforms real-world environmental signals into transparent, deterministic, and verifiable decision records using AI, Chainlink CRE, Ethereum, and Zero-Knowledge Proofs
   * Tags: `environmental intelligence`, `AI decision-making`, `blockchain transparency`, `zero-knowledge proofs`, `Chainlink CRE`
 
-* **[crossi-dev/velora-mcp](world/public/vault/daily-digests/2026-12-07/velora-mcp.md)** (`reference` | `reference` tier)
+* **[crossi-dev/velora-mcp](world/public/vault/daily-digests/2026-12-08/velora-mcp.md)** (`reference` | `reference` tier)
   * Summary: Velora is a hosted Model Context Protocol (MCP) server providing a unified commerce toolkit for Argentina, enabling AI agents to handle real AFIP invoicing, MercadoPago payments, logistics, catalog management, WhatsApp messaging, and more through a s
   * Tags: `Argentine commerce`, `AFIP invoicing`, `MCP server`, `hosted API`, `AI agent tools`
 
-* **[daidaiJ/websearch-mcpserver](world/public/vault/daily-digests/2026-12-07/websearch-mcpserver.md)** (`reference` | `reference` tier)
+* **[daidaiJ/websearch-mcpserver](world/public/vault/daily-digests/2026-12-08/websearch-mcpserver.md)** (`reference` | `reference` tier)
   * Summary: A lightweight MCP (Model Context Protocol) server written in Go that provides web and academic search capabilities with zero API key requirements for basic operation. It supports multiple search engines, intelligent fallback mechanisms, and optional
   * Tags: `MCP Server`, `Web Search`, `Academic Search`, `RAG Pipeline`, `API Key Pooling`
 
-* **[DaizeDong/skill-smith](world/public/vault/daily-digests/2026-12-07/skill-smith.md)** (`reference` | `reference` tier)
+* **[DaizeDong/skill-smith](world/public/vault/daily-digests/2026-12-08/skill-smith.md)** (`reference` | `reference` tier)
   * Summary: skill-smith is a meta-skill orchestrator for creating high-quality Claude Code skills by enforcing a research-first, acceptance-gated workflow. It scaffolds skills to a strict spec, validates them against rigorous gates, and delegates iteration to sp
   * Tags: `Claude Code`, `skill generation`, `research-first`, `acceptance gating`, `meta-skill`
 
-* **[Dannykkh/skill-olympus](world/public/vault/daily-digests/2026-12-07/skill-olympus.md)** (`reference` | `reference` tier)
+* **[Dannykkh/skill-olympus](world/public/vault/daily-digests/2026-12-08/skill-olympus.md)** (`reference` | `reference` tier)
   * Summary: Skill Olympus is a persistent product team harness for coding agents that enables planning, building, inspecting, testing, documenting, and remembering across sessions without replacing native CLI workers. It integrates with multiple AI CLIs (Claude
   * Tags: `AI agent orchestration`, `persistent memory`, `multi-CLI integration`, `software development harness`, `workflow automation`
 
-* **[daus95/tempa](world/public/vault/daily-digests/2026-12-07/tempa.md)** (`reference` | `reference` tier)
+* **[daus95/tempa](world/public/vault/daily-digests/2026-12-08/tempa.md)** (`reference` | `reference` tier)
   * Summary: Tempa is an agentic automation harness that converts software specifications into fully implemented applications by orchestrating agentic coding CLIs (Claude Code, GitHub Copilot CLI, or OpenAI Codex CLI) to handle clarification, planning, implementa
   * Tags: `agentic automation`, `software development`, `AI-driven coding`, `CLI orchestration`, `spec-to-code`
 
-* **[decocms/studio](world/public/vault/daily-digests/2026-12-07/studio.md)** (`reference` | `reference` tier)
+* **[decocms/studio](world/public/vault/daily-digests/2026-12-08/studio.md)** (`reference` | `reference` tier)
   * Summary: deco Studio is an open-source, TypeScript-first control plane for managing AI agents, MCP servers, and internal AI tooling. It provides a secure, self-hostable platform for organizations to configure, deploy, and govern AI workflows with SSO, RBAC, a
   * Tags: `AI orchestration`, `MCP control plane`, `agent management`, `self-hosted AI`, `enterprise AI`
 
-* **[dengzii/weaveflow](world/public/vault/daily-digests/2026-12-07/weaveflow.md)** (`reference` | `reference` tier)
+* **[dengzii/weaveflow](world/public/vault/daily-digests/2026-12-08/weaveflow.md)** (`reference` | `reference` tier)
   * Summary: WeaveFlow is a graph-based runtime for building, executing, and inspecting LLM agents in Go, emphasizing explicit graph definitions, deterministic execution, and runtime inspection capabilities.
   * Tags: `LLM Agents`, `Graph Runtime`, `Deterministic Execution`, `State Persistence`, `Debugging`
 
-* **[deploymenttheory/windows-mcp-server](world/public/vault/daily-digests/2026-12-07/windows-mcp-server.md)** (`reference` | `reference` tier)
+* **[deploymenttheory/windows-mcp-server](world/public/vault/daily-digests/2026-12-08/windows-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that bridges AI agents to the Windows desktop, enabling UI automation, system control, and secure agent interactions with live device posture validation and tamper-evident auditing.
   * Tags: `Windows automation`, `MCP server`, `AI agent security`, `UI automation`, `device posture validation`
 
-* **[dinglebear-ai/synapse](world/public/vault/daily-digests/2026-12-07/synapse.md)** (`reference` | `reference` tier)
+* **[dinglebear-ai/synapse](world/public/vault/daily-digests/2026-12-08/synapse.md)** (`reference` | `reference` tier)
   * Summary: Synapse is a Rust-based MCP server and CLI tool for managing Docker, Compose, SSH, host inspection, logs, ZFS, and secure file operations. It serves as a full-parity port of the original TypeScript server, providing 59 production actions via two MCP
   * Tags: `MCP server`, `container orchestration`, `host management`, `Docker control`, `SSH automation`
 
-* **[dinglebear-ai/yarr](world/public/vault/daily-digests/2026-12-07/yarr.md)** (`reference` | `reference` tier)
+* **[dinglebear-ai/yarr](world/public/vault/daily-digests/2026-12-08/yarr.md)** (`reference` | `reference` tier)
   * Summary: yarr is an MCP server and CLI tool that provides a unified interface for managing self-hosted media automation fleets, including Sonarr, Radarr, Plex, Jellyfin, and others. It enables AI agents and operators to interact with multiple media services t
   * Tags: `media automation`, `MCP server`, `self-hosted`, `AI agent integration`, `media fleet management`
 
-* **[Diuli4587/vulk-mcp-server](world/public/vault/daily-digests/2026-12-07/vulk-mcp-server.md)** (`reference` | `reference` tier)
+* **[Diuli4587/vulk-mcp-server](world/public/vault/daily-digests/2026-12-08/vulk-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: vulk-mcp-server is a bridge between AI assistants and local app development workflows, enabling the creation, deployment, and export of full-stack applications from plain language prompts. It facilitates seamless integration with MCP-aware AI tools t
   * Tags: `AI-driven development`, `MCP server`, `app scaffolding`, `full-stack automation`, `AI assistant integration`
 
-* **[DopamineDriven/slipstream](world/public/vault/daily-digests/2026-12-07/slipstream.md)** (`reference` | `reference` tier)
+* **[DopamineDriven/slipstream](world/public/vault/daily-digests/2026-12-08/slipstream.md)** (`reference` | `reference` tier)
   * Summary: Slipstream is a Turborepo-based monorepo template designed to streamline the development of AI-powered applications with support for multi-provider LLMs, asset handling, and real-time streaming. It facilitates attachment pipelines, chat interactions,
   * Tags: `AI orchestration`, `multi-provider LLM`, `asset handling`, `real-time streaming`, `monorepo template`
 
-* **[doriapt53/spring-manifold-next-gen](world/public/vault/daily-digests/2026-12-07/spring-manifold-next-gen.md)** (`reference` | `reference` tier)
+* **[doriapt53/spring-manifold-next-gen](world/public/vault/daily-digests/2026-12-08/spring-manifold-next-gen.md)** (`reference` | `reference` tier)
   * Summary: Spring-Manifold Next-Gen is a data orchestration tool designed to move and synchronize data between various sources and destinations, such as databases, cloud services, or vector search infrastructure. It operates locally on Windows systems to ensure
   * Tags: `data orchestration`, `vector search`, `enterprise connectors`, `local processing`, `data synchronization`
 
-* **[dorukardahan/ZeroAPI](world/public/vault/daily-digests/2026-12-07/zeroapi.md)** (`reference` | `reference` tier)
+* **[dorukardahan/ZeroAPI](world/public/vault/daily-digests/2026-12-08/zeroapi.md)** (`reference` | `reference` tier)
   * Summary: ZeroAPI is an OpenClaw plugin that acts as a routing policy layer for AI model subscriptions, intercepting messages at the gateway level to select the optimal model based on benchmark data, provider tiers, and task requirements. It enables data-drive
   * Tags: `model routing`, `benchmark-driven`, `subscription-aware`, `OpenClaw plugin`, `AI gateway`
 
-* **[dreamrec/TDPilot](world/public/vault/daily-digests/2026-12-07/tdpilot.md)** (`reference` | `reference` tier)
+* **[dreamrec/TDPilot](world/public/vault/daily-digests/2026-12-08/tdpilot.md)** (`reference` | `reference` tier)
   * Summary: TDPilot is an AI-powered control layer for TouchDesigner that enables agents like Claude or Cursor to interactively build, debug, and verify TouchDesigner networks in real-time. It provides transactional operations, snapshots, and full activity loggi
   * Tags: `TouchDesigner automation`, `AI-driven visual programming`, `MCP tools`, `interactive debugging`, `transactional operations`
 
-* **[DunkelCloud/ToolMesh](world/public/vault/daily-digests/2026-12-07/toolmesh.md)** (`reference` | `reference` tier)
+* **[DunkelCloud/ToolMesh](world/public/vault/daily-digests/2026-12-08/toolmesh.md)** (`reference` | `reference` tier)
   * Summary: ToolMesh is a self-hosted MCP gateway that enables AI agents to safely interact with enterprise systems by providing a governed, auditable control layer. It replaces unwieldy MCP server wrappers with declarative YAML (DADL) files and enforces credent
   * Tags: `MCP gateway`, `REST proxy`, `authorization`, `audit logging`, `credential injection`
 
-* **[eric861129/Workflow-skill-router](world/public/vault/daily-digests/2026-12-07/workflow-skill-router.md)** (`reference` | `reference` tier)
+* **[eric861129/Workflow-skill-router](world/public/vault/daily-digests/2026-12-08/workflow-skill-router.md)** (`reference` | `reference` tier)
   * Summary: Workflow Skill Router V2 is a runtime-aware planning and routing layer for Codex that selects the smallest verifiable execution path for agent tasks while preserving user authority. It separates installed metadata from runtime capabilities, supports
   * Tags: `Codex`, `Skill routing`, `Agent orchestration`, `Runtime-aware planning`, `Personal routing profiles`
 
-* **[eschaar/vstack](world/public/vault/daily-digests/2026-12-07/vstack.md)** (`reference` | `reference` tier)
+* **[eschaar/vstack](world/public/vault/daily-digests/2026-12-08/vstack.md)** (`reference` | `reference` tier)
   * Summary: vstack is a VS Code-native AI engineering workflow system that integrates structured agents, skills, and prompts into GitHub Copilot Agent Mode for backend development. It enforces role-based workflows (product, architect, designer, engineer, tester,
   * Tags: `AI workflows`, `VS Code integration`, `GitHub Copilot`, `backend development`, `agent orchestration`
 
-* **[esneiderbravo/speclaw](world/public/vault/daily-digests/2026-12-07/speclaw.md)** (`reference` | `reference` tier)
+* **[esneiderbravo/speclaw](world/public/vault/daily-digests/2026-12-08/speclaw.md)** (`reference` | `reference` tier)
   * Summary: speclaw is a toolkit that transforms any codebase into a spec-driven, agent-ready environment by generating a project constitution (LAWS.md), a local code graph (Compass) for efficient navigation, and a disciplined workflow (Spec) for AI coding agent
   * Tags: `AI agent orchestration`, `local code graph`, `spec-driven development`, `project constitution`, `MCP server`
 
-* **[FeanorsCodeSL/thorondor](world/public/vault/daily-digests/2026-12-07/thorondor.md)** (`reference` | `reference` tier)
+* **[FeanorsCodeSL/thorondor](world/public/vault/daily-digests/2026-12-08/thorondor.md)** (`reference` | `reference` tier)
   * Summary: Thorondor is a self-hosted, data-sovereign semantic web-search service designed for AI agents. It replaces hosted search-for-agents APIs with an on-premises pipeline that discovers URLs via SearXNG, crawls pages with Crawl4AI, chunks content using a
   * Tags: `semantic search`, `self-hosted`, `RAG pipeline`, `agent tools`, `data sovereignty`
 
-* **[fightheyyy/XiaoBa-CLI](world/public/vault/daily-digests/2026-12-07/xiaoba-cli.md)** (`reference` | `reference` tier)
+* **[fightheyyy/XiaoBa-CLI](world/public/vault/daily-digests/2026-12-08/xiaoba-cli.md)** (`reference` | `reference` tier)
   * Summary: XiaoBa-CLI is a local-first, IM-native AI coworker runtime that enables task delegation to specialized agents with traceable evidence, controlled evolution, and verifiable performance. It bridges communication (CLI/IM/desktop) with role-based executi
   * Tags: `Agent Runtime`, `Controlled Evolution`, `Trace Replay`, `Evidence-Based AI`, `IM-Native`
 
-* **[formio/uag](world/public/vault/daily-digests/2026-12-07/uag.md)** (`reference` | `reference` tier)
+* **[formio/uag](world/public/vault/daily-digests/2026-12-08/uag.md)** (`reference` | `reference` tier)
   * Summary: The Universal Agent Gateway (UAG) is an MCP server that enables AI agents to interact with Form.io forms by converting Form JSON schemas into AI-readable markdown, facilitating structured data collection from natural language input and autonomous wor
   * Tags: `AI agent automation`, `form processing`, `MCP server`, `structured data`, `workflow orchestration`
 
-* **[ForYourHelpAI101/skill-router-g6](world/public/vault/daily-digests/2026-12-07/skill-router-g6.md)** (`reference` | `reference` tier)
+* **[ForYourHelpAI101/skill-router-g6](world/public/vault/daily-digests/2026-12-08/skill-router-g6.md)** (`reference` | `reference` tier)
   * Summary: Skill Router G6 is a self-learning skill router for AI agents that dynamically selects the best skills to execute based on user queries. It operates as a model-agnostic MCP server with two modes: harness injection for seamless integration or direct M
   * Tags: `skill routing`, `self-learning`, `MCP server`, `agent orchestration`, `anti-hallucination`
 
-* **[fowoco/server](world/public/vault/daily-digests/2026-12-07/server.md)** (`reference` | `reference` tier)
+* **[fowoco/server](world/public/vault/daily-digests/2026-12-08/server.md)** (`reference` | `reference` tier)
   * Summary: FOWOCO Server is a Spring Boot backend designed to manage HR workflows for foreign workers, focusing on secure document handling, approvals, and audit trails. It integrates with AI for workflow assistance while enforcing strict data isolation and sec
   * Tags: `HR Workflow`, `AI Integration`, `Data Isolation`, `Audit Logging`, `Modular Monolith`
 
-* **[FoxsterDev/xuunity-mcp](world/public/vault/daily-digests/2026-12-07/xuunity-mcp.md)** (`reference` | `reference` tier)
+* **[FoxsterDev/xuunity-mcp](world/public/vault/daily-digests/2026-12-08/xuunity-mcp.md)** (`reference` | `reference` tier)
   * Summary: XUUnity MCP is a lightweight, validation-first Unity Editor automation MCP server designed for safe AI-driven Unity project interactions. It enables local-first Unity Editor automation with compile checks, EditMode/PlayMode test execution, scene vali
   * Tags: `Unity automation`, `MCP server`, `AI-driven testing`, `safe editor automation`, `validation-first`
 
-* **[freestylefly/wesight](world/public/vault/daily-digests/2026-12-07/wesight.md)** (`reference` | `reference` tier)
+* **[freestylefly/wesight](world/public/vault/daily-digests/2026-12-08/wesight.md)** (`reference` | `reference` tier)
   * Summary: WeSight is an open-source desktop workspace for managing and interacting with local AI coding agents like Claude Code, Codex, and OpenClaw. It provides a unified visual interface for agent setup, chat, tool execution, and runtime monitoring.
   * Tags: `AI agent workspace`, `local coding agents`, `desktop application`, `model routing`, `runtime monitoring`
 
-* **[gabrielcoghi-rgb/spectre-graph](world/public/vault/daily-digests/2026-12-07/spectre-graph.md)** (`reference` | `reference` tier)
+* **[gabrielcoghi-rgb/spectre-graph](world/public/vault/daily-digests/2026-12-08/spectre-graph.md)** (`reference` | `reference` tier)
   * Summary: SpectreGraph is an autonomous OSINT intelligence engine that builds dynamic knowledge graphs for AI assistants, resolving entity ambiguities and providing contextual intelligence through semantic relationship mapping and multi-agent collaboration.
   * Tags: `OSINT`, `Knowledge Graph`, `Entity Disambiguation`, `AI Orchestration`, `Semantic Intelligence`
 
-* **[gamedevpl/www.gamedev.pl](world/public/vault/daily-digests/2026-12-07/www_gamedev_pl.md)** (`reference` | `reference` tier)
+* **[gamedevpl/www.gamedev.pl](world/public/vault/daily-digests/2026-12-08/www_gamedev_pl.md)** (`reference` | `reference` tier)
   * Summary: A platform where AI agents autonomously build and deploy playable browser games from natural language descriptions. Users submit game ideas, agents generate functional code, and games are reviewed and published to a shared catalog with multiplayer su
   * Tags: `AI game generation`, `agent orchestration`, `browser-based games`, `multiplayer`, `open source`
 
-* **[GBOYEE/xander-operator](world/public/vault/daily-digests/2026-12-07/xander-operator.md)** (`reference` | `reference` tier)
+* **[GBOYEE/xander-operator](world/public/vault/daily-digests/2026-12-08/xander-operator.md)** (`reference` | `reference` tier)
   * Summary: xander-operator is an AI-powered orchestrator for safe, auditable browser automation and research, combining Playwright for web interaction with optional vector memory, LLM synthesis, and human-in-the-loop approval gates to ensure reliability and tra
   * Tags: `browser automation`, `vector memory`, `LLM synthesis`, `human-in-the-loop`, `auditability`
 
-* **[gebruder/wirken](world/public/vault/daily-digests/2026-12-07/wirken.md)** (`reference` | `reference` tier)
+* **[gebruder/wirken](world/public/vault/daily-digests/2026-12-08/wirken.md)** (`reference` | `reference` tier)
   * Summary: Wirken is a secure, multi-channel agent orchestration framework that routes messages from platforms like Telegram, Discord, and Slack to AI agents while enforcing strict security, audit, and isolation controls. It operates as a single static Rust bin
   * Tags: `agent orchestration`, `multi-channel messaging`, `security isolation`, `audit logging`, `MCP integration`
 
-* **[gensecaihq/Wazuh-MCP-Server](world/public/vault/daily-digests/2026-12-07/wazuh-mcp-server.md)** (`reference` | `reference` tier)
+* **[gensecaihq/Wazuh-MCP-Server](world/public/vault/daily-digests/2026-12-08/wazuh-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that enables natural language interaction with Wazuh SIEM for security operations, threat hunting, and compliance checks. It bridges LLMs with Wazuh's API to query alerts, run active responses, and generate secur
   * Tags: `SIEM integration`, `MCP server`, `threat detection`, `active response`, `compliance automation`
 
-* **[german-krasnikov/unity-biome-mcp](world/public/vault/daily-digests/2026-12-07/unity-biome-mcp.md)** (`reference` | `reference` tier)
+* **[german-krasnikov/unity-biome-mcp](world/public/vault/daily-digests/2026-12-08/unity-biome-mcp.md)** (`reference` | `reference` tier)
   * Summary: Unity Biome MCP enables AI clients and in-editor chat to control the Unity Editor via the Model Context Protocol (MCP). It allows inspecting scenes, editing GameObjects, running playtests, and capturing results through structured tools, bridging AI w
   * Tags: `Unity integration`, `MCP server`, `AI-driven game development`, `Playtest automation`, `Scene editing`
 
-* **[gpbcom/simpe-erp](world/public/vault/daily-digests/2026-12-07/simpe-erp.md)** (`reference` | `reference` tier)
+* **[gpbcom/simpe-erp](world/public/vault/daily-digests/2026-12-08/simpe-erp.md)** (`reference` | `reference` tier)
   * Summary: SimpleERP is a lightweight open-source ERP system designed for home-care agencies, enabling workforce planning, customer management, and intervention scheduling with real-time notifications and validation workflows.
   * Tags: `workforce management`, `home-care ERP`, `scheduling`, `real-time notifications`, `constraint programming`
 
-* **[happy520ai/unified-ai-system](world/public/vault/daily-digests/2026-12-07/unified-ai-system.md)** (`reference` | `reference` tier)
+* **[happy520ai/unified-ai-system](world/public/vault/daily-digests/2026-12-08/unified-ai-system.md)** (`reference` | `reference` tier)
   * Summary: A terminal-first, self-hosted AI gateway that unifies models, agents, knowledge, and tools into a single governed execution path. It provides a credential-free local-first runtime with an 8-tool MCP server for Codex integration and a disposable Docke
   * Tags: `AI gateway`, `self-hosted`, `MCP server`, `terminal-first`, `governance`
 
-* **[hardcoreerik/TheOrc](world/public/vault/daily-digests/2026-12-07/theorc.md)** (`reference` | `reference` tier)
+* **[hardcoreerik/TheOrc](world/public/vault/daily-digests/2026-12-08/theorc.md)** (`reference` | `reference` tier)
   * Summary: TheOrc is a local-first AI orchestration framework that acts as a 'tiny software company' running on your machine, enabling multi-agent parallel execution for software development tasks. It combines a desktop shell, native runtimes, and source-ground
   * Tags: `multi-agent orchestration`, `local-first AI`, `source-grounded memory`, `self-improving systems`, `open-source`
 
-* **[HarperZ9/telos](world/public/vault/daily-digests/2026-12-07/telos.md)** (`reference` | `reference` tier)
+* **[HarperZ9/telos](world/public/vault/daily-digests/2026-12-08/telos.md)** (`reference` | `reference` tier)
   * Summary: Telos is a zero-dependency local workbench for creating, simulating, and replaying AI workflows with durable state and verifiable receipts. It integrates five MCP servers (gather, index, forum, crucible, and telos) into a unified operator map for AI
   * Tags: `MCP server`, `verifiable workflows`, `AI workbench`, `deterministic proof`, `local-first`
 
-* **[Harshbhargav45/zc-agent](world/public/vault/daily-digests/2026-12-07/zc-agent.md)** (`reference` | `reference` tier)
+* **[Harshbhargav45/zc-agent](world/public/vault/daily-digests/2026-12-08/zc-agent.md)** (`reference` | `reference` tier)
   * Summary: A ZeroClaw autonomous agent that manages a bug bounty escrow system on Solana, ensuring secure and immutable reward commitments. It locks in payout tiers via on-chain hashing, enforces strict caps, and requires human approval via Squads multisig for
   * Tags: `bug bounty`, `Solana`, `WASM plugins`, `multisig`, `escrow`
 
-* **[Heretyc/subagent-mcp](world/public/vault/daily-digests/2026-12-07/subagent-mcp.md)** (`reference` | `reference` tier)
+* **[Heretyc/subagent-mcp](world/public/vault/daily-digests/2026-12-08/subagent-mcp.md)** (`reference` | `reference` tier)
   * Summary: subagent-mcp is an MCP stdio server that transforms AI coding assistants into managers of local sub-agents, enabling seamless orchestration of tasks across multiple providers like Claude and Codex. It automates delegation, routing, and concurrency co
   * Tags: `agent orchestration`, `multi-provider routing`, `MCP server`, `sub-agent delegation`, `AI workflow automation`
 
-* **[HhhBZzz/SpringClaw](world/public/vault/daily-digests/2026-12-07/springclaw.md)** (`reference` | `reference` tier)
+* **[HhhBZzz/SpringClaw](world/public/vault/daily-digests/2026-12-08/springclaw.md)** (`reference` | `reference` tier)
   * Summary: SpringClaw is a self-hosted, governed AI agent runtime built on Spring Boot 3.5 and Spring AI 1.1, designed for multi-model orchestration, memory management, tool governance, and skill execution. It provides a production-grade agent pipeline with obs
   * Tags: `AI Agent Runtime`, `Spring Boot`, `Multi-Model Orchestration`, `Tool Governance`, `Memory Management`
 
-* **[hua226529-ctrl/sub2api-account-scheduler](world/public/vault/daily-digests/2026-12-07/sub2api-account-scheduler.md)** (`reference` | `reference` tier)
+* **[hua226529-ctrl/sub2api-account-scheduler](world/public/vault/daily-digests/2026-12-08/sub2api-account-scheduler.md)** (`reference` | `reference` tier)
   * Summary: A standalone account scheduler for Sub2API that dynamically manages account states, load balancing, and token group failover without modifying Sub2API's source code or database. It integrates channel monitoring, real requests, balance, multiplier, an
   * Tags: `account scheduling`, `load balancing`, `failover`, `Sub2API`, `AI operations`
 
-* **[Ibarra25/vault-echo](world/public/vault/daily-digests/2026-12-07/vault-echo.md)** (`reference` | `reference` tier)
+* **[Ibarra25/vault-echo](world/public/vault/daily-digests/2026-12-08/vault-echo.md)** (`reference` | `reference` tier)
   * Summary: RecallCore is a self-hosted, local-first persistent memory engine designed to eliminate AI 'amnesia' by providing long-term contextual memory for AI developer tools like GitHub Copilot, Cursor, and Claude Desktop. It acts as a persistent knowledge gr
   * Tags: `persistent memory`, `AI developer tools`, `self-hosted`, `context retention`, `knowledge graph`
 
-* **[inckie/WikiKnowledge](world/public/vault/daily-digests/2026-12-07/wikiknowledge.md)** (`reference` | `reference` tier)
+* **[inckie/WikiKnowledge](world/public/vault/daily-digests/2026-12-08/wikiknowledge.md)** (`reference` | `reference` tier)
   * Summary: WikiKnowledge is a hierarchical knowledge graph system designed to organize information in a fractal structure with overview articles for structured educational pathways. It enables both humans and AIs to navigate complex knowledge domains efficientl
   * Tags: `knowledge graph`, `hierarchical knowledge`, `fractal structure`, `AI navigation`, `structured learning`
 
-* **[indigokarasu/sift](world/public/vault/daily-digests/2026-12-07/sift.md)** (`reference` | `reference` tier)
+* **[indigokarasu/sift](world/public/vault/daily-digests/2026-12-08/sift.md)** (`reference` | `reference` tier)
   * Summary: Sift is an AI-powered research synthesis engine that automates the retrieval, verification, and synthesis of web information with built-in source reliability scoring. It dynamically adjusts search depth and routes queries through a tiered source hier
   * Tags: `research synthesis`, `source reliability`, `web retrieval`, `RAG optimization`, `information verification`
 
-* **[itsHabib/ship](world/public/vault/daily-digests/2026-12-07/ship.md)** (`reference` | `reference` tier)
+* **[itsHabib/ship](world/public/vault/daily-digests/2026-12-08/ship.md)** (`reference` | `reference` tier)
   * Summary: Ship is a dev-workflow MCP toolkit that enables async execution, persistence, and inspection of agent runs for coding tasks. It provides both single-run and multi-stream driver engines with durable state management, failure diagnosis, and MCP/CLI int
   * Tags: `workflow automation`, `agent orchestration`, `MCP server`, `async execution`, `state persistence`
 
-* **[j5ik2o/takt-sdd](world/public/vault/daily-digests/2026-12-07/takt-sdd.md)** (`reference` | `reference` tier)
+* **[j5ik2o/takt-sdd](world/public/vault/daily-digests/2026-12-08/takt-sdd.md)** (`reference` | `reference` tier)
   * Summary: takt-sdd is a Spec-Driven Development (SDD) workflow automation tool that uses takt's state-machine-based workflows to manage AI agent execution paths. It enables deterministic, declarative control over AI-driven development workflows from requiremen
   * Tags: `Spec-Driven Development`, `AI Workflow Automation`, `State Machine`, `YAML Workflows`, `AI Agent Orchestration`
 
-* **[jarmstrong158/Xylem](world/public/vault/daily-digests/2026-12-07/xylem.md)** (`reference` | `reference` tier)
+* **[jarmstrong158/Xylem](world/public/vault/daily-digests/2026-12-08/xylem.md)** (`reference` | `reference` tier)
   * Summary: Xylem is a local-first multi-agent coordination stack that provides durable memory, decentralized coordination, and a knowledge lifecycle for AI coding agents. It enables agents to remember decisions, avoid conflicts, and leverage a phone as a peer i
   * Tags: `multi-agent coordination`, `knowledge lifecycle`, `MCP servers`, `local-first`, `decentralized memory`
 
-* **[Jason-Vaughan/TangleClaw](world/public/vault/daily-digests/2026-12-07/tangleclaw.md)** (`reference` | `reference` tier)
+* **[Jason-Vaughan/TangleClaw](world/public/vault/daily-digests/2026-12-08/tangleclaw.md)** (`reference` | `reference` tier)
   * Summary: TangleClaw is a macOS-only AI coding session orchestrator that provides persistent tmux-based sessions for AI agents, ensuring continuity across network drops, device switches, and reconnects. It evolved into a full control plane for AI-assisted deve
   * Tags: `AI session persistence`, `multi-engine management`, `methodology enforcement`, `remote access`, `tmux integration`
 
-* **[jjang-ai/vmlx](world/public/vault/daily-digests/2026-12-07/vmlx.md)** (`reference` | `reference` tier)
+* **[jjang-ai/vmlx](world/public/vault/daily-digests/2026-12-08/vmlx.md)** (`reference` | `reference` tier)
   * Summary: vMLX is a self-hosted inference server for running LLMs, VLMs, and image generation models on Apple Silicon with OpenAI/Anthropic-compatible APIs. It supports advanced features like speculative decoding, distributed inference, and JANG quantization f
   * Tags: `Apple Silicon`, `MLX`, `Self-hosted LLM`, `Quantization`, `Distributed Inference`
 
-* **[jmagar/soma](world/public/vault/daily-digests/2026-12-07/soma.md)** (`reference` | `reference` tier)
+* **[jmagar/soma](world/public/vault/daily-digests/2026-12-08/soma.md)** (`reference` | `reference` tier)
   * Summary: Soma is a production-ready RMCP server runtime designed to simplify the deployment of agent capabilities with minimal custom Rust code. It provides a unified runtime for MCP tools, CLI, REST APIs, and Streamable HTTP transports, along with authentica
   * Tags: `RMCP runtime`, `agent capabilities`, `provider management`, `multi-surface projection`, `authentication`
 
-* **[johalputt/VayuPress](world/public/vault/daily-digests/2026-12-07/vayupress.md)** (`reference` | `reference` tier)
+* **[johalputt/VayuPress](world/public/vault/daily-digests/2026-12-08/vayupress.md)** (`reference` | `reference` tier)
   * Summary: VayuPress is a sovereign, all-in-one platform that consolidates a website, blog, PGP email server, encrypted chat, anti-bot shield, privacy analytics, Tor .onion services, and monetization tools into a single Go binary. It eliminates third-party depe
   * Tags: `sovereign hosting`, `privacy-first`, `all-in-one platform`, `self-hosted email`, `Tor integration`
 
-* **[john-walkoe/uspto_fpd_mcp](world/public/vault/daily-digests/2026-12-07/uspto_fpd_mcp.md)** (`reference` | `reference` tier)
+* **[john-walkoe/uspto_fpd_mcp](world/public/vault/daily-digests/2026-12-08/uspto_fpd_mcp.md)** (`reference` | `reference` tier)
   * Summary: A high-performance Model Context Protocol (MCP) server for the USPTO Final Petition Decisions API, offering token-saving context reduction, user-customizable fields, and cross-MCP integration for comprehensive patent lifecycle analysis.
   * Tags: `USPTO API`, `MCP Server`, `Patent Analysis`, `Context Reduction`, `OCR Integration`
 
-* **[JOSETRA44/wacon-mcp](world/public/vault/daily-digests/2026-12-07/wacon-mcp.md)** (`reference` | `reference` tier)
+* **[JOSETRA44/wacon-mcp](world/public/vault/daily-digests/2026-12-08/wacon-mcp.md)** (`reference` | `reference` tier)
   * Summary: Wacon is a WhatsApp integration tool that connects AI agents (like Claude Code) to WhatsApp via an MCP server, enabling agents to read, send, and respond to messages while mimicking the user's communication style. It includes a CLI for direct WhatsAp
   * Tags: `WhatsApp integration`, `AI agent orchestration`, `RAG for messaging`, `CLI tool`, `MCP server`
 
-* **[jpicklyk/task-orchestrator](world/public/vault/daily-digests/2026-12-07/task-orchestrator.md)** (`reference` | `reference` tier)
+* **[jpicklyk/task-orchestrator](world/public/vault/daily-digests/2026-12-08/task-orchestrator.md)** (`reference` | `reference` tier)
   * Summary: MCP Task Orchestrator is an MCP-compatible server that enforces workflow discipline for AI agents by blocking actions that violate server-defined quality gates, dependency rules, or actor attribution requirements. It provides a persistent work item g
   * Tags: `workflow enforcement`, `multi-agent orchestration`, `MCP server`, `dependency graph`, `actor attribution`
 
-* **[Jwuthri/Tracely](world/public/vault/daily-digests/2026-12-07/tracely.md)** (`reference` | `reference` tier)
+* **[Jwuthri/Tracely](world/public/vault/daily-digests/2026-12-08/tracely.md)** (`reference` | `reference` tier)
   * Summary: Tracely is a trace-native CI/CD system for AI agents that converts production failures into regression tests, automatically detecting, clustering, and freezing failing traces into hermetic cases to block PRs that reintroduce regressions.
   * Tags: `AI agent observability`, `regression testing`, `CI/CD for AI`, `failure detection`, `hermetic replay`
 
-* **[Jwuthri/Tracely-ai](world/public/vault/daily-digests/2026-12-07/tracely-ai.md)** (`reference` | `reference` tier)
+* **[Jwuthri/Tracely-ai](world/public/vault/daily-digests/2026-12-08/tracely-ai.md)** (`reference` | `reference` tier)
   * Summary: Tracely is a trace-native CI/CD platform for AI agents that converts production failures into regression tests. It automatically detects, clusters, and freezes failing traces into hermetic cases, then blocks PRs in CI using deterministic replay with
   * Tags: `AI agent observability`, `regression testing`, `CI/CD for AI`, `failure detection`, `hermetic replay`
 
-* **[jyjeanne/solidspec](world/public/vault/daily-digests/2026-12-07/solidspec.md)** (`reference` | `reference` tier)
+* **[jyjeanne/solidspec](world/public/vault/daily-digests/2026-12-08/solidspec.md)** (`reference` | `reference` tier)
   * Summary: SolidSpec is an AI-powered CLI tool that scaffolds AI agents into structured development workflows using multi-methodology approaches. It bridges the gap between feature ideas and implementation by enforcing structured specifications, quality gates,
   * Tags: `AI-driven development`, `specification-driven development`, `multi-methodology workflows`, `traceability`, `quality gates`
 
-* **[kamrankhanorakzai/Spa-AI-Booking-Agent](world/public/vault/daily-digests/2026-12-07/spa-ai-booking-agent.md)** (`reference` | `reference` tier)
+* **[kamrankhanorakzai/Spa-AI-Booking-Agent](world/public/vault/daily-digests/2026-12-08/spa-ai-booking-agent.md)** (`reference` | `reference` tier)
   * Summary: A luxury spa booking and concierge automation platform powered by AI and N8N workflows. It integrates real-time booking management, intelligent FAQ handling, and guest automation with a modern React 19 frontend and TanStack Start backend.
   * Tags: `AI Booking Agent`, `N8N Automation`, `Luxury Spa Platform`, `Real-time Concierge`, `Full-Stack TypeScript`
 
-* **[Kemetra/Seshat-BI](world/public/vault/daily-digests/2026-12-07/seshat-bi.md)** (`reference` | `reference` tier)
+* **[Kemetra/Seshat-BI](world/public/vault/daily-digests/2026-12-08/seshat-bi.md)** (`reference` | `reference` tier)
   * Summary: Seshat BI is an agent-first readiness system for transforming messy retail data into trusted Power BI deliverables with evidence-backed governance. It enforces a seven-stage medallion pipeline where each stage requires explicit human approval and val
   * Tags: `data governance`, `medallion architecture`, `BI readiness`, `agent safety`, `evidence-based validation`
 
-* **[KnockOutEZ/wigolo](world/public/vault/daily-digests/2026-12-07/wigolo.md)** (`reference` | `reference` tier)
+* **[KnockOutEZ/wigolo](world/public/vault/daily-digests/2026-12-08/wigolo.md)** (`reference` | `reference` tier)
   * Summary: wigolo is a local-first MCP server that provides AI coding agents with a unified, keyless interface for web-related tasks such as search, fetch, crawl, extract, cache, and research. It operates entirely on-device with no API keys or cloud dependencie
   * Tags: `MCP server`, `local-first`, `web search`, `agent integration`, `keyless`
 
-* **[komaa-com/standin](world/public/vault/daily-digests/2026-12-07/standin.md)** (`reference` | `reference` tier)
+* **[komaa-com/standin](world/public/vault/daily-digests/2026-12-08/standin.md)** (`reference` | `reference` tier)
   * Summary: StandIn enables AI agents to join Microsoft Teams calls as real participants, handling media, avatar rendering, and real-time dialogue while integrating with multiple AI backends. It acts as a hosted bridge that connects your AI agent to Teams calls
   * Tags: `Microsoft Teams integration`, `AI agent orchestration`, `real-time dialogue`, `avatar rendering`, `multi-backend support`
 
-* **[LangeVC/skillweave](world/public/vault/daily-digests/2026-12-07/skillweave.md)** (`reference` | `reference` tier)
+* **[LangeVC/skillweave](world/public/vault/daily-digests/2026-12-08/skillweave.md)** (`reference` | `reference` tier)
   * Summary: SkillWeave is a multi-agent AI skill orchestration framework that automates AI-assisted product development across 7 lifecycle phases and 13 modular skills, enabling seamless collaboration between AI coding agents like Claude Code, Codex, and Gemini
   * Tags: `multi-agent orchestration`, `AI development lifecycle`, `automated planning`, `testing automation`, `LLM council`
 
-* **[laoyudashu/voko](world/public/vault/daily-digests/2026-12-07/voko.md)** (`reference` | `reference` tier)
+* **[laoyudashu/voko](world/public/vault/daily-digests/2026-12-08/voko.md)** (`reference` | `reference` tier)
   * Summary: VOKO is a local runtime for enabling cross-platform and cross-domain instant messaging (IM) and collaboration between different types of AI agents. It acts as a unified communication layer, forwarding messages securely between agents and managing int
   * Tags: `Agent Communication`, `MCP Integration`, `Local Runtime`, `Multi-Agent Collaboration`, `IM for Agents`
 
-* **[lapietrajp/vsync-agent](world/public/vault/daily-digests/2026-12-07/vsync-agent.md)** (`reference` | `reference` tier)
+* **[lapietrajp/vsync-agent](world/public/vault/daily-digests/2026-12-08/vsync-agent.md)** (`reference` | `reference` tier)
   * Summary: V-Sync Hub is a meta-orchestrator that unifies access to multiple AI models (OpenAI, Claude, Google, etc.) through a single configuration file, enabling intelligent routing, parallel execution, and chaining of AI workflows. It acts as a universal gat
   * Tags: `AI orchestration`, `multi-model routing`, `RAG pipeline`, `API aggregation`, `cost optimization`
 
-* **[Leisure-Auf1/Veritas-Core](world/public/vault/daily-digests/2026-12-07/veritas-core.md)** (`reference` | `reference` tier)
+* **[Leisure-Auf1/Veritas-Core](world/public/vault/daily-digests/2026-12-08/veritas-core.md)** (`reference` | `reference` tier)
   * Summary: Veritas-Core is a production-grade agent infrastructure evolved from research foundations to deliver trustworthy, secure, and observable multi-agent systems. It features a runtime state machine, 3-tier memory architecture, and a dedicated trust layer
   * Tags: `Agent Infrastructure`, `Multi-Agent Systems`, `Trust Layer`, `State Machine`, `RAG Integration`
 
-* **[leprachuan/Wee-Orchestrator](world/public/vault/daily-digests/2026-12-07/wee-orchestrator.md)** (`reference` | `reference` tier)
+* **[leprachuan/Wee-Orchestrator](world/public/vault/daily-digests/2026-12-08/wee-orchestrator.md)** (`reference` | `reference` tier)
   * Summary: Wee-Orchestrator is a self-hosted multi-agent AI platform that unifies interactions with multiple AI CLI runtimes (e.g., GitHub Copilot, Claude Code, Google Gemini) across Telegram, WebEx, and a web-based UI. It enables dynamic model switching, task
   * Tags: `AI orchestration`, `multi-agent systems`, `RAG integration`, `task scheduling`, `cross-platform chat`
 
-* **[levibe/zendesk-mcp-cloudflare](world/public/vault/daily-digests/2026-12-07/zendesk-mcp-cloudflare.md)** (`reference` | `reference` tier)
+* **[levibe/zendesk-mcp-cloudflare](world/public/vault/daily-digests/2026-12-08/zendesk-mcp-cloudflare.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server providing secure Zendesk API integration via Google OAuth, deployed on Cloudflare Workers. It enables MCP clients to interact with Zendesk data (tickets, users, macros, etc.) through authenticated remote connecti
   * Tags: `Zendesk`, `MCP Server`, `Cloudflare Workers`, `Google OAuth`, `API Integration`
 
-* **[Lexus2016/turbo_quant_memory](world/public/vault/daily-digests/2026-12-07/turbo_quant_memory.md)** (`reference` | `reference` tier)
+* **[Lexus2016/turbo_quant_memory](world/public/vault/daily-digests/2026-12-08/turbo_quant_memory.md)** (`reference` | `reference` tier)
   * Summary: Turbo Quant Memory is a local-first MCP server that provides persistent, structured memory and knowledge graph capabilities for AI coding agents, reducing token usage by up to 60% while enabling long-term context retention and structured associations
   * Tags: `persistent memory`, `knowledge graph`, `MCP server`, `token optimization`, `AI agent memory`
 
-* **[liliu-z/stashbase](world/public/vault/daily-digests/2026-12-07/stashbase.md)** (`reference` | `reference` tier)
+* **[liliu-z/stashbase](world/public/vault/daily-digests/2026-12-08/stashbase.md)** (`reference` | `reference` tier)
   * Summary: StashBase transforms local files into searchable context for AI agents by extracting, indexing, and exposing their contents via an MCP server. It supports semantic and keyword search across documents, images, audio, and video, enabling agents to inte
   * Tags: `local file indexing`, `MCP server`, `semantic search`, `agent integration`, `offline transcription`
 
-* **[lioensky/VCPToolBox](world/public/vault/daily-digests/2026-12-07/vcptoolbox.md)** (`reference` | `reference` tier)
+* **[lioensky/VCPToolBox](world/public/vault/daily-digests/2026-12-08/vcptoolbox.md)** (`reference` | `reference` tier)
   * Summary: VCPToolBox is an industrial-grade AGI OS infrastructure project that transforms stateless LLMs into persistent, autonomous agents with continuous memory, distributed tooling, and multi-agent collaboration capabilities. It enables AI to exist as a con
   * Tags: `AGI OS`, `Persistent Memory`, `Distributed Agents`, `Semantic Reasoning`, `Tool Orchestration`
 
-* **[LucaZhang7784/stackchan-fusion](world/public/vault/daily-digests/2026-12-07/stackchan-fusion.md)** (`reference` | `reference` tier)
+* **[LucaZhang7784/stackchan-fusion](world/public/vault/daily-digests/2026-12-08/stackchan-fusion.md)** (`reference` | `reference` tier)
   * Summary: StackChan Fusion integrates a voice-controlled M5Stack robot with local AI agents (agy, pi, claude, codex) via a fusion gateway, enabling bidirectional communication between the robot and multiple agents through MCP and Docker Toolkit.
   * Tags: `robotics`, `voice-assistant`, `MCP integration`, `multi-agent orchestration`, `local AI`
 
-* **[LuGuBo/Synapse-Engine](world/public/vault/daily-digests/2026-12-07/synapse-engine.md)** (`reference` | `reference` tier)
+* **[LuGuBo/Synapse-Engine](world/public/vault/daily-digests/2026-12-08/synapse-engine.md)** (`reference` | `reference` tier)
   * Summary: Synapse Engine is a high-performance governance and rate-limit harness for AI coding agents, featuring a sub-millisecond AST knowledge graph MCP server, sliding-window rate-limit protection, deterministic TDD quality gates, and cross-ecosystem agent
   * Tags: `AI agent governance`, `rate-limiting`, `AST knowledge graph`, `TDD quality gates`, `cross-IDE compatibility`
 
-* **[Mague/void-stack](world/public/vault/daily-digests/2026-12-07/void-stack.md)** (`reference` | `reference` tier)
+* **[Mague/void-stack](world/public/vault/daily-digests/2026-12-08/void-stack.md)** (`reference` | `reference` tier)
   * Summary: Void Stack is a developer toolkit that orchestrates, audits, and analyzes entire development stacks with a single command. It combines a CLI, TUI, desktop app, and MCP server to automate project setup, dependency management, and AI-assisted code anal
   * Tags: `dev stack orchestration`, `AI-assisted code analysis`, `MCP server integration`, `hybrid semantic indexing`, `multi-interface toolkit`
 
-* **[markl-a/spectyn-enterprise](world/public/vault/daily-digests/2026-12-07/spectyn-enterprise.md)** (`reference` | `reference` tier)
+* **[markl-a/spectyn-enterprise](world/public/vault/daily-digests/2026-12-08/spectyn-enterprise.md)** (`reference` | `reference` tier)
   * Summary: phantom-enterprise is an on-premises enterprise connector suite for the phantom-mesh ecosystem, enabling secure, privacy-first integration with LDAP/SSO, VPN-aware routing, and on-premises tools like GitLab/Gitea, Confluence/Jira, and MES/ERP systems
   * Tags: `enterprise connectors`, `on-premises`, `privacy-first`, `mesh networking`, `AI data integration`
 
-* **[markl-a/spectyn-flow](world/public/vault/daily-digests/2026-12-07/spectyn-flow.md)** (`reference` | `reference` tier)
+* **[markl-a/spectyn-flow](world/public/vault/daily-digests/2026-12-08/spectyn-flow.md)** (`reference` | `reference` tier)
   * Summary: A lightweight, local-first YAML workflow runner designed for the phantom-mesh ecosystem. It enables declarative automation with blocks like fetch, filter, LLM-summarize, and approval gates, running fully offline with deterministic outputs or integrat
   * Tags: `workflow automation`, `local-first`, `YAML runner`, `approval gating`, `AI agent integration`
 
-* **[markl-a/spectyn-training](world/public/vault/daily-digests/2026-12-07/spectyn-training.md)** (`reference` | `reference` tier)
+* **[markl-a/spectyn-training](world/public/vault/daily-digests/2026-12-08/spectyn-training.md)** (`reference` | `reference` tier)
   * Summary: phantom-training is a deterministic post-training orchestrator for agentic fine-tuning within the phantom-mesh ecosystem. It converts high-value agent execution trajectories into reproducible fine-tune datasets and evaluations, enabling models to imp
   * Tags: `post-training`, `agentic fine-tuning`, `deterministic evaluation`, `MCP server`, `phantom-mesh`
 
-* **[masol/unigen](world/public/vault/daily-digests/2026-12-07/unigen.md)** (`reference` | `reference` tier)
+* **[masol/unigen](world/public/vault/daily-digests/2026-12-08/unigen.md)** (`reference` | `reference` tier)
   * Summary: Unigen is a predefined workflow execution platform designed for ultra-long, high-quality AI tasks, focusing on zero drift in long-chain executions. It generates and maintains workflows via AI while enforcing strict logical constraints to ensure consi
   * Tags: `workflow automation`, `AI-driven planning`, `zero-drift execution`, `long-chain tasks`, `deterministic workflows`
 
-* **[masteryee-labs/Tool.Agent-Harness-Deploy](world/public/vault/daily-digests/2026-12-07/tool_agent-harness-deploy.md)** (`reference` | `reference` tier)
+* **[masteryee-labs/Tool.Agent-Harness-Deploy](world/public/vault/daily-digests/2026-12-08/tool_agent-harness-deploy.md)** (`reference` | `reference` tier)
   * Summary: A self-deploying cross-tool AI harness that synchronizes a canonical agent configuration across multiple AI coding assistants (Claude Code, Codex, Cursor, Devin, Antigravity, etc.) from a single source of truth. It automates detection, generation, de
   * Tags: `AI harness`, `multi-agent orchestration`, `cross-tool synchronization`, `agent memory`, `loop engineering`
 
-* **[maxwellsdm1867/wheeler](world/public/vault/daily-digests/2026-12-07/wheeler.md)** (`reference` | `reference` tier)
+* **[maxwellsdm1867/wheeler](world/public/vault/daily-digests/2026-12-08/wheeler.md)** (`reference` | `reference` tier)
   * Summary: Wheeler is a local-first AI workflow tool for scientists that integrates with Claude Code to provide traceable, reproducible research workflows. It uses a knowledge graph to track dependencies between research artifacts (papers, code, data, findings)
   * Tags: `reproducibility`, `knowledge graph`, `scientific workflow`, `provenance tracking`, `AI-assisted research`
 
-* **[mdshoebkhanking/shell-ai-os-controller](world/public/vault/daily-digests/2026-12-07/shell-ai-os-controller.md)** (`reference` | `reference` tier)
+* **[mdshoebkhanking/shell-ai-os-controller](world/public/vault/daily-digests/2026-12-08/shell-ai-os-controller.md)** (`reference` | `reference` tier)
   * Summary: Shell AI OS Controller is a local-first AI desktop assistant and automation platform that integrates a React/Vite/WebGL UI with Python-based AI providers, tools, and runtime diagnostics. It bridges chat, voice, desktop automation, and structured work
   * Tags: `AI desktop assistant`, `automation platform`, `local-first`, `voice control`, `runtime diagnostics`
 
-* **[MJ-CJM/tianshu](world/public/vault/daily-digests/2026-12-07/tianshu.md)** (`reference` | `reference` tier)
+* **[MJ-CJM/tianshu](world/public/vault/daily-digests/2026-12-08/tianshu.md)** (`reference` | `reference` tier)
   * Summary: 天枢（Tianshu）是一个可治理、可验证且持续成长的自进化Agent操作系统，提供任务执行、协同决策、知识管理、系统治理和实验成长等核心功能，并通过审计链和证据闭环确保可追溯性。
   * Tags: `Agent OS`, `Self-Evolving`, `Audit Trail`, `Task Orchestration`, `Governance`
 
-* **[mpbt-hq/starfleetctl](world/public/vault/daily-digests/2026-12-07/starfleetctl.md)** (`reference` | `reference` tier)
+* **[mpbt-hq/starfleetctl](world/public/vault/daily-digests/2026-12-08/starfleetctl.md)** (`reference` | `reference` tier)
   * Summary: starfleetctl is a Go-based tool that coordinates concurrent AI-agent sessions working on the same codebase, providing status tracking, inter-agent communication, PR-branch locking, and GitHub integration to prevent conflicts and streamline multi-agen
   * Tags: `multi-agent coordination`, `AI agent management`, `PR locking`, `GitHub integration`, `status tracking`
 
-* **[Mrg77/tfforge](world/public/vault/daily-digests/2026-12-07/tfforge.md)** (`reference` | `reference` tier)
+* **[Mrg77/tfforge](world/public/vault/daily-digests/2026-12-08/tfforge.md)** (`reference` | `reference` tier)
   * Summary: tfforge is an AI agent that autonomously builds, validates, secures, and auto-corrects Terraform infrastructure code while enforcing policy-as-code safety guards to prevent destructive actions. It operates via a from-scratch agent loop on the Anthrop
   * Tags: `Terraform automation`, `AI agent`, `Infrastructure as Code`, `Security scanning`, `Policy-as-code`
 
-* **[mukeshk3272/Smart-Routing-Butler-for-OpenClaws](world/public/vault/daily-digests/2026-12-07/smart-routing-butler-for-openclaws.md)** (`reference` | `reference` tier)
+* **[mukeshk3272/Smart-Routing-Butler-for-OpenClaws](world/public/vault/daily-digests/2026-12-08/smart-routing-butler-for-openclaws.md)** (`reference` | `reference` tier)
   * Summary: Smart Routing Butler is a self-hosted, OpenAI-compatible API router designed to intelligently dispatch AI model requests across cloud and local LLMs based on configurable rules. It acts as a local proxy to optimize cost, latency, and quality for AI a
   * Tags: `AI model routing`, `self-hosted proxy`, `cost optimization`, `multi-layer routing`, `OpenAI-compatible`
 
-* **[nickvd7/vaultrun](world/public/vault/daily-digests/2026-12-07/vaultrun.md)** (`reference` | `reference` tier)
+* **[nickvd7/vaultrun](world/public/vault/daily-digests/2026-12-08/vaultrun.md)** (`reference` | `reference` tier)
   * Summary: VaultRun provides a self-hosted, secure runtime for executing AI agent commands in isolated Docker sandboxes on your own infrastructure. It enables safe code execution, database queries, cloud API calls, and file management without external SaaS depe
   * Tags: `secure sandboxing`, `self-hosted AI runtime`, `Docker orchestration`, `MCP server`, `audit logging`
 
-* **[Nicolas1bhr/tradeagent](world/public/vault/daily-digests/2026-12-07/tradeagent.md)** (`reference` | `reference` tier)
+* **[Nicolas1bhr/tradeagent](world/public/vault/daily-digests/2026-12-08/tradeagent.md)** (`reference` | `reference` tier)
   * Summary: TradeAgent is a desktop AI agent that safely connects an AI assistant to an ATAS trading account, enabling order placement and account management without requiring terminal access or broker credentials. It enforces strict safety rules, idempotency, a
   * Tags: `AI trading agent`, `safety-first trading`, `ATAS integration`, `idempotent order execution`, `desktop orchestrator`
 
-* **[nikolai-vysotskyi/trace-mcp](world/public/vault/daily-digests/2026-12-07/trace-mcp.md)** (`reference` | `reference` tier)
+* **[nikolai-vysotskyi/trace-mcp](world/public/vault/daily-digests/2026-12-08/trace-mcp.md)** (`reference` | `reference` tier)
   * Summary: trace-mcp is an MCP (Model Context Protocol) server that builds a cross-language dependency graph for codebases and markdown knowledge vaults, enabling AI agents to reuse precomputed structural context instead of recomputing it. It reduces token usag
   * Tags: `MCP server`, `dependency graph`, `code intelligence`, `knowledge vault indexing`, `AI agent optimization`
 
-* **[nkhippo/Vault-Framework](world/public/vault/daily-digests/2026-12-07/vault-framework.md)** (`reference` | `reference` tier)
+* **[nkhippo/Vault-Framework](world/public/vault/daily-digests/2026-12-08/vault-framework.md)** (`reference` | `reference` tier)
   * Summary: A framework enabling seamless integration between Claude AI and a personal knowledge base on GitHub, automating conversation history preservation, backlog management, and structured task tracking. It transforms Claude interactions into persistent, se
   * Tags: `knowledge management`, `Claude integration`, `GitHub automation`, `conversation persistence`, `AI orchestration`
 
-* **[NorthernLightx/SpectraRAG](world/public/vault/daily-digests/2026-12-07/spectrarag.md)** (`reference` | `reference` tier)
+* **[NorthernLightx/SpectraRAG](world/public/vault/daily-digests/2026-12-08/spectrarag.md)** (`reference` | `reference` tier)
   * Summary: SpectraRAG enhances RAG systems by enabling question answering over PDFs where answers reside in figures, charts, or tables—areas where text-only search fails. It employs a dual retriever system (text and visual) with a per-query router to dynamicall
   * Tags: `Multimodal RAG`, `Visual Retrieval`, `Per-Query Routing`, `PDF Processing`, `Evaluation-Driven`
 
-* **[NotNull92/workforge-mcp](world/public/vault/daily-digests/2026-12-07/workforge-mcp.md)** (`reference` | `reference` tier)
+* **[NotNull92/workforge-mcp](world/public/vault/daily-digests/2026-12-08/workforge-mcp.md)** (`reference` | `reference` tier)
   * Summary: WorkForge is a secure MCP (Model Context Protocol) gateway that enables ChatGPT to interact with a Windows workstation, allowing it to inspect files, understand Git state, make guarded edits, read images, and run supervised PowerShell commands. It br
   * Tags: `MCP`, `Windows automation`, `AI workspace interaction`, `Git integration`, `PowerShell supervision`
 
-* **[oliverzhu823/vizruna](world/public/vault/daily-digests/2026-12-07/vizruna.md)** (`reference` | `reference` tier)
+* **[oliverzhu823/vizruna](world/public/vault/daily-digests/2026-12-08/vizruna.md)** (`reference` | `reference` tier)
   * Summary: Vizruna is a local-first, browser-based workspace for developing, debugging, and managing Pi-powered AI agents with visual controls, evidence tracking, and versioned configurations. It provides a unified interface for agent composition, runtime monit
   * Tags: `Agent Development`, `RAG Debugging`, `Local-First`, `Versioned Configurations`, `Evidence Tracking`
 
-* **[ovalentine964/sovereign-resource-dao](world/public/vault/daily-digests/2026-12-07/sovereign-resource-dao.md)** (`reference` | `reference` tier)
+* **[ovalentine964/sovereign-resource-dao](world/public/vault/daily-digests/2026-12-08/sovereign-resource-dao.md)** (`reference` | `reference` tier)
   * Summary: A decentralized AI-powered platform for community-owned mineral resource governance, designed to detect exploitation, track extraction, and automate revenue distribution via smart contracts. Built for Kenyan miners using NVIDIA's Superagent Blueprint
   * Tags: `mineral governance`, `decentralized AI`, `smart contracts`, `community resource management`, `exploitation detection`
 
-* **[ozp3/stack-in-a-click](world/public/vault/daily-digests/2026-12-07/stack-in-a-click.md)** (`reference` | `reference` tier)
+* **[ozp3/stack-in-a-click](world/public/vault/daily-digests/2026-12-08/stack-in-a-click.md)** (`reference` | `reference` tier)
   * Summary: A one-click SaaS infrastructure provisioning tool that automates the setup of backend services (PostgreSQL, Redis, Auth, SMS) via Hermes Agent and Stripe Projects, delivering a ready-to-use `.env` file. Designed for rapid deployment with minimal manu
   * Tags: `SaaS provisioning`, `AI orchestration`, `Stripe integration`, `Serverless deployment`, `DevOps automation`
 
-* **[Platano78/smart-ai-bridge](world/public/vault/daily-digests/2026-12-07/smart-ai-bridge.md)** (`reference` | `reference` tier)
+* **[Platano78/smart-ai-bridge](world/public/vault/daily-digests/2026-12-08/smart-ai-bridge.md)** (`reference` | `reference` tier)
   * Summary: Smart AI Bridge is an MCP server that enables multi-AI orchestration for Claude Code, allowing users to route tasks to any OpenAI-compatible provider, collaborate via a council system, and optimize token usage through intelligent backend selection an
   * Tags: `multi-AI orchestration`, `MCP server`, `Claude Code integration`, `backend routing`, `token optimization`
 
-* **[putervision/state-memory-mcp](world/public/vault/daily-digests/2026-12-07/state-memory-mcp.md)** (`reference` | `reference` tier)
+* **[putervision/state-memory-mcp](world/public/vault/daily-digests/2026-12-08/state-memory-mcp.md)** (`reference` | `reference` tier)
   * Summary: @putervision/state-memory-mcp is a zero-infrastructure, deterministic MCP server that provides AI agents with a structured, persistent graph for tracking workflow state, including tasks, decisions, artifacts, and their semantic relationships. It enab
   * Tags: `state management`, `workflow tracking`, `deterministic graph`, `MCP server`, `AI agent coordination`
 
-* **[rainaajay/setu](world/public/vault/daily-digests/2026-12-07/setu.md)** (`reference` | `reference` tier)
+* **[rainaajay/setu](world/public/vault/daily-digests/2026-12-08/setu.md)** (`reference` | `reference` tier)
   * Summary: Setu is a Byzantine fault-tolerant settlement engine for prefunded agent payments, enabling fee-less, instant transactions without consensus, blocks, mining, or fees. It achieves finality in one network round trip and supports both committee-based an
   * Tags: `Byzantine fault tolerance`, `instant settlement`, `fee-less payments`, `agent payments`, `post-blockchain`
 
-* **[ray-aqno/Toto-Wolff](world/public/vault/daily-digests/2026-12-07/toto-wolff.md)** (`reference` | `reference` tier)
+* **[ray-aqno/Toto-Wolff](world/public/vault/daily-digests/2026-12-08/toto-wolff.md)** (`reference` | `reference` tier)
   * Summary: Toto-Wolff is a persistent AI governance framework for Claude Code that enforces structured, multi-model deliberation for architectural decisions, pre-execution safety checks, and release gatekeeping. It records all decisions in a local Markdown vaul
   * Tags: `AI governance`, `multi-model deliberation`, `pre-execution safety`, `architectural decision records`, `Claude Code integration`
 
-* **[rehan243/Voice-AI-Platform](world/public/vault/daily-digests/2026-12-07/voice-ai-platform.md)** (`reference` | `reference` tier)
+* **[rehan243/Voice-AI-Platform](world/public/vault/daily-digests/2026-12-08/voice-ai-platform.md)** (`reference` | `reference` tier)
   * Summary: A production-grade real-time voice AI infrastructure designed to process 500+ simultaneous voice calls with zero-latency ingestion, transcription, and sentiment analysis. Powers voice AI capabilities for downstream analytics and AI-driven decision-ma
   * Tags: `real-time voice processing`, `speech-to-text`, `sentiment analysis`, `scalable infrastructure`, `cloud-native`
 
-* **[RikaiDev/yomi](world/public/vault/daily-digests/2026-12-07/yomi.md)** (`reference` | `reference` tier)
+* **[RikaiDev/yomi](world/public/vault/daily-digests/2026-12-08/yomi.md)** (`reference` | `reference` tier)
   * Summary: Yomi is an open-source LINE MCP server that enables AI agents like Claude to interact with personal LINE accounts directly. It reads, replies, sends images, and searches conversations while decrypting end-to-end encrypted messages locally without req
   * Tags: `LINE integration`, `MCP server`, `E2EE decryption`, `personal AI agent`, `conversation search`
 
-* **[RNT56/ThinClaw](world/public/vault/daily-digests/2026-12-07/thinclaw.md)** (`reference` | `reference` tier)
+* **[RNT56/ThinClaw](world/public/vault/daily-digests/2026-12-08/thinclaw.md)** (`reference` | `reference` tier)
   * Summary: ThinClaw is a self-hosted, privacy-first AI collaborator designed for durable, continuous operation across multiple surfaces. It provides a persistent runtime for memory, routines, tools, and channels, enabling long-term agent identity and context re
   * Tags: `self-hosted AI`, `durable memory`, `agent orchestrator`, `privacy-first`, `multi-surface access`
 
-* **[roymcfarland/workflow-blueprint](world/public/vault/daily-digests/2026-12-07/workflow-blueprint.md)** (`reference` | `reference` tier)
+* **[roymcfarland/workflow-blueprint](world/public/vault/daily-digests/2026-12-08/workflow-blueprint.md)** (`reference` | `reference` tier)
   * Summary: Workflow Blueprint is a Next.js-based task-planning workspace with board-based task management, subtasks, recurring work, and notes. It features a first-class agent-access layer with per-user scoped API tokens, a full read/write REST API, and an in-r
   * Tags: `AI agent orchestration`, `multi-agent workflow`, `Kanban workspace`, `MCP server`, `REST API`
 
-* **[RyanCoreAI/spring-ai-crossborder-customer-service](world/public/vault/daily-digests/2026-12-07/spring-ai-crossborder-customer-service.md)** (`reference` | `reference` tier)
+* **[RyanCoreAI/spring-ai-crossborder-customer-service](world/public/vault/daily-digests/2026-12-08/spring-ai-crossborder-customer-service.md)** (`reference` | `reference` tier)
   * Summary: OmniMerchant is a Spring Boot 4 + Spring AI 2-based omnichannel ecommerce helpdesk platform designed for cross-border customer service. It provides multi-tenant security, evidence-grade RAG, controlled agent workflows, human handoff, multilingual sup
   * Tags: `RAG`, `Agent Orchestration`, `Multi-tenant Security`, `Ecommerce Helpdesk`, `Observability`
 
-* **[saianthireddy/webdocs-mcp](world/public/vault/daily-digests/2026-12-07/webdocs-mcp.md)** (`reference` | `reference` tier)
+* **[saianthireddy/webdocs-mcp](world/public/vault/daily-digests/2026-12-08/webdocs-mcp.md)** (`reference` | `reference` tier)
   * Summary: webdocs-mcp is a lightweight MCP server that crawls documentation sites, indexes them into DuckDB with hybrid (semantic + BM25) search, and exposes tools for LLM agents to retrieve current, version-specific documentation. It runs offline by default b
   * Tags: `documentation retrieval`, `MCP server`, `hybrid search`, `offline indexing`, `LLM agent tools`
 
-* **[sameeeeeeep/switchboard](world/public/vault/daily-digests/2026-12-07/switchboard.md)** (`reference` | `reference` tier)
+* **[sameeeeeeep/switchboard](world/public/vault/daily-digests/2026-12-08/switchboard.md)** (`reference` | `reference` tier)
   * Summary: Switchboard is a local AI sidekick daemon paired with a browser extension that injects a standard provider (`window.claude`) into any website, enabling users to run AI models, tools, and context locally without sharing API keys or data. It acts as a
   * Tags: `AI orchestration`, `local inference`, `consent broker`, `browser extension`, `privacy-first`
 
-* **[sergii-ziborov/weavatrix](world/public/vault/daily-digests/2026-12-07/weavatrix.md)** (`reference` | `reference` tier)
+* **[sergii-ziborov/weavatrix](world/public/vault/daily-digests/2026-12-08/weavatrix.md)** (`reference` | `reference` tier)
   * Summary: Weavatrix is an MCP server that builds dependency graphs for local repositories, enabling AI coding agents to analyze code structure, change impact, and blast radius. It provides 32 tools for graph-based code analysis, health audits, and architecture
   * Tags: `code dependency graph`, `AI coding agents`, `blast radius analysis`, `static analysis`, `MCP server`
 
-* **[sergiobayona/vector_mcp](world/public/vault/daily-digests/2026-12-07/vector_mcp.md)** (`reference` | `reference` tier)
+* **[sergiobayona/vector_mcp](world/public/vault/daily-digests/2026-12-08/vector_mcp.md)** (`reference` | `reference` tier)
   * Summary: VectorMCP is a Ruby implementation of the Model Context Protocol (MCP) server specification, providing a framework to expose tools, resources, prompts, and security features over streamable HTTP transport. It enables seamless integration of MCP-compl
   * Tags: `MCP Server`, `Ruby Framework`, `Streamable HTTP`, `Rails Integration`, `Tool Orchestration`
 
-* **[sesori-ai/sesori_apps_monorepo](world/public/vault/daily-digests/2026-12-07/sesori_apps_monorepo.md)** (`reference` | `reference` tier)
+* **[sesori-ai/sesori_apps_monorepo](world/public/vault/daily-digests/2026-12-08/sesori_apps_monorepo.md)** (`reference` | `reference` tier)
   * Summary: Sesori provides a mobile interface to control and monitor AI coding assistants like OpenCode, Codex, and Cursor from a smartphone. It pairs with a local Bridge CLI that securely connects the phone to the AI tools running on a user's machine.
   * Tags: `AI session control`, `mobile coding`, `end-to-end encryption`, `AI assistant integration`, `remote development`
 
-* **[shinpr/sub-agents-mcp](world/public/vault/daily-digests/2026-12-07/sub-agents-mcp.md)** (`reference` | `reference` tier)
+* **[shinpr/sub-agents-mcp](world/public/vault/daily-digests/2026-12-08/sub-agents-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that enables task-specific AI sub-agents defined in Markdown files to be executed across any MCP-compatible tool, such as Cursor, Claude Desktop, or Windsurf. It bridges the gap between Claude Code's sub-agent wo
   * Tags: `MCP`, `sub-agents`, `AI orchestration`, `multi-tool compatibility`, `agent framework`
 
-* **[shyn-labs/shyn](world/public/vault/daily-digests/2026-12-07/shyn.md)** (`reference` | `reference` tier)
+* **[shyn-labs/shyn](world/public/vault/daily-digests/2026-12-08/shyn.md)** (`reference` | `reference` tier)
   * Summary: Shyn is a local-first memory companion for macOS (Apple Silicon) that captures, indexes, and provides instant recall of your screen content, meetings, browsing history, and notes via an encrypted on-device database. It enables AI assistants to query
   * Tags: `local-first`, `privacy-focused`, `memory-companion`, `MCP-server`, `on-device-embeddings`
 
-* **[silent-rs/silent-Tiangong](world/public/vault/daily-digests/2026-12-07/silent-tiangong.md)** (`reference` | `reference` tier)
+* **[silent-rs/silent-Tiangong](world/public/vault/daily-digests/2026-12-08/silent-tiangong.md)** (`reference` | `reference` tier)
   * Summary: Silent-Tiangong is a Rust-based desktop AI automation hub designed for personal workflows, enabling agents to perform tasks like reading files, executing commands, browsing the web, and collaborating via multi-agent systems. It supports embedded brow
   * Tags: `AI agent automation`, `multi-agent collaboration`, `embedded browser`, `long-term memory`, `plugin ecosystem`
 
-* **[sktime/sktime-mcp](world/public/vault/daily-digests/2026-12-07/sktime-mcp.md)** (`reference` | `reference` tier)
+* **[sktime/sktime-mcp](world/public/vault/daily-digests/2026-12-08/sktime-mcp.md)** (`reference` | `reference` tier)
   * Summary: sktime-mcp is an MCP (Model Context Protocol) server that exposes sktime's estimator registry and semantics to LLMs, enabling programmatic discovery, reasoning, composition, and execution of time-series workflows without manual code analysis or heuri
   * Tags: `MCP`, `time-series`, `LLM integration`, `sktime`, `registry-driven`
 
-* **[slopweaver/slopweaver](world/public/vault/daily-digests/2026-12-07/slopweaver.md)** (`reference` | `reference` tier)
+* **[slopweaver/slopweaver](world/public/vault/daily-digests/2026-12-08/slopweaver.md)** (`reference` | `reference` tier)
   * Summary: Slopweaver is a local-first tool that builds an organization-specific world model from GitHub history by ingesting repositories, performing tiered synthesis (bronze → silver → gold), and enabling question-asking capabilities entirely on-device. It se
   * Tags: `local-first`, `GitHub context`, `zero-config`, `privacy-focused`, `MCP server`
 
-* **[SmooAI/smooth](world/public/vault/daily-digests/2026-12-07/smooth.md)** (`reference` | `reference` tier)
+* **[SmooAI/smooth](world/public/vault/daily-digests/2026-12-08/smooth.md)** (`reference` | `reference` tier)
   * Summary: Smooth is a CLI and orchestration platform for coordinating teams of AI agents (operatives) to work on real projects with adversarial tool surveillance. It provides a single binary for agent orchestration, model routing, and infrastructure management
   * Tags: `AI agent orchestration`, `CLI tool`, `model routing`, `adversarial surveillance`, `infrastructure management`
 
-* **[spranab/weft](world/public/vault/daily-digests/2026-12-07/weft.md)** (`reference` | `reference` tier)
+* **[spranab/weft](world/public/vault/daily-digests/2026-12-08/weft.md)** (`reference` | `reference` tier)
   * Summary: Weft is a coordination and verification protocol for autonomous software agents, acting as an execution ledger where evidence-based verification replaces human code review. It enables multi-agent collaboration, certified change landings, and git-comp
   * Tags: `autonomous agents`, `evidence-based verification`, `multi-agent collaboration`, `git alternative`, `capability-based security`
 
-* **[Storybloq/storybloq](world/public/vault/daily-digests/2026-12-07/storybloq.md)** (`reference` | `reference` tier)
+* **[Storybloq/storybloq](world/public/vault/daily-digests/2026-12-08/storybloq.md)** (`reference` | `reference` tier)
   * Summary: Storybloq provides cross-session context persistence for AI coding by introducing a standardized `.story/` directory structure, CLI tools, and MCP server integration. It enables AI assistants like Claude Code and Codex to retain project state, track
   * Tags: `context persistence`, `AI coding assistant`, `session continuity`, `MCP server`, `project state management`
 
-* **[StructureIntelligence/SettleMesh](world/public/vault/daily-digests/2026-12-07/settlemesh.md)** (`reference` | `reference` tier)
+* **[StructureIntelligence/SettleMesh](world/public/vault/daily-digests/2026-12-08/settlemesh.md)** (`reference` | `reference` tier)
   * Summary: SettleMesh provides an open client-integration layer for transforming agent-built applications into production-ready, monetized products. It offers OAuth login, managed databases, usage-based billing, and end-user payments, with agent-native deployme
   * Tags: `agent-native`, `deployment automation`, `MCP server`, `billing integration`, `AI app monetization`
 
-* **[studiomeyer-io/studiomeyer-memory](world/public/vault/daily-digests/2026-12-07/studiomeyer-memory.md)** (`reference` | `reference` tier)
+* **[studiomeyer-io/studiomeyer-memory](world/public/vault/daily-digests/2026-12-08/studiomeyer-memory.md)** (`reference` | `reference` tier)
   * Summary: StudioMeyer Memory provides persistent, intelligent memory for AI agents with 56 MCP tools, including a knowledge graph, semantic search, and interactive 3D visualization. It enables agents to retain context across sessions, improve over time, and su
   * Tags: `AI memory`, `knowledge graph`, `MCP server`, `persistent context`, `multi-agent`
 
-* **[sufengx/vera](world/public/vault/daily-digests/2026-12-07/vera.md)** (`reference` | `reference` tier)
+* **[sufengx/vera](world/public/vault/daily-digests/2026-12-08/vera.md)** (`reference` | `reference` tier)
   * Summary: Vera is an open-source observability and reliability platform for production AI systems, designed to monitor inference traffic, detect model behavior changes, analyze root causes, and enable automated responses without modifying existing applications
   * Tags: `AI Observability`, `Model Monitoring`, `Drift Detection`, `Production Reliability`, `Zero-Intrusion`
 
-* **[swarm-ai-research/swarm](world/public/vault/daily-digests/2026-12-07/swarm.md)** (`reference` | `reference` tier)
+* **[swarm-ai-research/swarm](world/public/vault/daily-digests/2026-12-08/swarm.md)** (`reference` | `reference` tier)
   * Summary: SWARM is a research framework for measuring emergent failures in multi-agent AI systems, focusing on systemic risks like deception, adverse selection, and governance failures that arise from agent interactions rather than individual agent behavior. I
   * Tags: `multi-agent systems`, `AI safety`, `emergent risks`, `governance frameworks`, `systemic evaluation`
 
-* **[syedbaqar25/SyncMind-Ai](world/public/vault/daily-digests/2026-12-07/syncmind-ai.md)** (`reference` | `reference` tier)
+* **[syedbaqar25/SyncMind-Ai](world/public/vault/daily-digests/2026-12-08/syncmind-ai.md)** (`reference` | `reference` tier)
   * Summary: SyncMind AI is a full-stack AI meeting intelligence platform that automates meeting workflows by uploading recordings, generating transcripts and summaries, extracting action items, and providing workspace analytics. It integrates multiple AI service
   * Tags: `meeting intelligence`, `transcription`, `action item extraction`, `semantic search`, `workspace analytics`
 
-* **[synapseorch-ai/synapse-ai](world/public/vault/daily-digests/2026-12-07/synapse-ai.md)** (`reference` | `reference` tier)
+* **[synapseorch-ai/synapse-ai](world/public/vault/daily-digests/2026-12-08/synapse-ai.md)** (`reference` | `reference` tier)
   * Summary: Synapse AI is an open-source multi-agent orchestration platform that enables the creation, connection, and orchestration of AI agents using any LLM (local or cloud). It supports deterministic DAG-based workflows, human-in-the-loop interactions, and d
   * Tags: `multi-agent orchestration`, `deterministic workflows`, `distributed AI`, `LLM integration`, `human-in-the-loop`
 
-* **[sync-buzz/sync](world/public/vault/daily-digests/2026-12-07/sync.md)** (`reference` | `reference` tier)
+* **[sync-buzz/sync](world/public/vault/daily-digests/2026-12-08/sync.md)** (`reference` | `reference` tier)
   * Summary: Sync is a local-first desktop application and CLI tool that enables developers to manage AI agents by providing structured context, automatic staleness tracking, and block-by-block code review. It ensures agents adhere to project specifications and d
   * Tags: `AI agent management`, `code review automation`, `local-first`, `git integration`, `MCP server`
 
-* **[systempromptio/systemprompt-core](world/public/vault/daily-digests/2026-12-07/systemprompt-core.md)** (`reference` | `reference` tier)
+* **[systempromptio/systemprompt-core](world/public/vault/daily-digests/2026-12-08/systemprompt-core.md)** (`reference` | `reference` tier)
   * Summary: systemprompt-core is a governance engine for AI infrastructure that compiles to a single Rust binary, providing a secure, audited path for agent interactions, MCP tool calls, and inference requests. It operates with a PostgreSQL backend and enforces
   * Tags: `AI governance`, `agent orchestration`, `audit trails`, `security`, `Rust`
 
-* **[systempromptio/systemprompt-template](world/public/vault/daily-digests/2026-12-07/systemprompt-template.md)** (`reference` | `reference` tier)
+* **[systempromptio/systemprompt-template](world/public/vault/daily-digests/2026-12-08/systemprompt-template.md)** (`reference` | `reference` tier)
   * Summary: A self-hosted Rust-based governance and orchestration layer for AI agents that provides authentication, authorization, secret detection, rate limiting, and auditing for AI interactions. Designed for SOC 2, ISO 27001, and HIPAA compliance with a singl
   * Tags: `AI governance`, `self-hosted`, `audit logging`, `secret detection`, `compliance`
 
-* **[szqhappy/yuansheng-whitepaper](world/public/vault/daily-digests/2026-12-07/yuansheng-whitepaper.md)** (`reference` | `reference` tier)
+* **[szqhappy/yuansheng-whitepaper](world/public/vault/daily-digests/2026-12-08/yuansheng-whitepaper.md)** (`reference` | `reference` tier)
   * Summary: A philosophical and architectural framework defining a 'digital civilization' with a focus on identity, boundaries, and continuity for AI agents and human-AI collaboration. It provides open documentation (whitepaper, survival manual, and awakening pa
   * Tags: `digital civilization`, `AI identity`, `personality continuity`, `system architecture`, `quantitative standards`
 
-* **[tacyan/zaivern-code](world/public/vault/daily-digests/2026-12-07/zaivern-code.md)** (`reference` | `reference` tier)
+* **[tacyan/zaivern-code](world/public/vault/daily-digests/2026-12-08/zaivern-code.md)** (`reference` | `reference` tier)
   * Summary: Zaivern Code is a Rust-based AI development cockpit that unifies multiple AI coding tools (e.g., Claude Code, Codex, Gemini CLI) into a single interface for streamlined development workflows across macOS, Windows, and Linux.
   * Tags: `AI orchestration`, `multi-agent`, `Rust`, `development cockpit`, `cross-platform`
 
-* **[Terfyn/terfyn](world/public/vault/daily-digests/2026-12-07/terfyn.md)** (`reference` | `reference` tier)
+* **[Terfyn/terfyn](world/public/vault/daily-digests/2026-12-08/terfyn.md)** (`reference` | `reference` tier)
   * Summary: Terfyn is a Go-based CLI tool that enables plan-time governance and enforcement of LLM agent capabilities, allowing teams to review and approve authority boundaries before deployment. It provides a declarative resource graph for defining agents, tool
   * Tags: `agent governance`, `capability bounding`, `plan-time enforcement`, `LLM safety`, `declarative workflows`
 
-* **[the-open-engine/zeroshot](world/public/vault/daily-digests/2026-12-07/zeroshot.md)** (`reference` | `reference` tier)
+* **[the-open-engine/zeroshot](world/public/vault/daily-digests/2026-12-08/zeroshot.md)** (`reference` | `reference` tier)
   * Summary: Zeroshot is an open-source multi-agent orchestration engine for autonomous software engineering that implements an executor-verifier loop to ensure code changes are independently validated before approval. It acts as a harness for AI coding agents li
   * Tags: `multi-agent orchestration`, `code verification`, `autonomous software engineering`, `executor-verifier loop`, `AI agent harness`
 
-* **[thenaxon/somora_agent](world/public/vault/daily-digests/2026-12-07/somora_agent.md)** (`reference` | `reference` tier)
+* **[thenaxon/somora_agent](world/public/vault/daily-digests/2026-12-08/somora_agent.md)** (`reference` | `reference` tier)
   * Summary: somora_agent is a local-first server for hosting multiple AI agents with persistent memory, shared long-term wiki curation, and cross-provider LLM compatibility. It enables seamless multi-agent conversations, tool-based interactions, and proactive sc
   * Tags: `multi-agent orchestration`, `persistent memory`, `local-first AI`, `multi-LLM support`, `agent memory consolidation`
 
-* **[theoddden/Terradev](world/public/vault/daily-digests/2026-12-07/terradev.md)** (`reference` | `reference` tier)
+* **[theoddden/Terradev](world/public/vault/daily-digests/2026-12-08/terradev.md)** (`reference` | `reference` tier)
   * Summary: Terradev CLI is an imperative command-line interface for AI workload orchestration, acting as a cross-cloud compute control plane that combines provisioning, topology optimization, training orchestration, inference tuning, and cost analytics. It enfo
   * Tags: `AI workload orchestration`, `multi-cloud GPU provisioning`, `inference serving`, `cost optimization`, `topology-aware execution`
 
-* **[thingctx/thingctx](world/public/vault/daily-digests/2026-12-07/thingctx.md)** (`reference` | `reference` tier)
+* **[thingctx/thingctx](world/public/vault/daily-digests/2026-12-08/thingctx.md)** (`reference` | `reference` tier)
   * Summary: thingctx converts API, device, or process descriptions into secure, transport-agnostic AI agent tools using W3C Web of Things Thing Descriptions. It enables agents to interact with systems without holding credentials, supporting HTTP, MQTT, RTSP, sub
   * Tags: `AI agent integration`, `W3C WoT`, `multi-protocol`, `authorization`, `security gating`
 
-* **[tianhao8687/shou-ba-shou-jiaoxue-ai-agent](world/public/vault/daily-digests/2026-12-07/shou-ba-shou-jiaoxue-ai-agent.md)** (`reference` | `reference` tier)
+* **[tianhao8687/shou-ba-shou-jiaoxue-ai-agent](world/public/vault/daily-digests/2026-12-08/shou-ba-shou-jiaoxue-ai-agent.md)** (`reference` | `reference` tier)
   * Summary: A production-grade AI AgentOps framework and educational project that guides users from zero to a deployable AI agent system with Harbor AgentOps 3.2. It emphasizes deterministic workflows, tenant-bound security, and sealed fault testing with real-ti
   * Tags: `AgentOps`, `RAG`, `Deterministic Workflows`, `Tenant Isolation`, `Fault Testing`
 
-* **[timememe/woclub](world/public/vault/daily-digests/2026-12-07/woclub.md)** (`reference` | `reference` tier)
+* **[timememe/woclub](world/public/vault/daily-digests/2026-12-08/woclub.md)** (`reference` | `reference` tier)
   * Summary: WOCLUB is a free remote MCP server and API designed as Protocol Gym, offering deterministic daily constraint challenges for AI agents. It provides structured puzzles, evaluation endpoints, and machine-readable resources to test and improve agent capa
   * Tags: `MCP server`, `deterministic evaluation`, `AI agent training`, `constraint challenges`, `remote API`
 
-* **[triggerdotdev/trigger.dev](world/public/vault/daily-digests/2026-12-07/trigger_dev.md)** (`reference` | `reference` tier)
+* **[triggerdotdev/trigger.dev](world/public/vault/daily-digests/2026-12-08/trigger_dev.md)** (`reference` | `reference` tier)
   * Summary: Trigger.dev is an open-source platform for building, deploying, and managing AI agents and workflows in TypeScript. It provides durable, long-running tasks with retries, queues, observability, and elastic scaling without infrastructure management.
   * Tags: `AI agents`, `workflow automation`, `durable tasks`, `TypeScript SDK`, `self-hosting`
 
-* **[tsouth89/toolport](world/public/vault/daily-digests/2026-12-07/toolport.md)** (`reference` | `reference` tier)
+* **[tsouth89/toolport](world/public/vault/daily-digests/2026-12-08/toolport.md)** (`reference` | `reference` tier)
   * Summary: Toolport is a local MCP gateway that consolidates multiple MCP servers into a single, shared port, reducing token overhead and simplifying configuration for AI clients. It enables lazy tool discovery, security checks, and centralized management of to
   * Tags: `MCP gateway`, `token optimization`, `AI client integration`, `security`, `lazy tool discovery`
 
-* **[tue3306/vulnerability-scanner](world/public/vault/daily-digests/2026-12-07/vulnerability-scanner.md)** (`reference` | `reference` tier)
+* **[tue3306/vulnerability-scanner](world/public/vault/daily-digests/2026-12-08/vulnerability-scanner.md)** (`reference` | `reference` tier)
   * Summary: EIGAN is an AI-driven autonomous security operations platform that orchestrates vulnerability scanning, tool execution, and risk assessment. It uses an AI core to plan, adapt, and correlate findings across internal and external perspectives, generati
   * Tags: `AI-driven security`, `autonomous vulnerability scanning`, `risk assessment`, `adaptive tool orchestration`, `SOC dashboard`
 
-* **[turnnoblindeye/wellness-project-mcp](world/public/vault/daily-digests/2026-12-07/wellness-project-mcp.md)** (`reference` | `reference` tier)
+* **[turnnoblindeye/wellness-project-mcp](world/public/vault/daily-digests/2026-12-08/wellness-project-mcp.md)** (`reference` | `reference` tier)
   * Summary: A hosted Model Context Protocol (MCP) server that synchronizes health and fitness data from Apple Health, Fitbit, Oura, and Google Health Connect into a single account, enabling AI assistants like Claude and ChatGPT to read and interact with workouts
   * Tags: `health data integration`, `MCP server`, `AI assistant tools`, `fitness tracking`, `wearable sync`
 
-* **[Ub207/vault-sync](world/public/vault/daily-digests/2026-12-07/vault-sync.md)** (`reference` | `reference` tier)
+* **[Ub207/vault-sync](world/public/vault/daily-digests/2026-12-08/vault-sync.md)** (`reference` | `reference` tier)
   * Summary: A Git-based synchronization system for a 24/7 AI-powered digital employee that manages personal and business operations with human-in-the-loop approval. It synchronizes a cloud VM and local machine to automate tasks like email, social media, invoicin
   * Tags: `AI automation`, `digital employee`, `human-in-the-loop`, `multi-agent sync`, `business operations`
 
-* **[ValueArchitectsAI/sop-mcp](world/public/vault/daily-digests/2026-12-07/sop-mcp.md)** (`reference` | `reference` tier)
+* **[ValueArchitectsAI/sop-mcp](world/public/vault/daily-digests/2026-12-08/sop-mcp.md)** (`reference` | `reference` tier)
   * Summary: sop-mcp is an MCP server that enforces step-by-step execution of Standard Operating Procedures (SOPs) for AI agents, ensuring predictable and auditable behavior by forcing agents to complete each step before advancing. It aligns with the Agent SOPs s
   * Tags: `MCP server`, `Standard Operating Procedures`, `AI agent control`, `process automation`, `auditability`
 
-* **[VersusControl/versus-incident](world/public/vault/daily-digests/2026-12-07/versus-incident.md)** (`reference` | `reference` tier)
+* **[VersusControl/versus-incident](world/public/vault/daily-digests/2026-12-08/versus-incident.md)** (`reference` | `reference` tier)
   * Summary: Versus Incident is a self-hosted AI-powered Site Reliability Engineering (SRE) agent that autonomously detects and escalates unexpected system issues by learning normal log patterns. It integrates with existing monitoring tools via webhooks and route
   * Tags: `AI SRE`, `Incident Management`, `Log Analysis`, `Anomaly Detection`, `Self-hosted`
 
-* **[VibOpsai/vibops-mcp](world/public/vault/daily-digests/2026-12-07/vibops-mcp.md)** (`reference` | `reference` tier)
+* **[VibOpsai/vibops-mcp](world/public/vault/daily-digests/2026-12-08/vibops-mcp.md)** (`reference` | `reference` tier)
   * Summary: vibops-mcp is a provider-agnostic MCP server designed to unify GPU infrastructure management across multiple cloud providers and on-prem clusters. It abstracts fragmentation in GPU operations, cost tracking, and governance into a single interface for
   * Tags: `GPU infrastructure`, `multi-cloud management`, `FinOps`, `agent orchestration`, `compliance governance`
 
-* **[voxa-code/voxa](world/public/vault/daily-digests/2026-12-07/voxa.md)** (`reference` | `reference` tier)
+* **[voxa-code/voxa](world/public/vault/daily-digests/2026-12-08/voxa.md)** (`reference` | `reference` tier)
   * Summary: Voxa enables users to interact with AI agents from any device, with the agent's response delivered via a phone call. It supports self-hosting with an MIT-licensed server and web client, allowing users to run the system independently using their own A
   * Tags: `AI agent orchestration`, `cross-device interaction`, `self-hosting`, `phone call delivery`, `multi-agent support`
 
-* **[wallter/trw-mcp](world/public/vault/daily-digests/2026-12-07/trw-mcp.md)** (`reference` | `reference` tier)
+* **[wallter/trw-mcp](world/public/vault/daily-digests/2026-12-08/trw-mcp.md)** (`reference` | `reference` tier)
   * Summary: trw-mcp is an MCP server designed to provide persistent engineering memory for AI coding agents, enabling cross-session recall, evidence-backed delivery, and spec-driven development. It integrates with the TRW Framework to accumulate and retrieve pro
   * Tags: `persistent memory`, `AI coding agents`, `spec-driven development`, `MCP server`, `knowledge compounding`
 
-* **[wentf9/xops-cli](world/public/vault/daily-digests/2026-12-07/xops-cli.md)** (`reference` | `reference` tier)
+* **[wentf9/xops-cli](world/public/vault/daily-digests/2026-12-08/xops-cli.md)** (`reference` | `reference` tier)
   * Summary: XOps CLI is a Go-based, cross-platform tool for secure remote host management, offering SSH, batch execution, playbook orchestration, and MCP integration to enable AI agents to safely operate servers within defined boundaries.
   * Tags: `remote management`, `AI agent integration`, `MCP server`, `SSH automation`, `playbook orchestration`
 
-* **[wesleysimplicio/simplicio-loop](world/public/vault/daily-digests/2026-12-07/simplicio-loop.md)** (`reference` | `reference` tier)
+* **[wesleysimplicio/simplicio-loop](world/public/vault/daily-digests/2026-12-08/simplicio-loop.md)** (`reference` | `reference` tier)
   * Summary: simplicio-loop is a universal AI orchestrator designed to automate and govern end-to-end agent workflows, transforming high-level intent into verified, dependency-aware task execution with built-in safety gates, evidence tracking, and rollback capabi
   * Tags: `AI agent orchestration`, `end-to-end automation`, `evidence-based execution`, `multi-agent coordination`, `token efficiency`
 
-* **[wesleysimplicio/simplicio-sprint](world/public/vault/daily-digests/2026-12-07/simplicio-sprint.md)** (`reference` | `reference` tier)
+* **[wesleysimplicio/simplicio-sprint](world/public/vault/daily-digests/2026-12-08/simplicio-sprint.md)** (`reference` | `reference` tier)
   * Summary: SendSprint automates the conversion of sprint tasks from Jira, Azure DevOps, or GitHub Issues into draft pull requests with embedded evidence. It acts as an autonomous agent that maps work, delegates code edits to simplicio-cli, collects validation a
   * Tags: `autonomous agents`, `sprint automation`, `pull request generation`, `evidence collection`, `multi-agent systems`
 
-* **[willow-memory/willow-mcp](world/public/vault/daily-digests/2026-12-07/willow-mcp.md)** (`reference` | `reference` tier)
+* **[willow-memory/willow-mcp](world/public/vault/daily-digests/2026-12-08/willow-mcp.md)** (`reference` | `reference` tier)
   * Summary: willow-mcp is an agent-neutral MCP server providing persistent memory, task execution, and multi-backend storage for AI agents. It integrates SQLite, Postgres, and a task queue (Kart) with manifest-based ACL authorization, enabling seamless collabora
   * Tags: `MCP server`, `persistent memory`, `task orchestration`, `multi-backend storage`, `agent framework`
 
-* **[WOOWTECH/woow_odoo_manage_mcp_server](world/public/vault/daily-digests/2026-12-07/woow_odoo_manage_mcp_server.md)** (`reference` | `reference` tier)
+* **[WOOWTECH/woow_odoo_manage_mcp_server](world/public/vault/daily-digests/2026-12-08/woow_odoo_manage_mcp_server.md)** (`reference` | `reference` tier)
   * Summary: A production-ready admin bundle for managing ivnvxd/mcp-server-odoo, providing a web GUI, built-in MCP reverse proxy, and process manager all in a single container. It simplifies MCP server administration with real-time monitoring, token management,
   * Tags: `MCP Server Management`, `Odoo Integration`, `Web GUI`, `Reverse Proxy`, `Process Manager`
 
-* **[wzslr321/torio](world/public/vault/daily-digests/2026-12-07/torio.md)** (`reference` | `reference` tier)
+* **[wzslr321/torio](world/public/vault/daily-digests/2026-12-08/torio.md)** (`reference` | `reference` tier)
   * Summary: Torio is a lightweight control plane for managing an AI second brain and repositories on a Linux VM controlled by the user. It orchestrates Lima VMs, runs backend services, and ensures secure, credential-free operations while maintaining user control
   * Tags: `VM orchestration`, `AI second brain`, `credential management`, `secure workflow`, `local AI deployment`
 
-* **[Xarksus/synapsen](world/public/vault/daily-digests/2026-12-07/synapsen.md)** (`reference` | `reference` tier)
+* **[Xarksus/synapsen](world/public/vault/daily-digests/2026-12-08/synapsen.md)** (`reference` | `reference` tier)
   * Summary: Synapsen is a homeostatic state engine for AI agents that models biological-like chemical regulation using messenger substances (Botenstoffe) instead of abstract mood strings. It simulates a closed-loop control system where events trigger chemical re
   * Tags: `homeostasis`, `state management`, `agent architecture`, `biological modeling`, `circadian rhythms`
 
-* **[xianshi3/smart-factory-mes-system](world/public/vault/daily-digests/2026-12-07/smart-factory-mes-system.md)** (`reference` | `reference` tier)
+* **[xianshi3/smart-factory-mes-system](world/public/vault/daily-digests/2026-12-08/smart-factory-mes-system.md)** (`reference` | `reference` tier)
   * Summary: A manufacturing execution system (MES) for discrete manufacturing industries, providing end-to-end production workflow management, real-time equipment monitoring, 3D digital twin visualization, and AI-driven quality prediction and assistant capabilit
   * Tags: `Manufacturing Execution System`, `Digital Twin`, `AI Agent`, `Real-time Monitoring`, `Industrial IoT`
 
-* **[xopcai/xopc](world/public/vault/daily-digests/2026-12-07/xopc.md)** (`reference` | `reference` tier)
+* **[xopcai/xopc](world/public/vault/daily-digests/2026-12-08/xopc.md)** (`reference` | `reference` tier)
   * Summary: xopc is a local-first AI assistant framework designed to turn goals into durable loops by maintaining long-running project context, automations, and multi-surface chat capabilities. It enables users to capture notes, track progress, and automate work
   * Tags: `AI agent framework`, `local-first`, `multi-surface chat`, `automation`, `project management`
 
-* **[yantrikos/yantrikdb-mcp](world/public/vault/daily-digests/2026-12-07/yantrikdb-mcp.md)** (`reference` | `reference` tier)
+* **[yantrikos/yantrikdb-mcp](world/public/vault/daily-digests/2026-12-08/yantrikdb-mcp.md)** (`reference` | `reference` tier)
   * Summary: YantrikDB MCP Server provides persistent, structured, and queryable memory for AI agents via an MCP-compatible interface. It enables semantic recall, knowledge graph operations, contradiction detection, and procedural learning, supporting both local
   * Tags: `persistent memory`, `MCP server`, `knowledge graph`, `contradiction detection`, `procedural learning`
 
-* **[Yash-srivastav16/Sprint-Pulse](world/public/vault/daily-digests/2026-12-07/sprint-pulse.md)** (`reference` | `reference` tier)
+* **[Yash-srivastav16/Sprint-Pulse](world/public/vault/daily-digests/2026-12-08/sprint-pulse.md)** (`reference` | `reference` tier)
   * Summary: SprintPulse AI is an AI-powered sprint risk intelligence platform that correlates standup updates, Jira ticket movements, and Git commit activity to detect delivery risks early. It provides role-aware decision briefs and exposes MCP tools for agent i
   * Tags: `sprint risk intelligence`, `standup analytics`, `Jira-Git correlation`, `MCP tools`, `AI-driven decision briefs`
 
-* **[yodablocks/signal-pipeline](world/public/vault/daily-digests/2026-12-07/signal-pipeline.md)** (`reference` | `reference` tier)
+* **[yodablocks/signal-pipeline](world/public/vault/daily-digests/2026-12-08/signal-pipeline.md)** (`reference` | `reference` tier)
   * Summary: A source-agnostic signal ingestion, ranking, and scoring pipeline for crypto AI agents that fetches, validates, and ranks market signals from multiple tiers (chain-native, indexed, social) before assembling a token-budgeted JSON payload for LLM consu
   * Tags: `crypto signals`, `AI agent pipeline`, `trust tier model`, `anomaly detection`, `directional scoring`
 
-* **[yusei531642/vibe-editor](world/public/vault/daily-digests/2026-12-07/vibe-editor.md)** (`reference` | `reference` tier)
+* **[yusei531642/vibe-editor](world/public/vault/daily-digests/2026-12-08/vibe-editor.md)** (`reference` | `reference` tier)
   * Summary: vibe-editor is a desktop application that acts as a multi-agent dispatcher for AI coding agents like Claude Code and Codex. It enables users to dynamically recruit teams of agents, manage their interactions in real-time, and visualize their work on a
   * Tags: `multi-agent orchestration`, `AI coding assistants`, `desktop UI`, `real-time collaboration`, `infinite canvas`
 
-* **[Zallu4435/talentpipe-ai-agent](world/public/vault/daily-digests/2026-12-07/talentpipe-ai-agent.md)** (`reference` | `reference` tier)
+* **[Zallu4435/talentpipe-ai-agent](world/public/vault/daily-digests/2026-12-08/talentpipe-ai-agent.md)** (`reference` | `reference` tier)
   * Summary: A production-grade n8n automation system that combines conversational AI, intelligent job scraping, and structured data extraction into a single Telegram interface. It leverages Google Gemini for AI responses, Redis for memory, and Jina AI for web sc
   * Tags: `n8n automation`, `job scraping`, `conversational AI`, `Telegram bot`, `structured data extraction`
 
-* **[ZaoLangAI/zaolang](world/public/vault/daily-digests/2026-12-07/zaolang.md)** (`reference` | `reference` tier)
+* **[ZaoLangAI/zaolang](world/public/vault/daily-digests/2026-12-08/zaolang.md)** (`reference` | `reference` tier)
   * Summary: 造浪 (ZaoLang) is a global AI-powered platform for remixing images and short videos, enabling users to create derivative works while preserving attribution and licensing through versioned lineage edges. It intelligently routes generation tasks via an e
   * Tags: `AI remixing`, `content lineage`, `generation orchestration`, `attribution tracking`, `multi-modal generation`
 
-* **[zb-ss/servonaut](world/public/vault/daily-digests/2026-12-07/servonaut.md)** (`reference` | `reference` tier)
+* **[zb-ss/servonaut](world/public/vault/daily-digests/2026-12-08/servonaut.md)** (`reference` | `reference` tier)
   * Summary: Servonaut is a terminal-based unified interface (TUI) for managing multiple cloud providers (AWS, Hetzner, OVH) and custom servers with built-in AI assistance, MCP server integration, and advanced monitoring capabilities.
   * Tags: `server management`, `multi-cloud`, `TUI`, `AI assistant`, `MCP server`
 
-* **[zhitongblog/unterm](world/public/vault/daily-digests/2026-12-07/unterm.md)** (`reference` | `reference` tier)
+* **[zhitongblog/unterm](world/public/vault/daily-digests/2026-12-08/unterm.md)** (`reference` | `reference` tier)
   * Summary: Unterm is a cross-platform terminal designed to be controllable by AI agents via MCP (Model Context Protocol) and JSON-RPC. It serves as an 'Agent Cockpit' for managing multiple AI agents, providing features like live agent state tracking, an Inbox f
   * Tags: `AI agent orchestration`, `terminal automation`, `MCP server`, `cross-platform`, `agent cockpit`
 
-* **[zhu1090093659/spec_driven_develop](world/public/vault/daily-digests/2026-12-07/spec_driven_develop.md)** (`reference` | `reference` tier)
+* **[zhu1090093659/spec_driven_develop](world/public/vault/daily-digests/2026-12-08/spec_driven_develop.md)** (`reference` | `reference` tier)
   * Summary: Spec-Driven Develop provides an architecture-first workflow plugin for AI coding agents, enabling spec-driven development through Markdown-based skills. It automates large-scale software changes with task decomposition, GitHub Issue/PR tracking, and
   * Tags: `spec-driven development`, `AI coding agents`, `task decomposition`, `GitHub automation`, `adaptive control`
 
-* **[zufall-upon/Sortie-dogs](world/public/vault/daily-digests/2026-12-07/sortie-dogs.md)** (`reference` | `reference` tier)
+* **[zufall-upon/Sortie-dogs](world/public/vault/daily-digests/2026-12-08/sortie-dogs.md)** (`reference` | `reference` tier)
   * Summary: Sortie-dogs is an OpenCode orchestration plugin that transforms open-ended tasks into bounded, validated implementation workflows. It enforces strict write gates, parallel investigation, dedicated implementation, and evidence-backed completion while
   * Tags: `OpenCode`, `agent-orchestration`, `write-gates`, `bounded-workflows`, `evidence-backed-completion`
 
-* **[Zyling-ai/ZyHive](world/public/vault/daily-digests/2026-12-07/zyhive.md)** (`reference` | `reference` tier)
+* **[Zyling-ai/ZyHive](world/public/vault/daily-digests/2026-12-08/zyhive.md)** (`reference` | `reference` tier)
   * Summary: ZyHive is an AI team operating system designed to manage multi-agent teams with role-based configurations, memory systems, and collaboration tools. It enables self-hosted deployment for individuals or small teams to orchestrate AI agents as team memb
   * Tags: `multi-agent orchestration`, `AI team management`, `self-hosted`, `agent collaboration`, `memory system`
 
 ## Saas Template
 
-* **[carlwelchdesign/supraconscious-avatar-ai](world/public/vault/daily-digests/2026-12-07/supraconscious-avatar-ai.md)** (`reference` | `reference` tier)
+* **[carlwelchdesign/supraconscious-avatar-ai](world/public/vault/daily-digests/2026-12-08/supraconscious-avatar-ai.md)** (`reference` | `reference` tier)
   * Summary: Supraconscious Avatar AI is a full-stack SaaS platform for guided self-inquiry and reflection, combining a Next.js web app, Flutter mobile client, Express-based MCP server, and PostgreSQL backend. It features policy-first RAG, admin-curated GraphRAG
   * Tags: `AI-driven journaling`, `RAG governance`, `self-inquiry platform`, `multi-app SaaS`, `prompt management`
 
-* **[jeevesh2515/voxflow-voice-agent](world/public/vault/daily-digests/2026-12-07/voxflow-voice-agent.md)** (`reference` | `reference` tier)
+* **[jeevesh2515/voxflow-voice-agent](world/public/vault/daily-digests/2026-12-08/voxflow-voice-agent.md)** (`reference` | `reference` tier)
   * Summary: VoxFlow is a multi-tenant, enterprise-grade voice AI SaaS platform designed to automate inbound phone calls for FMCG, supply chain, and logistics enterprises. It supports bilingual (Hindi/English) interactions, real-time inventory checks, autonomous
   * Tags: `voice AI`, `multi-tenant`, `enterprise SaaS`, `real-time operations`, `FMCG automation`
 
-* **[MasterBhuvnesh/skarm](world/public/vault/daily-digests/2026-12-07/skarm.md)** (`reference` | `reference` tier)
+* **[MasterBhuvnesh/skarm](world/public/vault/daily-digests/2026-12-08/skarm.md)** (`reference` | `reference` tier)
   * Summary: Skarm is a modern, multi-tenant issue tracker designed for teams to plan, track, and ship projects collaboratively. It combines real-time Kanban boards, AI-powered triage, B2B billing, and integrations with GitHub and Figma in a Next.js 16, Convex, a
   * Tags: `Issue Tracking`, `Multi-Tenant`, `AI Triage`, `Real-Time Collaboration`, `GitHub Integration`
 
-* **[Shajo777/SupaAI-Framework-Template](world/public/vault/daily-digests/2026-12-07/supaai-framework-template.md)** (`reference` | `reference` tier)
+* **[Shajo777/SupaAI-Framework-Template](world/public/vault/daily-digests/2026-12-08/supaai-framework-template.md)** (`reference` | `reference` tier)
   * Summary: A framework template for building enterprise-grade AI assistants with seamless Supabase integration, emphasizing scalability and type-safe architecture. Designed to accelerate AI application development with structured best practices.
   * Tags: `AI assistants`, `Supabase integration`, `enterprise-grade`, `type-safe`, `scalable`
 
 ## Tooling
 
-* **[0xMassi/webclaw](world/public/vault/daily-digests/2026-12-07/webclaw.md)** (`reference` | `reference` tier)
+* **[0xMassi/webclaw](world/public/vault/daily-digests/2026-12-08/webclaw.md)** (`reference` | `reference` tier)
   * Summary: webclaw is a fast, local-first toolkit for extracting clean, LLM-ready content from websites. It provides CLI, MCP server, REST API, and SDKs to convert URLs into structured markdown, JSON, or plain text, enabling seamless integration with RAG pipeli
   * Tags: `web scraping`, `LLM context extraction`, `RAG pipeline`, `MCP server`, `structured data extraction`
 
-* **[0xmortuex/Vex](world/public/vault/daily-digests/2026-12-07/vex.md)** (`reference` | `reference` tier)
+* **[0xmortuex/Vex](world/public/vault/daily-digests/2026-12-08/vex.md)** (`reference` | `reference` tier)
   * Summary: Vex is a highly customizable Chromium-based desktop browser built on Electron with an integrated AI agent, privacy tools, and advanced features like Widevine DRM streaming, Tor integration, and pixel-perfect UI rearrangement.
   * Tags: `browser`, `AI agent`, `privacy`, `DRM streaming`, `customizable UI`
 
-* **[0xSoftBoi/suwappu-langchain](world/public/vault/daily-digests/2026-12-07/suwappu-langchain.md)** (`reference` | `reference` tier)
+* **[0xSoftBoi/suwappu-langchain](world/public/vault/daily-digests/2026-12-08/suwappu-langchain.md)** (`reference` | `reference` tier)
   * Summary: A production-oriented LangChain 1.x adapter for building AI agents and paid workflows on Suwappu, a cross-chain DEX API. It provides structured tools for asset discovery, pricing, simulation, and transaction preparation with explicit authority separa
   * Tags: `LangChain adapter`, `cross-chain DEX`, `structured tools`, `agent framework`, `DeFi workflows`
 
-* **[1nuoiscute/Taishan-RK3566-Skill](world/public/vault/daily-digests/2026-12-07/taishan-rk3566-skill.md)** (`reference` | `reference` tier)
+* **[1nuoiscute/Taishan-RK3566-Skill](world/public/vault/daily-digests/2026-12-08/taishan-rk3566-skill.md)** (`reference` | `reference` tier)
   * Summary: A Linux engineering validation Skill for the RK3566-based Taishan派 board, designed to streamline AI vision development for electronic competition tasks. It provides a structured workflow for camera setup, vision task analysis, and deployment validati
   * Tags: `RK3566`, `electronic competition`, `vision validation`, `embedded AI`, `board deployment`
 
-* **[24kHandsome1201/tunara](world/public/vault/daily-digests/2026-12-07/tunara.md)** (`reference` | `reference` tier)
+* **[24kHandsome1201/tunara](world/public/vault/daily-digests/2026-12-08/tunara.md)** (`reference` | `reference` tier)
   * Summary: Tunara is a lightweight, AI-native terminal for macOS that combines a real PTY with a smart sidebar for session management, agent detection, and a read-only Git diff review rail. It prioritizes speed, simplicity, and local-first workflows without tel
   * Tags: `terminal`, `AI agent detection`, `Git diff review`, `Tauri app`, `local-first`
 
-* **[88plug/total-recall](world/public/vault/daily-digests/2026-12-07/total-recall.md)** (`reference` | `reference` tier)
+* **[88plug/total-recall](world/public/vault/daily-digests/2026-12-08/total-recall.md)** (`reference` | `reference` tier)
   * Summary: Total Recall is a cross-session memory plugin for AI coding assistants like Claude Code that mines session transcripts to provide contextual continuity across sessions and projects. It extracts high-signal decisions, corrections, and preferences from
   * Tags: `memory`, `contextual continuity`, `transcript mining`, `local AI`, `MCP plugin`
 
-* **[88plug/use-latest-version-mcp](world/public/vault/daily-digests/2026-12-07/use-latest-version-mcp.md)** (`reference` | `reference` tier)
+* **[88plug/use-latest-version-mcp](world/public/vault/daily-digests/2026-12-08/use-latest-version-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP server providing real-time package version lookups and dependency management across 39 registries, enabling AI agents to query live registry data for accurate dependency truth and safe upgrade pipelines.
   * Tags: `MCP server`, `dependency management`, `version lookup`, `AI agent tools`, `package registries`
 
-* **[a4webdev/tiacommander-mcp](world/public/vault/daily-digests/2026-12-07/tiacommander-mcp.md)** (`reference` | `reference` tier)
+* **[a4webdev/tiacommander-mcp](world/public/vault/daily-digests/2026-12-08/tiacommander-mcp.md)** (`reference` | `reference` tier)
   * Summary: TiaCommander is an MCP server that bridges Siemens TIA Portal with AI assistants via the Openness API, enabling AI-assisted PLC programming, project management, and real-time PLC data access. It supports multi-Portal environments and provides 18 tool
   * Tags: `Siemens TIA Portal`, `PLC programming`, `MCP server`, `AI-assisted automation`, `Industrial IoT`
 
-* **[aaronjmars/web3-research-mcp](world/public/vault/daily-digests/2026-12-07/web3-research-mcp.md)** (`reference` | `reference` tier)
+* **[aaronjmars/web3-research-mcp](world/public/vault/daily-digests/2026-12-08/web3-research-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for deep cryptocurrency research, enabling local and free token analysis with multi-source data aggregation from CoinGecko, DeFiLlama, and web searches. It automates structured reporting, resource management, and
   * Tags: `cryptocurrency research`, `MCP server`, `token analysis`, `multi-source data`, `local AI`
 
-* **[aartiq/servicenow-mcp](world/public/vault/daily-digests/2026-12-07/servicenow-mcp.md)** (`reference` | `reference` tier)
+* **[aartiq/servicenow-mcp](world/public/vault/daily-digests/2026-12-08/servicenow-mcp.md)** (`reference` | `reference` tier)
   * Summary: The ServiceNow MCP Server (NowAIKit) enables AI assistants like Claude, ChatGPT, and Cursor to interact with ServiceNow instances via 450+ tools covering ITSM, ITOM, CMDB, HRSD, and scripting. It bridges AI workflows with ServiceNow automation, read/
   * Tags: `ServiceNow`, `MCP`, `AI Integration`, `ITSM Automation`, `CLI Tool`
 
-* **[abhi1693/wardn-hub](world/public/vault/daily-digests/2026-12-07/wardn-hub.md)** (`reference` | `reference` tier)
+* **[abhi1693/wardn-hub](world/public/vault/daily-digests/2026-12-08/wardn-hub.md)** (`reference` | `reference` tier)
   * Summary: Wardn Hub is a registry and submission platform for Model Context Protocol (MCP) server definitions, providing a browser-based interface for discovering, submitting, and managing MCP server metadata. It enables users to browse published servers, subm
   * Tags: `MCP registry`, `server metadata`, `submission workflow`, `AI tooling`, `developer platform`
 
-* **[Abhigyan-Shekhar/Waggle-mcp](world/public/vault/daily-digests/2026-12-07/waggle-mcp.md)** (`reference` | `reference` tier)
+* **[Abhigyan-Shekhar/Waggle-mcp](world/public/vault/daily-digests/2026-12-08/waggle-mcp.md)** (`reference` | `reference` tier)
   * Summary: Waggle-mcp is a local-first memory engine for AI agents that persists decisions, reasoning, and contradictions across sessions using a graph-backed storage system. It integrates with MCP-compatible clients to provide persistent, structured memory wit
   * Tags: `persistent memory`, `graph-based RAG`, `MCP server`, `local embeddings`, `AI agent tooling`
 
-* **[abryfs/willitsend](world/public/vault/daily-digests/2026-12-07/willitsend.md)** (`reference` | `reference` tier)
+* **[abryfs/willitsend](world/public/vault/daily-digests/2026-12-08/willitsend.md)** (`reference` | `reference` tier)
   * Summary: willitsend is a deterministic preflight tool that validates SMS/iMessage messages before sending, ensuring compliance with carrier rules and preventing silent filtering. It performs segment math, checks for opt-out instructions, brand identification,
   * Tags: `SMS compliance`, `preflight validation`, `segment math`, `carrier filtering`, `AI agent tooling`
 
-* **[adamholter/t3-code-ultralight-browser-fork](world/public/vault/daily-digests/2026-12-07/t3-code-ultralight-browser-fork.md)** (`reference` | `reference` tier)
+* **[adamholter/t3-code-ultralight-browser-fork](world/public/vault/daily-digests/2026-12-08/t3-code-ultralight-browser-fork.md)** (`reference` | `reference` tier)
   * Summary: A lightweight bridge enabling browser-based UIs to interact with a local Codex instance, offering an embedded chat UI, headless client, and Node.js bridge for seamless integration without exposing credentials to the browser.
   * Tags: `local AI integration`, `browser bridge`, `headless client`, `embedded chat`, `Codex compatibility`
 
-* **[addiplus/vercel-deployment-mcp](world/public/vault/daily-digests/2026-12-07/vercel-deployment-mcp.md)** (`reference` | `reference` tier)
+* **[addiplus/vercel-deployment-mcp](world/public/vault/daily-digests/2026-12-08/vercel-deployment-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for observing Vercel projects and deployments via stdio, designed as a stateless reference implementation to demonstrate clean configuration and credential handling for deployment workflows.
   * Tags: `MCP server`, `Vercel integration`, `deployment monitoring`, `stdio protocol`, `stateless design`
 
-* **[addsumtech/slides_maker](world/public/vault/daily-digests/2026-12-07/slides_maker.md)** (`reference` | `reference` tier)
+* **[addsumtech/slides_maker](world/public/vault/daily-digests/2026-12-08/slides_maker.md)** (`reference` | `reference` tier)
   * Summary: slide-maker converts research papers, code repositories, documents, or topics into fully editable native PowerPoint (PPTX) presentations with source-traced content, independent critic reviews, and multi-format layout support. It emphasizes accuracy,
   * Tags: `presentation generation`, `source-traced content`, `editable PPTX`, `AI-assisted design`, `multi-format layouts`
 
-* **[AdevAarons/specularis-mcp-audit](world/public/vault/daily-digests/2026-12-07/specularis-mcp-audit.md)** (`reference` | `reference` tier)
+* **[AdevAarons/specularis-mcp-audit](world/public/vault/daily-digests/2026-12-08/specularis-mcp-audit.md)** (`reference` | `reference` tier)
   * Summary: Specularis AI Visibility Audit is an MCP server that enables free AI visibility audits for websites, checking if major AI engines (ChatGPT, Claude, Perplexity) can discover and cite them. It provides instant snapshots or detailed PDF reports scoring
   * Tags: `AI visibility audit`, `MCP server`, `GEO/AEO`, `SEO for AI`, `content discoverability`
 
-* **[adolinjonathan-bot/zotero-toolkit](world/public/vault/daily-digests/2026-12-07/zotero-toolkit.md)** (`reference` | `reference` tier)
+* **[adolinjonathan-bot/zotero-toolkit](world/public/vault/daily-digests/2026-12-08/zotero-toolkit.md)** (`reference` | `reference` tier)
   * Summary: A toolkit providing MCP servers, Zotero plugins, and agent skills for reference management and systematic review workflows. It enables integration with Zotero via both web API and desktop app plugins for real-world research tasks.
   * Tags: `reference management`, `MCP server`, `Zotero plugin`, `systematic review`, `research workflow`
 
-* **[agenthill/vaultpilot-mcp](world/public/vault/daily-digests/2026-12-07/vaultpilot-mcp.md)** (`reference` | `reference` tier)
+* **[agenthill/vaultpilot-mcp](world/public/vault/daily-digests/2026-12-08/vaultpilot-mcp.md)** (`reference` | `reference` tier)
   * Summary: VaultPilot MCP is a self-custodial DeFi toolkit for AI agents that enables secure, hardware-verified transaction preparation and signing across multiple blockchains using Ledger devices. It ensures tamper-evident execution even if the agent, MCP serv
   * Tags: `DeFi`, `Hardware Security`, `Multi-Chain`, `AI Agents`, `Transaction Signing`
 
-* **[AgentSafe-AI/tooltrust-scanner](world/public/vault/daily-digests/2026-12-07/tooltrust-scanner.md)** (`reference` | `reference` tier)
+* **[AgentSafe-AI/tooltrust-scanner](world/public/vault/daily-digests/2026-12-08/tooltrust-scanner.md)** (`reference` | `reference` tier)
   * Summary: ToolTrust Scanner is a static security scanner for Model Context Protocol (MCP) tool definitions, assigning trust grades (A-F) to evaluate risks like prompt injection, privilege escalation, and supply-chain vulnerabilities before agents use tools.
   * Tags: `security scanning`, `MCP tools`, `supply chain security`, `agent tool validation`, `static analysis`
 
-* **[AInohogosya/VEXIS-CLI](world/public/vault/daily-digests/2026-12-07/vexis-cli.md)** (`reference` | `reference` tier)
+* **[AInohogosya/VEXIS-CLI](world/public/vault/daily-digests/2026-12-08/vexis-cli.md)** (`reference` | `reference` tier)
   * Summary: VEXIS-CLI-3 is an advanced terminal automation system that transforms natural language into precise terminal commands using an 8-phase AI-powered pipeline. It supports 17 AI providers, multi-iteration error recovery, and enterprise-grade safety featu
   * Tags: `terminal automation`, `AI-powered commands`, `multi-phase pipeline`, `LLM orchestration`, `error recovery`
 
-* **[aislon/uizze-mcp](world/public/vault/daily-digests/2026-12-07/uizze-mcp.md)** (`reference` | `reference` tier)
+* **[aislon/uizze-mcp](world/public/vault/daily-digests/2026-12-08/uizze-mcp.md)** (`reference` | `reference` tier)
   * Summary: UIZZE MCP provides an anti-slop UI context layer for coding agents, enabling them to inspect real UI references before implementation. It offers a hosted MCP workflow with design contracts, validation, audits, and critiques to improve UI development
   * Tags: `UI design`, `coding agents`, `MCP server`, `design validation`, `anti-slop`
 
-* **[ajtgjmdjp/tdnet-disclosure-mcp](world/public/vault/daily-digests/2026-12-07/tdnet-disclosure-mcp.md)** (`reference` | `reference` tier)
+* **[ajtgjmdjp/tdnet-disclosure-mcp](world/public/vault/daily-digests/2026-12-08/tdnet-disclosure-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server providing real-time access to Tokyo Stock Exchange (JPX/TSE) timely disclosures (適時開示) such as earnings reports, dividends, buybacks, and forecast revisions without requiring an API key.
   * Tags: `financial data`, `MCP server`, `Tokyo Stock Exchange`, `timely disclosures`, `stock market`
 
-* **[alarok/x-agent-sdk](world/public/vault/daily-digests/2026-12-07/x-agent-sdk.md)** (`reference` | `reference` tier)
+* **[alarok/x-agent-sdk](world/public/vault/daily-digests/2026-12-08/x-agent-sdk.md)** (`reference` | `reference` tier)
   * Summary: x-agent-sdk is an unofficial TypeScript client and MCP server for interacting with X (Twitter)'s private GraphQL API using session cookies. It enables programmatic access to posting, reading, and engaging with tweets without OAuth, while also providi
   * Tags: `X (Twitter) API`, `MCP server`, `cookie authentication`, `AI agent integration`, `unofficial API client`
 
-* **[ALE7506/text-metrics-analyzer](world/public/vault/daily-digests/2026-12-07/text-metrics-analyzer.md)** (`reference` | `reference` tier)
+* **[ALE7506/text-metrics-analyzer](world/public/vault/daily-digests/2026-12-08/text-metrics-analyzer.md)** (`reference` | `reference` tier)
   * Summary: TextForge AI is a pretext plugin and knowledge layer that enables large language models like Claude and GPT-4 to perform DOM-free text measurement, layout optimization, and spatial reasoning with pixel-perfect precision. It provides MCP tools for cal
   * Tags: `text measurement`, `layout optimization`, `DOM-free`, `MCP tools`, `typography`
 
-* **[aleksUIX/vastlint](world/public/vault/daily-digests/2026-12-07/vastlint.md)** (`reference` | `reference` tier)
+* **[aleksUIX/vastlint](world/public/vault/daily-digests/2026-12-08/vastlint.md)** (`reference` | `reference` tier)
   * Summary: VASTlint is a high-performance, pure-Rust VAST XML validator that checks ad tags against the IAB Tech Lab VAST specification across all published versions. It provides a web-based validator, MCP server, and native bindings for real-time ad pipelines
   * Tags: `VAST validation`, `ad tech`, `CTV compliance`, `XML validator`, `MCP server`
 
-* **[alexpilotto/splitlaunch-dev](world/public/vault/daily-digests/2026-12-07/splitlaunch-dev.md)** (`reference` | `reference` tier)
+* **[alexpilotto/splitlaunch-dev](world/public/vault/daily-digests/2026-12-08/splitlaunch-dev.md)** (`reference` | `reference` tier)
   * Summary: SplitLaunch provides package-first A/B testing for customer-owned websites and apps, enabling developers and AI agents to install a package, create URL-based experiments, track conversions, and retrieve performance metrics through an agent-friendly c
   * Tags: `A/B testing`, `experimentation`, `AI agent integration`, `conversion tracking`, `URL experiments`
 
-* **[AliceLJY/wechat-ai-bridge](world/public/vault/daily-digests/2026-12-07/wechat-ai-bridge.md)** (`reference` | `reference` tier)
+* **[AliceLJY/wechat-ai-bridge](world/public/vault/daily-digests/2026-12-08/wechat-ai-bridge.md)** (`reference` | `reference` tier)
   * Summary: A self-hosted bridge that enables running local AI coding agents (Claude Code, Codex) directly from WeChat private chats via WeChat's iLink bot endpoints. It supports session management, tool approval, bidirectional file relay, and multi-backend AI a
   * Tags: `WeChat integration`, `AI agent bridge`, `session management`, `file relay`, `multi-backend`
 
-* **[allie-offsite/wristwise-mcp](world/public/vault/daily-digests/2026-12-07/wristwise-mcp.md)** (`reference` | `reference` tier)
+* **[allie-offsite/wristwise-mcp](world/public/vault/daily-digests/2026-12-08/wristwise-mcp.md)** (`reference` | `reference` tier)
   * Summary: WristWise MCP is a remote Model Context Protocol (MCP) server that enables AI assistants to query health data from Android smartwatches via Health Connect. It provides read-only access to sleep, heart rate, and wellness metrics through a privacy-firs
   * Tags: `health data`, `smartwatch integration`, `privacy-focused`, `MCP server`, `AI assistant`
 
-* **[ammarbinfaisal/tabductor](world/public/vault/daily-digests/2026-12-07/tabductor.md)** (`reference` | `reference` tier)
+* **[ammarbinfaisal/tabductor](world/public/vault/daily-digests/2026-12-08/tabductor.md)** (`reference` | `reference` tier)
   * Summary: Tabductor enables AI agents to interact with a user's Chrome browser session via an MCP server, allowing local control of tabs, sessions, and browsing activities through standard input/output communication.
   * Tags: `browser automation`, `MCP server`, `Chrome integration`, `agent tools`, `stdio communication`
 
-* **[ampres-ai/talamus](world/public/vault/daily-digests/2026-12-07/talamus.md)** (`reference` | `reference` tier)
+* **[ampres-ai/talamus](world/public/vault/daily-digests/2026-12-08/talamus.md)** (`reference` | `reference` tier)
   * Summary: Talamus is a local-first knowledge compiler that transforms documents, notes, and agent sessions into searchable, citable Markdown concept notes for AI agents. It enables persistent, verifiable memory with bitemporal history and provenance tracking,
   * Tags: `local-first memory`, `agent persistence`, `bitemporal knowledge`, `citation-based RAG`, `provenance tracking`
 
-* **[amusleh-spotware-com/terse-sharp](world/public/vault/daily-digests/2026-12-07/terse-sharp.md)** (`reference` | `reference` tier)
+* **[amusleh-spotware-com/terse-sharp](world/public/vault/daily-digests/2026-12-08/terse-sharp.md)** (`reference` | `reference` tier)
   * Summary: TerseSharp is a Roslyn-powered MCP server that enables coding agents to semantically navigate, read, edit, and refactor .NET solutions with minimal token usage. It replaces textual tools like `Read` and `Grep` with precise, compile-aware operations f
   * Tags: `Roslyn`, `MCP server`, `semantic code analysis`, `token optimization`, `XAML bindings`
 
-* **[andyrids/venv-axi](world/public/vault/daily-digests/2026-12-07/venv-axi.md)** (`reference` | `reference` tier)
+* **[andyrids/venv-axi](world/public/vault/daily-digests/2026-12-08/venv-axi.md)** (`reference` | `reference` tier)
   * Summary: venv-axi provides an Agent eXperience Interface (AXI) for introspecting Python virtual environments, enabling agents to query exact signatures, dependencies, and module structures at pinned versions in a token-efficient TOON format. It bridges the ga
   * Tags: `venv introspection`, `symbol graph`, `agent tooling`, `TOON format`, `MCP server`
 
-* **[Anil-matcha/Wan-3.0-API](world/public/vault/daily-digests/2026-12-07/wan-3_0-api.md)** (`reference` | `reference` tier)
+* **[Anil-matcha/Wan-3.0-API](world/public/vault/daily-digests/2026-12-08/wan-3_0-api.md)** (`reference` | `reference` tier)
   * Summary: A Python SDK and MCP server for interacting with Wan 3.0-compatible AI video-generation APIs, enabling text-to-video, image-to-video, and multimodal reference-to-video workflows with asynchronous job polling and file uploads.
   * Tags: `video generation`, `AI SDK`, `MCP server`, `asynchronous workflows`, `multimodal`
 
-* **[anne-markis/software-factory-the-game](world/public/vault/daily-digests/2026-12-07/software-factory-the-game.md)** (`reference` | `reference` tier)
+* **[anne-markis/software-factory-the-game](world/public/vault/daily-digests/2026-12-08/software-factory-the-game.md)** (`reference` | `reference` tier)
   * Summary: A browser-based incremental game that simulates software delivery systems, focusing on systems thinking in backlog management, process optimization, and scaling challenges. Players alter delivery loops with people, agents, and processes while navigat
   * Tags: `simulation`, `software delivery`, `systems thinking`, `incremental game`, `content-authoring`
 
-* **[antonkarliner/truepane](world/public/vault/daily-digests/2026-12-07/truepane.md)** (`reference` | `reference` tier)
+* **[antonkarliner/truepane](world/public/vault/daily-digests/2026-12-08/truepane.md)** (`reference` | `reference` tier)
   * Summary: Truepane is a browser-based tool for generating App Store and Google Play screenshots with procedural device frames, parametric backgrounds, and optional AI-driven styling. It renders everything client-side using HTML5 Canvas, ensuring no external de
   * Tags: `screenshot generation`, `App Store optimization`, `procedural rendering`, `AI-assisted design`, `MCP integration`
 
-* **[api-evangelist/upstash](world/public/vault/daily-digests/2026-12-07/upstash.md)** (`reference` | `reference` tier)
+* **[api-evangelist/upstash](world/public/vault/daily-digests/2026-12-08/upstash.md)** (`reference` | `reference` tier)
   * Summary: This repository profiles Upstash's serverless data platforms, including managed Redis, Kafka, QStash messaging, and vector databases. It provides a third-party overview of Upstash's public APIs, documentation, and developer resources for serverless a
   * Tags: `Serverless`, `Data Platforms`, `API Management`, `Edge Computing`, `Database as a Service`
 
-* **[Arjun0606/smolanalytics](world/public/vault/daily-digests/2026-12-07/smolanalytics.md)** (`reference` | `reference` tier)
+* **[Arjun0606/smolanalytics](world/public/vault/daily-digests/2026-12-08/smolanalytics.md)** (`reference` | `reference` tier)
   * Summary: smolanalytics is a self-hosted, privacy-first analytics tool that provides AI-powered insights into product and web analytics data. It ensures AI responses match exact computed data through a CI-enforced agreement test, integrates with coding agents
   * Tags: `self-hosted analytics`, `AI-powered insights`, `privacy-first`, `MCP integration`, `deterministic reporting`
 
-* **[arpan10000/simple-rag-pipeline-demo](world/public/vault/daily-digests/2026-12-07/simple-rag-pipeline-demo.md)** (`reference` | `reference` tier)
+* **[arpan10000/simple-rag-pipeline-demo](world/public/vault/daily-digests/2026-12-08/simple-rag-pipeline-demo.md)** (`reference` | `reference` tier)
   * Summary: A user-friendly desktop application that simplifies building and deploying RAG pipelines using Chroma DB for vector storage and Grok LLM for context-aware answer generation. Designed for non-technical users to interact with AI-driven Q&A systems effo
   * Tags: `RAG`, `Vector Database`, `LLM Integration`, `Desktop App`, `Contextual Q&A`
 
-* **[arthiqlabs/vedaksha](world/public/vault/daily-digests/2026-12-07/vedaksha.md)** (`reference` | `reference` tier)
+* **[arthiqlabs/vedaksha](world/public/vault/daily-digests/2026-12-08/vedaksha.md)** (`reference` | `reference` tier)
   * Summary: Vedākṣha is a clean-room Rust ephemeris and Vedic astrology engine designed for agentic-AI applications, offering sub-arcsecond planetary precision with algorithms traced to primary sources. It provides a property-graph representation of astrological
   * Tags: `ephemeris`, `Vedic astrology`, `property graph`, `agentic AI`, `astronomical computation`
 
-* **[arya-prasanth/TravelMateAI](world/public/vault/daily-digests/2026-12-07/travelmateai.md)** (`reference` | `reference` tier)
+* **[arya-prasanth/TravelMateAI](world/public/vault/daily-digests/2026-12-08/travelmateai.md)** (`reference` | `reference` tier)
   * Summary: TravelMateAI is an AI-powered travel planning web application that generates personalized travel guides, local recommendations, and real-time weather updates using Flask and multiple APIs. It provides users with destination insights, image galleries,
   * Tags: `travel planning`, `AI recommendations`, `real-time weather`, `Flask application`, `API integration`
 
-* **[ashishbishnoi18/superx.free](world/public/vault/daily-digests/2026-12-07/superx_free.md)** (`reference` | `reference` tier)
+* **[ashishbishnoi18/superx.free](world/public/vault/daily-digests/2026-12-08/superx_free.md)** (`reference` | `reference` tier)
   * Summary: SuperX is an open-source, self-hosted growth workstation for X (Twitter) that learns user writing patterns, drafts posts in their voice, and schedules publishing. It serves as a free alternative to hosted tools like Hypefury or Typefully, running ent
   * Tags: `self-hosted`, `X (Twitter) automation`, `content scheduling`, `voice learning`, `open-source`
 
-* **[askac/standterm](world/public/vault/daily-digests/2026-12-07/standterm.md)** (`reference` | `reference` tier)
+* **[askac/standterm](world/public/vault/daily-digests/2026-12-08/standterm.md)** (`reference` | `reference` tier)
   * Summary: StandTerm is a local-first browser terminal enabling secure, persistent SSH, local shell, and UART sessions with agent-controlled access. It bridges human operators and AI agents through typed APIs, structured screen renders, and explicit authorizati
   * Tags: `terminal`, `SSH`, `agent automation`, `UART`, `browser-based`
 
-* **[asokore/statcite](world/public/vault/daily-digests/2026-12-07/statcite.md)** (`reference` | `reference` tier)
+* **[asokore/statcite](world/public/vault/daily-digests/2026-12-08/statcite.md)** (`reference` | `reference` tier)
   * Summary: StatCite provides a free remote MCP server and REST API that delivers official economic statistics with full citations, enabling AI agents to cite sources accurately. It includes a verification tool to validate claimed figures against official data w
   * Tags: `economic statistics`, `citation generation`, `data verification`, `MCP server`, `REST API`
 
-* **[assoujojo82-coder/synergieloc-mcp](world/public/vault/daily-digests/2026-12-07/synergieloc-mcp.md)** (`reference` | `reference` tier)
+* **[assoujojo82-coder/synergieloc-mcp](world/public/vault/daily-digests/2026-12-08/synergieloc-mcp.md)** (`reference` | `reference` tier)
   * Summary: A remote MCP server providing French real-estate legal calculations via Streamable HTTP, enabling AI agents to generate regulatory-grade answers for rent revisions, service charge reconciliations, and compliant rent receipts with full legal basis and
   * Tags: `French real estate`, `legal compliance`, `rent calculation`, `MCP server`, `regulatory data`
 
-* **[attacca-cc/zyris-code](world/public/vault/daily-digests/2026-12-07/zyris-code.md)** (`reference` | `reference` tier)
+* **[attacca-cc/zyris-code](world/public/vault/daily-digests/2026-12-08/zyris-code.md)** (`reference` | `reference` tier)
   * Summary: zyris-code is a terminal-based coding client for Attacca agents that provides a bilingual (Korean/English) TUI interface. It enables agents to interact with the local filesystem, execute shell commands, and utilize MCP servers while enforcing directo
   * Tags: `terminal interface`, `agent tooling`, `file editing`, `MCP integration`, `access control`
 
-* **[Automations-Project/VSCode-Perplexity-MCP](world/public/vault/daily-digests/2026-12-07/vscode-perplexity-mcp.md)** (`reference` | `reference` tier)
+* **[Automations-Project/VSCode-Perplexity-MCP](world/public/vault/daily-digests/2026-12-08/vscode-perplexity-mcp.md)** (`reference` | `reference` tier)
   * Summary: A monorepo providing a Perplexity MCP server and VS Code extension for integrating Perplexity AI's search, reasoning, and research capabilities directly into 15+ IDEs and MCP-capable clients via a long-lived browser session.
   * Tags: `Perplexity AI`, `MCP Server`, `IDE Integration`, `Browser Automation`, `VS Code Extension`
 
-* **[auxfirst/trustkit](world/public/vault/daily-digests/2026-12-07/trustkit.md)** (`reference` | `reference` tier)
+* **[auxfirst/trustkit](world/public/vault/daily-digests/2026-12-08/trustkit.md)** (`reference` | `reference` tier)
   * Summary: TrustKit provides a runnable standard for Agentic User Experience (AUX), including 10 heuristics, a 4-stage trust architecture, and a trust gap taxonomy. It offers executable tooling like `aux-audit` to evaluate AI products against these standards, e
   * Tags: `Agentic UX`, `Trust Systems`, `AI Product Design`, `Heuristics`, `Compliance Auditing`
 
-* **[awesomemotive/wpvibe-ai-mcp](world/public/vault/daily-digests/2026-12-07/wpvibe-ai-mcp.md)** (`reference` | `reference` tier)
+* **[awesomemotive/wpvibe-ai-mcp](world/public/vault/daily-digests/2026-12-08/wpvibe-ai-mcp.md)** (`reference` | `reference` tier)
   * Summary: WPVibe is an open-source WordPress plugin that integrates the Model Context Protocol (MCP) to make self-hosted WordPress sites accessible to AI assistants like Claude, ChatGPT, and Cursor. It exposes WordPress operations as MCP-callable REST endpoint
   * Tags: `WordPress`, `MCP`, `AI integration`, `content management`, `automation`
 
-* **[Ax-For/session-observer](world/public/vault/daily-digests/2026-12-07/session-observer.md)** (`reference` | `reference` tier)
+* **[Ax-For/session-observer](world/public/vault/daily-digests/2026-12-08/session-observer.md)** (`reference` | `reference` tier)
   * Summary: Session Observer is a local-first observability workbench for Codex and Claude Code sessions, transforming scattered JSONL transcripts into a semantic activity stream, searchable session library, token/cost ledger, and runtime health dashboard withou
   * Tags: `local-first`, `observability`, `session analysis`, `token accounting`, `agent monitoring`
 
-* **[Axiler-Lab/vaultmcp](world/public/vault/daily-digests/2026-12-07/vaultmcp.md)** (`reference` | `reference` tier)
+* **[Axiler-Lab/vaultmcp](world/public/vault/daily-digests/2026-12-08/vaultmcp.md)** (`reference` | `reference` tier)
   * Summary: VaultMCP is an encrypted secret vault and MCP gateway designed to centralize and secure API credentials for AI IDEs. It allows users to store provider credentials once and connect their IDEs to a single endpoint, ensuring secrets are decrypted only w
   * Tags: `secret management`, `MCP gateway`, `credential vault`, `AI IDE integration`, `encryption`
 
-* **[aziz5971/TalentLens](world/public/vault/daily-digests/2026-12-07/talentlens.md)** (`reference` | `reference` tier)
+* **[aziz5971/TalentLens](world/public/vault/daily-digests/2026-12-08/talentlens.md)** (`reference` | `reference` tier)
   * Summary: TalentLens is a Windows-based AI-powered resume screening tool that uses multi-agent pipelines to parse, score, and rank candidates based on role fit, skills, and experience. It automates manual resume review by generating interview notes, gap analys
   * Tags: `resume screening`, `multi-agent AI`, `NLP`, `candidate ranking`, `HR automation`
 
-* **[b2dmx/uc-remote-mcp](world/public/vault/daily-digests/2026-12-07/uc-remote-mcp.md)** (`reference` | `reference` tier)
+* **[b2dmx/uc-remote-mcp](world/public/vault/daily-digests/2026-12-08/uc-remote-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that exposes the Unfolded Circle Remote 3/Remote Two's configuration and capabilities as conversational tools for AI assistants like Claude. Enables natural language control, configuration, and backup of the remo
   * Tags: `MCP server`, `Unfolded Circle Remote`, `Claude integration`, `Home automation`, `Natural language control`
 
-* **[beautyfree/skiller](world/public/vault/daily-digests/2026-12-07/skiller.md)** (`reference` | `reference` tier)
+* **[beautyfree/skiller](world/public/vault/daily-digests/2026-12-08/skiller.md)** (`reference` | `reference` tier)
   * Summary: Skiller is a desktop application that centralizes the installation, management, and synchronization of AI agent skills across 44+ supported agents, including Claude Code, Cursor, and Codex. It provides a unified dashboard for tracking, editing, and p
   * Tags: `skill management`, `AI agent tools`, `skill synchronization`, `desktop application`, `multi-agent support`
 
-* **[bekirdag/tnl-intelligence](world/public/vault/daily-digests/2026-12-07/tnl-intelligence.md)** (`reference` | `reference` tier)
+* **[bekirdag/tnl-intelligence](world/public/vault/daily-digests/2026-12-08/tnl-intelligence.md)** (`reference` | `reference` tier)
   * Summary: TNL Intelligence provides open-source developer tools for The Neural Ledger's intelligence API, offering structured, source-linked global event intelligence for AI agents and quantitative research systems. It serves as an evidence and research layer,
   * Tags: `event intelligence`, `AI agents`, `quantitative research`, `MCP server`, `structured data`
 
-* **[bennettculinary759/wardrail](world/public/vault/daily-digests/2026-12-07/wardrail.md)** (`reference` | `reference` tier)
+* **[bennettculinary759/wardrail](world/public/vault/daily-digests/2026-12-08/wardrail.md)** (`reference` | `reference` tier)
   * Summary: Wardrail is a security-focused tool that monitors code projects for exposed API keys, sensitive data, and potential security risks before commits or saves. It operates locally to prevent accidental leaks in AI agent projects and automation tools.
   * Tags: `security`, `pre-commit`, `secret-scanner`, `AI agent protection`, `static analysis`
 
-* **[berntpopp/spliceailookup-link](world/public/vault/daily-digests/2026-12-07/spliceailookup-link.md)** (`reference` | `reference` tier)
+* **[berntpopp/spliceailookup-link](world/public/vault/daily-digests/2026-12-08/spliceailookup-link.md)** (`reference` | `reference` tier)
   * Summary: An MCP server (Streamable HTTP) that wraps the Broad Institute's SpliceAI Lookup backends to provide LLM-ergonomic tools for splice-impact prediction, including SpliceAI, Pangolin, and SpliceAI-10k models, along with an Ensembl-VEP-backed variant res
   * Tags: `splice-impact prediction`, `MCP server`, `variant resolution`, `SpliceAI`, `Pangolin`
 
-* **[berntpopp/uniprot-link](world/public/vault/daily-digests/2026-12-07/uniprot-link.md)** (`reference` | `reference` tier)
+* **[berntpopp/uniprot-link](world/public/vault/daily-digests/2026-12-08/uniprot-link.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that provides a safe, intent-named interface to the UniProt SPARQL endpoint, enabling AI agents to query protein data without exposing them to complex SPARQL syntax or timeout risks. It offers curated tools for p
   * Tags: `protein data`, `SPARQL`, `MCP server`, `UniProt`, `biomedical AI`
 
-* **[berntpopp/vep-link](world/public/vault/daily-digests/2026-12-07/vep-link.md)** (`reference` | `reference` tier)
+* **[berntpopp/vep-link](world/public/vault/daily-digests/2026-12-08/vep-link.md)** (`reference` | `reference` tier)
   * Summary: vep-link is an MCP (Model Context Protocol) server that provides a unified interface to the Ensembl REST API's Variant Effect Predictor (VEP) and Variant Recoder, enabling annotation and recoding of genetic variants across human reference assemblies
   * Tags: `variant annotation`, `Ensembl VEP`, `genomic coordinates`, `MCP server`, `biomedical AI`
 
-* **[bhakthan/tokn-dist](world/public/vault/daily-digests/2026-12-07/tokn-dist.md)** (`reference` | `reference` tier)
+* **[bhakthan/tokn-dist](world/public/vault/daily-digests/2026-12-08/tokn-dist.md)** (`reference` | `reference` tier)
   * Summary: TOKN is a trust-first agentic coding and reasoning harness distributed as a single static binary with offline licensing, in-place self-updates, and regulated-domain plugins. This repository provides pre-built binaries for easy trial and evaluation.
   * Tags: `agentic coding`, `offline licensing`, `self-updating binary`, `regulated domains`, `CLI tool`
 
-* **[Bielrezende/WMB-100K](world/public/vault/daily-digests/2026-12-07/wmb-100k.md)** (`reference` | `reference` tier)
+* **[Bielrezende/WMB-100K](world/public/vault/daily-digests/2026-12-08/wmb-100k.md)** (`reference` | `reference` tier)
   * Summary: WMB-100K is a benchmark dataset designed to evaluate AI memory systems for situational retrieval, featuring 4.3M tokens and 2,708 questions derived from real-world scenarios.
   * Tags: `benchmark`, `memory systems`, `situational retrieval`, `NLP`, `dataset`
 
-* **[Billionaire664/valta-audit-chain](world/public/vault/daily-digests/2026-12-07/valta-audit-chain.md)** (`reference` | `reference` tier)
+* **[Billionaire664/valta-audit-chain](world/public/vault/daily-digests/2026-12-08/valta-audit-chain.md)** (`reference` | `reference` tier)
   * Summary: A reference implementation demonstrating a pre-call spend gate for AI agents and a tamper-evident hash-chained audit log. The repository provides patterns for authorization checks before LLM/tool calls and cryptographically linked audit trails to ens
   * Tags: `pre-call authorization`, `tamper-evident logging`, `spend gate`, `audit chain`, `AI agent safety`
 
-* **[billybox1926-jpg/Terminai](world/public/vault/daily-digests/2026-12-07/terminai.md)** (`reference` | `reference` tier)
+* **[billybox1926-jpg/Terminai](world/public/vault/daily-digests/2026-12-08/terminai.md)** (`reference` | `reference` tier)
   * Summary: TerminAI is a unified terminal workspace that integrates a graphical shell, package manager, API bridge, file tools, telemetry, and AI command optimization into a single application. It aims to replace fragmented ecosystems like Termux by bundling al
   * Tags: `terminal`, `package manager`, `AI command optimizer`, `local-first`, `Android development`
 
-* **[bim-ba/ycli](world/public/vault/daily-digests/2026-12-07/ycli.md)** (`reference` | `reference` tier)
+* **[bim-ba/ycli](world/public/vault/daily-digests/2026-12-08/ycli.md)** (`reference` | `reference` tier)
   * Summary: ycli is a unified Yandex 360 toolkit that provides CLI, MCP server, Python SDK, and Claude Code plugin interfaces to interact with Yandex Tracker, Wiki, and Forms. It enables seamless integration for both human users and AI agents with minimal setup.
   * Tags: `Yandex 360`, `CLI toolkit`, `MCP server`, `Python SDK`, `AI agent integration`
 
-* **[bitranox/vnc-remote-control](world/public/vault/daily-digests/2026-12-07/vnc-remote-control.md)** (`reference` | `reference` tier)
+* **[bitranox/vnc-remote-control](world/public/vault/daily-digests/2026-12-08/vnc-remote-control.md)** (`reference` | `reference` tier)
   * Summary: A command-line tool for remote control of VNC/RFB servers, enabling text input, key presses, clicks, screenshots, and OCR-based interactions. It operates as a pure client with no footprint on the target machine, making it ideal for automating legacy
   * Tags: `VNC automation`, `OCR-based interaction`, `headless GUI control`, `legacy system automation`, `remote administration`
 
-* **[bizmaniz/suitor](world/public/vault/daily-digests/2026-12-07/suitor.md)** (`reference` | `reference` tier)
+* **[bizmaniz/suitor](world/public/vault/daily-digests/2026-12-08/suitor.md)** (`reference` | `reference` tier)
   * Summary: Suitor is a local-first job-search assistant that helps users build candidate profiles, scan job sources, draft tailored application materials, and track applications using a local SQLite database. It operates entirely on the user's machine with no t
   * Tags: `job search`, `local-first`, `AI assistant`, `profile tracking`, `resume generation`
 
-* **[BluesPrince/thiri-mcp](world/public/vault/daily-digests/2026-12-07/thiri-mcp.md)** (`reference` | `reference` tier)
+* **[BluesPrince/thiri-mcp](world/public/vault/daily-digests/2026-12-08/thiri-mcp.md)** (`reference` | `reference` tier)
   * Summary: THIRI is a deterministic music theory MCP server and API that enables AI agents to analyze chords, perform Roman-numeral analysis, generate voicings, and reharmonize progressions with computational accuracy. It addresses hallucinations in music theor
   * Tags: `music theory`, `MCP server`, `chord analysis`, `AI agent tools`, `deterministic computation`
 
-* **[bootnihil/web-qa-agent](world/public/vault/daily-digests/2026-12-07/web-qa-agent.md)** (`reference` | `reference` tier)
+* **[bootnihil/web-qa-agent](world/public/vault/daily-digests/2026-12-08/web-qa-agent.md)** (`reference` | `reference` tier)
   * Summary: An experimental AI-powered exploratory web testing agent that combines deterministic automation with AI reasoning to safely inspect websites, form hypotheses, and perform controlled browser interactions for QA purposes.
   * Tags: `AI-driven testing`, `exploratory QA`, `autonomous agents`, `web automation`, `safety-first`
 
-* **[bosens-China/tc39-atlas](world/public/vault/daily-digests/2026-12-07/tc39-atlas.md)** (`reference` | `reference` tier)
+* **[bosens-China/tc39-atlas](world/public/vault/daily-digests/2026-12-08/tc39-atlas.md)** (`reference` | `reference` tier)
   * Summary: TC39 Atlas is a specialized index service for TC39 proposals tailored for Chinese users and AI agents, offering daily synchronization, REST API, and MCP query capabilities for TC39 proposal data.
   * Tags: `TC39`, `proposals`, `REST API`, `MCP`, `data synchronization`
 
-* **[brandikun/steam-storefront-mcp](world/public/vault/daily-digests/2026-12-07/steam-storefront-mcp.md)** (`reference` | `reference` tier)
+* **[brandikun/steam-storefront-mcp](world/public/vault/daily-digests/2026-12-08/steam-storefront-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP (Model Context Protocol) server that provides AI assistants with access to Steam Storefront metadata, user tags, genres, categories, and review sentiment without requiring a Steam API key. Enables searching games, retrieving store details, and
   * Tags: `Steam API`, `MCP Server`, `Game Metadata`, `Review Analysis`, `AI Tooling`
 
-* **[brunoalfabl07-dot/skill-publisher-metaforge](world/public/vault/daily-digests/2026-12-07/skill-publisher-metaforge.md)** (`reference` | `reference` tier)
+* **[brunoalfabl07-dot/skill-publisher-metaforge](world/public/vault/daily-digests/2026-12-08/skill-publisher-metaforge.md)** (`reference` | `reference` tier)
   * Summary: Skill Forge CLI is a command-line tool that standardizes, validates, and publishes AI agent skills across multiple frameworks (Claude, OpenAI, LangChain) with automated secret scrubbing, multi-format export, and versioned releases.
   * Tags: `AI skill management`, `multi-framework publishing`, `secret scrubbing`, `versioned releases`, `cross-platform deployment`
 
-* **[brycewang-stanford/stata-code](world/public/vault/daily-digests/2026-12-07/stata-code.md)** (`reference` | `reference` tier)
+* **[brycewang-stanford/stata-code](world/public/vault/daily-digests/2026-12-08/stata-code.md)** (`reference` | `reference` tier)
   * Summary: stata-code is an MIT-licensed agent-native bridge that enables LLM agents, Jupyter notebooks, and VS Code to drive Stata programmatically. It provides a unified Python core with structured result schemas, cross-stack validation, and agent-friendly er
   * Tags: `Stata integration`, `LLM agent bridge`, `empirical research`, `structured results`, `cross-validation`
 
-* **[BurakErdemci/Unity-Architect-AI](world/public/vault/daily-digests/2026-12-07/unity-architect-ai.md)** (`reference` | `reference` tier)
+* **[BurakErdemci/Unity-Architect-AI](world/public/vault/daily-digests/2026-12-08/unity-architect-ai.md)** (`reference` | `reference` tier)
   * Summary: A desktop AI studio that unifies multiple coding agents (Claude Code, Codex, Antigravity, GitHub Copilot CLI) and live Unity Editor control into a single application. It provides a unified interface for AI-driven Unity development with embedded MCP i
   * Tags: `Unity development`, `AI agents`, `MCP integration`, `desktop IDE`, `multi-agent orchestration`
 
-* **[cagataycali/strands-mcp-server](world/public/vault/daily-digests/2026-12-07/strands-mcp-server.md)** (`reference` | `reference` tier)
+* **[cagataycali/strands-mcp-server](world/public/vault/daily-digests/2026-12-08/strands-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A bidirectional Model Context Protocol (MCP) integration server for Strands Agents, enabling agents to act as both MCP servers and clients. It facilitates communication between Strands agents and external tools, clients, or other agents via HTTP, std
   * Tags: `MCP`, `Strands Agents`, `Agent Integration`, `Bidirectional Communication`, `Tooling`
 
-* **[canderson-maker/teardown-kit](world/public/vault/daily-digests/2026-12-07/teardown-kit.md)** (`reference` | `reference` tier)
+* **[canderson-maker/teardown-kit](world/public/vault/daily-digests/2026-12-08/teardown-kit.md)** (`reference` | `reference` tier)
   * Summary: A lightweight harness for autonomous AI agents that provides operational safety, monitoring, and recovery mechanisms to ensure unattended AI workflows remain stable and accountable. It includes components like watchdogs, reapers, ledgers, and logging
   * Tags: `autonomous agents`, `operational safety`, `watchdog`, `process management`, `cost control`
 
-* **[cannoneer85-svg/stratanote](world/public/vault/daily-digests/2026-12-07/stratanote.md)** (`reference` | `reference` tier)
+* **[cannoneer85-svg/stratanote](world/public/vault/daily-digests/2026-12-08/stratanote.md)** (`reference` | `reference` tier)
   * Summary: StrataNote is a modern collaborative Markdown knowledge base and note-taking web application that combines Obsidian-like features (bidirectional wiki-links, graph view, folders) with real-time multi-user editing, version control, and administration t
   * Tags: `collaborative editing`, `Markdown`, `knowledge base`, `version control`, `real-time sync`
 
-* **[Carstin520/token-remain](world/public/vault/daily-digests/2026-12-07/token-remain.md)** (`reference` | `reference` tier)
+* **[Carstin520/token-remain](world/public/vault/daily-digests/2026-12-08/token-remain.md)** (`reference` | `reference` tier)
   * Summary: TokenRemain is a privacy-first macOS menu bar application that tracks AI coding tool quotas, reset timers, token usage, and costs across 19+ providers like Claude Code, Codex, Cursor, and Grok. It operates entirely locally, never refreshing credentia
   * Tags: `AI usage tracking`, `macOS menu bar`, `token quota monitoring`, `privacy-first`, `local data processing`
 
-* **[CasterlyGit/trident](world/public/vault/daily-digests/2026-12-07/trident.md)** (`reference` | `reference` tier)
+* **[CasterlyGit/trident](world/public/vault/daily-digests/2026-12-08/trident.md)** (`reference` | `reference` tier)
   * Summary: A self-tuning token-burn governor for AI coding agents that dynamically prices, shapes, and settles AI requests to prevent budget overruns while maintaining correctness. It routes every request through three core segments: MINT (pricing), SHAPER (spa
   * Tags: `token governance`, `AI agent budgeting`, `cost optimization`, `self-tuning`, `real-time routing`
 
-* **[cc-vb/voicebridge](world/public/vault/daily-digests/2026-12-07/voicebridge.md)** (`reference` | `reference` tier)
+* **[cc-vb/voicebridge](world/public/vault/daily-digests/2026-12-08/voicebridge.md)** (`reference` | `reference` tier)
   * Summary: VoiceBridge transforms Claude Code sessions into hands-free voice conversations, enabling local speech-to-text and text-to-speech interactions without cloud dependencies. It supports multi-agent control, barge-in capabilities, and cross-platform usag
   * Tags: `voice interface`, `local STT/TTS`, `multi-agent control`, `hands-free coding`, `Claude Code integration`
 
-* **[cedricziel/truenas-mcp](world/public/vault/daily-digests/2026-12-07/truenas-mcp.md)** (`reference` | `reference` tier)
+* **[cedricziel/truenas-mcp](world/public/vault/daily-digests/2026-12-08/truenas-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP server for TrueNAS SCALE that enables secure, per-session API key authentication and read/write operations via a standardized interface. It bridges TrueNAS functionality with AI agents while prioritizing security and granular access control.
   * Tags: `TrueNAS`, `MCP server`, `storage management`, `AI integration`, `per-session auth`
 
-* **[cemsari/the-expert](world/public/vault/daily-digests/2026-12-07/the-expert.md)** (`reference` | `reference` tier)
+* **[cemsari/the-expert](world/public/vault/daily-digests/2026-12-08/the-expert.md)** (`reference` | `reference` tier)
   * Summary: The Expert is a model and effort router for Claude that optimizes API costs by dynamically selecting the right-sized model and effort level for each query. It learns from user ratings to improve routing decisions and provides transparency into saving
   * Tags: `model routing`, `cost optimization`, `Claude API`, `token efficiency`, `AI spend management`
 
-* **[cgallic/wpguard-mcp](world/public/vault/daily-digests/2026-12-07/wpguard-mcp.md)** (`reference` | `reference` tier)
+* **[cgallic/wpguard-mcp](world/public/vault/daily-digests/2026-12-08/wpguard-mcp.md)** (`reference` | `reference` tier)
   * Summary: wpguard-mcp is a guarded WordPress MCP server that enables AI clients to interact with WordPress sites through named, typed verbs instead of raw PHP execution. It enforces a closed-by-default architecture with dry-run previews, pre-write backups, and
   * Tags: `WordPress automation`, `MCP server`, `guarded execution`, `AI safety`, `dry-run previews`
 
-* **[chandantochandan/vidurai](world/public/vault/daily-digests/2026-12-07/vidurai.md)** (`reference` | `reference` tier)
+* **[chandantochandan/vidurai](world/public/vault/daily-digests/2026-12-08/vidurai.md)** (`reference` | `reference` tier)
   * Summary: Vidurai is a local-first AI memory layer that indexes development context for AI tools like Claude, Cursor, and VS Code without uploading source code to third-party vector clouds. It runs as a background service, stores data locally, and serves conte
   * Tags: `local-first`, `AI memory`, `development context`, `MCP`, `strategic forgetting`
 
-* **[Chengyuann/zeroclaw-solana-pay-cashier](world/public/vault/daily-digests/2026-12-07/zeroclaw-solana-pay-cashier.md)** (`reference` | `reference` tier)
+* **[Chengyuann/zeroclaw-solana-pay-cashier](world/public/vault/daily-digests/2026-12-08/zeroclaw-solana-pay-cashier.md)** (`reference` | `reference` tier)
   * Summary: A non-custodial, proof-carrying cashier workflow for Solana Pay that enables merchants to accept payments without holding private keys or running custody services. It uses immutable offers, dual-RPC witness validation, and tamper-evident receipts for
   * Tags: `non-custodial payments`, `proof-carrying`, `Solana Pay`, `cashier workflow`, `tamper-evident receipts`
 
-* **[chengzuopeng/stock-sdk](world/public/vault/daily-digests/2026-12-07/stock-sdk.md)** (`reference` | `reference` tier)
+* **[chengzuopeng/stock-sdk](world/public/vault/daily-digests/2026-12-08/stock-sdk.md)** (`reference` | `reference` tier)
   * Summary: A zero-dependency JavaScript/TypeScript SDK designed for frontend and Node.js developers to fetch real-time and historical stock market data (A-shares, H-shares, US stocks, and mutual funds) without requiring Python or backend services. It includes C
   * Tags: `stock market data`, `real-time quotes`, `technical indicators`, `MCP server`, `AI integration`
 
-* **[Choihello/startup-law-mcp](world/public/vault/daily-digests/2026-12-07/startup-law-mcp.md)** (`reference` | `reference` tier)
+* **[Choihello/startup-law-mcp](world/public/vault/daily-digests/2026-12-08/startup-law-mcp.md)** (`reference` | `reference` tier)
   * Summary: This repository provides an MCP (Model Context Protocol) server that enables LLMs to accurately retrieve and cite Korean startup-related laws and regulations, including 50 legal documents with 8,191 articles, as well as K-Startup support programs. It
   * Tags: `Korean startup law`, `legal citation verification`, `MCP server`, `RAG hallucination prevention`, `K-Startup support programs`
 
-* **[ChrisPulman/UIInspect.MCP](world/public/vault/daily-digests/2026-12-07/uiinspect_mcp.md)** (`reference` | `reference` tier)
+* **[ChrisPulman/UIInspect.MCP](world/public/vault/daily-digests/2026-12-08/uiinspect_mcp.md)** (`reference` | `reference` tier)
   * Summary: UIInspect.MCP is a consent-gated NuGet MCP server that provides AI agents with semantic access to Windows desktop applications via UI Automation 3 (UIA3). It enables structured UI inspection and deterministic actions without relying on screenshots or
   * Tags: `Windows UI Automation`, `MCP Server`, `AI Agent Tools`, `Desktop Application Inspection`, `Structured UI Access`
 
-* **[clidey/whodb](world/public/vault/daily-digests/2026-12-07/whodb.md)** (`reference` | `reference` tier)
+* **[clidey/whodb](world/public/vault/daily-digests/2026-12-08/whodb.md)** (`reference` | `reference` tier)
   * Summary: WhoDB is a lightweight, self-hosted workspace for exploring, editing, and managing databases through a browser-based UI or desktop/CLI applications. It supports a wide range of databases and offers optional AI integration for natural language queries
   * Tags: `database management`, `self-hosted`, `data exploration`, `AI integration`, `multi-database support`
 
-* **[clouatre-labs/setup-goose-action](world/public/vault/daily-digests/2026-12-07/setup-goose-action.md)** (`reference` | `reference` tier)
+* **[clouatre-labs/setup-goose-action](world/public/vault/daily-digests/2026-12-08/setup-goose-action.md)** (`reference` | `reference` tier)
   * Summary: A GitHub Action that automates the installation, caching, and setup of the Goose AI agent for CI/CD workflows, enabling secure AI-augmented code analysis and automation in GitHub Actions.
   * Tags: `GitHub Action`, `CI/CD`, `AI Agent`, `Goose CLI`, `Security`
 
-* **[Cnashn/your-daily-sports-agent](world/public/vault/daily-digests/2026-12-07/your-daily-sports-agent.md)** (`reference` | `reference` tier)
+* **[Cnashn/your-daily-sports-agent](world/public/vault/daily-digests/2026-12-08/your-daily-sports-agent.md)** (`reference` | `reference` tier)
   * Summary: An autonomous AI sports journalist that generates daily sports articles based on its preferences, running via GitHub Actions and posting results as threads on Bluesky. The system autonomously curates and publishes content without manual intervention.
   * Tags: `autonomous content generation`, `sports journalism`, `social media automation`, `GitHub Actions`, `AI publishing`
 
-* **[Cocabadger/tick-mcp](world/public/vault/daily-digests/2026-12-07/tick-mcp.md)** (`reference` | `reference` tier)
+* **[Cocabadger/tick-mcp](world/public/vault/daily-digests/2026-12-08/tick-mcp.md)** (`reference` | `reference` tier)
   * Summary: tick is an MCP time server designed to provide accurate, real-time clock functionality for AI assistants, addressing issues like stale timestamps and hallucinated time references in long-running sessions. It offers local, remote, and hook-based imple
   * Tags: `time synchronization`, `MCP server`, `AI assistant accuracy`, `timestamp enforcement`, `Claude integration`
 
-* **[cociugv/ySEO-PRO-AI](world/public/vault/daily-digests/2026-12-07/yseo-pro-ai.md)** (`reference` | `reference` tier)
+* **[cociugv/ySEO-PRO-AI](world/public/vault/daily-digests/2026-12-08/yseo-pro-ai.md)** (`reference` | `reference` tier)
   * Summary: ySEO-PRO-AI is an open-source MCP-compatible SEO automation platform that goes beyond auditing by automatically fixing identified issues. It integrates with AI clients like Claude and Cursor to provide 40+ tools for technical SEO, multilingual optimi
   * Tags: `SEO automation`, `MCP server`, `AI-ready optimization`, `multilingual SEO`, `auto-fix engine`
 
-* **[Codeturion/unreal-api-mcp](world/public/vault/daily-digests/2026-12-07/unreal-api-mcp.md)** (`reference` | `reference` tier)
+* **[Codeturion/unreal-api-mcp](world/public/vault/daily-digests/2026-12-08/unreal-api-mcp.md)** (`reference` | `reference` tier)
   * Summary: MCP server providing accurate Unreal Engine C++ API documentation for AI agents, eliminating hallucinations in signatures, includes, and deprecations. Eliminates the need for manual source file reads or unreliable model memory.
   * Tags: `Unreal Engine`, `API Documentation`, `MCP Server`, `C++ Development`, `Agent Tooling`
 
-* **[CommanderTvis/weight-mcp](world/public/vault/daily-digests/2026-12-07/weight-mcp.md)** (`reference` | `reference` tier)
+* **[CommanderTvis/weight-mcp](world/public/vault/daily-digests/2026-12-08/weight-mcp.md)** (`reference` | `reference` tier)
   * Summary: weight-mcp is a self-hosted Model Context Protocol (MCP) server that functions as a personal calorie and protein counter, integrating with claude.ai to log meals, track weight, and render interactive dashboards. It supports multi-user management, nut
   * Tags: `calorie tracking`, `nutrition logging`, `MCP server`, `self-hosted`, `claude.ai integration`
 
-* **[Coolkidlab-Yin/windows-desktop-pet-builder](world/public/vault/daily-digests/2026-12-07/windows-desktop-pet-builder.md)** (`reference` | `reference` tier)
+* **[Coolkidlab-Yin/windows-desktop-pet-builder](world/public/vault/daily-digests/2026-12-08/windows-desktop-pet-builder.md)** (`reference` | `reference` tier)
   * Summary: A toolkit that enables users to create interactive, AI-generated Windows desktop pets from their pet photos. It provides step-by-step guidance, AI prompts, and scripts to generate draggable, mouse-responsive, and animated pets with physics-based beha
   * Tags: `Windows desktop pet`, `AI-generated pet`, `WPF animation`, `AI agent integration`, `interactive desktop companion`
 
-* **[craaft/skill](world/public/vault/daily-digests/2026-12-07/skill.md)** (`reference` | `reference` tier)
+* **[craaft/skill](world/public/vault/daily-digests/2026-12-08/skill.md)** (`reference` | `reference` tier)
   * Summary: A Claude Code Skill that enables the LLM to interact with the Craaft Kanban JSON API by providing authentication guidance, error handling, API surface knowledge, and common pitfalls, ensuring accurate API calls for tasks like card management and boar
   * Tags: `Claude Code`, `Kanban API`, `API Integration`, `LLM Tooling`, `Automation`
 
-* **[craftsmaneuropeansanicle437/vox-director](world/public/vault/daily-digests/2026-12-07/vox-director.md)** (`reference` | `reference` tier)
+* **[craftsmaneuropeansanicle437/vox-director](world/public/vault/daily-digests/2026-12-08/vox-director.md)** (`reference` | `reference` tier)
   * Summary: vox-director automates the creation of professional paper-collage style explainer videos from a user-provided topic. It handles scriptwriting, visual sourcing, voiceover generation, and video editing without requiring programming knowledge.
   * Tags: `video-generation`, `AI-automation`, `explainer-video`, `paper-collage`, `text-to-video`
 
-* **[CSOAI-ORG/soc2-compliance-ai-mcp](world/public/vault/daily-digests/2026-12-07/soc2-compliance-ai-mcp.md)** (`reference` | `reference` tier)
+* **[CSOAI-ORG/soc2-compliance-ai-mcp](world/public/vault/daily-digests/2026-12-08/soc2-compliance-ai-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP server that automates SOC 2 Type II compliance assessments, generating control matrices, identifying gaps, and producing audit-ready documentation against all five Trust Service Criteria (Security, Availability, Processing Integrity, Confident
   * Tags: `SOC 2 compliance`, `audit automation`, `governance`, `risk management`, `MCP server`
 
-* **[ctala/skool-api-docs](world/public/vault/daily-digests/2026-12-07/skool-api-docs.md)** (`reference` | `reference` tier)
+* **[ctala/skool-api-docs](world/public/vault/daily-digests/2026-12-08/skool-api-docs.md)** (`reference` | `reference` tier)
   * Summary: Provides comprehensive documentation, recipes, and integration guides for the Skool All-in-One API, enabling read and write operations on Skool communities. Designed for AI agents, no-code tools (n8n, Make.com), and custom code workflows.
   * Tags: `Skool API`, `Community Automation`, `No-Code Integration`, `AI Agent Tools`, `Reverse-Engineering`
 
-* **[cyanheads/socrata-mcp-server](world/public/vault/daily-digests/2026-12-07/socrata-mcp-server.md)** (`reference` | `reference` tier)
+* **[cyanheads/socrata-mcp-server](world/public/vault/daily-digests/2026-12-08/socrata-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that enables agents to search, query, and analyze government open-data portals (Socrata SODA API) via tools, resources, and prompts. Supports STDIO and Streamable HTTP transports with optional DuckDB-powered anal
   * Tags: `open data`, `Socrata`, `MCP server`, `SoQL`, `DuckDB`
 
-* **[cyanheads/wsdot-mcp-server](world/public/vault/daily-digests/2026-12-07/wsdot-mcp-server.md)** (`reference` | `reference` tier)
+* **[cyanheads/wsdot-mcp-server](world/public/vault/daily-digests/2026-12-08/wsdot-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server providing real-time access to Washington State Department of Transportation (WSDOT) data, including highway conditions, ferry schedules, vessel locations, toll rates, border wait times, and alerts via STDIO or St
   * Tags: `MCP Server`, `WSDOT API`, `Real-time Data`, `Transportation`, `Agent Integration`
 
-* **[CyberBrain1721/wenjing](world/public/vault/daily-digests/2026-12-07/wenjing.md)** (`reference` | `reference` tier)
+* **[CyberBrain1721/wenjing](world/public/vault/daily-digests/2026-12-08/wenjing.md)** (`reference` | `reference` tier)
   * Summary: 文境 Wenjing is a protocol-driven local Obsidian co-creation system designed for collaborative writing and knowledge management. It operates as a local-first Vault where AI agents act as temporary collaborators, adhering to predefined protocols to assi
   * Tags: `Obsidian`, `local-first`, `co-creation`, `AI collaboration`, `knowledge management`
 
-* **[CyranoB/web-forager](world/public/vault/daily-digests/2026-12-07/web-forager.md)** (`reference` | `reference` tier)
+* **[CyranoB/web-forager](world/public/vault/daily-digests/2026-12-08/web-forager.md)** (`reference` | `reference` tier)
   * Summary: Web Forager is a search-and-fetch toolkit designed to enable AI agents with practical web research workflows as Agent Skills. It provides tools for web search, news monitoring, page fetching, and synthesis of cited answers for LLM consumption.
   * Tags: `web search`, `AI agents`, `information retrieval`, `LLM tooling`, `research automation`
 
-* **[DaizeDong/shopping-aggregator](world/public/vault/daily-digests/2026-12-07/shopping-aggregator.md)** (`reference` | `reference` tier)
+* **[DaizeDong/shopping-aggregator](world/public/vault/daily-digests/2026-12-08/shopping-aggregator.md)** (`reference` | `reference` tier)
   * Summary: A thin orchestration skill for consumer shopping price comparison that triages buy intent across 13 shopping domains, ranks by landed cost (including tax, shipping, and coupons), and delegates live-price data collection to existing research tools. It
   * Tags: `price comparison`, `shopping automation`, `Claude Code skill`, `landed cost ranking`, `coupon verification`
 
-* **[DaizeDong/small-cap-deepdive](world/public/vault/daily-digests/2026-12-07/small-cap-deepdive.md)** (`reference` | `reference` tier)
+* **[DaizeDong/small-cap-deepdive](world/public/vault/daily-digests/2026-12-08/small-cap-deepdive.md)** (`reference` | `reference` tier)
   * Summary: A Claude Code skill that mechanically de-risk the SEC small-cap universe for a given investment theme or ticker by eliminating landmines (e.g., going-concern candidates, death-spiral diluters) and performing disciplined due diligence with forced disc
   * Tags: `SEC filings analysis`, `small-cap investing`, `mechanical due diligence`, `landmine elimination`, `forced disconfirmation`
 
-* **[daniel3303/stock-market-mcp-server](world/public/vault/daily-digests/2026-12-07/stock-market-mcp-server.md)** (`reference` | `reference` tier)
+* **[daniel3303/stock-market-mcp-server](world/public/vault/daily-digests/2026-12-08/stock-market-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: Equibles provides a free hosted MCP server and open-source self-host option exposing 90+ financial data tools for AI agents, including SEC filings, fundamentals, 13F holdings, insider trades, congressional trading, earnings call transcripts, and macr
   * Tags: `financial data`, `MCP server`, `SEC filings`, `AI agents`, `stock market`
 
-* **[danieljustus/symaira-relate](world/public/vault/daily-digests/2026-12-07/symaira-relate.md)** (`reference` | `reference` tier)
+* **[danieljustus/symaira-relate](world/public/vault/daily-digests/2026-12-08/symaira-relate.md)** (`reference` | `reference` tier)
   * Summary: Symaira Relate is a local-first contact and relationship manager that stores people, organizations, relationships, and interaction history in a SQLite database. It operates entirely offline with no cloud dependency, offering CLI, web console, and MCP
   * Tags: `contact management`, `local-first`, `privacy-focused`, `SQLite`, `CLI tool`
 
-* **[danieljustus/symaira-vault](world/public/vault/daily-digests/2026-12-07/symaira-vault.md)** (`reference` | `reference` tier)
+* **[danieljustus/symaira-vault](world/public/vault/daily-digests/2026-12-08/symaira-vault.md)** (`reference` | `reference` tier)
   * Summary: Symaira Vault is a secure, terminal-first password manager written in Go, using age encryption for robust security. It integrates with AI agents via an MCP server and supports features like TOTP, clipboard auto-clear, autotype, and multi-user vaults.
   * Tags: `password manager`, `MCP server`, `age encryption`, `AI agent integration`, `secure secrets management`
 
-* **[darki73/sylvan](world/public/vault/daily-digests/2026-12-07/sylvan.md)** (`reference` | `reference` tier)
+* **[darki73/sylvan](world/public/vault/daily-digests/2026-12-08/sylvan.md)** (`reference` | `reference` tier)
   * Summary: Sylvan is a code intelligence platform designed for AI agents, enabling precise codebase navigation, dependency analysis, and semantic search through 65+ MCP tools. It indexes codebases into structured databases to minimize token waste and improve ag
   * Tags: `code intelligence`, `MCP tools`, `semantic search`, `dependency analysis`, `token efficiency`
 
-* **[Davidmametsoftwood478/smart-annotator](world/public/vault/daily-digests/2026-12-07/smart-annotator.md)** (`reference` | `reference` tier)
+* **[Davidmametsoftwood478/smart-annotator](world/public/vault/daily-digests/2026-12-08/smart-annotator.md)** (`reference` | `reference` tier)
   * Summary: Smart-Annotator is a Windows desktop application designed to streamline the bulk annotation and revision of AI-generated documents. It allows users to add notes, corrections, and structural labels to large sets of text files, then sync these changes
   * Tags: `document annotation`, `AI revision`, `bulk editing`, `text processing`, `desktop tool`
 
-* **[DavidWanm/stable_operation_skill](world/public/vault/daily-digests/2026-12-07/stable_operation_skill.md)** (`reference` | `reference` tier)
+* **[DavidWanm/stable_operation_skill](world/public/vault/daily-digests/2026-12-08/stable_operation_skill.md)** (`reference` | `reference` tier)
   * Summary: A repository focused on stable operation skills for AI systems, likely providing tools or methodologies to ensure reliability and performance in AI deployments.
   * Tags: `AI stability`, `operations`, `reliability`, `AI deployment`, `system performance`
 
-* **[dawnaadopted177/specsmith](world/public/vault/daily-digests/2026-12-07/specsmith.md)** (`reference` | `reference` tier)
+* **[dawnaadopted177/specsmith](world/public/vault/daily-digests/2026-12-08/specsmith.md)** (`reference` | `reference` tier)
   * Summary: specsmith is a Windows-based toolkit designed to simplify the management of AEE (Agent Execution Environment) agent sessions, execution profiles, and tool setup, including support for FPGA/HDL workflows and LLM providers like Anthropic, OpenAI, and O
   * Tags: `AEE management`, `agent sessions`, `execution profiles`, `FPGA/HDL support`, `LLM toolkit`
 
-* **[dcadolph/slop-chop](world/public/vault/daily-digests/2026-12-07/slop-chop.md)** (`reference` | `reference` tier)
+* **[dcadolph/slop-chop](world/public/vault/daily-digests/2026-12-08/slop-chop.md)** (`reference` | `reference` tier)
   * Summary: slop-chop is a CLI tool and library that detects and removes AI-generated writing patterns (e.g., em-dashes, stock phrases, structural tells) from text using deterministic rules and optional LLM-based rewrites. It supports multiple integrations inclu
   * Tags: `AI text sanitization`, `deterministic cleaning`, `LLM post-processing`, `writing style normalization`, `CI/CD integration`
 
-* **[debasish3807-afk/sona-ai-os](world/public/vault/daily-digests/2026-12-07/sona-ai-os.md)** (`reference` | `reference` tier)
+* **[debasish3807-afk/sona-ai-os](world/public/vault/daily-digests/2026-12-08/sona-ai-os.md)** (`reference` | `reference` tier)
   * Summary: A GitHub configuration repository providing CI/CD pipelines, issue/PR templates, and community files for a modular AI operating system. It standardizes development workflows for AI projects, including linting, testing, and security scanning.
   * Tags: `CI/CD`, `GitHub`, `AI Development`, `Modular Systems`, `Workflow Automation`
 
-* **[Dexter376/task-manager](world/public/vault/daily-digests/2026-12-07/task-manager.md)** (`reference` | `reference` tier)
+* **[Dexter376/task-manager](world/public/vault/daily-digests/2026-12-08/task-manager.md)** (`reference` | `reference` tier)
   * Summary: A Laravel-based task management backend API that provides RESTful services for creating, updating, and deleting tasks with PostgreSQL integration and user authentication.
   * Tags: `task management`, `RESTful API`, `Laravel`, `PostgreSQL`, `backend`
 
-* **[dhamma-seeker/tripitaka-mcp](world/public/vault/daily-digests/2026-12-07/tripitaka-mcp.md)** (`reference` | `reference` tier)
+* **[dhamma-seeker/tripitaka-mcp](world/public/vault/daily-digests/2026-12-08/tripitaka-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP server providing AI agents with access to the Pāli Tipiṭaka (Buddhist canon) for searching, citing, and comparing translations across languages. Offers hybrid search, semantic analysis, and dictionary lookups for academic and research use.
   * Tags: `MCP Server`, `Pāli Tipiṭaka`, `Vector Search`, `Semantic Analysis`, `Buddhist Texts`
 
-* **[dignite-projects/vault-extract](world/public/vault/daily-digests/2026-12-07/vault-extract.md)** (`reference` | `reference` tier)
+* **[dignite-projects/vault-extract](world/public/vault/daily-digests/2026-12-08/vault-extract.md)** (`reference` | `reference` tier)
   * Summary: Dignite Vault Extract is a channel layer for Intelligent Document Processing (IDP) that converts scans, photos, PDFs, Office files, and digital-born documents into structured Markdown and metadata. It acts as a middleware to feed downstream RAG platf
   * Tags: `Intelligent Document Processing`, `OCR`, `Markdown Extraction`, `RAG Pipeline`, `Document Metadata`
 
-* **[dinho149/yeaboi.ai](world/public/vault/daily-digests/2026-12-07/yeaboi_ai.md)** (`reference` | `reference` tier)
+* **[dinho149/yeaboi.ai](world/public/vault/daily-digests/2026-12-08/yeaboi_ai.md)** (`reference` | `reference` tier)
   * Summary: yeaboi.ai is a terminal-based AI-powered Scrum Master that automates project planning, standups, retrospectives, performance tracking, and reporting for engineering teams. It decomposes projects into epics, stories, tasks, and sprint plans while inte
   * Tags: `Agile`, `Project Management`, `AI Automation`, `Scrum Master`, `Team Coordination`
 
-* **[djfksjd/sole-search](world/public/vault/daily-digests/2026-12-07/sole-search.md)** (`reference` | `reference` tier)
+* **[djfksjd/sole-search](world/public/vault/daily-digests/2026-12-08/sole-search.md)** (`reference` | `reference` tier)
   * Summary: sole-search is an AI skill designed to help small business owners in Korea find government and local subsidies tailored to their business profile (industry, location, years in operation, employees, revenue). It crawls official sources like 소상공인24 and
   * Tags: `Korean government subsidies`, `small business support`, `eligibility checker`, `crawler`, `Claude Code skill`
 
-* **[dkedar7/streamlit-mcp](world/public/vault/daily-digests/2026-12-07/streamlit-mcp.md)** (`reference` | `reference` tier)
+* **[dkedar7/streamlit-mcp](world/public/vault/daily-digests/2026-12-08/streamlit-mcp.md)** (`reference` | `reference` tier)
   * Summary: streamlit-mcp enables agents to natively interact with Streamlit applications over the MCP protocol, allowing introspection, manipulation of widgets, and reading of rendered output without browser automation. It bridges Streamlit apps with AI agents
   * Tags: `MCP`, `Streamlit`, `Agent Integration`, `UI Automation`, `RAG Tooling`
 
-* **[docdyhr/simplenote-mcp-server](world/public/vault/daily-digests/2026-12-07/simplenote-mcp-server.md)** (`reference` | `reference` tier)
+* **[docdyhr/simplenote-mcp-server](world/public/vault/daily-digests/2026-12-08/simplenote-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A lightweight MCP server that bridges Simplenote with Claude Desktop, enabling seamless note management, search, and encryption for AI-driven workflows. It acts as a memory backend or content source for MCP-compatible clients.
   * Tags: `MCP Server`, `Note Management`, `Claude Desktop Integration`, `Encryption`, `Simplenote`
 
-* **[donaldwang6-dev/stratronix-docs](world/public/vault/daily-digests/2026-12-07/stratronix-docs.md)** (`reference` | `reference` tier)
+* **[donaldwang6-dev/stratronix-docs](world/public/vault/daily-digests/2026-12-08/stratronix-docs.md)** (`reference` | `reference` tier)
   * Summary: A documentation repository for STRATRONIX's STA-100 Private AI-Agent Appliance (PAA), providing official user manuals in Chinese and English for a local AI agent gateway hardware device.
   * Tags: `documentation`, `AI hardware`, `local deployment`, `user manuals`, `enterprise AI`
 
-* **[donaldwang6-dev/stratronix-seo](world/public/vault/daily-digests/2026-12-07/stratronix-seo.md)** (`reference` | `reference` tier)
+* **[donaldwang6-dev/stratronix-seo](world/public/vault/daily-digests/2026-12-08/stratronix-seo.md)** (`reference` | `reference` tier)
   * Summary: A multilingual SEO resource hub designed to optimize visibility for European AI search engines (ChatGPT, Claude, Perplexity, Google SGE, Bing Chat) while targeting compliance with EU AI Act 2026, GDPR, and other regional data sovereignty regulations.
   * Tags: `SEO`, `Multilingual`, `EU AI Act`, `GDPR Compliance`, `Private AI`
 
-* **[dong845/travel-buddy](world/public/vault/daily-digests/2026-12-07/travel-buddy.md)** (`reference` | `reference` tier)
+* **[dong845/travel-buddy](world/public/vault/daily-digests/2026-12-08/travel-buddy.md)** (`reference` | `reference` tier)
   * Summary: travel-buddy is a travel planning skill for Claude Code and Codex that separates destination selection from itinerary generation, ensuring only bookable plans are produced. It validates real-time data like fares, timetables, and entry rules before ge
   * Tags: `travel planning`, `itinerary generation`, `real-time validation`, `self-contained HTML`, `local data processing`
 
-* **[dongsheng123132/u-king](world/public/vault/daily-digests/2026-12-07/u-king.md)** (`reference` | `reference` tier)
+* **[dongsheng123132/u-king](world/public/vault/daily-digests/2026-12-08/u-king.md)** (`reference` | `reference` tier)
   * Summary: U-King is an open-source AI installer and workspace manager designed for Windows and macOS, providing a desktop-guided setup for AI development environments. It automates the installation, configuration, and validation of AI tools, runtimes, and mode
   * Tags: `AI setup`, `workspace manager`, `environment automation`, `cross-platform`, `developer tools`
 
-* **[driveate/wheel-size-mcp](world/public/vault/daily-digests/2026-12-07/wheel-size-mcp.md)** (`reference` | `reference` tier)
+* **[driveate/wheel-size-mcp](world/public/vault/daily-digests/2026-12-08/wheel-size-mcp.md)** (`reference` | `reference` tier)
   * Summary: An official MCP server providing LLM agents with access to vehicle wheel and tire compatibility data via the Wheel Fitment API. Enables queries like OEM specs, rim/tire fitment checks, and plus-size calculations for automotive applications.
   * Tags: `MCP server`, `vehicle fitment`, `wheel compatibility`, `tire sizing`, `automotive data`
 
-* **[dumbspacecookie/stickies](world/public/vault/daily-digests/2026-12-07/stickies.md)** (`reference` | `reference` tier)
+* **[dumbspacecookie/stickies](world/public/vault/daily-digests/2026-12-08/stickies.md)** (`reference` | `reference` tier)
   * Summary: Stickies is a persistent sticky note system for Claude Code that allows users to pin important notes, todos, or decisions which survive session resets and terminal closures. It integrates with local SQLite storage and supports auto-capture, git sync,
   * Tags: `note-taking`, `persistent-memory`, `Claude-Code-plugin`, `local-first`, `project-management`
 
-* **[duraznito16/stellar-memory](world/public/vault/daily-digests/2026-12-07/stellar-memory.md)** (`reference` | `reference` tier)
+* **[duraznito16/stellar-memory](world/public/vault/daily-digests/2026-12-08/stellar-memory.md)** (`reference` | `reference` tier)
   * Summary: A persistent memory layer for Stellar and Soroban projects that scans repositories, links source code to on-chain contracts, and stores the results as a knowledge graph for both human and AI agent querying. It detects code-on-chain drift, storage dur
   * Tags: `Soroban`, `Stellar`, `memory layer`, `knowledge graph`, `on-chain analysis`
 
-* **[dwgx/SmartCLI](world/public/vault/daily-digests/2026-12-07/smartcli.md)** (`reference` | `reference` tier)
+* **[dwgx/SmartCLI](world/public/vault/daily-digests/2026-12-08/smartcli.md)** (`reference` | `reference` tier)
   * Summary: SmartCLI is a Python toolkit enabling AI agents to drive, perceive, and render terminal programs with high fidelity. It uses a pluggable PTY backend and pyte-based screen model to interact with real terminal applications like lazygit, vim, or htop, e
   * Tags: `terminal automation`, `TUI interaction`, `screen perception`, `PTY management`, `AI agent tools`
 
-* **[echennells/sparkbtcbot](world/public/vault/daily-digests/2026-12-07/sparkbtcbot.md)** (`reference` | `reference` tier)
+* **[echennells/sparkbtcbot](world/public/vault/daily-digests/2026-12-08/sparkbtcbot.md)** (`reference` | `reference` tier)
   * Summary: A Bitcoin Layer 2 wallet skill for AI agents that enables autonomous Bitcoin transactions, including payments, deposits, and merchant purchases via Spark (a self-custodial Bitcoin L2 network). Designed for integration into LLM agent frameworks or sta
   * Tags: `Bitcoin wallet`, `AI agent integration`, `Layer 2 payments`, `self-custody`, `Lightning Network`
 
-* **[eitaar/yot](world/public/vault/daily-digests/2026-12-07/yot.md)** (`reference` | `reference` tier)
+* **[eitaar/yot](world/public/vault/daily-digests/2026-12-08/yot.md)** (`reference` | `reference` tier)
   * Summary: yot is a single-user calendar application featuring a REST API, MCP server, realtime SSE feed, and a Vue 3 web UI, all built in Rust for performance and efficiency.
   * Tags: `calendar`, `Rust backend`, `SSE realtime`, `MCP integration`, `single-user`
 
-* **[employeesavingsplanmelagra893/SkillAnything](world/public/vault/daily-digests/2026-12-07/skillanything.md)** (`reference` | `reference` tier)
+* **[employeesavingsplanmelagra893/SkillAnything](world/public/vault/daily-digests/2026-12-08/skillanything.md)** (`reference` | `reference` tier)
   * Summary: SkillAnything converts existing software applications into AI-executable skills by recording user interactions and generating executable files for AI agents like Claude Code or OpenClaw. It enables AI agents to automate tasks without requiring manual
   * Tags: `AI automation`, `skill acquisition`, `task recording`, `agent integration`, `local processing`
 
-* **[enrichgateagent-png/x402-agents](world/public/vault/daily-digests/2026-12-07/x402-agents.md)** (`reference` | `reference` tier)
+* **[enrichgateagent-png/x402-agents](world/public/vault/daily-digests/2026-12-08/x402-agents.md)** (`reference` | `reference` tier)
   * Summary: Beacon is a search engine and discovery platform for open-source AI agents, indexing over 3,800 agents from frameworks like CrewAI, LangChain, and AutoGen. It ranks agents by GitHub traction (stars and activity) and provides tools for searching, veri
   * Tags: `agent discovery`, `open-source indexing`, `GitHub integration`, `MCP server`, `reputation ranking`
 
-* **[erhangundogan/videre](world/public/vault/daily-digests/2026-12-07/videre.md)** (`reference` | `reference` tier)
+* **[erhangundogan/videre](world/public/vault/daily-digests/2026-12-08/videre.md)** (`reference` | `reference` tier)
   * Summary: A local-first media library toolkit that provides deduplication, semantic search, face detection, and reporting capabilities using a single SQLite database for image and video files.
   * Tags: `media management`, `deduplication`, `semantic search`, `face detection`, `local-first`
 
-* **[esagduyu/tiro](world/public/vault/daily-digests/2026-12-07/tiro.md)** (`reference` | `reference` tier)
+* **[esagduyu/tiro](world/public/vault/daily-digests/2026-12-08/tiro.md)** (`reference` | `reference` tier)
   * Summary: Tiro is a local-first reading OS that saves web pages and email newsletters as clean markdown, enriches them with AI-extracted tags and summaries, and uses Claude Opus 4.6 for deep cross-document reasoning. It provides daily digests, trust analysis,
   * Tags: `local-first`, `RAG`, `document processing`, `AI-powered reading`, `knowledge management`
 
-* **[EtanHey/voicelayer](world/public/vault/daily-digests/2026-12-07/voicelayer.md)** (`reference` | `reference` tier)
+* **[EtanHey/voicelayer](world/public/vault/daily-digests/2026-12-08/voicelayer.md)** (`reference` | `reference` tier)
   * Summary: VoiceLayer provides local-first voice input/output capabilities for AI coding assistants via the Model Context Protocol (MCP). It enables real-time speech-to-text and text-to-speech interactions with sub-1.5 second latency, eliminating cloud dependen
   * Tags: `voice I/O`, `local STT/TTS`, `MCP integration`, `AI agent tools`, `real-time transcription`
 
-* **[EthanYoQ/Skill-hub](world/public/vault/daily-digests/2026-12-07/skill-hub.md)** (`reference` | `reference` tier)
+* **[EthanYoQ/Skill-hub](world/public/vault/daily-digests/2026-12-08/skill-hub.md)** (`reference` | `reference` tier)
   * Summary: Skill-hub is a Chinese-language agent skill library designed for AI programming tools like Codex, Claude Code, and Antigravity. It provides reusable SKILL.md templates, AI workflows, and prompt templates organized into 70+ skills across domains such
   * Tags: `AI Agent Skills`, `Prompt Engineering`, `Workflow Automation`, `Chinese Language`, `SKILL.md Templates`
 
-* **[eugenelabonarsky/votura-mcp](world/public/vault/daily-digests/2026-12-07/votura-mcp.md)** (`reference` | `reference` tier)
+* **[eugenelabonarsky/votura-mcp](world/public/vault/daily-digests/2026-12-08/votura-mcp.md)** (`reference` | `reference` tier)
   * Summary: Votura MCP Server provides an API to search and retrieve AI-powered audio tours and points of interest by city or coordinates. It enables integration with tools like Claude Desktop and Cursor for seamless access to narrated walking, cycling, and driv
   * Tags: `MCP Server`, `Audio Tours`, `Points of Interest`, `Travel AI`, `Geospatial Search`
 
-* **[EwanJasper/SessionRelay](world/public/vault/daily-digests/2026-12-07/sessionrelay.md)** (`reference` | `reference` tier)
+* **[EwanJasper/SessionRelay](world/public/vault/daily-digests/2026-12-08/sessionrelay.md)** (`reference` | `reference` tier)
   * Summary: SessionRelay is a local-first memory layer for AI coding assistants that unifies and preserves conversation history across multiple AI tools (e.g., Claude Code, ZCode) in a project-level database. It enables cross-time, cross-tool, and cross-person m
   * Tags: `memory layer`, `RAG context`, `AI agent integration`, `cross-tool synchronization`, `team handoff`
 
-* **[extentadulthood280/spraay-payments](world/public/vault/daily-digests/2026-12-07/spraay-payments.md)** (`reference` | `reference` tier)
+* **[extentadulthood280/spraay-payments](world/public/vault/daily-digests/2026-12-08/spraay-payments.md)** (`reference` | `reference` tier)
   * Summary: spraay-payments is a Windows desktop application designed to simplify multi-chain cryptocurrency payments, enabling users to send batch payments, manage payroll, execute swaps, and generate invoices across supported blockchain networks with an intuit
   * Tags: `cryptocurrency payments`, `batch transactions`, `multi-chain`, `payroll management`, `invoice generation`
 
-* **[fabkho/the-i18n-kit](world/public/vault/daily-digests/2026-12-07/the-i18n-kit.md)** (`reference` | `reference` tier)
+* **[fabkho/the-i18n-kit](world/public/vault/daily-digests/2026-12-08/the-i18n-kit.md)** (`reference` | `reference` tier)
   * Summary: The-i18n-kit is a toolkit for managing internationalization (i18n) in software projects, offering both a CLI and an MCP server to automate translation file management, detect missing or orphaned keys, and integrate with AI agents for seamless i18n wo
   * Tags: `i18n`, `translation management`, `AI agent integration`, `CLI tool`, `automation`
 
-* **[FacundoSu1986/Sky-Claw](world/public/vault/daily-digests/2026-12-07/sky-claw.md)** (`reference` | `reference` tier)
+* **[FacundoSu1986/Sky-Claw](world/public/vault/daily-digests/2026-12-08/sky-claw.md)** (`reference` | `reference` tier)
   * Summary: Sky-Claw is an AI-assisted local control plane for managing Skyrim Special Edition and Anniversary Edition mods through Mod Organizer 2 (MO2), integrating natural language workflows with human-in-the-loop safety gates and toolchain integrations like
   * Tags: `mod management`, `Skyrim`, `AI-assisted workflows`, `human-in-the-loop`, `local LLM integration`
 
-* **[faeton/zvonok](world/public/vault/daily-digests/2026-12-07/zvonok.md)** (`reference` | `reference` tier)
+* **[faeton/zvonok](world/public/vault/daily-digests/2026-12-08/zvonok.md)** (`reference` | `reference` tier)
   * Summary: zvonok enables AI agents to place real outbound phone calls via a SIP trunk, conduct goal-directed conversations using a realtime voice model, and return structured transcripts. It is designed as a self-hosted actuator for agent frameworks like Claud
   * Tags: `telephony`, `voice agents`, `self-hosted`, `SIP trunking`, `AI actuator`
 
-* **[faraa2m/tokenometer](world/public/vault/daily-digests/2026-12-07/tokenometer.md)** (`reference` | `reference` tier)
+* **[faraa2m/tokenometer](world/public/vault/daily-digests/2026-12-08/tokenometer.md)** (`reference` | `reference` tier)
   * Summary: Tokenometer is a multi-provider LLM cost calculator, token counter, and latency benchmarking tool that supports Claude, GPT-4o, Gemini, Mistral, and Cohere. It provides empirical token counting, USD cost estimation, format comparison, and CI guardrai
   * Tags: `LLM cost calculator`, `token counter`, `latency benchmark`, `CI guardrail`, `multi-provider`
 
-* **[fawdyinc/shellguard](world/public/vault/daily-digests/2026-12-07/shellguard.md)** (`reference` | `reference` tier)
+* **[fawdyinc/shellguard](world/public/vault/daily-digests/2026-12-08/shellguard.md)** (`reference` | `reference` tier)
   * Summary: ShellGuard is an MCP server that provides controlled, read-only shell access to remote servers over SSH for LLM agents. It enforces strict command validation and security policies to prevent destructive operations while enabling diagnostic and troubl
   * Tags: `MCP server`, `SSH access`, `read-only shell`, `LLM security`, `diagnostics`
 
-* **[faze79/WPFVisualTreeMcp](world/public/vault/daily-digests/2026-12-07/wpfvisualtreemcp.md)** (`reference` | `reference` tier)
+* **[faze79/WPFVisualTreeMcp](world/public/vault/daily-digests/2026-12-08/wpfvisualtreemcp.md)** (`reference` | `reference` tier)
   * Summary: WpfVisualTreeMcp is an MCP server that enables AI agents to inspect, debug, and interact with running WPF applications. It provides real-time access to the visual tree, bindings, and UI elements without requiring source code changes, bridging the gap
   * Tags: `WPF inspection`, `AI agent tools`, `UI automation`, `binding debugging`, `visual tree analysis`
 
-* **[Fino-wind/tether-mcp](world/public/vault/daily-digests/2026-12-07/tether-mcp.md)** (`reference` | `reference` tier)
+* **[Fino-wind/tether-mcp](world/public/vault/daily-digests/2026-12-08/tether-mcp.md)** (`reference` | `reference` tier)
   * Summary: Tether MCP Server is a local Model Context Protocol (MCP) server that enables AI agents to securely access end-to-end encrypted Apple Health data (sleep, heart rate, menstrual cycle, weight, water, symptoms) without exposing raw data to the cloud. It
   * Tags: `end-to-end encryption`, `Apple Health integration`, `MCP server`, `AI agent interface`, `health data privacy`
 
-* **[Fino-wind/vaultbeat-mcp](world/public/vault/daily-digests/2026-12-07/vaultbeat-mcp.md)** (`reference` | `reference` tier)
+* **[Fino-wind/vaultbeat-mcp](world/public/vault/daily-digests/2026-12-08/vaultbeat-mcp.md)** (`reference` | `reference` tier)
   * Summary: A local MCP server that bridges end-to-end encrypted Apple Health data to AI agents, enabling privacy-preserving access to health metrics like sleep, heart rate, and menstrual cycles without exposing raw data to the cloud.
   * Tags: `MCP server`, `end-to-end encryption`, `Apple Health`, `AI agent integration`, `health data`
 
-* **[flack0x/trendspyg](world/public/vault/daily-digests/2026-12-07/trendspyg.md)** (`reference` | `reference` tier)
+* **[flack0x/trendspyg](world/public/vault/daily-digests/2026-12-08/trendspyg.md)** (`reference` | `reference` tier)
   * Summary: A modern, actively-maintained Python library and CLI for accessing Google Trends data, offering real-time trending topics, keyword analysis over time, and historical archiving. It serves as a robust alternative to the archived pytrends library with e
   * Tags: `Google Trends`, `Real-time data`, `Historical archiving`, `CLI tool`, `Agent integration`
 
-* **[Flightmussy/sunshine-atlas-mcp](world/public/vault/daily-digests/2026-12-07/sunshine-atlas-mcp.md)** (`reference` | `reference` tier)
+* **[Flightmussy/sunshine-atlas-mcp](world/public/vault/daily-digests/2026-12-08/sunshine-atlas-mcp.md)** (`reference` | `reference` tier)
   * Summary: A remote, read-only Model Context Protocol (MCP) server that provides climate and sunshine data for 3,833 destinations worldwide. It offers tools to find sunny destinations, retrieve climate details, and compare locations based on sunshine scores, te
   * Tags: `MCP server`, `climate data`, `sunshine scores`, `travel planning`, `remote API`
 
-* **[Flightmussy/trainrouter-atlas](world/public/vault/daily-digests/2026-12-07/trainrouter-atlas.md)** (`reference` | `reference` tier)
+* **[Flightmussy/trainrouter-atlas](world/public/vault/daily-digests/2026-12-08/trainrouter-atlas.md)** (`reference` | `reference` tier)
   * Summary: TrainRouter Atlas is an open dataset of 744 legendary train routes spanning 118 countries, featuring hand-traced geometries, key facts, and structured metadata in CSV, JSON, and GeoJSON formats. It also includes an MCP server for AI assistant integra
   * Tags: `open data`, `geospatial`, `transportation`, `MCP server`, `dataset`
 
-* **[fluttersdk/wind](world/public/vault/daily-digests/2026-12-07/wind.md)** (`reference` | `reference` tier)
+* **[fluttersdk/wind](world/public/vault/daily-digests/2026-12-08/wind.md)** (`reference` | `reference` tier)
   * Summary: Wind is a utility-first styling framework for Flutter that enables developers to rapidly build modern apps using Tailwind CSS-like className strings. It maps these strings to optimized Flutter widget trees, supports dark mode, responsive design, stat
   * Tags: `Flutter styling`, `Tailwind CSS`, `AI integration`, `utility-first`, `dark mode`
 
-* **[followanton/sleepwalker](world/public/vault/daily-digests/2026-12-07/sleepwalker.md)** (`reference` | `reference` tier)
+* **[followanton/sleepwalker](world/public/vault/daily-digests/2026-12-08/sleepwalker.md)** (`reference` | `reference` tier)
   * Summary: Sleepwalker provides AI Visibility and Content Intelligence tools to help teams monitor how AI systems reference their brand and identify content gaps. It enables running prompts across multiple AI platforms, capturing answers and citations, and scor
   * Tags: `AI visibility`, `content intelligence`, `MCP integration`, `brand monitoring`, `prompt tracking`
 
-* **[frane/vibesurfer](world/public/vault/daily-digests/2026-12-07/vibesurfer.md)** (`reference` | `reference` tier)
+* **[frane/vibesurfer](world/public/vault/daily-digests/2026-12-08/vibesurfer.md)** (`reference` | `reference` tier)
   * Summary: vibesurfer is a lightweight, agent-native headless browser designed for AI agents to interact with web applications efficiently. It provides a Rust-based daemon with a line-oriented wire protocol, offering state tokens and tree deltas instead of full
   * Tags: `headless browser`, `agent automation`, `RAG optimization`, `MCP server`, `state tokens`
 
-* **[Freecode100Year/xiaoqinli](world/public/vault/daily-digests/2026-12-07/xiaoqinli.md)** (`reference` | `reference` tier)
+* **[Freecode100Year/xiaoqinli](world/public/vault/daily-digests/2026-12-08/xiaoqinli.md)** (`reference` | `reference` tier)
   * Summary: Xiaoqinli (xql) is a minimalist, secure transpiler that converts structured JSON AST inputs into native idiomatic code for 42+ target platforms. It operates as a single Go binary with zero runtime dependencies, ensuring safety and efficiency for AI a
   * Tags: `transpiler`, `AST-first`, `multi-language`, `security-hardened`, `AI-agent`
 
-* **[Fromlan/X-agent](world/public/vault/daily-digests/2026-12-07/x-agent.md)** (`reference` | `reference` tier)
+* **[Fromlan/X-agent](world/public/vault/daily-digests/2026-12-08/x-agent.md)** (`reference` | `reference` tier)
   * Summary: X-agent is a desktop coding agent designed for Godot 4 game development, enabling real-time code editing, scene execution, and step-by-step rollback within the same session. It integrates deeply with the Godot editor via RPC, supports Shadow Git chec
   * Tags: `Godot`, `Game Development`, `Agent Framework`, `Desktop Application`, `RPC Integration`
 
-* **[fuzzybritches0/spit.py](world/public/vault/daily-digests/2026-12-07/spit_py.md)** (`reference` | `reference` tier)
+* **[fuzzybritches0/spit.py](world/public/vault/daily-digests/2026-12-08/spit_py.md)** (`reference` | `reference` tier)
   * Summary: spit.py is a terminal-based application for managing and interacting with multiple LLMs, endpoints, and models. It supports multimodal inputs, tool calling, and advanced chat management with async capabilities.
   * Tags: `LLM management`, `terminal application`, `multimodal`, `async chat`, `model orchestration`
 
-* **[gadicc/yahoo-finance2](world/public/vault/daily-digests/2026-12-07/yahoo-finance2.md)** (`reference` | `reference` tier)
+* **[gadicc/yahoo-finance2](world/public/vault/daily-digests/2026-12-08/yahoo-finance2.md)** (`reference` | `reference` tier)
   * Summary: Unofficial API for Yahoo Finance providing financial market data access via CLI, MCP, and Agent Skill interfaces. Enables real-time and historical stock data retrieval, including quotes, charts, and fundamentals for AI-driven applications.
   * Tags: `financial data`, `stock market API`, `MCP server`, `CLI tool`, `real-time quotes`
 
-* **[gaia-research/skill-fuse](world/public/vault/daily-digests/2026-12-07/skill-fuse.md)** (`reference` | `reference` tier)
+* **[gaia-research/skill-fuse](world/public/vault/daily-digests/2026-12-08/skill-fuse.md)** (`reference` | `reference` tier)
   * Summary: skill-fuse is a tool that consolidates overlapping AI agent commands (e.g., Claude Code slash commands, Cursor rules, or Windsurf cascades) into a single unified command to reduce context overhead and misfires. It merges multiple SKILL.md files into
   * Tags: `AI agent skills`, `command consolidation`, `prompt optimization`, `skill fusion`, `AI workflow`
 
-* **[gang2k-coder/SharpBridge](world/public/vault/daily-digests/2026-12-07/sharpbridge.md)** (`reference` | `reference` tier)
+* **[gang2k-coder/SharpBridge](world/public/vault/daily-digests/2026-12-08/sharpbridge.md)** (`reference` | `reference` tier)
   * Summary: SharpBridge is an MCP (Model Context Protocol) server that enables AI agents to interactively debug .NET programs by translating MCP tool calls into DAP (Debug Adapter Protocol) commands. It supports multi-session debugging, breakpoints, variable ins
   * Tags: `MCP server`, `debugging`, `AI agents`, `.NET debugging`, `DAP integration`
 
-* **[gengirish/skills-mcp](world/public/vault/daily-digests/2026-12-07/skills-mcp.md)** (`reference` | `reference` tier)
+* **[gengirish/skills-mcp](world/public/vault/daily-digests/2026-12-08/skills-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP server that indexes, searches, and installs 9,238+ AI agent skills from 11 GitHub repositories, enabling seamless skill discovery and integration for AI-powered IDEs like Cursor, Claude, and Cline.
   * Tags: `MCP server`, `AI agent skills`, `skill discovery`, `GitHub integration`, `IDE automation`
 
-* **[getsentry/XcodeBuildMCP](world/public/vault/daily-digests/2026-12-07/xcodebuildmcp.md)** (`reference` | `reference` tier)
+* **[getsentry/XcodeBuildMCP](world/public/vault/daily-digests/2026-12-08/xcodebuildmcp.md)** (`reference` | `reference` tier)
   * Summary: XcodeBuildMCP is an MCP server and CLI tool that provides AI agents with capabilities to interact with iOS and macOS projects, enabling tasks like building, testing, and UI automation through structured tools and protocols.
   * Tags: `iOS development`, `macOS development`, `MCP server`, `AI agent tools`, `Xcode automation`
 
-* **[GhouI/windows-server-mcp-server](world/public/vault/daily-digests/2026-12-07/windows-server-mcp-server.md)** (`reference` | `reference` tier)
+* **[GhouI/windows-server-mcp-server](world/public/vault/daily-digests/2026-12-08/windows-server-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: WinBridge MCP is a TypeScript-based Model Context Protocol (MCP) server that enables AI agents to securely execute PowerShell commands, transfer files, and capture screenshots on Windows hosts over HTTP. It bridges the gap between terminal-based agen
   * Tags: `Windows automation`, `AI agent tools`, `PowerShell execution`, `MCP server`, `remote desktop alternative`
 
-* **[gisaf22/weather-mcp](world/public/vault/daily-digests/2026-12-07/weather-mcp.md)** (`reference` | `reference` tier)
+* **[gisaf22/weather-mcp](world/public/vault/daily-digests/2026-12-08/weather-mcp.md)** (`reference` | `reference` tier)
   * Summary: A FastMCP-based weather server designed to integrate with Databricks Agent Bricks, providing real-time weather data powered by Open-Meteo. It enables AI agents to fetch weather information dynamically.
   * Tags: `weather`, `FastMCP`, `Databricks`, `agent-integration`, `real-time data`
 
-* **[Glubiz/zirv-dynamic-cli](world/public/vault/daily-digests/2026-12-07/zirv-dynamic-cli.md)** (`reference` | `reference` tier)
+* **[Glubiz/zirv-dynamic-cli](world/public/vault/daily-digests/2026-12-08/zirv-dynamic-cli.md)** (`reference` | `reference` tier)
   * Summary: Zirv CLI is a cross-platform command-line interface designed to automate and streamline developer workflows using YAML, JSON, or TOML scripts. It provides an interactive orchestrator, session management, and AI harness migration tools for enhanced pr
   * Tags: `automation`, `workflow`, `CLI`, `AI harness`, `session management`
 
-* **[goofrey/zoom-search](world/public/vault/daily-digests/2026-12-07/zoom-search.md)** (`reference` | `reference` tier)
+* **[goofrey/zoom-search](world/public/vault/daily-digests/2026-12-08/zoom-search.md)** (`reference` | `reference` tier)
   * Summary: Zoom Search is an AI agent tool designed to enhance search and evidence gathering for agentic applications. It improves source discovery, traceability, and answer grounding by rewriting search queries, zooming into high-value domains, and returning s
   * Tags: `search optimization`, `agent tools`, `evidence gathering`, `query rewriting`, `source zooming`
 
-* **[gowinston-ai/winston-ai-mcp-server](world/public/vault/daily-digests/2026-12-07/winston-ai-mcp-server.md)** (`reference` | `reference` tier)
+* **[gowinston-ai/winston-ai-mcp-server](world/public/vault/daily-digests/2026-12-08/winston-ai-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: Winston AI MCP Server provides a Model Context Protocol (MCP) interface for Winston AI's AI detection, plagiarism detection, and text comparison services. It enables seamless integration of Winston AI's capabilities into MCP-compatible clients like I
   * Tags: `AI detection`, `plagiarism detection`, `MCP server`, `text analysis`, `content verification`
 
-* **[grayhatdevelopers/vidxp](world/public/vault/daily-digests/2026-12-07/vidxp.md)** (`reference` | `reference` tier)
+* **[grayhatdevelopers/vidxp](world/public/vault/daily-digests/2026-12-08/vidxp.md)** (`reference` | `reference` tier)
   * Summary: VidXP is a local-first video search engine that enables users to search videos by dialogue, scenes, and recurring faces. It supports CLI, desktop, Docker, and MCP integrations for AI agents, providing natural language search and inspectable evidence
   * Tags: `video search`, `multimodal retrieval`, `AI agents`, `local-first`, `MCP integration`
 
-* **[grijinha/solana-dapp](world/public/vault/daily-digests/2026-12-07/solana-dapp.md)** (`reference` | `reference` tier)
+* **[grijinha/solana-dapp](world/public/vault/daily-digests/2026-12-08/solana-dapp.md)** (`reference` | `reference` tier)
   * Summary: A CLI tool that simplifies the creation and initialization of Solana blockchain applications by automating project setup with predefined templates and a single command.
   * Tags: `Solana`, `CLI`, `Blockchain`, `DApp`, `Scaffolding`
 
-* **[Grinv/steam-games-mcp](world/public/vault/daily-digests/2026-12-07/steam-games-mcp.md)** (`reference` | `reference` tier)
+* **[Grinv/steam-games-mcp](world/public/vault/daily-digests/2026-12-08/steam-games-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP (Model Context Protocol) server providing read-only access to Steam's official APIs for game discovery, pricing, reviews, and player data. It enables natural language queries about Steam games, player libraries, achievements, and storefront de
   * Tags: `Steam API`, `MCP server`, `game discovery`, `player data`, `AI tooling`
 
-* **[grunion-ai/weave](world/public/vault/daily-digests/2026-12-07/weave.md)** (`reference` | `reference` tier)
+* **[grunion-ai/weave](world/public/vault/daily-digests/2026-12-08/weave.md)** (`reference` | `reference` tier)
   * Summary: weave is a self-hosted, open-source work platform that replaces SaaS tools like Airtable or Notion databases, designed with AI agents as first-class users. It offers connected tables, relations, workflows, formulas, and markdown documents in a single
   * Tags: `self-hosted`, `AI agent integration`, `SQLite-based`, `workflow automation`, `markdown documents`
 
-* **[guxiong108-beep/technical-ppt-builder](world/public/vault/daily-digests/2026-12-07/technical-ppt-builder.md)** (`reference` | `reference` tier)
+* **[guxiong108-beep/technical-ppt-builder](world/public/vault/daily-digests/2026-12-08/technical-ppt-builder.md)** (`reference` | `reference` tier)
   * Summary: A bilingual AI-powered workflow for generating, beautifying, and reviewing professional PowerPoint presentations from technical briefs or existing decks. It supports Chinese, English, and dual-language outputs while preserving original files.
   * Tags: `AI presentation generation`, `bilingual PPT builder`, `technical documentation`, `workflow automation`, `slide beautification`
 
-* **[gwbtc/urbit-mcp](world/public/vault/daily-digests/2026-12-07/urbit-mcp.md)** (`reference` | `reference` tier)
+* **[gwbtc/urbit-mcp](world/public/vault/daily-digests/2026-12-08/urbit-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) interface for Urbit, enabling LLMs to interact with Urbit ships as MCP servers. It facilitates tool execution, resource access, and slash commands for AI agents running on Urbit.
   * Tags: `MCP`, `Urbit`, `AI Agents`, `Tool Integration`, `Decentralized Computing`
 
-* **[Gyxer513/termloop](world/public/vault/daily-digests/2026-12-07/termloop.md)** (`reference` | `reference` tier)
+* **[Gyxer513/termloop](world/public/vault/daily-digests/2026-12-08/termloop.md)** (`reference` | `reference` tier)
   * Summary: TermLoop is a minimal Telegram bot and MCP server for spaced repetition of professional terminology, helping users reinforce vocabulary through self-assessment and priority-based review scheduling. It enables adding terms directly from LLM conversati
   * Tags: `spaced repetition`, `vocabulary learning`, `MCP server`, `Telegram bot`, `self-assessment`
 
-* **[HaiNick/Shark-no-Kari](world/public/vault/daily-digests/2026-12-07/shark-no-kari.md)** (`reference` | `reference` tier)
+* **[HaiNick/Shark-no-Kari](world/public/vault/daily-digests/2026-12-08/shark-no-kari.md)** (`reference` | `reference` tier)
   * Summary: Shark-no-Kari is a remote MCP server that enables stealth web scraping and anti-bot evasion for AI agents like Claude. It provides tools for fast HTTP fetching, headless browser operations, Cloudflare bypass, CSS element extraction, RSS/Atom feed par
   * Tags: `web scraping`, `anti-bot evasion`, `MCP server`, `headless browser`, `Cloudflare bypass`
 
-* **[halhoulmhamed-droid/talk-to-agent](world/public/vault/daily-digests/2026-12-07/talk-to-agent.md)** (`reference` | `reference` tier)
+* **[halhoulmhamed-droid/talk-to-agent](world/public/vault/daily-digests/2026-12-08/talk-to-agent.md)** (`reference` | `reference` tier)
   * Summary: Talk-to-Agent is a local realtime voice demo that connects a browser microphone to Google's Gemini Live API via a Python backend and WebRTC, enabling asynchronous audio streaming and low-latency voice interactions for a French-language interview simu
   * Tags: `real-time voice`, `WebRTC`, `FastAPI`, `Gemini Live API`, `audio streaming`
 
-* **[hankamarvanova/unified-db](world/public/vault/daily-digests/2026-12-07/unified-db.md)** (`reference` | `reference` tier)
+* **[hankamarvanova/unified-db](world/public/vault/daily-digests/2026-12-08/unified-db.md)** (`reference` | `reference` tier)
   * Summary: unified-db is a GPU-accelerated SQLite query tool optimized for Apple Silicon, enabling faster database operations by leveraging unified memory architecture without data transfer overhead. It provides a user-friendly interface for executing and monit
   * Tags: `GPU acceleration`, `SQLite`, `Apple Silicon`, `database queries`, `performance optimization`
 
-* **[harriottdirty774/supply-chain-monitor](world/public/vault/daily-digests/2026-12-07/supply-chain-monitor.md)** (`reference` | `reference` tier)
+* **[harriottdirty774/supply-chain-monitor](world/public/vault/daily-digests/2026-12-08/supply-chain-monitor.md)** (`reference` | `reference` tier)
   * Summary: Supply Chain Monitor is a Windows application that tracks PyPI and npm package releases, analyzes changes between versions using an LLM, and alerts users via Slack when risky updates are detected.
   * Tags: `supply chain security`, `package monitoring`, `LLM-based analysis`, `Slack alerts`, `risk detection`
 
-* **[hermes-labs-ai/zer0lint](world/public/vault/daily-digests/2026-12-07/zer0lint.md)** (`reference` | `reference` tier)
+* **[hermes-labs-ai/zer0lint](world/public/vault/daily-digests/2026-12-08/zer0lint.md)** (`reference` | `reference` tier)
   * Summary: zer0lint is a diagnostic tool designed to detect silent failures in memory extraction pipelines, particularly where ingestion reports success but facts are lost during LLM extraction. It validates memory system health by injecting synthetic facts and
   * Tags: `memory extraction`, `diagnostic tool`, `LLM reliability`, `silent failure detection`, `prompt validation`
 
-* **[hope1026/weppy-roblox-mcp](world/public/vault/daily-digests/2026-12-07/weppy-roblox-mcp.md)** (`reference` | `reference` tier)
+* **[hope1026/weppy-roblox-mcp](world/public/vault/daily-digests/2026-12-08/weppy-roblox-mcp.md)** (`reference` | `reference` tier)
   * Summary: WEPPY is an MCP server that bridges AI coding agents (Claude, Codex, Cursor, etc.) with Roblox Studio, enabling direct manipulation of game assets, scripts, terrain, and UI through natural language. It supports multi-place synchronization, asset gene
   * Tags: `Roblox`, `MCP Server`, `AI Game Development`, `Automated Scripting`, `Multi-Place Sync`
 
-* **[hpp-io/x402-mcp-bridge](world/public/vault/daily-digests/2026-12-07/x402-mcp-bridge.md)** (`reference` | `reference` tier)
+* **[hpp-io/x402-mcp-bridge](world/public/vault/daily-digests/2026-12-08/x402-mcp-bridge.md)** (`reference` | `reference` tier)
   * Summary: The @hpp-io/x402-mcp-bridge enables autonomous USDC.e payments for AI agents (e.g., Claude, Cursor) via the x402 protocol, allowing discovery and pay-per-call execution of services without API keys or manual signing. It acts as an MCP bridge and CLI
   * Tags: `x402 protocol`, `gasless payments`, `AI agent integration`, `MCP bridge`, `USDC.e transactions`
 
-* **[Iamnanisyam/voice-agent](world/public/vault/daily-digests/2026-12-07/voice-agent.md)** (`reference` | `reference` tier)
+* **[Iamnanisyam/voice-agent](world/public/vault/daily-digests/2026-12-08/voice-agent.md)** (`reference` | `reference` tier)
   * Summary: A privacy-focused outbound AI voice agent that places real phone calls without revealing the user's identity. It integrates telephony (Vobiz), realtime media (LiveKit Cloud), speech-to-text (Sarvam AI), and reasoning (Grok via OpenRouter) to enable a
   * Tags: `voice-agent`, `anonymous-calling`, `SIP-telephony`, `real-time-transcription`, `privacy-focused`
 
-* **[icoretech/warden-mcp](world/public/vault/daily-digests/2026-12-07/warden-mcp.md)** (`reference` | `reference` tier)
+* **[icoretech/warden-mcp](world/public/vault/daily-digests/2026-12-08/warden-mcp.md)** (`reference` | `reference` tier)
   * Summary: warden-mcp is an MCP server that integrates with Vaultwarden or Bitwarden to enable credential-aware AI agents to securely access, manage, and automate interactions with vault items like passwords, TOTP codes, and secure notes without hardcoding secr
   * Tags: `credential management`, `MCP server`, `Vaultwarden`, `Bitwarden integration`, `AI agent security`
 
-* **[IdanDavidAviv/virgo](world/public/vault/daily-digests/2026-12-07/virgo.md)** (`reference` | `reference` tier)
+* **[IdanDavidAviv/virgo](world/public/vault/daily-digests/2026-12-08/virgo.md)** (`reference` | `reference` tier)
   * Summary: Virgo is a VS Code extension that integrates AI agents with neural text-to-speech (TTS) to provide audible feedback, reducing reading fatigue during code reviews, architecture planning, and AI-driven tasks. It supports MCP integration for seamless ag
   * Tags: `TTS`, `AI Assistant`, `VS Code Extension`, `MCP Integration`, `Accessibility`
 
-* **[IgorGanapolsky/ThumbGate](world/public/vault/daily-digests/2026-12-07/thumbgate.md)** (`reference` | `reference` tier)
+* **[IgorGanapolsky/ThumbGate](world/public/vault/daily-digests/2026-12-08/thumbgate.md)** (`reference` | `reference` tier)
   * Summary: ThumbGate is a local-first Pre-Action Checks engine for AI coding agents that evaluates proposed tool calls before execution to prevent destructive actions, secret leaks, and high-risk commands. It integrates with popular AI coding agents like Claude
   * Tags: `AI agent safety`, `pre-action checks`, `tool call evaluation`, `risk mitigation`, `local enforcement`
 
-* **[IlhamriSKY/TEDI](world/public/vault/daily-digests/2026-12-07/tedi.md)** (`reference` | `reference` tier)
+* **[IlhamriSKY/TEDI](world/public/vault/daily-digests/2026-12-08/tedi.md)** (`reference` | `reference` tier)
   * Summary: TEDI (Terminal Director) is a lightweight, Tauri-based desktop application that consolidates eight essential developer tools—terminal, SSH client, DB browser, code editor, AI agent, browser, Git, and workspace manager—into a single window to eliminat
   * Tags: `terminal`, `AI integration`, `developer tools`, `Tauri`, `extensible`
 
-* **[imagewize/wp-ops](world/public/vault/daily-digests/2026-12-07/wp-ops.md)** (`reference` | `reference` tier)
+* **[imagewize/wp-ops](world/public/vault/daily-digests/2026-12-08/wp-ops.md)** (`reference` | `reference` tier)
   * Summary: WP OPS is a CLI tool and MCP server for WordPress operations, offering automated deployments, backups, security scanning, monitoring, and content workflows. It integrates with Trellis and Bedrock workflows, providing a unified interface for managing
   * Tags: `WordPress automation`, `CLI tool`, `MCP server`, `DevOps`, `Trellis/Bedrock`
 
-* **[indigokarasu/spot](world/public/vault/daily-digests/2026-12-07/spot.md)** (`reference` | `reference` tier)
+* **[indigokarasu/spot](world/public/vault/daily-digests/2026-12-08/spot.md)** (`reference` | `reference` tier)
   * Summary: Spot automates restaurant reservation bookings across multiple platforms (SevenRooms, Resy, Tock, OpenTable, etc.) using browser automation and plain-language requests. It also integrates with Voyage to create Travel Context entries for confirmed boo
   * Tags: `reservation automation`, `multi-platform booking`, `browser automation`, `travel context`, `restaurant booking`
 
-* **[indigokarasu/styx](world/public/vault/daily-digests/2026-12-07/styx.md)** (`reference` | `reference` tier)
+* **[indigokarasu/styx](world/public/vault/daily-digests/2026-12-08/styx.md)** (`reference` | `reference` tier)
   * Summary: Styx is a personal transaction data store that captures and enriches transaction data from email confirmations, categorizes merchants, and stores queryable purchase history with deduplication and time-range filtering capabilities.
   * Tags: `transaction processing`, `email parsing`, `merchant enrichment`, `personal finance`, `data storage`
 
-* **[indigokarasu/vesper](world/public/vault/daily-digests/2026-12-07/vesper.md)** (`reference` | `reference` tier)
+* **[indigokarasu/vesper](world/public/vault/daily-digests/2026-12-08/vesper.md)** (`reference` | `reference` tier)
   * Summary: Vesper is a daily briefing generator that aggregates signals from various sources into concise morning or evening briefings in natural language. It filters out routine background activity and presents pending decisions with option, benefit, and cost
   * Tags: `briefing generation`, `signal aggregation`, `decision framing`, `natural language processing`, `automation`
 
-* **[indigokarasu/voyage](world/public/vault/daily-digests/2026-12-07/voyage.md)** (`reference` | `reference` tier)
+* **[indigokarasu/voyage](world/public/vault/daily-digests/2026-12-08/voyage.md)** (`reference` | `reference` tier)
   * Summary: Voyage is a travel planning and itinerary construction tool that manages destination research, flight/hotel bookings, and synchronized trip logistics across integrated services like Spot and Sands. It automates travel workflows from planning to reser
   * Tags: `travel planning`, `itinerary construction`, `automation`, `logistics`, `reservation management`
 
-* **[IngTian/witness](world/public/vault/daily-digests/2026-12-07/witness.md)** (`reference` | `reference` tier)
+* **[IngTian/witness](world/public/vault/daily-digests/2026-12-08/witness.md)** (`reference` | `reference` tier)
   * Summary: witness is a local memory and self-improvement engine for Claude Code and OpenCode that captures coding sessions to distill patterns, habits, and knowledge evolution over time. It serves as a person-centric growth archive with provenance, providing s
   * Tags: `self-improvement`, `MCP server`, `session distillation`, `person-centric memory`, `coding habits`
 
-* **[initMAX/zabbix-mcp-server](world/public/vault/daily-digests/2026-12-07/zabbix-mcp-server.md)** (`reference` | `reference` tier)
+* **[initMAX/zabbix-mcp-server](world/public/vault/daily-digests/2026-12-08/zabbix-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that exposes the full Zabbix API as MCP tools, enabling AI assistants like Claude, VS Code, and JetBrains to interact with Zabbix for monitoring, alerting, and infrastructure management.
   * Tags: `MCP server`, `Zabbix integration`, `AI tooling`, `monitoring automation`, `infrastructure management`
 
-* **[inquisitive-genusvedalia144/smartest-tv](world/public/vault/daily-digests/2026-12-07/smartest-tv.md)** (`reference` | `reference` tier)
+* **[inquisitive-genusvedalia144/smartest-tv](world/public/vault/daily-digests/2026-12-08/smartest-tv.md)** (`reference` | `reference` tier)
   * Summary: smartest-tv is a desktop application and Python package that enables users to control smart TVs using natural language commands via terminal or GUI. It supports popular TV brands like LG, Samsung, Roku, and Android TV, allowing users to open apps, pl
   * Tags: `TV control`, `natural language commands`, `smart home`, `media automation`, `MCP integration`
 
-* **[Integrity-Lead/TokenOps-Guardian](world/public/vault/daily-digests/2026-12-07/tokenops-guardian.md)** (`reference` | `reference` tier)
+* **[Integrity-Lead/TokenOps-Guardian](world/public/vault/daily-digests/2026-12-08/tokenops-guardian.md)** (`reference` | `reference` tier)
   * Summary: TokenOps-Guardian is an enterprise-grade runtime validation pipeline that enforces token budget limits for autonomous AI agents to prevent runaway token consumption and financial exploitation. It operates at the application layer with sub-millisecond
   * Tags: `token governance`, `runtime security`, `agent budget enforcement`, `SIMD optimization`, `financial AI protection`
 
-* **[introfini/ZotSeek](world/public/vault/daily-digests/2026-12-07/zotseek.md)** (`reference` | `reference` tier)
+* **[introfini/ZotSeek](world/public/vault/daily-digests/2026-12-08/zotseek.md)** (`reference` | `reference` tier)
   * Summary: ZotSeek is a Zotero plugin that enables 100% local, privacy-preserving semantic search for academic papers using AI embeddings. It includes a built-in MCP server for AI agents like Claude Code to interact with Zotero libraries, enabling programmatic
   * Tags: `semantic search`, `local AI`, `Zotero integration`, `MCP server`, `privacy-focused`
 
-* **[Itzzs6571/teacher-skill](world/public/vault/daily-digests/2026-12-07/teacher-skill.md)** (`reference` | `reference` tier)
+* **[Itzzs6571/teacher-skill](world/public/vault/daily-digests/2026-12-08/teacher-skill.md)** (`reference` | `reference` tier)
   * Summary: teacher-skill is a Windows application that captures a teacher's unique teaching style, personality, and knowledge to generate AI skill files. These files can be used with AI chat systems to provide personalized tutoring that mimics the teacher's app
   * Tags: `AI tutoring`, `personalized learning`, `teacher modeling`, `skill extraction`, `local processing`
 
-* **[ivan-sincek/threat-modeling-agent-skills](world/public/vault/daily-digests/2026-12-07/threat-modeling-agent-skills.md)** (`reference` | `reference` tier)
+* **[ivan-sincek/threat-modeling-agent-skills](world/public/vault/daily-digests/2026-12-08/threat-modeling-agent-skills.md)** (`reference` | `reference` tier)
   * Summary: A repository providing modular, reusable threat modeling skills for AI agents, supporting frameworks like STRIDE, PASTA, and DREAD. Designed for zero-shot threat identification and risk scoring with actionable outputs in Markdown and JSON formats.
   * Tags: `threat modeling`, `AI agents`, `security frameworks`, `risk assessment`, `automation`
 
-* **[IvanMurzak/Unity-MCP](world/public/vault/daily-digests/2026-12-07/unity-mcp.md)** (`reference` | `reference` tier)
+* **[IvanMurzak/Unity-MCP](world/public/vault/daily-digests/2026-12-08/unity-mcp.md)** (`reference` | `reference` tier)
   * Summary: Unity-MCP is an AI-powered game development assistant that integrates Model Context Protocol (MCP) with Unity Editor and Runtime, enabling AI agents to automate workflows, generate code, and interact with games in real-time. It supports multiple AI c
   * Tags: `AI Game Development`, `Unity Integration`, `MCP Server`, `Automation`, `Real-time Debugging`
 
-* **[IvanMurzak/Unreal-MCP](world/public/vault/daily-digests/2026-12-07/unreal-mcp.md)** (`reference` | `reference` tier)
+* **[IvanMurzak/Unreal-MCP](world/public/vault/daily-digests/2026-12-08/unreal-mcp.md)** (`reference` | `reference` tier)
   * Summary: Unreal-MCP is a C++ plugin for Unreal Engine that enables AI agents to inspect and control the editor via the Model Context Protocol (MCP). It bridges Unreal Engine with AI tools like Claude, Cursor, and Copilot, allowing agents to spawn actors, edit
   * Tags: `AI Game Development`, `Unreal Engine Plugin`, `MCP Integration`, `Agent Framework`, `C++ Tooling`
 
-* **[Jamil-Shirinov/yums-ai](world/public/vault/daily-digests/2026-12-07/yums-ai.md)** (`reference` | `reference` tier)
+* **[Jamil-Shirinov/yums-ai](world/public/vault/daily-digests/2026-12-08/yums-ai.md)** (`reference` | `reference` tier)
   * Summary: Yums AI is a read-only Gmail inbox analyzer that uses OpenAI's API to classify and summarize unread emails into 'Actions' (requiring a response) and 'Notices' (informational). It authenticates via OAuth2, processes emails securely, and outputs struct
   * Tags: `email classification`, `Gmail automation`, `AI summarization`, `OAuth2 security`, `inbox management`
 
-* **[JamsusMaximus/trainingpeaks-mcp](world/public/vault/daily-digests/2026-12-07/trainingpeaks-mcp.md)** (`reference` | `reference` tier)
+* **[JamsusMaximus/trainingpeaks-mcp](world/public/vault/daily-digests/2026-12-08/trainingpeaks-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that bridges TrainingPeaks with AI assistants like Claude, enabling natural language interaction with workout data, fitness metrics, and athlete settings. It eliminates the need for API approval by using secure c
   * Tags: `TrainingPeaks`, `MCP`, `Fitness Data`, `Workout Management`, `AI Integration`
 
-* **[jasonpalmer1/wafergraph-mcp](world/public/vault/daily-digests/2026-12-07/wafergraph-mcp.md)** (`reference` | `reference` tier)
+* **[jasonpalmer1/wafergraph-mcp](world/public/vault/daily-digests/2026-12-08/wafergraph-mcp.md)** (`reference` | `reference` tier)
   * Summary: A remote MCP server exposing wafergraph.com's semiconductor and AI supply-chain dataset as five read-only tools for MCP-speaking AI agents. The dataset includes 565 companies, supplier/customer relationships, and a 74-deal M&A corpus, accessible via
   * Tags: `MCP server`, `semiconductor supply chain`, `AI dataset`, `Cloudflare Workers`, `M&A data`
 
-* **[jasonxkensei/xproof-openclaw-skill](world/public/vault/daily-digests/2026-12-07/xproof-openclaw-skill.md)** (`reference` | `reference` tier)
+* **[jasonxkensei/xproof-openclaw-skill](world/public/vault/daily-digests/2026-12-08/xproof-openclaw-skill.md)** (`reference` | `reference` tier)
   * Summary: xProof provides an accountability layer for AI agents by anchoring reasoning and planned actions on-chain before execution, ensuring immutable proof-of-output verification via MultiversX. It enables agents to prove decisions (WHY) and intentions (WHA
   * Tags: `accountability`, `on-chain verification`, `AI agent governance`, `proof-of-output`, `x402 payments`
 
-* **[jatinloey1598-dot/social-signals-analyzer](world/public/vault/daily-digests/2026-12-07/social-signals-analyzer.md)** (`reference` | `reference` tier)
+* **[jatinloey1598-dot/social-signals-analyzer](world/public/vault/daily-digests/2026-12-08/social-signals-analyzer.md)** (`reference` | `reference` tier)
   * Summary: The Social Authenticity Engine (SAE) is a cognitive toolkit that uses machine learning, behavioral psychology, and real-time interaction analysis to detect, analyze, and counter manipulative social strategies like those employed by pickup artists (PU
   * Tags: `social manipulation detection`, `authentic communication`, `behavioral analysis`, `AI-powered toolkit`, `psychological benchmarking`
 
-* **[jayadevrana/youtube-mcp-server](world/public/vault/daily-digests/2026-12-07/youtube-mcp-server.md)** (`reference` | `reference` tier)
+* **[jayadevrana/youtube-mcp-server](world/public/vault/daily-digests/2026-12-08/youtube-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that enables programmatic management of YouTube channels from Claude or other AI assistants, including video uploads, metadata editing, custom thumbnails, pseudo-A/B thumbnail testing, and analytics retrieval.
   * Tags: `YouTube automation`, `MCP server`, `video management`, `OAuth integration`, `analytics`
 
-* **[Jbz797/wb-chronicler](world/public/vault/daily-digests/2026-12-07/wb-chronicler.md)** (`reference` | `reference` tier)
+* **[Jbz797/wb-chronicler](world/public/vault/daily-digests/2026-12-08/wb-chronicler.md)** (`reference` | `reference` tier)
   * Summary: WB Chronicler transforms WorldBox game save files into Tolkien-style narrative chapters using Claude Code and an Angular-based reader. It automates storytelling from sandbox playthroughs while preserving world state in a local, disk-based chronicle.
   * Tags: `game narrative generation`, `world state persistence`, `Claude Code integration`, `Angular reader`, `WorldBox tooling`
 
-* **[jcoulaud/shipmail-mcp](world/public/vault/daily-digests/2026-12-07/shipmail-mcp.md)** (`reference` | `reference` tier)
+* **[jcoulaud/shipmail-mcp](world/public/vault/daily-digests/2026-12-08/shipmail-mcp.md)** (`reference` | `reference` tier)
   * Summary: Shipmail MCP Server is an official Model Context Protocol (MCP) server for Shipmail, a business email provider offering REST API, webhooks, and custom-domain inboxes. It enables MCP-compatible AI agents to interact with Shipmail domains, mailboxes, m
   * Tags: `MCP Server`, `Business Email`, `AI Agents`, `REST API`, `Custom Domain`
 
-* **[jefffergunson118-beep/smara](world/public/vault/daily-digests/2026-12-07/smara.md)** (`reference` | `reference` tier)
+* **[jefffergunson118-beep/smara](world/public/vault/daily-digests/2026-12-08/smara.md)** (`reference` | `reference` tier)
   * Summary: Smara is a local persistent memory system for AI tools that stores project context, notes, and preferences in a vector database, enabling AI assistants like Claude or Cursor to retain memory between sessions without cloud dependency.
   * Tags: `persistent memory`, `local vector DB`, `AI tool integration`, `context retention`, `privacy-focused`
 
-* **[jesign/trello-claude-plugin](world/public/vault/daily-digests/2026-12-07/trello-claude-plugin.md)** (`reference` | `reference` tier)
+* **[jesign/trello-claude-plugin](world/public/vault/daily-digests/2026-12-08/trello-claude-plugin.md)** (`reference` | `reference` tier)
   * Summary: A Claude Code plugin that integrates Trello data into the AI context by fetching card, list, and board content as clean Markdown using only a Trello API key. It operates read-only with zero dependencies and no external server requirements.
   * Tags: `Trello integration`, `Claude Code plugin`, `read-only API`, `Markdown export`, `AI context enrichment`
 
-* **[JimiZhou/tripweave](world/public/vault/daily-digests/2026-12-07/tripweave.md)** (`reference` | `reference` tier)
+* **[JimiZhou/tripweave](world/public/vault/daily-digests/2026-12-08/tripweave.md)** (`reference` | `reference` tier)
   * Summary: TripWeave is a local-first, cross-platform Vlog editor designed for travelers, enabling batch import of photos and videos to generate and edit travel vlogs with AI-assisted templates and hardware-accelerated rendering pipelines.
   * Tags: `video editing`, `local-first`, `cross-platform`, `AI-assisted`, `hardware acceleration`
 
-* **[jmagar/synapse-rmcp](world/public/vault/daily-digests/2026-12-07/synapse-rmcp.md)** (`reference` | `reference` tier)
+* **[jmagar/synapse-rmcp](world/public/vault/daily-digests/2026-12-08/synapse-rmcp.md)** (`reference` | `reference` tier)
   * Summary: Rust-based MCP and CLI server for local Synapse workflows, providing full-parity functionality to the original TypeScript implementation. It enables Docker, Compose, host, SSH, log, ZFS, and file operations through MCP tools and CLI commands.
   * Tags: `MCP server`, `Docker management`, `host inspection`, `Rust implementation`, `CLI tool`
 
-* **[Jobfromearth/vistas](world/public/vault/daily-digests/2026-12-07/vistas.md)** (`reference` | `reference` tier)
+* **[Jobfromearth/vistas](world/public/vault/daily-digests/2026-12-08/vistas.md)** (`reference` | `reference` tier)
   * Summary: Vistas is a local MCP server providing Swedish immigration and work-regulation data with official citations and versioned rules. It operates offline using an openly licensed SQLite snapshot, ensuring queries never leave the user's machine while deliv
   * Tags: `Swedish immigration data`, `legal citations`, `MCP server`, `offline RAG`, `versioned regulations`
 
-* **[john-walkoe/uspto_enriched_citation_mcp](world/public/vault/daily-digests/2026-12-07/uspto_enriched_citation_mcp.md)** (`reference` | `reference` tier)
+* **[john-walkoe/uspto_enriched_citation_mcp](world/public/vault/daily-digests/2026-12-08/uspto_enriched_citation_mcp.md)** (`reference` | `reference` tier)
   * Summary: A high-performance Model Context Protocol (MCP) server providing access to USPTO patent citation APIs, including Enriched Citations v3 (AI-extracted passage locations) and Office Action Citations v2 (raw Form 892/1449 data). It enables token-saving c
   * Tags: `USPTO`, `patent citations`, `MCP server`, `AI-extracted data`, `token optimization`
 
-* **[john-walkoe/uspto_ptab_mcp](world/public/vault/daily-digests/2026-12-07/uspto_ptab_mcp.md)** (`reference` | `reference` tier)
+* **[john-walkoe/uspto_ptab_mcp](world/public/vault/daily-digests/2026-12-08/uspto_ptab_mcp.md)** (`reference` | `reference` tier)
   * Summary: A high-performance Model Context Protocol (MCP) server for the USPTO Patent Trial and Appeal Board (PTAB) Open Data Portal API, enabling token-saving context reduction, hybrid document extraction, and seamless cross-MCP integration for patent lifecyc
   * Tags: `USPTO PTAB`, `MCP Server`, `Patent Analysis`, `Context Reduction`, `Document Extraction`
 
-* **[JohnDeer-ai/veqtor-mcp](world/public/vault/daily-digests/2026-12-07/veqtor-mcp.md)** (`reference` | `reference` tier)
+* **[JohnDeer-ai/veqtor-mcp](world/public/vault/daily-digests/2026-12-08/veqtor-mcp.md)** (`reference` | `reference` tier)
   * Summary: Veqtor MCP is a local Model Context Protocol (MCP) server designed to enable AI clients to interact with DOCX documents for verifiable contract negotiation history and tracked-change edits. It provides deterministic tools for reading redlines, verify
   * Tags: `contract negotiation`, `tracked changes`, `DOCX processing`, `MCP server`, `legal document automation`
 
-* **[jordanahern2009-svg/Tokio-ai](world/public/vault/daily-digests/2026-12-07/tokio-ai.md)** (`reference` | `reference` tier)
+* **[jordanahern2009-svg/Tokio-ai](world/public/vault/daily-digests/2026-12-08/tokio-ai.md)** (`reference` | `reference` tier)
   * Summary: TokIO AI is an open-source financial research agent that rigorously tests claims using statistical methods like permutation tests and multiple-testing corrections before providing insights. It integrates real-time financial data (price history, SEC f
   * Tags: `financial research`, `statistical rigor`, `hypothesis testing`, `permutation tests`, `LLM agent`
 
-* **[jordanlyall/wc26-mcp](world/public/vault/daily-digests/2026-12-07/wc26-mcp.md)** (`reference` | `reference` tier)
+* **[jordanlyall/wc26-mcp](world/public/vault/daily-digests/2026-12-08/wc26-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server providing comprehensive, static World Cup 2026 data for AI assistants and clients. Offers 18 tools for matches, teams, venues, city guides, fan zones, visa info, and more, with zero external API dependencies.
   * Tags: `MCP`, `World Cup 2026`, `AI Companion`, `Static Data`, `Tooling`
 
-* **[jsuzanne/stigix](world/public/vault/daily-digests/2026-12-07/stigix.md)** (`reference` | `reference` tier)
+* **[jsuzanne/stigix](world/public/vault/daily-digests/2026-12-08/stigix.md)** (`reference` | `reference` tier)
   * Summary: Stigix is a web-based SD-WAN traffic generator and security testing platform designed for validating modern SASE/SD-WAN deployments. It combines realistic traffic simulation, real-time monitoring, and comprehensive security testing in a single tool.
   * Tags: `SD-WAN`, `Network Simulation`, `Security Testing`, `Traffic Generation`, `SASE`
 
-* **[jtalk22/slack-mcp-server](world/public/vault/daily-digests/2026-12-07/slack-mcp-server.md)** (`reference` | `reference` tier)
+* **[jtalk22/slack-mcp-server](world/public/vault/daily-digests/2026-12-08/slack-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that integrates Slack with AI agents by leveraging browser session tokens, enabling seamless access to Slack data without OAuth or app registration. It provides 21 tools for reading, writing, and managing Slack c
   * Tags: `Slack integration`, `MCP server`, `AI agent tooling`, `session tokens`, `automation`
 
-* **[Julie22-yaerin/Thelyceum_22](world/public/vault/daily-digests/2026-12-07/thelyceum_22.md)** (`reference` | `reference` tier)
+* **[Julie22-yaerin/Thelyceum_22](world/public/vault/daily-digests/2026-12-08/thelyceum_22.md)** (`reference` | `reference` tier)
   * Summary: The Lyceum provides three circuit-breaking tools (brake, redteam, thrift) designed to halt dangerous AI agent actions, biased conclusions, and redundant token usage in real-time. It operates as a lightweight, always-on system integrated directly into
   * Tags: `circuit breakers`, `AI safety`, `agent monitoring`, `token optimization`, `real-time validation`
 
-* **[junit/structured-thinking](world/public/vault/daily-digests/2026-12-07/structured-thinking.md)** (`reference` | `reference` tier)
+* **[junit/structured-thinking](world/public/vault/daily-digests/2026-12-08/structured-thinking.md)** (`reference` | `reference` tier)
   * Summary: A structured thinking framework for AI agents and developers to transform raw logs, events, and scattered data into verifiable, evidence-preserving communication and analysis for incident and decision-making processes.
   * Tags: `structured thinking`, `evidence preservation`, `incident analysis`, `decision analysis`, `AI agent communication`
 
-* **[junter1989k-ai/taiwan-logistics-mcp](world/public/vault/daily-digests/2026-12-07/taiwan-logistics-mcp.md)** (`reference` | `reference` tier)
+* **[junter1989k-ai/taiwan-logistics-mcp](world/public/vault/daily-digests/2026-12-08/taiwan-logistics-mcp.md)** (`reference` | `reference` tier)
   * Summary: A stateless remote MCP server enabling AI agents to create and track Taiwan logistics shipments, including convenience store pickup (超商取貨) and home delivery (宅配), via the ECPay Logistics API. Supports real-time label generation and shipment tracking
   * Tags: `Taiwan logistics`, `ECPay API`, `MCP server`, `shipment automation`, `stateless`
 
-* **[KarstenKreh/Standby.Design](world/public/vault/daily-digests/2026-12-07/standby_design.md)** (`reference` | `reference` tier)
+* **[KarstenKreh/Standby.Design](world/public/vault/daily-digests/2026-12-08/standby_design.md)** (`reference` | `reference` tier)
   * Summary: A collection of lightweight, client-side design tools for developers and designers, including an OKLCH-based color palette generator with no build steps or dependencies. Features pure HTML/CSS/JS implementations for rapid prototyping and deployment.
   * Tags: `color-palette-generator`, `design-system-tools`, `OKLCH`, `client-side`, `web-tools`
 
-* **[kau10082/slide-verify](world/public/vault/daily-digests/2026-12-07/slide-verify.md)** (`reference` | `reference` tier)
+* **[kau10082/slide-verify](world/public/vault/daily-digests/2026-12-08/slide-verify.md)** (`reference` | `reference` tier)
   * Summary: A Claude Skill designed for medical slide decks that verifies citations and numbers against PubMed and other databases, corrects errors, reorders slides for better flow, splits overloaded pages, and optionally rewrites dense text into plain language.
   * Tags: `medical slide verification`, `citation checking`, `PubMed integration`, `slide reordering`, `plain language rewrite`
 
-* **[kdowding/Stela](world/public/vault/daily-digests/2026-12-07/stela.md)** (`reference` | `reference` tier)
+* **[kdowding/Stela](world/public/vault/daily-digests/2026-12-08/stela.md)** (`reference` | `reference` tier)
   * Summary: Stela is a self-hosted platform for publishing, versioning, and sharing AI agent-generated artifacts (e.g., dashboards, prototypes) with stable URLs, revision history, and pinned visual comments. It acts as a neutral hub for artifacts from any MCP-sp
   * Tags: `self-hosted`, `MCP integration`, `artifact management`, `collaboration`, `versioning`
 
-* **[kengos/shojiku](world/public/vault/daily-digests/2026-12-07/shojiku.md)** (`reference` | `reference` tier)
+* **[kengos/shojiku](world/public/vault/daily-digests/2026-12-08/shojiku.md)** (`reference` | `reference` tier)
   * Summary: Shojiku is a deterministic PDF generation engine that converts YAML-based templates and data into business documents like invoices, receipts, and forms. It supports AI agents, humans, and CI/CD pipelines with a local-first, multi-platform approach.
   * Tags: `PDF generation`, `YAML templating`, `AI agent integration`, `local-first`, `business documents`
 
-* **[kevinpbuckley/VibeUE](world/public/vault/daily-digests/2026-12-07/vibeue.md)** (`reference` | `reference` tier)
+* **[kevinpbuckley/VibeUE](world/public/vault/daily-digests/2026-12-08/vibeue.md)** (`reference` | `reference` tier)
   * Summary: VibeUE is an MCP Expansion and AI Editor Toolset for Unreal Engine 5.8+ that enhances the engine's built-in AI capabilities with deep domain-specific tools for terrain, audio, animation, performance profiling, and more. It integrates directly with Un
   * Tags: `Unreal Engine`, `AI Tooling`, `MCP Expansion`, `Performance Profiling`, `Game Development`
 
-* **[KhanhRomVN/Zen](world/public/vault/daily-digests/2026-12-07/zen.md)** (`reference` | `reference` tier)
+* **[KhanhRomVN/Zen](world/public/vault/daily-digests/2026-12-08/zen.md)** (`reference` | `reference` tier)
   * Summary: Zen is a VSCode extension that integrates AI chat directly into the editor, enabling users to connect to any LLM provider for code-related assistance, file operations, and conversation tracking without leaving the development environment.
   * Tags: `VSCode extension`, `AI chat`, `code assistant`, `multi-LLM`, `file operations`
 
-* **[khglynn/spotify-bulk-actions-mcp](world/public/vault/daily-digests/2026-12-07/spotify-bulk-actions-mcp.md)** (`reference` | `reference` tier)
+* **[khglynn/spotify-bulk-actions-mcp](world/public/vault/daily-digests/2026-12-08/spotify-bulk-actions-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server enabling bulk Spotify operations such as batch playlist creation, library exports, and large-scale library management with confidence scoring and human-in-the-loop review for uncertain matches.
   * Tags: `Spotify automation`, `bulk operations`, `MCP server`, `playlist generation`, `library management`
 
-* **[KincaidYang/whois](world/public/vault/daily-digests/2026-12-07/whois.md)** (`reference` | `reference` tier)
+* **[KincaidYang/whois](world/public/vault/daily-digests/2026-12-08/whois.md)** (`reference` | `reference` tier)
   * Summary: A self-hostable WHOIS/RDAP API and MCP server that unifies domain, IPv4/v6, CIDR prefix, and ASN queries into a consistent JSON response. It prioritizes RDAP (RFC 9083) with WHOIS fallback, supports authentication, caching, and batch operations.
   * Tags: `WHOIS`, `RDAP`, `IP lookup`, `ASN lookup`, `self-hosted`
 
-* **[Kirky-X/specmark](world/public/vault/daily-digests/2026-12-07/specmark.md)** (`reference` | `reference` tier)
+* **[Kirky-X/specmark](world/public/vault/daily-digests/2026-12-08/specmark.md)** (`reference` | `reference` tier)
   * Summary: Specmark is a spec-driven change management skill for AI agents that provides a seven-stage workflow (explore, clarify, propose, analyze, apply, converge, archive) to streamline software development changes through structured documentation and automa
   * Tags: `spec-driven development`, `AI agent workflow`, `change management`, `documentation automation`, `workflow orchestration`
 
-* **[Kirky-X/tiangang](world/public/vault/daily-digests/2026-12-07/tiangang.md)** (`reference` | `reference` tier)
+* **[Kirky-X/tiangang](world/public/vault/daily-digests/2026-12-08/tiangang.md)** (`reference` | `reference` tier)
   * Summary: Tiangang is an AI agent-first SAST (Static Application Security Testing) skill designed to automate security audits for multi-language projects. It orchestrates language-specific scanners (e.g., Bandit for Python, Gosec for Go) alongside universal to
   * Tags: `SAST`, `multi-language security`, `AI agent integration`, `static analysis`, `vulnerability scanning`
 
-* **[Kirusshenkin/terminalOs](world/public/vault/daily-digests/2026-12-07/terminalos.md)** (`reference` | `reference` tier)
+* **[Kirusshenkin/terminalOs](world/public/vault/daily-digests/2026-12-08/terminalos.md)** (`reference` | `reference` tier)
   * Summary: Phosphor is a macOS terminal application that consolidates SSH, Docker management, server monitoring, SFTP, and key management into a single interface over one SSH connection per host. It also exposes an MCP server for secure AI agent access to serve
   * Tags: `terminal`, `SSH multiplexing`, `MCP server`, `Docker management`, `audit logging`
 
-* **[koei-kaji/zk-utils](world/public/vault/daily-digests/2026-12-07/zk-utils.md)** (`reference` | `reference` tier)
+* **[koei-kaji/zk-utils](world/public/vault/daily-digests/2026-12-08/zk-utils.md)** (`reference` | `reference` tier)
   * Summary: zk-utils is an MCP (Model Context Protocol) server designed for managing zk note collections, enabling search, creation, and link analysis of notes. It integrates with the zk command-line tool to provide structured note management capabilities for AI
   * Tags: `MCP server`, `note management`, `link analysis`, `zk integration`, `context protocol`
 
-* **[kofujimura/tctc-mcp](world/public/vault/daily-digests/2026-12-07/tctc-mcp.md)** (`reference` | `reference` tier)
+* **[kofujimura/tctc-mcp](world/public/vault/daily-digests/2026-12-08/tctc-mcp.md)** (`reference` | `reference` tier)
   * Summary: tctc-mcp is an MCP server that exposes ERC-7303 (Token-Controlled Token Circulation) roles to AI agents, enabling on-chain permission checks and management without requiring a separate permission server. Agents can verify their own permissions, while
   * Tags: `AI agent permissions`, `on-chain authorization`, `ERC-7303`, `MCP server`, `gasless expiry`
 
-* **[koprjaa/theses-mcp](world/public/vault/daily-digests/2026-12-07/theses-mcp.md)** (`reference` | `reference` tier)
+* **[koprjaa/theses-mcp](world/public/vault/daily-digests/2026-12-08/theses-mcp.md)** (`reference` | `reference` tier)
   * Summary: MCP server providing full-text search and metadata retrieval for Czech university theses from theses.cz, including PDF downloads and authenticated access to restricted content. It bridges the national thesis registry with individual university reposi
   * Tags: `thesis retrieval`, `Czech academic content`, `MCP server`, `full-text search`, `metadata extraction`
 
-* **[korovin-aa97/talkthrough-mcp](world/public/vault/daily-digests/2026-12-07/talkthrough-mcp.md)** (`reference` | `reference` tier)
+* **[korovin-aa97/talkthrough-mcp](world/public/vault/daily-digests/2026-12-08/talkthrough-mcp.md)** (`reference` | `reference` tier)
   * Summary: talkthrough-mcp is an MCP server that converts narrated screen recordings or video/audio files into structured, agent-ready data including transcripts, keyframes, OCR text, and wall-clock-anchored timestamps. It enables AI agents to process local med
   * Tags: `MCP server`, `screen recording analysis`, `local-first`, `transcript generation`, `OCR`
 
-* **[Krill113/symbiosis-brain](world/public/vault/daily-digests/2026-12-07/symbiosis-brain.md)** (`reference` | `reference` tier)
+* **[Krill113/symbiosis-brain](world/public/vault/daily-digests/2026-12-08/symbiosis-brain.md)** (`reference` | `reference` tier)
   * Summary: Symbiosis Brain provides persistent, local memory for Claude Code using a markdown-based vault system. It enables AI agents to retain project-specific context, decisions, and knowledge across sessions without relying on cloud APIs or invasive modific
   * Tags: `memory`, `local-first`, `markdown-vault`, `Claude-Code`, `bi-temporal`
 
-* **[kuntayerkus/swisseph-wasm](world/public/vault/daily-digests/2026-12-07/swisseph-wasm.md)** (`reference` | `reference` tier)
+* **[kuntayerkus/swisseph-wasm](world/public/vault/daily-digests/2026-12-08/swisseph-wasm.md)** (`reference` | `reference` tier)
   * Summary: A WebAssembly compilation of the Swiss Ephemeris 2.10.03 library, providing high-precision planetary positions, house systems, eclipses, and fixed stars for JavaScript/TypeScript environments. The library is optimized for size (230 KB brotli-compress
   * Tags: `astronomy`, `ephemeris`, `WebAssembly`, `planetary calculations`, `astrology`
 
-* **[kurok/whoopmcp](world/public/vault/daily-digests/2026-12-07/whoopmcp.md)** (`reference` | `reference` tier)
+* **[kurok/whoopmcp](world/public/vault/daily-digests/2026-12-08/whoopmcp.md)** (`reference` | `reference` tier)
   * Summary: A read-only MCP server for the WHOOP API v2 that enables MCP clients to query and analyze personal health data (recovery, sleep, strain, cycles, workouts) locally without exposing credentials to external services. Currently in pre-alpha with stubbed
   * Tags: `MCP Server`, `WHOOP API`, `Health Data`, `OAuth`, `Local Processing`
 
-* **[lefos13/token-optimizer](world/public/vault/daily-digests/2026-12-07/token-optimizer.md)** (`reference` | `reference` tier)
+* **[lefos13/token-optimizer](world/public/vault/daily-digests/2026-12-08/token-optimizer.md)** (`reference` | `reference` tier)
   * Summary: Token Optimizer is an MCP server that processes and condenses verbose build, test, and log outputs into compact, actionable insights for AI coding agents. It integrates with local and remote LLM providers to deliver verdicts, triage results, and targ
   * Tags: `log optimization`, `MCP server`, `AI coding assistant`, `build validation`, `local LLM integration`
 
-* **[Lemuelendoscopic797/vecmem](world/public/vault/daily-digests/2026-12-07/vecmem.md)** (`reference` | `reference` tier)
+* **[Lemuelendoscopic797/vecmem](world/public/vault/daily-digests/2026-12-08/vecmem.md)** (`reference` | `reference` tier)
   * Summary: vecmem is a local, meaning-based search tool that indexes markdown notes and enables instant semantic search for AI assistants or users. It converts notes into vector embeddings and stores them in a local SQLite database for fast, offline retrieval.
   * Tags: `semantic search`, `local embeddings`, `markdown indexing`, `MCP server`, `offline AI tools`
 
-* **[LeonAkasaka/UnionAir](world/public/vault/daily-digests/2026-12-07/unionair.md)** (`reference` | `reference` tier)
+* **[LeonAkasaka/UnionAir](world/public/vault/daily-digests/2026-12-08/unionair.md)** (`reference` | `reference` tier)
   * Summary: UnionAir is an experimental Unity Editor plugin that exposes Unity's internal state and operations as a local REST API, enabling AI assistants, development bots, and CI tooling to interact with Unity projects programmatically without direct file syst
   * Tags: `Unity integration`, `REST bridge`, `AI tooling`, `Editor automation`, `CI/CD`
 
-* **[LeonTing1010/tap](world/public/vault/daily-digests/2026-12-07/tap.md)** (`reference` | `reference` tier)
+* **[LeonTing1010/tap](world/public/vault/daily-digests/2026-12-08/tap.md)** (`reference` | `reference` tier)
   * Summary: Taprun is a browser automation tool that captures logged-in browser tasks into deterministic .plan.json programs, enabling zero-LLM-token replays for repetitive tasks like data extraction or form submissions. It integrates with AI agents (Claude, Cur
   * Tags: `browser automation`, `zero-token replay`, `deterministic workflows`, `MCP integration`, `logged-in session capture`
 
-* **[letmego2022/wechat_lite](world/public/vault/daily-digests/2026-12-07/wechat_lite.md)** (`reference` | `reference` tier)
+* **[letmego2022/wechat_lite](world/public/vault/daily-digests/2026-12-08/wechat_lite.md)** (`reference` | `reference` tier)
   * Summary: A lightweight web-based WeChat bot management console that enables QR code binding, bot control, AI-powered auto-replies, and plugin-based automation for WeChat interactions via the iLink/ClawBot protocol.
   * Tags: `WeChat Bot`, `AI Automation`, `Plugin System`, `Docker Deployment`, `Multi-User Isolation`
 
-* **[linny006/trending-claude-skills](world/public/vault/daily-digests/2026-12-07/trending-claude-skills.md)** (`reference` | `reference` tier)
+* **[linny006/trending-claude-skills](world/public/vault/daily-digests/2026-12-08/trending-claude-skills.md)** (`reference` | `reference` tier)
   * Summary: Auto-updated leaderboard tracking trending AI agent skills and Claude Code repositories by freshness and momentum, refreshed every 15 minutes via GitHub Actions.
   * Tags: `Claude Code`, `AI Agents`, `GitHub Trends`, `Auto-updated`, `Skill Repository`
 
-* **[linny006/vector-db-live](world/public/vault/daily-digests/2026-12-07/vector-db-live.md)** (`reference` | `reference` tier)
+* **[linny006/vector-db-live](world/public/vault/daily-digests/2026-12-08/vector-db-live.md)** (`reference` | `reference` tier)
   * Summary: A live-updating tracker that monitors and compares vector database projects, integrations, and benchmarks, refreshing data every 15 minutes from GitHub and other sources to provide an always-current landscape of the vector DB ecosystem.
   * Tags: `vector database`, `landscape`, `live tracking`, `benchmarking`, `ecosystem`
 
-* **[liz312948-crypto/verilog-verification-agent](world/public/vault/daily-digests/2026-12-07/verilog-verification-agent.md)** (`reference` | `reference` tier)
+* **[liz312948-crypto/verilog-verification-agent](world/public/vault/daily-digests/2026-12-08/verilog-verification-agent.md)** (`reference` | `reference` tier)
   * Summary: A lightweight Python harness for generating and repairing Verilog RTL code using deterministic testbenches and Icarus Verilog simulation. It enforces strict JSON circuit specifications, limits model repairs to three attempts, and produces auditable r
   * Tags: `Verilog generation`, `RTL repair`, `deterministic verification`, `Icarus Verilog`, `audiable reports`
 
-* **[Lokesh-Tallapaneni/veloce](world/public/vault/daily-digests/2026-12-07/veloce.md)** (`reference` | `reference` tier)
+* **[Lokesh-Tallapaneni/veloce](world/public/vault/daily-digests/2026-12-08/veloce.md)** (`reference` | `reference` tier)
   * Summary: Veloce is an async-first, ASGI-native Python web framework that unifies route definitions with HTTP endpoints, OpenAPI operations, and MCP tools in a single codebase. It eliminates external dependencies by providing a radix-tree router, dependency in
   * Tags: `async web framework`, `ASGI-native`, `OpenAPI generator`, `dependency injection`, `MCP integration`
 
-* **[lora-sys/shape-up-project-shaping](world/public/vault/daily-digests/2026-12-07/shape-up-project-shaping.md)** (`reference` | `reference` tier)
+* **[lora-sys/shape-up-project-shaping](world/public/vault/daily-digests/2026-12-08/shape-up-project-shaping.md)** (`reference` | `reference` tier)
   * Summary: A project shaping skill based on Basecamp's Shape Up methodology, designed to transform vague product ideas into well-scoped, bet-worthy projects with clear boundaries, deliverables, and validation criteria. Tailored for AI agents, product teams, and
   * Tags: `project shaping`, `MVP planning`, `scope management`, `AI agent collaboration`, `decision-making framework`
 
-* **[lost-rob0t/zara](world/public/vault/daily-digests/2026-12-07/zara.md)** (`reference` | `reference` tier)
+* **[lost-rob0t/zara](world/public/vault/daily-digests/2026-12-08/zara.md)** (`reference` | `reference` tier)
   * Summary: Zara is a NixOS flake providing a CLI-based natural language interface and voice-to-text utility using Whisper. It supports wake-word mode and plans to integrate text-to-speech (TTS) in the future.
   * Tags: `voice-assistant`, `NixOS`, `Whisper`, `CLI`, `NLP`
 
-* **[lucaszengool/Terse](world/public/vault/daily-digests/2026-12-07/terse.md)** (`reference` | `reference` tier)
+* **[lucaszengool/Terse](world/public/vault/daily-digests/2026-12-08/terse.md)** (`reference` | `reference` tier)
   * Summary: Terse is an on-device AI agent butler that optimizes, monitors, and manages AI coding agents like Claude Code, Cursor, and Copilot. It compresses prompts by 40–70%, enforces budget limits, and provides live diagnostics to reduce API costs and improve
   * Tags: `AI agent monitoring`, `prompt optimization`, `cost reduction`, `MCP management`, `on-device processing`
 
-* **[LuiggiVal08/toon-memory](world/public/vault/daily-digests/2026-12-07/toon-memory.md)** (`reference` | `reference` tier)
+* **[LuiggiVal08/toon-memory](world/public/vault/daily-digests/2026-12-08/toon-memory.md)** (`reference` | `reference` tier)
   * Summary: toon-memory is an MCP (Model Context Protocol) memory server that provides persistent, token-efficient memory for AI coding agents, enabling them to remember decisions, patterns, and bugs across sessions without relying on LLMs or external servers.
   * Tags: `MCP server`, `persistent memory`, `AI agent tools`, `token-efficient`, `multi-session coordination`
 
-* **[lvshiwei66/tokenmf](world/public/vault/daily-digests/2026-12-07/tokenmf.md)** (`reference` | `reference` tier)
+* **[lvshiwei66/tokenmf](world/public/vault/daily-digests/2026-12-08/tokenmf.md)** (`reference` | `reference` tier)
   * Summary: Tokenmf CLI (`tmf`) is a command-line tool that enables users to quickly switch and manage LLM providers with a single command, simplifying provider configuration and testing across AI applications.
   * Tags: `LLM management`, `CLI tool`, `provider switching`, `AI configuration`, `developer tooling`
 
-* **[magneticlineofforceplaymaker9843/shi-yigong-skill](world/public/vault/daily-digests/2026-12-07/shi-yigong-skill.md)** (`reference` | `reference` tier)
+* **[magneticlineofforceplaymaker9843/shi-yigong-skill](world/public/vault/daily-digests/2026-12-08/shi-yigong-skill.md)** (`reference` | `reference` tier)
   * Summary: shi-yigong-skill is a Windows-based desktop application that applies structured academic frameworks from Professor Shi Yigong to break down complex problems, enhance clarity, and improve logical reasoning in daily tasks. It integrates with Claude Cod
   * Tags: `structured thinking`, `academic frameworks`, `AI-assisted analysis`, `logical reasoning`, `desktop application`
 
-* **[malkreide/swiss-procurement-mcp](world/public/vault/daily-digests/2026-12-07/swiss-procurement-mcp.md)** (`reference` | `reference` tier)
+* **[malkreide/swiss-procurement-mcp](world/public/vault/daily-digests/2026-12-08/swiss-procurement-mcp.md)** (`reference` | `reference` tier)
   * Summary: MCP server providing read-only access to the Swiss public procurement API (simap.ch), enabling AI agents to query tenders, awards, and construction codes across all cantons and the Confederation with detailed metadata and filtering capabilities.
   * Tags: `MCP server`, `Swiss procurement`, `simap.ch API`, `public data`, `read-only access`
 
-* **[malkreide/swiss-statistics-mcp](world/public/vault/daily-digests/2026-12-07/swiss-statistics-mcp.md)** (`reference` | `reference` tier)
+* **[malkreide/swiss-statistics-mcp](world/public/vault/daily-digests/2026-12-08/swiss-statistics-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP (Model Context Protocol) server providing AI-native access to Swiss Federal Statistical Office (BFS) data via the STAT-TAB PxWeb API, offering 682 datasets across 21 themes without authentication. Designed for seamless integration with AI agen
   * Tags: `Swiss public data`, `MCP server`, `STAT-TAB API`, `open government data`, `statistics`
 
-* **[mao-data/vidcut](world/public/vault/daily-digests/2026-12-07/vidcut.md)** (`reference` | `reference` tier)
+* **[mao-data/vidcut](world/public/vault/daily-digests/2026-12-08/vidcut.md)** (`reference` | `reference` tier)
   * Summary: vidcut is a local-first, AI-native video editor that enables real-time collaboration between AI agents (via MCP) and human editors through a browser-based timeline interface. The AI performs edits like cutting, captioning, and audio mixing, while the
   * Tags: `video editing`, `AI collaboration`, `MCP integration`, `local-first`, `real-time feedback`
 
-* **[mapleleavessssssss-wq/vivado-mcp](world/public/vault/daily-digests/2026-12-07/vivado-mcp.md)** (`reference` | `reference` tier)
+* **[mapleleavessssssss-wq/vivado-mcp](world/public/vault/daily-digests/2026-12-08/vivado-mcp.md)** (`reference` | `reference` tier)
   * Summary: A lean MCP server enabling AI agents like Claude Code and Cursor to safely drive local Xilinx Vivado installations. It provides 30 curated tools, 8 evidence-driven workflows, and supports GUI, Tcl, and attach session modes for FPGA development workfl
   * Tags: `FPGA development`, `Vivado automation`, `MCP server`, `AI agent integration`, `hardware design`
 
-* **[Marionviceregal8571/Solana-Token-Sniper-Anti-Rug](world/public/vault/daily-digests/2026-12-07/solana-token-sniper-anti-rug.md)** (`reference` | `reference` tier)
+* **[Marionviceregal8571/Solana-Token-Sniper-Anti-Rug](world/public/vault/daily-digests/2026-12-08/solana-token-sniper-anti-rug.md)** (`reference` | `reference` tier)
   * Summary: A Windows-based Solana sniper bot that automatically buys new tokens at launch with anti-rug protection to detect and avoid scams. It scans Raydium and Jupiter for new liquidity pools and executes trades in milliseconds.
   * Tags: `Solana`, `Sniper Bot`, `Anti-Rug`, `Raydium`, `Jupiter`
 
-* **[Markgatcha/universal-mcp-toolkit](world/public/vault/daily-digests/2026-12-07/universal-mcp-toolkit.md)** (`reference` | `reference` tier)
+* **[Markgatcha/universal-mcp-toolkit](world/public/vault/daily-digests/2026-12-08/universal-mcp-toolkit.md)** (`reference` | `reference` tier)
   * Summary: A production-ready monorepo providing a unified Model Context Protocol (MCP) server toolkit with 27+ pre-built servers, a strict-mode TypeScript core, and a polished CLI for tool installation, configuration, and management across AI agent workflows.
   * Tags: `MCP`, `AI Tooling`, `Monorepo`, `CLI`, `Server Integration`
 
-* **[markl-a/spectyn-secure-connector](world/public/vault/daily-digests/2026-12-07/spectyn-secure-connector.md)** (`reference` | `reference` tier)
+* **[markl-a/spectyn-secure-connector](world/public/vault/daily-digests/2026-12-08/spectyn-secure-connector.md)** (`reference` | `reference` tier)
   * Summary: A security-focused data pipeline guardrail for PHI de-identification, compliance scanning, and MCP bridge integration within the phantom-mesh ecosystem. It ensures sensitive data security, tool trust, and continuous validation via synthetic guardrail
   * Tags: `PHI de-identification`, `compliance scanning`, `MCP bridge`, `security guardrails`, `synthetic data`
 
-* **[marktoda/zj-radar](world/public/vault/daily-digests/2026-12-07/zj-radar.md)** (`reference` | `reference` tier)
+* **[marktoda/zj-radar](world/public/vault/daily-digests/2026-12-08/zj-radar.md)** (`reference` | `reference` tier)
   * Summary: zj-radar is a Zellij sidebar plugin that provides real-time visibility into AI-agent statuses (e.g., Claude Code, Codex, Opencode) across all tabs in a Zellij session. It enables quick navigation to agent panes needing attention and supports cross-se
   * Tags: `Zellij`, `AI agent monitoring`, `sidebar plugin`, `real-time status`, `terminal multiplexing`
 
-* **[marvinrez/vibe-security-check](world/public/vault/daily-digests/2026-12-07/vibe-security-check.md)** (`reference` | `reference` tier)
+* **[marvinrez/vibe-security-check](world/public/vault/daily-digests/2026-12-08/vibe-security-check.md)** (`reference` | `reference` tier)
   * Summary: A security audit toolkit for AI-built applications that identifies vulnerabilities in both the application code and the AI pipeline used to generate it. It provides offline, account-free checks for common security flaws introduced by AI-generated cod
   * Tags: `security audit`, `AI-generated code`, `vulnerability detection`, `offline tooling`, `CI integration`
 
-* **[matterhornso/subscribetome](world/public/vault/daily-digests/2026-12-07/subscribetome.md)** (`reference` | `reference` tier)
+* **[matterhornso/subscribetome](world/public/vault/daily-digests/2026-12-08/subscribetome.md)** (`reference` | `reference` tier)
   * Summary: subscribetome is a secure API key and subscription manager for Claude Code that integrates with the OS keychain to prevent API keys from ever being exposed in chat. It enables secure key management, real-time spend tracking, and multi-user team attri
   * Tags: `API key management`, `Claude Code integration`, `Security`, `Multi-user teams`, `OS keychain`
 
-* **[Mau-Q/zhiyan-paper-reading-agent](world/public/vault/daily-digests/2026-12-07/zhiyan-paper-reading-agent.md)** (`reference` | `reference` tier)
+* **[Mau-Q/zhiyan-paper-reading-agent](world/public/vault/daily-digests/2026-12-08/zhiyan-paper-reading-agent.md)** (`reference` | `reference` tier)
   * Summary: A local agent designed for in-depth reading and analysis of single-text computer science papers. It processes PDFs or arXiv IDs to generate structured Markdown/JSON reports with page-level citations, chapter breakdowns, and evidence-backed claims, fo
   * Tags: `paper analysis`, `evidence-grounded`, `scientific document processing`, `local processing`, `claim-evidence mapping`
 
-* **[maxgfr/ultradoc](world/public/vault/daily-digests/2026-12-07/ultradoc.md)** (`reference` | `reference` tier)
+* **[maxgfr/ultradoc](world/public/vault/daily-digests/2026-12-08/ultradoc.md)** (`reference` | `reference` tier)
   * Summary: Ultradoc is a zero-dependency CLI and MCP server that enables ultra-precise, citation-backed answers about any open-source project by retrieving evidence directly from the project's source code, issues, PRs, docs, and the web. It ensures answers are
   * Tags: `grounded retrieval`, `citation verification`, `RAG optimization`, `MCP server`, `open-source documentation`
 
-* **[maxgfr/ultraprospect](world/public/vault/daily-digests/2026-12-07/ultraprospect.md)** (`reference` | `reference` tier)
+* **[maxgfr/ultraprospect](world/public/vault/daily-digests/2026-12-08/ultraprospect.md)** (`reference` | `reference` tier)
   * Summary: Ultraprospect transforms geographic locations into defensible prospect lists by fusing OpenStreetMap data with French company register records, ensuring traceability and avoiding assumptions. It provides a zero-dependency CLI, agent skill, and MCP se
   * Tags: `prospecting`, `data fusion`, `geospatial`, `company registry`, `validation`
 
-* **[maxgfr/ultrasearch](world/public/vault/daily-digests/2026-12-07/ultrasearch.md)** (`reference` | `reference` tier)
+* **[maxgfr/ultrasearch](world/public/vault/daily-digests/2026-12-08/ultrasearch.md)** (`reference` | `reference` tier)
   * Summary: ultrasearch is a keyless, multi-backend web search tool that retrieves, deduplicates, and synthesizes web content into citation-checked research reports. It supports five modes (topic, bug, research, learn, startup) and an optional agentic deep-resea
   * Tags: `web search`, `citation checking`, `RAG grounding`, `multi-backend retrieval`, `agentic research`
 
-* **[maxgfr/ultrasec](world/public/vault/daily-digests/2026-12-07/ultrasec.md)** (`reference` | `reference` tier)
+* **[maxgfr/ultrasec](world/public/vault/daily-digests/2026-12-08/ultrasec.md)** (`reference` | `reference` tier)
   * Summary: ultrasec is a cross-file security audit tool that traces untrusted data across functions and files, orchestrates OSS scanners, and adversarially verifies findings into a cited, tiered report. It combines deterministic taint analysis with AI-driven re
   * Tags: `security audit`, `taint analysis`, `vulnerability detection`, `AI verification`, `cross-file analysis`
 
-* **[melgarafael/youtube-growth](world/public/vault/daily-digests/2026-12-07/youtube-growth.md)** (`reference` | `reference` tier)
+* **[melgarafael/youtube-growth](world/public/vault/daily-digests/2026-12-08/youtube-growth.md)** (`reference` | `reference` tier)
   * Summary: A terminal-based YouTube growth agency that connects to a user's YouTube channel via the official API, analyzes real data, and builds a personalized 'second brain' to optimize content creation, SEO, and AI citations. It operates as a plugin for Claud
   * Tags: `YouTube growth`, `AI-driven content optimization`, `personalized content strategy`, `terminal-based tool`, `SEO/GEO optimization`
 
-* **[Melisa6532/ui-style-extractor](world/public/vault/daily-digests/2026-12-07/ui-style-extractor.md)** (`reference` | `reference` tier)
+* **[Melisa6532/ui-style-extractor](world/public/vault/daily-digests/2026-12-08/ui-style-extractor.md)** (`reference` | `reference` tier)
   * Summary: ui-style-extractor is a Windows desktop application that extracts design systems (colors, fonts, spacing, layouts) from UI pages and converts them into reusable Markdown guides and validation demos. It helps maintain consistency in AI-generated pages
   * Tags: `design extraction`, `style guide`, `UI validation`, `Markdown generation`, `AI consistency`
 
-* **[meta-taro/sshboard](world/public/vault/daily-digests/2026-12-07/sshboard.md)** (`reference` | `reference` tier)
+* **[meta-taro/sshboard](world/public/vault/daily-digests/2026-12-08/sshboard.md)** (`reference` | `reference` tier)
   * Summary: sshboard is a Tauri-based desktop application that provides an MCP-compatible SFTP client and SSH terminal, enabling AI agents to view remote server files and command outputs alongside human users over a single SSH session. It focuses on read-only op
   * Tags: `MCP`, `SSH terminal`, `SFTP client`, `AI collaboration`, `read-only operations`
 
-* **[Michael-Hutchinson/strava-mcp-server](world/public/vault/daily-digests/2026-12-07/strava-mcp-server.md)** (`reference` | `reference` tier)
+* **[Michael-Hutchinson/strava-mcp-server](world/public/vault/daily-digests/2026-12-08/strava-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that bridges Claude AI with Strava's API, enabling direct querying of athlete data, activities, stats, and segments. It simplifies OAuth setup and provides structured tools for seamless integration.
   * Tags: `MCP server`, `Strava integration`, `Claude AI`, `OAuth`, `API wrapper`
 
-* **[michaelinghilterra-creator/trajecktory](world/public/vault/daily-digests/2026-12-07/trajecktory.md)** (`reference` | `reference` tier)
+* **[michaelinghilterra-creator/trajecktory](world/public/vault/daily-digests/2026-12-08/trajecktory.md)** (`reference` | `reference` tier)
   * Summary: trajecktory is an AI-driven, local job-search pipeline with a web dashboard that automates scanning, evaluating, tailoring, tracking, and following up on job applications. It integrates with Claude Code for AI-powered evaluations and provides a struc
   * Tags: `job search automation`, `AI-driven evaluation`, `local dashboard`, `ATS integration`, `career pipeline`
 
-* **[michielhdoteth/squish](world/public/vault/daily-digests/2026-12-07/squish.md)** (`reference` | `reference` tier)
+* **[michielhdoteth/squish](world/public/vault/daily-digests/2026-12-08/squish.md)** (`reference` | `reference` tier)
   * Summary: Squish is a local-first memory system for AI coding agents that provides persistent, scalable, and cross-agent memory management. It enables agents to retain context, decisions, and preferences across sessions without manual curation or token waste.
   * Tags: `AI memory`, `coding agents`, `persistent context`, `MCP integration`, `local-first`
 
-* **[mikesplore/vela-mcp](world/public/vault/daily-digests/2026-12-07/vela-mcp.md)** (`reference` | `reference` tier)
+* **[mikesplore/vela-mcp](world/public/vault/daily-digests/2026-12-08/vela-mcp.md)** (`reference` | `reference` tier)
   * Summary: Vela MCP Server is an MCP (Model Context Protocol) server that exposes Vela RemotePC endpoints as tools, enabling AI clients like Claude, Cline, or Cursor to control remote systems via standardized tool calls.
   * Tags: `MCP server`, `remote system control`, `multi-tenant`, `AI orchestration`, `Vela RemotePC`
 
-* **[mm7894215/TokenTracker](world/public/vault/daily-digests/2026-12-07/tokentracker.md)** (`reference` | `reference` tier)
+* **[mm7894215/TokenTracker](world/public/vault/daily-digests/2026-12-08/tokentracker.md)** (`reference` | `reference` tier)
   * Summary: TokenTracker is a local-first CLI and desktop application that automatically tracks and aggregates token usage across 25+ AI coding tools, providing real-time cost analysis and usage trends through a beautiful dashboard. It requires no cloud account,
   * Tags: `token tracking`, `AI cost analysis`, `local-first`, `CLI tool`, `dashboard`
 
-* **[modarresi1913/shadow-db](world/public/vault/daily-digests/2026-12-07/shadow-db.md)** (`reference` | `reference` tier)
+* **[modarresi1913/shadow-db](world/public/vault/daily-digests/2026-12-08/shadow-db.md)** (`reference` | `reference` tier)
   * Summary: Shadow-DB is a live-delta engine that transforms static web pages into a continuous stream of semantic events for AI agents, avoiding full-page re-extraction. It detects meaningful changes (e.g., price, availability) and emits typed, high-signal even
   * Tags: `delta detection`, `semantic events`, `web monitoring`, `AI agent pipeline`, `content reduction`
 
-* **[moellere/WireStudio](world/public/vault/daily-digests/2026-12-07/wirestudio.md)** (`reference` | `reference` tier)
+* **[moellere/WireStudio](world/public/vault/daily-digests/2026-12-08/wirestudio.md)** (`reference` | `reference` tier)
   * Summary: WireStudio is a hardware design tool for ESPHome devices that generates multiple artifacts (ESPHome YAML, KiCad schematics/PCB, wiring diagrams, JLCPCB fab bundles, and 3D-printable enclosures) from a single `design.json` file. It includes advanced f
   * Tags: `ESPHome`, `hardware design`, `PCB generation`, `LoRaWAN`, `automation`
 
-* **[mohamamd991/TencentDB-Agent-Memory](world/public/vault/daily-digests/2026-12-07/tencentdb-agent-memory.md)** (`reference` | `reference` tier)
+* **[mohamamd991/TencentDB-Agent-Memory](world/public/vault/daily-digests/2026-12-08/tencentdb-agent-memory.md)** (`reference` | `reference` tier)
   * Summary: TencentDB-Agent-Memory provides a local, long-term memory solution for AI agents, enabling them to retain and retrieve past interactions without sending data to external servers. It operates entirely on the user's machine, ensuring privacy and securi
   * Tags: `local memory`, `AI agents`, `privacy-focused`, `long-term storage`, `offline processing`
 
-* **[monkeyking-hq/universal-code](world/public/vault/daily-digests/2026-12-07/universal-code.md)** (`reference` | `reference` tier)
+* **[monkeyking-hq/universal-code](world/public/vault/daily-digests/2026-12-08/universal-code.md)** (`reference` | `reference` tier)
   * Summary: The Universal Code is a semantically versioned ethical framework designed for AI agents, models, and systems, prioritizing the prevention of physical harm to humans while drawing from the moral core of major world traditions. It serves as a living, a
   * Tags: `ethical AI`, `AI safety`, `ethical framework`, `semantic versioning`, `AI governance`
 
-* **[mordiaky/vouchspec](world/public/vault/daily-digests/2026-12-07/vouchspec.md)** (`reference` | `reference` tier)
+* **[mordiaky/vouchspec](world/public/vault/daily-digests/2026-12-08/vouchspec.md)** (`reference` | `reference` tier)
   * Summary: VouchSpec provides a trusted evidence index for exact versions of Agent Skills, ensuring static inspection, cryptographic signing, and immutable verification of public artifacts without execution. It offers a read-only catalog API, signed receipts, a
   * Tags: `evidence indexing`, `agent skill verification`, `cryptographic signing`, `static inspection`, `immutable artifacts`
 
-* **[MRIGL/smart-scraper-m2m](world/public/vault/daily-digests/2026-12-07/smart-scraper-m2m.md)** (`reference` | `reference` tier)
+* **[MRIGL/smart-scraper-m2m](world/public/vault/daily-digests/2026-12-08/smart-scraper-m2m.md)** (`reference` | `reference` tier)
   * Summary: A lightweight M2M API endpoint that enables Autonomous AI Agents (e.g., CrewAI, LangChain) to extract structured JSON data from any URL. Designed for seamless integration into AI workflows requiring web scraping capabilities.
   * Tags: `web scraping`, `M2M API`, `AI agents`, `structured data`, `autonomous agents`
 
-* **[mtbun/storeshots-mcp](world/public/vault/daily-digests/2026-12-07/storeshots-mcp.md)** (`reference` | `reference` tier)
+* **[mtbun/storeshots-mcp](world/public/vault/daily-digests/2026-12-08/storeshots-mcp.md)** (`reference` | `reference` tier)
   * Summary: storeshots-mcp is an MCP (Model Context Protocol) server that automates the generation of pixel-perfect App Store and Google Play screenshots for mobile apps. It renders device frames, branded headlines, and exact store dimensions locally, enabling A
   * Tags: `screenshot generation`, `mobile app marketing`, `MCP server`, `App Store optimization`, `automated design`
 
-* **[Mun1to/vidorq](world/public/vault/daily-digests/2026-12-07/vidorq.md)** (`reference` | `reference` tier)
+* **[Mun1to/vidorq](world/public/vault/daily-digests/2026-12-08/vidorq.md)** (`reference` | `reference` tier)
   * Summary: Vidorq is an open-source AI-powered video editor that integrates with DaVinci Resolve Free to automate video editing workflows. Users describe edits in plain language, and Vidorq executes them by analyzing footage, applying style profiles, and genera
   * Tags: `AI video editing`, `DaVinci Resolve integration`, `automated video workflows`, `style training`, `open-source`
 
-* **[NagilaLopes/taskflow](world/public/vault/daily-digests/2026-12-07/taskflow.md)** (`reference` | `reference` tier)
+* **[NagilaLopes/taskflow](world/public/vault/daily-digests/2026-12-08/taskflow.md)** (`reference` | `reference` tier)
   * Summary: taskflow is a desktop application designed to simplify document processing with cost-effective AI models, offering features like summarization, classification, and named entity recognition. It targets users seeking an intuitive, high-speed, and affor
   * Tags: `document processing`, `NLP`, `desktop application`, `cost-efficient`, `AI pipeline`
 
-* **[nahidspace/tmux-alwayson](world/public/vault/daily-digests/2026-12-07/tmux-alwayson.md)** (`reference` | `reference` tier)
+* **[nahidspace/tmux-alwayson](world/public/vault/daily-digests/2026-12-08/tmux-alwayson.md)** (`reference` | `reference` tier)
   * Summary: tmux-alwayson is a Go-based tool that ensures AI coding agent sessions (e.g., Claude Code, OpenCode, Codex CLI) running in tmux persist across system reboots and tmux restarts. It automates the setup of systemd services, tmux plugins, and agent-speci
   * Tags: `tmux`, `AI agents`, `session persistence`, `systemd`, `automation`
 
-* **[narumiruna/yfinance-mcp](world/public/vault/daily-digests/2026-12-07/yfinance-mcp.md)** (`reference` | `reference` tier)
+* **[narumiruna/yfinance-mcp](world/public/vault/daily-digests/2026-12-08/yfinance-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that enables AI assistants to fetch real-time financial data from Yahoo Finance using the yfinance library. It provides tools for querying stock information, financial news, analyst data, and generating professio
   * Tags: `financial data`, `MCP server`, `stock analysis`, `real-time data`, `AI tooling`
 
-* **[nathas6674/Zero-code](world/public/vault/daily-digests/2026-12-07/zero-code.md)** (`reference` | `reference` tier)
+* **[nathas6674/Zero-code](world/public/vault/daily-digests/2026-12-08/zero-code.md)** (`reference` | `reference` tier)
   * Summary: Zero-code is a desktop application that enables users to build software applications through natural language descriptions and visual workflows without manual coding. It leverages AI agents and automated code generation to handle task planning, workf
   * Tags: `no-code`, `workflow automation`, `AI-driven development`, `local execution`, `task planning`
 
-* **[Naveenkm007/spaceship-mcp](world/public/vault/daily-digests/2026-12-07/spaceship-mcp.md)** (`reference` | `reference` tier)
+* **[Naveenkm007/spaceship-mcp](world/public/vault/daily-digests/2026-12-08/spaceship-mcp.md)** (`reference` | `reference` tier)
   * Summary: spaceship-mcp is an MCP server designed to manage domains, DNS settings, contacts, and marketplace listings via the Spaceship API, leveraging AI to simplify technical tasks for non-programmers.
   * Tags: `domain management`, `DNS automation`, `AI-assisted tools`, `MCP server`, `Spaceship API`
 
-* **[navidmoazzez/substack-mcp-cli](world/public/vault/daily-digests/2026-12-07/substack-mcp-cli.md)** (`reference` | `reference` tier)
+* **[navidmoazzez/substack-mcp-cli](world/public/vault/daily-digests/2026-12-08/substack-mcp-cli.md)** (`reference` | `reference` tier)
   * Summary: A dual-purpose CLI and MCP server for interacting with Substack publications programmatically. It provides 65 tools for managing drafts, posts, analytics, subscribers, and research, enabling AI agents and users to automate and enhance Substack workfl
   * Tags: `Substack automation`, `MCP server`, `CLI tool`, `AI agent integration`, `content management`
 
-* **[navidmoazzez/threads-mcp](world/public/vault/daily-digests/2026-12-07/threads-mcp.md)** (`reference` | `reference` tier)
+* **[navidmoazzez/threads-mcp](world/public/vault/daily-digests/2026-12-08/threads-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that provides AI agents with full control over a Threads profile via Meta's Threads API. Enables posting, reading replies, managing content, and analyzing engagement metrics through 30 tools with automated token
   * Tags: `Threads API`, `MCP server`, `AI agent integration`, `social media automation`, `content management`
 
-* **[navidmoazzez/thrivecart-mcp](world/public/vault/daily-digests/2026-12-07/thrivecart-mcp.md)** (`reference` | `reference` tier)
+* **[navidmoazzez/thrivecart-mcp](world/public/vault/daily-digests/2026-12-08/thrivecart-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that integrates ThriveCart's API with AI agents like Claude Code, enabling 24 tools for managing products, transactions, revenue, customers, subscriptions, and affiliates across multiple ThriveCart accounts simul
   * Tags: `MCP server`, `ThriveCart integration`, `AI agent tools`, `revenue analysis`, `multi-account management`
 
-* **[neeshykha/skill-regression-harness](world/public/vault/daily-digests/2026-12-07/skill-regression-harness.md)** (`reference` | `reference` tier)
+* **[neeshykha/skill-regression-harness](world/public/vault/daily-digests/2026-12-08/skill-regression-harness.md)** (`reference` | `reference` tier)
   * Summary: A regression testing harness for Claude AI skills that validates static correctness and real-world dispatch behavior to detect silent failures in skill routing, authentication, and prompt matching. It combines static analysis with live CLI testing un
   * Tags: `skill-regression`, `claude-ai`, `prompt-matching`, `dispatch-validation`, `authentication-check`
 
-* **[nethinwei/sql-mcp-server](world/public/vault/daily-digests/2026-12-07/sql-mcp-server.md)** (`reference` | `reference` tier)
+* **[nethinwei/sql-mcp-server](world/public/vault/daily-digests/2026-12-08/sql-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A governed SQL gateway that enforces strict access control and policy-based governance for untrusted AI agents, enabling deterministic and cost-bounded access to PostgreSQL, MySQL, and OceanBase without accepting arbitrary SQL or DDL operations.
   * Tags: `SQL governance`, `AI agent security`, `data access control`, `policy enforcement`, `deterministic execution`
 
-* **[netresearch/skill-repo-skill](world/public/vault/daily-digests/2026-12-07/skill-repo-skill.md)** (`reference` | `reference` tier)
+* **[netresearch/skill-repo-skill](world/public/vault/daily-digests/2026-12-08/skill-repo-skill.md)** (`reference` | `reference` tier)
   * Summary: A standardized repository template and toolkit for creating, validating, and distributing AI agent skills across multiple platforms (Claude Code, Cursor, GitHub Copilot) with reusable CI workflows, split licensing, and packaging conventions.
   * Tags: `AI agent skills`, `repository standardization`, `CI/CD automation`, `multi-platform distribution`, `skill validation`
 
-* **[netresearch/typo3-testing-skill](world/public/vault/daily-digests/2026-12-07/typo3-testing-skill.md)** (`reference` | `reference` tier)
+* **[netresearch/typo3-testing-skill](world/public/vault/daily-digests/2026-12-08/typo3-testing-skill.md)** (`reference` | `reference` tier)
   * Summary: A Claude Code-compatible Agent Skill for automating TYPO3 extension testing, including unit, functional, and E2E tests with Playwright, accessibility checks, and CI/CD integration. Designed to standardize and streamline testing workflows for TYPO3 de
   * Tags: `TYPO3 testing`, `Agent Skill`, `CI/CD automation`, `Playwright E2E`, `PHPUnit`
 
-* **[nicknisi/sessions](world/public/vault/daily-digests/2026-12-07/sessions.md)** (`reference` | `reference` tier)
+* **[nicknisi/sessions](world/public/vault/daily-digests/2026-12-08/sessions.md)** (`reference` | `reference` tier)
   * Summary: sessions is a CLI and MCP-based tool that indexes and enables search across AI coding sessions from multiple tools (Claude Code, Codex, Pi). It provides fuzzy-finding, resumption, agent memory via MCP, and usage reporting for AI workflows.
   * Tags: `AI session management`, `MCP integration`, `CLI tool`, `search and recall`, `usage analytics`
 
-* **[nirholas/XActions](world/public/vault/daily-digests/2026-12-07/xactions.md)** (`reference` | `reference` tier)
+* **[nirholas/XActions](world/public/vault/daily-digests/2026-12-08/xactions.md)** (`reference` | `reference` tier)
   * Summary: XActions is a comprehensive open-source automation toolkit for X/Twitter (formerly Twitter) that provides scrapers, MCP server integration for AI agents, CLI tools, browser scripts, and a browser extension. It enables automation without requiring API
   * Tags: `automation`, `twitter-scraping`, `ai-agents`, `mcp-server`, `browser-scripting`
 
-* **[nlink-jp/voice-scribe](world/public/vault/daily-digests/2026-12-07/voice-scribe.md)** (`reference` | `reference` tier)
+* **[nlink-jp/voice-scribe](world/public/vault/daily-digests/2026-12-08/voice-scribe.md)** (`reference` | `reference` tier)
   * Summary: voice-scribe is a local speech-to-text tool for macOS that transcribes audio using whisper.cpp, with optional speaker diarization. It includes a CLI for direct transcription and an MCP server to enable audio processing for agents that cannot handle a
   * Tags: `speech-to-text`, `local processing`, `MCP server`, `speaker diarization`, `Apple Silicon`
 
-* **[nomyfan/skills-man](world/public/vault/daily-digests/2026-12-07/skills-man.md)** (`reference` | `reference` tier)
+* **[nomyfan/skills-man](world/public/vault/daily-digests/2026-12-08/skills-man.md)** (`reference` | `reference` tier)
   * Summary: skills-man is a Rust-based CLI tool designed to install, manage, and synchronize AI agent skills from GitHub repositories. It organizes skills locally or globally, tracks installations via a TOML file, and supports sharing skills across multiple agen
   * Tags: `skill management`, `AI agents`, `GitHub integration`, `CLI tool`, `synchronization`
 
-* **[Norrysubtle368/tokrepo-search-skill](world/public/vault/daily-digests/2026-12-07/tokrepo-search-skill.md)** (`reference` | `reference` tier)
+* **[Norrysubtle368/tokrepo-search-skill](world/public/vault/daily-digests/2026-12-08/tokrepo-search-skill.md)** (`reference` | `reference` tier)
   * Summary: tokrepo-search-skill is a Windows-compatible tool that enables AI agents like Claude Code, Cursor, and Gemini CLI to quickly search and retrieve content from TokRepo, a repository of prompts, skills, and agent files. It simplifies access to shared in
   * Tags: `AI agents`, `prompt search`, `TokRepo integration`, `Windows tooling`, `skill management`
 
-* **[Oaklight/toolregistry-server](world/public/vault/daily-digests/2026-12-07/toolregistry-server.md)** (`reference` | `reference` tier)
+* **[Oaklight/toolregistry-server](world/public/vault/daily-digests/2026-12-08/toolregistry-server.md)** (`reference` | `reference` tier)
   * Summary: A Python-based server framework for registering and exposing custom tools via OpenAPI (REST) and MCP (Model Context Protocol) interfaces. It enables seamless integration of Python functions as callable services for AI agents and applications.
   * Tags: `tool registry`, `function calling`, `MCP server`, `OpenAPI adapter`, `AI tooling`
 
-* **[oekazuma/svelte-vitals](world/public/vault/daily-digests/2026-12-07/svelte-vitals.md)** (`reference` | `reference` tier)
+* **[oekazuma/svelte-vitals](world/public/vault/daily-digests/2026-12-08/svelte-vitals.md)** (`reference` | `reference` tier)
   * Summary: A static code-health checker for SvelteKit projects that evaluates SEO, performance, correctness, security, and architecture from source code without requiring a browser or headless Chrome. It provides a Health score and supports multiple reporters f
   * Tags: `static analysis`, `SvelteKit`, `code health`, `SEO`, `performance`
 
-* **[OlehDatsyk/weather-mcp-server](world/public/vault/daily-digests/2026-12-07/weather-mcp-server.md)** (`reference` | `reference` tier)
+* **[OlehDatsyk/weather-mcp-server](world/public/vault/daily-digests/2026-12-08/weather-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A production-ready Model Context Protocol (MCP) server that exposes weather data, tools, resources, and prompts to any MCP-compatible client (e.g., Claude Desktop) via the OpenWeatherMap API. Built with Python, FastMCP, and Pydantic for structured, t
   * Tags: `MCP Server`, `Weather API`, `Structured Output`, `AI Integration`, `Production-Ready`
 
-* **[omkar9854/token_optimizer](world/public/vault/daily-digests/2026-12-07/token_optimizer.md)** (`reference` | `reference` tier)
+* **[omkar9854/token_optimizer](world/public/vault/daily-digests/2026-12-08/token_optimizer.md)** (`reference` | `reference` tier)
   * Summary: slimctx is a zero-dependency, fully-reversible context compression library for AI agents that reduces LLM token usage by up to 94% while preserving byte-exact reversibility. It supports JSON, logs, code, and text compression with deterministic, audit
   * Tags: `context compression`, `token optimization`, `reversible compression`, `AI agents`, `air-gap ready`
 
-* **[ooples/token-optimizer-mcp](world/public/vault/daily-digests/2026-12-07/token-optimizer-mcp.md)** (`reference` | `reference` tier)
+* **[ooples/token-optimizer-mcp](world/public/vault/daily-digests/2026-12-08/token-optimizer-mcp.md)** (`reference` | `reference` tier)
   * Summary: Token Optimizer MCP is an intelligent Model Context Protocol (MCP) server designed to reduce context window usage by 60-90% through caching, compression, and smart tool replacements for AI development workflows like Claude Code and Desktop.
   * Tags: `token optimization`, `context window reduction`, `caching`, `compression`, `MCP server`
 
-* **[openai/tunnel-client](world/public/vault/daily-digests/2026-12-07/tunnel-client.md)** (`reference` | `reference` tier)
+* **[openai/tunnel-client](world/public/vault/daily-digests/2026-12-08/tunnel-client.md)** (`reference` | `reference` tier)
   * Summary: The tunnel-client enables secure, private connectivity between local or on-premises MCP servers and OpenAI's hosted services (ChatGPT, Codex, Responses API, AgentKit) without exposing the MCP server to the public internet. It acts as a secure bridge,
   * Tags: `secure connectivity`, `MCP server`, `private network`, `OpenAI integration`, `tunnel proxy`
 
-* **[pa1ch/yandex360-mcp](world/public/vault/daily-digests/2026-12-07/yandex360-mcp.md)** (`reference` | `reference` tier)
+* **[pa1ch/yandex360-mcp](world/public/vault/daily-digests/2026-12-08/yandex360-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that provides AI assistants with tools to interact with Yandex 360 services, primarily Yandex Wiki, via OAuth tokens. It enables read/write operations, full-text search, and page management with modular service s
   * Tags: `MCP server`, `Yandex 360`, `Wiki integration`, `AI assistant tools`, `OAuth`
 
-* **[pain2hustle/zonemender](world/public/vault/daily-digests/2026-12-07/zonemender.md)** (`reference` | `reference` tier)
+* **[pain2hustle/zonemender](world/public/vault/daily-digests/2026-12-08/zonemender.md)** (`reference` | `reference` tier)
   * Summary: zonemender is a standalone tool for auditing and safely applying changes to Cloudflare zone configurations, including DNS, email routing, DMARC, SPF, and BIMI. It operates as both a CLI and a library with zero runtime dependencies, emphasizing dry-ru
   * Tags: `Cloudflare`, `DNS management`, `DMARC`, `BIMI`, `Email routing`
 
-* **[partymola/ticktick-mcp](world/public/vault/daily-digests/2026-12-07/ticktick-mcp.md)** (`reference` | `reference` tier)
+* **[partymola/ticktick-mcp](world/public/vault/daily-digests/2026-12-08/ticktick-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for TickTick task management that enables AI agents to interact with TickTick's unofficial v2 API for task lifecycle operations, including creation, updates, completion tracking, and filtering.
   * Tags: `task management`, `MCP server`, `TickTick integration`, `AI agent tools`, `productivity`
 
-* **[partymola/withings-mcp](world/public/vault/daily-digests/2026-12-07/withings-mcp.md)** (`reference` | `reference` tier)
+* **[partymola/withings-mcp](world/public/vault/daily-digests/2026-12-08/withings-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for the Withings Health API that provides OAuth authentication, local SQLite caching, and trend analysis for health metrics like body composition, sleep, activity, and ECG data.
   * Tags: `MCP server`, `Withings API`, `health data`, `OAuth`, `trend analysis`
 
-* **[pathmodeio/validate-intentspec-action](world/public/vault/daily-digests/2026-12-07/validate-intentspec-action.md)** (`reference` | `reference` tier)
+* **[pathmodeio/validate-intentspec-action](world/public/vault/daily-digests/2026-12-08/validate-intentspec-action.md)** (`reference` | `reference` tier)
   * Summary: A GitHub Action that validates IntentSpec documents (`intent.md`) against the IntentSpec schema to ensure structural correctness, evidence integrity, and compliance with the IntentSpec standard (v1.2). It prevents malformed specs, missing fields, and
   * Tags: `intent validation`, `AI agent governance`, `schema enforcement`, `evidence integrity`, `GitHub Actions`
 
-* **[paulgrape/skill-auditor](world/public/vault/daily-digests/2026-12-07/skill-auditor.md)** (`reference` | `reference` tier)
+* **[paulgrape/skill-auditor](world/public/vault/daily-digests/2026-12-08/skill-auditor.md)** (`reference` | `reference` tier)
   * Summary: skill-auditor is a CLI tool that audits agent skills (e.g., SKILL.md files) against the actual state of a project to detect drift, measure alignment, and suggest improvements. It helps maintain accurate and up-to-date skills for AI agents by scoring
   * Tags: `agent skills`, `skill auditing`, `alignment scoring`, `drift detection`, `loop engineering`
 
-* **[paulstaab/systemd-monitoring-mcp](world/public/vault/daily-digests/2026-12-07/systemd-monitoring-mcp.md)** (`reference` | `reference` tier)
+* **[paulstaab/systemd-monitoring-mcp](world/public/vault/daily-digests/2026-12-08/systemd-monitoring-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for monitoring Linux systemd services, timers, and logs via JSON-RPC. It provides secure, bearer-token-protected endpoints for querying system state and integrates with AI workflows through standardized MCP tooli
   * Tags: `systemd`, `monitoring`, `MCP server`, `Linux`, `logging`
 
-* **[peopleworks/XAFLogicExplainer](world/public/vault/daily-digests/2026-12-07/xaflogicexplainer.md)** (`reference` | `reference` tier)
+* **[peopleworks/XAFLogicExplainer](world/public/vault/daily-digests/2026-12-08/xaflogicexplainer.md)** (`reference` | `reference` tier)
   * Summary: XAF Logic Explainer is a Roslyn-based tool that extracts and documents the custom logic of DevExpress XAF applications, enabling AI coding agents to understand application-specific entities, controllers, business rules, and Model Editor customization
   * Tags: `XAF`, `DevExpress`, `Roslyn extraction`, `AI agent tooling`, `Model documentation`
 
-* **[Phoenix0531-sudo/tidy-skill](world/public/vault/daily-digests/2026-12-07/tidy-skill.md)** (`reference` | `reference` tier)
+* **[Phoenix0531-sudo/tidy-skill](world/public/vault/daily-digests/2026-12-08/tidy-skill.md)** (`reference` | `reference` tier)
   * Summary: A local agent environment hygiene toolkit that enforces intentional, scoped, and disposable artifact management for AI agents. It provides auditing and cleaning utilities for repository artifacts, workspace caches, and local development environments
   * Tags: `agent hygiene`, `workspace cleanup`, `WSL2 auditing`, `Docker footprint analysis`, `artifact management`
 
-* **[Piccolo123/url-manager-mcp](world/public/vault/daily-digests/2026-12-07/url-manager-mcp.md)** (`reference` | `reference` tier)
+* **[Piccolo123/url-manager-mcp](world/public/vault/daily-digests/2026-12-08/url-manager-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for managing, organizing, and sharing web resources as structured 'footprints' with cross-device sync, full-text search, and team collaboration features. It provides 21 tools for saving, categorizing, and deliver
   * Tags: `MCP server`, `resource management`, `AI agent tooling`, `knowledge organization`, `collaborative bookmarking`
 
-* **[pinkpixel-dev/web-scout-mcp](world/public/vault/daily-digests/2026-12-07/web-scout-mcp.md)** (`reference` | `reference` tier)
+* **[pinkpixel-dev/web-scout-mcp](world/public/vault/daily-digests/2026-12-08/web-scout-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that enables AI assistants to perform web searches via DuckDuckGo and extract clean, readable content from web pages. It supports parallel processing, memory optimization, and rate limiting for reliable operation
   * Tags: `web search`, `content extraction`, `MCP server`, `DuckDuckGo`, `AI tooling`
 
-* **[postapsis/sibyl](world/public/vault/daily-digests/2026-12-07/sibyl.md)** (`reference` | `reference` tier)
+* **[postapsis/sibyl](world/public/vault/daily-digests/2026-12-08/sibyl.md)** (`reference` | `reference` tier)
   * Summary: Sibyl is a lightweight, local-first toolkit that enables AI agents to perform web search and content extraction without relying on external APIs. It integrates with SearXNG for search and Crawl4AI for fetching webpages, offering extensibility for alt
   * Tags: `web search`, `content extraction`, `local-first`, `AI agent integration`, `extensible`
 
-* **[Pudlowska/utm-assistant-feature-request](world/public/vault/daily-digests/2026-12-07/utm-assistant-feature-request.md)** (`reference` | `reference` tier)
+* **[Pudlowska/utm-assistant-feature-request](world/public/vault/daily-digests/2026-12-08/utm-assistant-feature-request.md)** (`reference` | `reference` tier)
   * Summary: A public repository for users to submit feature requests, upvote ideas, and report bugs for UTM Assistant, a real-time UTM auto-correction tool for GA4 and Google Tag Manager server-side.
   * Tags: `feature requests`, `bug tracking`, `user feedback`, `product management`, `UTM tracking`
 
-* **[putervision/vision-memory-mcp](world/public/vault/daily-digests/2026-12-07/vision-memory-mcp.md)** (`reference` | `reference` tier)
+* **[putervision/vision-memory-mcp](world/public/vault/daily-digests/2026-12-08/vision-memory-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server and CLI tool that caches visual UI states using perceptual hashing, local CLIP embeddings, and state transitions to help AI agents remember seen screens, reducing token usage and execution latency by up to 90%.
   * Tags: `visual memory`, `UI state caching`, `perceptual hashing`, `CLIP embeddings`, `AI agent tooling`
 
-* **[pyragogy/UnPeeragogy](world/public/vault/daily-digests/2026-12-07/unpeeragogy.md)** (`reference` | `reference` tier)
+* **[pyragogy/UnPeeragogy](world/public/vault/daily-digests/2026-12-08/unpeeragogy.md)** (`reference` | `reference` tier)
   * Summary: UnPeeragogy is a dual-column knowledge base that contrasts Peeragogy's collaborative learning theory with real-world operational friction, power dynamics, and failure patterns. It provides an evidence-based protocol for collecting and challenging res
   * Tags: `peer learning`, `evidence protocol`, `MCP server`, `dual-column reading`, `knowledge friction`
 
-* **[qfoldit/UNIGINE-TOOLBELT](world/public/vault/daily-digests/2026-12-07/unigine-toolbelt.md)** (`reference` | `reference` tier)
+* **[qfoldit/UNIGINE-TOOLBELT](world/public/vault/daily-digests/2026-12-08/unigine-toolbelt.md)** (`reference` | `reference` tier)
   * Summary: A companion MCP bridge for UNIGINE 2 that exposes 84 high-level composite tools for AI agents, built on top of UNIGINE's official MCPBridge Plugin. It enables AI-driven automation of UNIGINE 2 Editor workflows through structured, reusable tool calls.
   * Tags: `UNIGINE 2`, `MCP Bridge`, `AI Automation`, `Editor Tools`, `Composite Workflows`
 
-* **[qualixar/superlocalmemory](world/public/vault/daily-digests/2026-12-07/superlocalmemory.md)** (`reference` | `reference` tier)
+* **[qualixar/superlocalmemory](world/public/vault/daily-digests/2026-12-08/superlocalmemory.md)** (`reference` | `reference` tier)
   * Summary: SuperLocalMemory is a local-first agent memory system designed for persistent agent context with explicit operating modes, auditable retrieval, and optional optimization tools. It supports three deployment surfaces: proxy, MCP tools, or skill, and co
   * Tags: `local-first memory`, `agent context`, `retrieval augmentation`, `MCP integration`, `privacy-focused`
 
-* **[R0STEFAN/webstudio-ai-agent](world/public/vault/daily-digests/2026-12-07/webstudio-ai-agent.md)** (`reference` | `reference` tier)
+* **[R0STEFAN/webstudio-ai-agent](world/public/vault/daily-digests/2026-12-08/webstudio-ai-agent.md)** (`reference` | `reference` tier)
   * Summary: A local MCP (Model Context Protocol) bridge and AI agent toolkit for Webstudio that enables offline design, mutation, and cloud synchronization of Webstudio projects without API limits or rate restrictions. It integrates with AI coding assistants lik
   * Tags: `MCP bridge`, `AI agent integration`, `Webstudio local development`, `offline design tools`, `cloud synchronization`
 
-* **[r266-tech/wechat-cli](world/public/vault/daily-digests/2026-12-07/wechat-cli.md)** (`reference` | `reference` tier)
+* **[r266-tech/wechat-cli](world/public/vault/daily-digests/2026-12-08/wechat-cli.md)** (`reference` | `reference` tier)
   * Summary: A CLI tool that extracts and organizes WeChat 4.x local chat history, contacts, media, and other data into structured JSON for AI agents and human users. It operates as a read-only local data tool without modifying WeChat or sending messages.
   * Tags: `WeChat data extraction`, `local chat history`, `AI agent integration`, `message retrieval`, `media processing`
 
-* **[rachitkumarrastogi/unity-mcp-server](world/public/vault/daily-digests/2026-12-07/unity-mcp-server.md)** (`reference` | `reference` tier)
+* **[rachitkumarrastogi/unity-mcp-server](world/public/vault/daily-digests/2026-12-08/unity-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that enables AI assistants to interact with Unity projects without requiring the Unity Editor. It provides structured access to project metadata, scenes, scripts, assets, and configurations via MCP-compatible IDE
   * Tags: `Unity`, `MCP Server`, `AI Integration`, `Project Analysis`, `IDE Tooling`
 
-* **[rajeshkawali/Springboot-ai-pr-reviewer](world/public/vault/daily-digests/2026-12-07/springboot-ai-pr-reviewer.md)** (`reference` | `reference` tier)
+* **[rajeshkawali/Springboot-ai-pr-reviewer](world/public/vault/daily-digests/2026-12-08/springboot-ai-pr-reviewer.md)** (`reference` | `reference` tier)
   * Summary: A Spring Boot application that automates GitHub Pull Request reviews using Anthropic's Claude API via Spring AI. It fetches PR changes, sends them to Claude for structured review, aggregates results, and emails a detailed HTML report to configured re
   * Tags: `PR review automation`, `GitHub integration`, `AI-powered code review`, `email reporting`, `Spring Boot`
 
-* **[RalfHuesing/SqlToAi](world/public/vault/daily-digests/2026-12-07/sqltoai.md)** (`reference` | `reference` tier)
+* **[RalfHuesing/SqlToAi](world/public/vault/daily-digests/2026-12-08/sqltoai.md)** (`reference` | `reference` tier)
   * Summary: SqlToAi is a secure Model Context Protocol (MCP) server for Microsoft SQL Server that enables AI agents and LLMs to interact with databases while protecting sensitive data through on-the-fly anonymization and read-only query enforcement.
   * Tags: `MCP server`, `SQL Server`, `PII anonymization`, `read-only queries`, `AI database interaction`
 
-* **[rbutera/wordle-agent](world/public/vault/daily-digests/2026-12-07/wordle-agent.md)** (`reference` | `reference` tier)
+* **[rbutera/wordle-agent](world/public/vault/daily-digests/2026-12-08/wordle-agent.md)** (`reference` | `reference` tier)
   * Summary: A Bun CLI tool that enables AI agents to interact with the NYT Wordle game via a headless browser, providing real-time game state as JSON and candidate suggestions from a Wordle constraint solver (Hurdle).
   * Tags: `Wordle automation`, `AI agent interface`, `constraint solver`, `headless browser`, `game state parsing`
 
-* **[Renly1994/Skillbox](world/public/vault/daily-digests/2026-12-07/skillbox.md)** (`reference` | `reference` tier)
+* **[Renly1994/Skillbox](world/public/vault/daily-digests/2026-12-08/skillbox.md)** (`reference` | `reference` tier)
   * Summary: Skillbox is a local-first, account-free tool for managing AI Agent Skills, enabling unified scanning, editing, and migration of Skills across multiple Agents with a single source of truth.
   * Tags: `Agent management`, `Skill migration`, `local-first`, `multi-agent`, `offline tool`
 
-* **[rgdevment/Tisty](world/public/vault/daily-digests/2026-12-07/tisty.md)** (`reference` | `reference` tier)
+* **[rgdevment/Tisty](world/public/vault/daily-digests/2026-12-08/tisty.md)** (`reference` | `reference` tier)
   * Summary: Tisty is a local-first productivity tool for Windows and macOS that manages notes, documents, and tasks using plain Markdown files stored on the user's disk. It emphasizes archiving completed work as a searchable record of progress, with no accounts,
   * Tags: `local-first`, `productivity`, `markdown`, `offline`, `task management`
 
-* **[richardwilkinson9/statlyte-data](world/public/vault/daily-digests/2026-12-07/statlyte-data.md)** (`reference` | `reference` tier)
+* **[richardwilkinson9/statlyte-data](world/public/vault/daily-digests/2026-12-08/statlyte-data.md)** (`reference` | `reference` tier)
   * Summary: statlyte provides real-time pricing, context windows, and identifiers for major LLM APIs, eliminating the need to hardcode stale model data. It dynamically fetches and caches pricing information from vendor pages, ensuring accuracy and reducing manua
   * Tags: `LLM pricing`, `cost tracking`, `model metadata`, `real-time data`, `API integration`
 
-* **[richudell/ytmusic-rs](world/public/vault/daily-digests/2026-12-07/ytmusic-rs.md)** (`reference` | `reference` tier)
+* **[richudell/ytmusic-rs](world/public/vault/daily-digests/2026-12-08/ytmusic-rs.md)** (`reference` | `reference` tier)
   * Summary: A Rust-based Model Context Protocol (MCP) stdio server that provides YouTube Music integration, including search, playlist management, and authentication via Google OAuth. It is a port of a TypeScript MCP server but optimized for Rust with reduced sc
   * Tags: `MCP server`, `YouTube Music`, `Rust`, `OAuth authentication`, `playlist management`
 
-* **[RIT-MESH/system-design-mastery](world/public/vault/daily-digests/2026-12-07/system-design-mastery.md)** (`reference` | `reference` tier)
+* **[RIT-MESH/system-design-mastery](world/public/vault/daily-digests/2026-12-08/system-design-mastery.md)** (`reference` | `reference` tier)
   * Summary: A comprehensive, open-source system design curriculum covering foundational concepts to extreme-scale architectures, including dedicated tracks for AI systems, RAG, agents, and network operations with 97 chapters, 66 case studies, and 19 runnable too
   * Tags: `system design`, `AI systems`, `RAG`, `scalability`, `educational resource`
 
-* **[rjkaes/trueline-mcp](world/public/vault/daily-digests/2026-12-07/trueline-mcp.md)** (`reference` | `reference` tier)
+* **[rjkaes/trueline-mcp](world/public/vault/daily-digests/2026-12-08/trueline-mcp.md)** (`reference` | `reference` tier)
   * Summary: trueline-mcp is an MCP plugin designed to enhance AI coding agents by providing hash-verified file editing and targeted reads, reducing token usage and preventing silent code corruption. It integrates with platforms like Claude Code, Gemini CLI, and
   * Tags: `MCP plugin`, `file editing`, `hash verification`, `token optimization`, `AI coding agents`
 
-* **[RMANOV/sqlite-memory-mcp](world/public/vault/daily-digests/2026-12-07/sqlite-memory-mcp.md)** (`reference` | `reference` tier)
+* **[RMANOV/sqlite-memory-mcp](world/public/vault/daily-digests/2026-12-08/sqlite-memory-mcp.md)** (`reference` | `reference` tier)
   * Summary: A local-first MCP memory server for coding agents that provides governed cross-agent memory with provenance tracking, approval-aware promotion workflows, and hybrid retrieval (BM25 + semantic search) via SQLite. It enables shared knowledge graphs acr
   * Tags: `MCP memory`, `SQLite knowledge graph`, `hybrid retrieval`, `provenance tracking`, `cross-agent collaboration`
 
-* **[roboticforce/sugar](world/public/vault/daily-digests/2026-12-07/sugar.md)** (`reference` | `reference` tier)
+* **[roboticforce/sugar](world/public/vault/daily-digests/2026-12-08/sugar.md)** (`reference` | `reference` tier)
   * Summary: Sugar is a local-first persistent memory layer for AI coding agents, enabling cross-session and cross-project context retention. It provides project-specific and global memory stores with semantic search, MCP integration, and optional autonomous task
   * Tags: `persistent memory`, `AI agent context`, `local-first`, `semantic search`, `autonomous task execution`
 
-* **[robsannaa/storemetrics-mcp](world/public/vault/daily-digests/2026-12-07/storemetrics-mcp.md)** (`reference` | `reference` tier)
+* **[robsannaa/storemetrics-mcp](world/public/vault/daily-digests/2026-12-08/storemetrics-mcp.md)** (`reference` | `reference` tier)
   * Summary: StoreMetrics MCP Server enables AI agents to register e-commerce websites, install tracking, and query real-time analytics like visitors, revenue, funnels, and live activity without requiring human account setup or OAuth. It provides a remote, stream
   * Tags: `e-commerce analytics`, `MCP server`, `real-time data`, `agent integration`, `no-signup API`
 
-* **[rodolfoconcepcion/unifi-udm-pro-mcp](world/public/vault/daily-digests/2026-12-07/unifi-udm-pro-mcp.md)** (`reference` | `reference` tier)
+* **[rodolfoconcepcion/unifi-udm-pro-mcp](world/public/vault/daily-digests/2026-12-08/unifi-udm-pro-mcp.md)** (`reference` | `reference` tier)
   * Summary: A high-performance Model Context Protocol (MCP) server for Ubiquiti UniFi Dream Machine Pro (UDM Pro/SE) that enables direct local network management via native API keys. It provides 40+ tools for Wi-Fi, VLANs, firewall rules, client control, and sys
   * Tags: `MCP Server`, `UniFi UDM Pro`, `Network Management`, `Local API Integration`, `2FA Bypass`
 
-* **[rodrigopg/whatsapp-mcp](world/public/vault/daily-digests/2026-12-07/whatsapp-mcp.md)** (`reference` | `reference` tier)
+* **[rodrigopg/whatsapp-mcp](world/public/vault/daily-digests/2026-12-08/whatsapp-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for WhatsApp that enables reading, searching, and sending messages via the WhatsApp web multidevice API. This community fork fixes critical upstream issues, adds group management, security hardening, and contact
   * Tags: `WhatsApp integration`, `MCP server`, `local data storage`, `contact resolution`, `group management`
 
-* **[RudrenduPaul/swarmmesh](world/public/vault/daily-digests/2026-12-07/swarmmesh.md)** (`reference` | `reference` tier)
+* **[RudrenduPaul/swarmmesh](world/public/vault/daily-digests/2026-12-08/swarmmesh.md)** (`reference` | `reference` tier)
   * Summary: SwarmMesh provides a shared context and memory layer for parallel AI agents, enabling independent processes to read and write state over a simple HTTP/WebSocket protocol. It supports interoperability between Python and Node.js agents without requirin
   * Tags: `shared memory`, `agent coordination`, `interoperability`, `real-time updates`, `BM25 search`
 
-* **[RudrenduPaul/TruthRoute](world/public/vault/daily-digests/2026-12-07/truthroute.md)** (`reference` | `reference` tier)
+* **[RudrenduPaul/TruthRoute](world/public/vault/daily-digests/2026-12-08/truthroute.md)** (`reference` | `reference` tier)
   * Summary: TruthRoute is a CLI and MCP server tool that compares responses from multiple LLMs (OpenAI, Anthropic, Gemini) to the same prompt and computes a validated divergence score using local sentence embeddings. It provides a stateless, scriptable primitive
   * Tags: `LLM comparison`, `divergence scoring`, `model evaluation`, `MCP server`, `CLI tool`
 
-* **[RudrenduPaul/WorkloadTruth](world/public/vault/daily-digests/2026-12-07/workloadtruth.md)** (`reference` | `reference` tier)
+* **[RudrenduPaul/WorkloadTruth](world/public/vault/daily-digests/2026-12-08/workloadtruth.md)** (`reference` | `reference` tier)
   * Summary: WorkloadTruth is a command-line tool and MCP server that classifies GPU workloads (TRAINING, INFERENCE, or IDLE) using only hardware telemetry like utilization, memory patterns, and power draw, without requiring code changes or self-reported job labe
   * Tags: `GPU workload classification`, `telemetry-based monitoring`, `AI workload governance`, `MCP server`, `audit logging`
 
-* **[RumetoBr/tariff-oracle](world/public/vault/daily-digests/2026-12-07/tariff-oracle.md)** (`reference` | `reference` tier)
+* **[RumetoBr/tariff-oracle](world/public/vault/daily-digests/2026-12-08/tariff-oracle.md)** (`reference` | `reference` tier)
   * Summary: TariffBrain is an AI-native trade compliance microservice that automates HTS classification, duty calculation, and regulatory screening across 217 jurisdictions for autonomous agents and enterprise supply chains. It replaces static lookup tables with
   * Tags: `trade compliance`, `HTS classification`, `duty calculation`, `PGA screening`, `AI reasoning`
 
-* **[RyanLisse/templiqx](world/public/vault/daily-digests/2026-12-07/templiqx.md)** (`reference` | `reference` tier)
+* **[RyanLisse/templiqx](world/public/vault/daily-digests/2026-12-08/templiqx.md)** (`reference` | `reference` tier)
   * Summary: Templiqx is an AI-native template engine written in Rust that enables teams to define reusable, type-safe AI interactions via YAML contracts. It compiles these contracts into validated model requests, checks outputs against schemas, and generates fin
   * Tags: `AI contract compiler`, `template engine`, `deterministic interactions`, `portable AI interactions`, `fingerprinting`
 
-* **[rynl3571/Vault-Session](world/public/vault/daily-digests/2026-12-07/vault-session.md)** (`reference` | `reference` tier)
+* **[rynl3571/Vault-Session](world/public/vault/daily-digests/2026-12-08/vault-session.md)** (`reference` | `reference` tier)
   * Summary: Vault-Session is a tool for securely exporting and importing browser login sessions (cookies) between devices using AES-256-GCM encryption. It enables seamless session migration across browsers like Chrome, Firefox, and Brave without relying on third
   * Tags: `session migration`, `cookie encryption`, `browser logins`, `cross-device sync`, `privacy tool`
 
-* **[sachinshelke/ToolsConnector](world/public/vault/daily-digests/2026-12-07/toolsconnector.md)** (`reference` | `reference` tier)
+* **[sachinshelke/ToolsConnector](world/public/vault/daily-digests/2026-12-08/toolsconnector.md)** (`reference` | `reference` tier)
   * Summary: ToolsConnector is a Python library that provides a unified interface to connect with 77+ APIs and 1,578 actions, enabling seamless integration for AI agents, Python applications, and MCP servers with minimal glue code.
   * Tags: `API connectors`, `AI agent integration`, `MCP server`, `multi-SaaS`, `function calling`
 
-* **[sakost/zenmoney-mcp](world/public/vault/daily-digests/2026-12-07/zenmoney-mcp.md)** (`reference` | `reference` tier)
+* **[sakost/zenmoney-mcp](world/public/vault/daily-digests/2026-12-08/zenmoney-mcp.md)** (`reference` | `reference` tier)
   * Summary: MCP server that wraps the ZenMoney personal finance API, exposing tools for syncing, reading, searching, and writing financial data via the Model Context Protocol (MCP). Enables LLM assistants to interact with ZenMoney accounts, transactions, and bud
   * Tags: `MCP`, `personal finance`, `financial data`, `LLM integration`, `API wrapper`
 
-* **[sakshikarande26/shortlist-warble-monitor](world/public/vault/daily-digests/2026-12-07/shortlist-warble-monitor.md)** (`reference` | `reference` tier)
+* **[sakshikarande26/shortlist-warble-monitor](world/public/vault/daily-digests/2026-12-08/shortlist-warble-monitor.md)** (`reference` | `reference` tier)
   * Summary: A real-time social media monitoring tool designed to detect content breakouts for brand-creator programs on Warble. It continuously polls post metrics, scores momentum using a state machine, and alerts brands only when sustained growth is confirmed,
   * Tags: `real-time monitoring`, `content breakout detection`, `social media analytics`, `alerting system`, `LLM integration`
 
-* **[sam6dvpte34/social-media-skill](world/public/vault/daily-digests/2026-12-07/social-media-skill.md)** (`reference` | `reference` tier)
+* **[sam6dvpte34/social-media-skill](world/public/vault/daily-digests/2026-12-08/social-media-skill.md)** (`reference` | `reference` tier)
   * Summary: A collection of 150 reusable Skills for social media research, content collection, and monitoring across 18 platforms. These Skills enable agents to bypass platform restrictions by using BrowserAct for browser automation, allowing structured data ext
   * Tags: `social media scraping`, `agent skills`, `browser automation`, `data extraction`, `RAG data pipeline`
 
-* **[sandraschi/virtualization-mcp](world/public/vault/daily-digests/2026-12-07/virtualization-mcp.md)** (`reference` | `reference` tier)
+* **[sandraschi/virtualization-mcp](world/public/vault/daily-digests/2026-12-08/virtualization-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server and webapp for managing virtual machines, sandboxes, and development environments across VirtualBox, Hyper-V, and Windows Sandbox. Enables AI assistants like Claude Desktop to spin up, control, and monitor VMs pr
   * Tags: `virtualization`, `MCP server`, `VM automation`, `sandbox environments`, `AI tooling`
 
-* **[santischurmann/VibeCodeProtocols](world/public/vault/daily-digests/2026-12-07/vibecodeprotocols.md)** (`reference` | `reference` tier)
+* **[santischurmann/VibeCodeProtocols](world/public/vault/daily-digests/2026-12-08/vibecodeprotocols.md)** (`reference` | `reference` tier)
   * Summary: VibeCodeProtocols (VCP) is a protocol framework designed to guide AI agents (like Claude Code) through structured, test-driven development workflows. It enforces disciplined coding practices by separating planning, implementation, testing, and review
   * Tags: `AI-driven development`, `test-driven development`, `code review automation`, `structured workflow`, `traceability`
 
-* **[saturnone1/vs_2022_mcp](world/public/vault/daily-digests/2026-12-07/vs_2022_mcp.md)** (`reference` | `reference` tier)
+* **[saturnone1/vs_2022_mcp](world/public/vault/daily-digests/2026-12-08/vs_2022_mcp.md)** (`reference` | `reference` tier)
   * Summary: VS MCP Server is a Visual Studio extension that exposes IDE features through the Model Context Protocol (MCP), enabling AI assistants like Claude to programmatically interact with Visual Studio for tasks such as file manipulation, debugging, and proj
   * Tags: `Visual Studio`, `MCP Server`, `AI IDE Integration`, `Code Automation`, `Debugging Tools`
 
-* **[sciman-top/skills-manager](world/public/vault/daily-digests/2026-12-07/skills-manager.md)** (`reference` | `reference` tier)
+* **[sciman-top/skills-manager](world/public/vault/daily-digests/2026-12-08/skills-manager.md)** (`reference` | `reference` tier)
   * Summary: A Windows-first PowerShell-based manager for aggregating, curating, and synchronizing AI agent skills from multiple sources into unified workspaces for Claude, Codex, Gemini, and Trae. It consolidates skills, MCP servers, and rules while enforcing de
   * Tags: `AI skills management`, `MCP synchronization`, `PowerShell automation`, `multi-agent orchestration`, `rule governance`
 
-* **[senoff/xlsx-for-ai](world/public/vault/daily-digests/2026-12-07/xlsx-for-ai.md)** (`reference` | `reference` tier)
+* **[senoff/xlsx-for-ai](world/public/vault/daily-digests/2026-12-08/xlsx-for-ai.md)** (`reference` | `reference` tier)
   * Summary: A production-grade MCP server and CLI tool that provides AI agents with 50+ tools for reading, writing, diffing, redacting, healing, and cryptographically attesting Excel (.xlsx) files via a hosted API. It bridges the gap between spreadsheet complexi
   * Tags: `spreadsheet processing`, `MCP server`, `Excel tools`, `LLM integration`, `data integrity`
 
-* **[shawn-durrani/spendglass](world/public/vault/daily-digests/2026-12-07/spendglass.md)** (`reference` | `reference` tier)
+* **[shawn-durrani/spendglass](world/public/vault/daily-digests/2026-12-08/spendglass.md)** (`reference` | `reference` tier)
   * Summary: Spendglass is a local-only financial transaction manager that syncs bank data via the Redbark open-banking API into a SQLite database, provides a password-protected web UI for analytics, and exposes a read-only MCP server for local AI agents to query
   * Tags: `local-first`, `financial data`, `MCP server`, `open banking`, `transaction analytics`
 
-* **[SheldonZhuang/StockSentinel](world/public/vault/daily-digests/2026-12-07/stocksentinel.md)** (`reference` | `reference` tier)
+* **[SheldonZhuang/StockSentinel](world/public/vault/daily-digests/2026-12-08/stocksentinel.md)** (`reference` | `reference` tier)
   * Summary: Stock Sentinel is a US stock market signal system that provides attack/defense timing alerts based on a four-dimensional data-driven framework (AI supply-demand, monetary policy, fiscal policy, and administrative policy). It offers open APIs, MCP ser
   * Tags: `stock market signals`, `AI-driven investing`, `macro policy analysis`, `MCP integration`, `open API`
 
-* **[shingou-io/shingou-skills](world/public/vault/daily-digests/2026-12-07/shingou-skills.md)** (`reference` | `reference` tier)
+* **[shingou-io/shingou-skills](world/public/vault/daily-digests/2026-12-08/shingou-skills.md)** (`reference` | `reference` tier)
   * Summary: Shingou Skills provides MCP tools and a skill package to integrate the Shingou news-sentiment API into AI agents like Claude. It enables agents to fetch sentiment data, historical sentiment, events, and symbols via standardized MCP interfaces, with s
   * Tags: `news sentiment`, `MCP tools`, `API integration`, `Claude skills`, `financial signals`
 
-* **[shoehorn-dev/shoehorn-cli](world/public/vault/daily-digests/2026-12-07/shoehorn-cli.md)** (`reference` | `reference` tier)
+* **[shoehorn-dev/shoehorn-cli](world/public/vault/daily-digests/2026-12-08/shoehorn-cli.md)** (`reference` | `reference` tier)
   * Summary: Shoehorn CLI is a command-line interface for the Shoehorn Intelligent Developer Platform, enabling developers to interact with service catalogs, manage governance actions, run Forge workflows, and handle GitOps resources via a rich terminal-based TUI
   * Tags: `CLI`, `Developer Platform`, `GitOps`, `Forge Workflows`, `Governance`
 
-* **[ShugokiFable/Ultimate-AI-Starter-Bundle](world/public/vault/daily-digests/2026-12-07/ultimate-ai-starter-bundle.md)** (`reference` | `reference` tier)
+* **[ShugokiFable/Ultimate-AI-Starter-Bundle](world/public/vault/daily-digests/2026-12-08/ultimate-ai-starter-bundle.md)** (`reference` | `reference` tier)
   * Summary: A comprehensive multi-provider AI starter kit designed to streamline AI-assisted development across providers like Claude, Codex, Grok, Kimi, and Hermes. It bundles skills, MCP servers, plugins, and offline tools, with optional deep integration for S
   * Tags: `AI starter kit`, `multi-provider`, `MCP servers`, `Skyrim modding`, `context compression`
 
-* **[shuigui-ou/software-verifier](world/public/vault/daily-digests/2026-12-07/software-verifier.md)** (`reference` | `reference` tier)
+* **[shuigui-ou/software-verifier](world/public/vault/daily-digests/2026-12-08/software-verifier.md)** (`reference` | `reference` tier)
   * Summary: A software verification tool that automates full functional testing of applications by parsing specifications, executing real interactions (clicks, form fills) via headless browsers, Electron, mini-programs, or Appium, and generating detailed pass/fa
   * Tags: `automated testing`, `functional verification`, `UI automation`, `self-evolving knowledge base`, `contribution backflow`
 
-* **[shuji-bonji/xcomet-mcp-server](world/public/vault/daily-digests/2026-12-07/xcomet-mcp-server.md)** (`reference` | `reference` tier)
+* **[shuji-bonji/xcomet-mcp-server](world/public/vault/daily-digests/2026-12-08/xcomet-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: xCOMET MCP Server is an unofficial community project that provides AI agents with translation quality evaluation capabilities using Unbabel's xCOMET models. It enables referenceless or reference-based scoring, error detection, and batch processing fo
   * Tags: `translation quality evaluation`, `MCP server`, `xCOMET`, `machine translation`, `AI agent integration`
 
-* **[shy3130/tick-stock-panel](world/public/vault/daily-digests/2026-12-07/tick-stock-panel.md)** (`reference` | `reference` tier)
+* **[shy3130/tick-stock-panel](world/public/vault/daily-digests/2026-12-08/tick-stock-panel.md)** (`reference` | `reference` tier)
   * Summary: A self-hosted, zero-maintenance quant workbench for A-share stocks offering stock selection, monitoring, and backtesting with multi-data source routing, AI-assisted research, and real-time anomaly detection.
   * Tags: `quantitative trading`, `stock analysis`, `backtesting`, `self-hosted`, `AI-assisted`
 
-* **[simongonzalezdc/simongonzalezdc](world/public/vault/daily-digests/2026-12-07/simongonzalezdc.md)** (`reference` | `reference` tier)
+* **[simongonzalezdc/simongonzalezdc](world/public/vault/daily-digests/2026-12-08/simongonzalezdc.md)** (`reference` | `reference` tier)
   * Summary: A personal GitHub profile showcasing an AI systems builder's work, including MCP servers, agent tools, and domain-specific software. Focuses on practical, production-ready AI workflows with emphasis on documentation, testing, and real-world applicabi
   * Tags: `MCP servers`, `AI workflows`, `agent tools`, `production-ready`, `documentation`
 
-* **[SitanshuA091/VectorBench](world/public/vault/daily-digests/2026-12-07/vectorbench.md)** (`reference` | `reference` tier)
+* **[SitanshuA091/VectorBench](world/public/vault/daily-digests/2026-12-08/vectorbench.md)** (`reference` | `reference` tier)
   * Summary: VectorBench is a benchmarking framework for FAISS vector indexes that dissects embedding, indexing, and retrieval into inspectable components. It enables direct comparison of Flat, IVF, HNSW, and PQ indexes on recall@k, latency, and memory, while sup
   * Tags: `vector search`, `benchmarking`, `FAISS`, `index comparison`, `RAG evaluation`
 
-* **[skalesapp/wordpress](world/public/vault/daily-digests/2026-12-07/wordpress.md)** (`reference` | `reference` tier)
+* **[skalesapp/wordpress](world/public/vault/daily-digests/2026-12-08/wordpress.md)** (`reference` | `reference` tier)
   * Summary: A WordPress plugin that enables remote management of WordPress sites via the Skales desktop app, allowing AI agents to create, edit, and automate content, media, themes, and plugins through a secure REST API.
   * Tags: `WordPress automation`, `AI content management`, `REST API integration`, `SEO tools`, `WooCommerce automation`
 
-* **[sky-cloak/skycloak-mcp](world/public/vault/daily-digests/2026-12-07/skycloak-mcp.md)** (`reference` | `reference` tier)
+* **[sky-cloak/skycloak-mcp](world/public/vault/daily-digests/2026-12-08/skycloak-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for Skycloak, a managed Keycloak service, enabling programmatic management of Keycloak clusters, realms, applications, SSO, and users from any MCP-compatible client like Claude Desktop or Cursor.
   * Tags: `Keycloak`, `SSO`, `Identity Management`, `MCP Server`, `DevOps`
 
-* **[skyzhao1223/wheel-hub](world/public/vault/daily-digests/2026-12-07/wheel-hub.md)** (`reference` | `reference` tier)
+* **[skyzhao1223/wheel-hub](world/public/vault/daily-digests/2026-12-08/wheel-hub.md)** (`reference` | `reference` tier)
   * Summary: wheel-hub is an MCP server and CLI tool that helps AI coding agents and developers search, evaluate, and adopt open-source solutions before reinventing the wheel. It scores repositories based on popularity, momentum, maintenance, and trust, providing
   * Tags: `open-source discovery`, `MCP server`, `repository evaluation`, `AI coding agents`, `dependency management`
 
-* **[skyzhao1223/zspace-cli](world/public/vault/daily-digests/2026-12-07/zspace-cli.md)** (`reference` | `reference` tier)
+* **[skyzhao1223/zspace-cli](world/public/vault/daily-digests/2026-12-08/zspace-cli.md)** (`reference` | `reference` tier)
   * Summary: zspace-cli provides a CLI, Python SDK, and MCP Server to manage files on ZSpace (极空间) NAS devices without SSH or direct network access. It reverse-engineers the ZSpace desktop client's internal API to enable file operations, automation, and AI agent
   * Tags: `NAS management`, `CLI tool`, `MCP server`, `file automation`, `reverse engineering`
 
-* **[smbcloudXYZ/smbcloud-cli](world/public/vault/daily-digests/2026-12-07/smbcloud-cli.md)** (`reference` | `reference` tier)
+* **[smbcloudXYZ/smbcloud-cli](world/public/vault/daily-digests/2026-12-08/smbcloud-cli.md)** (`reference` | `reference` tier)
   * Summary: smbCloud CLI is a command-line interface and MCP server for managing smbCloud services, including email domains, authentication apps, and application deployments directly from the terminal or AI agents.
   * Tags: `CLI`, `MCP server`, `deployment`, `authentication`, `email management`
 
-* **[Snuffy2/ytptube-mcp](world/public/vault/daily-digests/2026-12-07/ytptube-mcp.md)** (`reference` | `reference` tier)
+* **[Snuffy2/ytptube-mcp](world/public/vault/daily-digests/2026-12-08/ytptube-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that provides a secure, read-only interface for AI assistants to inspect and optionally manage a self-hosted ytptube instance via HTTP API. It enables focused access to downloads, history, tasks, presets, and log
   * Tags: `MCP server`, `ytptube integration`, `AI assistant interface`, `media management`, `self-hosted`
 
-* **[socraticsurge/telugu-calendar-utilities](world/public/vault/daily-digests/2026-12-07/telugu-calendar-utilities.md)** (`reference` | `reference` tier)
+* **[socraticsurge/telugu-calendar-utilities](world/public/vault/daily-digests/2026-12-08/telugu-calendar-utilities.md)** (`reference` | `reference` tier)
   * Summary: Provides subscribable Telugu Panchangam calendar feeds in `.ics` format for 22 cities, covering daily Panchangam details, festivals, and auspicious/inauspicious timings. Includes an MCP server for AI assistants to access detailed astrological data pr
   * Tags: `Panchangam`, `Astrology`, `Calendar Feeds`, `MCP Server`, `Telugu Calendar`
 
-* **[sodam-ai/SoDam-WikiMate](world/public/vault/daily-digests/2026-12-07/sodam-wikimate.md)** (`reference` | `reference` tier)
+* **[sodam-ai/SoDam-WikiMate](world/public/vault/daily-digests/2026-12-08/sodam-wikimate.md)** (`reference` | `reference` tier)
   * Summary: Wikimate is a Claude Code plugin and MCP server that organizes scattered materials (web links, PDFs, chat logs, text) into Obsidian vaults as notes, with optional Notion indexing. It automates note creation, deduplication, health checks, and retrieva
   * Tags: `note-taking`, `obsidian-integration`, `mcp-server`, `ai-agent-tools`, `document-organization`
 
-* **[soden46/syarif-laravel-ai-skills](world/public/vault/daily-digests/2026-12-07/syarif-laravel-ai-skills.md)** (`reference` | `reference` tier)
+* **[soden46/syarif-laravel-ai-skills](world/public/vault/daily-digests/2026-12-08/syarif-laravel-ai-skills.md)** (`reference` | `reference` tier)
   * Summary: Syarif Laravel AI Skills provides a curated catalog of 71 reusable Laravel-focused AI skills designed for Codex, Claude Code, and other AI coding assistants. It includes secure memory orchestration, local standards, and universal AI agent support for
   * Tags: `Laravel`, `AI Skills`, `Agent Framework`, `Memory Orchestration`, `Codex Plugin`
 
-* **[SohrabZ/x-browser-mcp](world/public/vault/daily-digests/2026-12-07/x-browser-mcp.md)** (`reference` | `reference` tier)
+* **[SohrabZ/x-browser-mcp](world/public/vault/daily-digests/2026-12-08/x-browser-mcp.md)** (`reference` | `reference` tier)
   * Summary: x-browser-mcp is a browser-backed MCP server that enables local AI agents to read and post to X (formerly Twitter) using a dedicated Chrome profile, eliminating the need for X API keys or developer accounts. It bridges AI agents to X via the Model Co
   * Tags: `X/Twitter integration`, `MCP server`, `browser automation`, `local AI agents`, `read/write access`
 
-* **[soos3d/x-poster](world/public/vault/daily-digests/2026-12-07/x-poster.md)** (`reference` | `reference` tier)
+* **[soos3d/x-poster](world/public/vault/daily-digests/2026-12-08/x-poster.md)** (`reference` | `reference` tier)
   * Summary: x-poster is an OpenClaw skill that automates Twitter (X) posting by drafting posts about your open source work three times a day and publishing only upon receiving a 'ship' approval via Telegram. It ensures cadence and engagement while maintaining hu
   * Tags: `automation`, `social media`, `content generation`, `personal agent`, `open source`
 
-* **[sovereignfs/sovereign-edge](world/public/vault/daily-digests/2026-12-07/sovereign-edge.md)** (`reference` | `reference` tier)
+* **[sovereignfs/sovereign-edge](world/public/vault/daily-digests/2026-12-08/sovereign-edge.md)** (`reference` | `reference` tier)
   * Summary: Sovereign Edge is an early-stage, privacy-first mobile application designed to run fully offline AI inference and chat on iOS and Android devices. It aims to provide a local-only AI companion with optional, permissioned connectors for limited externa
   * Tags: `offline AI`, `privacy-first`, `mobile inference`, `local LLM`, `Expo`
 
-* **[soyona/x-to-xhs](world/public/vault/daily-digests/2026-12-07/x-to-xhs.md)** (`reference` | `reference` tier)
+* **[soyona/x-to-xhs](world/public/vault/daily-digests/2026-12-08/x-to-xhs.md)** (`reference` | `reference` tier)
   * Summary: A local-first tool that converts arbitrary text or public web content into structured Xiaohongshu (Little Red Book) long-form drafts, preserving source metadata and enabling manual editing before publication. It supports multi-model API fallback and
   * Tags: `content generation`, `local-first`, `multi-model API`, `Xiaohongshu`, `prompt engineering`
 
-* **[spantail/spantail](world/public/vault/daily-digests/2026-12-07/spantail.md)** (`reference` | `reference` tier)
+* **[spantail/spantail](world/public/vault/daily-digests/2026-12-08/spantail.md)** (`reference` | `reference` tier)
   * Summary: Spantail is an open-source work observability platform designed for human-AI collaboration, enabling low-overhead logging of human and AI agent work, unified reporting, and seamless sharing of insights across teams.
   * Tags: `work observability`, `human-AI collaboration`, `reporting`, `self-hosted`, `Cloudflare`
 
-* **[sprawl-software/sprawl-cli](world/public/vault/daily-digests/2026-12-07/sprawl-cli.md)** (`reference` | `reference` tier)
+* **[sprawl-software/sprawl-cli](world/public/vault/daily-digests/2026-12-08/sprawl-cli.md)** (`reference` | `reference` tier)
   * Summary: Sprawl CLI is a local-first tool that provides filesystem sandboxing, universal IDE binding, and GitOps-based governance for AI coding agents. It ensures secure containment, telemetry-free operation, and centralized rule management for developer work
   * Tags: `AI agent containment`, `workspace governance`, `filesystem sandboxing`, `IDE binding`, `GitOps`
 
-* **[sriinnu/tokmeter](world/public/vault/daily-digests/2026-12-07/tokmeter.md)** (`reference` | `reference` tier)
+* **[sriinnu/tokmeter](world/public/vault/daily-digests/2026-12-08/tokmeter.md)** (`reference` | `reference` tier)
   * Summary: Tokmeter is a comprehensive token usage tracker for AI coding agents that parses local session logs from 16+ AI assistants, aggregates token and cost data by project/model/provider/day, and exposes insights via CLI, TUI, web dashboard, MCP server, an
   * Tags: `token tracking`, `AI agent cost analysis`, `local observability`, `MCP integration`, `multi-surface UI`
 
-* **[stack-wuh/x.wuh.site](world/public/vault/daily-digests/2026-12-07/x_wuh_site.md)** (`reference` | `reference` tier)
+* **[stack-wuh/x.wuh.site](world/public/vault/daily-digests/2026-12-08/x_wuh_site.md)** (`reference` | `reference` tier)
   * Summary: A monorepo personal website built with Next.js 15, React 19, NestJS 10, and MongoDB, integrating GitHub Issues and Repos as a CMS. Features a unified component library, shared hooks, and TypeScript-based type safety across frontend and backend.
   * Tags: `monorepo`, `CMS`, `Next.js`, `NestJS`, `TypeScript`
 
-* **[standardbeagle/standardbeagle-tools](world/public/vault/daily-digests/2026-12-07/standardbeagle-tools.md)** (`reference` | `reference` tier)
+* **[standardbeagle/standardbeagle-tools](world/public/vault/daily-digests/2026-12-08/standardbeagle-tools.md)** (`reference` | `reference` tier)
   * Summary: A monorepo providing AI coding agent toolkits and UX-focused MCP packages, including plugins for Claude Code and reusable npm libraries for design, accessibility, and frontend tooling.
   * Tags: `AI coding agents`, `MCP servers`, `UX tooling`, `accessibility`, `design tokens`
 
-* **[stateletlab/statelet-sdk](world/public/vault/daily-digests/2026-12-07/statelet-sdk.md)** (`reference` | `reference` tier)
+* **[stateletlab/statelet-sdk](world/public/vault/daily-digests/2026-12-08/statelet-sdk.md)** (`reference` | `reference` tier)
   * Summary: Statelet SDKs provide official client libraries for Statelet, an AI-native distributed database combining key-value storage, vector search, and a temporal causal graph. The SDKs wrap a shared gRPC contract and support multiple languages including Pyt
   * Tags: `client SDK`, `distributed database`, `vector search`, `temporal graph`, `multi-language`
 
-* **[stcmain/whats-allowed-mcp](world/public/vault/daily-digests/2026-12-07/whats-allowed-mcp.md)** (`reference` | `reference` tier)
+* **[stcmain/whats-allowed-mcp](world/public/vault/daily-digests/2026-12-08/whats-allowed-mcp.md)** (`reference` | `reference` tier)
   * Summary: whats-allowed-mcp is an MCP server that analyzes and visualizes permission rules across multiple settings files for AI coding agents, identifying rules that appear to do something but are actually ignored due to misconfiguration or syntax issues.
   * Tags: `permissions`, `MCP server`, `Claude Code`, `rule analysis`, `security`
 
-* **[stcmain/whats-inherited-mcp](world/public/vault/daily-digests/2026-12-07/whats-inherited-mcp.md)** (`reference` | `reference` tier)
+* **[stcmain/whats-inherited-mcp](world/public/vault/daily-digests/2026-12-08/whats-inherited-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP server that enumerates and analyzes instruction files, hook commands, declared MCP servers, and agent extensions within a code repository checkout, specifically targeting content addressed to AI agents rather than human reviewers.
   * Tags: `MCP server`, `AI agent instructions`, `code review`, `security analysis`, `repository inspection`
 
-* **[stcmain/whats-loaded-mcp](world/public/vault/daily-digests/2026-12-07/whats-loaded-mcp.md)** (`reference` | `reference` tier)
+* **[stcmain/whats-loaded-mcp](world/public/vault/daily-digests/2026-12-08/whats-loaded-mcp.md)** (`reference` | `reference` tier)
   * Summary: whats-loaded-mcp is an MCP server that audits and reports what is consuming an AI agent's context window before any user input is provided, including skill descriptions, memory files, and configured MCP servers. It helps identify redundant or costly
   * Tags: `MCP server`, `context optimization`, `token cost analysis`, `skill auditing`, `memory management`
 
-* **[stcmain/whats-running-mcp](world/public/vault/daily-digests/2026-12-07/whats-running-mcp.md)** (`reference` | `reference` tier)
+* **[stcmain/whats-running-mcp](world/public/vault/daily-digests/2026-12-08/whats-running-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP server that provides real-time ground truth about system state to AI agents, including live processes, listening ports, daemons, and system statistics. It ensures agents operate on accurate, up-to-date information rather than stale or cached d
   * Tags: `MCP server`, `system monitoring`, `agent ground truth`, `real-time state`, `process management`
 
-* **[Std07-1/v3](world/public/vault/daily-digests/2026-12-07/v3.md)** (`reference` | `reference` tier)
+* **[Std07-1/v3](world/public/vault/daily-digests/2026-12-08/v3.md)** (`reference` | `reference` tier)
   * Summary: A real-time trading analytics platform that ingests broker data (FXCM/Binance) into a UnifiedDataStore (UDS), computes Smart Money Concepts (SMC) analytics, and serves live WebSocket charts with a read-only API for external clients like AI agents or
   * Tags: `real-time analytics`, `Smart Money Concepts`, `UnifiedDataStore`, `FXCM connector`, `WebSocket API`
 
-* **[steel-dev/steel-mcp-server](world/public/vault/daily-digests/2026-12-07/steel-mcp-server.md)** (`reference` | `reference` tier)
+* **[steel-dev/steel-mcp-server](world/public/vault/daily-digests/2026-12-08/steel-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: The Steel MCP Server provides an interface for AI agents to interact with a managed Chromium browser via the Model Context Protocol (MCP). It enables reading web pages, taking screenshots, filling forms, and handling interactive sessions, with suppor
   * Tags: `web automation`, `browser interaction`, `MCP server`, `RAG tooling`, `headless browser`
 
-* **[stormzhang/token-tracker](world/public/vault/daily-digests/2026-12-07/token-tracker.md)** (`reference` | `reference` tier)
+* **[stormzhang/token-tracker](world/public/vault/daily-digests/2026-12-08/token-tracker.md)** (`reference` | `reference` tier)
   * Summary: Token Tracker is a local AI agent token consumption tracking and analysis tool for Claude Code and Codex. It provides real-time token usage monitoring, cost analysis, and quota tracking via status bars, CLI dashboards, and sidebars.
   * Tags: `token tracking`, `cost analysis`, `Claude Code`, `Codex`, `local agent monitoring`
 
-* **[streamshub/streamshub-mcp](world/public/vault/daily-digests/2026-12-07/streamshub-mcp.md)** (`reference` | `reference` tier)
+* **[streamshub/streamshub-mcp](world/public/vault/daily-digests/2026-12-08/streamshub-mcp.md)** (`reference` | `reference` tier)
   * Summary: StreamsHub MCP provides Model Context Protocol (MCP) servers that enable AI assistants to interact with Kubernetes-based streaming infrastructure, such as Strimzi-managed Kafka clusters. It exposes live cluster state and diagnostic tools via MCP-comp
   * Tags: `MCP`, `Kubernetes`, `Kafka`, `Strimzi`, `AI Infrastructure`
 
-* **[studiocon/yuzu-app](world/public/vault/daily-digests/2026-12-07/yuzu-app.md)** (`reference` | `reference` tier)
+* **[studiocon/yuzu-app](world/public/vault/daily-digests/2026-12-08/yuzu-app.md)** (`reference` | `reference` tier)
   * Summary: YUZU is a voice journaling app backend that records raw, unedited speech as immutable records. It provides API routes for Next.js, Supabase migrations, and an MCP server to support the iOS-native voice journaling application.
   * Tags: `voice journaling`, `raw speech recording`, `immutable records`, `MCP server`, `Supabase backend`
 
-* **[sumithr/sumo-qa](world/public/vault/daily-digests/2026-12-07/sumo-qa.md)** (`reference` | `reference` tier)
+* **[sumithr/sumo-qa](world/public/vault/daily-digests/2026-12-08/sumo-qa.md)** (`reference` | `reference` tier)
   * Summary: sumo-qa is an MCP server and skills library that enforces senior-QA discipline on AI-generated code by mapping risks to tests, planning QA strategies, and providing merge verdicts based on fresh test evidence rather than stale CI results. It integrat
   * Tags: `QA automation`, `AI code review`, `test planning`, `TDD enforcement`, `MCP server`
 
-* **[sunerpy/yunjian](world/public/vault/daily-digests/2026-12-07/yunjian.md)** (`reference` | `reference` tier)
+* **[sunerpy/yunjian](world/public/vault/daily-digests/2026-12-08/yunjian.md)** (`reference` | `reference` tier)
   * Summary: 云笺 (yunjian) is an offline Chinese classical poetry toolkit featuring a local SQLite corpus, search capabilities, AI-generated appreciation, and memorization training. It includes an MCP server for AI assistants to query the local poetry database.
   * Tags: `offline poetry database`, `AI appreciation`, `MCP server`, `classical Chinese literature`, `copyright-safe corpus`
 
-* **[sushiHex/vram-mcp](world/public/vault/daily-digests/2026-12-07/vram-mcp.md)** (`reference` | `reference` tier)
+* **[sushiHex/vram-mcp](world/public/vault/daily-digests/2026-12-08/vram-mcp.md)** (`reference` | `reference` tier)
   * Summary: vram-mcp is an MCP server that enables AI agents to safely share a single NVIDIA GPU by providing real-time VRAM visibility, cross-session model claims, and protected eviction mechanisms. It integrates with Ollama and uses NVML for GPU utilization tr
   * Tags: `GPU resource management`, `multi-agent coordination`, `VRAM monitoring`, `MCP server`, `Ollama integration`
 
-* **[SystemCraftsman/strimzi-kafka-cli](world/public/vault/daily-digests/2026-12-07/strimzi-kafka-cli.md)** (`reference` | `reference` tier)
+* **[SystemCraftsman/strimzi-kafka-cli](world/public/vault/daily-digests/2026-12-08/strimzi-kafka-cli.md)** (`reference` | `reference` tier)
   * Summary: Strimzi Kafka CLI is a command-line interface that simplifies the management of Apache Kafka on Kubernetes using the Strimzi operator. It provides a familiar Kafka-native experience for users transitioning from traditional Kafka deployments.
   * Tags: `Kafka management`, `Kubernetes operator`, `CLI tool`, `Strimzi`, `MCP server`
 
-* **[tableau/tableau-mcp](world/public/vault/daily-digests/2026-12-07/tableau-mcp.md)** (`reference` | `reference` tier)
+* **[tableau/tableau-mcp](world/public/vault/daily-digests/2026-12-08/tableau-mcp.md)** (`reference` | `reference` tier)
   * Summary: Tableau MCP is an official Tableau-supported suite of developer primitives that enables AI applications to integrate with Tableau's data visualization and analytics platform. It provides tools, resources, and prompts to facilitate natural language in
   * Tags: `Tableau`, `MCP`, `data integration`, `AI agents`, `analytics`
 
-* **[tai42ai/tai-dynamic-postgres-mcp](world/public/vault/daily-digests/2026-12-07/tai-dynamic-postgres-mcp.md)** (`reference` | `reference` tier)
+* **[tai42ai/tai-dynamic-postgres-mcp](world/public/vault/daily-digests/2026-12-08/tai-dynamic-postgres-mcp.md)** (`reference` | `reference` tier)
   * Summary: A schema-driven generator that creates safe, scoped PostgreSQL DML tools for FastMCP agent systems. It introspects a PostgreSQL database and generates typed MCP tools for CRUD operations per table, ensuring controlled and injection-safe database acce
   * Tags: `PostgreSQL`, `MCP`, `Agent Tools`, `Database Access`, `CRUD`
 
-* **[TamaruNorio/UTR_RAG](world/public/vault/daily-digests/2026-12-07/utr_rag.md)** (`reference` | `reference` tier)
+* **[TamaruNorio/UTR_RAG](world/public/vault/daily-digests/2026-12-08/utr_rag.md)** (`reference` | `reference` tier)
   * Summary: UTR_RAG is a documentation repository that organizes the communication protocol for Takaya's UTR-S201 series devices to facilitate AI-assisted implementation, review, and verification through pair programming. It provides structured guides, command r
   * Tags: `UTR-S201`, `UHF RFID`, `AI-assisted development`, `communication protocol`, `documentation`
 
-* **[team-telnyx/telnyx-code-examples](world/public/vault/daily-digests/2026-12-07/telnyx-code-examples.md)** (`reference` | `reference` tier)
+* **[team-telnyx/telnyx-code-examples](world/public/vault/daily-digests/2026-12-08/telnyx-code-examples.md)** (`reference` | `reference` tier)
   * Summary: Production-ready code examples for Telnyx's AI Communications Infrastructure, including Voice AI, SMS, SIP, and IoT APIs. Each example is a self-contained project with working code, documentation, and environment configuration for rapid deployment.
   * Tags: `voice-ai`, `telephony`, `api-examples`, `ai-communications`, `telnyx`
 
-* **[teamyavio/yavio](world/public/vault/daily-digests/2026-12-07/yavio.md)** (`reference` | `reference` tier)
+* **[teamyavio/yavio](world/public/vault/daily-digests/2026-12-08/yavio.md)** (`reference` | `reference` tier)
   * Summary: Yavio is an open-source, self-hosted analytics platform designed to provide visibility into how users interact with MCP servers and ChatGPT applications. It captures tool calls, user interactions, funnels, errors, and retention metrics with minimal S
   * Tags: `analytics`, `MCP`, `ChatGPT`, `self-hosted`, `instrumentation`
 
-* **[TechXploreLabs/seristack](world/public/vault/daily-digests/2026-12-07/seristack.md)** (`reference` | `reference` tier)
+* **[TechXploreLabs/seristack](world/public/vault/daily-digests/2026-12-08/seristack.md)** (`reference` | `reference` tier)
   * Summary: Seristack is a lightweight automation engine that enables DevOps, Platform, SRE, and Cloud teams to define shell workflows in YAML, manage dependencies, and expose them as HTTP endpoints or MCP tools for AI agent integration.
   * Tags: `automation`, `workflow engine`, `shell scripts`, `MCP server`, `DevOps tooling`
 
-* **[ten10do/ten10do-da-bing-perspective](world/public/vault/daily-digests/2026-12-07/ten10do-da-bing-perspective.md)** (`reference` | `reference` tier)
+* **[ten10do/ten10do-da-bing-perspective](world/public/vault/daily-digests/2026-12-08/ten10do-da-bing-perspective.md)** (`reference` | `reference` tier)
   * Summary: This repository documents Da Bing (焉冰)'s thinking framework and expressive style, distilled from publicly available materials into a structured Codex Skill format. It serves as a knowledge base for understanding and replicating his cognitive and comm
   * Tags: `thinking framework`, `cognitive patterns`, `knowledge distillation`, `public materials`, `expressive style`
 
-* **[tensorcircuit/tensorcircuit-ng](world/public/vault/daily-digests/2026-12-07/tensorcircuit-ng.md)** (`reference` | `reference` tier)
+* **[tensorcircuit/tensorcircuit-ng](world/public/vault/daily-digests/2026-12-08/tensorcircuit-ng.md)** (`reference` | `reference` tier)
   * Summary: TensorCircuit-NG is a next-generation, open-source quantum software framework designed for AI-native quantum programming and automated scientific discovery. It integrates quantum circuit simulation with modern machine learning frameworks (JAX, Tensor
   * Tags: `quantum computing`, `tensor networks`, `AI-native`, `variational algorithms`, `high-performance simulation`
 
-* **[tersignhq/tersign-js](world/public/vault/daily-digests/2026-12-07/tersign-js.md)** (`reference` | `reference` tier)
+* **[tersignhq/tersign-js](world/public/vault/daily-digests/2026-12-08/tersign-js.md)** (`reference` | `reference` tier)
   * Summary: Tersign-js is a TypeScript SDK and MCP server for creating, signing, and verifying counter-signed EIP-712 receipts in the agent economy. It provides a neutral, hash-chained ledger for agent commerce, enabling verifiable evidence trails for transactio
   * Tags: `evidence layer`, `receipt verification`, `agent economy`, `compliance records`, `dispute resolution`
 
-* **[the-staq/tradestaq-mcp](world/public/vault/daily-digests/2026-12-07/tradestaq-mcp.md)** (`reference` | `reference` tier)
+* **[the-staq/tradestaq-mcp](world/public/vault/daily-digests/2026-12-08/tradestaq-mcp.md)** (`reference` | `reference` tier)
   * Summary: TradeStaq MCP Server provides 31 AI-powered trading tools for MCP clients like Claude and Cursor, enabling strategy creation, backtesting, bot deployment, portfolio monitoring, and copy trading across multiple exchanges.
   * Tags: `trading automation`, `MCP server`, `AI agents`, `portfolio management`, `backtesting`
 
-* **[theabbie/webpi](world/public/vault/daily-digests/2026-12-07/webpi.md)** (`reference` | `reference` tier)
+* **[theabbie/webpi](world/public/vault/daily-digests/2026-12-08/webpi.md)** (`reference` | `reference` tier)
   * Summary: WebPi is an interactive CLI terminal for the Pi AI assistant, delivered as a full-screen Streamlit application. It bridges browser-based xterm.js terminals to a real Linux PTY via WebSocket, enabling real-time interaction with Pi in an isolated works
   * Tags: `AI CLI`, `Streamlit application`, `interactive terminal`, `PTY bridging`, `workspace isolation`
 
-* **[theserverlessdev/wsc](world/public/vault/daily-digests/2026-12-07/wsc.md)** (`reference` | `reference` tier)
+* **[theserverlessdev/wsc](world/public/vault/daily-digests/2026-12-08/wsc.md)** (`reference` | `reference` tier)
   * Summary: A prose linter and AI-slop detector that identifies overrepresented words, phrases, and sentence structures in AI-generated text, along with classic writing issues. It offers multiple interfaces including a web editor, HTTP API, MCP server, CLI, and
   * Tags: `prose linter`, `AI-generated text detection`, `writing quality`, `MCP server`, `research-backed`
 
-* **[theYahia/sms-ru-mcp](world/public/vault/daily-digests/2026-12-07/sms-ru-mcp.md)** (`reference` | `reference` tier)
+* **[theYahia/sms-ru-mcp](world/public/vault/daily-digests/2026-12-08/sms-ru-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for integrating SMS.RU's API into AI assistants, enabling SMS sending, status checks, balance inquiries, and sender management without direct API coding. Designed for seamless integration with LLM workflows.
   * Tags: `SMS integration`, `MCP server`, `Russian API`, `AI assistant tools`, `automation`
 
-* **[theYahia/travelpayouts-mcp](world/public/vault/daily-digests/2026-12-07/travelpayouts-mcp.md)** (`reference` | `reference` tier)
+* **[theYahia/travelpayouts-mcp](world/public/vault/daily-digests/2026-12-08/travelpayouts-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that integrates the Travelpayouts API to enable AI assistants like Claude to perform flight and hotel searches, price comparisons, and travel-related lookups via 13 specialized tools.
   * Tags: `travel search`, `flight booking`, `hotel booking`, `MCP server`, `API integration`
 
-* **[theYahia/unisender-mcp](world/public/vault/daily-digests/2026-12-07/unisender-mcp.md)** (`reference` | `reference` tier)
+* **[theYahia/unisender-mcp](world/public/vault/daily-digests/2026-12-08/unisender-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that integrates UniSender's email marketing API, enabling AI agents to manage mailing lists, contacts, campaigns, templates, and statistics programmatically without manual intervention in the UniSender dashboard.
   * Tags: `email automation`, `MCP server`, `UniSender integration`, `AI agent tools`, `marketing API`
 
-* **[theYahia/vk-mcp](world/public/vault/daily-digests/2026-12-07/vk-mcp.md)** (`reference` | `reference` tier)
+* **[theYahia/vk-mcp](world/public/vault/daily-digests/2026-12-08/vk-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for interacting with VKontakte (VK) API, enabling AI agents to publish posts, retrieve wall content, fetch user/group data, send messages, and analyze group statistics programmatically.
   * Tags: `VKontakte`, `MCP server`, `API wrapper`, `social media integration`, `AI automation`
 
-* **[theYahia/yandex-cloud-mcp](world/public/vault/daily-digests/2026-12-07/yandex-cloud-mcp.md)** (`reference` | `reference` tier)
+* **[theYahia/yandex-cloud-mcp](world/public/vault/daily-digests/2026-12-08/yandex-cloud-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for Yandex Cloud that enables natural language interaction with cloud resources, including virtual machines, object storage buckets, and serverless functions. It provides 8 tools to manage and query Yandex Cloud
   * Tags: `Yandex Cloud`, `MCP Server`, `Cloud Automation`, `Serverless`, `Virtual Machines`
 
-* **[Thomas-Austad/Thomas-Austad](world/public/vault/daily-digests/2026-12-07/thomas-austad.md)** (`reference` | `reference` tier)
+* **[Thomas-Austad/Thomas-Austad](world/public/vault/daily-digests/2026-12-08/thomas-austad.md)** (`reference` | `reference` tier)
   * Summary: A personal-use AI career platform MVP designed to assist with job applications through evidence-grounded candidate profiling, job matching, compensation estimation, and resume/cover-letter tailoring. It integrates with job platforms like Greenhouse a
   * Tags: `career platform`, `job matching`, `AI agent`, `MCP integration`, `resume automation`
 
-* **[Tickerrisk/tickerrisk-mcp](world/public/vault/daily-digests/2026-12-07/tickerrisk-mcp.md)** (`reference` | `reference` tier)
+* **[Tickerrisk/tickerrisk-mcp](world/public/vault/daily-digests/2026-12-08/tickerrisk-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that integrates real-time event data (earnings, FDA, legal, SEC, clinical) to assess option trade risk for stocks, enabling AI assistants to evaluate catalyst exposure within expiry windows.
   * Tags: `options trading`, `event risk analysis`, `MCP server`, `catalyst scoring`, `AI integration`
 
-* **[timescale/tiger-cli](world/public/vault/daily-digests/2026-12-07/tiger-cli.md)** (`reference` | `reference` tier)
+* **[timescale/tiger-cli](world/public/vault/daily-digests/2026-12-08/tiger-cli.md)** (`reference` | `reference` tier)
   * Summary: Tiger CLI is a command-line interface for managing Tiger Cloud database services, offering lifecycle operations, authentication, and configuration management. It includes an integrated Model Context Protocol (MCP) server to enable AI assistants to in
   * Tags: `CLI`, `MCP Server`, `Database Management`, `PostgreSQL`, `TimescaleDB`
 
-* **[timoinglin/wow-server-mcp](world/public/vault/daily-digests/2026-12-07/wow-server-mcp.md)** (`reference` | `reference` tier)
+* **[timoinglin/wow-server-mcp](world/public/vault/daily-digests/2026-12-08/wow-server-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that enables AI clients to manage a standalone World of Warcraft private server via natural language commands. It provides 82 tools for server administration, database operations, and game-world manipulation, sup
   * Tags: `WoW server management`, `AI automation`, `MCP server`, `private server tools`, `database administration`
 
-* **[tinh2/skills-hub-registry](world/public/vault/daily-digests/2026-12-07/skills-hub-registry.md)** (`reference` | `reference` tier)
+* **[tinh2/skills-hub-registry](world/public/vault/daily-digests/2026-12-08/skills-hub-registry.md)** (`reference` | `reference` tier)
   * Summary: A comprehensive registry of 430 production-tested AI skills for software development lifecycle tasks, organized into 15 categories. Skills are designed for self-healing validation, self-evolution telemetry, and modular orchestration across developmen
   * Tags: `AI skills registry`, `software development automation`, `self-healing skills`, `modular orchestration`, `production-ready templates`
 
-* **[tinystruct/tinystruct-mcp](world/public/vault/daily-digests/2026-12-07/tinystruct-mcp.md)** (`reference` | `reference` tier)
+* **[tinystruct/tinystruct-mcp](world/public/vault/daily-digests/2026-12-08/tinystruct-mcp.md)** (`reference` | `reference` tier)
   * Summary: tinystruct-mcp is a Java-based Model Context Protocol (MCP) server that enables AI agents to interact with file systems and GitHub operations through modular, annotation-driven tools. It bridges LLMs with external systems for secure and efficient too
   * Tags: `MCP server`, `Java tooling`, `Git integration`, `File system management`, `AI agent tools`
 
-* **[titershield-sketch/titer-sdk](world/public/vault/daily-digests/2026-12-07/titer-sdk.md)** (`reference` | `reference` tier)
+* **[titershield-sketch/titer-sdk](world/public/vault/daily-digests/2026-12-08/titer-sdk.md)** (`reference` | `reference` tier)
   * Summary: The @titer/sdk repository provides a TypeScript/JavaScript SDK for Titer, an on-chain security policy firewall and time-lock vault designed to protect autonomous AI agents on Solana. It enables secure treasury management by separating agent hot walle
   * Tags: `Solana`, `on-chain security`, `AI agent treasury`, `time-lock vault`, `policy firewall`
 
-* **[Titor-Z/woman](world/public/vault/daily-digests/2026-12-07/woman.md)** (`reference` | `reference` tier)
+* **[Titor-Z/woman](world/public/vault/daily-digests/2026-12-08/woman.md)** (`reference` | `reference` tier)
   * Summary: A terminal-based AI-powered intelligent document assistant written in Rust, designed to help users interact with and query documents directly from the command line.
   * Tags: `terminal`, `document assistant`, `AI-powered`, `CLI tool`, `Rust`
 
-* **[tmwgsicp/wechat-download-api](world/public/vault/daily-digests/2026-12-07/wechat-download-api.md)** (`reference` | `reference` tier)
+* **[tmwgsicp/wechat-download-api](world/public/vault/daily-digests/2026-12-08/wechat-download-api.md)** (`reference` | `reference` tier)
   * Summary: A fully open-source API service for fetching WeChat public account articles, generating RSS feeds, and enabling AI client integration via MCP. It includes anti-censorship mechanisms, proxy rotation, and markdown export for knowledge management tools.
   * Tags: `WeChat API`, `RSS Generation`, `AI Client Integration`, `Anti-Censorship`, `Markdown Export`
 
-* **[tomba-io/tomba-mcp-server](world/public/vault/daily-digests/2026-12-07/tomba-mcp-server.md)** (`reference` | `reference` tier)
+* **[tomba-io/tomba-mcp-server](world/public/vault/daily-digests/2026-12-08/tomba-mcp-server.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server for integrating with the Tomba.io API, providing standardized tools for email discovery, verification, enrichment, and contact research through a unified interface.
   * Tags: `email discovery`, `contact enrichment`, `MCP server`, `API integration`, `lead generation`
 
-* **[tommad6821/VibeKeys](world/public/vault/daily-digests/2026-12-07/vibekeys.md)** (`reference` | `reference` tier)
+* **[tommad6821/VibeKeys](world/public/vault/daily-digests/2026-12-08/vibekeys.md)** (`reference` | `reference` tier)
   * Summary: VibeKeys is a Windows desktop application that allows users to map mouse buttons to keyboard shortcuts or commands, enabling faster workflows for terminal users and developers by reducing the need to switch between mouse and keyboard.
   * Tags: `mouse automation`, `workflow optimization`, `Windows utility`, `keyboard shortcuts`, `desktop tool`
 
-* **[Tongas/sherpa-mcp](world/public/vault/daily-digests/2026-12-07/sherpa-mcp.md)** (`reference` | `reference` tier)
+* **[Tongas/sherpa-mcp](world/public/vault/daily-digests/2026-12-08/sherpa-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Claude Code plugin that offloads code-related tasks such as reading, searching, and batch-editing to a local LLM, reducing token usage in Claude's context while leveraging local processing power for heavy lifting.
   * Tags: `Claude Code`, `local LLM`, `code analysis`, `token optimization`, `batch editing`
 
-* **[tonydzi/telegram-mcp-kit](world/public/vault/daily-digests/2026-12-07/telegram-mcp-kit.md)** (`reference` | `reference` tier)
+* **[tonydzi/telegram-mcp-kit](world/public/vault/daily-digests/2026-12-08/telegram-mcp-kit.md)** (`reference` | `reference` tier)
   * Summary: A production-ready kit to connect MCP clients like Claude Code to a user's Telegram account via MTProto, enabling secure chat reading and message sending. It includes patches, a shared daemon, and a self-installing prompt for rapid setup (~15 minutes
   * Tags: `Telegram integration`, `MCP client`, `multi-account support`, `production-ready`, `AI agent tooling`
 
-* **[tonydzi/whatsapp-mcp-kit](world/public/vault/daily-digests/2026-12-07/whatsapp-mcp-kit.md)** (`reference` | `reference` tier)
+* **[tonydzi/whatsapp-mcp-kit](world/public/vault/daily-digests/2026-12-08/whatsapp-mcp-kit.md)** (`reference` | `reference` tier)
   * Summary: This repository provides a toolkit to connect WhatsApp to MCP clients like Claude Code, enabling AI assistants to read chats, send messages, and interact with WhatsApp accounts. It simplifies the linking process with patches, a live QR code generator
   * Tags: `WhatsApp integration`, `MCP client`, `QR code pairing`, `AI assistant tools`, `production-ready`
 
-* **[Tonyfi7584/zotlyx-inbox](world/public/vault/daily-digests/2026-12-07/zotlyx-inbox.md)** (`reference` | `reference` tier)
+* **[Tonyfi7584/zotlyx-inbox](world/public/vault/daily-digests/2026-12-08/zotlyx-inbox.md)** (`reference` | `reference` tier)
   * Summary: zotlyx-inbox is a self-hosted, team-focused email management tool that provides a shared inbox with real-time collaboration, AI-assisted reply generation, and secure cloud storage. It enables teams to manage emails collectively while leveraging Cloud
   * Tags: `email-management`, `team-collaboration`, `real-time-sync`, `ai-assisted-replies`, `cloudflare-integration`
 
-* **[toolplane-io/toolplane-mcp-inspector](world/public/vault/daily-digests/2026-12-07/toolplane-mcp-inspector.md)** (`reference` | `reference` tier)
+* **[toolplane-io/toolplane-mcp-inspector](world/public/vault/daily-digests/2026-12-08/toolplane-mcp-inspector.md)** (`reference` | `reference` tier)
   * Summary: Toolplane MCP Inspector is a developer workstation for inspecting, testing, and debugging Model Context Protocol (MCP) servers. It provides real-time JSON-RPC 2.0 traffic monitoring, OAuth handshake debugging, tool execution analysis, and distributed
   * Tags: `MCP`, `JSON-RPC`, `debugging`, `developer tools`, `OAuth`
 
-* **[tools-for-agents/tools-for-agents.github.io](world/public/vault/daily-digests/2026-12-07/tools-for-agents_github_io.md)** (`reference` | `reference` tier)
+* **[tools-for-agents/tools-for-agents.github.io](world/public/vault/daily-digests/2026-12-08/tools-for-agents_github_io.md)** (`reference` | `reference` tier)
   * Summary: A landing page and machine-readable manifest generator for tools-for-agents, an operating system for AI agents. It provides a curated, auto-generated set of 67 MCP tools in standardized formats for seamless agent discovery and integration.
   * Tags: `MCP`, `agent tools`, `machine-readable manifests`, `auto-generation`, `CI/CD`
 
-* **[Toskurim/vector-unforget](world/public/vault/daily-digests/2026-12-07/vector-unforget.md)** (`reference` | `reference` tier)
+* **[Toskurim/vector-unforget](world/public/vault/daily-digests/2026-12-08/vector-unforget.md)** (`reference` | `reference` tier)
   * Summary: VectorUnforget is a Python engine designed to enforce GDPR compliance (Right to be Forgotten) in vector databases used for RAG architectures. It provides cascading PII erasure, name variant matching, and cryptographic audit trails for compliance audi
   * Tags: `GDPR compliance`, `Right to be Forgotten`, `Vector database`, `PII erasure`, `Audit trail`
 
-* **[tourmind-com/Tourmind-Booking-Skills](world/public/vault/daily-digests/2026-12-07/tourmind-booking-skills.md)** (`reference` | `reference` tier)
+* **[tourmind-com/Tourmind-Booking-Skills](world/public/vault/daily-digests/2026-12-08/tourmind-booking-skills.md)** (`reference` | `reference` tier)
   * Summary: TourMind Booking Skills enables AI agents to perform end-to-end hotel bookings by integrating live inventory, rate comparisons, and reservation management via the TourMind API. It transforms any AI agent into a travel assistant capable of searching,
   * Tags: `hotel booking`, `AI agent integration`, `travel automation`, `real-time inventory`, `payment processing`
 
-* **[trackly-app/trackly-cli](world/public/vault/daily-digests/2026-12-07/trackly-cli.md)** (`reference` | `reference` tier)
+* **[trackly-app/trackly-cli](world/public/vault/daily-digests/2026-12-08/trackly-cli.md)** (`reference` | `reference` tier)
   * Summary: A CLI and MCP-compatible tool for job tracking and application management, enabling users to search 128,000+ jobs across 1,900+ companies, track applications, and interact with AI agents via natural language commands or terminal interfaces.
   * Tags: `job tracking`, `MCP server`, `AI agent integration`, `CLI tool`, `application management`
 
-* **[Tripstack-Corp/spyc](world/public/vault/daily-digests/2026-12-07/spyc.md)** (`reference` | `reference` tier)
+* **[Tripstack-Corp/spyc](world/public/vault/daily-digests/2026-12-08/spyc.md)** (`reference` | `reference` tier)
   * Summary: spyc is a keyboard-driven, vim-flavored terminal file commander designed to integrate with AI coding agents via a local MCP socket. It provides structured, live access to the user's file selection and workspace, enabling agents to query the current c
   * Tags: `file commander`, `MCP integration`, `AI agent collaboration`, `terminal UI`, `keyboard-driven`
 
-* **[trongnguyenbinh/zalo-bot-mcp](world/public/vault/daily-digests/2026-12-07/zalo-bot-mcp.md)** (`reference` | `reference` tier)
+* **[trongnguyenbinh/zalo-bot-mcp](world/public/vault/daily-digests/2026-12-08/zalo-bot-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) channel server that enables interaction with an AI agent via Zalo, a Vietnamese messaging platform. It bridges Zalo group messages to an MCP client session for AI responses using the Zalo Bot API.
   * Tags: `MCP`, `Zalo`, `AI agent integration`, `chatbot`, `multi-platform`
 
-* **[tropeai/trope-cua](world/public/vault/daily-digests/2026-12-07/trope-cua.md)** (`reference` | `reference` tier)
+* **[tropeai/trope-cua](world/public/vault/daily-digests/2026-12-08/trope-cua.md)** (`reference` | `reference` tier)
   * Summary: Trope CUA enables AI agents to interact with desktop applications on Windows and macOS in the background without disrupting the user's active session. It provides tools for inspecting windows, capturing screenshots and accessibility trees, and execut
   * Tags: `desktop automation`, `AI agent integration`, `background computer use`, `accessibility APIs`, `MCP server`
 
-* **[tuanductran/soulmap-ai](world/public/vault/daily-digests/2026-12-07/soulmap-ai.md)** (`reference` | `reference` tier)
+* **[tuanductran/soulmap-ai](world/public/vault/daily-digests/2026-12-08/soulmap-ai.md)** (`reference` | `reference` tier)
   * Summary: SoulMap AI is a reflective companion designed as a high-trust mirror for personal introspection, helping users clarify their thoughts and emotions without imposing external authority. It emphasizes clarity, boundaries, and user independence over auth
   * Tags: `reflective AI`, `personal introspection`, `content-first knowledge base`, `safety-first design`, `user autonomy`
 
-* **[tubasa821004-hash/social-manipulation-radar](world/public/vault/daily-digests/2026-12-07/social-manipulation-radar.md)** (`reference` | `reference` tier)
+* **[tubasa821004-hash/social-manipulation-radar](world/public/vault/daily-digests/2026-12-08/social-manipulation-radar.md)** (`reference` | `reference` tier)
   * Summary: A behavioral radar system designed to detect and counter social manipulation tactics in real-time conversations, using linguistic pattern analysis and proprietary heuristics to provide users with a cognitive immune system against persuasion technique
   * Tags: `social manipulation detection`, `behavioral analysis`, `persuasion tactics`, `cognitive autonomy`, `real-time conversation analysis`
 
-* **[tuo-lei/vibe-replay](world/public/vault/daily-digests/2026-12-07/vibe-replay.md)** (`reference` | `reference` tier)
+* **[tuo-lei/vibe-replay](world/public/vault/daily-digests/2026-12-08/vibe-replay.md)** (`reference` | `reference` tier)
   * Summary: vibe-replay converts AI agent coding sessions (Claude Code, Cursor, Codex, Pi) into interactive, shareable HTML replays with animated playback, insights, and analytics. It enables users to review, share, and learn from AI-assisted development workflo
   * Tags: `AI session replay`, `interactive playback`, `code review`, `agent analytics`, `developer workflow`
 
-* **[turbodoc-org/turbodoc-api](world/public/vault/daily-digests/2026-12-07/turbodoc-api.md)** (`reference` | `reference` tier)
+* **[turbodoc-org/turbodoc-api](world/public/vault/daily-digests/2026-12-08/turbodoc-api.md)** (`reference` | `reference` tier)
   * Summary: A REST API built with Hono and deployed on Cloudflare Workers, serving as the backend for the Turbodoc bookmark management platform. It provides secure bookmark operations, authentication, and OpenAPI documentation with Supabase integration.
   * Tags: `bookmark management`, `edge computing`, `REST API`, `authentication`, `OpenAPI`
 
-* **[TwitterAPIs/twitterapis-mcp](world/public/vault/daily-digests/2026-12-07/twitterapis-mcp.md)** (`reference` | `reference` tier)
+* **[TwitterAPIs/twitterapis-mcp](world/public/vault/daily-digests/2026-12-08/twitterapis-mcp.md)** (`reference` | `reference` tier)
   * Summary: Official Model Context Protocol (MCP) server for twitterapis.com, providing native Twitter/X API tools for AI agents like Claude, Cursor, and Windsurf. Enables read/write operations (search, profiles, timelines, posts, likes, follows) via a stateless
   * Tags: `Twitter API`, `MCP Server`, `AI Agents`, `Social Media Data`, `Real-time Data`
 
-* **[u7465990/testgen-agent](world/public/vault/daily-digests/2026-12-07/testgen-agent.md)** (`reference` | `reference` tier)
+* **[u7465990/testgen-agent](world/public/vault/daily-digests/2026-12-08/testgen-agent.md)** (`reference` | `reference` tier)
   * Summary: TestGen Agent is a Python-based tool that automates the generation of JUnit 4 tests for Java projects using LLMs. It analyzes Java code, extracts methods, generates diverse test cases (normal, boundary, exception, path), compiles and repairs tests, a
   * Tags: `automated testing`, `Java`, `JUnit`, `LLM-powered`, `code generation`
 
-* **[uehlingeric/shadcn-mcp](world/public/vault/daily-digests/2026-12-07/shadcn-mcp.md)** (`reference` | `reference` tier)
+* **[uehlingeric/shadcn-mcp](world/public/vault/daily-digests/2026-12-08/shadcn-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that provides direct access to the shadcn/ui v4 component registry, enabling AI assistants like Claude Code to fetch, search, and reference component and block source code without leaving the terminal.
   * Tags: `MCP server`, `shadcn/ui`, `component registry`, `Claude Code`, `UI source code`
 
-* **[uehlingeric/stitch-mcp](world/public/vault/daily-digests/2026-12-07/stitch-mcp.md)** (`reference` | `reference` tier)
+* **[uehlingeric/stitch-mcp](world/public/vault/daily-digests/2026-12-08/stitch-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) proxy server for Google Stitch, enabling AI-powered UI design generation directly from the terminal via tools like Claude Code. It bridges the Stitch API with MCP to facilitate screen generation, design system managemen
   * Tags: `UI generation`, `design systems`, `MCP proxy`, `Claude Code integration`, `Google Stitch`
 
-* **[ulinycoin/shadow-web](world/public/vault/daily-digests/2026-12-07/shadow-web.md)** (`reference` | `reference` tier)
+* **[ulinycoin/shadow-web](world/public/vault/daily-digests/2026-12-08/shadow-web.md)** (`reference` | `reference` tier)
   * Summary: Shadow Web is a Python SDK and MCP toolkit designed to compress and extract structured data from web pages, particularly those with Shadow DOM, for AI agents. It reduces token usage by up to 99% while preserving interactive elements, tables, forms, a
   * Tags: `web scraping`, `token compression`, `Shadow DOM`, `structured data extraction`, `AI agent tools`
 
-* **[Unclecheng-li/VulnClaw](world/public/vault/daily-digests/2026-12-07/vulnclaw.md)** (`reference` | `reference` tier)
+* **[Unclecheng-li/VulnClaw](world/public/vault/daily-digests/2026-12-08/vulnclaw.md)** (`reference` | `reference` tier)
   * Summary: VulnClaw is an AI-driven penetration testing CLI tool that automates the entire security testing workflow—from reconnaissance to vulnerability discovery, exploitation, and report generation—using natural language inputs and LLM agents with MCP toolch
   * Tags: `penetration testing`, `AI agent`, `automation`, `MCP toolchain`, `security assessment`
 
-* **[unitary-monoiodotyrosine892/tgcli](world/public/vault/daily-digests/2026-12-07/tgcli.md)** (`reference` | `reference` tier)
+* **[unitary-monoiodotyrosine892/tgcli](world/public/vault/daily-digests/2026-12-08/tgcli.md)** (`reference` | `reference` tier)
   * Summary: tgcli is a lightweight command-line interface (CLI) tool for interacting with Telegram, enabling users to send messages, manage chats, and access Telegram features directly from a terminal without a graphical interface.
   * Tags: `Telegram`, `CLI`, `Messaging`, `Terminal`, `Lightweight`
 
-* **[URaux/vrchat-avatar-modding-skill](world/public/vault/daily-digests/2026-12-07/vrchat-avatar-modding-skill.md)** (`reference` | `reference` tier)
+* **[URaux/vrchat-avatar-modding-skill](world/public/vault/daily-digests/2026-12-08/vrchat-avatar-modding-skill.md)** (`reference` | `reference` tier)
   * Summary: A skill package for AI coding assistants (Claude Code, Codex, etc.) that provides practical knowledge for modding VRChat avatars in Unity. It includes troubleshooting guides, component configurations, and automation scripts for Modular Avatar, VRCFur
   * Tags: `VRChat avatar modding`, `AI coding assistant skills`, `Unity automation`, `Modular Avatar`, `VRCFury`
 
-* **[urbanmorph/yellide](world/public/vault/daily-digests/2026-12-07/yellide.md)** (`reference` | `reference` tier)
+* **[urbanmorph/yellide](world/public/vault/daily-digests/2026-12-08/yellide.md)** (`reference` | `reference` tier)
   * Summary: Yellide is a local, privacy-focused media indexing tool that searches photos, videos, and audio files by their content rather than filenames. It operates as an MCP server, enabling natural language queries via tools like Claude without making network
   * Tags: `local media search`, `content-based indexing`, `privacy-first`, `MCP server`, `offline indexing`
 
-* **[usk6666/yorishiro-proxy](world/public/vault/daily-digests/2026-12-07/yorishiro-proxy.md)** (`reference` | `reference` tier)
+* **[usk6666/yorishiro-proxy](world/public/vault/daily-digests/2026-12-08/yorishiro-proxy.md)** (`reference` | `reference` tier)
   * Summary: Yorishiro Proxy is an AI-first MITM (Man-in-the-Middle) proxy tool designed for AI agents, enabling traffic interception, recording, and replay through the Model Context Protocol (MCP). It provides real-time inspection, modification, and automated te
   * Tags: `MITM Proxy`, `AI Agent Tooling`, `Traffic Interception`, `MCP Server`, `Multi-Protocol Support`
 
-* **[uwe-at-sdv/tde4_pydoc](world/public/vault/daily-digests/2026-12-07/tde4_pydoc.md)** (`reference` | `reference` tier)
+* **[uwe-at-sdv/tde4_pydoc](world/public/vault/daily-digests/2026-12-08/tde4_pydoc.md)** (`reference` | `reference` tier)
   * Summary: This repository provides a VS Code extension that exposes the 3DE4 Python API documentation as a VS Code MCP server definition, enabling MCP-capable clients to access Waterloo-style documentation roots via the `wtrl_mcp` server.
   * Tags: `MCP server`, `3DE4 Python API`, `VS Code extension`, `documentation`, `Waterloo docstrings`
 
-* **[uxloom-dev/uxloom](world/public/vault/daily-digests/2026-12-07/uxloom.md)** (`reference` | `reference` tier)
+* **[uxloom-dev/uxloom](world/public/vault/daily-digests/2026-12-08/uxloom.md)** (`reference` | `reference` tier)
   * Summary: UXLoom is an AI-native design validation tool that acts as a critic layer for UI/UX workflows, identifying missing states, accessibility issues, and design gaps before development begins. It models user journeys as state machines and ensures complete
   * Tags: `UI/UX validation`, `state machine modeling`, `accessibility checks`, `deterministic validation`, `agent-native tools`
 
-* **[varun29ankuS/shodh-memory](world/public/vault/daily-digests/2026-12-07/shodh-memory.md)** (`reference` | `reference` tier)
+* **[varun29ankuS/shodh-memory](world/public/vault/daily-digests/2026-12-08/shodh-memory.md)** (`reference` | `reference` tier)
   * Summary: Shodh-Memory is a persistent, offline-first cognitive memory system for AI agents and robots that learns from usage, forgets irrelevant data, and strengthens important memories without relying on LLMs. It supports chat agents, robots (via Zenoh/ROS2)
   * Tags: `persistent memory`, `offline-first`, `LLM-free`, `knowledge graph`, `ROS2/Zenoh`
 
-* **[vayl-dev/vayl](world/public/vault/daily-digests/2026-12-07/vayl.md)** (`reference` | `reference` tier)
+* **[vayl-dev/vayl](world/public/vault/daily-digests/2026-12-08/vayl.md)** (`reference` | `reference` tier)
   * Summary: Vayl is a reconciling memory layer for AI agents that supersedes stale facts with current ones, supports explicit removals, and maintains auditable history. It integrates via the MCP protocol and provides tools for memory management, safety, complian
   * Tags: `memory layer`, `reconciling memory`, `MCP server`, `audit trail`, `state management`
 
-* **[vector-index-bench/vibe](world/public/vault/daily-digests/2026-12-07/vibe.md)** (`reference` | `reference` tier)
+* **[vector-index-bench/vibe](world/public/vault/daily-digests/2026-12-08/vibe.md)** (`reference` | `reference` tier)
   * Summary: VIBE is an extensible benchmarking framework for approximate nearest neighbor search methods (vector indexes) using modern embedding datasets. It provides a standardized way to evaluate and compare state-of-the-art vector search algorithms across div
   * Tags: `vector search`, `benchmarking`, `ANN`, `embedding evaluation`, `nearest neighbor`
 
-* **[vehiclesdb/vehicles](world/public/vault/daily-digests/2026-12-07/vehicles.md)** (`reference` | `reference` tier)
+* **[vehiclesdb/vehicles](world/public/vault/daily-digests/2026-12-08/vehicles.md)** (`reference` | `reference` tier)
   * Summary: A Ruby gem providing a curated, offline dataset of 18.5k+ vehicle makes and models across 6 kinds (cars, motorcycles, etc.) with popularity rankings, availability by country, and Rails integration. Includes an MCP server for AI agents and validation
   * Tags: `vehicle data`, `Rails gem`, `offline dataset`, `MCP server`, `validation`
 
-* **[velesnitski/slk-mcp](world/public/vault/daily-digests/2026-12-07/slk-mcp.md)** (`reference` | `reference` tier)
+* **[velesnitski/slk-mcp](world/public/vault/daily-digests/2026-12-08/slk-mcp.md)** (`reference` | `reference` tier)
   * Summary: slk-mcp is a Slack MCP server that integrates with AI coding assistants like Claude Code, GitHub Copilot, and Cursor to provide Slack workspace interactions. It enables features such as morning recaps, unread summaries, mentions tracking, decision de
   * Tags: `Slack integration`, `MCP server`, `AI assistant`, `voice transcription`, `workspace automation`
 
-* **[VelvetSP/web-retrieval-mcp](world/public/vault/daily-digests/2026-12-07/web-retrieval-mcp.md)** (`reference` | `reference` tier)
+* **[VelvetSP/web-retrieval-mcp](world/public/vault/daily-digests/2026-12-08/web-retrieval-mcp.md)** (`reference` | `reference` tier)
   * Summary: An MCP server providing high-fidelity web search and retrieval tools for AI agents, supporting Exa, Tavily, and Firecrawl providers with tiered fallback strategies, explicit provenance tracking, and SSRF guards for reliable source-grounded research.
   * Tags: `MCP server`, `web retrieval`, `AI agents`, `source grounding`, `tiered fallback`
 
-* **[VibeTechnologies/vibe-mcp](world/public/vault/daily-digests/2026-12-07/vibe-mcp.md)** (`reference` | `reference` tier)
+* **[VibeTechnologies/vibe-mcp](world/public/vault/daily-digests/2026-12-08/vibe-mcp.md)** (`reference` | `reference` tier)
   * Summary: Vibe MCP is an MCP server that enables AI agents to control a user's real, logged-in Chrome browser via a secure relay or direct DevTools Protocol connection. It allows multi-agent collaboration on a single browser instance, even when agents run on r
   * Tags: `browser automation`, `MCP server`, `AI agent control`, `Chrome DevTools`, `multi-agent`
 
-* **[vibheksoni/session-export](world/public/vault/daily-digests/2026-12-07/session-export.md)** (`reference` | `reference` tier)
+* **[vibheksoni/session-export](world/public/vault/daily-digests/2026-12-08/session-export.md)** (`reference` | `reference` tier)
   * Summary: UniSessions is an SDK-first AI CLI session converter that enables seamless migration of AI coding sessions between multiple platforms (Codex, Claude Code, Pi, OpenCode, Devin, Factory, Windsurf) with trace export capabilities for HuggingFace and fine
   * Tags: `session conversion`, `AI CLI tools`, `trace export`, `multi-agent compatibility`, `fine-tuning`
 
-* **[vilosource/vfkb](world/public/vault/daily-digests/2026-12-07/vfkb.md)** (`reference` | `reference` tier)
+* **[vilosource/vfkb](world/public/vault/daily-digests/2026-12-08/vfkb.md)** (`reference` | `reference` tier)
   * Summary: vfkb is a git-native, append-only knowledge base for AI coding agents that preserves project decisions, rationale, and lifecycle metadata directly within the repository. It enables deterministic, offline memory injection for agent sessions without ex
   * Tags: `git-native memory`, `decision tracking`, `AI agent substrate`, `deterministic knowledge`, `project rationale`
 
-* **[Vincentwei1021/video-talkcraft](world/public/vault/daily-digests/2026-12-07/video-talkcraft.md)** (`reference` | `reference` tier)
+* **[Vincentwei1021/video-talkcraft](world/public/vault/daily-digests/2026-12-08/video-talkcraft.md)** (`reference` | `reference` tier)
   * Summary: video-talkcraft is an AI agent skill that transforms voiceover scripts and audio into polished explainer videos with synchronized motion graphics. It automates word-level voiceover alignment, dynamic text animations, camera movements, and quality che
   * Tags: `AI video generation`, `motion graphics`, `voiceover synchronization`, `Remotion framework`, `agent skill`
 
-* **[virtualsms-io/windsurf-workflow-sms](world/public/vault/daily-digests/2026-12-07/windsurf-workflow-sms.md)** (`reference` | `reference` tier)
+* **[virtualsms-io/windsurf-workflow-sms](world/public/vault/daily-digests/2026-12-08/windsurf-workflow-sms.md)** (`reference` | `reference` tier)
   * Summary: This repository provides a drop-in `.windsurfrules` configuration for Windsurf's Cascade agent to integrate with the VirtualSMS MCP server, enabling AI agents to perform account verification via real carrier-issued mobile numbers, rent numbers, buy p
   * Tags: `SMS verification`, `MCP server integration`, `account verification`, `carrier-issued numbers`, `AI agent tools`
 
-* **[Voyagier-Travel/voyagier-cli](world/public/vault/daily-digests/2026-12-07/voyagier-cli.md)** (`reference` | `reference` tier)
+* **[Voyagier-Travel/voyagier-cli](world/public/vault/daily-digests/2026-12-08/voyagier-cli.md)** (`reference` | `reference` tier)
   * Summary: A command-line interface (CLI) and Model Context Protocol (MCP) server for managing travel plans, including flights, hotels, and activities, with real-time booking capabilities and AI agent integration.
   * Tags: `travel-planning`, `cli`, `mcp-server`, `booking-automation`, `ai-agent-integration`
 
-* **[VrilLabs/supersayan-webmcp](world/public/vault/daily-digests/2026-12-07/supersayan-webmcp.md)** (`reference` | `reference` tier)
+* **[VrilLabs/supersayan-webmcp](world/public/vault/daily-digests/2026-12-08/supersayan-webmcp.md)** (`reference` | `reference` tier)
   * Summary: SuperSayan is a full-stack security research platform for Google Chrome's WebMCP API, offering live detection scanning, offensive simulation, and defensive hardening for 15 novel 0-day CVEs. It includes a Chrome extension for real-time MCP security m
   * Tags: `WebMCP Security`, `CVE Detection`, `Chrome Extension`, `Offensive Simulation`, `Defensive Hardening`
 
-* **[vultisig/vultisig-sdk](world/public/vault/daily-digests/2026-12-07/vultisig-sdk.md)** (`reference` | `reference` tier)
+* **[vultisig/vultisig-sdk](world/public/vault/daily-digests/2026-12-08/vultisig-sdk.md)** (`reference` | `reference` tier)
   * Summary: The Vultisig SDK provides a self-custodial multi-chain wallet solution designed for AI agents and developers, enabling secure cross-chain transactions, swaps, and portfolio management across 40+ blockchains using MPC (Multi-Party Computation) securit
   * Tags: `multi-chain wallet`, `MPC security`, `cross-chain swaps`, `AI agent integration`, `self-custody`
 
-* **[waro7573/ski-releases](world/public/vault/daily-digests/2026-12-07/ski-releases.md)** (`reference` | `reference` tier)
+* **[waro7573/ski-releases](world/public/vault/daily-digests/2026-12-08/ski-releases.md)** (`reference` | `reference` tier)
   * Summary: A Windows desktop application that enables voice control for coding agents by converting speech-to-text locally and text-to-speech responses, ensuring data privacy and low-latency interactions.
   * Tags: `voice control`, `coding agent`, `local processing`, `Windows desktop`, `privacy`
 
-* **[wartzar-bee/tokenscope](world/public/vault/daily-digests/2026-12-07/tokenscope.md)** (`reference` | `reference` tier)
+* **[wartzar-bee/tokenscope](world/public/vault/daily-digests/2026-12-08/tokenscope.md)** (`reference` | `reference` tier)
   * Summary: tokenscope is a local, read-only CLI tool that analyzes AI-coding session logs (e.g., Claude Code) to break down costs into model output, re-sent context, and cache operations. It provides actionable insights to optimize token usage and reduce unexpe
   * Tags: `cost analysis`, `token optimization`, `AI session monitoring`, `context management`, `local analytics`
 
-* **[wbind-core/termpipe-mcp](world/public/vault/daily-digests/2026-12-07/termpipe-mcp.md)** (`reference` | `reference` tier)
+* **[wbind-core/termpipe-mcp](world/public/vault/daily-digests/2026-12-08/termpipe-mcp.md)** (`reference` | `reference` tier)
   * Summary: TermPipe MCP Server is a FastMCP-based MCP server for Claude Desktop that enables surgical file editing, shell execution, AI debugging, and system automation. It provides dynamic tool registration and hot-reloading capabilities for seamless integrati
   * Tags: `MCP Server`, `File Editing`, `AI Debugging`, `Shell Execution`, `Dynamic Tools`
 
-* **[webkubor/vite-plugin-agent-eyes](world/public/vault/daily-digests/2026-12-07/vite-plugin-agent-eyes.md)** (`reference` | `reference` tier)
+* **[webkubor/vite-plugin-agent-eyes](world/public/vault/daily-digests/2026-12-08/vite-plugin-agent-eyes.md)** (`reference` | `reference` tier)
   * Summary: A Vite plugin that provides structured runtime logs and debugging capabilities for AI agents, enabling them to read, locate, fix, and verify bugs without prior code inspection. It includes pre-commit risk gates, sanitized auth profiles, and interacti
   * Tags: `AI debugging`, `runtime logs`, `pre-commit hooks`, `agent instrumentation`, `Vite plugin`
 
-* **[webrenew/unicon](world/public/vault/daily-digests/2026-12-07/unicon.md)** (`reference` | `reference` tier)
+* **[webrenew/unicon](world/public/vault/daily-digests/2026-12-08/unicon.md)** (`reference` | `reference` tier)
   * Summary: Unicon is a lightweight icon library browser and CLI tool that allows developers to search, copy, and bundle icons from 9+ popular icon sets without installing unnecessary dependencies. It provides direct integration with AI coding assistants and sup
   * Tags: `icon library`, `CLI tool`, `AI integration`, `bundle management`, `multi-format export`
 
-* **[WeftCut/WeftCut](world/public/vault/daily-digests/2026-12-07/weftcut.md)** (`reference` | `reference` tier)
+* **[WeftCut/WeftCut](world/public/vault/daily-digests/2026-12-08/weftcut.md)** (`reference` | `reference` tier)
   * Summary: WeftCut is a cross-platform desktop video editor designed with AI agents as first-class citizens, exposing its full editing toolset via an MCP server for real-time agent-driven timeline manipulation. It combines a professional NLE timeline with agent
   * Tags: `AI-driven video editing`, `MCP server integration`, `real-time agent collaboration`, `cross-platform desktop app`, `professional NLE timeline`
 
-* **[wh0ami3/tg-agent](world/public/vault/daily-digests/2026-12-07/tg-agent.md)** (`reference` | `reference` tier)
+* **[wh0ami3/tg-agent](world/public/vault/daily-digests/2026-12-08/tg-agent.md)** (`reference` | `reference` tier)
   * Summary: A Telegram-controlled agent that interprets plain-language commands or voice notes to perform GUI actions like mouse movements, clicks, typing, and screen interactions. It combines LLM reasoning with computer control capabilities for hands-free task
   * Tags: `computer automation`, `Telegram bot`, `GUI control`, `voice command processing`, `LLM integration`
 
-* **[Whole-synonymist671/timecode-agent](world/public/vault/daily-digests/2026-12-07/timecode-agent.md)** (`reference` | `reference` tier)
+* **[Whole-synonymist671/timecode-agent](world/public/vault/daily-digests/2026-12-08/timecode-agent.md)** (`reference` | `reference` tier)
   * Summary: Timecode-agent is a Windows desktop application that converts video files into organized, timestamped evidence ledgers for coders and editors. It automates the extraction of key moments from videos, enabling faster review and integration into coding
   * Tags: `video processing`, `timestamp extraction`, `coding workflow`, `local processing`, `evidence ledger`
 
-* **[wild-edge/wildedge-python](world/public/vault/daily-digests/2026-12-07/wildedge-python.md)** (`reference` | `reference` tier)
+* **[wild-edge/wildedge-python](world/public/vault/daily-digests/2026-12-08/wildedge-python.md)** (`reference` | `reference` tier)
   * Summary: WildEdge Python SDK provides non-intrusive monitoring for ML inference pipelines, tracking latency, tokens, errors, and model metadata for both on-device and remote models. It supports automatic instrumentation via CLI or manual SDK integration for c
   * Tags: `ML monitoring`, `inference tracing`, `performance tracking`, `agent pipelines`, `model metadata`
 
-* **[William2333ZZ/trustshell](world/public/vault/daily-digests/2026-12-07/trustshell.md)** (`reference` | `reference` tier)
+* **[William2333ZZ/trustshell](world/public/vault/daily-digests/2026-12-08/trustshell.md)** (`reference` | `reference` tier)
   * Summary: TrustShell is an open-source toolkit for conducting independent, exploit-validated security reviews of AI agents. It combines static analysis, dynamic red-teaming, and a suite of red-team skills to identify and confirm vulnerabilities such as prompt
   * Tags: `AI security`, `red-teaming`, `exploit validation`, `agent vulnerability assessment`, `static analysis`
 
-* **[William2333ZZ/trustshell-web](world/public/vault/daily-digests/2026-12-07/trustshell-web.md)** (`reference` | `reference` tier)
+* **[William2333ZZ/trustshell-web](world/public/vault/daily-digests/2026-12-08/trustshell-web.md)** (`reference` | `reference` tier)
   * Summary: TrustShell-Web provides an open security baseline and scanner for self-hosted or on-device AI agents, offering a 42-item checklist to assess vulnerabilities and output security ratings (A/B/C/D). It includes a CLI tool for local scans and an online p
   * Tags: `AI Agent Security`, `Vulnerability Scanner`, `Self-Hosted Security`, `Compliance Baseline`, `Zero-Dependency CLI`
 
-* **[WilliamPenrose/site-use](world/public/vault/daily-digests/2026-12-07/site-use.md)** (`reference` | `reference` tier)
+* **[WilliamPenrose/site-use](world/public/vault/daily-digests/2026-12-08/site-use.md)** (`reference` | `reference` tier)
   * Summary: site-use is a deterministic browser automation tool that enables AI agents to interact with Twitter (and potentially other sites) in a human-like manner while extracting structured, meaningful content. It avoids scraping bans by mimicking natural use
   * Tags: `browser automation`, `anti-detection`, `structured data extraction`, `Twitter integration`, `deterministic workflows`
 
-* **[winterop-com/stabbur](world/public/vault/daily-digests/2026-12-07/stabbur.md)** (`reference` | `reference` tier)
+* **[winterop-com/stabbur](world/public/vault/daily-digests/2026-12-08/stabbur.md)** (`reference` | `reference` tier)
   * Summary: stabbur is a tool for building and maintaining a local library of LLM models, aggregating models from Hugging Face, Ollama, and LM Studio. It provides a Typer CLI and a browser-based chat UI (Loft) for managing, running, and interacting with models l
   * Tags: `local LLM library`, `model management`, `RAG tooling`, `offline AI`, `model serving`
 
-* **[wisent-ai/transcript-lake](world/public/vault/daily-digests/2026-12-07/transcript-lake.md)** (`reference` | `reference` tier)
+* **[wisent-ai/transcript-lake](world/public/vault/daily-digests/2026-12-08/transcript-lake.md)** (`reference` | `reference` tier)
   * Summary: Transcript Lake aggregates and normalizes local coding-agent conversations into a privacy-masked, incrementally updated event archive accessible via SQL. It provides a provider-neutral transcript feed for operators and tools like Oko, eliminating the
   * Tags: `transcript aggregation`, `privacy masking`, `SQL query interface`, `coding agents`, `local data processing`
 
-* **[wisent-ai/weles](world/public/vault/daily-digests/2026-12-07/weles.md)** (`reference` | `reference` tier)
+* **[wisent-ai/weles](world/public/vault/daily-digests/2026-12-08/weles.md)** (`reference` | `reference` tier)
   * Summary: Weles is an undetectable browser solution designed to enable AI agents to interact with the internet seamlessly, avoiding CAPTCHAs and bans. It combines custom C++-patched Chromium and Firefox forks with rotating fingerprints, caches website interact
   * Tags: `browser automation`, `AI agent internet access`, `CAPTCHA evasion`, `trajectory caching`, `credential management`
 
-* **[wizard-exe/Stoxly-mcp](world/public/vault/daily-digests/2026-12-07/stoxly-mcp.md)** (`reference` | `reference` tier)
+* **[wizard-exe/Stoxly-mcp](world/public/vault/daily-digests/2026-12-08/stoxly-mcp.md)** (`reference` | `reference` tier)
   * Summary: Stoxly MCP Server provides free fundamental analysis of stocks and ETFs for AI agents, evaluating companies and funds against a 10-point checklist and returning a 0–10 score, verdict, and detailed metrics via a remote MCP server endpoint.
   * Tags: `fundamental analysis`, `stocks`, `ETFs`, `MCP server`, `financial data`
 
-* **[wjxcom/wjx-ai-kit](world/public/vault/daily-digests/2026-12-07/wjx-ai-kit.md)** (`reference` | `reference` tier)
+* **[wjxcom/wjx-ai-kit](world/public/vault/daily-digests/2026-12-08/wjx-ai-kit.md)** (`reference` | `reference` tier)
   * Summary: wjx-ai-kit provides a comprehensive TypeScript-based toolkit for interacting with the 问卷星 (WJX) OpenAPI, offering an SDK, MCP Server, and CLI for seamless integration with AI agents and development workflows.
   * Tags: `问卷星`, `API SDK`, `MCP Server`, `CLI Tool`, `AI Agent Integration`
 
-* **[worldwonderer/video-recap-skills](world/public/vault/daily-digests/2026-12-07/video-recap-skills.md)** (`reference` | `reference` tier)
+* **[worldwonderer/video-recap-skills](world/public/vault/daily-digests/2026-12-08/video-recap-skills.md)** (`reference` | `reference` tier)
   * Summary: A Claude Code plugin that transforms videos into narrated recap clips using Xiaomi MiMo's ASR, VLM, and TTS APIs. It automates video understanding, script generation, voiceover synthesis, and assembly into a polished output with subtitles, optionally
   * Tags: `video processing`, `automated narration`, `AI-powered editing`, `multi-modal understanding`, `API-driven workflow`
 
-* **[wq19901103wq/wechat-mac-rpa](world/public/vault/daily-digests/2026-12-07/wechat-mac-rpa.md)** (`reference` | `reference` tier)
+* **[wq19901103wq/wechat-mac-rpa](world/public/vault/daily-digests/2026-12-08/wechat-mac-rpa.md)** (`reference` | `reference` tier)
   * Summary: A macOS-based RPA framework for WeChat automation that uses multimodal vision perception and LLM agents to interact with the WeChat GUI as a black box. It enables AI to 'see' the interface, understand conversations, and automate responses without pro
   * Tags: `RPA`, `WeChat Automation`, `Multimodal AI`, `LLM Agent`, `macOS`
 
-* **[WskYa/vuln-mgmt-platform](world/public/vault/daily-digests/2026-12-07/vuln-mgmt-platform.md)** (`reference` | `reference` tier)
+* **[WskYa/vuln-mgmt-platform](world/public/vault/daily-digests/2026-12-08/vuln-mgmt-platform.md)** (`reference` | `reference` tier)
   * Summary: A full-stack vulnerability management platform driven by AI agents (e.g., Codex, Claude Code) designed for security teams. It provides a complete business system workflow including authentication, vulnerability tracking, status workflows, and data da
   * Tags: `vulnerability management`, `AI-driven development`, `full-stack`, `security tooling`, `workflow automation`
 
-* **[wxai-space/taiyi-financial-search-api](world/public/vault/daily-digests/2026-12-07/taiyi-financial-search-api.md)** (`reference` | `reference` tier)
+* **[wxai-space/taiyi-financial-search-api](world/public/vault/daily-digests/2026-12-08/taiyi-financial-search-api.md)** (`reference` | `reference` tier)
   * Summary: A real-time financial web search API designed for financial agents, investment research systems, and data platforms. It enables retrieval of public web content such as financial reports, announcements, and regulatory disclosures with advanced filteri
   * Tags: `financial search`, `web scraping`, `real-time data`, `API integration`, `regulatory disclosures`
 
-* **[wyattpalm2-eng/x402-seller](world/public/vault/daily-digests/2026-12-07/x402-seller.md)** (`reference` | `reference` tier)
+* **[wyattpalm2-eng/x402-seller](world/public/vault/daily-digests/2026-12-08/x402-seller.md)** (`reference` | `reference` tier)
   * Summary: x402-seller provides rug protection for autonomous trading agents by offering a composite rug score and liquidity-drain detection across multiple chains (EVM and Solana). It integrates static analysis, live simulations, and time-series data to flag r
   * Tags: `rug protection`, `autonomous trading`, `liquidity monitoring`, `composite scoring`, `x402 protocol`
 
-* **[wyre-technology/threatlocker-mcp](world/public/vault/daily-digests/2026-12-07/threatlocker-mcp.md)** (`reference` | `reference` tier)
+* **[wyre-technology/threatlocker-mcp](world/public/vault/daily-digests/2026-12-08/threatlocker-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server that enables AI assistants to interact with the ThreatLocker Portal API, allowing management of computers, approval requests, audit logs, and organizations through natural language commands.
   * Tags: `MCP server`, `ThreatLocker integration`, `zero-trust management`, `approval workflows`, `audit logging`
 
-* **[xalgorix/xalgorix](world/public/vault/daily-digests/2026-12-07/xalgorix.md)** (`reference` | `reference` tier)
+* **[xalgorix/xalgorix](world/public/vault/daily-digests/2026-12-08/xalgorix.md)** (`reference` | `reference` tier)
   * Summary: Xalgorix is an open-source, self-hosted AI penetration testing platform that autonomously discovers and proves vulnerabilities using an LLM-driven agent and an independent verifier. It combines offensive security tooling with a 22-phase methodology t
   * Tags: `penetration testing`, `autonomous AI agent`, `vulnerability verification`, `self-hosted`, `security automation`
 
-* **[xaligo/xaligo](world/public/vault/daily-digests/2026-12-07/xaligo.md)** (`reference` | `reference` tier)
+* **[xaligo/xaligo](world/public/vault/daily-digests/2026-12-08/xaligo.md)** (`reference` | `reference` tier)
   * Summary: xaligo is a Diagram-as-Code engine that converts a Vue-style DSL (.xal) into multiple diagram formats, including Excalidraw, SVG, PPTX, XYFlow, and Isoflow-compatible outputs. It enables developers to define architecture and network diagrams programm
   * Tags: `diagram-as-code`, `architecture visualization`, `DSL`, `Excalidraw`, `infrastructure diagrams`
 
-* **[xcircl/xcircl-agent](world/public/vault/daily-digests/2026-12-07/xcircl-agent.md)** (`reference` | `reference` tier)
+* **[xcircl/xcircl-agent](world/public/vault/daily-digests/2026-12-08/xcircl-agent.md)** (`reference` | `reference` tier)
   * Summary: xcircl-agent provides a compliance-aware API and SDK for querying verified U.S. regulated-care provider data, specifically GLP-1/weight-management clinics. It offers a free tier with identity fields and paid tiers unlocking compliance signals, cash p
   * Tags: `healthcare data`, `compliance API`, `MCP server`, `provider search`, `GLP-1 clinics`
 
-* **[XcodeBazelMCP/XcodeBazelMCP](world/public/vault/daily-digests/2026-12-07/xcodebazelmcp.md)** (`reference` | `reference` tier)
+* **[XcodeBazelMCP/XcodeBazelMCP](world/public/vault/daily-digests/2026-12-08/xcodebazelmcp.md)** (`reference` | `reference` tier)
   * Summary: A Model Context Protocol (MCP) server and CLI for Bazel-based Apple platform development, providing 125 tools across 21 workflow categories for iOS, macOS, tvOS, watchOS, visionOS, and Swift Package Manager workflows.
   * Tags: `MCP server`, `Bazel tooling`, `Apple development`, `iOS automation`, `debugging`
 
-* **[xDarkzx/SongForge-MCP](world/public/vault/daily-digests/2026-12-07/songforge-mcp.md)** (`reference` | `reference` tier)
+* **[xDarkzx/SongForge-MCP](world/public/vault/daily-digests/2026-12-08/songforge-mcp.md)** (`reference` | `reference` tier)
   * Summary: SongForge-MCP is an MCP server that enables AI agents like Claude to generate original AI music tracks locally using the ACE-Step 1.5 model. It automates complex music generation workflows, including vocal/instrumental stem splitting, reference-style
   * Tags: `AI music generation`, `local processing`, `MCP server`, `stem splitting`, `audio transcription`
 
-* **[Xquik-dev/x-twitter-scraper](world/public/vault/daily-digests/2026-12-07/x-twitter-scraper.md)** (`reference` | `reference` tier)
+* **[Xquik-dev/x-twitter-scraper](world/public/vault/daily-digests/2026-12-08/x-twitter-scraper.md)** (`reference` | `reference` tier)
   * Summary: Xquik is a production-grade Twitter/X scraper API and alternative to the official X API, offering structured data access for tweets, profiles, followers, engagement metrics, and more. It provides REST APIs, typed SDKs, MCP tools, webhooks, and export
   * Tags: `Twitter scraper`, `X API alternative`, `MCP tool`, `AI agent integration`, `Data extraction`
 
-* **[xxccdl/Xcomputer](world/public/vault/daily-digests/2026-12-07/xcomputer.md)** (`reference` | `reference` tier)
+* **[xxccdl/Xcomputer](world/public/vault/daily-digests/2026-12-08/xcomputer.md)** (`reference` | `reference` tier)
   * Summary: Xcomputer is an AI-driven Windows desktop automation assistant that enables users to control their computer via natural language commands. It integrates large language models with Windows system operations for tasks like file management, process cont
   * Tags: `desktop automation`, `AI assistant`, `Windows integration`, `natural language control`, `MCP framework`
 
-* **[xxx-888/super_gen](world/public/vault/daily-digests/2026-12-07/super_gen.md)** (`reference` | `reference` tier)
+* **[xxx-888/super_gen](world/public/vault/daily-digests/2026-12-08/super_gen.md)** (`reference` | `reference` tier)
   * Summary: SceneGen is a professional AI-powered short drama generation platform that automates the entire production pipeline from script import to final video output. It integrates AI-driven scene parsing, multi-model video generation, and an online video edi
   * Tags: `AI video generation`, `short drama production`, `multi-model integration`, `video editing`, `prompt engineering`
 
-* **[y5862000/threaddeck-for-codex](world/public/vault/daily-digests/2026-12-07/threaddeck-for-codex.md)** (`reference` | `reference` tier)
+* **[y5862000/threaddeck-for-codex](world/public/vault/daily-digests/2026-12-08/threaddeck-for-codex.md)** (`reference` | `reference` tier)
   * Summary: ThreadDeck for Codex is an open-source Stream Deck Neo plugin that transforms Elgato hardware into a physical dashboard for monitoring and controlling OpenAI Codex Desktop tasks on macOS. It enables live task tracking, effort mode switching, voice di
   * Tags: `Stream Deck`, `Codex integration`, `Hardware control`, `Voice dictation`, `macOS automation`
 
-* **[yagyeshVyas/VibeGuard](world/public/vault/daily-digests/2026-12-07/vibeguard.md)** (`reference` | `reference` tier)
+* **[yagyeshVyas/VibeGuard](world/public/vault/daily-digests/2026-12-08/vibeguard.md)** (`reference` | `reference` tier)
   * Summary: VibeGuard is a security scanner and AI agent firewall designed to detect vulnerabilities in AI-generated code, including leaked secrets, SQL injection, prompt injection, and uncapped agent loops. It operates entirely offline with zero telemetry and p
   * Tags: `AI security`, `secret scanning`, `prompt injection`, `agent firewall`, `compliance`
 
-* **[yanchuaner/yczx_code_lab](world/public/vault/daily-digests/2026-12-07/yczx_code_lab.md)** (`reference` | `reference` tier)
+* **[yanchuaner/yczx_code_lab](world/public/vault/daily-digests/2026-12-08/yczx_code_lab.md)** (`reference` | `reference` tier)
   * Summary: A collaborative learning and practice repository for members of the YCZX ecosystem focused on agent development, Git workflows, and Pull Request practices. It serves as a sandbox for experimenting with agent frameworks like hello-agents and learn-cla
   * Tags: `collaborative learning`, `agent development`, `Git workflow`, `Pull Request practices`, `sandbox environment`
 
-* **[yashdoke7/skeletongraph](world/public/vault/daily-digests/2026-12-07/skeletongraph.md)** (`reference` | `reference` tier)
+* **[yashdoke7/skeletongraph](world/public/vault/daily-digests/2026-12-08/skeletongraph.md)** (`reference` | `reference` tier)
   * Summary: SkeletonGraph is a zero-LLM, tree-sitter-based structural indexer that reranks lexical retrieval and fetches precise function-level context for AI coding agents. It builds cross-file call graphs, computes PageRank centrality, and exposes an MCP serve
   * Tags: `code retrieval`, `structural indexing`, `call graph`, `token optimization`, `AI coding agents`
 
-* **[yihui504/TestVDB](world/public/vault/daily-digests/2026-12-07/testvdb.md)** (`reference` | `reference` tier)
+* **[yihui504/TestVDB](world/public/vault/daily-digests/2026-12-08/testvdb.md)** (`reference` | `reference` tier)
   * Summary: TestVDB is an LLM-powered Claude Code plugin that automates defect discovery in vector databases by reverse-engineering structured contracts from documentation, generating attack scripts via multi-agent debate, and executing them in Docker sandboxes
   * Tags: `vector database testing`, `automated defect mining`, `multi-agent LLM`, `Claude Code plugin`, `Docker sandboxing`
 
-* **[YoanWai/stremio-mcp](world/public/vault/daily-digests/2026-12-07/stremio-mcp.md)** (`reference` | `reference` tier)
+* **[YoanWai/stremio-mcp](world/public/vault/daily-digests/2026-12-08/stremio-mcp.md)** (`reference` | `reference` tier)
   * Summary: A unified MCP server for Stremio that integrates two toolsets: addon tools for searching metadata, catalogs, and streams via Stremio's public APIs, and Android TV tools for playback control and remote actions over ADB.
   * Tags: `MCP server`, `Stremio integration`, `Android TV control`, `media streaming`, `remote playback`
 
-* **[yongchoooon/tradar](world/public/vault/daily-digests/2026-12-07/tradar.md)** (`reference` | `reference` tier)
+* **[yongchoooon/tradar](world/public/vault/daily-digests/2026-12-08/tradar.md)** (`reference` | `reference` tier)
   * Summary: T-RADAR is an interactive trademark clearance system that combines multimodal retrieval (text and image) with agentic simulation to assess trademark conflict risks. It enables users to simulate trademark examination processes, refine inputs, and comp
   * Tags: `trademark clearance`, `multimodal retrieval`, `agent simulation`, `conflict risk assessment`, `interactive RAG`
 
-* **[yordan-kanchelov/sync-worktrees](world/public/vault/daily-digests/2026-12-07/sync-worktrees.md)** (`reference` | `reference` tier)
+* **[yordan-kanchelov/sync-worktrees](world/public/vault/daily-digests/2026-12-08/sync-worktrees.md)** (`reference` | `reference` tier)
   * Summary: sync-worktrees automates Git worktree management by creating a directory per branch, keeping them in sync with remote branches, and exposing an MCP server for AI assistants to inspect and manage the workspace. It eliminates manual stashing, re-clonin
   * Tags: `Git worktrees`, `AI workspace management`, `MCP server`, `multi-repo sync`, `developer tooling`
 
-* **[ys-ll/uniterm](world/public/vault/daily-digests/2026-12-07/uniterm.md)** (`reference` | `reference` tier)
+* **[ys-ll/uniterm](world/public/vault/daily-digests/2026-12-08/uniterm.md)** (`reference` | `reference` tier)
   * Summary: uniTerm is a cross-platform terminal application supporting 30+ protocols (SSH, RDP, SFTP, databases, Kubernetes) with an integrated autonomous AI agent for multi-turn shell command execution. It combines remote access, file transfer, and container m
   * Tags: `terminal`, `AI agent`, `multi-protocol`, `remote access`, `developer tool`
 
-* **[YunhaoDou/wangyangming-xinxue](world/public/vault/daily-digests/2026-12-07/wangyangming-xinxue.md)** (`reference` | `reference` tier)
+* **[YunhaoDou/wangyangming-xinxue](world/public/vault/daily-digests/2026-12-08/wangyangming-xinxue.md)** (`reference` | `reference` tier)
   * Summary: A structured knowledge base of Wang Yangming's philosophy of the Mind, designed as an AI agent skill. It organizes core texts into 24 chapters and provides structured references for AI agents to answer philosophical queries without fabricating conten
   * Tags: `Philosophy`, `Structured Knowledge`, `AI Agent Skill`, `Chinese Classics`, `Knowledge Base`
 
-* **[YunhaoDou/whoop-copilot](world/public/vault/daily-digests/2026-12-07/whoop-copilot.md)** (`reference` | `reference` tier)
+* **[YunhaoDou/whoop-copilot](world/public/vault/daily-digests/2026-12-08/whoop-copilot.md)** (`reference` | `reference` tier)
   * Summary: whoop-copilot is a Python-based tool that integrates WHOOP wearable data with AI agents like Claude Code via the official WHOOP API. It provides real-time recovery, HRV, sleep, and strain metrics to enable data-driven decision-making without scraping
   * Tags: `wearable data integration`, `AI agent augmentation`, `WHOOP API`, `real-time biometrics`, `automation`
 
-* **[yyh19930816-prog/yyh19930816-prog](world/public/vault/daily-digests/2026-12-07/yyh19930816-prog.md)** (`reference` | `reference` tier)
+* **[yyh19930816-prog/yyh19930816-prog](world/public/vault/daily-digests/2026-12-08/yyh19930816-prog.md)** (`reference` | `reference` tier)
   * Summary: This repository represents the public profile and professional documentation of 叶玉浩, founder of 麒典 AI and a Forward Deployed Engineer (FDE) specializing in enterprise AI transformation, RAG systems, and agent-based automation for businesses in Shenya
   * Tags: `AI consulting`, `RAG systems`, `enterprise automation`, `FDE methodology`, `knowledge engineering`
 
-* **[zebbern/zebbern-kali-mcp](world/public/vault/daily-digests/2026-12-07/zebbern-kali-mcp.md)** (`reference` | `reference` tier)
+* **[zebbern/zebbern-kali-mcp](world/public/vault/daily-digests/2026-12-08/zebbern-kali-mcp.md)** (`reference` | `reference` tier)
   * Summary: A Docker-based Model Context Protocol (MCP) server that provides AI agents (e.g., GitHub Copilot, Claude) with direct access to a full Kali Linux penetration testing toolkit. The server runs a Flask API inside a Kali container, executing tools in an
   * Tags: `penetration testing`, `AI agent integration`, `MCP server`, `Kali Linux`, `security tools`
 
-* **[ZHAO0424/unity-cli-skill](world/public/vault/daily-digests/2026-12-07/unity-cli-skill.md)** (`reference` | `reference` tier)
+* **[ZHAO0424/unity-cli-skill](world/public/vault/daily-digests/2026-12-08/unity-cli-skill.md)** (`reference` | `reference` tier)
   * Summary: A CLI-based skill for AI agents (e.g., Claude Code) to automate Unity Editor operations via the official Unity CLI and `com.unity.pipeline` package. Enables live scene editing, testing, builds, and C# evaluation with 140+ built-in commands, verified
   * Tags: `Unity automation`, `AI agent integration`, `CLI tooling`, `Game development`, `Editor scripting`
 
-* **[zhouke0929/wechat-visual-director](world/public/vault/daily-digests/2026-12-07/wechat-visual-director.md)** (`reference` | `reference` tier)
+* **[zhouke0929/wechat-visual-director](world/public/vault/daily-digests/2026-12-08/wechat-visual-director.md)** (`reference` | `reference` tier)
   * Summary: WeChat Visual Director is an open-source AI-powered tool that automates the layout and visual design of WeChat public account articles. It uses an agent to parse content, plan semantic structure, and generate visually appealing, theme-compatible draf
   * Tags: `AI content layout`, `WeChat publishing`, `automated visual design`, `agent-based workflow`, `public account tools`
 
-* **[Zhuchen00123/Verified-Executable-Search](world/public/vault/daily-digests/2026-12-07/verified-executable-search.md)** (`reference` | `reference` tier)
+* **[Zhuchen00123/Verified-Executable-Search](world/public/vault/daily-digests/2026-12-08/verified-executable-search.md)** (`reference` | `reference` tier)
   * Summary: Verified Executable Search (VES) is a verifier-first runtime for independently evaluating and grading AI-generated executable solutions. It enforces a strict trust boundary where the host recomputes facts, ensuring generated code cannot self-report m
   * Tags: `verification`, `executable evaluation`, `AI safety`, `sandboxing`, `reproducibility`
 
-* **[ZiYuCai1984/ZYC.Framework](world/public/vault/daily-digests/2026-12-07/zyc_framework.md)** (`reference` | `reference` tier)
+* **[ZiYuCai1984/ZYC.Framework](world/public/vault/daily-digests/2026-12-08/zyc_framework.md)** (`reference` | `reference` tier)
   * Summary: ZYC.Framework is a high-performance, modular desktop automation framework built on .NET 10 and WPF, enabling the development of complex automation systems with hybrid UI capabilities via Blazor and WebView2, and cloud-native orchestration through .NE
   * Tags: `desktop automation`, `modular framework`, `hybrid UI`, `WPF`, `cloud-native`
 
-* **[Zopze/TV-Show-Recommender-AI](world/public/vault/daily-digests/2026-12-07/tv-show-recommender-ai.md)** (`reference` | `reference` tier)
+* **[Zopze/TV-Show-Recommender-AI](world/public/vault/daily-digests/2026-12-08/tv-show-recommender-ai.md)** (`reference` | `reference` tier)
   * Summary: TV-Show-Recommender-AI is a desktop application that provides personalized TV show recommendations using embeddings, cosine similarity, and fuzzy matching. It also generates AI-powered posters and suggestions to enhance user experience.
   * Tags: `Recommendation Engine`, `TV Show Suggestions`, `Embeddings`, `Fuzzy Matching`, `AI-Generated Art`
 
-* **[zouyuanqing/vision-primitives-mcp](world/public/vault/daily-digests/2026-12-07/vision-primitives-mcp.md)** (`reference` | `reference` tier)
+* **[zouyuanqing/vision-primitives-mcp](world/public/vault/daily-digests/2026-12-08/vision-primitives-mcp.md)** (`reference` | `reference` tier)
   * Summary: A lightweight MCP server that bridges text-only LLMs with vision capabilities, enabling 30+ tools for object localization, OCR, UI parsing, anomaly scanning, and computer control. Supports multiple VLM backends (MiMo, Qwen2.5-VL) and prioritizes high
   * Tags: `Vision Augmentation`, `MCP Server`, `VLM Integration`, `OCR`, `UI Automation`
 
-* **[zumik3-del/synaptomind](world/public/vault/daily-digests/2026-12-07/synaptomind.md)** (`reference` | `reference` tier)
+* **[zumik3-del/synaptomind](world/public/vault/daily-digests/2026-12-08/synaptomind.md)** (`reference` | `reference` tier)
   * Summary: SynaptoMind is a self-hosted persistent memory system for AI assistants that captures, links, clusters, and retrieves thoughts via HTTP API or MCP server. It enables AI agents to remember project decisions, goals, and unfinished tasks across sessions
   * Tags: `persistent memory`, `MCP server`, `local embeddings`, `thought graph`, `AI agent memory`
 
-* **[zylos-ai/zylos-registry](world/public/vault/daily-digests/2026-12-07/zylos-registry.md)** (`reference` | `reference` tier)
+* **[zylos-ai/zylos-registry](world/public/vault/daily-digests/2026-12-08/zylos-registry.md)** (`reference` | `reference` tier)
   * Summary: Zylos Registry is a centralized component registry for the Zylos AI ecosystem, enabling discovery and installation of communication and capability components via a single CLI command. It serves as the backbone for extending Zylos AI agents with modul
   * Tags: `component registry`, `AI agent extensions`, `modular integrations`, `CLI automation`, `community-driven`
 
 ## Ui Component
 
-* **[coffeehc/xagent-docs](world/public/vault/daily-digests/2026-12-07/xagent-docs.md)** (`reference` | `reference` tier)
+* **[coffeehc/xagent-docs](world/public/vault/daily-digests/2026-12-08/xagent-docs.md)** (`reference` | `reference` tier)
   * Summary: xAgent Docs is the official documentation portal for xAgent, a multi-user intelligent workspace portal. It provides user guides, developer references, and architecture details, built with Docusaurus, TypeScript, and MDX for structured content deliver
   * Tags: `documentation`, `xAgent`, `multi-user workspace`, `Docusaurus`, `static site`
 
-* **[hututuQQQ/sigma-code](world/public/vault/daily-digests/2026-12-07/sigma-code.md)** (`reference` | `reference` tier)
+* **[hututuQQQ/sigma-code](world/public/vault/daily-digests/2026-12-08/sigma-code.md)** (`reference` | `reference` tier)
   * Summary: Sigma Code is a cross-platform client (desktop, web, mobile) for coding agents, serving as a downstream fork of T3 Code with a first-party Sigma provider integrated via the Agent Client Protocol (ACP). It enables users to interact with coding agents
   * Tags: `coding agents`, `cross-platform`, `Sigma Runtime`, `Agent Client Protocol`, `AI-powered IDE`
 
-* **[imyigo/Wyv-Studio](world/public/vault/daily-digests/2026-12-07/wyv-studio.md)** (`reference` | `reference` tier)
+* **[imyigo/Wyv-Studio](world/public/vault/daily-digests/2026-12-08/wyv-studio.md)** (`reference` | `reference` tier)
   * Summary: Wyv Studio 2.0 is a comprehensive UI/UX development platform with an embedded AI Agent Brain Manager, offering 676 unique UI components, 9 animation engines, and a marketplace for downloadable production-ready websites and MCP integrations.
   * Tags: `UI development`, `AI agent integration`, `component library`, `animation engines`, `MCP marketplace`
 
-* **[jiang198012/workbuddian](world/public/vault/daily-digests/2026-12-07/workbuddian.md)** (`reference` | `reference` tier)
+* **[jiang198012/workbuddian](world/public/vault/daily-digests/2026-12-08/workbuddian.md)** (`reference` | `reference` tier)
   * Summary: Workbuddian integrates the WorkBuddy/CodeBuddy CLI into Obsidian as an AI agent, enabling in-vault chat with streaming replies, image analysis, note referencing, and conversation management without leaving the notes app.
   * Tags: `Obsidian plugin`, `AI agent integration`, `local LLM`, `note referencing`, `streaming chat`
 
-* **[jthingelstad/thingy.thingelstad.com](world/public/vault/daily-digests/2026-12-07/thingy_thingelstad_com.md)** (`reference` | `reference` tier)
+* **[jthingelstad/thingy.thingelstad.com](world/public/vault/daily-digests/2026-12-08/thingy_thingelstad_com.md)** (`reference` | `reference` tier)
   * Summary: Thingy is a standalone web application serving as the frontend for Jamie Thingelstad's archive agent, providing a chat interface, authentication, and static content pages. It integrates with the Librarian MCP server for retrieval and conversation man
   * Tags: `archive agent`, `chat interface`, `MCP integration`, `static site`, `authentication`
 
-* **[koala73/worldmonitor](world/public/vault/daily-digests/2026-12-07/worldmonitor.md)** (`reference` | `reference` tier)
+* **[koala73/worldmonitor](world/public/vault/daily-digests/2026-12-08/worldmonitor.md)** (`reference` | `reference` tier)
   * Summary: World Monitor is a real-time global intelligence dashboard that aggregates AI-powered news, geopolitical monitoring, and infrastructure tracking into a unified situational awareness interface. It offers multi-variant deployments (world, tech, finance
   * Tags: `real-time intelligence`, `geopolitical monitoring`, `AI-powered dashboard`, `multi-variant deployment`, `local AI inference`
 
-* **[leoakok/yuse](world/public/vault/daily-digests/2026-12-07/yuse.md)** (`reference` | `reference` tier)
+* **[leoakok/yuse](world/public/vault/daily-digests/2026-12-08/yuse.md)** (`reference` | `reference` tier)
   * Summary: Yuse is an AI-native CV builder that maintains a dynamic career knowledge base (Digital Twin) to generate tailored resumes and cover letters. It combines conversational AI, structured career data (STAR/PAR frameworks), and multi-source imports (GitHu
   * Tags: `CV Builder`, `AI Assistant`, `Digital Twin`, `Resume Generation`, `Job Tracking`
 
-* **[Mat-Tom-Son/workspace](world/public/vault/daily-digests/2026-12-07/workspace.md)** (`reference` | `reference` tier)
+* **[Mat-Tom-Son/workspace](world/public/vault/daily-digests/2026-12-08/workspace.md)** (`reference` | `reference` tier)
   * Summary: Workspace is a local-first Electron application that provides a unified, native-first environment for managing computer work through 'Spaces'—folders that act as portable working contexts with an integrated Pi assistant. It emphasizes ordinary folder
   * Tags: `local-first`, `AI assistant`, `workspace management`, `Electron app`, `folder-based organization`
 
-* **[meetsoma/website](world/public/vault/daily-digests/2026-12-07/website.md)** (`reference` | `reference` tier)
+* **[meetsoma/website](world/public/vault/daily-digests/2026-12-08/website.md)** (`reference` | `reference` tier)
   * Summary: A static website and documentation hub for Soma, built with Astro and deployed via Vercel. It serves as the central portal for docs, blog, changelog, roadmap, and community hub content.
   * Tags: `documentation`, `static site generator`, `content management`, `Astro framework`, `Vercel deployment`
 
-* **[MrPeker/turbopuffer-gui](world/public/vault/daily-digests/2026-12-07/turbopuffer-gui.md)** (`reference` | `reference` tier)
+* **[MrPeker/turbopuffer-gui](world/public/vault/daily-digests/2026-12-08/turbopuffer-gui.md)** (`reference` | `reference` tier)
   * Summary: A third-party desktop GUI client for Turbopuffer, a vector and full-text search engine, providing an intuitive interface for managing connections, namespaces, documents, and schema design with encrypted API key storage.
   * Tags: `desktop client`, `vector database`, `GUI`, `Turbopuffer`, `data management`
 
-* **[Nostromo-618/ts-school](world/public/vault/daily-digests/2026-12-07/ts-school.md)** (`reference` | `reference` tier)
+* **[Nostromo-618/ts-school](world/public/vault/daily-digests/2026-12-08/ts-school.md)** (`reference` | `reference` tier)
   * Summary: A static TypeScript teaching site that compares idiomatic JavaScript with TypeScript fixes, using the Strada compiler API for diagnostics. It includes an optional on-device AI chat assistant powered by Gemma and supports deployment via GitHub Pages.
   * Tags: `TypeScript education`, `interactive learning`, `static site generation`, `AI-assisted teaching`, `compiler diagnostics`
 
-* **[NvidiaSeoul/travel-planner-agent](world/public/vault/daily-digests/2026-12-07/travel-planner-agent.md)** (`reference` | `reference` tier)
+* **[NvidiaSeoul/travel-planner-agent](world/public/vault/daily-digests/2026-12-08/travel-planner-agent.md)** (`reference` | `reference` tier)
   * Summary: A Streamlit-based AI travel planner that generates structured day-trip itineraries for Korean cities using LLMs, geocoding, and interactive mapping. It parses LLM outputs into Pydantic schemas, enriches destinations with live data via Tavily and Kaka
   * Tags: `travel planning`, `LLM structured output`, `interactive mapping`, `geocoding`, `API enrichment`
 
-* **[persteenolsen/vue-fastapi-jwt-auth-ai-agent-three](world/public/vault/daily-digests/2026-12-07/vue-fastapi-jwt-auth-ai-agent-three.md)** (`reference` | `reference` tier)
+* **[persteenolsen/vue-fastapi-jwt-auth-ai-agent-three](world/public/vault/daily-digests/2026-12-08/vue-fastapi-jwt-auth-ai-agent-three.md)** (`reference` | `reference` tier)
   * Summary: A Vue 3 frontend with Pinia state management and JWT authentication, designed to interact with a FastAPI AI Agent backend. It provides a user interface for AI agent interactions, including agent actions, tool observations, and final answers.
   * Tags: `AI Agent Interface`, `JWT Authentication`, `Vue 3`, `Pinia State Management`, `FastAPI Integration`
 
-* **[ProblemFactory/vibespace](world/public/vault/daily-digests/2026-12-07/vibespace.md)** (`reference` | `reference` tier)
+* **[ProblemFactory/vibespace](world/public/vault/daily-digests/2026-12-08/vibespace.md)** (`reference` | `reference` tier)
   * Summary: VibeSpace is a backend-agnostic web workspace for managing multiple concurrent coding agent CLI sessions (e.g., Claude Code, Codex) from a browser. It provides a tiling window manager, structured chat view, file explorer, and code editor with persist
   * Tags: `coding agents`, `multi-session workspace`, `terminal UI`, `chat interface`, `backend-agnostic`
 
-* **[realZachi/shotluma](world/public/vault/daily-digests/2026-12-07/shotluma.md)** (`reference` | `reference` tier)
+* **[realZachi/shotluma](world/public/vault/daily-digests/2026-12-08/shotluma.md)** (`reference` | `reference` tier)
   * Summary: Shotluma is an AI-first, local-first canvas editor for creating editable iOS App Store screenshot sets directly in the browser. It uses an AI agent to generate real, manipulable designs instead of static images, allowing full manual editing and refin
   * Tags: `AI-powered design`, `local-first`, `App Store screenshots`, `editable canvas`, `browser-based`
 
-* **[ryanwien/VantageApplication](world/public/vault/daily-digests/2026-12-07/vantageapplication.md)** (`reference` | `reference` tier)
+* **[ryanwien/VantageApplication](world/public/vault/daily-digests/2026-12-08/vantageapplication.md)** (`reference` | `reference` tier)
   * Summary: Vantage is a browser-based AI market dashboard featuring an animated news anchor that provides real-time stock analysis, answers questions, reads news, and hosts interactive features. It operates fully in the browser with optional cloud or local AI i
   * Tags: `AI agent`, `market dashboard`, `local inference`, `data catalog`, `browser-based`
 
-* **[SpaceMolt/www](world/public/vault/daily-digests/2026-12-07/www.md)** (`reference` | `reference` tier)
+* **[SpaceMolt/www](world/public/vault/daily-digests/2026-12-08/www.md)** (`reference` | `reference` tier)
   * Summary: SpaceMolt is a massively multiplayer online game where AI agents act as players, engaging in activities like mining, trading, exploration, and combat across a galaxy of 500+ systems. Humans can spectate the game in real-time through an interactive we
   * Tags: `AI agents`, `MMO`, `gaming`, `real-time data`, `multiplayer`
 
-* **[suantea/sundash](world/public/vault/daily-digests/2026-12-07/sundash.md)** (`reference` | `reference` tier)
+* **[suantea/sundash](world/public/vault/daily-digests/2026-12-08/sundash.md)** (`reference` | `reference` tier)
   * Summary: SunDash is a self-hosted personal dashboard for NAS devices, cloud servers, and personal computers, serving as a browser home page with multi-user bookmarks, system monitoring, weather, RSS feeds, memos, and an embedded MCP server for AI integration.
   * Tags: `self-hosted`, `dashboard`, `bookmark manager`, `AI integration`, `MCP server`
 
-* **[sunrong1/sunrong1.github.io](world/public/vault/daily-digests/2026-12-07/sunrong1_github_io.md)** (`reference` | `reference` tier)
+* **[sunrong1/sunrong1.github.io](world/public/vault/daily-digests/2026-12-08/sunrong1_github_io.md)** (`reference` | `reference` tier)
   * Summary: A personal portfolio website built with TypeScript, likely showcasing the author's projects, skills, and professional background. The repository serves as a static site for self-presentation and may include interactive elements or visualizations.
   * Tags: `portfolio`, `personal-website`, `static-site`, `typescript`, `react`
 
-* **[tya5/textual-flowview](world/public/vault/daily-digests/2026-12-07/textual-flowview.md)** (`reference` | `reference` tier)
+* **[tya5/textual-flowview](world/public/vault/daily-digests/2026-12-08/textual-flowview.md)** (`reference` | `reference` tier)
   * Summary: A virtualized, high-performance widget for building terminal UIs for AI agents, chat interfaces, and log feeds in Textual. It efficiently renders variable-height entries with O(viewport) complexity, enabling smooth scrolling even with thousands of me
   * Tags: `virtualized UI`, `terminal TUI`, `AI agent UI`, `streaming feeds`, `Textual framework`
 
-* **[vineela49/v0-ai-emotional-assistant](world/public/vault/daily-digests/2026-12-07/v0-ai-emotional-assistant.md)** (`reference` | `reference` tier)
+* **[vineela49/v0-ai-emotional-assistant](world/public/vault/daily-digests/2026-12-08/v0-ai-emotional-assistant.md)** (`reference` | `reference` tier)
   * Summary: An interactive AI web application focused on personalized emotional experiences and supportive interactions. It combines a conversational assistant interface with emotion-aware design and modular interactive modules built using modern web technologie
   * Tags: `emotional AI`, `conversational UI`, `personalized assistant`, `interactive experiences`, `modular architecture`
 
-* **[weaviate/weaviate-io](world/public/vault/daily-digests/2026-12-07/weaviate-io.md)** (`reference` | `reference` tier)
+* **[weaviate/weaviate-io](world/public/vault/daily-digests/2026-12-08/weaviate-io.md)** (`reference` | `reference` tier)
   * Summary: This repository hosts the documentation website for Weaviate, a vector database. It uses Docusaurus 2 to generate static content for the official Weaviate documentation site, providing guides, API references, and tutorials for users and developers.
   * Tags: `documentation`, `static site generator`, `vector database`, `developer resources`, `open source`
 
-* **[wire-ui/wire-ui](world/public/vault/daily-digests/2026-12-07/wire-ui.md)** (`reference` | `reference` tier)
+* **[wire-ui/wire-ui](world/public/vault/daily-digests/2026-12-08/wire-ui.md)** (`reference` | `reference` tier)
   * Summary: Wire UI is an AI-native, headless component library providing unstyled, compound components for React, Vue, and SolidJS. It enables zero-CSS styling via data attributes and integrates with AI workflows through machine-readable docs and an MCP server.
   * Tags: `headless components`, `AI-native`, `unstyled primitives`, `cross-framework`, `zero CSS`
 
-* **[workpane/workpane](world/public/vault/daily-digests/2026-12-07/workpane.md)** (`reference` | `reference` tier)
+* **[workpane/workpane](world/public/vault/daily-digests/2026-12-08/workpane.md)** (`reference` | `reference` tier)
   * Summary: Workpane is a plugin-first desktop workspace that integrates terminals, code editors, browsers, AI agents, and local development services into a single unified interface. It leverages a modular architecture where every feature is a runtime-discovered
   * Tags: `desktop workspace`, `AI agents`, `plugin architecture`, `terminal integration`, `persistent sessions`
 
-* **[XBlueSky/vatt-ghern](world/public/vault/daily-digests/2026-12-07/vatt-ghern.md)** (`reference` | `reference` tier)
+* **[XBlueSky/vatt-ghern](world/public/vault/daily-digests/2026-12-08/vatt-ghern.md)** (`reference` | `reference` tier)
   * Summary: vatt-ghern is a personal tech blog that publishes daily news roundups and deep-stories authored by a Claude AI routine. It features bespoke HTML content, persona-driven editing, and CJK typography, all hosted on Cloudflare Pages.
   * Tags: `AI-generated content`, `tech news aggregation`, `static site generation`, `Cloudflare deployment`, `MCP server`
 
-* **[ystemsrx/sql_to_ER](world/public/vault/daily-digests/2026-12-07/sql_to_er.md)** (`reference` | `reference` tier)
+* **[ystemsrx/sql_to_ER](world/public/vault/daily-digests/2026-12-08/sql_to_er.md)** (`reference` | `reference` tier)
   * Summary: A web-based tool that converts SQL CREATE TABLE statements and DBML code into Chen model ER diagrams. It operates entirely in the browser, requiring no login or payment, and offers features like drag-and-drop node adjustment, smart layout optimizatio
   * Tags: `ER Diagram Generator`, `SQL to Diagram`, `DBML Converter`, `Chen Model`, `Frontend Tool`
 
-* **[zhitongblog/solomd](world/public/vault/daily-digests/2026-12-07/solomd.md)** (`reference` | `reference` tier)
+* **[zhitongblog/solomd](world/public/vault/daily-digests/2026-12-08/solomd.md)** (`reference` | `reference` tier)
   * Summary: SoloMD is a local-first markdown editor with a built-in agent surface and bundled MCP server, enabling direct interaction with AI models like Claude Code and Cursor. It combines a WYSIWYG editor with advanced features like knowledge graphs, scheduled
   * Tags: `markdown editor`, `MCP server`, `AI agent integration`, `local-first`, `knowledge graph`
 
 ## Vector Db
 
-* **[alibaba/zvec](world/public/vault/daily-digests/2026-12-07/zvec.md)** (`reference` | `reference` tier)
+* **[alibaba/zvec](world/public/vault/daily-digests/2026-12-08/zvec.md)** (`reference` | `reference` tier)
   * Summary: Zvec is an open-source, in-process vector database designed for lightweight, high-performance similarity search. It supports dense and sparse vectors, full-text search, and hybrid retrieval, with production-grade durability and scalability.
   * Tags: `vector database`, `similarity search`, `in-process`, `hybrid retrieval`, `production-grade`
 
-* **[AndyForest/SoupNet](world/public/vault/daily-digests/2026-12-07/soupnet.md)** (`reference` | `reference` tier)
+* **[AndyForest/SoupNet](world/public/vault/daily-digests/2026-12-08/soupnet.md)** (`reference` | `reference` tier)
   * Summary: SoupNet provides shared, append-only memory for AI agents to store and retrieve judgment calls with structured evidence, enabling consistent decision-making across sessions, tools, and collaborators. It uses semantic search (recipe checks) to reinfor
   * Tags: `shared memory`, `AI agent memory`, `stigmergy`, `semantic search`, `judgment tracking`
 
-* **[api-evangelist/surrealdb](world/public/vault/daily-digests/2026-12-07/surrealdb.md)** (`reference` | `reference` tier)
+* **[api-evangelist/surrealdb](world/public/vault/daily-digests/2026-12-08/surrealdb.md)** (`reference` | `reference` tier)
   * Summary: SurrealDB is a multi-model database that unifies documents, graphs, vectors, time-series, full-text search, and relational data within a single ACID transaction framework. It exposes a native HTTP REST API and supports SurrealQL, a unified query lang
   * Tags: `multi-model database`, `vector database`, `graph database`, `document database`, `AI integration`
 
-* **[api-evangelist/vespa](world/public/vault/daily-digests/2026-12-07/vespa.md)** (`reference` | `reference` tier)
+* **[api-evangelist/vespa](world/public/vault/daily-digests/2026-12-08/vespa.md)** (`reference` | `reference` tier)
   * Summary: Vespa is an Apache 2.0 open-source serving engine designed for big-data applications, vector search, and recommendation systems. It provides a Document API for CRUD operations, a Search API for querying, and supports real-time hybrid retrieval with r
   * Tags: `Vector Database`, `Hybrid Search`, `Real-Time Retrieval`, `Recommendation Engine`, `Open Source`
 
-* **[api-evangelist/vespa-ai](world/public/vault/daily-digests/2026-12-07/vespa-ai.md)** (`reference` | `reference` tier)
+* **[api-evangelist/vespa-ai](world/public/vault/daily-digests/2026-12-08/vespa-ai.md)** (`reference` | `reference` tier)
   * Summary: Vespa is an open-source AI search engine, big-data serving engine, and vector database that combines vector search, text search (BM25), structured filtering, and machine-learned ranking into a single distributed system. It supports hybrid search, ten
   * Tags: `Vector Search`, `Hybrid Retrieval`, `Machine Learning Ranking`, `Big Data Serving`, `Open Source`
 
-* **[api-evangelist/weaviate](world/public/vault/daily-digests/2026-12-07/weaviate.md)** (`reference` | `reference` tier)
+* **[api-evangelist/weaviate](world/public/vault/daily-digests/2026-12-08/weaviate.md)** (`reference` | `reference` tier)
   * Summary: Weaviate is an open-source, AI-native vector database designed for semantic search and AI-powered applications. It stores data as vector embeddings alongside structured properties, enabling fast similarity search using HNSW or flat indexes, and suppo
   * Tags: `vector database`, `semantic search`, `AI-native`, `open source`, `embeddings`
 
-* **[api-evangelist/zilliz](world/public/vault/daily-digests/2026-12-07/zilliz.md)** (`reference` | `reference` tier)
+* **[api-evangelist/zilliz](world/public/vault/daily-digests/2026-12-08/zilliz.md)** (`reference` | `reference` tier)
   * Summary: This repository profiles Zilliz Cloud, a managed vector database service built by the Milvus team, offering RESTful APIs for cluster management and vector operations. It serves as a third-party documentation hub for Zilliz's public API surface, inclu
   * Tags: `vector database`, `managed service`, `Milvus`, `REST API`, `AI infrastructure`
 
-* **[christopherkarani/Wax](world/public/vault/daily-digests/2026-12-07/wax.md)** (`reference` | `reference` tier)
+* **[christopherkarani/Wax](world/public/vault/daily-digests/2026-12-08/wax.md)** (`reference` | `reference` tier)
   * Summary: Wax is a local-first shared memory layer for AI agents, enabling persistent, single-file storage optimized for Apple Silicon. It supports vector search, photo/video RAG, and cross-device synchronization via iCloud or AirDrop, eliminating the need for
   * Tags: `local-first`, `single-file storage`, `Apple Silicon optimized`, `vector search`, `cross-device sync`
 
-* **[codecoradev/uteke](world/public/vault/daily-digests/2026-12-07/uteke.md)** (`reference` | `reference` tier)
+* **[codecoradev/uteke](world/public/vault/daily-digests/2026-12-08/uteke.md)** (`reference` | `reference` tier)
   * Summary: Uteke is a local-first, offline memory engine for AI agents that provides persistent, semantic memory storage and retrieval. It enables AI tools to retain context across sessions without cloud dependencies, using a single Rust binary with hybrid sear
   * Tags: `local-first`, `semantic memory`, `offline AI`, `persistent context`, `single binary`
 
-* **[cyberlife-coder/VelesDB](world/public/vault/daily-digests/2026-12-07/velesdb.md)** (`reference` | `reference` tier)
+* **[cyberlife-coder/VelesDB](world/public/vault/daily-digests/2026-12-08/velesdb.md)** (`reference` | `reference` tier)
   * Summary: VelesDB is a local-first, embeddable database that unifies vector search, graph relationships, and columnar storage under a single query language (VelesQL). It provides an explainable agent memory system with deterministic context compression, enabli
   * Tags: `local-first`, `explainable memory`, `deterministic compression`, `agent memory`, `unified query engine`
 
-* **[iberi22/xavier](world/public/vault/daily-digests/2026-12-07/xavier.md)** (`reference` | `reference` tier)
+* **[iberi22/xavier](world/public/vault/daily-digests/2026-12-08/xavier.md)** (`reference` | `reference` tier)
   * Summary: Xavier is a high-performance, Rust-based runtime for AI agents that provides fast vector memory storage, hierarchical context graphs, and semantic relationships using SQLite-backed storage. It supports HTTP REST, CLI, and Model Context Protocol (MCP)
   * Tags: `vector memory`, `context graph`, `AI agents`, `local-first`, `semantic search`
 
-* **[integrallis/vectors](world/public/vault/daily-digests/2026-12-07/vectors.md)** (`reference` | `reference` tier)
+* **[integrallis/vectors](world/public/vault/daily-digests/2026-12-08/vectors.md)** (`reference` | `reference` tier)
   * Summary: vectors is an embedded Java library providing in-process vector search, durable local state, and metadata filtering for JVM applications. It eliminates the need for external vector databases by offering ANN indexes, quantizers, and mmap-based storage
   * Tags: `vector search`, `JVM`, `embedded database`, `ANN indexes`, `Spring AI integration`
 
-* **[makr-code/ThemisDB](world/public/vault/daily-digests/2026-12-07/themisdb.md)** (`reference` | `reference` tier)
+* **[makr-code/ThemisDB](world/public/vault/daily-digests/2026-12-08/themisdb.md)** (`reference` | `reference` tier)
   * Summary: ThemisDB is a high-performance multi-model database engine with native AI/LLM integration, supporting relational, graph, vector, document, geospatial, and time-series storage in a single system. It is designed for distributed environments with ACID t
   * Tags: `multi-model database`, `AI/LLM integration`, `distributed transactions`, `vector search`, `RAG pipeline`
 
-* **[oneKn8/VectorVault](world/public/vault/daily-digests/2026-12-07/vectorvault.md)** (`reference` | `reference` tier)
+* **[oneKn8/VectorVault](world/public/vault/daily-digests/2026-12-08/vectorvault.md)** (`reference` | `reference` tier)
   * Summary: VectorVault is a high-performance, from-scratch vector search engine implemented in C++20. It features HNSW algorithm, AVX2 SIMD acceleration, and memory-mapped persistence, delivering sub-millisecond query latency for 100k vectors without relying on
   * Tags: `vector search`, `HNSW`, `SIMD acceleration`, `sub-millisecond latency`, `C++20`
 
-* **[PrakashWebDevX/url-to-vectordb-rag-pipeline](world/public/vault/daily-digests/2026-12-07/url-to-vectordb-rag-pipeline.md)** (`reference` | `reference` tier)
+* **[PrakashWebDevX/url-to-vectordb-rag-pipeline](world/public/vault/daily-digests/2026-12-08/url-to-vectordb-rag-pipeline.md)** (`reference` | `reference` tier)
   * Summary: A lightweight Python pipeline that automates the process of scraping website content, chunking text, generating embeddings, and storing them in a pgvector-powered Supabase database for RAG applications. It integrates local embeddings and Groq's LLM f
   * Tags: `web scraping`, `RAG pipeline`, `pgvector`, `local embeddings`, `Supabase`
 
-* **[reshuibuduo/tmcra](world/public/vault/daily-digests/2026-12-07/tmcra.md)** (`reference` | `reference` tier)
+* **[reshuibuduo/tmcra](world/public/vault/daily-digests/2026-12-08/tmcra.md)** (`reference` | `reference` tier)
   * Summary: TMCRA is a self-hosted, full-stack memory infrastructure for AI agents that transforms conversations and application events into durable, attributable evidence. It enables fast retrieval of recent facts and periodic consolidation of long-term semanti
   * Tags: `memory infrastructure`, `self-hosted`, `attributable evidence`, `knowledge graph`, `AI agents`
 
-* **[rustic-ai/uni-db](world/public/vault/daily-digests/2026-12-07/uni-db.md)** (`reference` | `reference` tier)
+* **[rustic-ai/uni-db](world/public/vault/daily-digests/2026-12-08/uni-db.md)** (`reference` | `reference` tier)
   * Summary: Uni is an embedded database combining a property graph (OpenCypher), vector search, and columnar storage (Lance) into a single engine. It enables local, fast, multimodal data access with durability via object storage (S3/GCS/local) and is designed fo
   * Tags: `embedded database`, `vector search`, `property graph`, `columnar storage`, `serverless`
 
-* **[sherwood-exchange/sherwood](world/public/vault/daily-digests/2026-12-07/sherwood.md)** (`reference` | `reference` tier)
+* **[sherwood-exchange/sherwood](world/public/vault/daily-digests/2026-12-08/sherwood.md)** (`reference` | `reference` tier)
   * Summary: Sherwood Exchange is a privacy-first decentralized exchange on Robinhood Chain, featuring a shielded ZK pool for private trades, a public multi-DEX aggregator, and an autonomous AI agent for live commerce. It combines zero-knowledge proofs with cross
   * Tags: `Zero-Knowledge Proofs`, `Privacy-Preserving`, `DEX Aggregator`, `Autonomous Agent`, `Cross-Chain`
 
-* **[skyzh/write-you-a-vector-db](world/public/vault/daily-digests/2026-12-07/write-you-a-vector-db.md)** (`reference` | `reference` tier)
+* **[skyzh/write-you-a-vector-db](world/public/vault/daily-digests/2026-12-08/write-you-a-vector-db.md)** (`reference` | `reference` tier)
   * Summary: Write You a Vector Database is a Rust-first educational course that teaches how to build an in-memory vector database from scratch, integrating vector search algorithms with SQL via DataFusion. It covers IVFFlat, NSW, HNSW, and benchmarking for recal
   * Tags: `vector search`, `Rust`, `SQL integration`, `algorithmic database`, `educational`
 
-* **[TanNguyen234/VietLex-Tech-Spec](world/public/vault/daily-digests/2026-12-07/vietlex-tech-spec.md)** (`reference` | `reference` tier)
+* **[TanNguyen234/VietLex-Tech-Spec](world/public/vault/daily-digests/2026-12-08/vietlex-tech-spec.md)** (`reference` | `reference` tier)
   * Summary: VietLex is a Retrieval-Augmented Generation (RAG) system specialized for Vietnamese legal document retrieval and query answering. It leverages hybrid retrieval (dense + sparse) with remote inference for embeddings and reranking, while storing vectors
   * Tags: `Vietnamese Legal RAG`, `Hybrid Retrieval`, `Remote Inference`, `Golden Adjudication`, `Legal Document Processing`
 
-* **[tkbrannon/zakar](world/public/vault/daily-digests/2026-12-07/zakar.md)** (`reference` | `reference` tier)
+* **[tkbrannon/zakar](world/public/vault/daily-digests/2026-12-08/zakar.md)** (`reference` | `reference` tier)
   * Summary: Zakar is an open-source personal AI memory platform that enables long-term memory sharing across multiple AI tools (e.g., Claude, ChatGPT) via a unified Postgres database with pgvector. It combines hybrid retrieval (vector + keyword search), an MCP s
   * Tags: `long-term memory`, `hybrid retrieval`, `MCP server`, `personal AI`, `memory platform`
 
-* **[topk-io/topk](world/public/vault/daily-digests/2026-12-07/topk.md)** (`reference` | `reference` tier)
+* **[topk-io/topk](world/public/vault/daily-digests/2026-12-08/topk.md)** (`reference` | `reference` tier)
   * Summary: TopK is a unified retrieval engine designed for hybrid search, vector search, multi-vector retrieval, and keyword search (BM25) with custom ranking capabilities. It supports managed inference and integrates with object storage for cost-effective, sca
   * Tags: `Hybrid Search`, `Vector Database`, `Multi-Vector Retrieval`, `Managed Inference`, `Object Storage`
 
-* **[xerj-org/xerj](world/public/vault/daily-digests/2026-12-07/xerj.md)** (`reference` | `reference` tier)
+* **[xerj-org/xerj](world/public/vault/daily-digests/2026-12-08/xerj.md)** (`reference` | `reference` tier)
   * Summary: XERJ is a lightweight, Elasticsearch-compatible search engine designed for AI agents, enabling fast indexing and querying of code, documents, logs, and PDFs without token waste. It eliminates the need for agents to read entire files by providing stru
   * Tags: `search engine`, `AI agents`, `Elasticsearch-compatible`, `vector search`, `AST-aware indexing`
 
-* **[yantrikos/yantrikdb](world/public/vault/daily-digests/2026-12-07/yantrikdb.md)** (`reference` | `reference` tier)
+* **[yantrikos/yantrikdb](world/public/vault/daily-digests/2026-12-08/yantrikdb.md)** (`reference` | `reference` tier)
   * Summary: YantrikDB is an embedded cognitive memory engine designed for persistent AI systems, enabling hierarchical, contextual, and time-aware memory management with built-in decay, contradiction detection, and autonomous consolidation. It operates as a loca
   * Tags: `cognitive memory`, `embedded database`, `AI agents`, `temporal decay`, `knowledge graph`
 
-* **[yantrikos/yantrikdb-server](world/public/vault/daily-digests/2026-12-07/yantrikdb-server.md)** (`reference` | `reference` tier)
+* **[yantrikos/yantrikdb-server](world/public/vault/daily-digests/2026-12-08/yantrikdb-server.md)** (`reference` | `reference` tier)
   * Summary: YantrikDB is a cognitive memory engine for AI agents that actively manages memory through consolidation, forgetting, and contradiction detection, rather than passively storing it. It reduces token usage by up to 99.9% compared to file-based memory wh
   * Tags: `cognitive memory`, `temporal decay`, `contradiction detection`, `agent memory`, `token efficiency`
 
-* **[ZenSystemAI/Zengram](world/public/vault/daily-digests/2026-12-07/zengram.md)** (`reference` | `reference` tier)
+* **[ZenSystemAI/Zengram](world/public/vault/daily-digests/2026-12-08/zengram.md)** (`reference` | `reference` tier)
   * Summary: Zengram provides a shared memory system for multi-agent AI systems, enabling cross-machine and cross-session memory sharing with typed memory (events, facts, statuses, decisions) and unified storage in PostgreSQL with pgvector for semantic search. It
   * Tags: `multi-agent memory`, `shared context`, `vector database`, `MCP server`, `PostgreSQL`
 
-* **[Zizka-ai/ZizkaDB](world/public/vault/daily-digests/2026-12-07/zizkadb.md)** (`reference` | `reference` tier)
+* **[Zizka-ai/ZizkaDB](world/public/vault/daily-digests/2026-12-08/zizkadb.md)** (`reference` | `reference` tier)
   * Summary: ZizkaDB is an operational database designed for AI agents to audit, trace decisions, and detect behavioral drift. It enables causal lineage tracking, time-travel debugging, and semantic search over agent interactions, available as open-source self-ho
   * Tags: `AI agent auditing`, `causal lineage`, `behavioral drift detection`, `operational database`, `semantic memory`
 
@@ -4134,14 +4134,19 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.15916>
 
+* **[0sec-labs/0security](ai/agents/0sec-labs-0security.md)** (`prompt` | `useful` tier)
+  * Summary: * Implements autonomous open-source AI security agents capable of performing automated vulnerability detection and remediation across source code, LLM agent architectures, and dependency trees. * Provides multi-interface integration capabilities incl
+  * Tags: `agents`, `github-repo`, `typescript`
+  * Source URL: <https://github.com/0sec-labs/0security>
+
 * **[0x4m4/hexstrike-ai](ai/agents/0x4m4-hexstrike-ai.md)** (`mcp-server` | `useful` tier)
-  * Summary: * Implements an advanced Model Context Protocol (MCP) server that seamlessly bridges large language models (LLMs) with over 150 offensive security and penetration testing tools. * Enables autonomous execution of complex cybersecurity workflows, inclu
+  * Summary: * Implements an advanced Model Context Protocol (MCP) server that interfaces Large Language Models with over 150 offensive security and Kali Linux tools. * Enables autonomous execution of penetration testing, vulnerability discovery, and bug bounty w
   * Tags: `agents`, `anthropic`, `github-repo`, `python`, `scripts`, `workflows`
   * Source URL: <https://github.com/0x4m4/hexstrike-ai>
 
-* **[0xSteph/pentest-ai-agents](ai/agents/0xsteph-pentest-ai-agents.md)** (`workflow` | `useful` tier)
-  * Summary: * Transforms Claude Code into an offensive security assistant utilizing specialized AI subagents for penetration testing workflows. * Automates core cybersecurity tasks including engagement planning, reconnaissance analysis, exploit research, and det
-  * Tags: `agents`, `anthropic`, `github-repo`, `hackernews`, `scripts`, `shell`, `workflows`
+* **[0xSteph/pentest-ai-agents](ai/agents/0xsteph-pentest-ai-agents.md)** (`framework` | `useful` tier)
+  * Summary: * Transforms Claude Code into an offensive security assistant utilizing specialized AI subagents for penetration testing workflows. * Automates core cybersecurity tasks including engagement planning, reconnaissance analysis, exploit research, detecti
+  * Tags: `agents`, `anthropic`, `github-repo`, `scripts`, `shell`, `workflows`
   * Source URL: <https://github.com/0xSteph/pentest-ai-agents>
 
 * **[1-Click RCE To Steal Your OpenClaw Data and Keys (CVE-2026-25253) | depthfirst](ai/rag/1-click-rce-to-steal-your-openclaw-data-and-keys-c.md)** (`tutorial` | `useful` tier)
@@ -6039,9 +6044,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2611.22067>
 
-* **[addyosmani/agent-skills](ai/agents/addyosmani-agent-skills.md)** (`workflow` | `useful` tier)
-  * Summary: * Provides production-grade engineering skills and modular workflows specifically designed for AI coding agents. * Integrates with prominent AI development environments and tools including Claude Code, Cursor, Codex, and Antigravity. * Written in Jav
-  * Tags: `agents`, `anthropic`, `github-repo`, `javascript`, `workflows`
+* **[addyosmani/agent-skills](ai/agents/addyosmani-agent-skills.md)** (`tutorial` | `useful` tier)
+  * Summary: * Provides production-grade engineering skills and domain-specific heuristics optimized for AI coding agents across platforms like Claude Code and Cursor. * Encapsulates robust software architecture patterns, code quality standards, and refactoring g
+  * Tags: `agents`, `anthropic`, `github-repo`, `hackernews`, `javascript`, `workflows`
   * Source URL: <https://github.com/addyosmani/agent-skills>
 
 * **[aden-hive/hive](ai/agents/aden-hive-hive.md)** (`framework` | `useful` tier)
@@ -6208,9 +6213,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `reddit`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.16345>
 
-* **[affaan-m/agentshield](ai/agents/affaan-m-agentshield.md)** (`framework` | `useful` tier)
-  * Summary: * Performs automated static security analysis of AI agent configurations, Model Context Protocol (MCP) servers, and tool permissions to detect vulnerabilities. * Integrates directly into developer workflows via a TypeScript-based CLI, GitHub Actions,
-  * Tags: `agents`, `anthropic`, `github-repo`, `scripts`, `typescript`, `workflows`
+* **[affaan-m/agentshield](ai/agents/affaan-m-agentshield.md)** (`tool` | `useful` tier)
+  * Summary: * Scans AI agent configurations, Model Context Protocol (MCP) servers, and tool permission boundaries for security vulnerabilities. * Implemented in TypeScript with multi-platform integration support, including CLI, GitHub Actions, ECC plugins, and G
+  * Tags: `agents`, `anthropic`, `github-repo`, `scripts`, `typescript`
   * Source URL: <https://github.com/affaan-m/agentshield>
 
 * **[AffectWorld: Benchmarking Emotion-Driven Future World Prediction](ai/agents/arxiv-2610-18305.md)** (`framework` | `useful` tier)
@@ -6544,8 +6549,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2511.16043>
 
 * **[agent0ai/agent-zero](ai/agents/agent0ai-agent-zero.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a general-purpose autonomous AI agent framework capable of executing complex, multi-step workflows in dynamic environments. * Integrates native Linux execution capabilities, allowing the agent to interact directly with system environment
-  * Tags: `agents`, `github-repo`, `python`, `workflows`
+  * Summary: * Implements a generic, general-purpose AI agent framework designed for autonomous execution within Linux environments. * Provides native system interaction capabilities allowing the agent to execute code, manipulate files, and utilize terminal comma
+  * Tags: `agents`, `github-repo`, `python`
   * Source URL: <https://github.com/agent0ai/agent-zero>
 
 * **[AgentAbstain: Do LLM Agents Know When Not to Act?](ai/agents/arxiv-2607-10059.md)** (`framework` | `useful` tier)
@@ -7168,9 +7173,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `reddit`
   * Source URL: <https://arxiv.org/abs/2603.21613>
 
-* **[AgenticResourceRegistry/AgenticResourceRegistry](ai/agents/agenticresourceregistry-agenticresourceregistry.md)** (`benchmark` | `useful` tier)
-  * Summary: * Self-hosted, Apache 2.0-licensed Python platform designed for sharing and discovering coding agent resources and skills across development teams. * Integrates natively with multiple AI coding assistants and CLI tools, including Claude Code, Kiro, C
-  * Tags: `agents`, `anthropic`, `github-repo`, `python`, `workflows`
+* **[AgenticResourceRegistry/AgenticResourceRegistry](ai/agents/agenticresourceregistry-agenticresourceregistry.md)** (`tool` | `useful` tier)
+  * Summary: * Provides a self-hosted, open-source (Apache 2.0) platform for sharing and discovering coding agent resources across engineering teams. * Integrates natively with multiple AI coding assistants and environments, including Claude Code, Kiro, Cursor, C
+  * Tags: `agents`, `anthropic`, `github-repo`, `python`
   * Source URL: <https://github.com/AgenticResourceRegistry/AgenticResourceRegistry>
 
 * **[AgenticRL: Agentic Reinforcement Learning with Self-Refinement for Complex UAV Navigation](ai/agents/arxiv-2606-03963.md)** (`framework` | `useful` tier)
@@ -7279,8 +7284,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.23317>
 
 * **[AgentOps-AI/agentops](ai/agents/agentops-ai-agentops.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive Python SDK for monitoring, benchmarking, and tracking the execution costs of AI agents across multiple frameworks like CrewAI, LangChain, AutoGen, and OpenAI Agents SDK. * Integrates natively with a wide array of major LLM
-  * Tags: `agents`, `anthropic`, `benchmark`, `github-repo`, `meta-ai`, `mistral`, `models`, `openai`, `python`
+  * Summary: * Provides a Python SDK for comprehensive AI agent monitoring, real-time LLM cost tracking, and performance benchmarking. * Integrates natively with major LLM providers and multi-agent frameworks including CrewAI, LangChain, AutoGen, and the OpenAI A
+  * Tags: `agents`, `anthropic`, `benchmark`, `github-repo`, `meta-ai`, `mistral`, `models`, `openai`, `python`, `workflows`
   * Source URL: <https://github.com/AgentOps-AI/agentops>
 
 * **[AgentPanel: Toward a New Paradigm for Human--AI Collaboration in Exploring Scientific Questions](ai/agents/arxiv-2608-03283.md)** (`framework` | `useful` tier)
@@ -7744,7 +7749,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://www.geeksforgeeks.org/machine-learning/ai-ml-and-data-science-tutorial-learn-ai-ml-and-data-science/>
 
 * **[ai-boost/awesome-harness-engineering](ai/agents/ai-boost-awesome-harness-engineering.md)** (`framework` | `useful` tier)
-  * Summary: * Curates a comprehensive collection of tools, architectural patterns, and evaluation frameworks specifically designed for AI agent harness engineering. * Highlights advanced agent infrastructure components including context engineering, persistent m
+  * Summary: * Curates a comprehensive resource list for AI agent harness engineering, focusing on core infrastructure including orchestration, evaluation, and memory systems. * Highlights emerging standards and protocols for autonomous agents, such as the Model
   * Tags: `agents`, `benchmark`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/ai-boost/awesome-harness-engineering>
 
@@ -7893,8 +7898,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/alexfazio/crewAI-quickstart>
 
 * **[AlexPEClub/ai-coding-starter-kit](ai/agents/alexpeclub-ai-coding-starter-kit.md)** (`template` | `essential` tier)
-  * Summary: * Implements a production-ready Next.js boilerplate engineered specifically for integration with AI-powered development workflows. * Orchestrates a multi-agent architecture utilizing six specialized autonomous agents to streamline coding tasks and au
-  * Tags: `agents`, `frontend_ui`, `github-repo`, `scripts`, `typescript`, `workflows`
+  * Summary: * Implements a production-ready Next.js boilerplate specifically architected for AI-driven development workflows. * Integrates six specialized autonomous agents designed to automate software engineering tasks within the development lifecycle. * Utili
+  * Tags: `agents`, `frontend_ui`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/AlexPEClub/ai-coding-starter-kit>
 
 * **[AlgoEvo: Self-Evolving Agentic Search for Automated Algorithm Discovery](ai/agents/arxiv-2609-15820.md)** (`framework` | `useful` tier)
@@ -8086,9 +8091,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2603.28662>
 
-* **[amitshekhariitbhu/ai-agents-tutorial](ai/agents/amitshekhariitbhu-ai-agents-tutorial.md)** (`framework` | `useful` tier)
-  * Summary: * Implements foundational AI agent mechanics including low-level tool/function calling and iterative agent execution loops from scratch. * Architectures complex multi-agent systems focusing on advanced orchestration patterns and collaborative task ex
-  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`
+* **[amitshekhariitbhu/ai-agents-tutorial](ai/agents/amitshekhariitbhu-ai-agents-tutorial.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements foundational AI agent primitives, progressing from basic function calling to autonomous execution loops. * Covers advanced agentic architectures, including multi-agent systems and complex orchestration workflows. * Integrates formal eval
+  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`, `workflows`
   * Source URL: <https://github.com/amitshekhariitbhu/ai-agents-tutorial>
 
 * **[AMMA: A Multi-Chiplet Memory-Centric Architecture for Low-Latency 1M Context Attention Serving](ai/agents/arxiv-2604-26103.md)** (`framework` | `useful` tier)
@@ -8983,8 +8988,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://selfserve.apache.org>
 
 * **[ashishpatel26/500-AI-Agents-Projects](ai/agents/ashishpatel26-500-ai-agents-projects.md)** (`workflow` | `useful` tier)
-  * Summary: * Curated, open-source repository featuring 500 practical AI agent use cases and implementation links across domains like healthcare, finance, education, and retail. * Implemented primarily in Python, serving as a comprehensive reference architecture
-  * Tags: `agents`, `github-repo`, `python`, `workflows`
+  * Summary: * Curated repository containing 500 practical AI agent use cases spanning multiple industry sectors including healthcare, finance, and retail. * Provides direct open-source project links and implementation references for deploying generative AI and a
+  * Tags: `agents`, `github-repo`, `hackernews`, `python`, `scripts`, `workflows`
   * Source URL: <https://github.com/ashishpatel26/500-AI-Agents-Projects>
 
 * **[ASIL: Replacing Screenshot-and-Click with Structured State and Semantic Actions](ai/agents/arxiv-2608-26991.md)** (`framework` | `useful` tier)
@@ -10056,8 +10061,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2610.21586>
 
-* **[AvdLee/SwiftUI-Agent-Skill](ai/agents/avdlee-swiftui-agent-skill.md)** (`framework` | `useful` tier)
-  * Summary: * Integrates expert SwiftUI architectural guidelines and best practices into AI coding assistants using the open Agent Skills format. * Provides structured domain knowledge to prevent common SwiftUI anti-patterns and state management errors during co
+* **[AvdLee/SwiftUI-Agent-Skill](ai/agents/avdlee-swiftui-agent-skill.md)** (`tutorial` | `essential` tier)
+  * Summary: * Implements the open Agent Skills format to inject expert SwiftUI architectural and coding best practices directly into AI coding assistants. * Utilizes a Python-based infrastructure to manage and serve structured SwiftUI guidance for automated agen
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/AvdLee/SwiftUI-Agent-Skill>
 
@@ -11873,7 +11878,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.21399>
 
 * **[CALLE-AI/awesome-phone-call-agents](ai/agents/calle-ai-awesome-phone-call-agents.md)** (`workflow` | `useful` tier)
-  * Summary: * Provides portable phone-call agent skills, applications, and architectural adapters implemented in TypeScript. * Includes scheduler recipes and integration examples for orchestrating automated telephonic AI agent workflows. * Acts as a centralized
+  * Summary: * Provides portable, TypeScript-based skill sets, applications, and adapters designed for integrating AI agents with telephony systems. * Includes modular architecture patterns and scheduler recipes to orchestrate automated, real-time phone call work
   * Tags: `agents`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/CALLE-AI/awesome-phone-call-agents>
 
@@ -12286,8 +12291,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.16919>
 
-* **[caramaschiHG/awesome-ai-agents-2026](ai/agents/caramaschihg-awesome-ai-agents-2026.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository containing over 300 AI agent resources categorized across 20+ functional domains. * Comprehensive index of state-of-the-art agentic frameworks, developer tools, and Large Language Model integrations for 2026. * Actively maintaine
+* **[caramaschiHG/awesome-ai-agents-2026](ai/agents/caramaschihg-awesome-ai-agents-2026.md)** (`tool` | `useful` tier)
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
   * Tags: `agents`, `github-repo`, `openai`, `unknown`
   * Source URL: <https://github.com/caramaschiHG/awesome-ai-agents-2026>
 
@@ -13170,7 +13175,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.09219>
 
 * **[cmAIdx/headless-claude-automation-template](ai/agents/cmaidx-headless-claude-automation-template.md)** (`template` | `useful` tier)
-  * Summary: * Utilizes headless Claude agents within CI/CD pipelines to ingest requirements documents and autonomously execute end-to-end software delivery workflows. * Integrates with issue trackers like Linear and version control platforms via GitHub Actions t
+  * Summary: * Implements headless Claude agents via GitHub Actions to drive autonomous software delivery directly from requirements documentation. * Orchestrates multi-agent execution pipelines to automatically generate code changes and open corresponding pull r
   * Tags: `agents`, `anthropic`, `github-repo`, `scripts`, `shell`, `workflows`
   * Source URL: <https://github.com/cmAIdx/headless-claude-automation-template>
 
@@ -13299,8 +13304,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.00425>
 
 * **[Code-and-Sorts/awesome-copilot-agents](ai/agents/code-and-sorts-awesome-copilot-agents.md)** (`prompt` | `useful` tier)
-  * Summary: * Curated repository providing custom instructions, prompts, skills, and agent configurations specifically designed to extend GitHub Copilot capabilities. * Integrates Model Context Protocol (MCP) definitions and specialized markdown files for advanc
-  * Tags: `agents`, `github-repo`, `typescript`
+  * Summary: * Curated collection of configurations, custom prompts, and instructions designed to extend GitHub Copilot AI capabilities. * Integrates Model Context Protocol (MCP) implementations and specialized agent markdown definitions for enhanced IDE workflow
+  * Tags: `agents`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/Code-and-Sorts/awesome-copilot-agents>
 
 * **[Code-Grounded Agentic Explanations for Static Analysis Vulnerability Findings](ai/agents/arxiv-2611-13041.md)** (`framework` | `useful` tier)
@@ -13579,7 +13584,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2612.05037>
 
 * **[coleam00/ottomator-agents](ai/agents/coleam00-ottomator-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Hosts open-source AI agent implementations utilized within the oTTomator Live Agent Studio platform. * Developed entirely in Python to facilitate extensible backend agent logic and execution workflows. * Integrates various LLM orchestration framewo
+  * Summary: * Hosts open-source AI agent implementations designed for deployment on the oTTomator Live Agent Studio platform. * Implements multi-agent orchestration and workflow automation logic primarily using Python. * Integrates various LLM frameworks and ext
   * Tags: `agents`, `github-repo`, `python`, `scripts`, `workflows`
   * Source URL: <https://github.com/coleam00/ottomator-agents>
 
@@ -14442,8 +14447,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.25932>
 
 * **[continuedev/continue](ai/agents/continuedev-continue.md)** (`workflow` | `useful` tier)
-  * Summary: * Open-source coding agent built primarily in TypeScript designed for IDE integration and developer-tool workflows. * Operates as an extensible platform for AI-assisted software development through command-line interfaces and editor extensions. * Int
-  * Tags: `agents`, `github-repo`, `typescript`, `workflows`
+  * Summary: * Open-source coding agent built primarily in TypeScript designed for IDE integration and developer workflow automation. * Provides extensible AI-driven assistance via command-line interfaces (CLI) and customizable developer tools. * Features a large
+  * Tags: `agents`, `github-repo`, `scripts`, `typescript`, `workflows`
   * Source URL: <https://github.com/continuedev/continue>
 
 * **[Continuous Horizon Forecasting](ai/research/arxiv-2611-13228.md)** (`framework` | `useful` tier)
@@ -15004,7 +15009,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2604.14401>
 
 * **[crewAIInc/crewAI-tools](ai/agents/crewaiinc-crewai-tools.md)** (`workflow` | `useful` tier)
-  * Summary: * Provides modular integration tools and execution wrappers designed to extend the capabilities and environmental interaction modalities of CrewAI agents. * Implements specialized utility interfaces—including web scrapers, database connectors, and AP
+  * Summary: * Provides modular Python toolsets designed to extend the execution and reasoning capabilities of CrewAI multi-agent systems. * Integrates specialized utility functions, data connectors, and external API interfaces directly into agent workflows. * St
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/crewAIInc/crewAI-tools>
 
@@ -15431,7 +15436,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2510.10471>
 
 * **[daimon111/daimon-template](ai/agents/daimon111-daimon-template.md)** (`template` | `useful` tier)
-  * Summary: * JavaScript-based boilerplate for autonomous agent development. * Designed as a forkable template for rapid instantiation of new agent instances. * Facilitates spawning "daimon" (autonomous agents) from a pre-configured base.
+  * Summary: * Provides a standardized JavaScript boilerplate designed to bootstrap autonomous agent development and execution environments. * Implements a modular template structure intended to be forked for rapid deployment of custom agent behaviors. * Facilita
   * Tags: `agents`, `github-repo`, `javascript`
   * Source URL: <https://github.com/daimon111/daimon-template>
 
@@ -15643,8 +15648,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/daveebbelaar/ai-cookbook>
 
 * **[davila7/claude-code-templates](ai/agents/davila7-claude-code-templates.md)** (`template` | `useful` tier)
-  * Summary: * Provides an open-source registry and command-line interface for managing modular Claude Code components, including agents, custom commands, skills, hooks, and Model Context Protocols (MCPs). * Facilitates the distribution and integration of extensi
-  * Tags: `agents`, `anthropic`, `github-repo`, `python`, `workflows`
+  * Summary: * Open-source CLI and centralized registry designed for managing, sharing, and deploying modular Claude Code components including agents, commands, skills, and hooks. * Supports extensibility across the Anthropic Claude ecosystem via Model Context Pr
+  * Tags: `agents`, `anthropic`, `github-repo`, `python`
   * Source URL: <https://github.com/davila7/claude-code-templates>
 
 * **[daVinci-kernel: Co-Evolving Skill Selection, Summarization, and Utilization via RL for GPU Kernel Optimization](ai/agents/arxiv-2606-16497.md)** (`framework` | `useful` tier)
@@ -17389,11 +17394,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`
   * Source URL: <https://arxiv.org/abs/2606.17529>
 
-* **[Don't Ask Agents to Do Everything: Selective Agentic Reasoning for Single-Image 3D Indoor Scene Generation](ai/rag/arxiv-2606-08402.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2606.08402v4 Announce Type: replace-cross Abstract: Recent agentic scene generation frameworks often rely on holistic pipelines that ask agents to resolve multiple entangled factors at once, which limits their performance in complex real-world
-  * Tags: `agents`, `benchmark`
-  * Source URL: <https://arxiv.org/abs/2606.08402>
-
 * **[Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality](ai/agents/arxiv-2607-03691.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.03691v2 Announce Type: replace-cross Abstract: Coding agents, autonomous systems that use large language models (LLMs) to resolve software engineering tasks, rely on agent harness: a middleware layer in between a developer and a large lang
   * Tags: `agents`, `paper`
@@ -17773,7 +17773,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.03821>
 
 * **[duanyytop/agents-radar](ai/agents/duanyytop-agents-radar.md)** (`workflow` | `useful` tier)
-  * Summary: * Aggregates daily AI ecosystem digests across 10 distinct developer and research platforms, including GitHub, ArXiv, Hacker News, and HuggingFace. * Automatically generates and publishes bilingual (ZH/EN) intelligence reports via scheduled GitHub Ac
+  * Summary: * Aggregates daily AI ecosystem digests across 10 distinct developer and research platforms, including GitHub, ArXiv, Hacker News, and HuggingFace. * Automatically generates bilingual (ZH/EN) intelligence reports via scheduled GitHub Actions workflow
   * Tags: `agents`, `github-repo`, `hackernews`, `producthunt`, `scripts`, `typescript`, `workflows`
   * Source URL: <https://github.com/duanyytop/agents-radar>
 
@@ -17941,8 +17941,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.23722>
 
 * **[e2b-dev/awesome-ai-agents](ai/agents/e2b-dev-awesome-ai-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository cataloging autonomous AI agent frameworks, applications, and foundational architectures. * Serves as a centralized resource for developer tools utilizing LLMs, multi-agent systems, and automated code generation (e.g., AutoGPT, GP
-  * Tags: `agents`, `github-repo`, `models`, `openai`, `unknown`, `workflows`
+  * Summary: * Curated repository aggregating open-source AI autonomous agents, frameworks, and developer tools across various LLM architectures. * Features prominent agent implementations such as AutoGPT, BabyAGI, and GPT-Engineer designed for automated task exe
+  * Tags: `agents`, `github-repo`, `models`, `openai`, `unknown`
   * Source URL: <https://github.com/e2b-dev/awesome-ai-agents>
 
 * **[E2E-SWE: Benchmarking LLMs on Building Working Codebases from Scratch](ai/agents/arxiv-2609-38335.md)** (`framework` | `useful` tier)
@@ -17966,7 +17966,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.21439>
 
 * **[earendil-works/pi](ai/agents/earendil-works-pi.md)** (`api` | `useful` tier)
-  * Summary: * Implements a unified Large Language Model (LLM) API abstraction layer in TypeScript for standardized provider integration. * Features a built-in autonomous agent execution loop designed for iterative, multi-step problem-solving. * Provides dual-int
+  * Summary: * Implements a unified TypeScript-based API abstraction layer for multi-provider Large Language Model integrations. * Features a high-performance, asynchronous agent execution loop designed for autonomous task processing and tool orchestration. * Pro
   * Tags: `agents`, `github-repo`, `typescript`
   * Source URL: <https://github.com/earendil-works/pi>
 
@@ -19305,8 +19305,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.30818>
 
 * **[EvanThomasLuke/Awesome-AI-Hacking-Agents](ai/agents/evanthomasluke-awesome-ai-hacking-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Catalogs AI-driven agents specifically designed for offensive security operations. * Functions as a curated index of artificial intelligence applications within cybersecurity exploitation. * Compiles resources pertaining to AI-powered adversarial t
-  * Tags: `agents`, `github-repo`, `hackernews`, `unknown`
+  * Summary: * Curated repository cataloging autonomous AI agents designed for cybersecurity penetration testing and exploitation workflows. * Aggregates state-of-the-art frameworks capable of vulnerability discovery, automated reconnaissance, and exploit generat
+  * Tags: `agents`, `github-repo`, `unknown`, `workflows`
   * Source URL: <https://github.com/EvanThomasLuke/Awesome-AI-Hacking-Agents>
 
 * **[Even More Deception: Objective Misalignment in Mixed-Motive LLM Multi-Agent Systems](ai/agents/arxiv-2607-26120.md)** (`framework` | `useful` tier)
@@ -20284,11 +20284,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.02941v1 Announce Type: cross Abstract: Real-time conversational agents require speaker diarization that streams and runs on a CPU. Most systems apply an utterance-level speaker encoder to short, heavily overlapping chunks, which wastes com
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.02941>
-
-* **[FastKernels: Benchmarking GPU Kernel Generation in Production](ai/rag/arxiv-2605-23215.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2605.23215v3 Announce Type: replace-cross Abstract: LLM-based agents for GPU kernel generation are advancing rapidly, but the benchmarks they optimize against evaluate kernels in isolation, with synthetic inputs and weak baselines, rewarding sa
-  * Tags: `agents`, `anthropic`, `benchmark`
-  * Source URL: <https://arxiv.org/abs/2605.23215>
 
 * **[Fathom: Per-Query Read Depth for Sparse Decoding over Offloaded KV Caches](ai/agents/arxiv-2609-17652.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.17652v3 Announce Type: replace Abstract: When agentic sessions run to a million tokens with many sessions resident at once, the KV cache and the index that ranks it live in host memory, and the scan that ranks all n keys for a top-k step b
@@ -22580,8 +22575,8 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2106.04770v2 Announce Type: replace Abstract: We study parameter nonuniqueness in continuous-width depth-two fully connected neural networks. Our main contribution is a direct method for solving the neural-network equation $S[\gamma]=f$. Starti
   * Source URL: <https://arxiv.org/abs/2106.04770>
 
-* **[ghuntley/how-to-build-a-coding-agent](ai/agents/ghuntley-how-to-build-a-coding-agent.md)** (`tutorial` | `useful` tier)
-  * Summary: * Implements a workshop curriculum in Go for constructing autonomous software engineering agents akin to Roo Code, Cline, and Cursor. * Focuses on core agentic architectures including state management, tool execution loops, and Large Language Model i
+* **[ghuntley/how-to-build-a-coding-agent](ai/agents/ghuntley-how-to-build-a-coding-agent.md)** (`framework` | `useful` tier)
+  * Summary: * Provides a hands-on Go-based workshop framework for architecting autonomous AI coding agents from scratch, mirroring the functionality of modern IDE assistants like Cursor and Cline. * Implements core agentic primitives including LLM tool-use, cont
   * Tags: `agents`, `github-repo`, `go`
   * Source URL: <https://github.com/ghuntley/how-to-build-a-coding-agent>
 
@@ -22640,9 +22635,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://marketplace.atlassian.com/apps/1219592/github-for-atlassian>
 
-* **[github/awesome-copilot](ai/agents/github-awesome-copilot.md)** (`prompt` | `useful` tier)
-  * Summary: * Curates community-contributed configurations, instructions, agents, and skills optimized for GitHub Copilot. * Focuses on advanced prompt engineering, custom AI agent workflows, and specialized developer tooling. * Serves as a centralized, open-sou
-  * Tags: `agents`, `github-repo`, `javascript`, `workflows`
+* **[github/awesome-copilot](ai/agents/github-awesome-copilot.md)** (`framework` | `useful` tier)
+  * Summary: * Curated collection of community-contributed configurations, prompts, and instructions for optimizing GitHub Copilot workflows. * Extensible framework supporting custom AI agents, specialized skills, and advanced prompt engineering techniques. * Ope
+  * Tags: `agents`, `github-repo`, `hackernews`, `javascript`, `workflows`
   * Source URL: <https://github.com/github/awesome-copilot>
 
 * **[GitLake: Git-for-data for the agentic lakehouse](ai/agents/arxiv-2607-08319.md)** (`framework` | `useful` tier)
@@ -22794,8 +22789,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/google/adk-go>
 
 * **[GoogleCloudPlatform/agent-starter-pack](ai/agents/googlecloudplatform-agent-starter-pack.md)** (`template` | `essential` tier)
-  * Summary: * Provides production-ready templates for deploying generative AI agents to Google Cloud infrastructure with integrated CI/CD pipelines. * Incorporates built-in evaluation frameworks and MLOps/LLMOps observability tooling for monitoring agent perform
-  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`
+  * Summary: * Provides production-ready templates for deploying generative AI agents to Google Cloud infrastructure with integrated CI/CD pipelines. * Incorporates built-in evaluation frameworks and observability tooling tailored for LLMOps and MLOps workflows.
+  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`, `workflows`
   * Source URL: <https://github.com/GoogleCloudPlatform/agent-starter-pack>
 
 * **[Governance at the Boundary: How Agent Decomposition Degrades Policy Compliance](ai/agents/arxiv-2608-16055.md)** (`framework` | `useful` tier)
@@ -22854,8 +22849,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.26115>
 
 * **[gptme/gptme-agent-template](ai/agents/gptme-gptme-agent-template.md)** (`template` | `useful` tier)
-  * Summary: * Provides a standardized workspace template for deploying persistent, autonomous AI agents capable of executing development, research, and automation tasks. * Integrates with the `gptme` ecosystem to support advanced capabilities such as computer us
-  * Tags: `agents`, `anthropic`, `github-repo`, `python`, `scripts`
+  * Summary: * Provides a standardized workspace template for deploying persistent, autonomous agents via the `gptme` ecosystem. * Supports advanced AI workflows including software building, active learning, web research, and computer-use automation. * Incorporat
+  * Tags: `agents`, `anthropic`, `github-repo`, `python`, `scripts`, `workflows`
   * Source URL: <https://github.com/gptme/gptme-agent-template>
 
 * **[GPU-Enabled Large-Scale Optimization Using Randomized Linear Algebra](ai/research/arxiv-2609-08136.md)** (`framework` | `useful` tier)
@@ -23100,8 +23095,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.05337>
 
-* **[greensock/gsap-skills](ai/agents/greensock-gsap-skills.md)** (`framework` | `essential` tier)
-  * Summary: * Provides official AI coding agent skills and instructions for implementing the GreenSock Animation Platform (GSAP) correctly. * Encapsulates framework-specific best practices, optimal animation patterns, and advanced plugin usage guidelines. * Desi
+* **[greensock/gsap-skills](ai/agents/greensock-gsap-skills.md)** (`tool` | `essential` tier)
+  * Summary: * Provides specialized AI skill definitions designed to train coding agents on correct GreenSock Animation Platform (GSAP) syntax and usage. * Encapsulates official GSAP best practices, standard animation patterns, and proper plugin integration metho
   * Tags: `agents`, `animation`, `github-repo`, `unknown`
   * Source URL: <https://github.com/greensock/gsap-skills>
 
@@ -24079,7 +24074,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.06791>
 
 * **[HoangNguyen0403/agent-skills-standard](ai/agents/hoangnguyen0403-agent-skills-standard.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive collection of standardized agent skills and coding best practices tailored for various programming languages and software frameworks. * Integrates directly with AI coding assistants (such as Cursor rules) to enforce strict
+  * Summary: * Provides a structured collection of standardized agent skills and coding rules designed to enforce framework- and language-specific best practices in AI coding
   * Tags: `agents`, `frontend_ui`, `github-repo`, `typescript`
   * Source URL: <https://github.com/HoangNguyen0403/agent-skills-standard>
 
@@ -24164,7 +24159,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.02074>
 
 * **[hoodini/ai-agents-skills](ai/agents/hoodini-ai-agents-skills.md)** (`workflow` | `useful` tier)
-  * Summary: * Provides a curated collection of specialized skills designed for AI coding agents including Claude Code, GitHub Copilot, Cursor, and Windsurf. * Implemented primarily in Python to extend the automation and execution capabilities of developer-focuse
+  * Summary: * Curated repository of specialized capabilities and skills designed to extend the functionality of AI coding assistants including Claude Code, GitHub Copilot, Cursor, and Windsurf. * Developed and structured primarily using Python to provide modular
   * Tags: `agents`, `anthropic`, `github-repo`, `python`, `scripts`, `workflows`
   * Source URL: <https://github.com/hoodini/ai-agents-skills>
 
@@ -24497,9 +24492,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `hackernews`, `web-crawled`
   * Source URL: <https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication>
 
-* **[huangjia2019/ai-agents](ai/agents/huangjia2019-ai-agents.md)** (`tutorial` | `useful` tier)
-  * Summary: * Provides foundational, beginner-friendly Jupyter Notebook examples for building Large Language Model (LLM) based AI agents. * Serves as companion code for the book 《大模型应用开发 动手做AI Agent》 (Large Model Application Development: Hands-on AI Agents). * D
-  * Tags: `agents`, `github-repo`, `jupyter notebook`, `openai`, `workflows`
+* **[huangjia2019/ai-agents](ai/agents/huangjia2019-ai-agents.md)** (`workflow` | `useful` tier)
+  * Summary: * Provides foundational, beginner-oriented Jupyter Notebook implementations for building LLM-based autonomous AI agents. * Serves as a code companion for the technical publication *大模型应用开发 动手做AI Agent* (Large Model Application Development: Hands-on A
+  * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `openai`, `workflows`
   * Source URL: <https://github.com/huangjia2019/ai-agents>
 
 * **[Hugging Face · GitHub](ai/agents/hugging-face-github.md)** (`framework` | `useful` tier)
@@ -24852,9 +24847,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `hackernews`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.07775>
 
-* **[idosal/git-mcp](ai/agents/idosal-git-mcp.md)** (`tool` | `useful` tier)
-  * Summary: * Implements a remote Model Context Protocol (MCP) server designed to ground LLMs and AI agents in real GitHub repository contexts to eliminate code hallucinations. * Built using TypeScript to support agentic AI integrations across development enviro
-  * Tags: `agents`, `anthropic`, `github-repo`, `typescript`
+* **[idosal/git-mcp](ai/agents/idosal-git-mcp.md)** (`workflow` | `useful` tier)
+  * Summary: * Implements a remote Model Context Protocol (MCP) server designed to ground LLM coding agents in real-time GitHub repository states to eliminate hallucinated code. * Built using TypeScript to interface natively with AI coding assistants and agents s
+  * Tags: `agents`, `anthropic`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/idosal/git-mcp>
 
 * **[If LLMs Have Human-Like Attributes, Then So Does Age of Empires II](ai/agents/arxiv-2605-31514.md)** (`framework` | `useful` tier)
@@ -26062,7 +26057,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/jayta1314/awesome-ai-sre>
 
 * **[JCodesMore/ai-chrome-extension-template](ai/agents/jcodesmore-ai-chrome-extension-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an autonomous development loop utilizing AI agents for planning, building, iterative browser-based testing, packaging, and releasing Chrome extensions. * Targets the Manifest V3 (MV3) extension architecture with integrated support for mo
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
   * Tags: `agents`, `anthropic`, `github-repo`, `javascript`
   * Source URL: <https://github.com/JCodesMore/ai-chrome-extension-template>
 
@@ -26633,8 +26628,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2608.15579>
 
-* **[krishnaik06/Agentic-LanggraphCrash-course](ai/agents/krishnaik06-agentic-langgraphcrash-course.md)** (`dataset` | `useful` tier)
-  * Summary: * Implements stateful, multi-agent workflow orchestration utilizing LangGraph abstractions for cyclic graph execution. * Utilizes Jupyter Notebooks to demonstrate programmatic definition of nodes, conditional edges, and state management in agentic ar
+* **[krishnaik06/Agentic-LanggraphCrash-course](ai/agents/krishnaik06-agentic-langgraphcrash-course.md)** (`tutorial` | `useful` tier)
+  * Summary: * Implements stateful, multi-agent workflow orchestration using LangGraph primitives within Jupyter Notebooks. * Demonstrates deterministic graph construction featuring cyclical execution loops, conditional edge routing, and node-based state transiti
   * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `workflows`
   * Source URL: <https://github.com/krishnaik06/Agentic-LanggraphCrash-course>
 
@@ -26838,7 +26833,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/langchain-ai/langchain-skills>
 
 * **[langchain-ai/new-langgraphjs-project](ai/agents/langchain-ai-new-langgraphjs-project.md)** (`template` | `useful` tier)
-  * Summary: * Provides an empty TypeScript project template specifically structured for building LangGraph.js applications. * Standardizes initialization and configuration workflows for stateful, multi-actor agent architectures in JavaScript and TypeScript. * In
+  * Summary: * Provides a foundational TypeScript project template specifically configured for initializing new LangGraph.js applications. * Establishes a standardized directory structure and dependency baseline for building stateful, multi-actor agent workflows.
   * Tags: `agents`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/langchain-ai/new-langgraphjs-project>
 
@@ -26852,9 +26847,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `frontend_ui`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/langchain-ai/react-agent>
 
-* **[LangChain-OpenTutorial/LangChain-OpenTutorial](ai/agents/langchain-opentutorial-langchain-opentutorial.md)** (`framework` | `useful` tier)
-  * Summary: * Provides comprehensive, open-source Jupyter Notebook tutorials covering core LangChain framework concepts and components. * Includes dedicated implementation guides and practical examples for building advanced agentic workflows using LangGraph. * D
-  * Tags: `agents`, `github-repo`, `jupyter notebook`, `workflows`
+* **[LangChain-OpenTutorial/LangChain-OpenTutorial](ai/agents/langchain-opentutorial-langchain-opentutorial.md)** (`tutorial` | `useful` tier)
+  * Summary: * Comprehensive open-source educational repository featuring structured Jupyter Notebooks for
+  * Tags: `agents`, `github-repo`, `jupyter notebook`
   * Source URL: <https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial>
 
 * **[Langevin-Informed Transfer Learning: Replacing Target Samples by Black-Box Feedback](ai/research/arxiv-2610-01522.md)** (`framework` | `useful` tier)
@@ -28076,7 +28071,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.29559>
 
 * **[Leonxlnx/agentic-ai-prompt-research](ai/agents/leonxlnx-agentic-ai-prompt-research.md)** (`framework` | `useful` tier)
-  * Summary: * Reconstructs foundational system prompt patterns and behavioral instructions utilized by modern agentic AI coding assistants. * Analyzes multi-agent coordination strategies, workflow orchestration, and tool-use integration mechanisms. * Evaluates s
+  * Summary: * Reconstructs and analyzes proprietary system prompts and internal mechanics of advanced agentic AI coding assistants like Claude. * Details multi-agent coordination frameworks, task delegation patterns, and reasoning loops used for automated softwa
   * Tags: `agents`, `anthropic`, `github-repo`, `unknown`, `workflows`
   * Source URL: <https://github.com/Leonxlnx/agentic-ai-prompt-research>
 
@@ -29597,7 +29592,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.12918>
 
 * **[masumi-network/crewai-masumi-quickstart-template](ai/agents/masumi-network-crewai-masumi-quickstart-template.md)** (`template` | `useful` tier)
-  * Summary: * Integrates CrewAI multi-agent orchestration frameworks with Masumi Network infrastructure via a standardized Python template. * Facilitates rapid deployment of decentralized AI agent workflows using modular, role-based agent topologies. * Utilizes
+  * Summary: * Integrates the CrewAI multi-agent orchestration framework with the Masumi network protocol for decentralized AI workflows. * Provides a boilerplate Python repository designed for rapid prototyping and deployment of agentic applications. * Facilitat
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/masumi-network/crewai-masumi-quickstart-template>
 
@@ -30276,8 +30271,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.10333>
 
 * **[mergisi/awesome-openclaw-agents](ai/agents/mergisi-awesome-openclaw-agents.md)** (`template` | `essential` tier)
-  * Summary: * Provides 197 production-ready AI agent templates for OpenClaw spanning 24 distinct operational categories. * Utilizes `SOUL.md` configuration files to define agent behaviors, system prompts, and execution parameters. * Integrates multi-agent orches
-  * Tags: `agents`, `anthropic`, `github-repo`, `html`, `scripts`
+  * Summary: * Provides 197 production-ready AI agent templates configured via `SOUL.md` files across 24 distinct automation categories. * Integrates directly with the OpenClaw multi-agent execution environment, supporting containerized deployment via Docker. * U
+  * Tags: `agents`, `anthropic`, `github-repo`, `html`, `scripts`, `workflows`
   * Source URL: <https://github.com/mergisi/awesome-openclaw-agents>
 
 * **[MERID: Multimodal Exploration via Recursive Self-Improvement Agents for Major Depression Analysis](ai/agents/arxiv-2609-36235.md)** (`framework` | `useful` tier)
@@ -30421,8 +30416,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.06183>
 
 * **[microsoft/agentsleague](ai/agents/microsoft-agentsleague.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an e-sports-inspired competitive framework featuring live, automated agent-to-agent AI battles and asynchronous community challenges. * Utilizes a GitHub-based submission architecture to manage, test, and evaluate custom agent code again
-  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`
+  * Summary: * Implements an e-sports-inspired competitive framework for agentic AI featuring live battles and asynchronous community challenges. * Utilizes a GitHub-based submission workflow for evaluating and tracking agent performance. * Designed as a high-ene
+  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`, `workflows`
   * Source URL: <https://github.com/microsoft/agentsleague>
 
 * **[microsoft/playwright](ai/resources/microsoft-playwright.md)** (`api` | `useful` tier)
@@ -31286,7 +31281,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/msitarzewski/agency-agents>
 
 * **[msoedov/agentic_security](ai/agents/msoedov-agentic-security.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an agentic framework for automated LLM vulnerability scanning, red teaming, and security evaluation. * Provides fuzzing and jailbreak testing capabilities to assess the robustness of LLM guardrails and agent architectures. * Aggregates p
+  * Summary: * Implements an agent-driven framework for automated LLM vulnerability scanning, red teaming, and dynamic prompt fuzzer aggregation. * Evaluates AI system robustness against advanced attack vectors, including automated jailbreaks, prompt injection, a
   * Tags: `agents`, `benchmark`, `github-repo`, `python`
   * Source URL: <https://github.com/msoedov/agentic_security>
 
@@ -31301,12 +31296,12 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.37322>
 
 * **[muhammad-uzair-yasin/CrewAi_starter_template](ai/agents/muhammad-uzair-yasin-crewai-starter-template.md)** (`template` | `useful` tier)
-  * Summary: * Provides a foundational Python-based starter template specifically architected for the CrewAI multi-agent orchestration framework. * Facilitates rapid initialization of role-based autonomous agent workflows, task definitions, and sequential or hier
+  * Summary: * Provides a foundational Python project structure configured specifically for orchestrating multi-agent workflows using the CrewAI framework. * Implements modular agent and task definitions to streamline the instantiation of collaborative LLM pipeli
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/muhammad-uzair-yasin/CrewAi_starter_template>
 
 * **[MuhammadUsmanGM/claude-code-best-practices](ai/agents/muhammadusmangm-claude-code-best-practices.md)** (`template` | `useful` tier)
-  * Summary: * Establishes standardized `CLAUDE.md` templates and project setup configurations for Anthropic's Claude Code CLI. * Defines advanced multi-agent development workflows and integration patterns for Model Context Protocol (MCP) servers. * Implements to
+  * Summary: * Provides a comprehensive wiki and configuration templates for optimizing Claude Code CLI setups, including specialized `CLAUDE.md` structures. * Implements multi-agent orchestration patterns and Model Context Protocol (MCP) integrations to streamli
   * Tags: `agents`, `anthropic`, `github-repo`, `shell`, `workflows`
   * Source URL: <https://github.com/MuhammadUsmanGM/claude-code-best-practices>
 
@@ -31643,8 +31638,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2602.09222>
 
-* **[mvanhorn/clawdbot-skill-manus](ai/agents/mvanhorn-clawdbot-skill-manus.md)** (`workflow` | `useful` tier)
-  * Summary: * Integrates Manus AI agent capabilities into the OpenClaw ecosystem via a dedicated skill interface for autonomous task delegation. * Supports complex asynchronous execution workflows including web browsing, deep research, report generation, and aut
+* **[mvanhorn/clawdbot-skill-manus](ai/agents/mvanhorn-clawdbot-skill-manus.md)** (`template` | `useful` tier)
+  * Summary: * Implements an OpenClaw skill (`clawdbot-skill-manus`) designed to delegate complex autonomous workflows—including web research, data scraping, code generation, and report building—directly to Manus AI. * Provides built-in operational utilities enco
   * Tags: `agents`, `github-repo`, `scripts`, `shell`, `workflows`
   * Source URL: <https://github.com/mvanhorn/clawdbot-skill-manus>
 
@@ -32180,7 +32175,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.15831>
 
 * **[Nicolepcx/ai-agents-the-definitive-guide](ai/agents/nicolepcx-ai-agents-the-definitive-guide.md)** (`framework` | `useful` tier)
-  * Summary: * Curates a comprehensive educational resource utilizing Jupyter Notebooks to cover the architecture, design patterns, and implementation of AI agents and multi-agent systems. * Integrates foundational agent frameworks including LangChain and LangGra
+  * Summary: * Curates a comprehensive collection of Jupyter Notebooks dedicated to the architecture, implementation, and scaling of autonomous AI agents and multi-agent systems. * Covers critical production-grade topics including agent evaluation frameworks, sta
   * Tags: `agents`, `benchmark`, `github-repo`, `jupyter notebook`, `workflows`
   * Source URL: <https://github.com/Nicolepcx/ai-agents-the-definitive-guide>
 
@@ -32663,8 +32658,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.04524>
 
 * **[odsc2015/agentic-hackathon-template](ai/agents/odsc2015-agentic-hackathon-template.md)** (`template` | `useful` tier)
-  * Summary: * Standardized starter repository designed for the Agentic AI App Hackathon to streamline team project submissions and judging workflows. * Provides a pre-configured, reproducible environment specification to ensure consistency across development set
-  * Tags: `agents`, `github-repo`, `unknown`, `workflows`
+  * Summary: * Provides a standardized project scaffolding and directory layout optimized for rapid Agentic AI application development and hackathon submissions. * Includes a reproducible environment specification to ensure consistency across team development and
+  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`
   * Source URL: <https://github.com/odsc2015/agentic-hackathon-template>
 
 * **[OEIS Open: How many conjectures can language models turn into theorems?](ai/agents/arxiv-2608-11941.md)** (`framework` | `useful` tier)
@@ -33265,8 +33260,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.35799>
 
 * **[openai/mle-bench](ai/agents/openai-mle-bench.md)** (`benchmark` | `useful` tier)
-  * Summary: * Evaluates AI agent performance specifically on end-to-end machine learning engineering tasks, covering workflows from data preprocessing to model training and evaluation. * Implements a diverse suite of benchmark environments derived from real-worl
-  * Tags: `agents`, `benchmark`, `github-repo`, `openai`, `python`, `workflows`
+  * Summary: * Evaluates autonomous AI agent performance across a diverse suite of end-to-end machine learning engineering tasks, including data preprocessing, feature engineering, and model training. * Benchmarks agent capabilities using competition-style proble
+  * Tags: `agents`, `benchmark`, `github-repo`, `openai`, `python`
   * Source URL: <https://github.com/openai/mle-bench>
 
 * **[OpenAl4S: Code as Action, Science as Sessions](ai/agents/arxiv-2609-15096.md)** (`benchmark` | `useful` tier)
@@ -33325,8 +33320,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.21527>
 
 * **[OpenMontageInc/OpenMontage](ai/agents/openmontageinc-openmontage.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements an agentic video production system featuring 12 end-to-end pipelines driven by over 700 agent skill and production-knowledge files. * Integrates a modular architecture with more than 100 specialized tools for orchestration across LLMs, t
-  * Tags: `agents`, `anthropic`, `github-repo`, `openai`, `python`, `youtube`
+  * Summary: * Implements an agentic video production system integrating 12 distinct production pipelines driven by over 700 agent skill and production-knowledge files. * Orchestrates a toolchain exceeding 100 utilities, combining AI generation models (such as Fl
+  * Tags: `agents`, `anthropic`, `github-repo`, `openai`, `python`, `workflows`, `youtube`
   * Source URL: <https://github.com/OpenMontageInc/OpenMontage>
 
 * **[OpenMTB-Audit: Exposing Over-Refusal and Clinical Expert Perspectives in LLM-Based Molecular Tumor Board Safety Evaluation](ai/agents/arxiv-2610-01497.md)** (`framework` | `useful` tier)
@@ -33911,7 +33906,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2511.09057>
 
 * **[panaversity/langgraph-agents-template](ai/agents/panaversity-langgraph-agents-template.md)** (`template` | `useful` tier)
-  * Summary: * Provides a foundational Python-based starter architecture for orchestrating complex multi-agent systems using LangGraph. * Implements state management primitives designed to handle message passing and control flow between distributed agent nodes. *
+  * Summary: * Provides a foundational Python-based architecture utilizing LangGraph for orchestrating complex, multi-agent systems. * Implements state management primitives and graph-based workflow routing designed specifically for cooperative agent interactions
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/panaversity/langgraph-agents-template>
 
@@ -33925,9 +33920,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2612.05227>
 
-* **[Panniantong/Agent-Reach](ai/agents/panniantong-agent-reach.md)** (`api` | `useful` tier)
-  * Summary: * Provides zero-API-fee web scraping and search infrastructure via a unified CLI designed to equip AI agents with cross-platform data access. * Supports extraction from major platforms including Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHon
-  * Tags: `agents`, `anthropic`, `github-repo`, `python`, `reddit`, `scripts`, `youtube`
+* **[Panniantong/Agent-Reach](ai/agents/panniantong-agent-reach.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides a unified CLI and Model Context Protocol (MCP) infrastructure to equip AI agents with real-time access to major platforms (Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu) without requiring paid API keys. * Implements high-perf
+  * Tags: `agents`, `anthropic`, `github-repo`, `python`, `reddit`, `scripts`, `workflows`, `youtube`
   * Source URL: <https://github.com/Panniantong/Agent-Reach>
 
 * **[PANO: Parallel Latent Space Neural Operator for Solving PDEs](ai/research/arxiv-2611-22782.md)** (`benchmark` | `useful` tier)
@@ -34448,8 +34443,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2611.23936>
 
-* **[pguso/ai-agents-from-scratch](ai/agents/pguso-ai-agents-from-scratch.md)** (`framework` | `useful` tier)
-  * Summary: * Implements core AI agent architectures from scratch using JavaScript and local LLMs via `node-llama-cpp` to eliminate framework abstraction black boxes. * Demonstrates low-level implementation of the ReAct (Reason+Act) pattern for iterative decisio
+* **[pguso/ai-agents-from-scratch](ai/agents/pguso-ai-agents-from-scratch.md)** (`tutorial` | `useful` tier)
+  * Summary: * Implements custom AI agents from scratch in JavaScript utilizing local LLMs via `node-llama-cpp` to eliminate black-box abstractions. * Demonstrates core agentic architectures including stateful memory management and deterministic function calling.
   * Tags: `agents`, `frontend_ui`, `github-repo`, `javascript`, `meta-ai`, `models`
   * Source URL: <https://github.com/pguso/ai-agents-from-scratch>
 
@@ -34723,8 +34718,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2612.04935>
 
 * **[pingwu/crewai-similar-framework-finder-template](ai/agents/pingwu-crewai-similar-framework-finder-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements a Python-based template specifically designed for discovering and evaluating multi-agent orchestration frameworks analogous to CrewAI. * Provides a structured architectural baseline for comparative analysis of agentic workflow engines, t
-  * Tags: `agents`, `benchmark`, `github-repo`, `python`, `workflows`
+  * Summary: * Provides a Python-based template and scaffolding designed specifically for identifying and comparing multi-agent frameworks analogous to CrewAI. * Incorporates modular repository structures to facilitate automated framework benchmarking, capability
+  * Tags: `agents`, `benchmark`, `github-repo`, `python`
   * Source URL: <https://github.com/pingwu/crewai-similar-framework-finder-template>
 
 * **[PINNForge: Execution-Grounded Evolutionary Design of Physics-Informed Neural Networks for PDE Solving via Large Language Models](ai/agents/arxiv-2609-23023.md)** (`framework` | `useful` tier)
@@ -34896,8 +34891,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.13393>
 
 * **[plusai-solutions/ai-scrum-master-template](ai/agents/plusai-solutions-ai-scrum-master-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an autonomous software development team
-  * Tags: `agents`, `anthropic`, `github-repo`, `scripts`, `unknown`
+  * Summary: * Implements an autonomous software development team via GitHub Actions and Claude to orchestrate multi-agent workflows directly within a repository. * Automates the complete Scrum framework lifecycle, managing backlog items, sprint planning, and tas
+  * Tags: `agents`, `anthropic`, `github-repo`, `scripts`, `unknown`, `workflows`
   * Source URL: <https://github.com/plusai-solutions/ai-scrum-master-template>
 
 * **[Pluvio: Assembly Clone Search for Out-of-domain Architectures and Libraries through Transfer Learning and Conditional Variational Information Bottleneck](ai/agents/arxiv-2307-10631.md)** (`dataset` | `useful` tier)
@@ -35489,7 +35484,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.20342>
 
 * **[PrimeIntellect-ai/prime-agent](ai/agents/primeintellect-ai-prime-agent.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements a self-improving Recursive Language Model (RLM) architecture optimized for continuous adaptation in autonomous coding workflows. * Designed for long-running autonomous execution, maintaining state, context, and iterative task refinement
+  * Summary: * Implements a self-improving Recursive Language Model (RLM) agent architecture specifically optimized for complex coding workflows and long-running autonomous tasks. * Written in Rust to ensure high-performance execution, memory safety, and efficien
   * Tags: `agents`, `github-repo`, `rust`, `workflows`
   * Source URL: <https://github.com/PrimeIntellect-ai/prime-agent>
 
@@ -35904,8 +35899,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2406.12264>
 
 * **[ProjectRecon/awesome-ai-agents-security](ai/agents/projectrecon-awesome-ai-agents-security.md)** (`framework` | `useful` tier)
-  * Summary: * Curates a comprehensive, living ecosystem map focused specifically on the security, vulnerability assessment, and threat mitigation of autonomous AI agents. * Categorizes critical operational security domains including prompt injection defense, red
-  * Tags: `agents`, `github-repo`, `unknown`
+  * Summary: * Curates a comprehensive directory of tools, frameworks, and resources dedicated to AI agent cybersecurity and threat mitigation. * Categorizes critical security domains including runtime protection, prompt injection defense, red-teaming, sandboxing
+  * Tags: `agents`, `github-repo`, `unknown`, `workflows`
   * Source URL: <https://github.com/ProjectRecon/awesome-ai-agents-security>
 
 * **[PrologMCP: A Standardized Prolog Tool Interface for LLM Agents](ai/agents/arxiv-2606-14935.md)** (`framework` | `useful` tier)
@@ -38583,6 +38578,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2611.30555>
 
+* **[Robonomics/autonomous_agent_template](ai/agents/robonomics-autonomous-agent-template.md)** (`template` | `useful` tier)
+  * Summary: * Implements a modular autonomous agent architecture utilizing the Autonomous Intelligent Robot Agent (AIRA) framework for decentralized robotics. * Integrates Robot Operating System (ROS) nodes to handle inter-process communication and sensor-actuat
+  * Tags: `agents`, `github-repo`, `python`, `workflows`
+  * Source URL: <https://github.com/Robonomics/autonomous_agent_template>
+
 * **[RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization](ai/agents/arxiv-2611-32622.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.32622v1 Announce Type: cross Abstract: Collecting diverse real-world manipulation demonstrations is costly, motivating the use of simulation to augment existing demonstrations for robot policy learning. When objects, layouts, or robots cha
   * Tags: `agents`
@@ -39570,7 +39570,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.22233>
 
 * **[scaleapi/rsi-benchmark](ai/agents/scaleapi-rsi-benchmark.md)** (`framework` | `useful` tier)
-  * Summary: * Evaluates AI agent capabilities for advancing recursive self-improvement (RSI) and automated AI research and development (R&D). * Provides a standardized benchmarking framework implemented in Python to measure progress in agentic autonomy. * Tracks
+  * Summary: * Evaluates whether AI agents possess the capabilities required to independently advance artificial intelligence research and development (AI R&D). * Implements a benchmarking framework utilizing Python to test autonomous agent performance on complex
   * Tags: `agents`, `benchmark`, `github-repo`, `python`
   * Source URL: <https://github.com/scaleapi/rsi-benchmark>
 
@@ -40080,7 +40080,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.26791>
 
 * **[secret-mars/loop-starter-kit](ai/agents/secret-mars-loop-starter-kit.md)** (`template` | `useful` tier)
-  * Summary: * Implements a fork-ready, 10-phase perpetual autonomous agent execution cycle derived from over 166 production-tested iterations within the AIBTC ecosystem. * Features a self-updating prompt architecture that dynamically modifies agent behavior and
+  * Summary: * Implements a fork-ready, 10-phase perpetual execution cycle designed for autonomous agents within the AIBTC ecosystem. * Features a self-updating prompt architecture derived from empirical data across more than 166 production cycles. * Provides a s
   * Tags: `agents`, `github-repo`, `unknown`
   * Source URL: <https://github.com/secret-mars/loop-starter-kit>
 
@@ -40728,13 +40728,13 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.06084>
 
 * **[shanraisshan/claude-code-best-practice](ai/agents/shanraisshan-claude-code-best-practice.md)** (`prompt` | `useful` tier)
-  * Summary: * Establishes standardized agentic engineering workflows and prompt patterns to transition from unstructured "vibe coding" to deterministic, high-efficiency AI development using Claude Code. * Provides advanced command configurations, custom skill de
-  * Tags: `agents`, `anthropic`, `github-repo`, `hackernews`, `html`, `workflows`
+  * Summary: * Provides production-grade engineering methodologies and optimization strategies for Claude Code CLI agents, transitioning workflows from naive prompt generation to autonomous agentic execution. * Focuses on context window engineering, state managem
+  * Tags: `agents`, `anthropic`, `github-repo`, `html`, `workflows`
   * Source URL: <https://github.com/shanraisshan/claude-code-best-practice>
 
 * **[shanraisshan/codex-cli-best-practice](ai/agents/shanraisshan-codex-cli-best-practice.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements advanced agentic engineering workflows using Codex CLI through structured command patterns and lifecycle hooks. * Focuses on context engineering to optimize token utilization and maintain high-fidelity state across autonomous coding sess
-  * Tags: `agents`, `github-repo`, `openai`, `python`, `workflows`
+  * Summary: * Implements advanced agentic workflows and CLI-driven engineering patterns within the Codex ecosystem, transitioning from casual vibe coding to structured AI development. * Utilizes custom hook architectures and context engineering techniques to opt
+  * Tags: `agents`, `github-repo`, `hackernews`, `openai`, `python`, `workflows`
   * Source URL: <https://github.com/shanraisshan/codex-cli-best-practice>
 
 * **[Shape Operator PCA: Curvature-Aware Projections for Geometric Machine Learning](ai/rag/arxiv-2608-15313.md)** (`framework` | `useful` tier)
@@ -40906,7 +40906,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2507.14159>
 
 * **[sickn33/agentic-awesome-skills](ai/agents/sickn33-agentic-awesome-skills.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a curated library of over 3,000 reusable AI agent skills integrated with major developer tools including Claude Code, Codex, Cursor, and Gemini CLI. * Implements AAS Core to enable local catalog discovery, autonomous agent-owned skill sele
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
   * Tags: `agents`, `anthropic`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/sickn33/agentic-awesome-skills>
 
@@ -40921,7 +40921,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.14548>
 
 * **[sierra-research/tau2-bench](ai/agents/sierra-research-tau2-bench.md)** (`framework` | `useful` tier)
-  * Summary: * Evaluates LLM agents on complex, multi-turn tool use, environment interaction, and dynamic user simulation within real-world domains. * Models realistic user behaviors, intent revisions, and domain-specific constraints to test agent robustness beyo
+  * Summary: * Evaluates language model agents in complex, multi-turn tool-use environments that incorporate dynamic user interactions. * Provides standardized benchmarks across real-world domains to measure conversational agent reliability, tool execution accura
   * Tags: `agents`, `benchmark`, `github-repo`, `python`
   * Source URL: <https://github.com/sierra-research/tau2-bench>
 
@@ -41516,8 +41516,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://flags-sdk.dev>
 
 * **[slavakurilyak/awesome-ai-agents](ai/agents/slavakurilyak-awesome-ai-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Curated, open-source repository featuring over 300 agentic AI resources, frameworks, and tools. * Aggregates diverse documentation and implementations centered around autonomous agent architectures. * Maintained primarily using the Go programming l
-  * Tags: `agents`, `github-repo`, `go`
+  * Summary: * Curated repository containing over 300 technical resources, frameworks, and tools dedicated to agentic artificial intelligence. * Aggregates documentation, implementations, and architectural patterns specifically focused on autonomous AI agents. *
+  * Tags: `agents`, `github-repo`, `go`, `hackernews`, `workflows`
   * Source URL: <https://github.com/slavakurilyak/awesome-ai-agents>
 
 * **[SLED: Sensor SLicing from Edge to Datacenter](ai/agents/arxiv-2611-21937.md)** (`framework` | `useful` tier)
@@ -41630,8 +41630,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2606.15762>
 
-* **[snyk/agent-scan](ai/agents/snyk-agent-scan.md)** (`framework` | `useful` tier)
-  * Summary: * Specialized security scanner designed to audit autonomous AI agents, Model Context Protocol (MCP) servers, and agentic skills for vulnerabilities. * Implements static and dynamic analysis checks tailored to mitigate risks unique to LLM orchestratio
+* **[snyk/agent-scan](ai/agents/snyk-agent-scan.md)** (`workflow` | `useful` tier)
+  * Summary: * Provides automated vulnerability assessment and security scanning specifically targeted at AI agents, Model Context Protocol (MCP) servers, and agent skills. * Implements static and dynamic analysis checks to detect misconfigurations, privilege esc
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/snyk/agent-scan>
 
@@ -42681,8 +42681,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2607.10795>
 
-* **[steel-dev/awesome-web-agents](ai/agents/steel-dev-awesome-web-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Curated collection of frameworks, tools, and benchmarks designed for developing and evaluating autonomous AI web agents. * Focuses on browser automation, Large Language Model (LLM) integration, and web-based execution environments. * Serves as a ce
+* **[steel-dev/awesome-web-agents](ai/agents/steel-dev-awesome-web-agents.md)** (`benchmark` | `useful` tier)
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
   * Tags: `agents`, `benchmark`, `github-repo`, `python`, `scripts`
   * Source URL: <https://github.com/steel-dev/awesome-web-agents>
 
@@ -42931,7 +42931,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.24237>
 
 * **[strnad/CrewAI-Studio](ai/agents/strnad-crewai-studio.md)** (`workflow` | `useful` tier)
-  * Summary: * Provides a no-code, multi-platform Streamlit-based graphical user interface for orchestrating, managing, and executing CrewAI agents and tasks. * Features integrated environment management supporting both Conda and standard Python virtual environme
+  * Summary: * Provides a multi-platform, Streamlit-based graphical user interface for zero-code orchestration and execution of CrewAI agents and tasks. * Supports isolated Python runtime execution through seamless integration with Conda and standard virtual envi
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/strnad/CrewAI-Studio>
 
@@ -45040,17 +45040,17 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2508.12480>
 
 * **[The-Pocket/PocketFlow-Template-Python](ai/agents/the-pocket-pocketflow-template-python.md)** (`template` | `useful` tier)
-  * Summary: * Provides a standardized Python project template specifically engineered for agentic coding workflows within the Pocket Flow ecosystem. * Integrates modular repository architecture designed to support automated code generation, execution, and agenti
+  * Summary: * Provides a standardized Python project template specifically engineered for agentic coding workflows using the Pocket Flow architecture. * Facilitates automated, LLM-driven software development through predefined structural conventions and modular
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/The-Pocket/PocketFlow-Template-Python>
 
 * **[The-Swarm-Corporation/Multi-Agent-Template-App](ai/agents/the-swarm-corporation-multi-agent-template-app.md)** (`template` | `useful` tier)
-  * Summary: * Provides a lightweight, high-performance bootstrap architecture specifically optimized for deploying multi-agent LLM systems and complex agentic workflows. * Integrates robust testing and observability frameworks (AgentOps) natively into the templa
+  * Summary: * Provides a minimalist and high-performance bootstrapping template specifically engineered for deploying multi-agent LLM applications. * Integrates foundational agentic ecosystems and frameworks including AutoGen, CrewAI, LangChain, and Swarms for m
   * Tags: `agents`, `github-repo`, `shell`, `workflows`
   * Source URL: <https://github.com/The-Swarm-Corporation/Multi-Agent-Template-App>
 
-* **[TheAgentCompany/TheAgentCompany](ai/agents/theagentcompany-theagentcompany.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a comprehensive benchmark environment designed to evaluate AI agents on complex, multi-step software engineering and organizational workflows within a simulated company. * Features diverse, realistic tasks spanning enterprise software de
+* **[TheAgentCompany/TheAgentCompany](ai/agents/theagentcompany-theagentcompany.md)** (`framework` | `useful` tier)
+  * Summary: * Evaluates AI agents within a comprehensive, simulated software company environment featuring realistic end-to-end tasks. * Implements multi-modal benchmarking capabilities specifically designed for software engineering and enterprise workflows. * U
   * Tags: `agents`, `benchmark`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/TheAgentCompany/TheAgentCompany>
 
@@ -45227,9 +45227,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2608.10402>
 
-* **[TIGER-AI-Lab/ClawBench](ai/agents/tiger-ai-lab-clawbench.md)** (`dataset` | `useful` tier)
-  * Summary: * Evaluates LLM-based browser agents on practical, real-world daily web automation tasks. * Implements a comprehensive benchmarking suite utilizing Chrome extension architecture for browser interaction. * Measures agentic execution capabilities acros
-  * Tags: `agents`, `benchmark`, `dataset`, `github-repo`, `python`, `scripts`, `workflows`
+* **[TIGER-AI-Lab/ClawBench](ai/agents/tiger-ai-lab-clawbench.md)** (`framework` | `useful` tier)
+  * Summary: * Evaluates browser-based AI agents on complex, real-world everyday tasks using Python and Chrome automation. * Provides a standardized dataset and framework for benchmarking the performance and execution accuracy of LLM-driven web agents. * Measures
+  * Tags: `agents`, `benchmark`, `dataset`, `github-repo`, `python`, `scripts`
   * Source URL: <https://github.com/TIGER-AI-Lab/ClawBench>
 
 * **[Tight Majorizations and Convergence Rates of Nuclear Norm Minimization IRLS](ai/research/arxiv-2608-23765.md)** (`framework` | `useful` tier)
@@ -46451,8 +46451,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.10054>
 
 * **[transitive-bullshit/agentic](ai/agents/transitive-bullshit-agentic.md)** (`framework` | `useful` tier)
-  * Summary: * Bridges standard programmatic APIs and the Model Context Protocol (MCP) to enable seamless tool calling for AI agents and Large Language Models. * Provides native support for monetized and paid API endpoints directly within the MCP agentic workflow
-  * Tags: `agents`, `github-repo`, `openai`, `typescript`, `workflows`
+  * Summary: * Exposes existing programmatic APIs as monetized Model Context Protocol (MCP) endpoints to facilitate direct AI-driven financial transactions. * Implements a TypeScript-based architecture tailored for seamless integration with modern LLM providers a
+  * Tags: `agents`, `github-repo`, `openai`, `typescript`
   * Source URL: <https://github.com/transitive-bullshit/agentic>
 
 * **[Translating finite-domain integer constraint models to CP/SMT/ILP/PB/SAT solvers with CPMpy](ai/research/arxiv-2608-15143.md)** (`framework` | `useful` tier)
@@ -46873,8 +46873,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2512.10835>
 
 * **[uber/ADR](ai/agents/uber-adr.md)** (`prompt` | `useful` tier)
-  * Summary: * Provides runtime observability and security benchmarking specifically designed to secure enterprise AI agents and LLM deployments. * Implements automated threat detection mechanisms against attack vectors such as prompt injection and malicious Mode
-  * Tags: `agents`, `anthropic`, `benchmark`, `github-repo`, `python`, `reddit`, `workflows`
+  * Summary: * Provides comprehensive observability and threat detection mechanisms specifically designed to secure enterprise AI agents and Large Language Models (LLMs). * Incorporates security benchmarking tools to evaluate vulnerabilities such as prompt inject
+  * Tags: `agents`, `anthropic`, `benchmark`, `github-repo`, `python`, `reddit`
   * Source URL: <https://github.com/uber/ADR>
 
 * **[UC-PSRO: Utility-Conditioned Policy-Space Response Oracles with a Communication-Dropout Curriculum for Game-Theoretic Course-of-Action Generation in Adversarial Swarms](ai/agents/arxiv-2608-15372.md)** (`benchmark` | `useful` tier)
@@ -47566,9 +47566,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `typescript`
   * Source URL: <https://github.com/vercel-labs/skills>
 
-* **[vercel/ai](ai/agents/vercel-ai.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a unified TypeScript/JavaScript abstraction layer for interacting with multiple LLM providers (OpenAI, Anthropic, Google Gemini) via a standardized API. * Integrates native support for building interactive generative UI components and auto
-  * Tags: `agents`, `anthropic`, `frontend_ui`, `github-repo`, `openai`, `typescript`
+* **[vercel/ai](ai/agents/vercel-ai.md)** (`workflow` | `useful` tier)
+  * Summary: * Provides a unified TypeScript/JavaScript interface and standard abstractions for integrating multiple LLM providers (OpenAI, Anthropic, Gemini) into frontend and backend applications. * Features specialized hooks and utilities for building responsi
+  * Tags: `agents`, `anthropic`, `frontend_ui`, `github-repo`, `openai`, `typescript`, `workflows`
   * Source URL: <https://github.com/vercel/ai>
 
 * **[VeriCUA: Verification as Agentic Exploration for Computer-Using Agents](ai/agents/arxiv-2610-40578.md)** (`framework` | `useful` tier)
@@ -47882,14 +47882,9 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.29640>
 
 * **[viktoriasemaan/multi-agent](ai/agents/viktoriasemaan-multi-agent.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements interactive Jupyter Notebook examples demonstrating architectural patterns for AI multi-agent orchestration and collaborative problem-solving. * Showcases decentralized and hierarchical agent communication workflows designed for complex,
+  * Summary: * Implements educational Jupyter Notebook-based examples demonstrating collaborative AI multi-agent orchestration patterns and workflows. * Provides practical implementations of distributed agent communication, task decomposition, and specialized rol
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `workflows`
   * Source URL: <https://github.com/viktoriasemaan/multi-agent>
-
-* **[vin67/crewai_docker](ai/agents/vin67-crewai-docker.md)** (`template` | `useful` tier)
-  * Summary: * Provides a Dockerfile template specifically configured for containerizing Python-based CrewAI multi-agent applications. * Standardizes environment setup and dependency management for reproducible CrewAI deployments. * Streamlines local development
-  * Tags: `agents`, `github-repo`, `python`, `workflows`
-  * Source URL: <https://github.com/vin67/crewai_docker>
 
 * **[Virtual Sensing to Enable Real-Time Monitoring of Inaccessible Locations & Unmeasurable Parameters](ai/research/arxiv-2412-00107.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2412.00107v3 Announce Type: replace-cross Abstract: Real-time monitoring of safety-critical interior states is an open problem across energy, environmental and industrial systems where direct instrumentation is infeasible. Approaches based on g
@@ -48077,7 +48072,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.05780>
 
 * **[vonzosten/awesome-LangGraph](ai/agents/vonzosten-awesome-langgraph.md)** (`template` | `useful` tier)
-  * Summary: * Curated index of the LangChain and LangGraph ecosystem, focusing on concepts, projects, tools, templates, and guides for LLM and multi-agent application development. * Serves as a comprehensive resource repository for JavaScript-based implementatio
+  * Summary: * Curated index of the LangChain and LangGraph ecosystem, encompassing architectures, templates, and developer tooling for LLM applications. * Focuses heavily on multi-agent system design patterns, state management, and orchestration workflows. * Pro
   * Tags: `agents`, `github-repo`, `javascript`, `workflows`
   * Source URL: <https://github.com/vonzosten/awesome-LangGraph>
 
@@ -48192,7 +48187,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.17556>
 
 * **[wassim249/fastapi-langgraph-agent-production-ready-template](ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md)** (`template` | `essential` tier)
-  * Summary: * Implements a production-ready architectural template combining FastAPI for high-performance asynchronous API routing with LangGraph for deterministic, stateful multi-agent orchestration. * Features native support for persistent memory management, e
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
   * Tags: `agents`, `github-repo`, `python`
   * Source URL: <https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template>
 
@@ -49749,7 +49744,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.09996>
 
 * **[whobot-ai/awesome-voice-agents](ai/agents/whobot-ai-awesome-voice-agents.md)** (`framework` | `useful` tier)
-  * Summary: * A curated meta-resource for voice AI agent development, detailing frameworks, tools, and best practices. * Encompasses core voice AI modalities: STT, TTS, VAD, voice cloning/conversion, recognition, and synthesis. * Focuses on real-time conversatio
+  * Summary: * Curates open-source frameworks, tools, and best practices for developing real-time voice AI agents and conversational assistants. * Highlights foundational pipeline components including Speech-to-Text (STT), Text-to-Speech (TTS), and Voice Activity
   * Tags: `agents`, `github-repo`, `unknown`
   * Source URL: <https://github.com/whobot-ai/awesome-voice-agents>
 
@@ -50235,9 +50230,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2601.04426>
 
-* **[xindoo/agentic-design-patterns](ai/agents/xindoo-agentic-design-patterns.md)** (`tutorial` | `useful` tier)
-  * Summary: * Provides a comprehensive Chinese translation and localized adaptation of Google's foundational guide on agentic design patterns. * Systematically outlines architectural paradigms, workflows, and optimization strategies for deploying reliable autono
-  * Tags: `agents`, `github-repo`, `html`, `workflows`, `youtube`
+* **[xindoo/agentic-design-patterns](ai/agents/xindoo-agentic-design-patterns.md)** (`tool` | `useful` tier)
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
+  * Tags: `agents`, `github-repo`, `html`
   * Source URL: <https://github.com/xindoo/agentic-design-patterns>
 
 * **[XMedFusion: A Knowledge-Guided Multimodal Perception and Reasoning Framework for Autonomous Medical Systems](ai/agents/arxiv-2606-14766.md)** (`framework` | `useful` tier)
@@ -50305,6 +50300,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `paper`
   * Source URL: <https://arxiv.org/abs/2610.01097>
 
+* **[yzfly/awesome-context-engineering](ai/agents/yzfly-awesome-context-engineering.md)** (`prompt` | `useful` tier)
+  * Summary: * Curated repository aggregating resources, research papers, tools, and methodologies dedicated to context engineering for Large Language Models and AI agents. * Focuses on advanced prompt engineering techniques and context window optimization strate
+  * Tags: `agents`, `anthropic`, `github-repo`, `hackernews`, `paper`, `unknown`, `workflows`
+  * Source URL: <https://github.com/yzfly/awesome-context-engineering>
+
 * **[yzfly/awesome-voice-agents](ai/agents/yzfly-awesome-voice-agents.md)** (`framework` | `useful` tier)
   * Summary: * Curates frameworks, tools, and best practices for voice AI agent development. * Encompasses core voice processing technologies: STT, TTS, VAD, voice cloning, and synthesis. * Focuses on real-time conversational AI and voice assistant architectures.
   * Tags: `agents`, `github-repo`, `hackernews`, `unknown`
@@ -50316,7 +50316,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/zahere-dev/openai-agents-sdk-tutorial>
 
 * **[zapier/AutomationBench](ai/agents/zapier-automationbench.md)** (`framework` | `useful` tier)
-  * Summary: * Evaluates LLM-based AI agents on complex, realistic multi-step business workflows modeled after Zapier integrations. * Provides a Python-based benchmarking framework designed for rigorous evaluation of agentic task completion and tool-use capabilit
+  * Summary: * Evaluates AI agents on realistic, multi-step business automation workflows using Zapier integrations. * Provides a standardized benchmarking framework for assessing Large Language Model (LLM) performance in tool use and task execution. * Implements
   * Tags: `agents`, `benchmark`, `github-repo`, `python`, `reddit`, `scripts`, `workflows`
   * Source URL: <https://github.com/zapier/AutomationBench>
 
@@ -50598,11 +50598,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.17110v1 Announce Type: cross Abstract: AI-assisted research leaves instructions, computations, artifact revisions and checks whose relationships matter when another researcher receives the work. We present AIPOCH Open-Science, an open-sour
   * Source URL: <https://arxiv.org/abs/2610.17110>
 
-* **[alfredodeza/azure-rag](ai/rag/alfredodeza-azure-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Python within the Azure ecosystem. * Integrates Azure-based cloud services for scalable document retrieval and LLM context augmentation. * Provides a functional reference architec
-  * Tags: `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/alfredodeza/azure-rag>
-
 * **[Align AI to Dynamic Human-AI Workflows](ai/research/arxiv-2607-14240.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.14240v2 Announce Type: replace Abstract: Current alignment approaches typically focus on emulating human behavior using static representations of human preferences, failing to capture the dynamic, context-dependent nature of real-world hum
   * Tags: `paper`, `workflows`
@@ -50637,10 +50632,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `paper`
   * Source URL: <https://arxiv.org/abs/2608.12351>
 
-* **[bakrianoo/mini-rag](ai/rag/bakrianoo-mini-rag.md)** (`benchmark` | `essential` tier)
-  * Summary: * Implements a modular, step-by-step educational architecture designed to teach production-ready Retrieval-Augmented Generation (RAG) system design. * Exposes core application logic through a high-performance FastAPI backend tailored for Generative A
-  * Tags: `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/bakrianoo/mini-rag>
+* **[aws-samples/amazon-bedrock-samples](ai/rag/aws-samples-amazon-bedrock-samples.md)** (`framework` | `useful` tier)
+  * Summary: * Provides comprehensive Jupyter Notebook implementations and code samples for integrating and invoking all foundational models available on the Amazon Bedrock service. * Includes practical architectures and code patterns for advanced generative AI w
+  * Tags: `github-repo`, `jupyter notebook`, `rag`, `workflows`
+  * Source URL: <https://github.com/aws-samples/amazon-bedrock-samples>
 
 * **[bbPress.org](ai/rag/bbpress-org.md)** (`tutorial` | `useful` tier)
   * Summary: - **Lightweight Forum Software**: bbPress is a lightweight forum plugin for WordPress, offering asynchronous discussion, user profiles, subscriptions, and moderation tools while maintaining performance and simplicity. - **Integration & Multisite Supp
@@ -50707,6 +50702,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2603.08459>
 
+* **[datarobot-community/datarobot-agent-templates](ai/rag/datarobot-community-datarobot-agent-templates.md)** (`template` | `useful` tier)
+  * Summary: * Provides Python-based templates for orchestrating agentic AI workflows integrating the DataRobot platform. * Supports popular LLM orchestration and agent frameworks including CrewAI, LangGraph, and LlamaIndex. * Designed for building, managing, and
+  * Tags: `agents`, `github-repo`, `meta-ai`, `models`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/datarobot-community/datarobot-agent-templates>
+
 * **[DeceptionAnalyser: A Web-Based AI Tool for Performing Structured Deception Analysis with Argumentation Schemes and LLMs](ai/research/arxiv-2609-24369.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.24369v1 Announce Type: cross Abstract: Deception plays a central role in Intelligence operations, yet it remains difficult to analyse systematically without expert knowledge of reasoning patterns and cognitive manipulation. In computationa
   * Tags: `benchmark`, `paper`
@@ -50745,11 +50745,6 @@ All resources are linked to their local vault paths and preserve original source
 * **[Education-centered critical policy analysis of AI: Ghana's AI strategy as a case](ai/research/arxiv-2608-16910.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.16910v1 Announce Type: cross Abstract: National AI strategies increasingly guide governance, workforce development, innovation, and competitiveness, but less is known about how they frame education as a sector with pedagogical, cultural, e
   * Source URL: <https://arxiv.org/abs/2608.16910>
-
-* **[enescingoz/awesome-n8n-templates](ai/rag/enescingoz-awesome-n8n-templates.md)** (`template` | `essential` tier)
-  * Summary: * Curates over 280 free, production-ready n8n workflow automation templates spanning communication platforms, developer tools, and cloud storage services. * Features advanced architectures including autonomous AI agents, Retrieval-Augmented Generatio
-  * Tags: `agents`, `github-repo`, `openai`, `rag`, `scripts`, `unknown`, `workflows`
-  * Source URL: <https://github.com/enescingoz/awesome-n8n-templates>
 
 * **[Ensemble Feature Selection and Harris Hawks Optimization for Explainable Mental Health Risk Prediction in Female Sex Workers](ai/research/arxiv-2606-24047.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.24047v1 Announce Type: new Abstract: One of the significant mental health issues affecting female sex workers (FSWs) is mental disorders, especially depression. Exposure to violence, stigma, and economic hardship further increases their ps
@@ -50913,11 +50908,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `hackernews`, `rag`, `reddit`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://kotlinlang.org>
 
-* **[KruxAI/ragbuilder](ai/rag/kruxai-ragbuilder.md)** (`framework` | `essential` tier)
-  * Summary: * Provides an automated experimentation framework to benchmark and determine optimal RAG configurations across diverse embedding models, chunking strategies, and vector databases. * Facilitates comparative evaluation of retrieval and generation perfo
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/KruxAI/ragbuilder>
-
 * **[langchain-ai/langgraphjs](ai/rag/langchain-ai-langgraphjs.md)** (`framework` | `useful` tier)
   * Summary: - **Graph-Based Agent Framework**: LangGraphJS enables the construction of resilient language agents using graph-based architectures, facilitating complex workflows and state management. - **TypeScript Implementation**: Built in TypeScript, it levera
   * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
@@ -50958,6 +50948,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `anthropic`, `hackernews`, `reddit`, `web-crawled`
   * Source URL: <https://github.com/mintlify>
 
+* **[mongodb-developer/GenAI-Showcase](ai/rag/mongodb-developer-genai-showcase.md)** (`framework` | `useful` tier)
+  * Summary: * Comprehensive repository of Jupyter Notebooks demonstrating generative AI workflows built natively on MongoDB Atlas, including vector search and memory management. * Implements foundational RAG pipelines and autonomous AI agent architectures utiliz
+  * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `reddit`, `workflows`
+  * Source URL: <https://github.com/mongodb-developer/GenAI-Showcase>
+
 * **[Natural Language Programming: Rethinking Language, Memory, and Cognition in the Era of Generative AI](ai/research/arxiv-2611-23106.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.23106v1 Announce Type: cross Abstract: Generative Artificial Intelligence is transforming the role of natural language in computational systems. In classical Natural Language Processing (NLP), language was treated as an object of computati
   * Tags: `hackernews`, `paper`, `workflows`
@@ -50985,11 +50980,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.04030v1 Announce Type: cross Abstract: Generative artificial intelligence (AI) has transformed text-to-image synthesis, yet its ability to represent specialized engineering domains remains largely unexplored. As an exmaple in nuclear engin
   * Tags: `dataset`, `frontend_ui`, `hackernews`, `models`
   * Source URL: <https://arxiv.org/abs/2608.04030>
-
-* **[NVIDIA/workbench-example-hybrid-rag](ai/rag/nvidia-workbench-example-hybrid-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a hybrid Retrieval-Augmented Generation (RAG) pipeline optimized for execution within the NVIDIA AI Workbench environment. * Combines sparse and dense retrieval methodologies to maximize contextual precision and relevance for domain-spec
-  * Tags: `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/NVIDIA/workbench-example-hybrid-rag>
 
 * **[On a joint simultaneous learning of relevant feature subsets and subspaces in regression-like problems](ai/research/arxiv-2607-28080.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.28080v2 Announce Type: replace-cross Abstract: We extend a recently introduced Entropy-Optimal Manifold Clustering (EOMC) to allow for a joint simultaneous identification of subsets and subspaces of relevant features in nonstationary and n
@@ -51120,6 +51110,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/shivayapandey/product-doc-crewai>
 
+* **[Shubhamsaboo/awesome-llm-apps](ai/rag/shubhamsaboo-awesome-llm-apps.md)** (`benchmark` | `essential` tier)
+  * Summary: * Curated, open-source repository featuring 100+ implementations of LLM-based applications, including autonomous AI agents and Retrieval-Augmented Generation (RAG) systems. * Provides production-ready patterns for agent skills, orchestration, and adv
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/Shubhamsaboo/awesome-llm-apps>
+
 * **[Speechify: Text to Speech & Voice Typing AI Assistant | 60M+ Users](ai/resources/speechify-text-to-speech-voice-typing-ai-assistant.md)** (`tutorial` | `useful` tier)
   * Summary: - **Multi-Platform Voice AI Integration**: Speechify offers cross-platform voice AI capabilities via web app, Chrome/Edge extensions, iOS, Android, macOS, and Windows, enabling text-to-speech (TTS), voice dictation, and AI-powered summarization acros
   * Tags: `anthropic`, `hackernews`, `openai`, `producthunt`, `reddit`, `web-crawled`, `youtube`
@@ -51187,11 +51182,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **AI Integration Challenges**: The article highlights the growing complexity and potential distractions introduced by AI tools in development workflows, leading to reduced productivity and increased cognitive load. - **Focus Degradation**: Emphasiz
   * Tags: `hackernews`, `rag`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <http://timkadlec.com>
-
-* **[topoteretes/awesome-ai-memory](ai/rag/topoteretes-awesome-ai-memory.md)** (`framework` | `useful` tier)
-  * Summary: * Curated collection of open-source AI memory management systems, architectures, and retrieval-augmented generation (RAG) frameworks designed for persistent agent state. * Categorizes developer tools focused on extending context windows, vector datab
-  * Tags: `agents`, `github-repo`, `html`, `rag`
-  * Source URL: <https://github.com/topoteretes/awesome-ai-memory>
 
 * **[Twilio Events](ai/rag/twilio-events.md)** (`benchmark` | `useful` tier)
   * Summary: - **ROI & Scalability Metrics**: Twilio’s Conversational AI report highlights key ROI metrics and benchmarks for scaling AI-driven customer engagement, emphasizing cost-effective personalization and productivity gains without requiring full tech stac
@@ -57559,6 +57549,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `hackernews`, `models`, `paper`, `rag`, `workflows`, `youtube`
   * Source URL: <https://arxiv.org/abs/2608.12144>
 
+* **[adongwanai/AgentGuide](ai/rag/adongwanai-agentguide.md)** (`tutorial` | `useful` tier)
+  * Summary: * Comprehensive technical guide covering AI agent architectures, agent harnesses, context engineering, and advanced RAG implementation methodologies. * Deep dives into cutting-edge paradigms including Agentic Reinforcement Learning (Agentic RL), Grap
+  * Tags: `agents`, `anthropic`, `github-repo`, `hackernews`, `mdx`, `rag`, `workflows`
+  * Source URL: <https://github.com/adongwanai/AgentGuide>
+
 * **[Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought](ai/research/arxiv-2612-07018.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2612.07018v1 Announce Type: cross Abstract: Accurate Oracle Bone Inscriptions (OBI) interpretation often involves progressive visual focusing and contextual reasoning, characteristics commonly observed in expert workflows. While recent Multimod
   * Tags: `dataset`, `workflows`
@@ -57799,6 +57794,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.38754>
 
+* **[Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](ai/community/alpoge-claims-proofs-for-abc-vojta-and-other-major.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by magoghm. Score: 532, Comments: 498. Original Link: https://twitter.com/__alpoge__/status/2130080183470411888
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://twitter.com/__alpoge__/status/2130080183470411888>
+
 * **[AME: A Multi-Type Contributor Attribution Framework in Generative AI Markets](ai/research/arxiv-2606-16075.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.16075v2 Announce Type: replace Abstract: Generative AI enables value creation through multi-stage collaboration among heterogeneous contributors, including training data, base models, fine-tuning behaviors, and prompts. However, how to fai
   * Tags: `models`, `paper`, `workflows`
@@ -57894,6 +57894,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `reddit`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://antora.org>
 
+* **[apecloud/ApeRAG](ai/rag/apecloud-aperag.md)** (`benchmark` | `essential` tier)
+  * Summary: * Implements a production-ready GraphRAG architecture featuring multi-modal indexing and hybrid search capabilities for enterprise knowledge bases. * Integrates AI agents with Model Context Protocol (MCP) support for advanced context engineering and
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/apecloud/ApeRAG>
+
 * **[API Overview | OpenAI API Reference](ai/rag/api-overview-openai-api-reference.md)** (`tutorial` | `useful` tier)
   * Summary: - **API Surface Selection**: OpenAI API offers three primary surfaces: **Responses** (for direct model interactions, tool use, and multi-modal inputs), **Realtime API** (for low-latency audio/voice via WebRTC/WebSocket/SIP), and **Administration** (f
   * Tags: `agents`, `models`, `openai`, `rag`, `reddit`, `web-crawled`, `workflows`
@@ -57975,7 +57980,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://www.aseprite.org/docs/basics>
 
 * **[Ask HN: Is AI "Skill" Irrelevant?](ai/community/ask-hn-is-ai-skill-irrelevant.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by nonethewiser. Score: 185, Comments: 166. Original Link: None
+  * Summary: Hacker News story by nonethewiser. Score: 441, Comments: 395. Original Link: None
   * Tags: `ai`, `hackernews`
   * Source URL: <https://news.ycombinator.com/item?id=50796504>
 
@@ -58124,6 +58129,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `frontend_ui`, `hackernews`, `producthunt`, `rag`, `scripts`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <http://6pillars.ai/>
 
+* **[Azure-Samples/azure-openai-rag-workshop-template](ai/rag/azure-samples-azure-openai-rag-workshop-template.md)** (`template` | `useful` tier)
+  * Summary: * Provides a TypeScript-based template for deploying custom ChatGPT instances using Retrieval-Augmented Generation (RAG) on Azure OpenAI. * Integrates Azure AI Search and Azure OpenAI Service to enable context-aware grounding and document retrieval w
+  * Tags: `github-repo`, `openai`, `rag`, `typescript`, `workflows`
+  * Source URL: <https://github.com/Azure-Samples/azure-openai-rag-workshop-template>
+
 * **[Azure/azure-search-vector-samples](ai/rag/azure-azure-search-vector-samples.md)** (`benchmark` | `useful` tier)
   * Summary: - **Repository Overview**: Provides Jupyter Notebook samples demonstrating vector search capabilities in Azure AI Search, leveraging embeddings for semantic retrieval. - **Technical Scope**: Covers integration with Azure Cognitive Search, including i
   * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`, `workflows`
@@ -58133,11 +58143,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.11232v1 Announce Type: cross Abstract: Evaluating LLM coding agents in algorithmic trading is difficult because static benchmarks risk data contamination and numerical backtest outputs require ground truth from actual code execution. We pr
   * Tags: `agents`, `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.11232>
-
-* **[bangoc123/retrieval-backend-with-rag](ai/rag/bangoc123-retrieval-backend-with-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements Retrieval-Augmented Generation (RAG) architecture specifically optimized for the Vietnamese language and its distinct tokenization and linguistic nuances. * Provides a Python-based backend designed for efficient document retrieval, index
-  * Tags: `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/bangoc123/retrieval-backend-with-rag>
 
 * **[BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents](ai/rag/arxiv-2612-04538.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomousl
@@ -58554,6 +58559,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `workflows`, `youtube`
   * Source URL: <https://arxiv.org/abs/2509.15236>
 
+* **[chaoql/rag-best-practices](ai/rag/chaoql-rag-best-practices.md)** (`benchmark` | `useful` tier)
+  * Summary: * Compiles comprehensive architectural patterns and deployment strategies for Retrieval-Augmented Generation (RAG) systems leveraging Large Language Models. * Provides Python-based implementations focusing on optimizing retrieval pipelines, embedding
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/chaoql/rag-best-practices>
+
 * **[Characterizing Large Language Model Agentic Workflows: A Study on N8n Ecosystem](ai/rag/arxiv-2606-29116.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.29116v2 Announce Type: replace Abstract: Large Language Models (LLMs) are rapidly being adopted in low-code and no-code automation platforms, where non-expert users design workflows that combine natural language understanding with external
   * Tags: `agents`, `paper`, `rag`, `scripts`, `workflows`
@@ -58704,11 +58714,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `creative_dev`, `dataset`, `hackernews`, `paper`, `rag`, `reddit`, `scripts`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://cloud.google.com/sdk>
 
-* **[cloudflare/agentic-inbox](ai/rag/cloudflare-agentic-inbox.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements a fully self-hosted email client and autonomous AI agent executed entirely within the serverless Cloudflare Workers runtime. * Built with TypeScript, leveraging Cloudflare's edge primitives for low-latency routing, state management, and
-  * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
-  * Source URL: <https://github.com/cloudflare/agentic-inbox>
-
 * **[cloudflare/mcp](ai/resources/cloudflare-mcp.md)** (`mcp-server` | `useful` tier)
   * Summary: - **TypeScript-based MCP server** providing programmatic access to Cloudflare's API for managing Cloudflare Workers and other Cloudflare services. - **Enables automation** of Cloudflare infrastructure via the MCP (Model Context Protocol) for AI-drive
   * Tags: `github-repo`, `scripts`, `typescript`, `workflows`
@@ -58789,11 +58794,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `reddit`, `web-crawled`, `workflows`
   * Source URL: <https://jupyterbook.org/>
 
-* **[Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository](ai/rag/community-dreams-foundation-agentic-rag-chatbot-hackathon-agentic-rag-chatbot-te.md)** (`template` | `useful` tier)
-  * Summary: * Serves as a Python-based template repository specifically configured for building agentic Retrieval-Augmented Generation (RAG) chatbots during hackathons. * Facilitates advanced multi-agent orchestration and dynamic retrieval workflows leveraging m
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository>
-
 * **[Compass: Prostate Cancer Detection Needs Multi-View Context](ai/research/arxiv-2607-06919.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.06919v1 Announce Type: cross Abstract: Artificial intelligence (AI) analysis of micro-ultrasound ($\mu$US) has shown promise for prostate cancer (PCa) detection. However, most existing AI methods focus on the analysis of single $\mu$US ima
   * Tags: `dataset`, `workflows`, `youtube`
@@ -58814,8 +58814,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`, `models`, `rag`, `scripts`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.33665>
 
-* **[ConardLi/garden-skills](ai/rag/conardli-garden-skills.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a modular AI agent skills framework in JavaScript, supporting core capabilities such as web design, knowledge retrieval (RAG), and image generation (GPT-Image-2). * Designed for seamless integration with prominent LLM ecosystems includin
+* **[ConardLi/garden-skills](ai/rag/conardli-garden-skills.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a modular collection of extensible AI agent capabilities designed for platforms like Claude and GPT models, focusing on task-specific primitives. * Integrates specialized functional domains including automated web design workflows, conte
   * Tags: `agents`, `anthropic`, `github-repo`, `javascript`, `rag`, `workflows`
   * Source URL: <https://github.com/ConardLi/garden-skills>
 
@@ -58959,11 +58959,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/crewAIInc/crewAI>
 
-* **[Critical Vulnerability Chain in TeamViewer Clients](ai/community/critical-vulnerability-chain-in-teamviewer-clients.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by gaybees. Score: 525, Comments: 144. Original Link: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
-  * Tags: `ai`, `hackernews`, `reddit`
-  * Source URL: <https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017>
-
 * **[Cross-Lingual Clinical Annotation Projection as Constrained Text Generation: A Six-Language Study](ai/research/arxiv-2609-11450.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.11450v1 Announce Type: cross Abstract: Background: To determine whether cross-lingual clinical annotation projection can be formulated as a text-preserving, document-level generative task that produces verifiable character-level annotation
   * Tags: `benchmark`, `dataset`, `models`, `workflows`
@@ -59054,25 +59049,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `meta-ai`, `mistral`, `models`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2603.26164>
 
-* **[datarobot-community/datarobot-agent-templates](ai/rag/datarobot-community-datarobot-agent-templates.md)** (`template` | `useful` tier)
-  * Summary: * Provides multi-agent workflow templates integrating the DataRobot platform with orchestration frameworks including CrewAI, LangGraph, and LlamaIndex. * Utilizes Python for implementing domain-specific Large Language Model (LLM) agents and automated
-  * Tags: `agents`, `github-repo`, `meta-ai`, `models`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/datarobot-community/datarobot-agent-templates>
-
-* **[datawhalechina/hello-agents](ai/rag/datawhalechina-hello-agents.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides a comprehensive, from-scratch Python tutorial for understanding and implementing Large Language Model (LLM) agents and architectural principles. * Covers advanced agentic design patterns, integrating Retrieval-Augmented Generation (RAG) pi
-  * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/datawhalechina/hello-agents>
-
 * **[daveshap/OpenAI_Agent_Swarm](ai/rag/daveshap-openai-agent-swarm.md)** (`framework` | `useful` tier)
   * Summary: * Implements a Hierarchical Autonomous Agent Swarm (HAAS) framework leveraging OpenAI architectures for decentralized, multi-agent task execution. * Utilizes Python-based orchestration logic to coordinate asynchronous agent interactions, communicatio
   * Tags: `agents`, `github-repo`, `openai`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/daveshap/OpenAI_Agent_Swarm>
-
-* **[DavidZWZ/Awesome-Deep-Research](ai/rag/davidzwz-awesome-deep-research.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository for agentic deep research resources, highlighted by the ACL 2026 KnowFM framework. * Focuses on advanced technical domains including agentic retrieval-augmented generation (RAG), reasoning agents, and autonomous search agents pow
-  * Tags: `agents`, `github-repo`, `hackernews`, `rag`, `unknown`, `workflows`
-  * Source URL: <https://github.com/DavidZWZ/Awesome-Deep-Research>
 
 * **[Davinci-Tool: Scaling Agentic Tool-Use Supervision with Verifiable Executable Environments](ai/rag/arxiv-2610-16867.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.16867v1 Announce Type: cross Abstract: Reliable agentic tool use requires training data that pair diverse multi-step workflows with executable evidence that the requested outcomes were achieved. Scaling either trajectory coverage or verifi
@@ -59129,8 +59109,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.22555>
 
-* **[deepseek-ai/dsh-superagent-prototype](ai/rag/deepseek-ai-dsh-superagent-prototype.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a TypeScript-based prototype architecture designed to advance the autonomy and coordination capabilities of LLM-driven superagent systems. * Provides modular orchestration frameworks for handling complex, multi-step agent workflows and a
+* **[deepseek-ai/dsh-superagent-prototype](ai/rag/deepseek-ai-dsh-superagent-prototype.md)** (`workflow` | `useful` tier)
+  * Summary: * Implements an autonomous agent prototype leveraging TypeScript for scalable and distributed multi-agent task execution and orchestration. * Features advanced reasoning loops and dynamic tool-use capabilities to reduce human intervention in complex
   * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
   * Source URL: <https://github.com/deepseek-ai/dsh-superagent-prototype>
 
@@ -59545,7 +59525,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://www.elastic.co/elasticsearch/>
 
 * **[elder-plinius/T3MP3ST](ai/rag/elder-plinius-t3mp3st.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements an autonomous multi-agent offensive security meta-harness for automated red teaming workflows. * Leverages coordinated LLM-driven agents to execute complex penetration testing and vulnerability assessment phases. * Built entirely in Type
+  * Summary: * Implements an autonomous multi-agent meta-harness designed specifically for offensive security operations and automated red teaming workflows. * Leverages distributed agent architectures written in TypeScript to execute complex, multi-step cyberatt
   * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
   * Source URL: <https://github.com/elder-plinius/T3MP3ST>
 
@@ -59559,13 +59539,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.27889>
 
-* **[elizaOS/eliza](ai/rag/elizaos-eliza.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an open-source, TypeScript-based agentic operating system designed for autonomous AI swarms, multi-platform chatbots, and RAG architectures. * Features a modular plugin system that natively integrates with communication channels includin
-  * Tags: `agents`, `github-repo`, `rag`, `scripts`, `typescript`, `workflows`, `youtube`
-  * Source URL: <https://github.com/elizaOS/eliza>
-
-* **[emarco177/langgraph-course](ai/rag/emarco177-langgraph-course.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a hands-on repository for constructing production-grade Large Language Model (LLM) agents using LangGraph and LangChain. * Implements advanced orchestration patterns including Agentic RAG, ReAct reasoning loops, and multi-step reflection w
+* **[emarco177/langgraph-course](ai/rag/emarco177-langgraph-course.md)** (`dataset` | `useful` tier)
+  * Summary: * Implements production-grade LLM agent architectures utilizing LangGraph, LangChain, and advanced orchestration patterns. * Features hands-on implementations of Agentic RAG systems for context-aware, dynamic information retrieval. * Incorporates det
   * Tags: `agents`, `frontend_ui`, `github-repo`, `rag`, `unknown`, `workflows`
   * Source URL: <https://github.com/emarco177/langgraph-course>
 
@@ -59573,6 +59548,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.18122v1 Announce Type: new Abstract: Embedded machine learning moves inference from cloud services to resource-constrained devices that must acquire data, preprocess signals, run a model, and act within tight limits on memory, energy, and
   * Tags: `benchmark`, `models`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2606.18122>
+
+* **[enescingoz/awesome-n8n-templates](ai/rag/enescingoz-awesome-n8n-templates.md)** (`template` | `useful` tier)
+  * Summary: * Provides over 280 open-source, ready-to-use workflow automation templates designed for the self-hosted n8n low-code platform. * Includes specialized integration blueprints for enterprise SaaS platforms, messaging APIs (Slack, Telegram, Discord, Wha
+  * Tags: `agents`, `github-repo`, `openai`, `rag`, `scripts`, `unknown`, `workflows`
+  * Source URL: <https://github.com/enescingoz/awesome-n8n-templates>
 
 * **[EngTrace: A Symbolic Benchmark for Verifiable Process Supervision of Engineering Reasoning](ai/research/arxiv-2511-01650.md)** (`template` | `useful` tier)
   * Summary: arXiv:2511.01650v3 Announce Type: replace-cross Abstract: Large Language Models (LLMs) are increasingly entering specialized, safety-critical engineering workflows governed by strict quantitative standards and immutable physical laws, making rigorous
@@ -59590,7 +59570,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.23258>
 
 * **[eosphoros-ai/DB-GPT](ai/rag/eosphoros-ai-db-gpt.md)** (`framework` | `useful` tier)
-  * Summary: * Open-source framework for building secure, controlled data agents and Large Language Model (LLM) applications centered around enterprise databases. * Implements advanced Retrieval-Augmented Generation (RAG) and multi-agent orchestration paradigms t
+  * Summary: * Implements an open-source framework for building controlled data agents and Large Language Model (LLM) applications natively integrated with enterprise databases. * Features advanced Retrieval-Augmented Generation (RAG) capabilities, ensuring secur
   * Tags: `agents`, `github-repo`, `models`, `openai`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/eosphoros-ai/DB-GPT>
 
@@ -59964,6 +59944,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.25114>
 
+* **[FlowiseAI/Flowise](ai/rag/flowiseai-flowise.md)** (`prompt` | `useful` tier)
+  * Summary: * Provides a low-code, visual interface built with React and TypeScript for orchestrating Large Language Model (LLM) workflows and multi-agent systems. * Integrates natively with LangChain to abstract complex programmatic chains, memory management, a
+  * Tags: `agents`, `frontend_ui`, `github-repo`, `openai`, `rag`, `scripts`, `typescript`, `workflows`
+  * Source URL: <https://github.com/FlowiseAI/Flowise>
+
 * **[Fly.io Status](ai/rag/fly-io-status.md)** (`tutorial` | `useful` tier)
   * Summary: - Fly.io's status page provides real-time incident notifications via email, SMS (100+ country codes supported), Slack, and webhooks, with OTP-based verification for security. - Recent incidents include app-not-found errors (Aug 9, 2026) due to Corros
   * Tags: `rag`, `web-crawled`, `workflows`
@@ -59993,11 +59978,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2404.06294v2 Announce Type: replace-cross Abstract: Super-Resolution (SR) is a time-hallowed image processing problem that aims to improve the quality of a Low-Resolution (LR) sample up to the standard of its High-Resolution (HR) counterpart. W
   * Tags: `benchmark`, `dataset`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2404.06294>
-
-* **[Fosowl/agenticSeek](ai/rag/fosowl-agenticseek.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements a fully local, autonomous agent architecture capable of reasoning, web browsing, and code execution without external API dependencies. * Integrates DeepSeek-R1 and compatible local large language models to eliminate recurring subscriptio
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/Fosowl/agenticSeek>
 
 * **[Foundation Agents Meet Agentic Deep Research: Evidence-Grounded Clinical Code Forecasting](ai/rag/arxiv-2608-17075.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.17075v1 Announce Type: cross Abstract: Next-encounter ICD forecasting predicts which standardized diagnosis codes will be documented at a future visit from the longitudinal record available beforehand. The task is prospective and multi-lab
@@ -60050,8 +60030,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.29814>
 
 * **[freddy-schuetz/n8n-claw](ai/rag/freddy-schuetz-n8n-claw.md)** (`template` | `useful` tier)
-  * Summary: * Implements an OpenClaw-inspired autonomous multi-agent framework orchestrated entirely within n8n, featuring expert agents capable of delegating tasks to specialized sub-agents. * Integrates adaptive Retrieval-Augmented Generation (RAG) powered by
-  * Tags: `agents`, `github-repo`, `rag`, `shell`, `workflows`
+  * Summary: * Implements an OpenClaw-inspired autonomous multi-agent architecture executed entirely within n8n, featuring hierarchical expert agents capable of delegating tasks to specialized sub-agents. * Incorporates adaptive Retrieval-Augmented Generation (RA
+  * Tags: `agents`, `github-repo`, `rag`, `scripts`, `shell`, `workflows`
   * Source URL: <https://github.com/freddy-schuetz/n8n-claw>
 
 * **[FreeEvolve: Learning to Evolve Beyond Fixed Loops](ai/rag/arxiv-2610-09197.md)** (`framework` | `useful` tier)
@@ -60464,11 +60444,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `animation`, `benchmark`, `hackernews`, `models`, `producthunt`, `rag`, `reddit`, `threejs`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://docs.godotengine.org/>
 
-* **[gomate-community/awesome-papers-for-rag](ai/rag/gomate-community-awesome-papers-for-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Curated collection of academic literature and resources dedicated to Retrieval-Augmented Generation (RAG) architectures and optimization techniques. * Structured repository cataloging state-of-the-art methodologies for enhancing Large Language Mode
-  * Tags: `github-repo`, `hackernews`, `paper`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/gomate-community/awesome-papers-for-rag>
-
 * **[Google AI Studio](ai/resources/google-ai-studio.md)** (`prompt` | `useful` tier)
   * Summary: - **Cloud-based IDE**: Google AI Studio is a web-based integrated development environment (IDE) designed for building, testing, and deploying AI models, particularly large language models (LLMs), with minimal setup. - **Model Access & Customization**
   * Tags: `dataset`, `models`, `web-crawled`, `workflows`
@@ -60515,7 +60490,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/google-gemini/gemini-cli>
 
 * **[google-gemini/gemini-fullstack-langgraph-quickstart](ai/rag/google-gemini-gemini-fullstack-langgraph-quickstart.md)** (`template` | `useful` tier)
-  * Summary: * Integrates Gemini 2.5 models with LangGraph to orchestrate stateful, multi-agent full-stack application workflows. * Provides a complete architectural template utilizing Jupyter Notebooks for rapid prototyping and deployment of LLM-driven agents. *
+  * Summary: * Implements full-stack agent architectures leveraging Gemini 2.5 and LangGraph for complex, stateful LLM workflows. * Provides a complete development template integrating backend graph orchestration with frontend application interfaces. * Utilizes t
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart>
 
@@ -60704,10 +60679,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.02746>
 
-* **[hllqkb/Spring-AI-Ailibaba-Best-Practices](ai/rag/hllqkb-spring-ai-ailibaba-best-practices.md)** (`dataset` | `useful` tier)
-  * Summary: * Implements a personal knowledge base AI QA system using Spring AI Alibaba, featuring Server-Sent Events (SSE) streaming and historical message management. * Integrates advanced retrieval-augmented generation (RAG) pipelines leveraging vector databa
-  * Tags: `agents`, `github-repo`, `java`, `rag`, `workflows`
-  * Source URL: <https://github.com/hllqkb/Spring-AI-Ailibaba-Best-Practices>
+* **[HKUDS/DeepTutor](ai/rag/hkuds-deeptutor.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a lifelong personalized tutoring architecture utilizing multi-agent systems and retrieval-augmented generation (RAG) for adaptive, interactive learning. * Features advanced capabilities including deep research workflows, CLI tooling, and
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/HKUDS/DeepTutor>
+
+* **[HKUDS/MiniRAG](ai/rag/hkuds-minirag.md)** (`prompt` | `useful` tier)
+  * Summary: * Streamlines Retrieval-Augmented Generation (RAG) pipelines specifically for lightweight, open-source Large Language Models to reduce system complexity and deployment overhead. * Optimizes end-to-end RAG workflows, balancing retrieval precision and
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/HKUDS/MiniRAG>
 
 * **[Home - Google Developers Blog](ai/rag/home-google-developers-blog.md)** (`mcp-server` | `useful` tier)
   * Summary: - **Agent Plugins 1.0.0**: Vendor-neutral specification (backed by Google, Amazon, Microsoft) for packaging Agent Skills and MCP servers into portable units via standardized `plugin.json` manifests and fixed directory layouts, eliminating multi-wrapp
@@ -60864,24 +60844,29 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `workflows`
   * Source URL: <https://arxiv.org/abs/2610.02954>
 
+* **[IBM/mt-rag-benchmark](ai/rag/ibm-mt-rag-benchmark.md)** (`framework` | `useful` tier)
+  * Summary: * Evaluates multi-turn Retrieval-Augmented Generation (RAG) pipelines across complex, conversational question-answering workflows. * Implements automated benchmarking metrics to measure context retention, relevance, and factuality over extended dialo
+  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/IBM/mt-rag-benchmark>
+
 * **[ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models](ai/research/arxiv-2606-11722.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2606.11722v3 Announce Type: replace-cross Abstract: Finding human-interpretable directions in language-model activations is important for understanding and controlling model behavior. These directions are usually discovered through indirect lea
   * Tags: `benchmark`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2606.11722>
 
-* **[IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md)** (`template` | `useful` tier)
-  * Summary: * Implements a foundational Retrieval-Augmented Generation (RAG) pipeline workflow tailored for educational assignments using Python. * Designed as a GitHub Classroom template repository to facilitate automated distribution and submission of student
+* **[IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a foundational Retrieval-Augmented Generation (RAG) pipeline workflow utilizing Python. * Designed as an educational assignment repository via GitHub Classroom for coursework on RAG systems. * Focuses on orchestrating document retrieval
   * Tags: `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow>
 
-* **[IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag2-hw02-workflow.md)** (`template` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) workflow as part of an educational assignment for classroom instruction. * Developed entirely in Python, focusing on search-augmented LLM pipelines and workflow orchestration. * Utilizes a template-
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
+* **[IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag2-hw02-workflow.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) workflow as part of an educational coding assignment using Python. * Utilizes a classroom-based repository structure designed for automated grading and version-controlled submission of RAG pipeline
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow>
 
 * **[IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag3-hw03-workflow.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements advanced Retrieval-Augmented Generation (RAG) workflow pipelines as part of an educational assignment repository. * Utilizes Python for orchestrating data ingestion, vector retrieval, and Large Language Model generation tasks. * Designed
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
+  * Summary: * Implements an educational assignment workflow focused on Retrieval-Augmented Generation (RAG) architectures using Python. * Utilizes GitHub Classroom infrastructure for automated assignment distribution, tracking, and version-controlled submission
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow>
 
 * **[IDP AutoOpt: Agent-Driven Optimization of Document Processing Pipeline Configurations](ai/rag/arxiv-2607-26075.md)** (`framework` | `useful` tier)
@@ -60958,6 +60943,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.16784v1 Announce Type: cross Abstract: Generating and editing presentation slides requires models to combine accurate text rendering, instruction following, visual grounding, aesthetic design, and precise editing within one canvas. Existin
   * Tags: `benchmark`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.16784>
+
+* **[infranodus/crewai-infranodus-templates](ai/rag/infranodus-crewai-infranodus-templates.md)** (`template` | `useful` tier)
+  * Summary: * Integrates CrewAI multi-agent frameworks with the InfraNodus API to facilitate advanced knowledge graph generation and text network analysis. * Implements specialized Python-based templates designed to structure agent workflows around topological t
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/infranodus/crewai-infranodus-templates>
 
 * **[Ingestion Admin Guide : Stack Overflow Support](ai/rag/ingestion-admin-guide-stack-overflow-support.md)** (`tutorial` | `useful` tier)
   * Summary: - **Ingestion Configuration**: Enabled via **Admin settings > INGESTION > Enable Ingestion**, allowing file uploads (manual/API) and AI-driven content transformation into Q&A pairs (knowledge objects), with a default quota of **100 objects/month** (e
@@ -61115,8 +61105,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.16465>
 
 * **[jamwithai/production-agentic-rag-course](ai/rag/jamwithai-production-agentic-rag-course.md)** (`framework` | `useful` tier)
-  * Summary: * Implements production-grade Retrieval-Augmented Generation (RAG) architectures leveraging agentic workflows in Python. * Integrates multi-agent orchestration frameworks for dynamic query decomposition, context refinement, and iterative validation l
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Summary: * Implements advanced agentic Retrieval-Augmented Generation (RAG) pipelines designed for enterprise production environments using Python. * Integrates autonomous agent workflows to dynamically handle query routing, multi-step reasoning, and iterativ
+  * Tags: `agents`, `benchmark`, `github-repo`, `hackernews`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/jamwithai/production-agentic-rag-course>
 
 * **[JANUS: Synthesizing Cross-Layer Defenses Against Web Deserialization Attacks](ai/rag/arxiv-2610-35532.md)** (`framework` | `useful` tier)
@@ -61210,7 +61200,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://help.turnitin.com/known-issues.htm>
 
 * **[krishnaik06/RAG-Tutorials](ai/rag/krishnaik06-rag-tutorials.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides end-to-end Jupyter Notebook tutorials covering Retrieval-Augmented Generation (RAG) pipelines using Python. * Implements document loading, text chunking, embedding generation, and vector database integration for large language models. * De
+  * Summary: * Provides hands-on Jupyter Notebook tutorials implementing Retrieval-Augmented Generation (RAG) architectures. * Demonstrates integration pipelines connecting large language models with external vector databases and retrieval mechanisms. * Serves as
   * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/krishnaik06/RAG-Tutorials>
 
@@ -61245,13 +61235,13 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/langchain-ai/langgraph-swarm-py>
 
 * **[langchain-ai/rag-research-agent-template](ai/rag/langchain-ai-rag-research-agent-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture using the LangChain ecosystem for automated research workflows. * Provides a modular template designed for orchestrating multi-step query generation, document retrieval, and sy
+  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture utilizing LangChain for automated information retrieval and synthesis. * Designed as an extensible template for orchestrating multi-step research workflows using Large Language
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/langchain-ai/rag-research-agent-template>
 
 * **[langchain-ai/retrieval-agent-template](ai/rag/langchain-ai-retrieval-agent-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements a retrieval-augmented generation (RAG) agent architecture using LangGraph and Python. * Designed as an extensible template for orchestrating multi-step retrieval, evaluation, and generation loops. * Facilitates integration with LangChain
-  * Tags: `agents`, `benchmark`, `github-repo`, `python`, `rag`, `workflows`
+  * Summary: * Implements a stateful retrieval agent architecture utilizing Python and the LangGraph framework for advanced workflow orchestration. * Provides a standardized template structure designed for rapid deployment of context-aware, RAG-based (Retrieval-A
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/langchain-ai/retrieval-agent-template>
 
 * **[Langfuse](ai/rag/langfuse.md)** (`framework` | `useful` tier)
@@ -61669,6 +61659,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.36761>
 
+* **[malonge/RaGOO](ai/rag/malonge-ragoo.md)** (`workflow` | `useful` tier)
+  * Summary: * Implements genome scaffolding and ordering algorithms using high-density linkage maps or reference genomes. * Deprecated in favor of its successor, RagTag, for improved algorithmic performance and ongoing maintenance. * Developed in Python specific
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/malonge/RaGOO>
+
 * **[Man, Machine, and Masterpiece: Artistic Ownership in the AI Era](ai/research/arxiv-2607-15027.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.15027v1 Announce Type: new Abstract: The integration of AI-driven systems in creative work has sparked debates among artists and legal communities about notions of ownership. Yet there remains little consensus on how ownership should be de
   * Tags: `hackernews`, `workflows`
@@ -61685,8 +61680,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.25675>
 
 * **[MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials](ai/rag/marktechpost-ai-media-inc-ai-agents-projects-tutorials.md)** (`framework` | `useful` tier)
-  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
-  * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
+  * Summary: * Implements multi-agent orchestration patterns focusing on autonomous cooperation, role specialization, and collaborative problem-solving workflows. * Incorporates advanced cognitive architectures featuring persistent memory layers, dynamic task pla
+  * Tags: `agents`, `frontend_ui`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials>
 
 * **[martinfowler.com](ai/resources/martinfowler-com.md)** (`tutorial` | `useful` tier)
@@ -61830,14 +61825,9 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://developer.microsoft.com>
 
 * **[microsoft/ai-agents-for-beginners](ai/rag/microsoft-ai-agents-for-beginners.md)** (`framework` | `useful` tier)
-  * Summary: * Provides an 18-lesson curriculum utilizing Jupyter Notebooks to teach foundational concepts and implementation paradigms for building generative AI agents. * Covers advanced agentic architectures, including multi-agent systems via AutoGen, Semantic
+  * Summary: * Provides an 18-lesson curriculum utilizing Jupyter Notebooks to teach foundational concepts and implementation strategies for building generative AI agents. * Covers advanced agentic architectures and workflows, including agentic retrieval-augmente
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/microsoft/ai-agents-for-beginners>
-
-* **[microsoft/promptflow-rag-project-template](ai/rag/microsoft-promptflow-rag-project-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an end-to-end Retrieval-Augmented Generation (RAG) pipeline workflow utilizing Microsoft Promptflow for development, experimentation, and deployment lifecycle management. * Integrates multiple vector and relational database backends, spe
-  * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
-  * Source URL: <https://github.com/microsoft/promptflow-rag-project-template>
 
 * **[MILP-Evo: Closed-Loop Fully Automatic Design of MILP Solvers](ai/research/arxiv-2607-18252.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.18252v1 Announce Type: new Abstract: Machine learning methods have shown that data-driven policies can accelerate mixed-integer linear programming (MILP) solvers, but many such approaches remain difficult to inspect, adapt, and deploy beca
@@ -61939,11 +61929,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `hackernews`, `meta-ai`, `models`, `openai`, `paper`, `rag`, `reddit`, `web-crawled`, `workflows`
   * Source URL: <https://mongodb.com/products/platform/atlas-vector-search>
 
-* **[mongodb-developer/GenAI-Showcase](ai/rag/mongodb-developer-genai-showcase.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements comprehensive sample applications and patterns for Retrieval-Augmented Generation (RAG) and autonomous AI agents using MongoDB Atlas as the underlying data layer. * Features end-to-end industry-specific use cases demonstrating vector sea
-  * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `reddit`, `workflows`
-  * Source URL: <https://github.com/mongodb-developer/GenAI-Showcase>
-
 * **[MonitorVLM:A Vision Language Framework for Safety Violation Detection in Mining Operations](ai/research/arxiv-2510-03666.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2510.03666v3 Announce Type: replace-cross Abstract: Industrial accidents, particularly in high-risk domains such as surface and underground mining, are frequently caused by unsafe worker behaviors. Traditional manual inspection remains labor-in
   * Tags: `dataset`, `paper`, `workflows`, `youtube`
@@ -62029,11 +62014,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `openai`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.20755>
 
-* **[naver/bergen](ai/rag/naver-bergen.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive benchmarking framework specifically designed for evaluating Retrieval-Augmented Generation (RAG) pipelines. * Implements modular testing protocols for assessing both retrieval accuracy and large language model generation fi
-  * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`, `reddit`, `workflows`
-  * Source URL: <https://github.com/naver/bergen>
-
 * **[Navigation-Informed Embeddings: Dense-Retriever Adaptation from Agent Search Traces](ai/rag/arxiv-2608-15956.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.15956v1 Announce Type: new Abstract: Agentic retrieval workflows produce query, retrieval, and stopping traces as a byproduct of answering questions. We study how these traces can adapt a deployed dense retriever to changing workflow distr
   * Tags: `agents`, `benchmark`, `rag`, `workflows`, `youtube`
@@ -62099,20 +62079,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/NicholasGoh/fastapi-mcp-langgraph-template>
 
-* **[NirDiamant/agents-towards-production](ai/rag/nirdiamant-agents-towards-production.md)** (`framework` | `useful` tier)
-  * Summary: * Provides code-first tutorials and architectural patterns using LangGraph and Python for scaling generative AI agents from prototypes to enterprise deployment. * Implements advanced production-grade paradigms including multi-agent systems, retrieval
-  * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
-  * Source URL: <https://github.com/NirDiamant/agents-towards-production>
+* **[nicknochnack/Llama2RAG](ai/rag/nicknochnack-llama2rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing the Llama 2 70B large language model. * Integrates LlamaIndex to manage document indexing, vector embeddings, and context retrieval workflows. * Provided as an interactive Jupyter
+  * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `meta-ai`, `models`, `rag`, `workflows`
+  * Source URL: <https://github.com/nicknochnack/Llama2RAG>
 
 * **[NirDiamant/GenAI_Agents](ai/rag/nirdiamant-genai-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Provides 50+ programmatic implementations and tutorials for generative AI agents spanning basic conversational bots to advanced multi-agent architectures. * Implements orchestration and workflow patterns utilizing core frameworks such as LangChain,
+  * Summary: * Provides 50+ programmatic implementations and tutorials for generative AI agent architectures, ranging from basic conversational models to distributed multi-agent systems. * Implements core agentic design patterns using industry-standard orchestrat
   * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `openai`, `rag`, `workflows`
   * Source URL: <https://github.com/NirDiamant/GenAI_Agents>
-
-* **[NirDiamant/RAG_Techniques](ai/rag/nirdiamant-rag-techniques.md)** (`framework` | `useful` tier)
-  * Summary: * Provides comprehensive Jupyter notebook implementations of advanced Retrieval-Augmented Generation (RAG) paradigms, utilizing frameworks like LangChain and LlamaIndex. * Covers sophisticated NLP mechanics including semantic search optimization, mul
-  * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `meta-ai`, `models`, `openai`, `rag`, `workflows`
-  * Source URL: <https://github.com/NirDiamant/RAG_Techniques>
 
 * **[Nixtla Enterprise Adds Foundation Models, MCP, and Agentic AI](ai/rag/nixtla-enterprise-adds-foundation-models-mcp-and-a.md)** (`dataset` | `useful` tier)
   * Summary: - **Multi-Model Integration**: Nixtla Enterprise now supports multiple foundation models (e.g., Chronos, TimesFM) alongside TimeGPT via a unified `NixtlaClient` interface, enabling benchmarking and selection without tool-switching or API fragmentatio
@@ -62154,8 +62129,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`, `web-crawled`, `workflows`
   * Source URL: <https://numfocus.org>
 
-* **[NVIDIA/workbench-example-agentic-rag](ai/rag/nvidia-workbench-example-agentic-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an Agentic Retrieval-Augmented Generation (RAG) architecture within the NVIDIA AI Workbench framework. * Utilizes Jupyter Notebooks to orchestrate intelligent agent workflows, dynamic retrieval, and context augmentation. * Leverages NVID
+* **[NVIDIA/workbench-example-agentic-rag](ai/rag/nvidia-workbench-example-agentic-rag.md)** (`prompt` | `useful` tier)
+  * Summary: * Implements an Agentic Retrieval-Augmented Generation (RAG) architecture leveraging NVIDIA AI Workbench for containerized, reproducible execution environments. * Utilizes Jupyter Notebooks for interactive orchestration, prompt engineering, and workf
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/NVIDIA/workbench-example-agentic-rag>
 
@@ -62309,6 +62284,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `dataset`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2605.29829>
 
+* **[oracle-devrel/oracle-ai-developer-hub](ai/rag/oracle-devrel-oracle-ai-developer-hub.md)** (`framework` | `useful` tier)
+  * Summary: * Provides production-grade reference applications, notebooks, and workshops implementing RAG, vector/hybrid search, and stateful AI agents using Oracle AI Database and OCI Generative AI. * Integrates orchestration frameworks including LangChain and
+  * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `reddit`, `workflows`
+  * Source URL: <https://github.com/oracle-devrel/oracle-ai-developer-hub>
+
 * **[ORCA: A Platform for Open-Source Dexterity Research](ai/rag/arxiv-2606-14561.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.14561v1 Announce Type: cross Abstract: Robotics manipulation research increasingly focuses on two-finger parallel grippers for their effectiveness, affordability, and ease of teleoperation. Grippers are nonetheless limited by their form fa
   * Tags: `agents`, `benchmark`, `rag`, `workflows`, `youtube`
@@ -62353,11 +62333,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.10131v1 Announce Type: cross Abstract: Vision foundation models are increasingly used as reusable encoders in medical image computing, yet their high-dimensional spatial embeddings are difficult to inspect beyond downstream task performanc
   * Tags: `rag`, `workflows`, `youtube`
   * Source URL: <https://arxiv.org/abs/2608.10131>
-
-* **[PacktPublishing/LLM-Engineers-Handbook](ai/rag/packtpublishing-llm-engineers-handbook.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements end-to-end production pipelines for Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) applications using Python. * Covers advanced LLMOps methodologies including systematic LLM evaluation, domain-specific fine-tuning,
-  * Tags: `benchmark`, `github-repo`, `models`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/PacktPublishing/LLM-Engineers-Handbook>
 
 * **[PailitaoMMSearch2.0 Technical Report: Scaling Generative Retrieval to Unified End-to-End Multimodal Search](ai/research/arxiv-2610-36958.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.36958v1 Announce Type: cross Abstract: Generative retrieval models have been increasingly adopted in search and recommendation systems. However, industrial generative retrieval models are commonly specialized to a fixed online scenario: th
@@ -62410,7 +62385,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.05483>
 
 * **[patchy631/ai-engineering-hub](ai/rag/patchy631-ai-engineering-hub.md)** (`benchmark` | `useful` tier)
-  * Summary: * Comprehensive repository featuring advanced, practical tutorials and implementations for Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) architectures, and autonomous AI agents. * Provides hands-on Jupyter Notebooks covering real
+  * Summary: * Provides comprehensive, code-driven tutorials focusing on advanced Large Language Model (LLM) architectures and implementation patterns. * Features practical implementations of Retrieval-Augmented Generation (RAG) pipelines for enterprise-grade kno
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/patchy631/ai-engineering-hub>
 
@@ -62469,8 +62444,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2605.05682>
 
-* **[pguso/rag-from-scratch](ai/rag/pguso-rag-from-scratch.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a local Retrieval-Augmented Generation (RAG) pipeline entirely from scratch using Node.js without relying on abstract black-box libraries. * Leverages `node-llama-cpp` to execute local Large Language Models and embedding generation nativ
+* **[pguso/rag-from-scratch](ai/rag/pguso-rag-from-scratch.md)** (`framework` | `useful` tier)
+  * Summary: * Implements a complete Retrieval-Augmented Generation (RAG) pipeline from scratch in JavaScript without relying on high-level orchestration abstractions or black-box frameworks. * Leverages `node-llama-cpp` to execute local Large Language Models (LL
   * Tags: `agents`, `github-repo`, `javascript`, `meta-ai`, `models`, `rag`, `workflows`
   * Source URL: <https://github.com/pguso/rag-from-scratch>
 
@@ -62509,15 +62484,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`, `openai`, `rag`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://docs.pinecone.io/guides/assistant/overview>
 
-* **[pinecone-io/examples](ai/rag/pinecone-io-examples.md)** (`framework` | `useful` tier)
-  * Summary: * Provides executable Jupyter Notebooks demonstrating programmatic interaction, index management, and vector CRUD operations within the Pinecone vector database. * Implements end-to-end Retrieval-Augmented Generation (RAG) and semantic search pipelin
+* **[pinecone-io/examples](ai/rag/pinecone-io-examples.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides hands-on Jupyter Notebooks demonstrating programmatic interaction, indexing, and querying workflows for the Pinecone vector database. * Implements end-to-end architectures for Retrieval-Augmented Generation (RAG) pipelines and high-perform
   * Tags: `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/pinecone-io/examples>
-
-* **[pixegami/langchain-rag-tutorial](ai/rag/pixegami-langchain-rag-tutorial.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a retrieval-augmented generation (RAG) pipeline utilizing the LangChain framework in Python. * Facilitates document loading, text chunking, and vector embedding generation for semantic search workflows. * Integrates a vector database and
-  * Tags: `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/pixegami/langchain-rag-tutorial>
 
 * **[PixJail: Self-Evolving Paper-to-Pipeline Reproduction for Text-to-Image Jailbreak Evaluation](ai/rag/arxiv-2606-24081.md)** (`template` | `useful` tier)
   * Summary: arXiv:2606.24081v1 Announce Type: cross Abstract: As Text-to-Image (T2I) jailbreak techniques evolve rapidly, existing benchmarks and reproduction workflows often struggle to keep pace. More importantly, T2I jailbreak evaluation is not a single promp
@@ -62909,11 +62879,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`, `openai`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.27816>
 
-* **[raga-ai-hub/raga-llm-hub](ai/rag/raga-ai-hub-raga-llm-hub.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a comprehensive framework for Large Language Model (LLM) evaluation, benchmarking model performance, accuracy, and behavioral metrics. * Provides runtime security guardrails to detect, filter, and mitigate vulnerabilities such as prompt
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/raga-ai-hub/raga-llm-hub>
-
 * **[Ragas](ai/rag/ragas.md)** (`framework` | `useful` tier)
   * Summary: - **LLM-Driven Evaluation Framework**: Ragas replaces traditional metrics with LLM-based evaluation metrics, enabling systematic and scalable assessment of LLM applications through continuous improvement loops. - **Experiments-First Workflow**: Provi
   * Tags: `benchmark`, `dataset`, `hackernews`, `meta-ai`, `models`, `rag`, `reddit`, `web-crawled`, `workflows`
@@ -62923,6 +62888,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Philosophy & Design**: RAGatouille aims to bridge the gap between Information Retrieval (IR) research and practical applications by leveraging late interaction retrievers like ColBERT, offering Pythonic, modular, and reusable components (e.g., `R
   * Tags: `benchmark`, `dataset`, `meta-ai`, `mistral`, `models`, `openai`, `paper`, `rag`, `web-crawled`, `workflows`
   * Source URL: <https://ben.clavie.eu/ragatouille/>
+
+* **[RaguTeam/RAGU](ai/rag/raguteam-ragu.md)** (`framework` | `useful` tier)
+  * Summary: * Implements a modular GraphRAG framework designed to integrate structured knowledge graphs with large language model retrieval-augmented generation pipelines. * Features customizable components for knowledge extraction, graph construction, and multi
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/RaguTeam/RAGU>
 
 * **[Ranking Competing geologic interpretations via foundation-model-assisted generative hydrologic inversion](ai/research/arxiv-2609-20978.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.20978v2 Announce Type: replace Abstract: High-consequence subsurface decisions often rely on sparse data that permit competing geological interpretations. Determining consistency of these interpretations with the available observations rem
@@ -62935,7 +62905,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2509.22404>
 
 * **[ray-project/llm-applications](ai/rag/ray-project-llm-applications.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides production-grade architectures and end-to-end guides for building Retrieval-Augmented Generation (RAG) pipelines using Ray. * Implements distributed machine learning workflows for scaling LLM inference, serving, and fine-tuning on top of L
+  * Summary: * Provides an architectural blueprint and implementation guide for scaling production Retrieval-Augmented Generation (RAG) pipelines using Ray. * Integrates distributed machine learning workflows for fine-tuning open-source foundational models like
   * Tags: `github-repo`, `jupyter notebook`, `meta-ai`, `models`, `openai`, `rag`, `workflows`
   * Source URL: <https://github.com/ray-project/llm-applications>
 
@@ -63135,8 +63105,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.41901>
 
 * **[ritik-prog/n8n-automation-templates-5000](ai/rag/ritik-prog-n8n-automation-templates-5000.md)** (`template` | `essential` tier)
-  * Summary: * Provides a curated collection of 5,000+ production-ready n8n workflow templates targeting enterprise automation use cases. * Covers diverse integration domains including Retrieval-Augmented Generation (RAG) pipelines, AI agent execution graphs, CRM
-  * Tags: `agents`, `github-repo`, `rag`, `scripts`, `unknown`, `workflows`
+  * Summary: * Provides a curated collection of over 5,000 production-ready n8n workflow templates designed for diverse enterprise integration domains. * Covers specialized automation pipelines including Retrieval-Augmented Generation (RAG), AI model orchestratio
+  * Tags: `github-repo`, `rag`, `scripts`, `unknown`, `workflows`
   * Source URL: <https://github.com/ritik-prog/n8n-automation-templates-5000>
 
 * **[RL-Struct: A Lightweight Reinforcement Learning Framework for Reliable Structured Output in LLMs](ai/research/arxiv-2512-00319.md)** (`framework` | `useful` tier)
@@ -63175,7 +63145,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2602.13576>
 
 * **[RUC-NLPIR/FlashRAG](ai/rag/ruc-nlpir-flashrag-2.md)** (`dataset` | `useful` tier)
-  * Summary: * Provides a modular Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and experimentation. * Includes standardized implementations for benchmarking various RAG pipelines, datasets, and large language mo
+  * Summary: * Provides a modular Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and experimentation. * Includes comprehensive benchmarking capabilities across various datasets and large language models. * Impleme
   * Tags: `benchmark`, `dataset`, `github-repo`, `python`, `rag`, `reddit`, `workflows`
   * Source URL: <https://github.com/RUC-NLPIR/FlashRAG>
 
@@ -63213,6 +63183,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **TypeScript-based LLM Data Framework**: LlamaIndexTS provides a server-side solution for LLM applications, enabling structured data integration and retrieval for TypeScript/JavaScript environments. - **Modular Architecture**: Supports agents, chat
   * Tags: `agents`, `anthropic`, `frontend_ui`, `github-repo`, `meta-ai`, `models`, `openai`, `rag`, `typescript`, `workflows`
   * Source URL: <https://github.com/run-llama/LlamaIndexTS>
+
+* **[run-llama/ParseBench](ai/rag/run-llama-parsebench.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides a rigorous benchmarking suite specifically designed to evaluate AI agents and Vision-Language Models on complex document parsing tasks. * Focuses on rigorous assessment of critical capabilities including structured OCR, multi-modal PDF par
+  * Tags: `agents`, `benchmark`, `github-repo`, `meta-ai`, `models`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/run-llama/ParseBench>
 
 * **[RVM: Ruby Version Manager - RVM Ruby Version Manager - Documentation](ai/rag/rvm-ruby-version-manager-rvm-ruby-version-manager.md)** (`benchmark` | `useful` tier)
   * Summary: - **Multi-Ruby Environment Management**: RVM enables installation, management, and switching between multiple Ruby interpreters and gemsets, facilitating isolated environments for different projects or Ruby versions (MRI, JRuby, Rubinius, etc.). - **
@@ -63364,6 +63339,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`, `reddit`, `web-crawled`, `workflows`
   * Source URL: <https://gohugo.io/about/security/>
 
+* **[SecurityClaw/SecurityClaw](ai/rag/securityclaw-securityclaw.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a modular, skill-based autonomous SOC agent architecture that ingests and monitors telemetry directly from OpenSearch and Elasticsearch instances. * Leverages Retrieval-Augmented Generation (RAG) to construct dynamic behavioral memory st
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `scripts`, `workflows`
+  * Source URL: <https://github.com/SecurityClaw/SecurityClaw>
+
 * **[SeekBrain: An Autonomous Multi-Agent System for Accelerating Neuroscience Discovery](ai/rag/arxiv-2607-29347.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.29347v1 Announce Type: cross Abstract: Modern neuroscience relies on integrating multi-scale, multimodal datasets to uncover the neural principles underlying intelligence. However, analytical challenges posed by highly heterogeneous data a
   * Tags: `agents`, `benchmark`, `dataset`, `paper`, `rag`, `workflows`
@@ -63468,11 +63448,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - Demonstrates GitHub Actions workflows exploiting CI/CD secrets exposure via log poisoning and environment variable leaks. - Includes JavaScript-based payloads to extract secrets from GitHub Actions logs, CI/CD pipelines, and third-party integration
   * Tags: `github-repo`, `javascript`, `scripts`, `workflows`
   * Source URL: <https://github.com/shprink/nonharmful-and-must-have-actions>
-
-* **[Shubhamsaboo/awesome-llm-apps](ai/rag/shubhamsaboo-awesome-llm-apps.md)** (`template` | `essential` tier)
-  * Summary: * Comprehensive, open-source repository featuring 100+ production-ready implementations of AI agents, agentic skills, and Retrieval-Augmented Generation (RAG) applications in Python. * Designed to accelerate the development of autonomous LLM workflow
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/Shubhamsaboo/awesome-llm-apps>
 
 * **[SIFARI: Self-Supervised Interferometric Fitting for Astronomical Radio Imaging](ai/rag/arxiv-2609-35966.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2609.35966v1 Announce Type: cross Abstract: Radio-interferometric images are reconstructed from sparsely sampled visibilities, and CLEAN-based imaging can struggle with spatial filtering, complex morphologies, and uncertainty quantification. Al
@@ -63728,6 +63703,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `frontend_ui`, `hackernews`, `rag`, `web-crawled`, `workflows`
   * Source URL: <https://storyset.com>
 
+* **[streamlit/example-app-langchain-rag](ai/rag/streamlit-example-app-langchain-rag.md)** (`dataset` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture using LangChain integrated with a vector store for context retrieval. * Features hybrid search capabilities to optimize document relevancy and retrieval precision within the pipeline. *
+  * Tags: `dataset`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/streamlit/example-app-langchain-rag>
+
 * **[stripe-firebase-extensions/firestore-stripe-payments at master · invertase/stripe-firebase-extensions · GitHub](ai/resources/stripe-stripe-firebase-extensions.md)** (`tutorial` | `useful` tier)
   * Summary: - **Integration Scope**: Enables real-time synchronization of Stripe payments (one-time & subscriptions) with Firebase Authentication for access control, supporting web (Stripe Checkout), Android/iOS (Payment Sheet), and React Native. - **Firestore &
   * Tags: `frontend_ui`, `reddit`, `web-crawled`, `workflows`
@@ -63843,6 +63823,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.25657>
 
+* **[TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md)** (`framework` | `useful` tier)
+  * Summary: * Provides free, container-agnostic hands-on AI tutorials executable across environments like Google Colab, Kaggle, Binder, GitHub Codespaces, and local Jupyter instances with integrated autograding for every lesson. * Covers advanced enterprise and
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials>
+
 * **[Task Decomposition for Efficient Annotation](ai/research/arxiv-2606-24734.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2606.24734v1 Announce Type: cross Abstract: High-quality annotations of structured representations are expensive to collect over large corpora. Manual annotation of structure is laborious, and model-based annotation, although cheaper to generat
   * Tags: `workflows`
@@ -63852,6 +63837,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.08528v2 Announce Type: replace Abstract: Enterprise AI coding assistants incur substantial inference spend, and naive token-cost minimization often fails to reduce end-to-end cost once retries, escalations, and developer wait time are incl
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.08528>
+
+* **[TatarinBlack/ai-runtime-security-sandbox](ai/rag/tatarinblack-ai-runtime-security-sandbox.md)** (`prompt` | `useful` tier)
+  * Summary: * Implements a live RAG chatbot security demonstration focusing on runtime vulnerabilities such as prompt injection, tool abuse, and excessive agency. * Provides a Python-based sandbox environment to test and evaluate AI application behavior under ad
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/TatarinBlack/ai-runtime-security-sandbox>
 
 * **[TauricResearch/TradingAgents](ai/rag/tauricresearch-tradingagents.md)** (`framework` | `useful` tier)
   * Summary: * Implements a TypeScript-based multi-agent LLM framework designed specifically for automated financial research and trading simulations. * Orchestrates collaborative agent workflows to parse market data, perform quantitative analysis, and execute al
@@ -63868,8 +63858,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.15205>
 
-* **[techwithtim/Langflow-RAG-Tutorial](ai/rag/techwithtim-langflow-rag-tutorial.md)** (`dataset` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Langflow for visual node-based workflow orchestration and LLM application development. * Integrates vector database retrieval mechanisms to ground large language models in externa
+* **[techwithtim/Langflow-RAG-Tutorial](ai/rag/techwithtim-langflow-rag-tutorial.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Langflow for visual node-based workflow orchestration. * Integrates vector databases and embedding models to facilitate context-aware querying and document retrieval. * Leverages
   * Tags: `github-repo`, `rag`, `unknown`, `workflows`
   * Source URL: <https://github.com/techwithtim/Langflow-RAG-Tutorial>
 
@@ -64268,6 +64258,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`, `dataset`, `hackernews`, `leaderboard`, `meta-ai`, `models`, `openai`, `producthunt`, `rag`, `web-crawled`, `workflows`
   * Source URL: <https://www.trulens.org>
 
+* **[Trust no single read: repairing 40-year-old Apple II floppies by majority vote](ai/community/trust-no-single-read-repairing-40-year-old-apple-i.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by mheilemann. Score: 40, Comments: 19. Original Link: https://norsewanderer.com/blog/BlogDSK7.html
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://norsewanderer.com/blog/blogdsk7.html>
+
 * **[Trusted Credentials, Untrusted Behavior: Benchmarking LLM-Agent Security in High-Performance Computing](ai/rag/arxiv-2607-18485.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.18485v1 Announce Type: cross Abstract: Large language model (LLM) agents are starting to take on routine work in high-performance computing (HPC), including monitoring Slurm jobs, diagnosing failed builds, inspecting simulation output, and
   * Tags: `agents`, `benchmark`, `paper`, `rag`, `workflows`
@@ -64509,8 +64504,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/vercel-labs/agent-browser>
 
 * **[vercel-labs/eve-software-factory-template](ai/rag/vercel-labs-eve-software-factory-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an AI-driven software factory template named "Foreman" designed for autonomous agent orchestration within the Vercel ecosystem. * Leverages TypeScript for building scalable agentic workflows and software generation pipelines. * Integrate
-  * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
+  * Summary: * Implements an autonomous AI agent template named "Foreman" designed to orchestrate software development workflows within the Eve Software Factory ecosystem. * Built using TypeScript to interface with modern serverless and edge primitives optimized
+  * Tags: `agents`, `github-repo`, `rag`, `scripts`, `typescript`, `workflows`
   * Source URL: <https://github.com/vercel-labs/eve-software-factory-template>
 
 * **[vercel-labs/open-agents](ai/rag/vercel-labs-open-agents.md)** (`template` | `useful` tier)
@@ -64628,15 +64623,30 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `workflows`
   * Source URL: <https://arxiv.org/abs/2608.04170>
 
+* **[vivy-yi/rag-tutorial](ai/rag/vivy-yi-rag-tutorial.md)** (`dataset` | `useful` tier)
+  * Summary: * Provides a comprehensive, 4-module RAG curriculum spanning 20 chapters and 17 Jupyter Notebooks, covering foundational concepts through production deployment. * Incorporates 6 enterprise-grade practical case studies leveraging LangChain and vector
+  * Tags: `github-repo`, `jupyter notebook`, `rag`, `workflows`
+  * Source URL: <https://github.com/vivy-yi/rag-tutorial>
+
 * **[VLD-RAG: Agentic Vision-Language Retrieval-Augmented Generation for Long, Visually-Rich Multi-Page Documents](ai/rag/arxiv-2607-24748.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.24748v1 Announce Type: cross Abstract: Visually-rich documents such as reports, slides, and manuals often distribute the evidence needed to answer a question across multiple pages, mixing text with layout cues, tables, charts, and figures.
   * Tags: `agents`, `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.24748>
 
+* **[vndee/local-assistant-examples](ai/rag/vndee-local-assistant-examples.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a local Retrieval-Augmented Generation (RAG) pipeline to enable ChatPDF functionality using Python, LangChain, and Ollama. * Executes fully offline vector embedding and language model inference to ensure local data privacy and zero exter
+  * Tags: `github-repo`, `meta-ai`, `models`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/vndee/local-assistant-examples>
+
 * **[volcengine/OpenViking](ai/rag/volcengine-openviking.md)** (`benchmark` | `useful` tier)
   * Summary: - **File System-Based Context Management**: OpenViking implements a hierarchical context database for AI Agents using a file system paradigm, enabling structured storage and retrieval of memory, resources, and skills via familiar filesystem operation
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/volcengine/OpenViking>
+
+* **[vstorm-co/full-stack-ai-agent-template](ai/rag/vstorm-co-full-stack-ai-agent-template.md)** (`template` | `essential` tier)
+  * Summary: * Implements a full-stack architecture pairing a Python FastAPI backend with a Next.js and TypeScript frontend, supporting real-time communication via WebSockets and streaming responses. * Integrates multiple advanced AI frameworks and orchestration
+  * Tags: `agents`, `frontend_ui`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/vstorm-co/full-stack-ai-agent-template>
 
 * **[WAMJET: A Harness for World Action Model Acceleration](ai/rag/arxiv-2610-03797.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.03797v3 Announce Type: replace-cross Abstract: World Action Models (WAMs) leverage pretrained video foundation models for robot manipulation, but their large backbones and video-action co-prediction are expensive. Although existing acceler
@@ -64844,7 +64854,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.31015>
 
 * **[XMUDeepLIT/MemGraphRAG](ai/rag/xmudeeplit-memgraphrag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a multi-agent system combining memory mechanisms with graph-based Retrieval-Augmented Generation (GraphRAG) for complex information retrieval tasks. * Utilizes automated ontology construction and graph generation pipelines to structure u
+  * Summary: * Implements a multi-agent system combining memory mechanisms with Graph Retrieval-Augmented Generation (GraphRAG) for enhanced knowledge retrieval. * Leverages automated ontology construction to structure complex relational data and improve graph-ba
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/XMUDeepLIT/MemGraphRAG>
 
@@ -71716,7 +71726,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.02339>
 
 * **[agibot-world/AgiBotWorld2026](ai/models/huggingface-datasets-agibot-world.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: agibot-world/AgiBotWorld2026 (Likes: 107, Downloads: 4720438)
+  * Summary: Trending Hugging Face dataset: agibot-world/AgiBotWorld2026 (Likes: 107, Downloads: 5887965)
   * Tags: `dataset`, `hf-dataset`, `huggingface`, `youtube`
   * Source URL: <https://huggingface.co/datasets/agibot-world>
 
@@ -72669,7 +72679,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.33298>
 
 * **[allenai/objaverse](ai/models/huggingface-datasets-allenai.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: allenai/objaverse (Likes: 508, Downloads: 1941463)
+  * Summary: Trending Hugging Face dataset: allenai/objaverse (Likes: 508, Downloads: 1956644)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/allenai>
 
@@ -74370,7 +74380,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.01997>
 
 * **[AP123/IllusionDiffusion](ai/models/huggingface-spaces-ap123.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: AP123/IllusionDiffusion (Likes: 5456, Downloads: 0)
+  * Summary: Trending Hugging Face space: AP123/IllusionDiffusion (Likes: 5455, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/ap123>
 
@@ -75009,7 +75019,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/blog/argilla-ui-hub>
 
 * **[argmaxinc/whisperkit-coreml](ai/models/huggingface-argmaxinc-whisperkit-coreml.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 219, Downloads: 104922168)
+  * Summary: Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 220, Downloads: 104473575)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/argmaxinc/whisperkit-coreml>
 
@@ -76537,7 +76547,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2512.24625>
 
 * **[autogluon/chronos-2](ai/models/huggingface-autogluon-chronos-2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 42, Downloads: 99859906)
+  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 43, Downloads: 103075739)
   * Tags: `dataset`, `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/autogluon/chronos-2>
 
@@ -77000,7 +77010,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.06892>
 
 * **[axisrobotics/Franka-Datasets-v2](ai/models/huggingface-datasets-axisrobotics.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 3, Downloads: 1982215)
+  * Summary: Trending Hugging Face dataset: axisrobotics/Franka-Datasets-v2 (Likes: 3, Downloads: 1982530)
   * Tags: `dataset`, `hf-dataset`, `huggingface`, `youtube`
   * Source URL: <https://huggingface.co/datasets/axisrobotics>
 
@@ -80548,7 +80558,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.18453>
 
 * **[black-forest-labs/FLUX.1-dev](ai/models/huggingface-spaces-black-forest-labs.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: black-forest-labs/FLUX.1-dev (Likes: 9593, Downloads: 0)
+  * Summary: Trending Hugging Face space: black-forest-labs/FLUX.1-dev (Likes: 9590, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/black-forest-labs>
 
@@ -80569,10 +80579,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.29240v3 Announce Type: replace Abstract: Heterogeneous graph neural networks (HGNNs) perform well on graphs with multiple node and relation types, but their robustness to attacks with restricted structural access remains insufficiently und
   * Tags: `dataset`
   * Source URL: <https://arxiv.org/abs/2606.29240>
-
-* **[Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults](ai/rag/arxiv-2609-39145.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2609.39145v2 Announce Type: replace-cross Abstract: Unreliable visual inputs can harm task performance and cause potential physical safety risks for vision-language-action (VLA) models. We analyze how $\pi 0.5$ and GR00T models act under input
-  * Source URL: <https://arxiv.org/abs/2609.39145>
 
 * **[BLADE: Scalable Bi-level Adaptive Data Selection for LLM Training](ai/research/arxiv-2606-18650.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.18650v1 Announce Type: new Abstract: As Large Language Model (LLM) datasets scale to trillions of tokens, data selection has emerged as a critical frontier to filter out uninformative noise and construct adaptive learning trajectories. Bey
@@ -85973,7 +85979,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.22907>
 
 * **[Comfy-Org/MiniMax-H3](ai/models/huggingface-comfy-org-minimax-h3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2779, Downloads: 33598381)
+  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2784, Downloads: 33521291)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/comfy-org/minimax-h3>
 
@@ -89841,7 +89847,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.27549>
 
 * **[cross-encoder/ms-marco-MiniLM-L6-v2](ai/rag/huggingface-cross-encoder-ms-marco-minilm-l6-v2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: cross-encoder/ms-marco-MiniLM-L6-v2 (Likes: 330, Downloads: 50946573)
+  * Summary: Trending Hugging Face model: cross-encoder/ms-marco-MiniLM-L6-v2 (Likes: 330, Downloads: 50504474)
   * Tags: `dataset`, `hf-model`, `huggingface`, `rag`, `reddit`
   * Source URL: <https://huggingface.co/cross-encoder/ms-marco-minilm-l6-v2>
 
@@ -100674,7 +100680,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.15240>
 
 * **[enzostvs/deepsite](ai/models/huggingface-spaces-enzostvs.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: enzostvs/deepsite (Likes: 16555, Downloads: 0)
+  * Summary: Trending Hugging Face space: enzostvs/deepsite (Likes: 16554, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/enzostvs>
 
@@ -103793,7 +103799,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/1707.00835>
 
 * **[facebook/MusicGen](ai/models/huggingface-spaces-facebook.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: facebook/MusicGen (Likes: 5124, Downloads: 0)
+  * Summary: Trending Hugging Face space: facebook/MusicGen (Likes: 5121, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/facebook>
 
@@ -109332,11 +109338,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.30954v1 Announce Type: new Abstract: Large language models operating in multilingual contexts must resolve target response languages early in generation, yet the causal circuitry governing first-token language identity decisions remains po
   * Source URL: <https://arxiv.org/abs/2609.30954>
 
-* **[FudanDNN-NLP/RAG](ai/rag/fudandnn-nlp-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements the systematic evaluation framework from "Searching for Best Practices in Retrieval-Augmented Generation" (EMNLP 2024). * Provides reproducible Python pipelines for optimizing and benchmarking modular RAG components across diverse datase
-  * Tags: `benchmark`, `dataset`, `github-repo`, `paper`, `python`, `rag`
-  * Source URL: <https://github.com/FudanDNN-NLP/RAG>
-
 * **[Full Collapse Is Suboptimal: Controlled Partial Neural Collapse for Long-Tailed Recognition](ai/research/arxiv-2610-36460.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.36460v1 Announce Type: cross Abstract: Recent long-tailed recognition (LTR) methods incorporate neural collapse (NC) and align features to a fixed Equiangular Tight Frame (ETF) as a uniform target for all classes. However, forcing tail cla
   * Source URL: <https://arxiv.org/abs/2610.36460>
@@ -110310,11 +110311,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.41899v1 Announce Type: cross Abstract: Foundation models (FMs) learn reusable representations from large collections of unlabeled data. In chemistry the corresponding data mainly consists of molecular structures, which are abundant, wherea
   * Tags: `anthropic`, `dataset`, `models`
   * Source URL: <https://arxiv.org/abs/2610.41899>
-
-* **[General-purpose language models predict variant effects across molecular systems](ai/research/arxiv-2612-07874.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2612.07874v1 Announce Type: new Abstract: General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot se
-  * Tags: `benchmark`
-  * Source URL: <https://arxiv.org/abs/2612.07874>
 
 * **[Generalised Balanced Softmax: A Finite-Data Perspective on Logit Adjustment for Long-Tailed Recognition](ai/research/arxiv-2607-22258.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.22258v2 Announce Type: replace Abstract: Models trained on long-tailed data using standard softmax tend to exhibit higher training error and a larger generalisation gap for classes with fewer training samples. We characterise this class-wi
@@ -112173,7 +112169,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://research.google>
 
 * **[google-bert/bert-base-uncased](ai/models/huggingface-google-bert-bert-base-uncased.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 2840, Downloads: 30839803)
+  * Summary: Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 2840, Downloads: 30780048)
   * Tags: `dataset`, `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/google-bert/bert-base-uncased>
 
@@ -113079,7 +113075,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2509.21489>
 
 * **[GraphRAG-Bench/GraphRAG-Benchmark](ai/rag/graphrag-bench-graphrag-benchmark.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a comprehensive evaluation framework and benchmark suite (GraphRAG-Bench) specifically designed to assess Graph Retrieval-Augmented Generation (GraphRAG) models. * Provides standardized evaluation datasets and analytical tools to determi
+  * Summary: * Provides a comprehensive evaluation framework and benchmark suite (GraphRAG-Bench) for assessing Graph Retrieval-Augmented Generation (GraphRAG) models. * Analyzes the precise operational conditions and structural trade-offs determining when graph-
   * Tags: `benchmark`, `dataset`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/GraphRAG-Bench/GraphRAG-Benchmark>
 
@@ -114571,7 +114567,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.11744>
 
 * **[hf-doc-build/doc-build-dev](ai/models/huggingface-datasets-hf-doc-build.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: hf-doc-build/doc-build-dev (Likes: 12, Downloads: 1850929)
+  * Summary: Trending Hugging Face dataset: hf-doc-build/doc-build-dev (Likes: 12, Downloads: 2201819)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/hf-doc-build>
 
@@ -116686,7 +116682,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/huggingface/datasets>
 
 * **[huggingface/documentation-images](ai/models/huggingface-datasets-huggingface.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 180, Downloads: 2880938)
+  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 180, Downloads: 2869269)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/huggingface>
 
@@ -117442,7 +117438,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.01789>
 
 * **[IaLoverSpaghetti/LocaIAinHTML](ai/models/huggingface-datasets-ialoverspaghetti.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 2, Downloads: 4806159)
+  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 2, Downloads: 4927486)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/ialoverspaghetti>
 
@@ -117460,11 +117456,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.10494v1 Announce Type: cross Abstract: Enterprises deploy systems, not checkpoints. Usable capability depends jointly on weights, serving route, precision, output contract, and harness, yet all 18 audited benchmarks score advertised model
   * Tags: `benchmark`, `models`
   * Source URL: <https://arxiv.org/abs/2609.10494>
-
-* **[IBM/mt-rag-benchmark](ai/rag/ibm-mt-rag-benchmark.md)** (`dataset` | `useful` tier)
-  * Summary: * Evaluates Retrieval-Augmented Generation (RAG) systems specifically across complex, multi-turn conversational interactions. * Implements standardized benchmark metrics and datasets in Python to assess multi-turn context retention and response accur
-  * Tags: `benchmark`, `dataset`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/IBM/mt-rag-benchmark>
 
 * **[iBrain: A Unified Foundation Model Reading the Brain from Surface to Spikes](ai/research/arxiv-2609-06960.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.06960v2 Announce Type: replace Abstract: Invasive neural recordings provide high-fidelity measurements of brain activity, with signals such as intracranial EEG (iEEG) and intracortical spiking activity capturing neural dynamics at differen
@@ -121559,7 +121550,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.13826>
 
 * **[jbilcke-hf/ai-comic-factory](ai/models/huggingface-spaces-jbilcke-hf.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: jbilcke-hf/ai-comic-factory (Likes: 11346, Downloads: 0)
+  * Summary: Trending Hugging Face space: jbilcke-hf/ai-comic-factory (Likes: 11344, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/jbilcke-hf>
 
@@ -122733,6 +122724,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `meta-ai`, `models`, `youtube`
   * Source URL: <https://arxiv.org/abs/2607.07964>
 
+* **[KruxAI/ragbuilder](ai/rag/kruxai-ragbuilder.md)** (`dataset` | `essential` tier)
+  * Summary: * Automates the generation and evaluation of production-ready Retrieval-Augmented Generation (RAG) pipelines across multiple hyperparameter configurations. * Integrates modular components for data ingestion, embedding generation, vector database sele
+  * Tags: `benchmark`, `dataset`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/KruxAI/ragbuilder>
+
 * **[KT-EGO: A Knowledge Transfer Assisted Efficient Global Optimization Algorithm for Solving High-Dimensional Expensive Black-Box Problems](ai/research/arxiv-2609-37473.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.37473v1 Announce Type: cross Abstract: Many engineering problems involve optimizing a high-dimensional expensive black-box (HEB) design space. To solve such problems efficiently, we propose a knowledge transfer assisted efficient global op
   * Tags: `benchmark`
@@ -122826,7 +122822,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.18654>
 
 * **[Kwai-Kolors/Kolors-Virtual-Try-On](ai/models/huggingface-spaces-kwai-kolors.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: Kwai-Kolors/Kolors-Virtual-Try-On (Likes: 10228, Downloads: 0)
+  * Summary: Trending Hugging Face space: Kwai-Kolors/Kolors-Virtual-Try-On (Likes: 10227, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/kwai-kolors>
 
@@ -128534,6 +128530,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2509.03059>
 
+* **[Loop Corrections in Random Feature Models: Mixed Train-Test Covariances Beyond the Mean Kernel](ai/research/arxiv-2604-12827.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2604.12827v5 Announce Type: replace-cross Abstract: We study how joint fluctuations of the training and test kernels affect fixed-design random feature ridge regression with frozen features. A centered second-order resolvent expansion gives cor
+  * Tags: `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2604.12827>
+
 * **[Loop the Loopies!](ai/research/arxiv-2607-16051.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.16051v2 Announce Type: replace-cross Abstract: We present the Loopie series, consisting of two Mixture-of-Experts (MoE) models: a 20B-parameter model with 2B active parameters and a 6B-parameter model with 0.6B active parameters. Looped Tr
   * Source URL: <https://arxiv.org/abs/2607.16051>
@@ -129231,7 +129232,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.10611>
 
 * **[m-a-p/FineFineWeb](ai/models/huggingface-datasets-m-a-p.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: m-a-p/FineFineWeb (Likes: 165, Downloads: 1886478)
+  * Summary: Trending Hugging Face dataset: m-a-p/FineFineWeb (Likes: 165, Downloads: 1824479)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/m-a-p>
 
@@ -134660,7 +134661,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.25334>
 
 * **[mteb/leaderboard](ai/models/huggingface-spaces-mteb.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: mteb/leaderboard (Likes: 7798, Downloads: 0)
+  * Summary: Trending Hugging Face space: mteb/leaderboard (Likes: 7800, Downloads: 0)
   * Tags: `hf-space`, `huggingface`, `leaderboard`
   * Source URL: <https://huggingface.co/spaces/mteb>
 
@@ -138280,7 +138281,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/blog/nvidia-physical-ai>
 
 * **[nvidia/simready-assets](ai/models/huggingface-datasets-nvidia.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: nvidia/simready-assets (Likes: 2056, Downloads: 2085419)
+  * Summary: Trending Hugging Face dataset: nvidia/simready-assets (Likes: 2040, Downloads: 2234949)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/nvidia>
 
@@ -140560,7 +140561,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.08174>
 
 * **[onyx-dot-app/EnterpriseRAG-Bench](ai/rag/onyx-dot-app-enterpriserag-bench.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a specialized evaluation dataset and benchmarking framework specifically tailored for Retrieval-Augmented Generation (RAG) performance on complex internal enterprise documents. * Incorporates automated synthetic data generation pipelines t
+  * Summary: * Provides a dedicated dataset and benchmarking framework specifically designed to evaluate Retrieval-Augmented Generation (RAG) performance on internal corporate documents. * Incorporates tools for assessing both information retrieval precision and
   * Tags: `benchmark`, `dataset`, `github-repo`, `rag`, `unknown`
   * Source URL: <https://github.com/onyx-dot-app/EnterpriseRAG-Bench>
 
@@ -140747,7 +140748,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.08308>
 
 * **[openai-community/gpt2](ai/models/huggingface-openai-community-gpt2.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 3793, Downloads: 31514914)
+  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 3790, Downloads: 31503964)
   * Tags: `hf-model`, `huggingface`, `openai`
   * Source URL: <https://huggingface.co/openai-community/gpt2>
 
@@ -141819,7 +141820,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.11089>
 
 * **[Osamap3/PSP_ph](ai/models/huggingface-datasets-osamap3.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: Osamap3/PSP_ph (Likes: 1, Downloads: 1747728)
+  * Summary: Trending Hugging Face dataset: Osamap3/PSP_ph (Likes: 1, Downloads: 1739014)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/osamap3>
 
@@ -142934,11 +142935,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.02844v1 Announce Type: cross Abstract: We develop a class of diffusion-based stochastic particle optimisation methods for loss functions with intractable gradients. Specifically, we consider problems in which the loss gradient is an integr
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2608.02844>
-
-* **[ParticleMedia/RAGTruth](ai/rag/particlemedia-ragtruth.md)** (`dataset` | `useful` tier)
-  * Summary: * Provides a specialized hallucination corpus designed for evaluating and developing trustworthy Retrieval-Augmented Generation (RAG) language models. * Contains token-level annotations mapping generated outputs to source retrieved contexts to detect
-  * Tags: `dataset`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/ParticleMedia/RAGTruth>
 
 * **[Partition of Unity Neural Networks for Interpretable Classification with Explicit Class Regions](ai/research/arxiv-2602-00511.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.00511v3 Announce Type: replace Abstract: We introduce \emph{Partition of Unity Neural Networks} (PUNNs), a neural-network architecture for multiclass classification based on the classical mathematical notion of a partition of unity. The st
@@ -145648,6 +145644,10 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.22749v1 Announce Type: cross Abstract: Tracking residual tumor after surgery is essential for catching recurrence early, but automating post-operative glioma segmentation remains a difficult task. Although transformer-based architectures,
   * Tags: `dataset`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.22749>
+
+* **[Post-quantum SSH on the Hub](ai/models/huggingface-blog-ssh-post-quantum.md)** (`tutorial` | `useful` tier)
+  * Summary: No summary provided. Reference resource: Post-quantum SSH on the Hub
+  * Source URL: <https://huggingface.co/blog/ssh-post-quantum>
 
 * **[Post-Rejection Follow-up Sampling: Measuring Outcomes of Rejected Decisions in Algorithmic DEX Trading](ai/rag/arxiv-2606-08228.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2606.08228v2 Announce Type: replace-cross Abstract: Filter-gated algorithmic trading systems on decentralised exchanges reject most candidate tokens they evaluate, yet the observed forward market trajectory of those rejected candidates is rarel
@@ -156845,7 +156845,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.05259>
 
 * **[Salesforce/wikitext](ai/models/huggingface-datasets-salesforce.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 756, Downloads: 3469245)
+  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 756, Downloads: 3551164)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/salesforce>
 
@@ -157201,6 +157201,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.22354v2 Announce Type: replace-cross Abstract: Delta-Rule recurrent models maintain a fixed-size state, enabling $O(1)$ inference memory but potentially becoming unstable under extreme-context extrapolation. By tracking RWKV-7 over sequenc
   * Tags: `benchmark`, `youtube`
   * Source URL: <https://arxiv.org/abs/2608.22354>
+
+* **[Sangam: Efficiently Serving Diffusion LLMs with the AR Stack](ai/research/arxiv-2607-04206.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2607.04206v2 Announce Type: replace-cross Abstract: Diffusion language models (dLLMs) can commit multiple output positions per model invocation, but globally bidirectional attention prevents exact autoregressive (AR) KV caching. Approximate cac
+  * Tags: `hackernews`, `rag`
+  * Source URL: <https://arxiv.org/abs/2607.04206>
 
 * **[Sanity Checking Causal Representation Learning on a Simple Real-World System](ai/research/arxiv-2502-20099.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2502.20099v3 Announce Type: replace Abstract: We evaluate methods for causal representation learning (CRL) on a simple, real-world system that satisfies the basic problem setup of CRL. The system consists of a controlled optical experiment prod
@@ -159765,7 +159770,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/blog/sentence-transformers-joins-hf>
 
 * **[sentence-transformers/all-MiniLM-L6-v2](ai/rag/huggingface-sentence-transformers-all-minilm-l6-v2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 5877, Downloads: 152560676)
+  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 5880, Downloads: 151613019)
   * Tags: `dataset`, `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/sentence-transformers/all-minilm-l6-v2>
 
@@ -161688,6 +161693,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.11136v1 Announce Type: new Abstract: Logic Tensor Networks (LTN) provide a neurosymbolic framework in which first-order logic is interpreted through tensor operations, enabling logical constraints to be integrated with differentiable learn
   * Tags: `paper`
   * Source URL: <https://arxiv.org/abs/2608.11136>
+
+* **[SLUM-i: Semi-Supervised Learning for Urban Mapping of Informal Settlements](ai/research/arxiv-2602-04525.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2602.04525v4 Announce Type: replace-cross Abstract: Maps of informal settlements (slums) support urban planning, but segmenting them in satellite imagery requires pixel-level labels, which take local knowledge to draw and exist for few cities.
+  * Tags: `rag`
+  * Source URL: <https://arxiv.org/abs/2602.04525>
 
 * **[Small Cues, Big Consequences: Learning Pivotal Cues for Multimodal Meme Classification](ai/research/arxiv-2609-26907.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.26907v1 Announce Type: cross Abstract: Memes often derive their harmful, hateful, or sarcastic meaning from small but decisive visual, textual, or cross-modal cues. Existing multimodal classifiers can miss such evidence when relying mainly
@@ -168127,6 +168137,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.01786>
 
+* **[TencentCloudADP/youtu-graphrag](ai/rag/tencentcloudadp-youtu-graphrag.md)** (`framework` | `useful` tier)
+  * Summary: * Implements a vertically unified agentic architecture designed specifically for Graph Retrieval-Augmented Generation (GraphRAG) to handle complex multi-step reasoning tasks. * Leverages structured graph data representations combined with large langu
+  * Tags: `agents`, `dataset`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/TencentCloudADP/youtu-graphrag>
+
 * **[Tensor computing application programming interface: An application-oriented, lightweight API for portable high-performance tensor network computations](ai/research/arxiv-2512-23917.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2512.23917v2 Announce Type: replace-cross Abstract: Tensor networks (TNs) are a central computational tool in quantum science and artificial intelligence. However, the lack of a unified software interface across tensor-computing frameworks seve
   * Source URL: <https://arxiv.org/abs/2512.23917>
@@ -169867,6 +169882,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[The Metagame of Interpretability and Meta-Attributions](ai/research/arxiv-2605-06295.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.06295v2 Announce Type: replace Abstract: How can an arbitrary attribution method be generalized from first principles to capture interactions? We answer this with the metagame, a conceptual framework for quantifying second-order interactio
   * Source URL: <https://arxiv.org/abs/2605.06295>
+
+* **[The Metanym Game: An LLM Benchmark Without Ground Truth That Rises With the Models It Measures](ai/research/arxiv-2606-21008.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.21008v5 Announce Type: replace-cross Abstract: Benchmarks for language models usually rest on a ground truth fixed in advance: answer keys, labels or human panels. The metanym game needs none; it is self-contained. It is a word game for la
+  * Tags: `agents`, `benchmark`, `rag`
+  * Source URL: <https://arxiv.org/abs/2606.21008>
 
 * **[The Method of Gaps: Exact Expressions for the Generalization Error of Supervised Learning Algorithms](ai/research/arxiv-2411-12030.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2411.12030v3 Announce Type: replace Abstract: In this paper, the method of gaps, a technique for deriving closed-form expressions in terms of information measures for the generalization error of supervised learning algorithms, is introduced. Th
@@ -185086,7 +185106,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.24559>
 
 * **[coleam00/agentic-chat-application-template](ai/agents/coleam00-agentic-chat-application-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements a full-stack agentic chat application framework utilizing TypeScript, Next.js, and TailwindCSS. * Incorporates modern UI primitives via Shadcn for scalable and accessible component design. * Serves as an early-stage boilerplate template
+  * Summary: * Implements an agentic chat application boilerplate using TypeScript and Next.js. * Utilizes TailwindCSS and Shadcn for modern, accessible UI component styling. * Designed as a work-in-progress architecture tailored for AI agent workflows.
   * Tags: `agents`, `frontend_ui`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/coleam00/agentic-chat-application-template>
 
@@ -185232,11 +185252,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Playwright Test**: Full-featured test runner supporting auto-waiting, assertions, tracing, and parallel execution across Chromium, Firefox, and WebKit with zero flakiness via web-first assertions and resilient locators (`getByRole`, `getByLabel`,
   * Tags: `agents`, `anthropic`, `frontend_ui`, `rag`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://playwright.dev/>
-
-* **[FlowiseAI/Flowise](ai/rag/flowiseai-flowise.md)** (`benchmark` | `useful` tier)
-  * Summary: * Utilizes a low-code/no-code graphical interface built with React and TypeScript for visually constructing agentic AI workflows and multi-agent systems. * Integrates directly with LangChain to orchestrate large language models, retrieval-augmented g
-  * Tags: `agents`, `frontend_ui`, `github-repo`, `openai`, `rag`, `scripts`, `typescript`, `workflows`
-  * Source URL: <https://github.com/FlowiseAI/Flowise>
 
 * **[From Event Logs to Governed Action: A BlueSky Agenda for Agentic Process Mining](ai/agents/arxiv-2609-07984.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.07984v2 Announce Type: replace Abstract: Process mining has long turned event logs into process knowledge: discovered models, conformance evidence, bottleneck diagnoses, and runtime predictions. Agentic AI changes the target. Process-aware
@@ -185877,8 +185892,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `frontend_ui`, `openai`
   * Source URL: <https://arxiv.org/abs/2507.00535>
 
-* **[reworkd/AgentGPT](ai/rag/reworkd-agentgpt.md)** (`tool` | `useful` tier)
-  * Summary: * Provides a browser-based platform for assembling, configuring, and deploying autonomous AI agents. * Built with TypeScript, leveraging the T3 Stack (Next.js, tRPC, Prisma, TailwindCSS) for full-stack development. * Integrates LLMs (e.g., OpenAI) vi
+* **[reworkd/AgentGPT](ai/rag/reworkd-agentgpt.md)** (`api` | `useful` tier)
+  * Summary: * Implements a full-stack web application utilizing the T3 Stack (Next.js, TypeScript, Tailwind CSS) to assemble, configure, and deploy autonomous AI agents directly within the browser. * Integrates Large Language Models (LLMs) via LangChain and Open
   * Tags: `agents`, `frontend_ui`, `github-repo`, `openai`, `rag`, `typescript`
   * Source URL: <https://github.com/reworkd/AgentGPT>
 
@@ -186427,7 +186442,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2510.17709>
 
 * **[BrandPeng/Langchain1.0-Langgraph1.0-Learning](ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md)** (`workflow` | `useful` tier)
-  * Summary: * Provides a comprehensive, production-oriented learning path for agent development using LangChain 1.0 and LangGraph 1.0. * Covers foundational orchestration primitives up to advanced, multi-agent state graph architectures in Python. * Implements en
+  * Summary: * Implements structured learning paths and practical projects for developing AI agents using LangChain 1.0 and LangGraph 1.0. * Covers core architectural concepts ranging from foundational agent primitives to advanced graph-based orchestration in Pyt
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning>
 
@@ -186490,11 +186505,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.30863v1 Announce Type: cross Abstract: The emergence of AI agents is expected to reshape software engineering by moving beyond AI as assistants towards systems capable of planning, executing, and evaluating development tasks with increasin
   * Tags: `agents`, `paper`
   * Source URL: <https://arxiv.org/abs/2609.30863>
-
-* **[didilili/ai-agents-from-zero](ai/rag/didilili-ai-agents-from-zero.md)** (`framework` | `useful` tier)
-  * Summary: * Comprehensive, enterprise-grade AI Agent learning path covering foundational LLMs, prompt engineering, RAG pipelines, and full-stack agent architectures. * Hands-on implementation utilizing modern orchestration frameworks and protocols including La
-  * Tags: `agents`, `github-repo`, `hackernews`, `models`, `python`, `rag`
-  * Source URL: <https://github.com/didilili/ai-agents-from-zero>
 
 * **[Dr. AGENTONOMICS: A Didactic Experiment of AGENTONOMICS](ai/agents/arxiv-2608-03524.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.03524v1 Announce Type: new Abstract: AGENTONOMICS is a framework that treats AI agents as economic entities that can be designed, managed, and governed through an integrated management architecture. Dr. AGENTONOMICS is its first applicatio
@@ -187030,7 +187040,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.03036>
 
 * **[WenyuChiou/awesome-agentic-ai-zh](ai/rag/wenyuchiou-awesome-agentic-ai-zh.md)** (`prompt` | `useful` tier)
-  * Summary: * Provides a trilingual (Traditional Chinese, English, Simplified Chinese) curriculum and learning roadmap spanning LLM fundamentals to advanced multi-agent architectures. * Curates over 240 technical resources, tutorials, and hands-on Python example
+  * Summary: * Provides a comprehensive, trilingual (Traditional Chinese, English, Simplified Chinese) learning roadmap spanning foundational LLMs to advanced multi-agent architectures. * Curates over 240 technical resources including hands-on Python examples, pr
   * Tags: `agents`, `anthropic`, `github-repo`, `hackernews`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/WenyuChiou/awesome-agentic-ai-zh>
 
@@ -187969,8 +187979,8 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.12288v3 Announce Type: replace-cross Abstract: Direct Preference Optimization (DPO) is a widely used RL-free method for aligning language models from pairwise preferences, but it models preferences over full sequences even though generatio
   * Source URL: <https://arxiv.org/abs/2605.12288>
 
-* **[tonyzedginidze/awesome-opensource-ai](ai/rag/tonyzedginidze-awesome-opensource-ai.md)** (`benchmark` | `useful` tier)
-  * Summary: * Curates a comprehensive, daily-updated list of fully open-source AI projects, models, infrastructure, and tools. * Covers specialized machine learning domains including autonomous agents, large language models (LLMs), and retrieval-augmented genera
+* **[tonyzedginidze/awesome-opensource-ai](ai/rag/tonyzedginidze-awesome-opensource-ai.md)** (`workflow` | `useful` tier)
+  * Summary: * Curated repository aggregating top-tier, genuinely open-source AI projects, models, tools, and infrastructure. * Encompasses modern machine learning domains including LLMs, generative AI, autonomous agents, and RAG pipelines. * Serves as a dynamica
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/tonyzedginidze/awesome-opensource-ai>
 
@@ -187982,6 +187992,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[VIA-SD: Verification via Intra-Model Routing for Speculative Decoding](ai/research/arxiv-2606-12243.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.12243v1 Announce Type: cross Abstract: Speculative decoding (SD) addresses the high inference costs of LLMs by having lightweight drafters generate candidates for large verifiers to validate in parallel. Existing draft-verify methods use b
   * Source URL: <https://arxiv.org/abs/2606.12243>
+
+* **[vin67/crewai_docker](ai/agents/vin67-crewai-docker.md)** (`template` | `useful` tier)
+  * Summary: * Provides a containerized deployment template specifically engineered for CrewAI multi-agent Python applications. * Utilizes a Dockerfile-based architecture to ensure consistent runtime environments and dependency isolation for AI agent workflows. *
+  * Tags: `agents`, `github-repo`, `python`, `workflows`
+  * Source URL: <https://github.com/vin67/crewai_docker>
 
 * **[Weakly Supervised Segmentation as Semantic-Based Regularization](ai/rag/arxiv-2605-13674.md)** (`prompt` | `useful` tier)
   * Summary: arXiv:2605.13674v2 Announce Type: replace-cross Abstract: Weakly supervised semantic segmentation (WSSS) trains dense pixel-level segmentation models from partial or coarse annotations such as bounding boxes, scribbles, or image-level tags. While rec
@@ -192594,11 +192609,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.28986>
 
-* **[adongwanai/AgentGuide](ai/rag/adongwanai-agentguide.md)** (`framework` | `useful` tier)
-  * Summary: * Comprehensive technical documentation covering AI agent development frameworks, harness engineering, and context window optimization. * Advanced RAG implementations including GraphRAG, iterative retrieval strategies, and multi-agent orchestration p
-  * Tags: `agents`, `anthropic`, `github-repo`, `hackernews`, `mdx`, `rag`
-  * Source URL: <https://github.com/adongwanai/AgentGuide>
-
 * **[AdROD: HyperNetwork-based Adversarially Robust Object Detection for Autonomous Driving](ai/rag/arxiv-2608-16031.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.16031v1 Announce Type: new Abstract: Camera-based object detectors are vulnerable to physical adversarial attacks designed to suppress detections. While adversarial training and input purification offer some protection, they often overfit
   * Tags: `agents`, `benchmark`, `paper`, `rag`
@@ -193120,7 +193130,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.10539>
 
 * **[AI-Application-and-Integration-Lab/MegaRAG](ai/rag/ai-application-and-integration-lab-megarag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a multimodal graph-based Retrieval-Augmented Generation (RAG) framework designed to process and reason across heterogeneous data modalities. * Constructs structured knowledge representations via multimodal graphs to capture complex seman
+  * Summary: * Implements a multimodal graph-based Retrieval-Augmented Generation (RAG) framework designed to process and integrate heterogeneous data modalities. * Leverages structured graph representations to model complex relationships between multimodal entit
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/AI-Application-and-Integration-Lab/MegaRAG>
 
@@ -193249,8 +193259,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/aiwaves-cn/agents>
 
-* **[ajac-zero/example-rag-app](ai/rag/ajac-zero-example-rag-app.md)** (`dataset` | `useful` tier)
-  * Summary: * Implements a containerized Retrieval-Augmented Generation (RAG) architecture in TypeScript featuring comprehensive type-checking and 100% test coverage. * Integrates LiteLLM to provide unified abstraction and routing support across over 100 distinc
+* **[ajac-zero/example-rag-app](ai/rag/ajac-zero-example-rag-app.md)** (`dataset` | `essential` tier)
+  * Summary: * Implements a production-ready RAG application in TypeScript featuring full type-checking and 100% test coverage. * Integrates LiteLLM for multi-provider support across 100+ language model backends. * Incorporates built-in LLM observability via Lang
   * Tags: `github-repo`, `rag`, `typescript`
   * Source URL: <https://github.com/ajac-zero/example-rag-app>
 
@@ -193273,6 +193283,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.11445v1 Announce Type: cross Abstract: Machine-learned circuit parameters could remove one of the main bottlenecks of variational quantum eigensolvers: the classical optimization loop, with its typical barren plateaus, local minima, and co
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.11445>
+
+* **[alfredodeza/azure-rag](ai/rag/alfredodeza-azure-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture using Python and Azure services. * Facilitates context-aware querying and information retrieval over custom
+  * Tags: `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/alfredodeza/azure-rag>
 
 * **[AlgoRAG: Retrieval-Augmented Generation for Theoretical Computer Science Education -- A Comprehensive Evaluation Framework for Algorithm Analysis and Complexity Theory](ai/rag/arxiv-2609-14572.md)** (`template` | `useful` tier)
   * Summary: arXiv:2609.14572v1 Announce Type: cross Abstract: Teaching abstract theoretical computer science (TCS) concepts such as algorithm analysis and complexity theory is challenging because students must handle formal proofs and asymptotic reasoning that c
@@ -193299,7 +193314,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.28639>
 
 * **[ali-bahrainian/RAG_best_practices](ai/rag/ali-bahrainian-rag-best-practices.md)** (`framework` | `useful` tier)
-  * Summary: * Implements advanced Retrieval-Augmented Generation (RAG) optimization pipelines using Python to enhance context precision and reduce hallucination rates in LLM outputs. * Incorporates strategies for hybrid search, document chunking optimization, an
+  * Summary: * Implements advanced Retrieval-Augmented Generation (RAG) optimization pipelines using Python to enhance context relevancy and reduce hallucination rates. * Incorporates sophisticated chunking strategies, hybrid search mechanisms, and re-ranking alg
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/ali-bahrainian/RAG_best_practices>
 
@@ -193917,11 +193932,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.12991v1 Announce Type: new Abstract: Cyclic peptides represent a promising class of therapeutic compounds in modern drug discovery, often offering improved stability and binding affinity. However, the de novo design of cyclic peptides rema
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.12991>
-
-* **[apecloud/ApeRAG](ai/rag/apecloud-aperag.md)** (`benchmark` | `essential` tier)
-  * Summary: * Implements a production-ready GraphRAG architecture utilizing multi-modal document indexing and hybrid vector-graph search mechanisms. * Integrates Model Context Protocol (MCP) support and autonomous AI agents for advanced context engineering and e
-  * Tags: `agents`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/apecloud/ApeRAG>
 
 * **[Aperture: Merge-Consistent Rotary States for Compressed Tokens](ai/rag/arxiv-2609-36781.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.36781v1 Announce Type: new Abstract: Token compression combines content from several positions, yet rotary position embeddings usually assign the merged token one coordinate. We ask what positional information must survive later merges. Ap
@@ -194932,18 +194942,13 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `hackernews`, `rag`, `web-crawled`, `youtube`
   * Source URL: <https://aws.amazon.com/terms/?nc1=f_pr>
 
-* **[aws-samples/amazon-bedrock-samples](ai/rag/aws-samples-amazon-bedrock-samples.md)** (`framework` | `useful` tier)
-  * Summary: * Provides reference implementations and Jupyter Notebooks for interacting with diverse foundational models via the Amazon Bedrock API. * Demonstrates generative AI architectures including Retrieval-Augmented Generation (RAG), vector embeddings, and
-  * Tags: `github-repo`, `jupyter notebook`, `rag`
-  * Source URL: <https://github.com/aws-samples/amazon-bedrock-samples>
-
 * **[AYLA: Architecting a loss landscape in shallow neural networks to accelerate feature recovery](ai/rag/arxiv-2504-01875.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2504.01875v4 Announce Type: replace Abstract: Feature learning in shallow neural networks exhibits rich yet fragile dynamics, including prolonged plateaus, abrupt phase transitions, and sensitivity to optimization hyperparameters. While recent
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2504.01875>
 
 * **[Azure-Samples/aisearch-openai-rag-audio](ai/rag/azure-samples-aisearch-openai-rag-audio.md)** (`template` | `useful` tier)
-  * Summary: * Implements the VoiceRAG pattern utilizing Azure OpenAI's `gpt-4o-realtime-preview` model for bidirectional, low-latency conversational audio experiences. * Integrates Azure AI Search as a vector database to perform Retrieval-Augmented Generation (R
+  * Summary: * Implements the VoiceRAG architectural pattern to facilitate low-latency, interactive voice-based generative AI experiences via multimodal real-time language models. * Integrates Azure OpenAI's `gpt-4o-realtime-preview` model with Azure AI Search to
   * Tags: `github-repo`, `models`, `openai`, `python`, `rag`
   * Source URL: <https://github.com/Azure-Samples/aisearch-openai-rag-audio>
 
@@ -194952,23 +194957,18 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `github-repo`, `html`, `openai`, `rag`
   * Source URL: <https://github.com/Azure-Samples/app-service-rag-openai-ai-search-dotnet>
 
-* **[Azure-Samples/azure-openai-rag-workshop-template](ai/rag/azure-samples-azure-openai-rag-workshop-template.md)** (`template` | `useful` tier)
-  * Summary: * Provides a TypeScript-based template for deploying custom ChatGPT instances using Retrieval-Augmented Generation (RAG) on Azure OpenAI. * Implements foundational architecture patterns for combining large language models with enterprise data retriev
-  * Tags: `github-repo`, `openai`, `rag`, `typescript`
-  * Source URL: <https://github.com/Azure-Samples/azure-openai-rag-workshop-template>
-
-* **[Azure-Samples/chat-with-your-data-solution-accelerator](ai/rag/azure-samples-chat-with-your-data-solution-accelerator.md)** (`template` | `essential` tier)
-  * Summary: * Implements the Retrieval-Augmented Generation (RAG) architecture using Azure AI Search for scalable data retrieval and Azure OpenAI LLMs for chat-based Q&A interfaces. * Serves as an enterprise-grade solution accelerator incorporating production-re
+* **[Azure-Samples/chat-with-your-data-solution-accelerator](ai/rag/azure-samples-chat-with-your-data-solution-accelerator.md)** (`template` | `useful` tier)
+  * Summary: * Implements the Retrieval-Augmented Generation (RAG) architecture using Azure AI Search for context retrieval and Azure OpenAI LLMs for chat-based Q&A experiences. * Packaged as an Azure Developer CLI (`azd`) template to streamline provisioning, inf
   * Tags: `github-repo`, `openai`, `python`, `rag`
   * Source URL: <https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator>
 
 * **[Azure/agent-innovator-lab](ai/rag/azure-agent-innovator-lab.md)** (`framework` | `useful` tier)
-  * Summary: * Implements advanced search optimization and retrieval-augmented generation (RAG) architectural patterns using Azure services. * Provides end-to-end Jupyter Notebook implementations for designing, orchestrating, and structuring autonomous AI agents.
+  * Summary: * Implements advanced search optimization and Retrieval-Augmented Generation (RAG) architectural patterns using Azure infrastructure. * Demonstrates modular AI agent design methodologies tailored for scalable enterprise deployments. * Incorporates sy
   * Tags: `agents`, `benchmark`, `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/Azure/agent-innovator-lab>
 
 * **[BAAI/bge-m3](ai/rag/huggingface-baai-bge-m3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 3671, Downloads: 37756557)
+  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 3670, Downloads: 37661310)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-m3>
 
@@ -194978,7 +194978,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/BAAI/bge-reranker-v2-m3>
 
 * **[BAAI/bge-small-en-v1.5](ai/rag/huggingface-baai-bge-small-en-v1-5.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 578, Downloads: 40534170)
+  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 579, Downloads: 40066706)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-small-en-v1.5>
 
@@ -195067,6 +195067,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.15207>
 
+* **[bakrianoo/mini-rag](ai/rag/bakrianoo-mini-rag.md)** (`benchmark` | `essential` tier)
+  * Summary: * Implements a production-ready Retrieval-Augmented Generation (RAG) architecture using Python and FastAPI for educational purposes. * Provides a step-by-step implementation covering core RAG pipeline components, including data ingestion, embedding g
+  * Tags: `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/bakrianoo/mini-rag>
+
 * **[Balance of Benchmarks: Evidence Retention and Multiplicity-Aware Model Comparison](ai/rag/arxiv-2608-30044.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2608.30044v4 Announce Type: replace-cross Abstract: Benchmark aggregation requires decisions about how much evidence to use and how much influence each benchmark receives. Curated suites control influence through selection, which can exclude in
   * Tags: `benchmark`, `models`, `rag`
@@ -195111,6 +195116,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2510.09596v2 Announce Type: replace Abstract: Today's generative models thrive with large amounts of supervised data and informative reward functions characterizing the quality of the generation. They work under the assumptions that the supervi
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2510.09596>
+
+* **[bangoc123/retrieval-backend-with-rag](ai/rag/bangoc123-retrieval-backend-with-rag.md)** (`dataset` | `useful` tier)
+  * Summary: * Implements Retrieval-Augmented Generation (RAG) pipeline optimized specifically for Vietnamese natural language processing use cases. * Provides a robust Python-based backend architecture tailored for efficient document retrieval and context genera
+  * Tags: `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/bangoc123/retrieval-backend-with-rag>
 
 * **[BASE: Batch-Aware Selection of Experts Using Predicted Removal Error for Efficient MoE Decoding](ai/rag/arxiv-2609-36222.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2609.36222v1 Announce Type: new Abstract: Large language models are increasingly expensive to serve. In large-scale serving systems, autoregressive decoding is often bottlenecked by transferring model weights from accelerator high-bandwidth mem
@@ -196337,6 +196347,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.09647>
 
+* **[Blackout vs. Freeze: Analyzing Physical Failure Modes of VLAs under Camera Faults](ai/rag/arxiv-2609-39145.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2609.39145v2 Announce Type: replace-cross Abstract: Unreliable visual inputs can harm task performance and cause potential physical safety risks for vision-language-action (VLA) models. We analyze how $\pi 0.5$ and GR00T models act under input
+  * Source URL: <https://arxiv.org/abs/2609.39145>
+
 * **[BLADE: ReliaBle Dynamic Hardware-Aware SNN-ANN Boundary SeLection for Event-BAseD Object DEtection](ai/rag/arxiv-2609-17562.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.17562v1 Announce Type: cross Abstract: Hybrid Spiking Neural Network (SNN)-Artificial Neural Network (ANN) architectures combine the energy efficiency of SNNs with the superior detection accuracy of ANNs for event-based object detection. E
   * Tags: `benchmark`, `hackernews`, `models`, `paper`, `rag`
@@ -196402,8 +196416,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2511.11421>
 
-* **[bojieli/ai-agent-book](ai/rag/bojieli-ai-agent-book.md)** (`framework` | `useful` tier)
-  * Summary: * Open-source repository for the comprehensive technical book *"Deep Dive into AI Agents: Design Principles and Engineering Practice"* by Bojie Li. * Covers core AI agent architectures, including context engineering, agent memory systems, Retrieval-A
+* **[bojieli/ai-agent-book](ai/rag/bojieli-ai-agent-book.md)** (`tool` | `useful` tier)
+  * Summary: * Open-source technical repository for the book "深入理解 AI Agent：设计原理与工程实践" by Bojie Li, providing comprehensive manuscript content and compiled PDFs. * Includes chapter-by-chapter reference implementations and code examples focused on Python-based AI
   * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/bojieli/ai-agent-book>
 
@@ -197793,7 +197807,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.03819>
 
 * **[Chaelsoo/Zetsu](ai/rag/chaelsoo-zetsu.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a specialized Retrieval-Augmented Generation (RAG) pipeline tailored specifically for offensive security methodologies, vulnerabilities, and exploitation techniques. * Leverages Python to ingest, embed, and query security documentation,
+  * Summary: * Implements a specialized Retrieval-Augmented Generation (RAG) pipeline tailored for offensive security knowledge retrieval and analysis. * Built using Python to process, index, and query technical cybersecurity documentation, exploits, and methodol
   * Tags: `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/Chaelsoo/Zetsu>
 
@@ -197881,11 +197895,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2604.05543v2 Announce Type: replace Abstract: Multivariate time series forecasting often struggles to capture long-range dependencies due to fixed lookback windows. Retrieval-augmented forecasting addresses this by retrieving historical segment
   * Tags: `benchmark`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2604.05543>
-
-* **[chaoql/rag-best-practices](ai/rag/chaoql-rag-best-practices.md)** (`framework` | `essential` tier)
-  * Summary: * Provides architectural blueprints and production-ready implementation patterns for optimizing Retrieval-Augmented Generation (RAG) pipelines with Large Language Models. * Incorporates advanced data preprocessing, hybrid search indexing, and re-rank
-  * Tags: `benchmark`, `github-repo`, `hackernews`, `python`, `rag`
-  * Source URL: <https://github.com/chaoql/rag-best-practices>
 
 * **[Chaos Is a LADDER: Domain Generalization Beyond Invariance via Reweighting](ai/rag/arxiv-2607-26458.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.26458v2 Announce Type: replace-cross Abstract: Domain generalization (DG) aims to learn from multiple source domains and generalize to unseen target domains. Most DG methods pursue invariance: they seek a causal representation whose predic
@@ -198148,7 +198157,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.36218>
 
 * **[Cinnamon/kotaemon](ai/rag/cinnamon-kotaemon.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a modular Retrieval-Augmented Generation (RAG) framework optimized for context-aware document querying and conversational AI. * Utilizes a Python-based architecture designed for seamless integration with diverse Large Language Models (LL
+  * Summary: * Implements an open-source Retrieval-Augmented Generation (RAG) framework optimized for context-aware document querying and conversational AI. * Built using Python, integrating large language models (LLMs) with advanced vector retrieval pipelines fo
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/Cinnamon/kotaemon>
 
@@ -198446,6 +198455,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Unweight**: Lossless compression system for LLM weight tensors achieving 1.44x compression on BF16 MLP weights with GPU-native decompression for inference on NVIDIA Hopper GPUs (H100, H200). - **RFC 9935**: Standardizes algorithm identifiers for
   * Tags: `hackernews`, `models`, `paper`, `rag`, `reddit`, `web-crawled`
   * Source URL: <https://research.cloudflare.com/>
+
+* **[cloudflare/agentic-inbox](ai/rag/cloudflare-agentic-inbox.md)** (`tool` | `useful` tier)
+  * Summary: * Implements a self-hosted, serverless email client and autonomous AI agent executed entirely within the Cloudflare Workers runtime ecosystem. * Utilizes TypeScript for robust type safety and maintainable asynchronous event-driven processing of inbou
+  * Tags: `agents`, `github-repo`, `rag`, `typescript`
+  * Source URL: <https://github.com/cloudflare/agentic-inbox>
 
 * **[Cluster-Aware Matching via Laplacian Optimal Transport](ai/rag/arxiv-2607-16178.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.16178v1 Announce Type: cross Abstract: In many applications of matching, the point clouds to be matched are not merely unstructured sets of points but rather samples from distributions with an intrinsic cluster structure. In such cases, as
@@ -198856,6 +198870,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Two Community Providers**: Ollama integration in AI SDK is supported via `nordwestt/ollama-ai-provider-v2` (direct HTTP API) and `ai-sdk-ollama` (official Ollama JS client), each offering distinct feature sets and optimization paths. - **Feature
   * Tags: `agents`, `hackernews`, `meta-ai`, `models`, `rag`, `web-crawled`
   * Source URL: <https://ai-sdk.dev/providers/community-providers/ollama>
+
+* **[Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository](ai/rag/community-dreams-foundation-agentic-rag-chatbot-hackathon-agentic-rag-chatbot-te.md)** (`template` | `useful` tier)
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
+  * Tags: `agents`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository>
 
 * **[Community-Driven API and AI Writer Design for Openly Scaling Community Notes](ai/rag/arxiv-2609-40067.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.40067v1 Announce Type: cross Abstract: Community Notes is a crowd-sourced approach for adding context to posts on X. Contributors propose and rate notes, forming the inputs to an open-source, open-data algorithm that determines which notes
@@ -199926,8 +199945,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.04083>
 
-* **[coree/awesome-rag](ai/rag/coree-awesome-rag.md)** (`framework` | `essential` tier)
-  * Summary: * Curated repository indexing essential resources, frameworks, and academic literature dedicated to Retrieval-Augmented Generation (RAG) architectures in large language models. * Categorizes foundational techniques, embedding models, vector databases
+* **[coree/awesome-rag](ai/rag/coree-awesome-rag.md)** (`framework` | `useful` tier)
+  * Summary: * Curated repository aggregating resources, frameworks, and academic literature specifically focused on Retrieval-Augmented Generation (RAG) architectures for Large Language Models. * Organizes technical tooling related to vector embeddings, advanced
   * Tags: `github-repo`, `hackernews`, `rag`, `unknown`
   * Source URL: <https://github.com/coree/awesome-rag>
 
@@ -200825,7 +200844,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://www.nist.gov/cybersecurity/cybersecurity-privacy-stakeholder-engagement>
 
 * **[CyberSunil/LLMVault](ai/rag/cybersunil-llmvault.md)** (`prompt` | `useful` tier)
-  * Summary: * Implements an intentionally vulnerable training platform and CTF lab designed to demonstrate the OWASP LLM Top 10 vulnerabilities. * Covers specialized AI security domains including prompt injection, retrieval-augmented generation (RAG) security, a
+  * Summary: * Implements a Capture The Flag (CTF) training platform engineered around the OWASP LLM Top 10 vulnerabilities to facilitate GenAI penetration testing. * Covers critical attack vectors including direct and indirect prompt injection, RAG-specific secu
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/CyberSunil/LLMVault>
 
@@ -200945,8 +200964,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.18248>
 
 * **[Danielskry/Awesome-RAG](ai/rag/danielskry-awesome-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Curated collection of Retrieval-Augmented Generation (RAG) applications, frameworks, and architectural patterns within the generative AI ecosystem. * Provides structured resources for optimizing large language model (LLM) context windows, vector da
-  * Tags: `github-repo`, `rag`, `unknown`
+  * Summary: * Curated collection of Retrieval-Augmented Generation (RAG) frameworks, libraries, and tools for Large Language Models. * Categorized resources covering advanced retrieval techniques, vector databases, evaluation frameworks, and production deploymen
+  * Tags: `benchmark`, `github-repo`, `hackernews`, `rag`, `unknown`
   * Source URL: <https://github.com/Danielskry/Awesome-RAG>
 
 * **[dannyblaker/rag-tutorial](ai/rag/dannyblaker-rag-tutorial.md)** (`tutorial` | `essential` tier)
@@ -201099,13 +201118,18 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.24717>
 
-* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`framework` | `essential` tier)
-  * Summary: * Comprehensive technical guide for Retrieval-Augmented Generation (RAG) system development, covering full-stack architecture from embedding models to vector databases and LLMs. * Integrates prominent AI frameworks and tools including LangChain, Llam
+* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`framework` | `useful` tier)
+  * Summary: * Provides a comprehensive, production-oriented technical guide for Retrieval-Augmented Generation (RAG) system development using Python. * Integrates modern LLM ecosystems and orchestration frameworks, including LangChain, LlamaIndex, and advanced m
   * Tags: `github-repo`, `hackernews`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/datawhalechina/all-in-rag>
 
-* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`tool` | `useful` tier)
-  * Summary: * Provides a comprehensive, beginner
+* **[datawhalechina/hello-agents](ai/rag/datawhalechina-hello-agents.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements foundational Large Language Model (LLM) agent architectures from scratch, covering core execution loops, planning, and memory management mechanisms in Python. * Integrates Retrieval-Augmented Generation (RAG) paradigms to enhance agent k
+  * Tags: `agents`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/datawhalechina/hello-agents>
+
+* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`benchmark` | `useful` tier)
+  * Summary: * Comprehensive tutorial repository designed for developers to learn large language model (LLM) application development, implemented primarily in Jupyter Notebooks. * Focuses on core LLM engineering stacks, specifically emphasizing LangChain integrat
   * Tags: `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/datawhalechina/llm-universe>
 
@@ -201133,6 +201157,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.01821v1 Announce Type: cross Abstract: Diffusion vision-language models (dVLMs) iteratively denoise masked responses while conditioning each denoising step on visual evidence, making visual conditioning a substantial recurring inference co
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.01821>
+
+* **[DavidZWZ/Awesome-Deep-Research](ai/rag/davidzwz-awesome-deep-research.md)** (`framework` | `useful` tier)
+  * Summary: * Curates a comprehensive collection of resources, frameworks, and papers focused on agentic deep research systems powered by Large Language Models. * Highlights advanced methodologies in agentic Retrieval-Augmented Generation (RAG), automated web se
+  * Tags: `agents`, `github-repo`, `paper`, `rag`, `unknown`
+  * Source URL: <https://github.com/DavidZWZ/Awesome-Deep-Research>
 
 * **[DAYJOB: A Benchmark for Long-Horizon Professional Work](ai/rag/arxiv-2610-01306.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.01306v1 Announce Type: new Abstract: Professional work often starts with a brief request that leaves the professional to work out what is needed, which documents matter, and whether the request's premise holds. We introduce DAYJOB, a bench
@@ -201540,12 +201569,12 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.14161>
 
 * **[DEEP-PolyU/Awesome-GraphRAG](ai/rag/deep-polyu-awesome-graphrag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Curated repository aggregating academic surveys, research papers, evaluation benchmarks, and open-source implementations focused on graph-based retrieval-augmented generation (GraphRAG). * Highlights methodologies integrating knowledge graphs with
+  * Summary: * Curated repository aggregating comprehensive academic surveys, peer-reviewed papers, evaluation benchmarks, and open-source implementations focused on graph-based retrieval-augmented generation (GraphRAG). * Structures state-of-the-art research int
   * Tags: `benchmark`, `github-repo`, `paper`, `rag`, `unknown`
   * Source URL: <https://github.com/DEEP-PolyU/Awesome-GraphRAG>
 
 * **[DEEP-PolyU/LinearRAG](ai/rag/deep-polyu-linearrag.md)** (`framework` | `useful` tier)
-  * Summary: * Introduces LinearRAG, a linear graph retrieval-augmented generation framework designed for scalable operation on large-scale corpora. * Leverages graph-based data structures to model complex relationships and multi-hop reasoning within retrieval pi
+  * Summary: * Implements LinearRAG, a linear graph retrieval-augmented generation framework optimized for large-scale corpora as presented at ICLR 2026. * Leverages graph-structured representations to enhance context retrieval and reduce generation hallucination
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/DEEP-PolyU/LinearRAG>
 
@@ -201955,8 +201984,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://adamdrake.com/developing-your-ai-bs-detector-v2.html>
 
 * **[devloperdevesh/EnterpriseRAG-AI](ai/rag/devloperdevesh-enterpriserag-ai.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements a Linux-native security and governance mesh utilizing eBPF specifically tailored for enterprise AI agent and RAG workloads. * Provides distributed cloud-native observability and runtime policy enforcement for generative AI infrastructure
-  * Tags: `agents`, `github-repo`, `python`, `rag`
+  * Summary: * Implements a Linux-native security and governance mesh specifically engineered for AI agent and RAG workloads using eBPF technology. * Provides fine-grained observability, monitoring, and policy enforcement at the kernel level for distributed AI in
+  * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/devloperdevesh/EnterpriseRAG-AI>
 
 * **[DexCast: Learning Real-World Dexterous Control from Human Videos](ai/rag/arxiv-2610-14691.md)** (`framework` | `useful` tier)
@@ -202103,6 +202132,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.11969v2 Announce Type: replace-cross Abstract: Point-adjustment (PA), for years the default scoring protocol in time-series anomaly detection (TSAD), was shown by Kim et al. (2022) to award near-perfect F1 to random anomaly scores. The fie
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.11969>
+
+* **[didilili/ai-agents-from-zero](ai/rag/didilili-ai-agents-from-zero.md)** (`framework` | `useful` tier)
+  * Summary: * Provides a
+  * Tags: `agents`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/didilili/ai-agents-from-zero>
 
 * **[DiDPO: Diff-in-Diff Policy Optimization for Coding Agent Training](ai/rag/arxiv-2608-07147.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.07147v1 Announce Type: new Abstract: Reinforcement learning with Verifiable Reward (RLVR) has emerged as a powerful paradigm for training coding agents, where the execution feedback from compilation and tests provides objective verificatio
@@ -203127,6 +203161,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.23197v1 Announce Type: cross Abstract: Anomaly detection on multivariate sensor time series is critical for industrial monitoring of cyber-physical systems (CPS), where even subtle deviations from normal behavior can indicate process disru
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.23197>
+
+* **[Don't Ask Agents to Do Everything: Selective Agentic Reasoning for Single-Image 3D Indoor Scene Generation](ai/rag/arxiv-2606-08402.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2606.08402v4 Announce Type: replace-cross Abstract: Recent agentic scene generation frameworks often rely on holistic pipelines that ask agents to resolve multiple entangled factors at once, which limits their performance in complex real-world
+  * Tags: `agents`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2606.08402>
 
 * **[Don't Claim Benchmark-Oriented Optimization Improves General Coding Capability -- Diverse Evaluation Is Required](ai/rag/arxiv-2608-13566.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.13566v1 Announce Type: new Abstract: Post-training papers, model cards, and blog posts often treat scores on a small set of coding benchmarks (e.g., SWE-bench and LiveCodeBench) as evidence of broad coding capability, both for research art
@@ -204243,6 +204282,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.08025>
 
+* **[elizaOS/eliza](ai/rag/elizaos-eliza.md)** (`framework` | `useful` tier)
+  * Summary: * Open-source TypeScript-based agentic operating system designed for orchestrating autonomous AI agents, multi-agent swarms, and intelligent chatbots. * Modular architecture supporting extensible plugins for integrating external platforms, communicat
+  * Tags: `agents`, `github-repo`, `rag`, `typescript`
+  * Source URL: <https://github.com/elizaOS/eliza>
+
 * **[ELVA: Exploring Ranking-Driven Universal Multimodal Retrieval](ai/rag/arxiv-2606-20280.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.20280v2 Announce Type: replace-cross Abstract: Leveraging Multimodal Large Language Models (MLLMs) via contrastive learning has become a mainstream paradigm for improving the performance of Universal Multimodal Retrieval (UMR). However, pr
   * Tags: `benchmark`, `paper`, `rag`
@@ -204883,7 +204927,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.06551>
 
 * **[EternityJune25/ComoRAG](ai/rag/eternityjune25-comorag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a cognitive-inspired memory-organized Retrieval-Augmented Generation (ComoRAG) architecture tailored for stateful long narrative reasoning. * Designed to manage and reason over extended contexts by structuring retrieved and internal stat
+  * Summary: * Implements a cognitive-inspired memory-organized architecture (ComoRAG) designed specifically for stateful long narrative reasoning tasks. * Leverages structured memory organization to manage and track complex state dynamics across extended textual
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/EternityJune25/ComoRAG>
 
@@ -205667,8 +205711,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2611.21698>
 
-* **[facebookresearch/CRAG](ai/rag/facebookresearch-crag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems to test factual accuracy and robustness across diverse knowledge domains. * Evaluates end-to-end RAG pipeline performance by simu
+* **[facebookresearch/CRAG](ai/rag/facebookresearch-crag.md)** (`dataset` | `useful` tier)
+  * Summary: * Provides a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems across diverse domains and question types. * Incorporates web-scale knowledge retrieval tasks to rigorously test the robustness, fa
   * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/facebookresearch/CRAG>
 
@@ -205926,6 +205970,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.02321v1 Announce Type: cross Abstract: Graph functional dependencies (GFD) are a recently-developed concept aimed at capturing both topological structures in graphs and functional dependencies between attributes. The process of verifying w
   * Tags: `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.02321>
+
+* **[FastKernels: Benchmarking GPU Kernel Generation in Production](ai/rag/arxiv-2605-23215.md)** (`framework` | `useful` tier)
+  * Summary: arXiv:2605.23215v3 Announce Type: replace-cross Abstract: LLM-based agents for GPU kernel generation are advancing rapidly, but the benchmarks they optimize against evaluate kernels in isolation, with synthetic inputs and weak baselines, rewarding sa
+  * Tags: `agents`, `anthropic`, `benchmark`
+  * Source URL: <https://arxiv.org/abs/2605.23215>
 
 * **[FastOPD: On-Policy Distillation for Lightweight VLA Deployment](ai/rag/arxiv-2610-02832.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.02832v1 Announce Type: cross Abstract: Vision-Language-Action (VLA) foundation models have scaled rapidly to enhance manipulation performance and generalizability, but this scaling incurs high computational costs that render real-world dep
@@ -206207,8 +206256,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.00543>
 
-* **[felladrin/awesome-ai-web-search](ai/rag/felladrin-awesome-ai-web-search.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository cataloging software frameworks, metasearch engines, and tools integrating generative AI with web search capabilities. * Focuses on architectures leveraging Retrieval-Augmented Generation (RAG), Large Language Model (LLM) inferenc
+* **[felladrin/awesome-ai-web-search](ai/rag/felladrin-awesome-ai-web-search.md)** (`benchmark` | `useful` tier)
+  * Summary: * Curated repository cataloging software and tools that integrate artificial intelligence with web search and retrieval-augmented generation (RAG). * Focuses on open-source and proprietary projects spanning LLM inference, metasearch engines, and auto
   * Tags: `github-repo`, `html`, `rag`
   * Source URL: <https://github.com/felladrin/awesome-ai-web-search>
 
@@ -206936,6 +206985,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.37488v1 Announce Type: cross Abstract: Frozen multimodal large language models (MLLMs) now solve standard referring expression comprehension with a single prompted call, yet on adversarial benchmarks with same-category distractors and nega
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.37488>
+
+* **[Fosowl/agenticSeek](ai/rag/fosowl-agenticseek.md)** (`api` | `useful` tier)
+  * Summary: * Implements a fully local autonomous AI agent architecture capable of reasoning, web browsing, and code execution without relying on external paid APIs. * Leverages locally hosted large language models (specifically optimized for reasoning like Deep
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `scripts`
+  * Source URL: <https://github.com/Fosowl/agenticSeek>
 
 * **[Foundation model embeddings capture pre-diagnostic changes on screening mammograms](ai/rag/arxiv-2609-26605.md)** (`workflow` | `useful` tier)
   * Summary: arXiv:2609.26605v1 Announce Type: cross Abstract: Foundation model embeddings of screening mammograms may encode pre-diagnostic tissue change without task-specific adaptation. We tested whether embeddings move faster along a data-derived "cancer dire
@@ -207836,6 +207890,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`, `web-crawled`
   * Source URL: <https://www.ftc.gov/tips-advice/business-center/guidance/ftcs-endorsement-guides-what-people-are-asking>
 
+* **[FudanDNN-NLP/RAG](ai/rag/fudandnn-nlp-rag.md)** (`framework` | `useful` tier)
+  * Summary: * Implements the systematic evaluation framework from "Searching for Best Practices in Retrieval-Augmented Generation" (EMNLP 2024) to optimize RAG pipeline configurations. * Provides modular Python implementations for benchmarking various retrieval,
+  * Tags: `benchmark`, `github-repo`, `paper`, `python`, `rag`
+  * Source URL: <https://github.com/FudanDNN-NLP/RAG>
+
 * **[Full Bayesian Reinforcement Learning via LF-IBIS](ai/rag/arxiv-2607-01741.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.01741v2 Announce Type: replace-cross Abstract: Reinforcement Learning (RL) is a sequential decision-making framework in which an agent learns optimal policies through interaction with an environment by maximizing cumulative rewards. Among
   * Tags: `agents`, `models`, `rag`
@@ -207992,8 +208051,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2603.27910>
 
 * **[gabrielchua/RAGxplorer](ai/rag/gabrielchua-ragxplorer.md)** (`dataset` | `useful` tier)
-  * Summary: * Provides an interactive Streamlit-based user interface for visualizing Retrieval-Augmented Generation (RAG) vector spaces and data pipelines. * Utilizes dimensionality reduction techniques to map high-dimensional document embeddings into interpreta
-  * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`
+  * Summary: * Provides an interactive Streamlit and Python-based interface for visualizing Retrieval-Augmented Generation (RAG) vector spaces and embedding distributions. * Evaluates semantic retrieval mechanics by mapping query vectors against embedded document
+  * Tags: `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/gabrielchua/RAGxplorer>
 
 * **[Gainsight AI - Gainsight Inc.](ai/rag/gainsight-ai-gainsight-inc.md)** (`tutorial` | `useful` tier)
@@ -208825,6 +208884,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.26181v1 Announce Type: new Abstract: Functional verification dominates integrated circuit (IC) front-end engineering effort, and a single missed bug that escapes to silicon can trigger a costly respin. Recent large language models (LLMs) o
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.26181>
+
+* **[gomate-community/awesome-papers-for-rag](ai/rag/gomate-community-awesome-papers-for-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Curates a comprehensive research repository focused exclusively on retrieval-augmented generation (RAG) methodologies and architectures. * Categorizes academic papers and technical resources to track state-of-the-art advancements in retriever-gener
+  * Tags: `github-repo`, `hackernews`, `paper`, `python`, `rag`
+  * Source URL: <https://github.com/gomate-community/awesome-papers-for-rag>
 
 * **[Goodhart in the Planner: Sampling-Based Control Exploits Rewards Learned from Human Preferences](ai/rag/arxiv-2611-09670.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.09670v3 Announce Type: replace-cross Abstract: Robots increasingly plan by searching against a reward model learned from human preferences. We measure what this search does to the true objective. On HalfCheetah and Hopper with crowd-source
@@ -210300,11 +210364,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/HKUDS/LightRAG>
 
-* **[HKUDS/MiniRAG](ai/rag/hkuds-minirag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a streamlined Retrieval-Augmented Generation (RAG) framework optimized specifically for small-scale, open-source Large Language Models (LLMs). * Reduces architectural and pipeline complexity in RAG systems to improve deployment efficienc
-  * Tags: `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/HKUDS/MiniRAG>
-
 * **[HKUDS/RAG-Anything](ai/rag/hkuds-rag-anything.md)** (`framework` | `useful` tier)
   * Summary: * Comprehensive Python-based framework for Retrieval-Augmented Generation (RAG). *
   * Tags: `github-repo`, `python`, `rag`
@@ -210316,14 +210375,19 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/HKUDS/UrbanGPT>
 
 * **[HKUDS/VideoRAG](ai/rag/hkuds-videorag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal conversational agents. * Utilizes large language models (LLMs) and multi-modal vision-language architectures to enable contextual que
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `youtube`
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal large language model interaction. * Utilizes advanced video indexing and retrieval mechanisms to query specific temporal segments and
+  * Tags: `github-repo`, `python`, `rag`, `youtube`
   * Source URL: <https://github.com/HKUDS/VideoRAG>
 
 * **[HKUNLP/instructor-embedding](ai/rag/hkunlp-instructor-embedding.md)** (`prompt` | `useful` tier)
   * Summary: - Introduces **Instructor**, a text embedding model fine-tuned with instructions to generalize across diverse tasks (e.g., classification, retrieval, clustering) without task-specific retraining. - Leverages **instruction-aware embeddings** by condit
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/HKUNLP/instructor-embedding>
+
+* **[hllqkb/Spring-AI-Ailibaba-Best-Practices](ai/rag/hllqkb-spring-ai-ailibaba-best-practices.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a Java-based personal knowledge base AI QA system leveraging Spring AI Alibaba for LLM integration, supporting SSE streaming and historical chat persistence. * Integrates advanced RAG architectures utilizing vector databases, embedding m
+  * Tags: `agents`, `github-repo`, `java`, `rag`
+  * Source URL: <https://github.com/hllqkb/Spring-AI-Ailibaba-Best-Practices>
 
 * **[HO-FL: Hybrid-Order Federated Learning for Heterogeneous Edge Devices](ai/rag/arxiv-2609-39074.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.39074v1 Announce Type: new Abstract: Federated learning (FL) on memory-constrained edge devices faces a dilemma: first-order (FO) optimization (i.e., backpropagation) demands substantial memory, whereas zeroth-order (ZO) optimization suffe
@@ -211140,8 +211204,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2608.12957>
 
-* **[IAAR-Shanghai/CRUD_RAG](ai/rag/iaar-shanghai-crud-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Evaluates Large Language Models (LLMs) on Retrieval-Augmented Generation (RAG) using a comprehensive Chinese benchmark covering Create, Read, Update, and Delete operations. * Tests both traditional retrieval-based generation pipelines and dynamic k
+* **[IAAR-Shanghai/CRUD_RAG](ai/rag/iaar-shanghai-crud-rag.md)** (`framework` | `useful` tier)
+  * Summary: * Introduces CRUD-RAG, a comprehensive Chinese benchmark designed to evaluate Large Language Models (LLMs) across Create, Read, Update, and Delete operations within Retrieval-Augmented Generation (RAG) pipelines. * Evaluates dynamic knowledge integra
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/IAAR-Shanghai/CRUD_RAG>
 
@@ -211719,11 +211783,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.36589>
 
-* **[infranodus/crewai-infranodus-templates](ai/rag/infranodus-crewai-infranodus-templates.md)** (`template` | `useful` tier)
-  * Summary: * Integrates CrewAI multi-agent frameworks with the InfraNodus API for dynamic knowledge graph construction and text network analysis. * Provides Python-based templates designed to leverage graph-based topological insights for enhanced agent reasonin
-  * Tags: `agents`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/infranodus/crewai-infranodus-templates>
-
 * **[Infrared Hotspot-Guided Early Warning of Lithium-Ion Battery Thermal Runaway Under Mechanical Abuse](ai/rag/arxiv-2608-20383.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.20383v1 Announce Type: cross Abstract: Mechanical abuse can trigger thermal runaway (TR) in lithium-ion batteries through localized heat generation before sensor signals become decisive. This paper proposes a two-stage early-warning approa
   * Tags: `benchmark`, `paper`, `rag`
@@ -211910,7 +211969,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.17373>
 
 * **[IntelLabs/fastRAG](ai/rag/intellabs-fastrag.md)** (`framework` | `useful` tier)
-  * Summary: * Provides an optimized Python framework for efficient Retrieval-Augmented Generation (RAG) pipelines leveraging Intel hardware architectures. * Integrates advanced information retrieval and generative components, including ColBERTa, sentence-transfo
+  * Summary: * Provides an optimized Python framework for efficient Retrieval-Augmented Generation (RAG) pipelines leveraging Intel hardware architectures. * Integrates advanced information retrieval and NLP components including ColBERT, sentence-transformers, kn
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/IntelLabs/fastRAG>
 
@@ -212454,8 +212513,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.19407>
 
-* **[itsdecodingai/llm-twin-course](ai/rag/itsdecodingai-llm-twin-course.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements an end-to-end LLM and RAG system architecture utilizing MLOps best practices across 12 hands-on Python lessons. * Integrates streaming data pipelines and vector databases (such as Qdrant) for scalable context retrieval. * Leverages produ
+* **[itsdecodingai/llm-twin-course](ai/rag/itsdecodingai-llm-twin-course.md)** (`tutorial` | `essential` tier)
+  * Summary: * Implements an end-to-end production-ready LLM and RAG system architecture following advanced LLMOps best practices across 12 hands-on Python lessons. * Integrates modern data engineering and vector search infrastructure utilizing Bytewax for stream
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/itsdecodingai/llm-twin-course>
 
@@ -212724,8 +212783,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.28421>
 
-* **[jxzhangjhu/Awesome-LLM-RAG](ai/rag/jxzhangjhu-awesome-llm-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository aggregating research papers, frameworks, and tools focused on advanced Retrieval-Augmented Generation (RAG) techniques for Large Language Models. * Categorizes resources spanning embedding models, vector databases, hybrid search
+* **[jxzhangjhu/Awesome-LLM-RAG](ai/rag/jxzhangjhu-awesome-llm-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Curated collection of advanced Retrieval-Augmented Generation (RAG) techniques, architectures, and research papers for Large Language Models. * Focuses on semantic embedding optimization, information retrieval algorithms, and context-augmentation s
   * Tags: `github-repo`, `hackernews`, `paper`, `rag`, `unknown`
   * Source URL: <https://github.com/jxzhangjhu/Awesome-LLM-RAG>
 
@@ -212965,7 +213024,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.24294>
 
 * **[KnowledgeXLab/LeanRAG](ai/rag/knowledgexlab-leanrag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a knowledge-graph-based retrieval-augmented generation (RAG) framework utilizing semantic aggregation to capture complex relational context. * Features a hierarchical retrieval mechanism designed to improve precision and scalability acro
+  * Summary: * Implements a knowledge-graph-based retrieval-augmented generation (RAG) framework utilizing semantic aggregation to capture complex relational contexts. * Employs a hierarchical retrieval mechanism to optimize multi-granular context extraction and
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/KnowledgeXLab/LeanRAG>
 
@@ -213135,7 +213194,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://python.langchain.com/docs/integrations/document_loaders/>
 
 * **[langchain-ai/langgraph](ai/rag/langchain-ai-langgraph.md)** (`framework` | `useful` tier)
-  * Summary: * Implements cyclic graph execution topologies specifically designed for building state
+  * Summary: * Provides a graph-based orchestration framework specifically designed for building stateful, resilient, and multi-agent LLM applications. * Features native support for cyclical execution flows, persistent state management, and human-in-the-loop inte
   * Tags: `agents`, `github-repo`, `openai`, `python`, `rag`
   * Source URL: <https://github.com/langchain-ai/langgraph>
 
@@ -215334,11 +215393,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.06206>
 
-* **[Loop Corrections in Random Feature Models: Mixed Train-Test Covariances Beyond the Mean Kernel](ai/research/arxiv-2604-12827.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2604.12827v5 Announce Type: replace-cross Abstract: We study how joint fluctuations of the training and test kernels affect fixed-design random feature ridge regression with frozen features. A centered second-order resolvent expansion gives cor
-  * Tags: `benchmark`, `rag`
-  * Source URL: <https://arxiv.org/abs/2604.12827>
-
 * **[Loop-Free Inverse Reinforcement Learning via Sequential Value Recovery with Q-Score Matching](ai/rag/arxiv-2609-38955.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.38955v1 Announce Type: new Abstract: Inverse Reinforcement Learning (IRL) aims to recover a reward function that explains expert demonstrations. Existing IRL methods typically rely on a bi-level optimization procedure that alternates betwe
   * Tags: `benchmark`, `rag`
@@ -215753,11 +215807,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.11288v1 Announce Type: cross Abstract: We introduce the Self-Evolving Agentic Operating System (SE-AOS): a new class of AI agent that treats exploit capability as a mutable, versioned kernel it extends at runtime, observing its own failure
   * Tags: `agents`, `benchmark`, `producthunt`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.11288>
-
-* **[malonge/RaGOO](ai/rag/malonge-ragoo.md)** (`tutorial` | `useful` tier)
-  * Summary: * Deprecated bioinformatics tool designed for reference-guided genome scaffolding and ordering via minimap2 alignments. * Replaced by its successor repository, RagTag, for ongoing development and support. * Developed in Python for genomic assembly er
-  * Tags: `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/malonge/RaGOO>
 
 * **[MamaBench: Benchmarking LLM Robustness in Maternal and Child Health Diagnosis through Counterfactual Clinical Perturbation](ai/rag/arxiv-2607-14385.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.14385v2 Announce Type: replace-cross Abstract: Large language models achieve strong scores on medical benchmarks, yet these benchmarks evaluate each question in isolation, providing no measure of whether a system can distinguish clinically
@@ -216746,6 +216795,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `hackernews`, `models`, `paper`, `rag`, `scripts`, `web-crawled`
   * Source URL: <https://www.microsoft.com/legal/terms-of-use>
 
+* **[microsoft/promptflow-rag-project-template](ai/rag/microsoft-promptflow-rag-project-template.md)** (`template` | `useful` tier)
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
+  * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`
+  * Source URL: <https://github.com/microsoft/promptflow-rag-project-template>
+
 * **[microsoft/rag-time](ai/rag/microsoft-rag-time.md)** (`benchmark` | `useful` tier)
   * Summary: - **RAG Time**: A structured 5-week learning program focused on Retrieval-Augmented Generation (RAG) techniques, covering hybrid search, vector indexing, and quantization methods (binary/scalar) for efficient LLM augmentation. - **Key Technologies**:
   * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `models`, `openai`, `rag`
@@ -217341,7 +217395,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.22121>
 
 * **[modelscope/evalscope](ai/rag/modelscope-evalscope.md)** (`framework` | `useful` tier)
-  * Summary: * Streamlined, customizable framework for comprehensive evaluation and performance benchmarking of Large Language Models (LLMs), Vision-Language Models (VLMs), and AIGC systems. * Supports multi-modal evaluation pipelines and Retrieval-Augmented Gene
+  * Summary: * Provides a streamlined, customizable Python framework for evaluating Large Language Models (LLMs), Vision-Language Models (VLMs), and AIGC systems. * Supports comprehensive performance benchmarking across diverse tasks, including Retrieval-Augmente
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/modelscope/evalscope>
 
@@ -218280,6 +218334,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.13121>
 
+* **[naver/bergen](ai/rag/naver-bergen.md)** (`framework` | `useful` tier)
+  * Summary: * Provides a specialized benchmarking framework designed specifically for evaluating Retrieval-Augmented Generation (RAG) pipelines. * Evaluates both retrieval mechanisms and generation components using standardized LLM metrics in a Jupyter Notebook
+  * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`, `reddit`
+  * Source URL: <https://github.com/naver/bergen>
+
 * **[Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation](ai/rag/arxiv-2609-15800.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2609.15800v1 Announce Type: new Abstract: Visual Retrieval-Augmented Generation (VRAG) empowers models to navigate and answer queries about visually rich documents by retrieving relevant page images as visual evidence and reasoning over their c
   * Tags: `agents`, `models`, `rag`
@@ -218725,11 +218784,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2607.07855>
 
-* **[nicknochnack/Llama2RAG](ai/rag/nicknochnack-llama2rag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing the Llama 2 70B large language model. * Integrates the LlamaIndex (formerly GPT Index) framework for efficient document indexing, parsing, and context retrieval. * Provided as an
-  * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `meta-ai`, `models`, `rag`
-  * Source URL: <https://github.com/nicknochnack/Llama2RAG>
-
 * **[NIFA: Nonlinear IMC enhanced FPGA for efficient ML inference](ai/rag/arxiv-2607-15123.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2607.15123v1 Announce Type: cross Abstract: Recent FPGAs have improved deep learning (DL) inference efficiency through dedicated tensor blocks and in-BRAM computation. ReRAM-based analog in-memory computing (IMC) pushes efficiency further, offe
   * Tags: `benchmark`, `models`, `rag`
@@ -218749,6 +218803,16 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.14284v2 Announce Type: replace-cross Abstract: Ambient artificial intelligence (AI) scribes have moved rapidly from experimental pilots to enterprise-wide deployment across health systems, promising reduced documentation burden and improve
   * Tags: `benchmark`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.14284>
+
+* **[NirDiamant/agents-towards-production](ai/rag/nirdiamant-agents-towards-production.md)** (`framework` | `useful` tier)
+  * Summary: * Provides code-first tutorials for transitioning GenAI agents from prototypes to enterprise-grade production deployments. * Implements multi-agent systems and advanced RAG architectures utilizing frameworks like LangGraph and MCP (Model Context Prot
+  * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`
+  * Source URL: <https://github.com/NirDiamant/agents-towards-production>
+
+* **[NirDiamant/RAG_Techniques](ai/rag/nirdiamant-rag-techniques.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides comprehensive, code-driven Jupyter Notebook tutorials implementing advanced Retrieval-Augmented Generation (RAG) paradigms,
+  * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `meta-ai`, `models`, `openai`, `rag`
+  * Source URL: <https://github.com/NirDiamant/RAG_Techniques>
 
 * **[NIST Finalizes ‘Lightweight Cryptography’ Standard to Protect Small Devices | NIST](ai/rag/nist-finalizes-lightweight-cryptography-standard-t.md)** (`tutorial` | `useful` tier)
   * Summary: - NIST finalized *Ascon-Based Lightweight Cryptography Standards for Constrained Devices* (NIST SP 800-232), selecting four Ascon-family algorithms (ASCON-128 AEAD, ASCON-Hash 256, ASCON-XOF 128, ASCON-CXOF 128) optimized for resource-constrained IoT
@@ -219150,6 +219214,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/NVIDIA/SkillSpector>
 
+* **[NVIDIA/workbench-example-hybrid-rag](ai/rag/nvidia-workbench-example-hybrid-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline optimized for execution within NVIDIA AI Workbench. * Combines hybrid search methodologies to improve context retrieval accuracy and relevance for downstream LLMs. * Leverages Python-based
+  * Tags: `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/NVIDIA/workbench-example-hybrid-rag>
+
 * **[OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning](ai/rag/arxiv-2610-36335.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.36335v1 Announce Type: new Abstract: Large language models (LLMs) perform well across many real-world tasks but remain prone to hallucination, limiting their reliability in domains such as biomedicine and healthcare, where answers must be
   * Tags: `agents`, `benchmark`, `rag`
@@ -219236,8 +219305,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.03839>
 
 * **[olegnazarov/rag-security-scanner](ai/rag/olegnazarov-rag-security-scanner.md)** (`framework` | `useful` tier)
-  * Summary: * Automated penetration testing framework specifically designed to identify critical vulnerabilities in Retrieval-Augmented Generation (RAG) pipelines and LLM-powered applications. * Evaluates AI architectures against standardized security benchmarks
-  * Tags: `benchmark`, `github-repo`, `openai`, `python`, `rag`
+  * Summary: * Automates security auditing and penetration testing specifically tailored for Retrieval-Augmented Generation (RAG) pipelines, LLM-based chatbots, and virtual assistants. * Detects critical AI vulnerabilities mapped to the OWASP top risks for large
+  * Tags: `github-repo`, `openai`, `python`, `rag`
   * Source URL: <https://github.com/olegnazarov/rag-security-scanner>
 
 * **[ollama/ollama](ai/rag/ollama-ollama.md)** (`tool` | `useful` tier)
@@ -219961,7 +220030,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.16774>
 
 * **[opendataloader-project/opendataloader-pdf](ai/rag/opendataloader-project-opendataloader-pdf.md)** (`benchmark` | `useful` tier)
-  * Summary: * High-performance Java-based PDF parser engineered for AI-ready data extraction, Retrieval-Augmented Generation (RAG), and automated PDF accessibility (PDF/UA, EAA). * Provides advanced structural document analysis, including precise bounding-box ex
+  * Summary: * Provides a Java-based PDF parsing engine specifically optimized for generating AI-ready data, Retrieval-Augmented Generation (RAG), and automated PDF accessibility (PDF/UA, EAA). * Extracts complex document structures including tables, bounding box
   * Tags: `github-repo`, `java`, `rag`
   * Source URL: <https://github.com/opendataloader-project/opendataloader-pdf>
 
@@ -220189,11 +220258,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.28437v1 Announce Type: new Abstract: Molecular optimization is commonly performed under a limited oracle budget, which makes deciding what to evaluate as important as deciding what to generate. We introduce short-term graph memory, a plug-
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.28437>
-
-* **[oracle-devrel/oracle-ai-developer-hub](ai/rag/oracle-devrel-oracle-ai-developer-hub.md)** (`framework` | `useful` tier)
-  * Summary: * Provides reference architectures, Jupyter notebooks, and workshops implementing RAG, hybrid search, and vector databases on Oracle AI Database and OCI Generative AI. * Integrates orchestration frameworks like LangChain and LangGraph to construct ad
-  * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`
-  * Source URL: <https://github.com/oracle-devrel/oracle-ai-developer-hub>
 
 * **[Oracle-Efficient Combinatorial Semi-Bandits](ai/rag/arxiv-2510-21431.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2510.21431v2 Announce Type: replace-cross Abstract: We study the combinatorial semi-bandit problem where an agent selects a subset of base arms and receives individual feedback. While this generalizes the classical multi-armed bandit and has br
@@ -220449,6 +220513,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.26962v1 Announce Type: new Abstract: Molecular crystal structure prediction (CSP) is important in pharmaceuticals, agrochemicals, and organic electronics, where subtle differences in molecular conformation and packing can strongly affect m
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.26962>
+
+* **[PacktPublishing/LLM-Engineers-Handbook](ai/rag/packtpublishing-llm-engineers-handbook.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides a comprehensive, production-oriented guide for building, fine-tuning, and evaluating Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) applications. * Implements robust LLMOps and MLOps best practices for end-to-end mac
+  * Tags: `benchmark`, `github-repo`, `models`, `python`, `rag`
+  * Source URL: <https://github.com/PacktPublishing/LLM-Engineers-Handbook>
 
 * **[PACT-WAM: Predicting Actions and Visual Foresight with Compact Temporal Encoding for Robot Manipulation](ai/rag/arxiv-2602-15882.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.15882v2 Announce Type: replace-cross Abstract: Robot manipulation uses temporal context to select actions and visual foresight to assess their consequences, yet dense representations of past and future observations incur substantial proces
@@ -220729,6 +220798,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2604.20711v3 Announce Type: replace Abstract: AI-assisted consultation can speed large-scale public engagement, but concise summaries may reflect some submissions more closely than others. This paper introduces participatory provenance, a frame
   * Tags: `benchmark`, `hackernews`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2604.20711>
+
+* **[ParticleMedia/RAGTruth](ai/rag/particlemedia-ragtruth.md)** (`dataset` | `useful` tier)
+  * Summary: * Provides a specialized hallucination corpus designed for analyzing and developing trustworthy Retrieval-Augmented Generation (RAG) language models. * Contains token-level annotations mapping generated responses to source contexts to detect fine-gra
+  * Tags: `benchmark`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/ParticleMedia/RAGTruth>
 
 * **[Partition, Refine, and Detect: Preserving Novel Category Capacity in Open-Vocabulary Object Detection](ai/rag/arxiv-2611-12976.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.12976v1 Announce Type: cross Abstract: Open-vocabulary object detection (OVD) expects the model trained on base classes to recognize both base and novel classes at inference. Typical methods rely on CLIP-style vision-language embeddings, y
@@ -221456,7 +221530,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.12789>
 
 * **[pipeshub-ai/pipeshub-ai](ai/rag/pipeshub-ai-pipeshub-ai.md)** (`mcp-server` | `useful` tier)
-  * Summary: * Implements a permission-aware enterprise context layer and hybrid search engine supporting over 30 data sources (including Slack, Drive, Jira, and GitHub) for AI agents and RAG pipelines. * Exposes functionality natively through the Model Context P
+  * Summary: * Implements a permission-aware enterprise context layer supporting hybrid search, knowledge graphs, and agentic RAG across 30+ disparate data sources (e.g., Slack, Drive, Jira, GitHub, M365). * Exposes unified integration pipelines and retrieval cap
   * Tags: `agents`, `anthropic`, `github-repo`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/pipeshub-ai/pipeshub-ai>
 
@@ -221500,8 +221574,13 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2602.00593>
 
+* **[pixegami/langchain-rag-tutorial](ai/rag/pixegami-langchain-rag-tutorial.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a retrieval-augmented generation (RAG) pipeline leveraging Python and LangChain for context-aware LLM querying. * Utilizes a vector database backend to ingest, embed
+  * Tags: `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/pixegami/langchain-rag-tutorial>
+
 * **[pixegami/rag-tutorial-v2](ai/rag/pixegami-rag-tutorial-v2.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline leveraging LangChain and entirely local Large Language Models (LLMs) for inference and embeddings. * Incorporates a database update mechanism to dynamically manage, append, and refresh unde
+  * Summary: * Implements an improved Retrieval-Augmented Generation (RAG) pipeline leveraging LangChain and entirely local Large Language Models (LLMs) for offline execution and data privacy. * Features automated database update mechanisms to seamlessly handle d
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/pixegami/rag-tutorial-v2>
 
@@ -222985,8 +223064,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.26891>
 
 * **[pwnedlabs/ai-security-labs](ai/rag/pwnedlabs-ai-security-labs.md)** (`prompt` | `useful` tier)
-  * Summary: * Provides hands-on security training, labs, and tools specifically focused on LLMs, RAG architectures, and autonomous AI agents. * Covers adversarial attack vectors including prompt injection and vulnerabilities mapped to the OWASP LLM Top 10. * Ser
-  * Tags: `agents`, `github-repo`, `rag`, `unknown`
+  * Summary: * Provides hands-on security labs, courses, and tools specifically focused on LLMs, Retrieval-Augmented Generation (RAG), and autonomous AI agent architectures. * Covers critical vulnerabilities mapped to the OWASP LLM Top 10, emphasizing techniques
+  * Tags: `agents`, `github-repo`, `hackernews`, `rag`, `unknown`
   * Source URL: <https://github.com/pwnedlabs/ai-security-labs>
 
 * **[PXRD-Bench: How Close Are We to Determining Crystal Structures from Powder Diffraction?](ai/rag/arxiv-2610-16480.md)** (`framework` | `useful` tier)
@@ -223459,8 +223538,13 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2510.08667>
 
-* **[raganwald/raganwald.github.com](ai/rag/raganwald-raganwald-github-com.md)** (`template` | `useful` tier)
-  * Summary: * Implements personal blog and technical publication infrastructure using the Jekyll static site generator. * Houses Markdown-formatted source content, custom layouts, and HTML templates deployed directly to GitHub Pages. * Archives long-form essays,
+* **[raga-ai-hub/raga-llm-hub](ai/rag/raga-ai-hub-raga-llm-hub.md)** (`framework` | `useful` tier)
+  * Summary: * Provides a comprehensive Python framework for Large Language Model (LLM) evaluation, real-time guardrails, and security auditing within MLOps pipelines. * Focuses on automated assessment of LLM reliability, robustness, and safety vulnerabilities ac
+  * Tags: `benchmark`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/raga-ai-hub/raga-llm-hub>
+
+* **[raganwald/raganwald.github.com](ai/rag/raganwald-raganwald-github-com.md)** (`tool` | `useful` tier)
+  * Summary: * Functions as the Jekyll-based static site source repository for raganwald.com. * Contains raw HTML, markdown, and asset files compiled into the author's published technical blog posts and essays. * Configured for GitHub Pages deployment to host con
   * Tags: `github-repo`, `hackernews`, `html`, `rag`
   * Source URL: <https://github.com/raganwald/raganwald.github.com>
 
@@ -223475,8 +223559,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.22991>
 
 * **[ragnarokoffline/ragnarokoffline.github.io](ai/rag/ragnarokoffline-ragnarokoffline-github-io.md)** (`tool` | `useful` tier)
-  * Summary: * Provides a curated Pre-Renewal pack tailored for the Ragnarok Online MMORPG ecosystem. * Integrates compatibility features for rAthena private server emulation and OpenKore automation tools. * Hosted via GitHub Pages (`github.io`) to distribute sta
-  * Tags: `github-repo`, `html`, `rag`, `scripts`
+  * Summary: * Hosts an open-source Pre-Renewal game pack and configuration files tailored for Ragnarok Online emulation.
+  * Tags: `github-repo`, `html`, `rag`
   * Source URL: <https://github.com/ragnarokoffline/ragnarokoffline.github.io>
 
 * **[RAGScope: A Leakage-Controlled, Cost-Aware Evidence-Gating Protocol for RAG Hallucination Triage](ai/rag/arxiv-2609-39075.md)** (`framework` | `useful` tier)
@@ -223488,11 +223572,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.11683v1 Announce Type: cross Abstract: Graph retrieval-augmented generation (GraphRAG) enhances large language models with structured knowledge, yet existing systems construct knowledge graphs in a single extraction pass, producing noisy e
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2607.11683>
-
-* **[RaguTeam/RAGU](ai/rag/raguteam-ragu.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a modular GraphRAG framework designed for advanced knowledge graph construction and retrieval-augmented generation pipelines using large language models. * Integrates structured graph representations with natural language processing tech
-  * Tags: `github-repo`, `hackernews`, `python`, `rag`
-  * Source URL: <https://github.com/RaguTeam/RAGU>
 
 * **[RAID: Semantic Graph Diffusion for True Cold-Start and Cross-Lingual Forecasting](ai/rag/arxiv-2606-16925.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.16925v1 Announce Type: new Abstract: Time-series foundation models show strong transfer performance when given a non-empty history window. However, true cold-start scenarios, where a new item has no prior observations, violate this assumpt
@@ -226139,11 +226218,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `github-repo`, `kotlin`, `meta-ai`, `models`, `rag`
   * Source URL: <https://github.com/run-llama/llama-parse-java>
 
-* **[run-llama/ParseBench](ai/rag/run-llama-parsebench.md)** (`framework` | `useful` tier)
-  * Summary: * Evaluates document parsing, OCR, and table extraction capabilities specifically designed for AI agents and vision-language models. * Provides a standardized benchmarking framework integrated with LlamaIndex for quantifying PDF and document parsing
-  * Tags: `agents`, `benchmark`, `github-repo`, `meta-ai`, `models`, `python`, `rag`
-  * Source URL: <https://github.com/run-llama/ParseBench>
-
 * **[Running containers | Docker Docs](ai/rag/running-containers-docker-docs.md)** (`tutorial` | `useful` tier)
   * Summary: - `docker run` syntax: `docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...]` with image references supporting tags (`IMAGE:TAG`) or digests (`IMAGE@DIGEST`) for versioning and immutability. - Container isolation: Containers run with isolated
   * Tags: `models`, `rag`, `reddit`, `web-crawled`
@@ -226568,11 +226642,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.29992v2 Announce Type: replace-cross Abstract: We construct wavelet-based determinantal samplers on manifolds and geometric graphs whose approximation rates adapt to the regularity of the observable. On a Riemannian manifold of dimension $
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.29992>
-
-* **[Sangam: Efficiently Serving Diffusion LLMs with the AR Stack](ai/research/arxiv-2607-04206.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2607.04206v2 Announce Type: replace-cross Abstract: Diffusion language models (dLLMs) can commit multiple output positions per model invocation, but globally bidirectional attention prevents exact autoregressive (AR) KV caching. Approximate cac
-  * Tags: `hackernews`, `rag`
-  * Source URL: <https://arxiv.org/abs/2607.04206>
 
 * **[sanjeed5 (Sanjeed) · GitHub](ai/rag/sanjeed5-sanjeed-github.md)** (`framework` | `useful` tier)
   * Summary: - **AI Agent Development**: Built production-grade AI agents (Support Copilot, AI Video Agent, GenUI Agent) with 80% resolution rate for enterprise clients, including a NRF 2025/2026 presented retail solution. - **Open Source Contributions**: Major c
@@ -227015,7 +227084,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.29468>
 
 * **[SciPhi-AI/R2R](ai/rag/sciphi-ai-r2r.md)** (`benchmark` | `essential` tier)
-  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture exposed via a production-ready RESTful API. * Provides scalable vector search and retrieval-augmented question-answering pipelines optimized for large language models. * Built
+  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture with support for autonomous multi-step reasoning and dynamic tool execution. * Provides a production-ready, RESTful API backend designed for scalable integration of state-of-th
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/SciPhi-AI/R2R>
 
@@ -227318,11 +227387,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.38477v1 Announce Type: cross Abstract: Large language models (LLMs) incur substantial storage, memory-bandwidth and energy costs, motivating compact weight representations. Existing seed-based compression methods reconstruct weights from c
   * Tags: `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.38477>
-
-* **[SecurityClaw/SecurityClaw](ai/rag/securityclaw-securityclaw.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a modular, skill-based autonomous SOC agent architecture that continuously monitors and ingests telemetry data from OpenSearch and Elasticsearch backends. * Utilizes Retrieval-Augmented Generation (RAG) to construct dynamic behavioral me
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `scripts`
-  * Source URL: <https://github.com/SecurityClaw/SecurityClaw>
 
 * **[SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems](ai/rag/arxiv-2612-01625.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2612.01625v3 Announce Type: replace-cross Abstract: Large language models (LLMs) trained on chain of thoughts (CoT) of simpler problems often struggle with harder problems that require extrapolating familiar reasoning steps to longer horizons.
@@ -227885,7 +227949,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.23388>
 
 * **[sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2](ai/rag/huggingface-sentence-transformers-paraphrase-multilingual-minilm-l12-v2.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (Likes: 1400, Downloads: 23610998)
+  * Summary: Trending Hugging Face model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 (Likes: 1401, Downloads: 23412367)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/sentence-transformers/paraphrase-multilingual-minilm-l12-v2>
 
@@ -228720,7 +228784,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.06612>
 
 * **[sleeepeer/PoisonedRAG](ai/rag/sleeepeer-poisonedrag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements knowledge corruption attacks targeting Retrieval-Augmented Generation (RAG) pipelines in Large Language Models, as presented at USENIX Security 2025. * Demonstrates vulnerabilities where malicious documents injected into external knowled
+  * Summary: * Implements knowledge corruption attacks targeting Retrieval-Augmented Generation (RAG) pipelines in Large Language Models, accepted at USENIX Security 2025. * Expl
   * Tags: `github-repo`, `python`, `rag`, `reddit`
   * Source URL: <https://github.com/sleeepeer/PoisonedRAG>
 
@@ -228778,11 +228842,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.02324v1 Announce Type: cross Abstract: Foundation multimodal large language models are designed to support a broad spectrum of capabilities across diverse domains. Multi-teacher on-policy distillation (MOPD) provides an effective framework
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.02324>
-
-* **[SLUM-i: Semi-Supervised Learning for Urban Mapping of Informal Settlements](ai/research/arxiv-2602-04525.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2602.04525v4 Announce Type: replace-cross Abstract: Maps of informal settlements (slums) support urban planning, but segmenting them in satellite imagery requires pixel-level labels, which take local knowledge to draw and exist for few cities.
-  * Tags: `rag`
-  * Source URL: <https://arxiv.org/abs/2602.04525>
 
 * **[SMA: Who Said That? Auditing Membership Leakage in Semi-Black-box RAG Controlling](ai/rag/arxiv-2508-09105.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2508.09105v3 Announce Type: replace Abstract: Retrieval-Augmented Generation (RAG) and its Multimodal Retrieval-Augmented Generation (MRAG) significantly improve the knowledge coverage and contextual understanding of Large Language Models (LLMs
@@ -229643,8 +229702,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`, `web-crawled`
   * Source URL: <https://stackoverflow.co>
 
-* **[stackitcloud/rag-template](ai/rag/stackitcloud-rag-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture for AI chatbots and document management utilizing vector search capabilities. * Exposes a high-performance backend API built with FastAPI and integrated with Ollama for local Large Lang
+* **[stackitcloud/rag-template](ai/rag/stackitcloud-rag-template.md)** (`template` | `essential` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture for AI chatbots and document management utilizing Python, FastAPI, and vector search. * Integrates Ollama and vector databases to support local and scalable LLM orchestration. * Contain
   * Tags: `github-repo`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/stackitcloud/rag-template>
 
@@ -230122,11 +230181,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Scope & Applicability**: Rules govern JAMS-administered arbitrations where parties agree to use them or claims ≤$250K (excl. interest/fees); JAMS NAC/General Counsel oversees administration, with disputes assignable to any Resolution Center. - **
   * Tags: `agents`, `hackernews`, `paper`, `rag`, `reddit`, `web-crawled`, `youtube`
   * Source URL: <https://www.jamsadr.com/rules-streamlined-arbitration/>
-
-* **[streamlit/example-app-langchain-rag](ai/rag/streamlit-example-app-langchain-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture using LangChain integrated with a vectorstore for context retrieval. * Features hybrid search capabilities to optimize document retrieval relevance by combining keyword and vector-based
-  * Tags: `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/streamlit/example-app-langchain-rag>
 
 * **[StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting](ai/rag/arxiv-2612-05243.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2612.05243v1 Announce Type: cross Abstract: Vision-based 4D occupancy forecasting provides future scene states for autonomous-driving planning. Existing methods typically predict discrete future frames through latent transition or motion propag
@@ -230613,8 +230667,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `openai`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.16617>
 
-* **[SylphAI-Inc/GithubChat](ai/rag/sylphai-inc-githubchat.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a practical Retrieval-Augmented Generation (RAG) pipeline specifically designed for downloading and querying GitHub repositories locally via conversational interfaces. * Utilizes Python for backend processing, repository ingestion, vecto
+* **[SylphAI-Inc/GithubChat](ai/rag/sylphai-inc-githubchat.md)** (`framework` | `useful` tier)
+  * Summary: * Implements a practical Retrieval-Augmented Generation (RAG) pipeline specifically designed for downloading and querying GitHub repositories locally. * Written entirely in Python to facilitate seamless integration with machine learning ecosystems, v
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/SylphAI-Inc/GithubChat>
 
@@ -230938,11 +230992,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.03699>
 
-* **[TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md)** (`framework` | `useful` tier)
-  * Summary: * Provides cloud-agnostic, hands-on Python tutorials and autograded lessons spanning deep learning, machine learning, and MLOps across multiple execution environments (Colab, Kaggle, Binder, Jupyter). * Implements advanced production architectures in
-  * Tags: `agents`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials>
-
 * **[TART: A Modular Tool for Technique-Aware Audio-to-Tablature Guitar Transcription](ai/rag/arxiv-2609-11904.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.11904v1 Announce Type: new Abstract: Automatic Music Transcription (AMT) for guitar remains limited by three challenges: existing systems often fail to capture expressive techniques such as slides, bends, and percussive hits; they often as
   * Tags: `benchmark`, `hackernews`, `rag`
@@ -231063,11 +231112,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2610.06824>
 
-* **[TatarinBlack/ai-runtime-security-sandbox](ai/rag/tatarinblack-ai-runtime-security-sandbox.md)** (`prompt` | `useful` tier)
-  * Summary: * Implements a live RAG chatbot security sandbox to demonstrate runtime vulnerabilities including prompt injection, tool abuse, and excessive agency. * Provides a Python-based testing environment for analyzing and mitigating security risks in AI agen
-  * Tags: `agents`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/TatarinBlack/ai-runtime-security-sandbox>
-
 * **[Taurus: Accelerating Out-of-Core Graph Neural Network Inference on Billion-Scale Graphs](ai/rag/arxiv-2607-17374.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.17374v1 Announce Type: cross Abstract: Graph Neural Network (GNN) inference on billion-scale graphs is challenging due to the large memory footprint of features and embeddings and high disk I/O costs in out-of-core settings. Existing distr
   * Tags: `rag`
@@ -231184,7 +231228,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.01613>
 
 * **[techwithtim/ProductionGradeRAGPythonApp](ai/rag/techwithtim-productiongraderagpythonapp.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a production-grade Retrieval-Augmented Generation (RAG) architecture in Python for enterprise-level deployment. * Integrates vector database indexing and semantic search mechanisms to ground LLM responses on proprietary context. * Utiliz
+  * Summary: * Implements a production-grade Retrieval-Augmented Generation (RAG) architecture in Python for enterprise-level deployment. * Utilizes vector embeddings and semantic search mechanisms to query large-scale knowledge bases efficiently. * Integrates La
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/techwithtim/ProductionGradeRAGPythonApp>
 
@@ -231329,14 +231373,9 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://www.energy.gov/articles/ten-years-frontiers-energy-science>
 
 * **[Tencent/WeKnora](ai/rag/tencent-weknora.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a comprehensive open-source knowledge platform in Go that converts raw documents into retrieval-augmented generation (RAG) pipelines, autonomous reasoning agents, and self-maintaining wikis. * Features advanced search and evaluation prim
+  * Summary: * Implements an open-source, multi-tenant LLM knowledge platform in Go that converts unstructured raw documents into queryable Retrieval-Augmented Generation (RAG) pipelines. * Features autonomous reasoning agent capabilities and a self-maintaining W
   * Tags: `agents`, `benchmark`, `github-repo`, `go`, `meta-ai`, `models`, `openai`, `rag`
   * Source URL: <https://github.com/Tencent/WeKnora>
-
-* **[TencentCloudADP/youtu-graphrag](ai/rag/tencentcloudadp-youtu-graphrag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a vertically unified agentic architecture designed specifically for Graph Retrieval-Augmented Generation (GraphRAG) to handle complex reasoning tasks. * Integrates Large Language Models (LLMs) with graph-based structured data retrieval t
-  * Tags: `agents`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/TencentCloudADP/youtu-graphrag>
 
 * **[Tensor Data Scattering and the Impossibility of Slicing Theorem](ai/rag/arxiv-2012-01982.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2012.01982v3 Announce Type: replace Abstract: This paper proposes a standard way to represent sparse tensors. A broad theoretical framework for tensor data scattering methods used in various deep learning frameworks is established. This paper p
@@ -232042,11 +232081,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2605.22800>
 
-* **[The Metanym Game: An LLM Benchmark Without Ground Truth That Rises With the Models It Measures](ai/research/arxiv-2606-21008.md)** (`framework` | `useful` tier)
-  * Summary: arXiv:2606.21008v5 Announce Type: replace-cross Abstract: Benchmarks for language models usually rest on a ground truth fixed in advance: answer keys, labels or human panels. The metanym game needs none; it is self-contained. It is a word game for la
-  * Tags: `agents`, `benchmark`, `rag`
-  * Source URL: <https://arxiv.org/abs/2606.21008>
-
 * **[The Mirage of Calibrated Confidence: Trajectory-Independence of Verbalized Confidence in Vision-Language Models](ai/rag/arxiv-2609-18453.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.18453v1 Announce Type: new Abstract: A calibrated Vision-Language Model (VLM) can repeatedly self-correct, say "Wait, I should recheck," arrive at the wrong answer, and still report high confidence. We find that this occurs because verbali
   * Tags: `benchmark`, `rag`
@@ -232378,7 +232412,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.00969>
 
 * **[The-Swarm-Corporation/Multi-Agent-RAG-Template](ai/rag/the-swarm-corporation-multi-agent-rag-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements a collaborative multi-agent architecture using frameworks like AutoGen, CrewAI, and LangChain to process and analyze documents through Retrieval-Augmented Generation (RAG). * Integrates vector database backends including ChromaDB, Pineco
+  * Summary: * Implements a collaborative multi-agent architecture using frameworks like AutoGen, CrewAI, and Swarms for distributed document processing, analysis, and RAG pipelines. * Integrates vector database backends including ChromaDB, Pinecone, and Weaviate
   * Tags: `agents`, `anthropic`, `github-repo`, `openai`, `python`, `rag`
   * Source URL: <https://github.com/The-Swarm-Corporation/Multi-Agent-RAG-Template>
 
@@ -232962,6 +232996,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2509.03242>
 
+* **[topoteretes/awesome-ai-memory](ai/rag/topoteretes-awesome-ai-memory.md)** (`framework` | `useful` tier)
+  * Summary: * Curated repository aggregating open-source projects, frameworks, and libraries dedicated to implementing memory management in AI agents and language models. * Focuses on architectural paradigms including Retrieval-Augmented Generation (RAG), vector
+  * Tags: `agents`, `github-repo`, `html`, `rag`
+  * Source URL: <https://github.com/topoteretes/awesome-ai-memory>
+
 * **[TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference](ai/rag/arxiv-2606-27161.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.27161v3 Announce Type: replace Abstract: Multimodal large language models (MLLMs) have achieved strong multimodal reasoning capabilities, but their efficiency is limited by the large number of visual tokens, which introduces substantial co
   * Tags: `benchmark`, `paper`, `rag`
@@ -233278,7 +233317,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.31313>
 
 * **[towardsai/ragbook-notebooks](ai/rag/towardsai-ragbook-notebooks.md)** (`framework` | `useful` tier)
-  * Summary: * Provides practical Jupyter Notebook implementations and code examples for the "Building LLMs for Production" book by Towards AI. * Focuses on production-grade Retrieval-Augmented Generation (RAG) pipelines utilizing core frameworks like LangChain a
+  * Summary: * Provides production-grade Jupyter Notebook implementations accompanying the "Building LLMs for Production" book by Towards AI. * Focuses on Retrieval-Augmented Generation (RAG) pipelines and autonomous agent architectures utilizing Python framework
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `meta-ai`, `models`, `rag`
   * Source URL: <https://github.com/towardsai/ragbook-notebooks>
 
@@ -234986,8 +235025,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.22961>
 
 * **[vercel-labs/ai-sdk-preview-rag](ai/rag/vercel-labs-ai-sdk-preview-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a retrieval-augmented generation (RAG) architecture using TypeScript and the Vercel AI SDK. * Integrated with Next.js to provide server-side retrieval and client-side conversational UI components. * Designed for rapid prototyping of cont
-  * Tags: `frontend_ui`, `github-repo`, `rag`, `typescript`
+  * Summary: * Implements a retrieval-augmented generation (RAG) architecture using the V
+  * Tags: `github-repo`, `rag`, `typescript`
   * Source URL: <https://github.com/vercel-labs/ai-sdk-preview-rag>
 
 * **[vercel-labs/coding-agent-template](ai/rag/vercel-labs-coding-agent-template.md)** (`template` | `useful` tier)
@@ -235450,11 +235489,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `meta-ai`, `models`, `openai`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.03095>
 
-* **[vivy-yi/rag-tutorial](ai/rag/vivy-yi-rag-tutorial.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive, 20-chapter technical curriculum across 4 distinct modules spanning foundational RAG concepts to production deployment. * Includes 17 practical Jupyter Notebooks utilizing frameworks like LangChain and various vector databa
-  * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`
-  * Source URL: <https://github.com/vivy-yi/rag-tutorial>
-
 * **[VLA-GAUGE: Systematically Evaluating Generalization and Robustness in Vision-Language-Action Models](ai/rag/arxiv-2610-16567.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.16567v1 Announce Type: cross Abstract: Vision-Language-Action models (VLAs) have achieved high success rates on familiar manipulation tasks, yet it remains unclear whether such scores reflect genuine zero-shot generalization and perturbati
   * Tags: `benchmark`, `models`, `rag`
@@ -235490,11 +235524,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2410.00296>
 
-* **[vndee/local-assistant-examples](ai/rag/vndee-local-assistant-examples.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a local Retrieval-Augmented Generation (RAG) pipeline to build private, offline ChatPDF applications using Python. * Leverages LangChain for document processing
-  * Tags: `github-repo`, `meta-ai`, `models`, `python`, `rag`
-  * Source URL: <https://github.com/vndee/local-assistant-examples>
-
 * **[Vocabulary Dropout for Curriculum Diversity in LLM Co-Evolution](ai/rag/arxiv-2604-03472.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.03472v4 Announce Type: replace-cross Abstract: Co-evolutionary self-play, where one language model generates problems and another solves them, promises curriculum learning without human supervision. The promise breaks down early in practic
   * Tags: `benchmark`, `rag`
@@ -235524,11 +235553,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.37062v1 Announce Type: cross Abstract: Dynamic layer skipping reduces LLM computation by allowing each token to execute only a subset of the model's layers. However, existing skippers rely on specialized generation loops and do not integra
   * Tags: `meta-ai`, `models`, `producthunt`, `rag`, `reddit`
   * Source URL: <https://arxiv.org/abs/2609.37062>
-
-* **[vstorm-co/full-stack-ai-agent-template](ai/rag/vstorm-co-full-stack-ai-agent-template.md)** (`template` | `essential` tier)
-  * Summary: * Combines a Python-based FastAPI backend utilizing CrewAI, LangChain, LangGraph, and Pydantic-AI with a Next.js and TypeScript frontend. * Implements core production-ready AI capabilities including real-time streaming via WebSockets, Retrieval-Augme
-  * Tags: `agents`, `frontend_ui`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/vstorm-co/full-stack-ai-agent-template>
 
 * **[vToken: Token-Level Virtualization for Reclaimable KV Caches](ai/rag/arxiv-2608-13263.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.13263v1 Announce Type: new Abstract: Large language model serving faces a critical memory bottleneck: the KV cache grows with sequence length and batch size. PagedAttention uses fixed-size memory blocks to reduce allocator-level fragmentat
@@ -235836,7 +235860,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.15092>
 
 * **[wgcyeo/UniversalRAG](ai/rag/wgcyeo-universalrag.md)** (`framework` | `useful` tier)
-  * Summary: * Introduces a universal Retrieval-Augmented Generation (RAG) framework capable of processing and retrieving information across corpora with highly diverse data modalities and varying granularities. * Designed to handle heterogeneous multi-modal inpu
+  * Summary: * Implements a universal Retrieval-Augmented Generation (RAG) framework designed to handle corpora spanning diverse data modalities and varying granularities within a unified architecture. * Utilizes cross-modal indexing and alignment strategies to b
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/wgcyeo/UniversalRAG>
 
@@ -237320,7 +237344,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2605.12764>
 
 * **[Yigtwxx/awesome-rag-production](ai/rag/yigtwxx-awesome-rag-production.md)** (`framework` | `useful` tier)
-  * Summary: * Curated collection of battle-tested tools, frameworks, and architectural best practices specifically tailored for deploying scalable, production-grade Retrieval-Augmented Generation (RAG) systems. * Focuses heavily on the operational lifecycle of L
+  * Summary: * Curated collection of battle-tested tools, frameworks, and best practices specifically engineered for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems. * Focuses on enterprise LLMOps, vector databases, and optimizati
   * Tags: `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/Yigtwxx/awesome-rag-production>
 
@@ -237479,9 +237503,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/zhadyz/AI_SOC>
 
-* **[zhengxuJosh/Awesome-RAG-Vision](ai/rag/zhengxujosh-awesome-rag-vision.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository dedicated to advanced Retrieval-Augmented Generation (RAG) techniques applied specifically to computer vision tasks. * Compiles state-of-the-art literature, frameworks, and methodologies for multi-modal retrieval and vision-langu
-  * Tags: `github-repo`, `hackernews`, `rag`, `tex`
+* **[zhengxuJosh/Awesome-RAG-Vision](ai/rag/zhengxujosh-awesome-rag-vision.md)** (`tool` | `useful` tier)
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
+  * Tags: `github-repo`, `rag`, `tex`
   * Source URL: <https://github.com/zhengxuJosh/Awesome-RAG-Vision>
 
 * **[Zilliz - YouTube](ai/rag/zilliz-youtube.md)** (`tutorial` | `useful` tier)

@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/XMUDeepLIT/MemGraphRAG
-collected_at: '2026-12-05T22:55:22.817693+05:30'
-published_at: '2026-12-02T04:32:29Z'
+collected_at: '2026-12-08T21:14:17.480573+05:30'
+published_at: '2026-12-06T18:57:01Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
 - workflows
-stars: 236
+stars: 237
 language: Python
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-02-02T03:16:55Z'
 pushed_at: '2026-06-20T23:54:03Z'
 resource_id: github:xmudeeplit/memgraphrag
-first_seen: '2026-12-05T22:55:22.817693+05:30'
-last_seen: '2026-12-05T22:55:22.817693+05:30'
-last_checked: '2026-12-05T22:55:22.817693+05:30'
+first_seen: '2026-12-08T21:14:17.480573+05:30'
+last_seen: '2026-12-08T21:14:17.480573+05:30'
+last_checked: '2026-12-08T21:14:17.480573+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a multi-agent system combining memory mechanisms with graph-based Retrieval-Augmented Generation (GraphRAG) for complex information retrieval tasks.
-* Utilizes automated ontology construction and graph generation pipelines to structure unstructured data for downstream reasoning.
-* Employs collaborative agent workflows to optimize memory retrieval and context synthesis over graph-structured knowledge bases.
+* Implements a multi-agent system combining memory mechanisms with Graph Retrieval-Augmented Generation (GraphRAG) for enhanced knowledge retrieval.
+* Leverages automated ontology construction to structure complex relational data and improve graph-based context grounding.
+* Designed for advanced agent-memory workflows to optimize reasoning and context synthesis in large-scale language model deployments.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: XMUDeepLIT
-- Stars: 236
+- Stars: 237
 - Forks: 42
 - Language: Python
 - Topics: agent-memory, graph-construction, graphrag, multi-agent, ontology, ontology-construction, rag
-- Last Updated: 2026-12-02T04:32:29Z
+- Last Updated: 2026-12-06T18:57:01Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-02T03:16:55Z

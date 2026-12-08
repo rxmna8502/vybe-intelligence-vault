@@ -4,13 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Danielskry/Awesome-RAG
-collected_at: '2026-12-05T22:54:42.793390+05:30'
-published_at: '2026-12-05T15:32:36Z'
+collected_at: '2026-12-08T21:13:32.395127+05:30'
+published_at: '2026-12-07T15:57:56Z'
 tags:
+- benchmark
 - github-repo
+- hackernews
 - rag
 - unknown
-stars: 1439
+stars: 1443
 language: Unknown
 status: active
 license: CC0-1.0
@@ -18,9 +20,9 @@ archived: false
 created_at: '2024-04-12T14:45:44Z'
 pushed_at: '2026-11-23T09:24:40Z'
 resource_id: github:danielskry/awesome-rag
-first_seen: '2026-12-05T22:54:42.793390+05:30'
-last_seen: '2026-12-05T22:54:42.793390+05:30'
-last_checked: '2026-12-05T22:54:42.793390+05:30'
+first_seen: '2026-12-08T21:13:32.395127+05:30'
+last_seen: '2026-12-08T21:13:32.395127+05:30'
+last_checked: '2026-12-08T21:13:32.395127+05:30'
 health_score: 100
 ---
 
@@ -28,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of Retrieval-Augmented Generation (RAG) applications, frameworks, and architectural patterns within the generative AI ecosystem.
-* Provides structured resources for optimizing large language model (LLM) context windows, vector database integration, and hybrid search methodologies.
-* Serves as a reference index for developers building domain-specific knowledge retrieval systems and evaluating RAG pipeline performance.
+* Curated collection of Retrieval-Augmented Generation (RAG) frameworks, libraries, and tools for Large Language Models.
+* Categorized resources covering advanced retrieval techniques, vector databases, evaluation frameworks, and production deployment patterns.
+* Serves as a centralized directory for developers building generative AI applications that integrate external knowledge bases.
 
 ## Why It Matters
 
@@ -39,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Danielskry
-- Stars: 1439
-- Forks: 293
+- Stars: 1443
+- Forks: 297
 - Language: Unknown
 - Topics: artificial-intelligence, generative-ai, large-language-models, rag, retrieval-augmented-generation
-- Last Updated: 2026-12-05T15:32:36Z
+- Last Updated: 2026-12-07T15:57:56Z
 - License: CC0-1.0
 - Archived: No
 - Created At: 2024-04-12T14:45:44Z

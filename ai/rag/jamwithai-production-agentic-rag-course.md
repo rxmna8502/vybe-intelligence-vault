@@ -4,15 +4,17 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/jamwithai/production-agentic-rag-course
-collected_at: '2026-12-05T22:55:12.765056+05:30'
-published_at: '2026-12-05T16:58:22Z'
+collected_at: '2026-12-08T21:14:02.491519+05:30'
+published_at: '2026-12-08T15:25:00Z'
 tags:
 - agents
+- benchmark
 - github-repo
+- hackernews
 - python
 - rag
 - workflows
-stars: 10465
+stars: 10489
 language: Python
 status: active
 license: MIT
@@ -20,9 +22,9 @@ archived: false
 created_at: '2025-08-06T19:52:50Z'
 pushed_at: '2026-06-05T07:23:49Z'
 resource_id: github:jamwithai/production-agentic-rag-course
-first_seen: '2026-12-05T22:55:12.765056+05:30'
-last_seen: '2026-12-05T22:55:12.765056+05:30'
-last_checked: '2026-12-05T22:55:12.765056+05:30'
+first_seen: '2026-12-08T21:14:02.491519+05:30'
+last_seen: '2026-12-08T21:14:02.491519+05:30'
+last_checked: '2026-12-08T21:14:02.491519+05:30'
 health_score: 100
 ---
 
@@ -30,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Implements production-grade Retrieval-Augmented Generation (RAG) architectures leveraging agentic workflows in Python.
-* Integrates multi-agent orchestration frameworks for dynamic query decomposition, context refinement, and iterative validation loops.
-* Utilizes advanced indexing, hybrid search, and self-correction mechanisms to minimize hallucinations and optimize large language model context utilization.
+* Implements advanced agentic Retrieval-Augmented Generation (RAG) pipelines designed for enterprise production environments using Python.
+* Integrates autonomous agent workflows to dynamically handle query routing, multi-step reasoning, and iterative refinement of retrieved context.
+* Incorporates evaluation frameworks and optimization techniques to mitigate hallucination rates and improve factual accuracy in large language model outputs.
 
 ## Why It Matters
 
@@ -41,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: jamwithai
-- Stars: 10465
-- Forks: 2290
+- Stars: 10489
+- Forks: 2296
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-05T16:58:22Z
+- Last Updated: 2026-12-08T15:25:00Z
 - License: MIT
 - Archived: No
 - Created At: 2025-08-06T19:52:50Z

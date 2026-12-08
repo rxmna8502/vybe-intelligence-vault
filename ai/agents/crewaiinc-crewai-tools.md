@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/crewAIInc/crewAI-tools
-collected_at: '2026-12-07T14:03:58.124028+05:30'
-published_at: '2026-12-06T14:30:48Z'
+collected_at: '2026-12-08T21:16:47.612557+05:30'
+published_at: '2026-12-07T21:11:16Z'
 tags:
 - agents
 - github-repo
 - python
 - workflows
-stars: 1487
+stars: 1488
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: true
 created_at: '2024-01-11T17:29:13Z'
 pushed_at: '2025-10-23T18:08:34Z'
 resource_id: github:crewaiinc/crewai-tools
-first_seen: '2026-12-07T14:03:58.124028+05:30'
-last_seen: '2026-12-07T14:03:58.124028+05:30'
-last_checked: '2026-12-07T14:03:58.124028+05:30'
+first_seen: '2026-12-08T21:16:47.612557+05:30'
+last_seen: '2026-12-08T21:16:47.612557+05:30'
+last_checked: '2026-12-08T21:16:47.612557+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides modular integration tools and execution wrappers designed to extend the capabilities and environmental interaction modalities of CrewAI agents.
-* Implements specialized utility interfaces—including web scrapers, database connectors, and API clients—for autonomous agent workflows.
-* Exposes standardized Python interfaces for seamless tool injection and execution parameter handling within multi-agent orchestrations.
+* Provides modular Python toolsets designed to extend the execution and reasoning capabilities of CrewAI multi-agent systems.
+* Integrates specialized utility functions, data connectors, and external API interfaces directly into agent workflows.
+* Standardizes tool interfaces to facilitate seamless composition and execution within autonomous agent task pipelines.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: crewAIInc
-- Stars: 1487
-- Forks: 558
+- Stars: 1488
+- Forks: 559
 - Language: Python
 - Topics: ai, aiagents, crewai, crewai-tools
-- Last Updated: 2026-12-06T14:30:48Z
+- Last Updated: 2026-12-07T21:11:16Z
 - License: MIT
 - Archived: Yes
 - Created At: 2024-01-11T17:29:13Z

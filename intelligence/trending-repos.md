@@ -8,6 +8,7 @@ Open-source codebases, libraries, and developer configurations indexed on GitHub
 | [iris-eval/mcp-server](https://github.com/iris-eval/mcp-server) | `ai-coding-agents/` | 70 |
 | [HeadyZhang/agent-audit](https://github.com/HeadyZhang/agent-audit) | `ai-coding-agents/` | 70 |
 | [HKUDS/OpenPhone](https://github.com/HKUDS/OpenPhone) | `ai-coding-agents/` | 70 |
+| [yzfly/awesome-context-engineering](https://github.com/yzfly/awesome-context-engineering) | `ai-coding-agents/` | 70 |
 | [golf-mcp/golf](https://github.com/golf-mcp/golf) | `ai-coding-agents/` | 70 |
 | [braincrew-lab/langgraph-mcp-agents](https://github.com/braincrew-lab/langgraph-mcp-agents) | `ai-coding-agents/` | 70 |
 | [plusai-solutions/ai-scrum-master-template](https://github.com/plusai-solutions/ai-scrum-master-template) | `ai-coding-agents/` | 70 |
@@ -28,6 +29,5 @@ Open-source codebases, libraries, and developer configurations indexed on GitHub
 | [aden-hive/hive](https://github.com/aden-hive/hive) | `ai-coding-agents/` | 70 |
 | [kylestratis/ai_agents_mcp_examples](https://github.com/kylestratis/ai_agents_mcp_examples) | `ai-coding-agents/` | 70 |
 | [PentesterFlow/agent](https://github.com/PentesterFlow/agent) | `ai-coding-agents/` | 70 |
-| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | `ai-coding-agents/` | 70 |
 
 More resources will appear as the harvester collects them.

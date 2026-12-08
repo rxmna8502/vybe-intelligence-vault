@@ -4,24 +4,25 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/huangjia2019/ai-agents
-collected_at: '2026-12-05T22:56:07.822263+05:30'
-published_at: '2026-12-04T01:59:29Z'
+collected_at: '2026-12-08T21:14:57.488974+05:30'
+published_at: '2026-12-08T06:03:47Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - jupyter notebook
 - openai
 - workflows
-stars: 536
+stars: 538
 language: Jupyter Notebook
 status: active
 archived: false
 created_at: '2024-05-10T10:40:28Z'
 pushed_at: '2025-11-05T04:12:34Z'
 resource_id: github:huangjia2019/ai-agents
-first_seen: '2026-12-05T22:56:07.822263+05:30'
-last_seen: '2026-12-05T22:56:07.822263+05:30'
-last_checked: '2026-12-05T22:56:07.822263+05:30'
+first_seen: '2026-12-08T21:14:57.488974+05:30'
+last_seen: '2026-12-08T21:14:57.488974+05:30'
+last_checked: '2026-12-08T21:14:57.488974+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides foundational, beginner-friendly Jupyter Notebook examples for building Large Language Model (LLM) based AI agents.
-* Serves as companion code for the book 《大模型应用开发 动手做AI Agent》 (Large Model Application Development: Hands-on AI Agents).
-* Demonstrates core agentic workflows and LLM application development patterns to guide newcomers in the NLP space.
+* Provides foundational, beginner-oriented Jupyter Notebook implementations for building LLM-based autonomous AI agents.
+* Serves as a code companion for the technical publication *大模型应用开发 动手做AI Agent* (Large Model Application Development: Hands-on AI Agent).
+* Demonstrates core agentic workflows and LLM integration patterns using Python to onboard developers to generative AI application development.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: huangjia2019
-- Stars: 536
-- Forks: 134
+- Stars: 538
+- Forks: 135
 - Language: Jupyter Notebook
 - Topics: agent, ai, llm, nlp
-- Last Updated: 2026-12-04T01:59:29Z
+- Last Updated: 2026-12-08T06:03:47Z
 - Archived: No
 - Created At: 2024-05-10T10:40:28Z
 - Pushed At: 2025-11-05T04:12:34Z

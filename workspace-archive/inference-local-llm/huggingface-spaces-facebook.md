@@ -29,7 +29,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face space: facebook/MusicGen (Likes: 5124, Downloads: 0)
+Trending Hugging Face space: facebook/MusicGen (Likes: 5121, Downloads: 0)
 
 ## Use Cases
 

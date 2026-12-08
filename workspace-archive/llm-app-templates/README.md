@@ -23,10 +23,10 @@ https://github.com/vercel/ai (Vercel AI SDK)
 https://github.com/steven-tey/precedent (Precedent Next.js Template)
 - [kylestratis/ai_agents_mcp_examples](https://github.com/kylestratis/ai_agents_mcp_examples)
 - [coleam00/agentic-chat-application-template](https://github.com/coleam00/agentic-chat-application-template)
-- [vonzosten/awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph)
-- [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)
+- [zapier/AutomationBench](https://github.com/zapier/AutomationBench)
 - [secureagentics/Adrian](https://github.com/secureagentics/Adrian)
 - [Tencent/AI-Infra-Guard](https://github.com/tencent/ai-infra-guard)
+- [agentuniverse-ai/agentUniverse](https://github.com/agentuniverse-ai/agentUniverse)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/steven-tey/precedent (Precedent Next.js Template)
 
 ---
 
-*Last updated: 2026-12-08 08:05 IST*
+*Last updated: 2026-12-08 21:31 IST*

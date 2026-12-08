@@ -4,24 +4,23 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/agent0ai/agent-zero
-collected_at: '2026-12-08T07:51:53.932353+05:30'
-published_at: '2026-12-07T20:36:04Z'
+collected_at: '2026-12-08T21:16:02.594938+05:30'
+published_at: '2026-12-08T14:08:39Z'
 tags:
 - agents
 - github-repo
 - python
-- workflows
-stars: 20082
+stars: 20084
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2024-06-10T09:10:45Z'
-pushed_at: '2026-12-08T02:17:33Z'
+pushed_at: '2026-12-08T06:56:57Z'
 resource_id: github:agent0ai/agent-zero
-first_seen: '2026-12-08T07:51:53.932353+05:30'
-last_seen: '2026-12-08T07:51:53.932353+05:30'
-last_checked: '2026-12-08T07:51:53.932353+05:30'
+first_seen: '2026-12-08T21:16:02.594938+05:30'
+last_seen: '2026-12-08T21:16:02.594938+05:30'
+last_checked: '2026-12-08T21:16:02.594938+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a general-purpose autonomous AI agent framework capable of executing complex, multi-step workflows in dynamic environments.
-* Integrates native Linux execution capabilities, allowing the agent to interact directly with system environments, run code, and utilize command-line tools.
-* Utilizes a modular Python architecture designed for extensible tool integration, multi-agent coordination, and real-time task adaptation.
+* Implements a generic, general-purpose AI agent framework designed for autonomous execution within Linux environments.
+* Provides native system interaction capabilities allowing the agent to execute code, manipulate files, and utilize terminal commands dynamically.
+* Features a modular architecture in Python focused on recursive agent generation and extensible tool integration.
 
 ## Why It Matters
 
@@ -40,15 +39,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: agent0ai
-- Stars: 20082
-- Forks: 3915
+- Stars: 20084
+- Forks: 3916
 - Language: Python
 - Topics: agent, ai, assistant, autonomous, linux, zero
-- Last Updated: 2026-12-07T20:36:04Z
+- Last Updated: 2026-12-08T14:08:39Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-06-10T09:10:45Z
-- Pushed At: 2026-12-08T02:17:33Z
+- Pushed At: 2026-12-08T06:56:57Z
 
 ## Possible Use Cases
 

@@ -4,15 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TheAgentCompany/TheAgentCompany
-collected_at: '2026-12-05T22:56:37.904853+05:30'
-published_at: '2026-12-04T21:10:42Z'
+collected_at: '2026-12-08T21:15:27.543149+05:30'
+published_at: '2026-12-08T13:45:35Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - python
 - workflows
-stars: 832
+stars: 833
 language: Python
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-03-11T09:08:11Z'
 pushed_at: '2025-11-17T20:31:16Z'
 resource_id: github:theagentcompany/theagentcompany
-first_seen: '2026-12-05T22:56:37.904853+05:30'
-last_seen: '2026-12-05T22:56:37.904853+05:30'
-last_checked: '2026-12-05T22:56:37.904853+05:30'
+first_seen: '2026-12-08T21:15:27.543149+05:30'
+last_seen: '2026-12-08T21:15:27.543149+05:30'
+last_checked: '2026-12-08T21:15:27.543149+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a comprehensive benchmark environment designed to evaluate AI agents on complex, multi-step software engineering and organizational workflows within a simulated company.
-* Features diverse, realistic tasks spanning enterprise software development, IT administration, and cross-functional business operations.
-* Utilizes Python for its core architecture to facilitate seamless integration, task execution, and performance measurement for large language model agents.
+* Evaluates AI agents within a comprehensive, simulated software company environment featuring realistic end-to-end tasks.
+* Implements multi-modal benchmarking capabilities specifically designed for software engineering and enterprise workflows.
+* Utilizes Python-based execution and evaluation frameworks to measure LLM performance on complex, interdependent organizational duties.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: TheAgentCompany
-- Stars: 832
-- Forks: 133
+- Stars: 833
+- Forks: 134
 - Language: Python
 - Topics: agent, ai, ai-benchmark, ai-research, benchmark, llm
-- Last Updated: 2026-12-04T21:10:42Z
+- Last Updated: 2026-12-08T13:45:35Z
 - License: MIT
 - Archived: No
 - Created At: 2024-03-11T09:08:11Z

@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AvdLee/SwiftUI-Agent-Skill
-collected_at: '2026-12-05T04:56:58.062660+05:30'
-published_at: '2026-12-04T08:55:06Z'
+collected_at: '2026-12-08T21:15:07.481097+05:30'
+published_at: '2026-12-08T10:07:15Z'
 tags:
 - agents
 - github-repo
 - python
 - workflows
-stars: 3955
+stars: 3957
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-01-21T14:42:30Z'
 pushed_at: '2026-11-06T08:39:49Z'
 resource_id: github:avdlee/swiftui-agent-skill
-first_seen: '2026-12-05T04:56:58.062660+05:30'
-last_seen: '2026-12-05T04:56:58.062660+05:30'
-last_checked: '2026-12-05T04:56:58.062660+05:30'
+first_seen: '2026-12-08T21:15:07.481097+05:30'
+last_seen: '2026-12-08T21:15:07.481097+05:30'
+last_checked: '2026-12-08T21:15:07.481097+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Integrates expert SwiftUI architectural guidelines and best practices into AI coding assistants using the open Agent Skills format.
-* Provides structured domain knowledge to prevent common SwiftUI anti-patterns and state management errors during code generation.
-* Utilizes a Python-based implementation framework to seamlessly inject contextual UI development heuristics into LLM agent workflows.
+* Implements the open Agent Skills format to inject expert SwiftUI architectural and coding best practices directly into AI coding assistants.
+* Utilizes a Python-based infrastructure to manage and serve structured SwiftUI guidance for automated agent workflows.
+* Enhances AI-generated Swift code quality by aligning outputs with production-ready standards, performance guidelines, and modern UI paradigms.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: AvdLee
-- Stars: 3955
-- Forks: 190
+- Stars: 3957
+- Forks: 189
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-04T08:55:06Z
+- Last Updated: 2026-12-08T10:07:15Z
 - License: MIT
 - Archived: No
 - Created At: 2026-01-21T14:42:30Z
