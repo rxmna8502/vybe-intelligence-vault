@@ -1,322 +1,6 @@
 {
-  "generated_at": "2026-12-08T08:07:43.199914+05:30",
+  "generated_at": "2026-12-08T15:52:03.354307+05:30",
   "trending_resources": [
-    {
-      "id": "github:langchain-opentutorial/langchain-opentutorial",
-      "title": "LangChain-OpenTutorial/LangChain-OpenTutorial",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/langchain-opentutorial/langchain-opentutorial",
-      "file_path": "ai/agents/langchain-opentutorial-langchain-opentutorial.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 18,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:krishnaik06/agentic-langgraphcrash-course",
-      "title": "krishnaik06/Agentic-LanggraphCrash-course",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/krishnaik06/agentic-langgraphcrash-course",
-      "file_path": "ai/agents/krishnaik06-agentic-langgraphcrash-course.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 18,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:mayooear/ai-pdf-chatbot-langchain",
-      "title": "mayooear/ai-pdf-chatbot-langchain",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/mayooear/ai-pdf-chatbot-langchain",
-      "file_path": "ai/rag/mayooear-ai-pdf-chatbot-langchain.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 15,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:langchain-ai/langgraph",
-      "title": "langchain-ai/langgraph",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/langchain-ai/langgraph",
-      "file_path": "ai/rag/langchain-ai-langgraph.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 20,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:lgesuellip/langgraph-whatsapp-agent",
-      "title": "lgesuellip/langgraph-whatsapp-agent",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/lgesuellip/langgraph-whatsapp-agent",
-      "file_path": "ai/agents/lgesuellip-langgraph-whatsapp-agent.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 20,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:panaversity/langgraph-agents-template",
-      "title": "panaversity/langgraph-agents-template",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/panaversity/langgraph-agents-template",
-      "file_path": "ai/agents/panaversity-langgraph-agents-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 20,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:langchain-ai/new-langgraphjs-project",
-      "title": "langchain-ai/new-langgraphjs-project",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/langchain-ai/new-langgraphjs-project",
-      "file_path": "ai/agents/langchain-ai-new-langgraphjs-project.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 21,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:nicholasgoh/fastapi-mcp-langgraph-template",
-      "title": "NicholasGoh/fastapi-mcp-langgraph-template",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/nicholasgoh/fastapi-mcp-langgraph-template",
-      "file_path": "ai/rag/nicholasgoh-fastapi-mcp-langgraph-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 21,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:vonzosten/awesome-langgraph",
-      "title": "vonzosten/awesome-LangGraph",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/vonzosten/awesome-langgraph",
-      "file_path": "ai/agents/vonzosten-awesome-langgraph.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 18,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:cloudflare/agentic-inbox",
-      "title": "cloudflare/agentic-inbox",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/cloudflare/agentic-inbox",
-      "file_path": "ai/rag/cloudflare-agentic-inbox.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1201,
-      "new_resource": false,
-      "tier": "tier-3"
-    }
-  ],
-  "fastest_rising_tools": [
-    {
-      "id": "github:cmaidx/headless-claude-automation-template",
-      "title": "cmAIdx/headless-claude-automation-template",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/cmaidx/headless-claude-automation-template",
-      "file_path": "ai/agents/cmaidx-headless-claude-automation-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 8030,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:jcodesmore/ai-chrome-extension-template",
-      "title": "JCodesMore/ai-chrome-extension-template",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/jcodesmore/ai-chrome-extension-template",
-      "file_path": "ai/agents/jcodesmore-ai-chrome-extension-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1298,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:polymarket/agents",
-      "title": "Polymarket/agents",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/polymarket/agents",
-      "file_path": "ai/rag/polymarket-agents.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1297,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:intellabs/fastrag",
-      "title": "IntelLabs/fastRAG",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/intellabs/fastrag",
-      "file_path": "ai/rag/intellabs-fastrag.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1263,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:vercel-labs/eve-software-factory-template",
-      "title": "vercel-labs/eve-software-factory-template",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/vercel-labs/eve-software-factory-template",
-      "file_path": "ai/rag/vercel-labs-eve-software-factory-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1207,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:tauricresearch/tradingagents",
-      "title": "TauricResearch/TradingAgents",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/tauricresearch/tradingagents",
-      "file_path": "ai/rag/tauricresearch-tradingagents.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1204,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:cloudflare/agentic-inbox",
-      "title": "cloudflare/agentic-inbox",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/cloudflare/agentic-inbox",
-      "file_path": "ai/rag/cloudflare-agentic-inbox.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1201,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:primeintellect-ai/prime-agent",
-      "title": "PrimeIntellect-ai/prime-agent",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/primeintellect-ai/prime-agent",
-      "file_path": "ai/agents/primeintellect-ai-prime-agent.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1198,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:langchain-ai/react-agent",
-      "title": "langchain-ai/react-agent",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/langchain-ai/react-agent",
-      "file_path": "ai/agents/langchain-ai-react-agent.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1197,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "blog:open-call-for-guest-investigators-in-the-life-scie",
-      "title": "Open call for guest investigators in the life sciences",
-      "category": "ai/companies/anthropic",
-      "source_type": "company_blog",
-      "url": "https://anthropic.com/news/open-call-guest-investigators-life-sciences",
-      "file_path": "ai/companies/anthropic/open-call-for-guest-investigators-in-the-life-scie.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 74,
-      "new_resource": false,
-      "tier": "tier-3"
-    }
-  ],
-  "new_discoveries": [
-    {
-      "id": "hackernews:critical-vulnerability-chain-in-teamviewer-clients",
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
-      "file_path": "ai/community/critical-vulnerability-chain-in-teamviewer-clients.md",
-      "score": 525,
-      "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
-      "tier": "tier-3"
-    },
-    {
-      "id": "hackernews:ask-hn-is-ai-skill-irrelevant",
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "file_path": "ai/community/ask-hn-is-ai-skill-irrelevant.md",
-      "score": 185,
-      "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
-      "tier": "tier-3"
-    },
-    {
-      "id": "huggingface:datasets/hf-doc-build",
-      "title": "hf-doc-build/doc-build-dev",
-      "category": "ai/models",
-      "source_type": "huggingface_dataset",
-      "url": "https://huggingface.co/datasets/hf-doc-build",
-      "file_path": "ai/models/huggingface-datasets-hf-doc-build.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
-      "tier": "tier-3"
-    },
-    {
-      "id": "huggingface:datasets/m-a-p",
-      "title": "m-a-p/FineFineWeb",
-      "category": "ai/models",
-      "source_type": "huggingface_dataset",
-      "url": "https://huggingface.co/datasets/m-a-p",
-      "file_path": "ai/models/huggingface-datasets-m-a-p.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
-      "tier": "tier-3"
-    },
     {
       "id": "arxiv:2612.06114",
       "title": "Emergent Symbols or Reasoning Shortcuts?",
@@ -326,8 +10,8 @@
       "file_path": "ai/research/arxiv-2612-06114.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -339,8 +23,8 @@
       "file_path": "ai/research/arxiv-2612-04210.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -352,8 +36,8 @@
       "file_path": "ai/rag/arxiv-2612-04162.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -365,8 +49,8 @@
       "file_path": "ai/agents/arxiv-2612-01195.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -378,8 +62,8 @@
       "file_path": "ai/research/arxiv-2611-32942.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -391,8 +75,8 @@
       "file_path": "ai/research/arxiv-2611-32899.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -404,8 +88,8 @@
       "file_path": "ai/research/arxiv-2611-32786.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -417,8 +101,8 @@
       "file_path": "ai/rag/arxiv-2611-32008.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -430,8 +114,8 @@
       "file_path": "ai/research/arxiv-2611-30003.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -443,17 +127,151 @@
       "file_path": "ai/rag/arxiv-2611-28778.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 144,
+      "new_resource": false,
+      "tier": "tier-3"
+    }
+  ],
+  "fastest_rising_tools": [
+    {
+      "id": "github:infiniflow/ragflow",
+      "title": "infiniflow/ragflow",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/infiniflow/ragflow",
+      "file_path": "ai/rag/infiniflow-ragflow-2.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 28001,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
-      "id": "arxiv:2611.22728",
-      "title": "LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models",
+      "id": "github:stanford-oval/storm",
+      "title": "stanford-oval/storm",
       "category": "ai/rag",
-      "source_type": "arxiv",
-      "url": "https://arxiv.org/abs/2611.22728",
-      "file_path": "ai/rag/arxiv-2611-22728.md",
+      "source_type": "github",
+      "url": "https://github.com/stanford-oval/storm",
+      "file_path": "ai/rag/stanford-oval-storm.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 17218,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:lancedb/vectordb-recipes",
+      "title": "lancedb/vectordb-recipes",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/lancedb/vectordb-recipes",
+      "file_path": "ai/rag/lancedb-vectordb-recipes.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1089,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:daveshap/openai_agent_swarm",
+      "title": "daveshap/OpenAI_Agent_Swarm",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/daveshap/openai_agent_swarm",
+      "file_path": "ai/rag/daveshap-openai-agent-swarm.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1089,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:mvanhorn/clawdbot-skill-manus",
+      "title": "mvanhorn/clawdbot-skill-manus",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/mvanhorn/clawdbot-skill-manus",
+      "file_path": "ai/agents/mvanhorn-clawdbot-skill-manus.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1089,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:ai-boost/awesome-harness-engineering",
+      "title": "ai-boost/awesome-harness-engineering",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/ai-boost/awesome-harness-engineering",
+      "file_path": "ai/agents/ai-boost-awesome-harness-engineering.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1089,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:shanraisshan/codex-cli-best-practice",
+      "title": "shanraisshan/codex-cli-best-practice",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/shanraisshan/codex-cli-best-practice",
+      "file_path": "ai/agents/shanraisshan-codex-cli-best-practice.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1089,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:muhammadusmangm/claude-code-best-practices",
+      "title": "MuhammadUsmanGM/claude-code-best-practices",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/muhammadusmangm/claude-code-best-practices",
+      "file_path": "ai/agents/muhammadusmangm-claude-code-best-practices.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1089,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:viktoriasemaan/multi-agent",
+      "title": "viktoriasemaan/multi-agent",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/viktoriasemaan/multi-agent",
+      "file_path": "ai/agents/viktoriasemaan-multi-agent.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1089,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:oracle-devrel/oracle-ai-developer-hub",
+      "title": "oracle-devrel/oracle-ai-developer-hub",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+      "file_path": "ai/rag/oracle-devrel-oracle-ai-developer-hub.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1089,
+      "new_resource": false,
+      "tier": "tier-3"
+    }
+  ],
+  "new_discoveries": [
+    {
+      "id": "blog:category",
+      "title": "[CATEGORY] - ",
+      "category": "",
+      "source_type": "",
+      "url": "",
+      "file_path": ".github/ISSUE_TEMPLATE/category-request.md",
       "score": 0,
       "score_change": 0,
       "rank_change": 0,
@@ -461,56 +279,7 @@
       "tier": "tier-3"
     }
   ],
-  "recently_inactive_resources": [
-    {
-      "id": "hackernews:llm-ui-smells-and-how-to-avoid-them",
-      "title": "LLM UI smells and how to avoid them",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "file_path": "ai/community/llm-ui-smells-and-how-to-avoid-them.md"
-    },
-    {
-      "id": "hackernews:claude-now-burns-your-own-tokens-preparing-bug-rep",
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "file_path": "ai/community/claude-now-burns-your-own-tokens-preparing-bug-rep.md"
-    },
-    {
-      "id": "hackernews:nsa-weighing-restrictions-on-ai-powered-cryptograp",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "file_path": "ai/community/nsa-weighing-restrictions-on-ai-powered-cryptograp.md"
-    },
-    {
-      "id": "hackernews:i-spent-715-trying-to-claim-the-pangram-bounty-usi",
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://lesswrong.com/posts/jgprrqnrhqendmtcy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "file_path": "ai/community/i-spent-715-trying-to-claim-the-pangram-bounty-usi.md"
-    },
-    {
-      "id": "hackernews:learnings-from-running-an-llm-honeypot-network",
-      "title": "Learnings from running an LLM honeypot network",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "file_path": "ai/community/learnings-from-running-an-llm-honeypot-network.md"
-    },
-    {
-      "id": "hackernews:sovereign-agents-the-pathway-to-irreversible-loss",
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://cnas.org/publications/reports/sovereign-agents",
-      "file_path": "ai/community/sovereign-agents-the-pathway-to-irreversible-loss.md"
-    }
-  ],
+  "recently_inactive_resources": [],
   "entered_essential": [],
   "left_essential": []
 }
