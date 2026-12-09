@@ -13,13 +13,14 @@ collected_at: '2026-12-09T07:28:08.382856+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:cloudflare-cli-cf-1-0-is-now-generally-available
 first_seen: '2026-12-09T07:28:08.382856+05:30'
 last_seen: '2026-12-09T07:28:08.382856+05:30'
 last_checked: '2026-12-09T07:28:08.382856+05:30'
 health_score: 100
 ---
+
 
 # Cloudflare CLI (cf) 1.0 is now generally available
 

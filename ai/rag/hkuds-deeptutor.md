@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/DeepTutor
-collected_at: '2026-12-09T07:29:30.239099+05:30'
-published_at: '2026-12-09T01:52:44Z'
+collected_at: '2026-12-09T23:36:52.848688+05:30'
+published_at: '2026-12-09T18:04:48Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
 - workflows
-stars: 66464
+stars: 66617
 language: Python
 status: active
 license: Apache-2.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-12-28T15:35:54Z'
 pushed_at: '2026-12-08T12:48:12Z'
 resource_id: github:hkuds/deeptutor
-first_seen: '2026-12-09T07:29:30.239099+05:30'
-last_seen: '2026-12-09T07:29:30.239099+05:30'
-last_checked: '2026-12-09T07:29:30.239099+05:30'
+first_seen: '2026-12-09T23:36:52.848688+05:30'
+last_seen: '2026-12-09T23:36:52.848688+05:30'
+last_checked: '2026-12-09T23:36:52.848688+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a multi-agent system combining lifelong personalization frameworks with advanced retrieval-augmented generation (RAG) for interactive educational workflows.
-* Utilizes deep research methodologies and dynamic CLI tools to facilitate automated, context-aware content generation and deep tutoring sessions.
-* Architected in Python to support scalable, modular agent orchestration tailored for adaptive learning trajectories.
+* Implements a lifelong personalized tutoring architecture utilizing multi-agent systems and retrieval-augmented generation (RAG) for interactive learning.
+* Features advanced capabilities including deep research workflows, specialized CLI tools, and automated clawbot integration.
+* Built with Python to provide scalable, open-source educational AI infrastructure across multiple platforms.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: HKUDS
-- Stars: 66464
-- Forks: 7990
+- Stars: 66617
+- Forks: 8017
 - Language: Python
 - Topics: ai-agents, ai-tutor, clawbot, cli-tool, deepresearch, interactive-learning, learning, multi-agent-systems, rag
-- Last Updated: 2026-12-09T01:52:44Z
+- Last Updated: 2026-12-09T18:04:48Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-12-28T15:35:54Z

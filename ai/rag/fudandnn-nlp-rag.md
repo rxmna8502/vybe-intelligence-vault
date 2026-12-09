@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FudanDNN-NLP/RAG
-collected_at: '2026-12-09T07:29:45.244022+05:30'
+collected_at: '2026-12-09T23:37:07.849151+05:30'
 published_at: '2026-11-19T06:54:12Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-06-29T13:07:50Z'
 pushed_at: '2024-12-21T07:32:41Z'
 resource_id: github:fudandnn-nlp/rag
-first_seen: '2026-12-09T07:29:45.244022+05:30'
-last_seen: '2026-12-09T07:29:45.244022+05:30'
-last_checked: '2026-12-09T07:29:45.244022+05:30'
+first_seen: '2026-12-09T23:37:07.849151+05:30'
+last_seen: '2026-12-09T23:37:07.849151+05:30'
+last_checked: '2026-12-09T23:37:07.849151+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the systematic investigation of Retrieval-Augmented Generation (RAG) design patterns and optimization strategies as presented in the EMNLP 2024 paper "Searching for Best Practices in Retrieval-Augmented Generation."
-* Provides modular Python implementations for evaluating and tuning pipeline components across data ingestion, retrieval, reranking, and generation stages.
-* Serves as an empirical benchmark framework for identifying optimal configurations and hyperparameter settings to maximize downstream LLM groundedness and accuracy.
+* Implements the systematic evaluation framework from "Searching for Best Practices in Retrieval-Augmented Generation" (EMNLP 2024).
+* Provides optimized Python modules for benchmarking and identifying optimal pipeline configurations in Retrieval-Augmented Generation systems.
+* Explores the impact of various retrieval, reranking, and generation hyperparameter choices on downstream LLM performance.
 
 ## Why It Matters
 

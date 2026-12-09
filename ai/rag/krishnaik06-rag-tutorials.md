@@ -4,15 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/RAG-Tutorials
-collected_at: '2026-12-09T07:29:05.415790+05:30'
-published_at: '2026-12-08T08:39:18Z'
+collected_at: '2026-12-09T23:36:27.762099+05:30'
+published_at: '2026-12-09T04:10:20Z'
 tags:
 - github-repo
 - hackernews
 - jupyter notebook
 - rag
-- workflows
-stars: 526
+stars: 527
 language: Jupyter Notebook
 status: active
 license: GPL-3.0
@@ -20,9 +19,9 @@ archived: false
 created_at: '2025-09-03T03:41:25Z'
 pushed_at: '2026-04-03T17:43:05Z'
 resource_id: github:krishnaik06/rag-tutorials
-first_seen: '2026-12-09T07:29:05.415790+05:30'
-last_seen: '2026-12-09T07:29:05.415790+05:30'
-last_checked: '2026-12-09T07:29:05.415790+05:30'
+first_seen: '2026-12-09T23:36:27.762099+05:30'
+last_seen: '2026-12-09T23:36:27.762099+05:30'
+last_checked: '2026-12-09T23:36:27.762099+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,7 @@ health_score: 100
 
 ## Summary
 
-* Provides practical Jupyter Notebook implementations for Retrieval-Augmented Generation (RAG) architectures using modern LLM frameworks.
-* Demonstrates embedding generation, vector database integration, and context retrieval workflows for knowledge-grounded AI applications.
-* Features end-to-end Python code examples covering document ingestion, chunking strategies, and query-response pipelines.
+* Im
 
 ## Why It Matters
 
@@ -41,11 +38,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: krishnaik06
-- Stars: 526
-- Forks: 468
+- Stars: 527
+- Forks: 469
 - Language: Jupyter Notebook
 - Topics: None
-- Last Updated: 2026-12-08T08:39:18Z
+- Last Updated: 2026-12-09T04:10:20Z
 - License: GPL-3.0
 - Archived: No
 - Created At: 2025-09-03T03:41:25Z

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Yigtwxx/awesome-rag-production
-collected_at: '2026-12-09T07:29:45.236896+05:30'
+collected_at: '2026-12-09T23:37:07.739173+05:30'
 published_at: '2026-12-02T19:30:08Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-12-19T08:13:33Z'
 pushed_at: '2026-12-03T12:51:36Z'
 resource_id: github:yigtwxx/awesome-rag-production
-first_seen: '2026-12-09T07:29:45.236896+05:30'
-last_seen: '2026-12-09T07:29:45.236896+05:30'
-last_checked: '2026-12-09T07:29:45.236896+05:30'
+first_seen: '2026-12-09T23:37:07.739173+05:30'
+last_seen: '2026-12-09T23:37:07.739173+05:30'
+last_checked: '2026-12-09T23:37:07.739173+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository containing battle-tested tools, frameworks, and architectural patterns specifically designed for scaling production-grade Retrieval-Augmented Generation (RAG) systems.
-* Covers critical MLOps and LLMOps lifecycle components, including embedding generation, vector database management, and orchestration via frameworks like LangChain.
-* Serves as a technical reference for AI engineers implementing robust retrieval architectures and mitigating common failure modes in generative AI deployments.
+* Curated collection of battle-tested tools, frameworks, and architectural best practices specifically designed for scaling production-grade Retrieval-Augmented Generation (RAG) systems.
+* Encompasses the entire lifecycle of RAG deployments, including embedding generation, vector database management, orchestration layers like LangChain, and LLMOps monitoring.
+* Serves as a technical reference repository for Python-based machine learning engineers and AI architects building high-reliability generative AI applications.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Yigtwxx
 - Stars: 302
-- Forks: 97
+- Forks: 98
 - Language: Python
 - Topics: ai, ai-engineering, artificial-intelligence, awesome, awesome-list, curated-list, embeddings, generative-ai, langchain, large-language-models, list, llm, llmops, machine-learning, mlops, production, python, rag, retrieval-augmented-generation, vector-database
 - Last Updated: 2026-12-02T19:30:08Z

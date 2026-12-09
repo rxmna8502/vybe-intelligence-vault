@@ -8,6 +8,7 @@ Starter kits and application templates drastically accelerate the deployment of 
 
 ## Top Matched Resources
 
+- [vstorm-co/full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template) (template - ESSENTIAL Tier)
 - [Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks](https://arxiv.org/abs/2606.12344) (prompt - USEFUL Tier)
 - [RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development](https://arxiv.org/abs/2610.26826) (framework - USEFUL Tier)
 - [Multi-Agent LLM Orchestration Achieves Deterministic, High-Quality Decision Support for Incident Response](https://arxiv.org/abs/2511.15755) (framework - USEFUL Tier)
@@ -15,18 +16,17 @@ Starter kits and application templates drastically accelerate the deployment of 
 - [TRACE: A Self-Evolving Skill Bank for Consistent, Limit-Aware LLM Agents](https://arxiv.org/abs/2608.22793) (benchmark - USEFUL Tier)
 - [Latent Preference Modeling for Multi-Session Personalized Tool Calling](https://arxiv.org/abs/2604.17886) (framework - USEFUL Tier)
 - [AutoScientists: Self-Organizing Agent Teams for Long-Running Scientific Experimentation](https://arxiv.org/abs/2605.28655) (reference - USEFUL Tier)
-- [ZoomV: Temporal Zoom-in for Efficient Long Video Understanding](https://arxiv.org/abs/2504.01407) (framework - USEFUL Tier)
 
 ## Best GitHub Repositories
 
 https://github.com/vercel/ai (Vercel AI SDK)
 https://github.com/steven-tey/precedent (Precedent Next.js Template)
+- [vstorm-co/full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template)
 - [kylestratis/ai_agents_mcp_examples](https://github.com/kylestratis/ai_agents_mcp_examples)
 - [coleam00/agentic-chat-application-template](https://github.com/coleam00/agentic-chat-application-template)
 - [zapier/AutomationBench](https://github.com/zapier/AutomationBench)
 - [secureagentics/Adrian](https://github.com/secureagentics/Adrian)
 - [Tencent/AI-Infra-Guard](https://github.com/tencent/ai-infra-guard)
-- [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/steven-tey/precedent (Precedent Next.js Template)
 
 ---
 
-*Last updated: 2026-12-09 07:46 IST*
+*Last updated: 2026-12-09 23:54 IST*

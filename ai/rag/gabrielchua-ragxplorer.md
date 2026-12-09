@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-09T07:29:30.272349+05:30'
+collected_at: '2026-12-09T23:36:52.699175+05:30'
 published_at: '2026-12-05T01:07:20Z'
 tags:
 - github-repo
-- hackernews
 - jupyter notebook
 - rag
 stars: 1220
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-09T07:29:30.272349+05:30'
-last_seen: '2026-12-09T07:29:30.272349+05:30'
-last_checked: '2026-12-09T07:29:30.272349+05:30'
+first_seen: '2026-12-09T23:36:52.699175+05:30'
+last_seen: '2026-12-09T23:36:52.699175+05:30'
+last_checked: '2026-12-09T23:36:52.699175+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,8 @@ health_score: 100
 
 ## Summary
 
-* Provides an interactive Streamlit-based web interface specifically designed to visualize Retrieval-Augmented Generation (RAG) vector spaces and document embeddings.
-* Leverages dimensionality reduction techniques to map high-dimensional semantic spaces into navigable 2D/3D visualizations for retrieval analysis.
-* Utilizes Python and Jupyter Notebook environments to facilitate seamless integration into existing LLM experimentation and data preprocessing pipelines.
+* Provides an interactive Streamlit-based user interface for visualizing Retrieval-Augmented Generation (RAG) vector spaces and embeddings in a 2D/3D space.
+* Integr
 
 ## Why It Matters
 

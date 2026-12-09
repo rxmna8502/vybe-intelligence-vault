@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - reddit
-status: active
+status: inactive
 resource_id: hackernews:ai-made-me-quit-my-developer-career
 first_seen: '2026-12-09T07:28:11.205951+05:30'
 last_seen: '2026-12-09T07:28:11.205951+05:30'
 last_checked: '2026-12-09T07:28:11.205951+05:30'
 health_score: 100
 ---
+
 
 # AI made me quit my developer career
 

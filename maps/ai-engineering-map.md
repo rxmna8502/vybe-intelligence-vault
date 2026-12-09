@@ -14,7 +14,7 @@ LiteLLM, LangChain, OpenAI API, Anthropic SDK.
 *   [deepset-ai/haystack-experimental](https://github.com/deepset-ai/haystack-experimental)
 *   [deepset-ai/haystack-integrations](https://github.com/deepset-ai/haystack-integrations)
 *   [On the possibilities and limitations of LLM-based multi-agent systems for multi-criteria decision-making in healthcare operations management](https://arxiv.org/abs/2610.23673)
-*   [KernelOPT: Dispatch-Aware Agentic Search for GPU Kernel Optimization](https://arxiv.org/abs/2609.30059)
+*   [Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction](https://arxiv.org/abs/2610.12299)
 
 ## Project Ideas
 *   Build an API router that fallbacks to a smaller LLM when rate limits are hit.

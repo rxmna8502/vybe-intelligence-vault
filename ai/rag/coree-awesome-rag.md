@@ -4,11 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/coree/awesome-rag
-collected_at: '2026-12-09T07:29:55.254596+05:30'
+collected_at: '2026-12-09T23:37:17.753808+05:30'
 published_at: '2026-12-07T14:02:52Z'
 tags:
+- benchmark
 - github-repo
 - hackernews
+- paper
 - rag
 - unknown
 stars: 457
@@ -19,9 +21,9 @@ archived: false
 created_at: '2024-02-10T12:01:04Z'
 pushed_at: '2025-12-01T08:45:44Z'
 resource_id: github:coree/awesome-rag
-first_seen: '2026-12-09T07:29:55.254596+05:30'
-last_seen: '2026-12-09T07:29:55.254596+05:30'
-last_checked: '2026-12-09T07:29:55.254596+05:30'
+first_seen: '2026-12-09T23:37:17.753808+05:30'
+last_seen: '2026-12-09T23:37:17.753808+05:30'
+last_checked: '2026-12-09T23:37:17.753808+05:30'
 health_score: 100
 ---
 
@@ -29,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating resources, frameworks, and methodologies for Retrieval-Augmented Generation (RAG) architectures in Large Language Models.
-* Focuses on technical components including vector embeddings, retrieval systems, and optimization strategies for LLM knowledge grounding.
-* Serves as a comprehensive reference index for developers and researchers building and scaling RAG pipelines.
+* Curated compendium of academic papers, architectures, frameworks, and tools dedicated to Retrieval-Augmented Generation (RAG) in Large Language Models.
+* Categorizes core technical components including vector databases, embedding models, retrieval optimization techniques, and evaluation frameworks.
+* Serves as an index for state-of-the-art methodologies aimed at mitigating LLM hallucinations and incorporating external knowledge bases.
 
 ## Why It Matters
 

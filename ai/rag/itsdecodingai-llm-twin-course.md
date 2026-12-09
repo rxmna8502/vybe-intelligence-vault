@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/itsdecodingai/llm-twin-course
-collected_at: '2026-12-09T07:29:50.212347+05:30'
-published_at: '2026-12-08T18:07:59Z'
+collected_at: '2026-12-09T23:37:12.884714+05:30'
+published_at: '2026-12-09T16:17:32Z'
 tags:
 - github-repo
 - python
 - rag
-stars: 4421
+stars: 4422
 language: Python
 status: active
 license: MIT
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-03-08T09:21:28Z'
 pushed_at: '2026-04-20T10:53:45Z'
 resource_id: github:itsdecodingai/llm-twin-course
-first_seen: '2026-12-09T07:29:50.212347+05:30'
-last_seen: '2026-12-09T07:29:50.212347+05:30'
-last_checked: '2026-12-09T07:29:50.212347+05:30'
+first_seen: '2026-12-09T23:37:12.884714+05:30'
+last_seen: '2026-12-09T23:37:12.884714+05:30'
+last_checked: '2026-12-09T23:37:12.884714+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,7 @@ health_score: 100
 
 ## Summary
 
-* Implements an end-to-end LLM and RAG system architecture following production-grade LLMOps best practices across 12 hands-on Python lessons.
-* Integrates specialized data engineering and vector search components utilizing Bytewax for data streaming and Qdrant for similarity matching.
-* Deploys infrastructure-as-code and MLOps tooling via Pulumi, Docker, Comet ML, and AWS to manage the machine learning lifecycle.
+* Im
 
 ## Why It Matters
 
@@ -39,11 +37,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: itsdecodingai
-- Stars: 4421
+- Stars: 4422
 - Forks: 731
 - Language: Python
 - Topics: aws, bytewax, comet-ml, course, docker, generative-ai, infrastructure-as-code, large-language-models, llmops, machine-learning-engineering, ml-system-design, mlops, pulumi, qdrant, qwak, rag, superlinked
-- Last Updated: 2026-12-08T18:07:59Z
+- Last Updated: 2026-12-09T16:17:32Z
 - License: MIT
 - Archived: No
 - Created At: 2024-03-08T09:21:28Z

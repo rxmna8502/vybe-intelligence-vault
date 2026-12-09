@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NirDiamant/agents-towards-production
-collected_at: '2026-12-08T21:14:02.402176+05:30'
-published_at: '2026-12-08T07:29:33Z'
+collected_at: '2026-12-09T23:37:42.737891+05:30'
+published_at: '2026-12-09T17:42:53Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - rag
-stars: 22001
+stars: 22005
 language: Jupyter Notebook
 status: active
 license: NOASSERTION
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-06-16T17:33:44Z'
 pushed_at: '2026-11-15T15:18:58Z'
 resource_id: github:nirdiamant/agents-towards-production
-first_seen: '2026-12-08T21:14:02.402176+05:30'
-last_seen: '2026-12-08T21:14:02.402176+05:30'
-last_checked: '2026-12-08T21:14:02.402176+05:30'
+first_seen: '2026-12-09T23:37:42.737891+05:30'
+last_seen: '2026-12-09T23:37:42.737891+05:30'
+last_checked: '2026-12-09T23:37:42.737891+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides code-first tutorials for transitioning GenAI agents from prototypes to enterprise-grade production deployments.
-* Implements multi-agent systems and advanced RAG architectures utilizing frameworks like LangGraph and MCP (Model Context Protocol).
-* Focuses on production-critical topics including MLOps, system observability, and robust multi-agent orchestration.
+* Provides code-first Jupyter Notebook tutorials for transitioning GenAI agents from prototypes to enterprise-grade deployments.
+* Covers advanced multi-agent orchestration frameworks like LangGraph, along with Model Context Protocol (MCP) integrations.
+* Focuses on production engineering topics including Retrieval-Augmented Generation (RAG), MLOps, and agent observability.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: NirDiamant
-- Stars: 22001
-- Forks: 2900
+- Stars: 22005
+- Forks: 2903
 - Language: Jupyter Notebook
 - Topics: agent, agent-framework, agentic-ai, agents, ai-agents, deployment, genai, generative-ai, langgraph, llm, llms, mcp, mlops, multi-agent-systems, observability, production, python, rag, tutorials
-- Last Updated: 2026-12-08T07:29:33Z
+- Last Updated: 2026-12-09T17:42:53Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-06-16T17:33:44Z

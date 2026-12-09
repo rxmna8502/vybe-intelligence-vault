@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator
-collected_at: '2026-12-09T07:29:50.283245+05:30'
+collected_at: '2026-12-09T23:37:12.880559+05:30'
 published_at: '2026-11-27T20:06:23Z'
 tags:
 - github-repo
 - openai
 - python
 - rag
-- workflows
 stars: 1186
 language: Python
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2023-06-06T01:40:48Z'
 pushed_at: '2026-12-01T17:40:03Z'
 resource_id: github:azure-samples/chat-with-your-data-solution-accelerator
-first_seen: '2026-12-09T07:29:50.283245+05:30'
-last_seen: '2026-12-09T07:29:50.283245+05:30'
-last_checked: '2026-12-09T07:29:50.283245+05:30'
+first_seen: '2026-12-09T23:37:12.880559+05:30'
+last_seen: '2026-12-09T23:37:12.880559+05:30'
+last_checked: '2026-12-09T23:37:12.880559+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the Retrieval-Augmented Generation (RAG) architecture on Azure, integrating Azure OpenAI LLMs with Azure AI Search for enterprise Q&A and chat experiences.
-* Provides a production-ready solution accelerator adhering to Azure's best practices, complete with infrastructure-as-code and template deployments via the Azure Developer CLI (`azd`).
-* Written in Python to facilitate custom data ingestion, vector indexing, and orchestration of conversational AI workflows.
+* Implements a Retrieval-Augmented Generation (RAG) architecture leveraging Azure OpenAI large language models for ChatGPT-style Q&A experiences.
+* Integrates Azure AI Search as the primary vector and keyword retrieval engine for contextual data grounding.
+* Designed as an enterprise-grade solution accelerator incorporating production best practices and Azure Developer CLI (`azd`) templates.
 
 ## Why It Matters
 
@@ -42,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Azure-Samples
 - Stars: 1186
-- Forks: 651
+- Forks: 652
 - Language: Python
 - Topics: ai-search, azd-templates, azure, azure-openai, openai
 - Last Updated: 2026-11-27T20:06:23Z

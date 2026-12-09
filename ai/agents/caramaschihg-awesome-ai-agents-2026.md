@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/caramaschiHG/awesome-ai-agents-2026
-collected_at: '2026-12-09T07:31:35.318728+05:30'
+collected_at: '2026-12-09T23:38:57.804673+05:30'
 published_at: '2026-12-08T23:31:25Z'
 tags:
 - agents
@@ -12,7 +12,6 @@ tags:
 - hackernews
 - openai
 - unknown
-- workflows
 stars: 2107
 language: Unknown
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-03-07T13:21:09Z'
 pushed_at: '2026-06-10T16:46:10Z'
 resource_id: github:caramaschihg/awesome-ai-agents-2026
-first_seen: '2026-12-09T07:31:35.318728+05:30'
-last_seen: '2026-12-09T07:31:35.318728+05:30'
-last_checked: '2026-12-09T07:31:35.318728+05:30'
+first_seen: '2026-12-09T23:38:57.804673+05:30'
+last_seen: '2026-12-09T23:38:57.804673+05:30'
+last_checked: '2026-12-09T23:38:57.804673+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curates over 300 technical resources, frameworks, and tools dedicated to autonomous AI agent development across 20+ functional categories.
-* Maintains a monthly update cycle to capture rapidly evolving Large Language Model (LLM) orchestration patterns, architectures, and agentic workflows.
-* Serves as a centralized repository for developers seeking production-grade libraries, multi-agent frameworks, and integration tools for advanced machine learning deployments.
+* Curated repository indexing over 300 resources across 20+ specialized categories for AI agents, frameworks, and tooling.
+* Provides a centralized directory for modern large language model (LLM) orchestration ecosystems, including LangChain and ChatGPT integrations.
+* Maintains monthly updates to track the evolving technological landscape of artificial intelligence agents.
 
 ## Why It Matters
 
@@ -43,7 +42,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: caramaschiHG
 - Stars: 2107
-- Forks: 873
+- Forks: 879
 - Language: Unknown
 - Topics: 2026, ai-agents, artificial-intelligence, awesome-list, chatgpt, langchain, llm, machine-learning
 - Last Updated: 2026-12-08T23:31:25Z

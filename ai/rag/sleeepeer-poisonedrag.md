@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/sleeepeer/PoisonedRAG
-collected_at: '2026-12-08T21:13:52.382285+05:30'
-published_at: '2026-12-07T13:58:28Z'
+collected_at: '2026-12-09T23:37:32.731911+05:30'
+published_at: '2026-12-08T17:40:10Z'
 tags:
 - github-repo
 - python
 - rag
 - reddit
-stars: 314
+stars: 315
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-02-09T04:25:56Z'
 pushed_at: '2026-01-27T15:29:32Z'
 resource_id: github:sleeepeer/poisonedrag
-first_seen: '2026-12-08T21:13:52.382285+05:30'
-last_seen: '2026-12-08T21:13:52.382285+05:30'
-last_checked: '2026-12-08T21:13:52.382285+05:30'
+first_seen: '2026-12-09T23:37:32.731911+05:30'
+last_seen: '2026-12-09T23:37:32.731911+05:30'
+last_checked: '2026-12-09T23:37:32.731911+05:30'
 health_score: 100
 ---
 
@@ -29,8 +29,7 @@ health_score: 100
 
 ## Summary
 
-* Implements knowledge corruption attacks targeting Retrieval-Augmented Generation (RAG) pipelines in Large Language Models, accepted at USENIX Security 2025.
-* Expl
+* Implements knowledge corruption attacks targeting Retrieval-Augmented Generation (
 
 ## Why It Matters
 
@@ -39,11 +38,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: sleeepeer
-- Stars: 314
-- Forks: 64
+- Stars: 315
+- Forks: 63
 - Language: Python
 - Topics: ai, machine-learning, rag, retrieval-augmented-generation, security, trustworthy-ai
-- Last Updated: 2026-12-07T13:58:28Z
+- Last Updated: 2026-12-08T17:40:10Z
 - License: MIT
 - Archived: No
 - Created At: 2024-02-09T04:25:56Z

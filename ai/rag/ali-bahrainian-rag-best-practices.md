@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-09T07:29:45.239103+05:30'
+collected_at: '2026-12-09T23:37:07.795852+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
 - benchmark
 - github-repo
-- hackernews
 - python
 - rag
 stars: 107
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-09T07:29:45.239103+05:30'
-last_seen: '2026-12-09T07:29:45.239103+05:30'
-last_checked: '2026-12-09T07:29:45.239103+05:30'
+first_seen: '2026-12-09T23:37:07.795852+05:30'
+last_seen: '2026-12-09T23:37:07.795852+05:30'
+last_checked: '2026-12-09T23:37:07.795852+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search, query rewriting, and context reranking pipelines.
-* Utilizes vector database indexing strategies and chunking optimization to maximize semantic retrieval precision and reduce token noise.
-* Incorporates evaluation frameworks (e.g., Ragas/TruLens) to systematically measure faithfulness, answer relevance, and context recall.
+* Implements advanced Retrieval-Augmented Generation (RAG) architectural patterns using Python to optimize context retrieval and LLM generation.
+* Focuses on best practices for data ingestion, chunking strategies, vector database selection, and embedding model optimization.
+* Incorporates evaluation and reranking mechanisms to minimize hallucination rates and improve semantic relevance in retrieved outputs.
 
 ## Why It Matters
 

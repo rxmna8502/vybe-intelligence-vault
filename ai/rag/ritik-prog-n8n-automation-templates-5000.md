@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ritik-prog/n8n-automation-templates-5000
-collected_at: '2026-12-09T07:29:15.175389+05:30'
-published_at: '2026-12-06T21:56:13Z'
+collected_at: '2026-12-09T23:36:37.762266+05:30'
+published_at: '2026-12-09T12:06:01Z'
 tags:
-- agents
 - github-repo
 - rag
 - scripts
 - unknown
 - workflows
-stars: 536
+stars: 537
 language: Unknown
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2025-08-05T16:00:00Z'
 pushed_at: '2026-07-10T11:27:53Z'
 resource_id: github:ritik-prog/n8n-automation-templates-5000
-first_seen: '2026-12-09T07:29:15.175389+05:30'
-last_seen: '2026-12-09T07:29:15.175389+05:30'
-last_checked: '2026-12-09T07:29:15.175389+05:30'
+first_seen: '2026-12-09T23:36:37.762266+05:30'
+last_seen: '2026-12-09T23:36:37.762266+05:30'
+last_checked: '2026-12-09T23:36:37.762266+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository containing over 5,000 production-ready n8n workflow templates spanning diverse automation domains including AI agents, CRM integration, finance, e-commerce, marketing, and RAG pipelines.
-* Serves as an open-source resource designed for rapid deployment of complex business logic and third-party API orchestrations.
-* Facilitates advanced workflow design patterns directly importable into standard n8n instances without proprietary dependencies.
+* Provides a curated collection of over 5,000 production-ready n8n workflow templates spanning AI, CRM, finance, e-commerce, and marketing domains.
+* Includes specialized implementations for Retrieval-Augmented Generation (RAG) and complex multi-system integration pipelines.
+* Serves as an open-source resource designed to accelerate workflow development and enterprise automation scaling.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ritik-prog
-- Stars: 536
+- Stars: 537
 - Forks: 192
 - Language: Unknown
 - Topics: None
-- Last Updated: 2026-12-06T21:56:13Z
+- Last Updated: 2026-12-09T12:06:01Z
 - License: MIT
 - Archived: No
 - Created At: 2025-08-05T16:00:00Z

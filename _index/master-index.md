@@ -4,17 +4,17 @@ Welcome to your private local Intelligence Vault.
 
 ## AI
 
-- **ai/agents**: 7850 files
-- **ai/community**: 8 files
+- **ai/agents**: 7899 files
+- **ai/community**: 12 files
 - **ai/companies**: 10 files
 - **ai/companies/anthropic**: 10 files
 - **ai/companies/deepmind**: 5 files
 - **ai/companies/mistral**: 10 files
 - **ai/companies/openai**: 6 files
-- **ai/models**: 863 files
-- **ai/rag**: 14368 files
+- **ai/models**: 862 files
+- **ai/rag**: 14422 files
 - **ai/releases**: 1 files
-- **ai/research**: 23395 files
+- **ai/research**: 23493 files
 - **ai/resources**: 1537 files
 - **ai/trending**: 5 files
 
@@ -57,4 +57,4 @@ Welcome to your private local Intelligence Vault.
 - [Skill Index](skill-index.md)
 
 ---
-*Index generated on 2026-12-09T07:44:41.071437+05:30*
+*Index generated on 2026-12-09T23:52:17.751193+05:30*

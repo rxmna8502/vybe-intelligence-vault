@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Cinnamon/kotaemon
-collected_at: '2026-12-09T07:29:25.239743+05:30'
-published_at: '2026-12-08T23:25:33Z'
+collected_at: '2026-12-09T23:36:47.742713+05:30'
+published_at: '2026-12-09T14:38:00Z'
 tags:
 - github-repo
 - python
 - rag
-- workflows
-stars: 25951
+stars: 25954
 language: Python
 status: active
 license: Apache-2.0
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-03-25T08:16:42Z'
 pushed_at: '2026-07-14T16:53:59Z'
 resource_id: github:cinnamon/kotaemon
-first_seen: '2026-12-09T07:29:25.239743+05:30'
-last_seen: '2026-12-09T07:29:25.239743+05:30'
-last_checked: '2026-12-09T07:29:25.239743+05:30'
+first_seen: '2026-12-09T23:36:47.742713+05:30'
+last_seen: '2026-12-09T23:36:47.742713+05:30'
+last_checked: '2026-12-09T23:36:47.742713+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular Retrieval-Augmented Generation (RAG) pipeline for document-based question answering and interactive chat interfaces.
-* Utilizes advanced indexing, retrieval, and synthesis mechanisms optimized for large language models (LLMs) and diverse document formats.
-* Provides a flexible Python-based architecture designed for extensibility and custom retrieval-generation workflows.
+* Provides an open-source, modular Retrieval-Augmented Generation (RAG) framework optimized for context-aware document interaction and chat interfaces.
+* Built using Python to ingest, parse, and index heterogeneous document formats for efficient vector-based semantic retrieval.
+* Integrates state-of-the-art Large Language Models (LLMs) and embedding models to facilitate accurate, hallucination-reduced question answering over private knowledge bases.
 
 ## Why It Matters
 
@@ -40,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Cinnamon
-- Stars: 25951
+- Stars: 25954
 - Forks: 2178
 - Language: Python
 - Topics: chatbot, llms, open-source, rag
-- Last Updated: 2026-12-08T23:25:33Z
+- Last Updated: 2026-12-09T14:38:00Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-03-25T08:16:42Z

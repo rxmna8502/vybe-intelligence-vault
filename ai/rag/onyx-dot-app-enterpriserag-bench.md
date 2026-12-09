@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/onyx-dot-app/EnterpriseRAG-Bench
-collected_at: '2026-12-08T21:13:47.446804+05:30'
-published_at: '2026-12-08T02:06:37Z'
+collected_at: '2026-12-09T23:37:27.834268+05:30'
+published_at: '2026-12-09T10:00:01Z'
 tags:
 - benchmark
 - dataset
 - github-repo
 - rag
 - unknown
-stars: 653
+stars: 654
 language: Unknown
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-02-19T02:48:25Z'
 pushed_at: '2026-09-03T23:20:07Z'
 resource_id: github:onyx-dot-app/enterpriserag-bench
-first_seen: '2026-12-08T21:13:47.446804+05:30'
-last_seen: '2026-12-08T21:13:47.446804+05:30'
-last_checked: '2026-12-08T21:13:47.446804+05:30'
+first_seen: '2026-12-09T23:37:27.834268+05:30'
+last_seen: '2026-12-09T23:37:27.834268+05:30'
+last_checked: '2026-12-09T23:37:27.834268+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a dedicated dataset and benchmarking framework specifically designed to evaluate Retrieval-Augmented Generation (RAG) performance on internal corporate documents.
-* Incorporates tools for assessing both information retrieval precision and LLM generative accuracy within complex enterprise knowledge bases.
-* Utilizes synthetic data generation methodologies to simulate realistic, multi-faceted enterprise search and question-answering scenarios.
+* Provides a specialized dataset and evaluation benchmark specifically engineered for assessing Retrieval-Augmented Generation (RAG) performance on enterprise internal documents and knowledge bases.
+* Incorporates automated synthetic data generation pipelines to simulate complex corporate information retrieval and question-answering scenarios.
+* Facilitates rigorous evaluation of semantic search, information retrieval, and large language model integration within enterprise search architectures.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: onyx-dot-app
-- Stars: 653
+- Stars: 654
 - Forks: 77
 - Language: Unknown
 - Topics: benchmark, dataset, enterprise, enterprise-search, evaluation, generative-ai, information-retrieval, knowledge-base, large-language-models, llm, llm-evaluation, python, question-answering, rag, rag-evaluation, retrieval-augmented-generation, semantic-search, synthetic-data, synthetic-data-generation
-- Last Updated: 2026-12-08T02:06:37Z
+- Last Updated: 2026-12-09T10:00:01Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-19T02:48:25Z
