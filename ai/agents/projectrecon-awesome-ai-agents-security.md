@@ -4,13 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ProjectRecon/awesome-ai-agents-security
-collected_at: '2026-12-08T21:15:37.546973+05:30'
+collected_at: '2026-12-09T07:31:55.314647+05:30'
 published_at: '2026-12-05T07:28:06Z'
 tags:
 - agents
 - github-repo
 - unknown
-- workflows
 stars: 82
 language: Unknown
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2025-12-08T07:58:57Z'
 pushed_at: '2026-06-12T10:52:03Z'
 resource_id: github:projectrecon/awesome-ai-agents-security
-first_seen: '2026-12-08T21:15:37.546973+05:30'
-last_seen: '2026-12-08T21:15:37.546973+05:30'
-last_checked: '2026-12-08T21:15:37.546973+05:30'
+first_seen: '2026-12-09T07:31:55.314647+05:30'
+last_seen: '2026-12-09T07:31:55.314647+05:30'
+last_checked: '2026-12-09T07:31:55.314647+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive directory of tools, frameworks, and resources dedicated to AI agent cybersecurity and threat mitigation.
-* Categorizes critical security domains including runtime protection, prompt injection defense, red-teaming, sandboxing, and vulnerability scanners.
-* Serves as an open-source mapping resource for securing large language model (LLM) workflows and autonomous agent architectures.
+* Curates a comprehensive security ecosystem map specifically targeting autonomous AI agents and large language model (LLM) architectures.
+* Categorizes critical threat vectors including prompt injection, jailbreaking, and vulnerabilities unique to generative AI deployments.
+* Compiles defensive tooling encompassing runtime protection, guardrails, sandboxing, vulnerability scanners, and automated red-teaming frameworks.
 
 ## Why It Matters
 
@@ -41,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: ProjectRecon
 - Stars: 82
-- Forks: 179
+- Forks: 183
 - Language: Unknown
 - Topics: ai-agents, ai-security, autonomous-agents, awesome, awesome-list, cybersecurity, generative-ai, guardrails, jailbreak, large-language-models, llm, llm-ops, llm-security, prompt-injection, red-teaming, runtime-protection, sandboxing, secure-ai, static-analysis, vulnerability-scanners
 - Last Updated: 2026-12-05T07:28:06Z

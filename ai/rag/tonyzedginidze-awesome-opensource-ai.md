@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/tonyzedginidze/awesome-opensource-ai
-collected_at: '2026-12-08T21:13:37.402638+05:30'
+collected_at: '2026-12-09T07:29:55.217885+05:30'
 published_at: '2026-12-08T10:59:33Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-03-24T15:58:22Z'
 pushed_at: '2026-12-08T10:02:56Z'
 resource_id: github:tonyzedginidze/awesome-opensource-ai
-first_seen: '2026-12-08T21:13:37.402638+05:30'
-last_seen: '2026-12-08T21:13:37.402638+05:30'
-last_checked: '2026-12-08T21:13:37.402638+05:30'
+first_seen: '2026-12-09T07:29:55.217885+05:30'
+last_seen: '2026-12-09T07:29:55.217885+05:30'
+last_checked: '2026-12-09T07:29:55.217885+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating top-tier, genuinely open-source AI projects, models, tools, and infrastructure.
-* Encompasses modern machine learning domains including LLMs, generative AI, autonomous agents, and RAG pipelines.
-* Serves as a dynamically updated index for MLOps and open-source artificial intelligence development.
+* Curated collection of fully open-source artificial intelligence projects, models, tooling, and infrastructure.
+* Encompasses modern generative AI architectures, including large language models, autonomous agents, and RAG pipelines.
+* Maintained actively with daily updates covering the broader machine learning and MLOps ecosystem.
 
 ## Why It Matters
 

@@ -4,23 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/agent0ai/agent-zero
-collected_at: '2026-12-08T21:16:02.594938+05:30'
-published_at: '2026-12-08T14:08:39Z'
+collected_at: '2026-12-09T07:32:20.413545+05:30'
+published_at: '2026-12-08T21:51:43Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 20084
+- workflows
+stars: 20086
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2024-06-10T09:10:45Z'
-pushed_at: '2026-12-08T06:56:57Z'
+pushed_at: '2026-12-09T01:56:10Z'
 resource_id: github:agent0ai/agent-zero
-first_seen: '2026-12-08T21:16:02.594938+05:30'
-last_seen: '2026-12-08T21:16:02.594938+05:30'
-last_checked: '2026-12-08T21:16:02.594938+05:30'
+first_seen: '2026-12-09T07:32:20.413545+05:30'
+last_seen: '2026-12-09T07:32:20.413545+05:30'
+last_checked: '2026-12-09T07:32:20.413545+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a generic, general-purpose AI agent framework designed for autonomous execution within Linux environments.
-* Provides native system interaction capabilities allowing the agent to execute code, manipulate files, and utilize terminal commands dynamically.
-* Features a modular architecture in Python focused on recursive agent generation and extensible tool integration.
+* Implements a generalized, fully autonomous AI agent framework capable of executing complex multi-step workflows in Python.
+* Integrates native Linux environment interaction, enabling programmatic system execution, tool use, and self-directed problem-solving.
+* Features a modular architecture designed for extensible agent capabilities, dynamic context management, and autonomous task orchestration.
 
 ## Why It Matters
 
@@ -39,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: agent0ai
-- Stars: 20084
+- Stars: 20086
 - Forks: 3916
 - Language: Python
 - Topics: agent, ai, assistant, autonomous, linux, zero
-- Last Updated: 2026-12-08T14:08:39Z
+- Last Updated: 2026-12-08T21:51:43Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-06-10T09:10:45Z
-- Pushed At: 2026-12-08T06:56:57Z
+- Pushed At: 2026-12-09T01:56:10Z
 
 ## Possible Use Cases
 

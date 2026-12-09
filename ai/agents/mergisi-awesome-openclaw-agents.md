@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mergisi/awesome-openclaw-agents
-collected_at: '2026-12-08T21:14:42.423915+05:30'
+collected_at: '2026-12-09T07:31:00.219533+05:30'
 published_at: '2026-12-07T14:36:08Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2026-02-05T10:51:17Z'
 pushed_at: '2026-11-04T11:24:53Z'
 resource_id: github:mergisi/awesome-openclaw-agents
-first_seen: '2026-12-08T21:14:42.423915+05:30'
-last_seen: '2026-12-08T21:14:42.423915+05:30'
-last_checked: '2026-12-08T21:14:42.423915+05:30'
+first_seen: '2026-12-09T07:31:00.219533+05:30'
+last_seen: '2026-12-09T07:31:00.219533+05:30'
+last_checked: '2026-12-09T07:31:00.219533+05:30'
 health_score: 100
 ---
 
@@ -32,8 +32,8 @@ health_score: 100
 ## Summary
 
 * Provides 197 production-ready AI agent templates configured via `SOUL.md` files across 24 distinct automation categories.
-* Integrates directly with the OpenClaw multi-agent execution environment, supporting containerized deployment via Docker.
-* Utilizes Anthropic Claude models and the Model Context Protocol (MCP) to drive complex, multi-agent workflows and Telegram bot interfaces.
+* Integrates natively with OpenClaw architecture, supporting multi-agent execution, Model Context Protocol (MCP), and Anthropic/Claude models.
+* Includes deployment-ready containerization and interfaces for Telegram bots and no-code automation workflows.
 
 ## Why It Matters
 
@@ -43,7 +43,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: mergisi
 - Stars: 4100
-- Forks: 654
+- Forks: 656
 - Language: HTML
 - Topics: ai-agent-templates, ai-agents, ai-automation, anthropic, automation, awesome, awesome-list, claude, community-agents, crewclaw, docker, llm, mcp, multi-agent, no-code, openclaw, productivity, soul-md, submit-your-agent, telegram-bot
 - Last Updated: 2026-12-07T14:36:08Z

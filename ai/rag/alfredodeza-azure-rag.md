@@ -4,10 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/alfredodeza/azure-rag
-collected_at: '2026-12-08T21:13:17.363826+05:30'
+collected_at: '2026-12-09T07:29:35.229558+05:30'
 published_at: '2026-11-03T07:39:56Z'
 tags:
 - github-repo
+- openai
 - python
 - rag
 stars: 56
@@ -18,9 +19,9 @@ archived: false
 created_at: '2023-12-26T16:03:29Z'
 pushed_at: '2024-01-03T12:16:36Z'
 resource_id: github:alfredodeza/azure-rag
-first_seen: '2026-12-08T21:13:17.363826+05:30'
-last_seen: '2026-12-08T21:13:17.363826+05:30'
-last_checked: '2026-12-08T21:13:17.363826+05:30'
+first_seen: '2026-12-09T07:29:35.229558+05:30'
+last_seen: '2026-12-09T07:29:35.229558+05:30'
+last_checked: '2026-12-09T07:29:35.229558+05:30'
 health_score: 100
 ---
 
@@ -28,8 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) architecture using Python and Azure services.
-* Facilitates context-aware querying and information retrieval over custom
+* Implements a Retrieval-Augmented Generation (RAG) architecture leveraging Microsoft Azure services via Python.
+* Integrates Azure Cognitive Search (or Azure AI Search) for vector-based semantic retrieval and context grounding.
+* Utilizes Azure OpenAI deployment models to generate contextually accurate completions from retrieved document chunks.
 
 ## Why It Matters
 

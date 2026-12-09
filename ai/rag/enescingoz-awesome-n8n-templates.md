@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/enescingoz/awesome-n8n-templates
-collected_at: '2026-12-08T21:12:51.917690+05:30'
-published_at: '2026-12-08T14:52:47Z'
+collected_at: '2026-12-09T07:29:10.249823+05:30'
+published_at: '2026-12-09T01:33:04Z'
 tags:
 - agents
 - github-repo
@@ -14,7 +14,7 @@ tags:
 - scripts
 - unknown
 - workflows
-stars: 26733
+stars: 26741
 language: Unknown
 status: active
 license: NOASSERTION
@@ -22,9 +22,9 @@ archived: false
 created_at: '2025-05-08T18:34:01Z'
 pushed_at: '2026-09-12T13:00:32Z'
 resource_id: github:enescingoz/awesome-n8n-templates
-first_seen: '2026-12-08T21:12:51.917690+05:30'
-last_seen: '2026-12-08T21:12:51.917690+05:30'
-last_checked: '2026-12-08T21:12:51.917690+05:30'
+first_seen: '2026-12-09T07:29:10.249823+05:30'
+last_seen: '2026-12-09T07:29:10.249823+05:30'
+last_checked: '2026-12-09T07:29:10.249823+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides over 280 open-source, ready-to-use workflow automation templates designed for the self-hosted n8n low-code platform.
-* Includes specialized integration blueprints for enterprise SaaS platforms, messaging APIs (Slack, Telegram, Discord, WhatsApp), and cloud storage services.
-* Features advanced configurations for AI-driven pipelines, including autonomous AI agents, Retrieval-Augmented Generation (RAG) chatbots, and document processing systems.
+* Curated collection of over 280 open-source, production-ready n8n workflow automation templates spanning 26,000+ GitHub stars.
+* Covers advanced integrations including AI agents, RAG-based chatbots, LLM orchestration via OpenAI, and complex multi-service API pipelines.
+* Facilitates self-hosted low-code/no-code infrastructure orchestration across communication platforms, DevOps tools, and document processing systems.
 
 ## Why It Matters
 
@@ -43,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: enescingoz
-- Stars: 26733
-- Forks: 6713
+- Stars: 26741
+- Forks: 6714
 - Language: Unknown
 - Topics: ai-agents, ai-automation, automation, automation-templates, awesome, awesome-list, integration, low-code, n8n, n8n-automation, n8n-template, no-code-ai, no-code-automation, self-hosted, telegram-bot, workflow-automation
-- Last Updated: 2026-12-08T14:52:47Z
+- Last Updated: 2026-12-09T01:33:04Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-05-08T18:34:01Z

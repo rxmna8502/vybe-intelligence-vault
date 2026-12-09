@@ -4,15 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ai-boost/awesome-harness-engineering
-collected_at: '2026-12-08T21:15:17.438573+05:30'
-published_at: '2026-12-08T15:28:01Z'
+collected_at: '2026-12-09T07:31:35.311482+05:30'
+published_at: '2026-12-09T01:25:13Z'
 tags:
 - agents
 - benchmark
 - github-repo
+- hackernews
 - python
-- workflows
-stars: 5324
+stars: 5326
 language: Python
 status: active
 license: NOASSERTION
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-03-29T15:39:49Z'
 pushed_at: '2026-12-08T09:16:19Z'
 resource_id: github:ai-boost/awesome-harness-engineering
-first_seen: '2026-12-08T21:15:17.438573+05:30'
-last_seen: '2026-12-08T21:15:17.438573+05:30'
-last_checked: '2026-12-08T21:15:17.438573+05:30'
+first_seen: '2026-12-09T07:31:35.311482+05:30'
+last_seen: '2026-12-09T07:31:35.311482+05:30'
+last_checked: '2026-12-09T07:31:35.311482+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive resource list for AI agent harness engineering, focusing on core infrastructure including orchestration, evaluation, and memory systems.
-* Highlights emerging standards and protocols for autonomous agents, such as the Model Context Protocol (MCP) and dynamic permission frameworks.
-* Emphasizes production-readiness tools spanning context engineering, advanced observability, and multi-agent workflow management.
+* Curated repository dedicated to AI agent harness engineering, encompassing tools, architectural patterns, and evaluation frameworks.
+* Highlights core technical domains including persistent agent memory, Model Context Protocol (MCP) integrations, and fine-grained permission models.
+* Focuses on production-grade infrastructure components such as advanced observability stacks and multi-agent orchestration engines.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ai-boost
-- Stars: 5324
-- Forks: 951
+- Stars: 5326
+- Forks: 957
 - Language: Python
 - Topics: agent-harness, agent-memory, agent-orchestration, ai-agent-harness, ai-agents, awesome-list, context-engineering, harness-engineering, mcp
-- Last Updated: 2026-12-08T15:28:01Z
+- Last Updated: 2026-12-09T01:25:13Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2026-03-29T15:39:49Z

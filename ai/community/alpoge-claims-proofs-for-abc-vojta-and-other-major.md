@@ -13,13 +13,14 @@ collected_at: '2026-12-08T21:11:38.102074+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:alpoge-claims-proofs-for-abc-vojta-and-other-major
 first_seen: '2026-12-08T21:11:38.102074+05:30'
 last_seen: '2026-12-08T21:11:38.102074+05:30'
 last_checked: '2026-12-08T21:11:38.102074+05:30'
 health_score: 100
 ---
+
 
 # Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures
 

@@ -26,7 +26,7 @@ https://github.com/steven-tey/precedent (Precedent Next.js Template)
 - [zapier/AutomationBench](https://github.com/zapier/AutomationBench)
 - [secureagentics/Adrian](https://github.com/secureagentics/Adrian)
 - [Tencent/AI-Infra-Guard](https://github.com/tencent/ai-infra-guard)
-- [agentuniverse-ai/agentUniverse](https://github.com/agentuniverse-ai/agentUniverse)
+- [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/steven-tey/precedent (Precedent Next.js Template)
 
 ---
 
-*Last updated: 2026-12-08 21:31 IST*
+*Last updated: 2026-12-09 07:46 IST*

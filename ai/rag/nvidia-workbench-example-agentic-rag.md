@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NVIDIA/workbench-example-agentic-rag
-collected_at: '2026-12-08T21:13:17.439843+05:30'
+collected_at: '2026-12-09T07:29:35.274763+05:30'
 published_at: '2026-12-06T15:18:27Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-08-14T17:08:04Z'
 pushed_at: '2026-06-11T22:51:59Z'
 resource_id: github:nvidia/workbench-example-agentic-rag
-first_seen: '2026-12-08T21:13:17.439843+05:30'
-last_seen: '2026-12-08T21:13:17.439843+05:30'
-last_checked: '2026-12-08T21:13:17.439843+05:30'
+first_seen: '2026-12-09T07:29:35.274763+05:30'
+last_seen: '2026-12-09T07:29:35.274763+05:30'
+last_checked: '2026-12-09T07:29:35.274763+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an Agentic Retrieval-Augmented Generation (RAG) architecture leveraging NVIDIA AI Workbench for containerized, reproducible execution environments.
-* Utilizes Jupyter Notebooks for interactive orchestration, prompt engineering, and workflow management within the agentic pipeline.
-* Integrates advanced decision-making agents capable of dynamic retrieval, tool usage, and context synthesis over unstructured data sources.
+* Implements an Agentic Retrieval-Augmented Generation (RAG) pipeline designed to run within the NVIDIA AI Workbench environment.
+* Utilizes Jupyter Notebooks to orchestrate multi-step reasoning, dynamic query planning, and document retrieval workflows.
+* Integrates NVIDIA's AI ecosystem tools to optimize autonomous agent execution and context augmentation for large language models.
 
 ## Why It Matters
 

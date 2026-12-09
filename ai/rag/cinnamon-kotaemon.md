@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Cinnamon/kotaemon
-collected_at: '2026-12-08T21:13:07.416179+05:30'
-published_at: '2026-12-08T14:47:32Z'
+collected_at: '2026-12-09T07:29:25.239743+05:30'
+published_at: '2026-12-08T23:25:33Z'
 tags:
 - github-repo
 - python
 - rag
-stars: 25949
+- workflows
+stars: 25951
 language: Python
 status: active
 license: Apache-2.0
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-03-25T08:16:42Z'
 pushed_at: '2026-07-14T16:53:59Z'
 resource_id: github:cinnamon/kotaemon
-first_seen: '2026-12-08T21:13:07.416179+05:30'
-last_seen: '2026-12-08T21:13:07.416179+05:30'
-last_checked: '2026-12-08T21:13:07.416179+05:30'
+first_seen: '2026-12-09T07:29:25.239743+05:30'
+last_seen: '2026-12-09T07:29:25.239743+05:30'
+last_checked: '2026-12-09T07:29:25.239743+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source Retrieval-Augmented Generation (RAG) framework optimized for context-aware document querying and conversational AI.
-* Built using Python, integrating large language models (LLMs) with advanced vector retrieval pipelines for multi-format document processing.
-* Features a modular architecture designed to support customizable knowledge base ingestion, semantic search, and retrieval pipelines.
+* Implements a modular Retrieval-Augmented Generation (RAG) pipeline for document-based question answering and interactive chat interfaces.
+* Utilizes advanced indexing, retrieval, and synthesis mechanisms optimized for large language models (LLMs) and diverse document formats.
+* Provides a flexible Python-based architecture designed for extensibility and custom retrieval-generation workflows.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Cinnamon
-- Stars: 25949
-- Forks: 2175
+- Stars: 25951
+- Forks: 2178
 - Language: Python
 - Topics: chatbot, llms, open-source, rag
-- Last Updated: 2026-12-08T14:47:32Z
+- Last Updated: 2026-12-08T23:25:33Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-03-25T08:16:42Z

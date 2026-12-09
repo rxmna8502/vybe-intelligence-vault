@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NVIDIA/workbench-example-hybrid-rag
-collected_at: '2026-12-08T21:13:12.414461+05:30'
+collected_at: '2026-12-09T07:29:30.261894+05:30'
 published_at: '2026-12-06T16:14:33Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-03-11T15:57:29Z'
 pushed_at: '2025-08-12T17:57:18Z'
 resource_id: github:nvidia/workbench-example-hybrid-rag
-first_seen: '2026-12-08T21:13:12.414461+05:30'
-last_seen: '2026-12-08T21:13:12.414461+05:30'
-last_checked: '2026-12-08T21:13:12.414461+05:30'
+first_seen: '2026-12-09T07:29:30.261894+05:30'
+last_seen: '2026-12-09T07:29:30.261894+05:30'
+last_checked: '2026-12-09T07:29:30.261894+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) pipeline optimized for execution within NVIDIA AI Workbench.
-* Combines hybrid search methodologies to improve context retrieval accuracy and relevance for downstream LLMs.
-* Leverages Python-based infrastructure designed for seamless deployment across local and cloud environments.
+* Implements a hybrid Retrieval-Augmented Generation (RAG) pipeline optimized for execution within the NVIDIA AI Workbench environment.
+* Combines sparse and dense retrieval methodologies to enhance contextual relevance and search precision for domain-specific queries.
+* Integrates Python-based orchestration for seamless data ingestion, vector indexing, and generative model inference.
 
 ## Why It Matters
 

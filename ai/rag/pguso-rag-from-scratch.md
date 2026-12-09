@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/rag-from-scratch
-collected_at: '2026-12-08T21:12:51.977991+05:30'
+collected_at: '2026-12-09T07:29:10.311367+05:30'
 published_at: '2026-12-08T14:54:53Z'
 tags:
 - agents
@@ -13,7 +13,6 @@ tags:
 - meta-ai
 - models
 - rag
-- workflows
 stars: 1667
 language: JavaScript
 status: active
@@ -22,9 +21,9 @@ archived: false
 created_at: '2025-10-27T16:19:58Z'
 pushed_at: '2026-03-11T11:44:33Z'
 resource_id: github:pguso/rag-from-scratch
-first_seen: '2026-12-08T21:12:51.977991+05:30'
-last_seen: '2026-12-08T21:12:51.977991+05:30'
-last_checked: '2026-12-08T21:12:51.977991+05:30'
+first_seen: '2026-12-09T07:29:10.311367+05:30'
+last_seen: '2026-12-09T07:29:10.311367+05:30'
+last_checked: '2026-12-09T07:29:10.311367+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a complete Retrieval-Augmented Generation (RAG) pipeline from scratch in JavaScript without relying on high-level orchestration abstractions or black-box frameworks.
-* Leverages `node-llama-cpp` to execute local Large Language Models (LLMs) and embeddings directly within a Node.js runtime environment.
-* Provides low-level educational implementations of core RAG primitives, including vector search, embedding generation, context augmentation, and agentic workflows.
+* Implements a complete Retrieval-Augmented Generation (RAG) pipeline from scratch in JavaScript without high-level abstraction frameworks.
+* Integrates local Large Language Models (LLMs) and vector search capabilities natively via `node-llama-cpp` and Node.js.
+* Provides low-level educational implementations of core RAG mechanics including embedding generation, vector retrieval, and context-augmented prompt construction.
 
 ## Why It Matters
 

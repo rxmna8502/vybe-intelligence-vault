@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/MiniRAG
-collected_at: '2026-12-08T21:13:07.355435+05:30'
-published_at: '2026-12-08T10:50:07Z'
+collected_at: '2026-12-09T07:29:25.191657+05:30'
+published_at: '2026-12-08T17:58:34Z'
 tags:
 - github-repo
 - python
 - rag
 - workflows
-stars: 2043
+stars: 2044
 language: Python
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-01-11T13:24:14Z'
 pushed_at: '2025-10-16T07:43:16Z'
 resource_id: github:hkuds/minirag
-first_seen: '2026-12-08T21:13:07.355435+05:30'
-last_seen: '2026-12-08T21:13:07.355435+05:30'
-last_checked: '2026-12-08T21:13:07.355435+05:30'
+first_seen: '2026-12-09T07:29:25.191657+05:30'
+last_seen: '2026-12-09T07:29:25.191657+05:30'
+last_checked: '2026-12-09T07:29:25.191657+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Streamlines Retrieval-Augmented Generation (RAG) pipelines specifically for lightweight, open-source Large Language Models to reduce system complexity and deployment overhead.
-* Optimizes end-to-end RAG workflows, balancing retrieval precision and generation faithfulness within resource-constrained environments.
-* Integrates modular components tailored for efficient indexing, context fusion, and prompt construction using small-scale LLMs.
+* Implements a streamlined Retrieval-Augmented Generation (RAG) framework optimized specifically for small-scale, open-source language models to reduce computational overhead without sacrificing accuracy.
+* Minimizes traditional RAG pipeline complexity by simplifying document parsing, vector indexing, and generation workflows into lightweight, modular components.
+* Designed for resource-constrained environments, enabling efficient local execution and deployment of RAG systems using compact LLMs.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: HKUDS
-- Stars: 2043
+- Stars: 2044
 - Forks: 260
 - Language: Python
 - Topics: large-language-models, rag, retrieval-augmented-generation
-- Last Updated: 2026-12-08T10:50:07Z
+- Last Updated: 2026-12-08T17:58:34Z
 - License: MIT
 - Archived: No
 - Created At: 2025-01-11T13:24:14Z

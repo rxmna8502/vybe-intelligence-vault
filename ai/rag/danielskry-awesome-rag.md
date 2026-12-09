@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Danielskry/Awesome-RAG
-collected_at: '2026-12-08T21:13:32.395127+05:30'
+collected_at: '2026-12-09T07:29:50.209957+05:30'
 published_at: '2026-12-07T15:57:56Z'
 tags:
 - benchmark
 - github-repo
 - hackernews
+- paper
 - rag
 - unknown
 stars: 1443
@@ -20,9 +21,9 @@ archived: false
 created_at: '2024-04-12T14:45:44Z'
 pushed_at: '2026-11-23T09:24:40Z'
 resource_id: github:danielskry/awesome-rag
-first_seen: '2026-12-08T21:13:32.395127+05:30'
-last_seen: '2026-12-08T21:13:32.395127+05:30'
-last_checked: '2026-12-08T21:13:32.395127+05:30'
+first_seen: '2026-12-09T07:29:50.209957+05:30'
+last_seen: '2026-12-09T07:29:50.209957+05:30'
+last_checked: '2026-12-09T07:29:50.209957+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of Retrieval-Augmented Generation (RAG) frameworks, libraries, and tools for Large Language Models.
-* Categorized resources covering advanced retrieval techniques, vector databases, evaluation frameworks, and production deployment patterns.
-* Serves as a centralized directory for developers building generative AI applications that integrate external knowledge bases.
+* Curated collection of open-source Retrieval-Augmented Generation (RAG) frameworks, tools, and production applications for Large Language Models.
+* Aggregates academic papers, architectural patterns, evaluation benchmarks, and tutorials dedicated to mitigating LLM hallucinations through external knowledge retrieval.
+* Categorizes resources spanning vector databases, embedding models, prompt engineering techniques, and full-stack RAG deployment pipelines.
 
 ## Why It Matters
 
@@ -42,7 +43,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Danielskry
 - Stars: 1443
-- Forks: 297
+- Forks: 298
 - Language: Unknown
 - Topics: artificial-intelligence, generative-ai, large-language-models, rag, retrieval-augmented-generation
 - Last Updated: 2026-12-07T15:57:56Z

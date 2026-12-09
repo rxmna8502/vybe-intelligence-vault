@@ -13,13 +13,14 @@ collected_at: '2026-12-08T21:11:39.149660+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:ask-hn-is-ai-skill-irrelevant
 first_seen: '2026-12-08T07:44:27.103539+05:30'
 last_seen: '2026-12-08T21:11:39.149660+05:30'
 last_checked: '2026-12-08T21:11:39.149660+05:30'
 health_score: 100
 ---
+
 
 # Ask HN: Is AI "Skill" Irrelevant?
 

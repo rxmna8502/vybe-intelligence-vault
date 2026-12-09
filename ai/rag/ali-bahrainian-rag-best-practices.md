@@ -4,11 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-08T21:13:27.410484+05:30'
+collected_at: '2026-12-09T07:29:45.239103+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
 - benchmark
 - github-repo
+- hackernews
 - python
 - rag
 stars: 107
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-08T21:13:27.410484+05:30'
-last_seen: '2026-12-08T21:13:27.410484+05:30'
-last_checked: '2026-12-08T21:13:27.410484+05:30'
+first_seen: '2026-12-09T07:29:45.239103+05:30'
+last_seen: '2026-12-09T07:29:45.239103+05:30'
+last_checked: '2026-12-09T07:29:45.239103+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) optimization pipelines using Python to enhance context relevancy and reduce hallucination rates.
-* Incorporates sophisticated chunking strategies, hybrid search mechanisms, and re-ranking algorithms for optimal vector retrieval performance.
-* Integrates evaluation frameworks to quantitatively assess the accuracy, faithfulness, and answer relevance of generated responses.
+* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search, query rewriting, and context reranking pipelines.
+* Utilizes vector database indexing strategies and chunking optimization to maximize semantic retrieval precision and reduce token noise.
+* Incorporates evaluation frameworks (e.g., Ragas/TruLens) to systematically measure faithfulness, answer relevance, and context recall.
 
 ## Why It Matters
 

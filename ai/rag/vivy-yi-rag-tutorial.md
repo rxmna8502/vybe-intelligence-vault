@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vivy-yi/rag-tutorial
-collected_at: '2026-12-08T21:12:51.970359+05:30'
+collected_at: '2026-12-09T07:29:10.195718+05:30'
 published_at: '2026-12-08T07:03:08Z'
 tags:
 - github-repo
 - jupyter notebook
 - rag
-- workflows
 stars: 127
 language: Jupyter Notebook
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2026-02-10T16:43:21Z'
 pushed_at: '2026-02-11T01:29:17Z'
 resource_id: github:vivy-yi/rag-tutorial
-first_seen: '2026-12-08T21:12:51.970359+05:30'
-last_seen: '2026-12-08T21:12:51.970359+05:30'
-last_checked: '2026-12-08T21:12:51.970359+05:30'
+first_seen: '2026-12-09T07:29:10.195718+05:30'
+last_seen: '2026-12-09T07:29:10.195718+05:30'
+last_checked: '2026-12-09T07:29:10.195718+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, 4-module RAG curriculum spanning 20 chapters and 17 Jupyter Notebooks, covering foundational concepts through production deployment.
-* Incorporates 6 enterprise-grade practical case studies leveraging LangChain and vector databases for real-world application scenarios.
-* Designed systematically for Chinese-speaking developers aiming to master Retrieval-Augmented Generation workflows.
+* Provides a comprehensive, 4-module RAG curriculum spanning foundational concepts to production-grade deployment across 20 structured chapters.
+* Includes 17 hands-on Jupyter Notebooks demonstrating implementation details using LangChain and vector databases.
+* Features 6 enterprise-level practical case studies designed for real-world retrieval-augmented generation architectures.
 
 ## Why It Matters
 

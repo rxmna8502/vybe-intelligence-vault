@@ -43508,6 +43508,7 @@ Resources organized by publisher feed and query sources.
   - [Azure/agent-innovator-lab](../ai/rag/azure-agent-innovator-lab.md)
   - [Azure/azure-search-vector-samples](../ai/rag/azure-azure-search-vector-samples.md)
   - [Bhaskar-Kurasala/AI-Arch-Hub](../ai/rag/bhaskar-kurasala-ai-arch-hub.md)
+  - [BitterSecurity/Decepticon](../ai/agents/bittersecurity-decepticon.md)
   - [BrandPeng/Langchain1.0-Langgraph1.0-Learning](../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md)
   - [CALLE-AI/awesome-phone-call-agents](../ai/agents/calle-ai-awesome-phone-call-agents.md)
   - [CS-433/ml-project-2-nlp_of_autogentext](../ai/agents/cs-433-ml-project-2-nlp-of-autogentext.md)
@@ -44396,9 +44397,11 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](../ai/community/alpoge-claims-proofs-for-abc-vojta-and-other-major.md)
-  - [Ask HN: Is AI "Skill" Irrelevant?](../ai/community/ask-hn-is-ai-skill-irrelevant.md)
-  - [Trust no single read: repairing 40-year-old Apple II floppies by majority vote](../ai/community/trust-no-single-read-repairing-40-year-old-apple-i.md)
+  - [AI made me quit my developer career](../ai/community/ai-made-me-quit-my-developer-career.md)
+  - [Cloudflare CLI (cf) 1.0 is now generally available](../ai/community/cloudflare-cli-cf-1-0-is-now-generally-available.md)
+  - [Local LLM development is here?](../ai/community/local-llm-development-is-here.md)
+  - [State of AI, 2026](../ai/community/state-of-ai-2026.md)
+  - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](../ai/community/un-cri-de-coeur-chiffre-restricting-llm-usage-for.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -44969,7 +44972,6 @@ Resources organized by publisher feed and query sources.
   - [Mixture of Experts Explained](../ai/models/huggingface-blog-moe.md)
   - [Model Cards](../ai/models/huggingface-blog-model-cards.md)
   - [Model Routing Is Simple. Until It Isn’t.](../ai/models/huggingface-blog-ibm-research-model-routing-is-simple-until-it-isnt.md)
-  - [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](../ai/models/huggingface-blog-allenai-molmo3.md)
   - [MosaicLeaks: Can your research agent keep a secret?](../ai/agents/huggingface-blog-servicenow-mosaicleaks.md)
   - [Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers](../ai/models/huggingface-blog-multi-vector-encoder.md)
   - [Multimodal Embedding & Reranker Models with Sentence Transformers](../ai/models/huggingface-blog-multimodal-sentence-transformers.md)
@@ -45093,6 +45095,7 @@ Resources organized by publisher feed and query sources.
   - [SAIR: Accelerating Pharma R&D with AI-Powered Structural Intelligence](../ai/models/huggingface-blog-sandboxaq-sair-data-accelerating-drug-discovery-with-ai.md)
   - [SDXL in 4 steps with Latent Consistency LoRAs](../ai/models/huggingface-blog-lcm-lora.md)
   - [SOTA OCR with Core ML and dots.ocr](../ai/models/huggingface-blog-dots-ocr-ne.md)
+  - [SPECTER3: Embeddings for scientific search and patent retrieval](../ai/rag/huggingface-blog-allenai-specter3.md)
   - [SafeCoder vs. Closed-source Code Assistants](../ai/models/huggingface-blog-safecoder-vs-closed-source-code-assistants.md)
   - [Safetensors is Joining the PyTorch Foundation](../ai/models/huggingface-blog-safetensors-joins-pytorch-foundation.md)
   - [Same Cluster, 33 Points More Utilization: What Changed Was the Order](../ai/models/huggingface-blog-dharma-ai-gpu-management-pt2.md)
@@ -45439,6 +45442,7 @@ Resources organized by publisher feed and query sources.
   - [VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents](../ai/research/vdocrag-retrieval-augmented-generation-over-visual.md)
   - [ViDoRAG: Visual Document Retrieval-Augmented Generation via Dynamic Iterative Reasoning Agents](../ai/research/vidorag-visual-document-retrieval-augmented-genera.md)
   - [VideoRAG: Retrieval-Augmented Generation with Extreme Long-Context Videos](../ai/research/videorag-retrieval-augmented-generation-with-extre.md)
+  - [VisRAG: Vision-based Retrieval-augmented Generation on Multi-modality Documents](../ai/research/visrag-vision-based-retrieval-augmented-generation.md)
   - [Vision-R1: Incentivizing Reasoning Capability in Multimodal Large Language Models](../ai/research/vision-r1-incentivizing-reasoning-capability-in-mu.md)
   - [Visual Sketchpad: Sketching as a Visual Chain of Thought for Multimodal Language Models](../ai/research/visual-sketchpad-sketching-as-a-visual-chain-of-th.md)
   - [Visuospatial Perspective Taking in Multimodal Language Models](../ai/research/visuospatial-perspective-taking-in-multimodal-lang.md)
@@ -48343,4 +48347,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-08T21:28:44.522791+05:30*
+*Index generated on 2026-12-09T07:44:42.092932+05:30*

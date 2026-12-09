@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials
-collected_at: '2026-12-08T21:14:32.460575+05:30'
+collected_at: '2026-12-09T07:30:50.308816+05:30'
 published_at: '2026-12-06T18:27:24Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-05-15T09:00:54Z'
 pushed_at: '2026-11-06T23:04:28Z'
 resource_id: github:marktechpost-ai-media-inc/ai-agents-projects-tutorials
-first_seen: '2026-12-08T21:14:32.460575+05:30'
-last_seen: '2026-12-08T21:14:32.460575+05:30'
-last_checked: '2026-12-08T21:14:32.460575+05:30'
+first_seen: '2026-12-09T07:30:50.308816+05:30'
+last_seen: '2026-12-09T07:30:50.308816+05:30'
+last_checked: '2026-12-09T07:30:50.308816+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements multi-agent orchestration patterns focusing on autonomous cooperation, role specialization, and collaborative problem-solving workflows.
-* Incorporates advanced cognitive architectures featuring persistent memory layers, dynamic task planning, and iterative reasoning loops (e.g., ReAct).
-* Integrates specialized agent capabilities including agentic RAG (Retrieval-Augmented Generation), automated code generation, and custom execution skills.
+* Implements multi-agent system architectures featuring modular agent collaboration and communication primitives within Jupyter Notebook environments.
+* Integrates advanced cognitive components including persistent memory modules, automated task planning engines, and iterative reasoning loops (e.g., ReAct frameworks).
+* Provides practical implementations for agentic workflows, specifically focusing on agent skills, code generation, and retrieval-augmented generation (Agentic RAG).
 
 ## Why It Matters
 

@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow
-collected_at: '2026-12-08T21:12:41.836334+05:30'
+collected_at: '2026-12-09T07:29:00.269983+05:30'
 published_at: '2025-09-16T07:09:35Z'
 tags:
+- benchmark
 - github-repo
 - python
 - rag
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-12-13T09:33:23Z'
 pushed_at: '2025-02-06T08:58:10Z'
 resource_id: github:icensraghomework/icensraghomework-classroom01-rag2-hw02_workflow
-first_seen: '2026-12-08T21:12:41.836334+05:30'
-last_seen: '2026-12-08T21:12:41.836334+05:30'
-last_checked: '2026-12-08T21:12:41.836334+05:30'
+first_seen: '2026-12-09T07:29:00.269983+05:30'
+last_seen: '2026-12-09T07:29:00.269983+05:30'
+last_checked: '2026-12-09T07:29:00.269983+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) workflow as part of an educational coding assignment using Python.
-* Utilizes a classroom-based repository structure designed for automated grading and version-controlled submission of RAG pipeline tasks.
-* Focuses on orchestrating document retrieval, context augmentation, and LLM generation within a structured execution workflow.
+* Implements a Python-based Retrieval-Augmented Generation (RAG) workflow assignment focused on classroom module exercises.
+* Utilizes a structured pipeline repository template managed via GitHub Classroom for automated student assignment distribution and evaluation.
+* Features codebase configurations geared toward semantic search, vector retrieval, and Large Language Model integration tasks.
 
 ## Why It Matters
 

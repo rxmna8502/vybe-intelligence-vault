@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/DEEP-PolyU/Awesome-GraphRAG
-collected_at: '2026-12-08T21:13:37.414369+05:30'
-published_at: '2026-12-08T07:18:50Z'
+collected_at: '2026-12-09T07:29:55.229716+05:30'
+published_at: '2026-12-08T23:18:37Z'
 tags:
 - benchmark
 - github-repo
 - paper
 - rag
 - unknown
-stars: 2687
+stars: 2688
 language: Unknown
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-10-21T08:29:58Z'
 pushed_at: '2026-06-02T12:52:38Z'
 resource_id: github:deep-polyu/awesome-graphrag
-first_seen: '2026-12-08T21:13:37.414369+05:30'
-last_seen: '2026-12-08T21:13:37.414369+05:30'
-last_checked: '2026-12-08T21:13:37.414369+05:30'
+first_seen: '2026-12-09T07:29:55.229716+05:30'
+last_seen: '2026-12-09T07:29:55.229716+05:30'
+last_checked: '2026-12-09T07:29:55.229716+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating comprehensive academic surveys, peer-reviewed papers, evaluation benchmarks, and open-source implementations focused on graph-based retrieval-augmented generation (GraphRAG).
-* Structures state-of-the-art research intersecting large language models (LLMs) with structured knowledge graphs to enhance retrieval precision, reasoning capabilities, and context generation.
-* Catalogs methodologies for combining vector-based retrieval with explicit graph topological structures to mitigate hallucination and improve knowledge synthesis.
+* Curates a comprehensive collection of academic papers, surveys, benchmarks, and open-source implementations dedicated specifically to graph-based retrieval-augmented generation (GraphRAG).
+* Focuses on bridging structured knowledge graphs with large language models to enhance multi-hop reasoning, factual accuracy, and context retrieval.
+* Serves as a centralized, community-driven resource index for tracking state-of-the-art methodologies at the intersection of graph databases and LLM architectures.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: DEEP-PolyU
-- Stars: 2687
-- Forks: 240
+- Stars: 2688
+- Forks: 241
 - Language: Unknown
 - Topics: graphrag, graphrag-paper, graphrag-survey, knowledge-graph, large-language-models, rag, retrieval-augmented-generation
-- Last Updated: 2026-12-08T07:18:50Z
+- Last Updated: 2026-12-08T23:18:37Z
 - License: MIT
 - Archived: No
 - Created At: 2024-10-21T08:29:58Z

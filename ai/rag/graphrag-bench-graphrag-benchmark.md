@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/GraphRAG-Bench/GraphRAG-Benchmark
-collected_at: '2026-12-08T21:13:42.390262+05:30'
+collected_at: '2026-12-09T07:30:00.229498+05:30'
 published_at: '2026-12-08T08:57:23Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-06-09T03:34:06Z'
 pushed_at: '2026-06-07T02:17:59Z'
 resource_id: github:graphrag-bench/graphrag-benchmark
-first_seen: '2026-12-08T21:13:42.390262+05:30'
-last_seen: '2026-12-08T21:13:42.390262+05:30'
-last_checked: '2026-12-08T21:13:42.390262+05:30'
+first_seen: '2026-12-09T07:30:00.229498+05:30'
+last_seen: '2026-12-09T07:30:00.229498+05:30'
+last_checked: '2026-12-09T07:30:00.229498+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive evaluation framework and benchmark suite (GraphRAG-Bench) for assessing Graph Retrieval-Augmented Generation (GraphRAG) models.
-* Analyzes the precise operational conditions and structural trade-offs determining when graph-based retrieval architectures outperform traditional vector-based RAG methods.
-* Implements standardized datasets and evaluation metrics designed specifically to measure multi-hop reasoning, entity linkage, and structural context retention in graph-augmented LLM pipelines.
+* Provides an official evaluation framework and benchmark suite (GraphRAG-Bench) for analyzing and comparing Graph Retrieval-Augmented Generation (GraphRAG) models.
+* Implements standardized datasets and evaluation metrics to determine optimal operational conditions for integrating knowledge graphs into RAG pipelines.
+* Developed in Python to support systematic benchmarking and performance analysis of graph-augmented information retrieval architectures.
 
 ## Why It Matters
 

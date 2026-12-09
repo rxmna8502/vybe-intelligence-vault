@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/workflow-builder-template
-collected_at: '2026-12-05T13:36:28.488185+05:30'
-published_at: '2026-12-02T21:52:21Z'
+collected_at: '2026-12-09T07:31:00.334469+05:30'
+published_at: '2026-12-09T02:00:54Z'
 tags:
 - agents
 - github-repo
@@ -13,7 +13,7 @@ tags:
 - scripts
 - typescript
 - workflows
-stars: 1248
+stars: 1253
 language: TypeScript
 status: active
 license: NOASSERTION
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-11-03T17:14:16Z'
 pushed_at: '2026-11-10T17:23:41Z'
 resource_id: github:vercel-labs/workflow-builder-template
-first_seen: '2026-12-05T13:36:28.488185+05:30'
-last_seen: '2026-12-05T13:36:28.488185+05:30'
-last_checked: '2026-12-05T13:36:28.488185+05:30'
+first_seen: '2026-12-09T07:31:00.334469+05:30'
+last_seen: '2026-12-09T07:31:00.334469+05:30'
+last_checked: '2026-12-09T07:31:00.334469+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a visual node-based editor interface specifically designed for orchestrating multi-agent AI pipelines and automation workflows.
-* Built with TypeScript to provide end-to-end type safety across both frontend UI components and backend execution logic.
-* Leverages Vercel's ecosystem architecture for deploying scalable, serverless agentic workflows and interactive graph topologies.
+* Provides a visual node-based interface for constructing and orchestrating complex AI agent workflows and automation pipelines.
+* Built using TypeScript, leveraging Vercel's ecosystem for scalable serverless execution of multi-step AI tasks.
+* Designed as an extensible template for developers to embed customizable workflow builders directly into web applications.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel-labs
-- Stars: 1248
+- Stars: 1253
 - Forks: 239
 - Language: TypeScript
 - Topics: agents, ai, workflows
-- Last Updated: 2026-12-02T21:52:21Z
+- Last Updated: 2026-12-09T02:00:54Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-11-03T17:14:16Z

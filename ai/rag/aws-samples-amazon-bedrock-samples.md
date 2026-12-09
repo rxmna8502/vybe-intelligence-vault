@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/aws-samples/amazon-bedrock-samples
-collected_at: '2026-12-08T21:13:22.625560+05:30'
-published_at: '2026-12-07T02:50:08Z'
+collected_at: '2026-12-09T07:29:40.425618+05:30'
+published_at: '2026-12-08T20:18:38Z'
 tags:
 - github-repo
 - jupyter notebook
 - rag
 - workflows
-stars: 1545
+stars: 1546
 language: Jupyter Notebook
 status: active
 license: MIT-0
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-07-05T18:23:34Z'
 pushed_at: '2026-11-20T20:14:55Z'
 resource_id: github:aws-samples/amazon-bedrock-samples
-first_seen: '2026-12-08T21:13:22.625560+05:30'
-last_seen: '2026-12-08T21:13:22.625560+05:30'
-last_checked: '2026-12-08T21:13:22.625560+05:30'
+first_seen: '2026-12-09T07:29:40.425618+05:30'
+last_seen: '2026-12-09T07:29:40.425618+05:30'
+last_checked: '2026-12-09T07:29:40.425618+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides comprehensive Jupyter Notebook implementations and code samples for integrating and invoking all foundational models available on the Amazon Bedrock service.
-* Includes practical architectures and code patterns for advanced generative AI workflows, including Retrieval-Augmented Generation (RAG), vector embeddings, and knowledge base integration.
-* Demonstrates seamless orchestration with third-party frameworks like LangChain alongside native AWS machine learning primitives.
+* Provides executable Jupyter Notebook implementations demonstrating integration patterns for all foundational models available through the Amazon Bedrock service.
+* Features reference architectures and code for Retrieval-Augmented Generation (RAG) pipelines leveraging vector embeddings, knowledge bases, and LangChain orchestrations.
+* Includes sample code for specialized generative AI workflows utilizing diverse model families such as Amazon Titan and third-party foundation models.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: aws-samples
-- Stars: 1545
+- Stars: 1546
 - Forks: 756
 - Language: Jupyter Notebook
 - Topics: amazon-bedrock, amazon-titan, bedrock, embeddings, generative-ai, knowledge-base, langchain, rag
-- Last Updated: 2026-12-07T02:50:08Z
+- Last Updated: 2026-12-08T20:18:38Z
 - License: MIT-0
 - Archived: No
 - Created At: 2023-07-05T18:23:34Z

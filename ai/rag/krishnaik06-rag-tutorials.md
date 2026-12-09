@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/RAG-Tutorials
-collected_at: '2026-12-08T21:12:46.763078+05:30'
+collected_at: '2026-12-09T07:29:05.415790+05:30'
 published_at: '2026-12-08T08:39:18Z'
 tags:
 - github-repo
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-09-03T03:41:25Z'
 pushed_at: '2026-04-03T17:43:05Z'
 resource_id: github:krishnaik06/rag-tutorials
-first_seen: '2026-12-08T21:12:46.763078+05:30'
-last_seen: '2026-12-08T21:12:46.763078+05:30'
-last_checked: '2026-12-08T21:12:46.763078+05:30'
+first_seen: '2026-12-09T07:29:05.415790+05:30'
+last_seen: '2026-12-09T07:29:05.415790+05:30'
+last_checked: '2026-12-09T07:29:05.415790+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides hands-on Jupyter Notebook tutorials implementing Retrieval-Augmented Generation (RAG) architectures.
-* Demonstrates integration pipelines connecting large language models with external vector databases and retrieval mechanisms.
-* Serves as a practical reference implementation for context-aware text generation and semantic search workflows.
+* Provides practical Jupyter Notebook implementations for Retrieval-Augmented Generation (RAG) architectures using modern LLM frameworks.
+* Demonstrates embedding generation, vector database integration, and context retrieval workflows for knowledge-grounded AI applications.
+* Features end-to-end Python code examples covering document ingestion, chunking strategies, and query-response pipelines.
 
 ## Why It Matters
 
@@ -42,7 +42,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: krishnaik06
 - Stars: 526
-- Forks: 467
+- Forks: 468
 - Language: Jupyter Notebook
 - Topics: None
 - Last Updated: 2026-12-08T08:39:18Z

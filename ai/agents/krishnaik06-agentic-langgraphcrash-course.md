@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/Agentic-LanggraphCrash-course
-collected_at: '2026-12-08T21:16:32.670113+05:30'
+collected_at: '2026-12-09T07:32:50.330307+05:30'
 published_at: '2026-12-08T11:51:19Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-06-18T17:08:17Z'
 pushed_at: '2025-08-02T11:48:08Z'
 resource_id: github:krishnaik06/agentic-langgraphcrash-course
-first_seen: '2026-12-08T21:16:32.670113+05:30'
-last_seen: '2026-12-08T21:16:32.670113+05:30'
-last_checked: '2026-12-08T21:16:32.670113+05:30'
+first_seen: '2026-12-09T07:32:50.330307+05:30'
+last_seen: '2026-12-09T07:32:50.330307+05:30'
+last_checked: '2026-12-09T07:32:50.330307+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements stateful, multi-agent workflow orchestration using LangGraph primitives within Jupyter Notebooks.
-* Demonstrates deterministic graph construction featuring cyclical execution loops, conditional edge routing, and node-based state transitions.
-* Integrates Large Language Models with persistent memory mechanisms for dynamic tool usage and context management in agentic loops.
+* Implements stateful, multi-actor application architectures using LangGraph for advanced LLM agent orchestration.
+* Utilizes Jupyter Notebooks to demonstrate cyclic graph topologies, state management, and conditional routing for AI agents.
+* Provides hands-on examples of tool integration, persistence layers, and human-in-the-loop workflows within agentic pipelines.
 
 ## Why It Matters
 

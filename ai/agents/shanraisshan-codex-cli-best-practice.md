@@ -4,14 +4,16 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/shanraisshan/codex-cli-best-practice
-collected_at: '2026-12-08T21:15:07.450233+05:30'
+collected_at: '2026-12-09T07:31:25.307234+05:30'
 published_at: '2026-12-08T06:14:40Z'
 tags:
 - agents
 - github-repo
 - hackernews
+- models
 - openai
 - python
+- scripts
 - workflows
 stars: 1042
 language: Python
@@ -21,9 +23,9 @@ archived: false
 created_at: '2026-02-27T07:37:49Z'
 pushed_at: '2026-11-23T19:48:47Z'
 resource_id: github:shanraisshan/codex-cli-best-practice
-first_seen: '2026-12-08T21:15:07.450233+05:30'
-last_seen: '2026-12-08T21:15:07.450233+05:30'
-last_checked: '2026-12-08T21:15:07.450233+05:30'
+first_seen: '2026-12-09T07:31:25.307234+05:30'
+last_seen: '2026-12-09T07:31:25.307234+05:30'
+last_checked: '2026-12-09T07:31:25.307234+05:30'
 health_score: 100
 ---
 
@@ -31,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced agentic workflows and CLI-driven engineering patterns within the Codex ecosystem, transitioning from casual vibe coding to structured AI development.
-* Utilizes custom hook architectures and context engineering techniques to optimize LLM performance and output determinism during automated execution.
-* Provides standardized command sets and specialized skill configurations tailored for autonomous Codex CLI agents and programmatic interaction.
+* Implements advanced agentic workflows and CLI-driven automation paradigms using OpenAI's Codex architecture.
+* Focuses on context engineering techniques to optimize LLM performance and reduce token overhead during development.
+* Utilizes custom hooks and programmatic skills within the command-line interface to transition from exploratory coding to autonomous agentic engineering.
 
 ## Why It Matters
 

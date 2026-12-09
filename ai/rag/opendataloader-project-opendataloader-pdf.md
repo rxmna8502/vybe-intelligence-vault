@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/opendataloader-project/opendataloader-pdf
-collected_at: '2026-12-08T21:13:07.358900+05:30'
-published_at: '2026-12-08T14:20:09Z'
+collected_at: '2026-12-09T07:29:25.222689+05:30'
+published_at: '2026-12-09T01:30:52Z'
 tags:
 - github-repo
 - java
 - rag
-stars: 30425
+stars: 30435
 language: Java
 status: active
 license: Apache-2.0
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-05-13T05:48:02Z'
 pushed_at: '2026-12-08T08:29:07Z'
 resource_id: github:opendataloader-project/opendataloader-pdf
-first_seen: '2026-12-08T21:13:07.358900+05:30'
-last_seen: '2026-12-08T21:13:07.358900+05:30'
-last_checked: '2026-12-08T21:13:07.358900+05:30'
+first_seen: '2026-12-09T07:29:25.222689+05:30'
+last_seen: '2026-12-09T07:29:25.222689+05:30'
+last_checked: '2026-12-09T07:29:25.222689+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a Java-based PDF parsing engine specifically optimized for generating AI-ready data, Retrieval-Augmented Generation (RAG), and automated PDF accessibility (PDF/UA, EAA).
-* Extracts complex document structures including tables, bounding boxes, and hierarchical elements, exporting results into structured formats like Markdown, HTML, and JSON.
-* Integrates optical character recognition (OCR) capabilities to process unstructured and scanned documents for downstream machine learning applications.
+* Parses unstructured PDF documents into structured, AI-ready formats including Markdown, JSON, and HTML for downstream Retrieval-Augmented Generation (RAG) pipelines.
+* Automates PDF accessibility compliance (PDF/UA, EAA standards) by generating and repairing tagged document structures and structural bounding boxes.
+* Incorporates integrated OCR recognition and specialized table extraction modules to process complex document layouts natively in Java.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: opendataloader-project
-- Stars: 30425
-- Forks: 2896
+- Stars: 30435
+- Forks: 2898
 - Language: Java
 - Topics: a11y, accessibility, ai, bounding-box, document-parsing, eaa, html, json, markdown, ocr, ocr-recognition, pdf, pdf-accessibility, pdf-converter, pdf-extraction, pdf-parser, pdf-ua, rag, tables, tagged-pdf
-- Last Updated: 2026-12-08T14:20:09Z
+- Last Updated: 2026-12-09T01:30:52Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-05-13T05:48:02Z

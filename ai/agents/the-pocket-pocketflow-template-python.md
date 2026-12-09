@@ -4,23 +4,22 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/The-Pocket/PocketFlow-Template-Python
-collected_at: '2026-12-08T21:16:12.537715+05:30'
-published_at: '2026-12-03T20:00:40Z'
+collected_at: '2026-12-09T07:32:30.352974+05:30'
+published_at: '2026-12-08T19:52:16Z'
 tags:
 - agents
 - github-repo
 - python
-- workflows
-stars: 396
+stars: 397
 language: Python
 status: active
 archived: false
 created_at: '2025-02-18T04:15:32Z'
 pushed_at: '2025-08-04T00:27:57Z'
 resource_id: github:the-pocket/pocketflow-template-python
-first_seen: '2026-12-08T21:16:12.537715+05:30'
-last_seen: '2026-12-08T21:16:12.537715+05:30'
-last_checked: '2026-12-08T21:16:12.537715+05:30'
+first_seen: '2026-12-09T07:32:30.352974+05:30'
+last_seen: '2026-12-09T07:32:30.352974+05:30'
+last_checked: '2026-12-09T07:32:30.352974+05:30'
 health_score: 100
 ---
 
@@ -28,9 +27,7 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized Python project template specifically engineered for agentic coding workflows using the Pocket Flow architecture.
-* Facilitates automated, LLM-driven software development through predefined structural conventions and modular component organization.
-* Streamlines repository initialization and dependency management for rapid deployment of autonomous agent pipelines.
+* Provides a standardized Python project
 
 ## Why It Matters
 
@@ -39,11 +36,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: The-Pocket
-- Stars: 396
+- Stars: 397
 - Forks: 113
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-03T20:00:40Z
+- Last Updated: 2026-12-08T19:52:16Z
 - Archived: No
 - Created At: 2025-02-18T04:15:32Z
 - Pushed At: 2025-08-04T00:27:57Z

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/jxzhangjhu/Awesome-LLM-RAG
-collected_at: '2026-12-08T21:13:37.398369+05:30'
+collected_at: '2026-12-09T07:29:55.187440+05:30'
 published_at: '2026-12-04T23:57:08Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-10-26T17:47:05Z'
 pushed_at: '2026-11-26T19:19:39Z'
 resource_id: github:jxzhangjhu/awesome-llm-rag
-first_seen: '2026-12-08T21:13:37.398369+05:30'
-last_seen: '2026-12-08T21:13:37.398369+05:30'
-last_checked: '2026-12-08T21:13:37.398369+05:30'
+first_seen: '2026-12-09T07:29:55.187440+05:30'
+last_seen: '2026-12-09T07:29:55.187440+05:30'
+last_checked: '2026-12-09T07:29:55.187440+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of advanced Retrieval-Augmented Generation (RAG) techniques, architectures, and research papers for Large Language Models.
-* Focuses on semantic embedding optimization, information retrieval algorithms, and context-augmentation strategies to mitigate LLM hallucinations.
-* Serves as a comprehensive developer and researcher index for state-of-the-art RAG pipelines and tooling.
+* Curates a comprehensive, community-driven resource list focused on advanced Retrieval-Augmented Generation (RAG) methodologies for Large Language Models (LLMs).
+* Compiles research papers, tools, and architectural frameworks targeting information retrieval, dense/sparse embeddings, and context optimization.
+* Serves as an index for state-of-the-art techniques designed to mitigate LLM hallucinations and integrate external knowledge bases efficiently.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: jxzhangjhu
 - Stars: 1376
-- Forks: 119
+- Forks: 120
 - Language: Unknown
 - Topics: embeddings, large-language-models, llm, rag, rag-embeddings, retrieval-augmented-generation, retrieval-information
 - Last Updated: 2026-12-04T23:57:08Z

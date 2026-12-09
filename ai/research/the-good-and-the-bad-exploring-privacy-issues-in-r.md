@@ -18,11 +18,11 @@ authors:
 - Da-Wei Yin
 - Ji-Liang Tang
 year: 2024
-citation_count: 303
+citation_count: 305
 code_url: None
 stars: N/A
 published_at: '2024-01-01T00:00:00Z'
-collected_at: '2026-12-05T04:53:33.346913+05:30'
+collected_at: '2026-12-09T07:28:06.315455+05:30'
 tags:
 - augmented
 - generation
@@ -34,8 +34,8 @@ tags:
 status: active
 resource_id: blog:the-good-and-the-bad-exploring-privacy-issues-in-r
 first_seen: '2026-07-19T16:15:03.004028+05:30'
-last_seen: '2026-12-05T04:53:33.346913+05:30'
-last_checked: '2026-12-05T04:53:33.346913+05:30'
+last_seen: '2026-12-09T07:28:06.315455+05:30'
+last_checked: '2026-12-09T07:28:06.315455+05:30'
 health_score: 100
 ---
 
@@ -53,7 +53,7 @@ Academic research paper tracking. Focuses on breakthroughs, frameworks, evaluati
 
 - Authors: Sheng-Lai Zeng, Jiankun Zhang, Peng-Fei He, Yiding Liu, Yue Xing, Han Xu, Jie Ren, Yi Chang, Shuai-Qiang Wang, Da-Wei Yin, Ji-Liang Tang
 - Publication Year: 2024
-- Citation Count: 303
+- Citation Count: 305
 - Paper Link: https://semanticscholar.org/paper/ea89b058ce619ed16d4de633126b02a8179457c8
 - Code Link: None
 - Code Stars: N/A

@@ -14,13 +14,14 @@ collected_at: '2026-12-08T21:11:37.219567+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:trust-no-single-read-repairing-40-year-old-apple-i
 first_seen: '2026-12-08T21:11:37.219567+05:30'
 last_seen: '2026-12-08T21:11:37.219567+05:30'
 last_checked: '2026-12-08T21:11:37.219567+05:30'
 health_score: 100
 ---
+
 
 # Trust no single read: repairing 40-year-old Apple II floppies by majority vote
 

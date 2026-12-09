@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/oracle-devrel/oracle-ai-developer-hub
-collected_at: '2026-12-08T21:14:57.686069+05:30'
+collected_at: '2026-12-09T07:31:15.403822+05:30'
 published_at: '2026-12-08T05:12:14Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - rag
-- reddit
 - workflows
 stars: 4517
 language: Jupyter Notebook
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-01-16T18:43:15Z'
 pushed_at: '2026-12-08T02:04:19Z'
 resource_id: github:oracle-devrel/oracle-ai-developer-hub
-first_seen: '2026-12-08T21:14:57.686069+05:30'
-last_seen: '2026-12-08T21:14:57.686069+05:30'
-last_checked: '2026-12-08T21:14:57.686069+05:30'
+first_seen: '2026-12-09T07:31:15.403822+05:30'
+last_seen: '2026-12-09T07:31:15.403822+05:30'
+last_checked: '2026-12-09T07:31:15.403822+05:30'
 health_score: 100
 ---
 
@@ -30,8 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-grade reference applications, notebooks, and workshops implementing RAG, vector/hybrid search, and stateful AI agents using Oracle AI Database and OCI Generative AI.
-* Integrates orchestration frameworks including LangChain and LangGraph to manage complex LLM workflows and agent
+* Provides reference architectures, Jupyter notebooks, and workshops implementing RAG, vector search, and hybrid search using Oracle AI Database and OCI Generative AI.
+* Implements autonomous AI agents and agent memory persistence leveraging frameworks like LangChain and LangGraph.
+* Serves as a comprehensive developer hub targeting LLM integration, vector database operations, and generative AI workflows on Oracle infrastructure.
 
 ## Why It Matters
 
