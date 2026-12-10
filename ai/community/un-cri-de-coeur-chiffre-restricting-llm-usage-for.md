@@ -14,13 +14,14 @@ collected_at: '2026-12-09T23:33:44.411123+05:30'
 tags:
 - hackernews
 - llm
-status: active
+status: inactive
 resource_id: hackernews:un-cri-de-coeur-chiffre-restricting-llm-usage-for
 first_seen: '2026-12-09T07:28:05.510635+05:30'
 last_seen: '2026-12-09T23:33:44.411123+05:30'
 last_checked: '2026-12-09T23:33:44.411123+05:30'
 health_score: 100
 ---
+
 
 # Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
 

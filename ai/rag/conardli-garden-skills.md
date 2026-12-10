@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ConardLi/garden-skills
-collected_at: '2026-12-09T23:36:52.744910+05:30'
-published_at: '2026-12-09T17:42:21Z'
+collected_at: '2026-12-10T14:31:37.632078+05:30'
+published_at: '2026-12-10T08:48:27Z'
 tags:
 - agents
 - anthropic
@@ -13,7 +13,7 @@ tags:
 - javascript
 - rag
 - workflows
-stars: 16488
+stars: 16518
 language: JavaScript
 status: active
 license: MIT
@@ -21,9 +21,9 @@ archived: false
 created_at: '2026-04-21T11:56:17Z'
 pushed_at: '2026-12-09T15:10:57Z'
 resource_id: github:conardli/garden-skills
-first_seen: '2026-12-09T23:36:52.744910+05:30'
-last_seen: '2026-12-09T23:36:52.744910+05:30'
-last_checked: '2026-12-09T23:36:52.744910+05:30'
+first_seen: '2026-12-10T14:31:37.632078+05:30'
+last_seen: '2026-12-10T14:31:37.632078+05:30'
+last_checked: '2026-12-10T14:31:37.632078+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Integrates a modular JavaScript-based skill set designed for autonomous AI agents, including specialized capabilities for web design, retrieval-augmented generation (RAG), and image generation.
-* Leverages advanced multimodal endpoints (such as `gpt-image-2`) and agentic runtime frameworks like Claude and GPT models to execute complex, multi-step user instructions.
-* Implements extensible utility functions for robust knowledge retrieval pipelines and dynamic UI layout generation directly within agent workflows.
+* Implements a modular collection of extensible agent skills targeting domains such as automated web design, advanced knowledge retrieval, and image generation.
+* Integrates directly with LLM ecosystems like Claude and GPT-based architectures to enhance zero-shot task execution and multimodal workflows.
+* Leverages JavaScript to build lightweight, interoperable execution primitives specifically optimized for Retrieval-Augmented Generation (RAG) and autonomous agent architectures.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ConardLi
-- Stars: 16488
-- Forks: 1842
+- Stars: 16518
+- Forks: 1843
 - Language: JavaScript
 - Topics: agent, claude, gpt-image-2, rag, skills, web-design
-- Last Updated: 2026-12-09T17:42:21Z
+- Last Updated: 2026-12-10T08:48:27Z
 - License: MIT
 - Archived: No
 - Created At: 2026-04-21T11:56:17Z

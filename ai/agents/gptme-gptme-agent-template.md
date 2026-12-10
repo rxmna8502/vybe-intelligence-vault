@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gptme/gptme-agent-template
-collected_at: '2026-12-08T21:15:52.614105+05:30'
+collected_at: '2026-12-10T14:34:22.720430+05:30'
 published_at: '2026-11-29T16:25:09Z'
 tags:
 - agents
@@ -18,11 +18,11 @@ language: Python
 status: active
 archived: false
 created_at: '2024-11-21T09:16:40Z'
-pushed_at: '2026-12-08T02:41:15Z'
+pushed_at: '2026-12-09T03:34:29Z'
 resource_id: github:gptme/gptme-agent-template
-first_seen: '2026-12-08T21:15:52.614105+05:30'
-last_seen: '2026-12-08T21:15:52.614105+05:30'
-last_checked: '2026-12-08T21:15:52.614105+05:30'
+first_seen: '2026-12-10T14:34:22.720430+05:30'
+last_seen: '2026-12-10T14:34:22.720430+05:30'
+last_checked: '2026-12-10T14:34:22.720430+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized workspace template for deploying persistent, autonomous agents via the `gptme` ecosystem.
-* Supports advanced AI workflows including software building, active learning, web research, and computer-use automation.
-* Incorporates persistent memory capabilities to maintain state, context, and continuity across multiple execution sessions.
+* Provides a structured workspace template for deploying persistent, autonomous AI agents capable of building, researching, and executing automation tasks.
+* Integrates with the `gptme` ecosystem to maintain persistent state and memory across agent execution sessions.
+* Supports advanced AI agent capabilities including computer-use interactions and multi-model code generation workflows.
 
 ## Why It Matters
 
@@ -42,13 +42,13 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: gptme
 - Stars: 58
-- Forks: 31
+- Forks: 32
 - Language: Python
 - Topics: agent-template, ai, ai-agents, automation, autonomous-agents, claude-code, codex, computer-use, gptme, persistent-memory
 - Last Updated: 2026-11-29T16:25:09Z
 - Archived: No
 - Created At: 2024-11-21T09:16:40Z
-- Pushed At: 2026-12-08T02:41:15Z
+- Pushed At: 2026-12-09T03:34:29Z
 
 ## Possible Use Cases
 

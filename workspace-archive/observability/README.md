@@ -23,9 +23,9 @@ https://github.com/langfuse/langfuse (Langfuse)
 https://github.com/Arize-AI/phoenix (Arize Phoenix)
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit)
 - [dyronrh/awesome-agentops-landscape](https://github.com/dyronrh/awesome-agentops-landscape)
+- [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops)
 - [ajac-zero/example-rag-app](https://github.com/ajac-zero/example-rag-app)
 - [gnikoloff/webgpu-raytracer](https://github.com/gnikoloff/webgpu-raytracer)
-- [iris-eval/mcp-server](https://github.com/iris-eval/mcp-server)
 
 ## Best Learning Resources
 
@@ -43,4 +43,4 @@ https://github.com/Arize-AI/phoenix (Arize Phoenix)
 
 ---
 
-*Last updated: 2026-12-09 23:54 IST*
+*Last updated: 2026-12-10 14:49 IST*

@@ -13,13 +13,14 @@ collected_at: '2026-12-09T23:33:43.504944+05:30'
 tags:
 - anthropic
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:anthropic-tries-to-block-claude-from-being-used-to
 first_seen: '2026-12-09T23:33:43.504944+05:30'
 last_seen: '2026-12-09T23:33:43.504944+05:30'
 last_checked: '2026-12-09T23:33:43.504944+05:30'
 health_score: 100
 ---
+
 
 # Anthropic tries to block Claude from being used to crack security systems
 

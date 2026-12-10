@@ -4,25 +4,26 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/microsoft/ai-agents-for-beginners
-collected_at: '2026-12-08T21:15:47.602514+05:30'
-published_at: '2026-12-08T15:45:32Z'
+collected_at: '2026-12-10T14:34:12.760782+05:30'
+published_at: '2026-12-10T08:59:48Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - rag
+- scripts
 - workflows
-stars: 82493
+stars: 82695
 language: Jupyter Notebook
 status: active
 license: MIT
 archived: false
 created_at: '2024-11-28T10:42:52Z'
-pushed_at: '2026-12-08T14:00:09Z'
+pushed_at: '2026-12-10T06:19:04Z'
 resource_id: github:microsoft/ai-agents-for-beginners
-first_seen: '2026-12-08T21:15:47.602514+05:30'
-last_seen: '2026-12-08T21:15:47.602514+05:30'
-last_checked: '2026-12-08T21:15:47.602514+05:30'
+first_seen: '2026-12-10T14:34:12.760782+05:30'
+last_seen: '2026-12-10T14:34:12.760782+05:30'
+last_checked: '2026-12-10T14:34:12.760782+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an 18-lesson curriculum utilizing Jupyter Notebooks to teach foundational concepts and implementation strategies for building generative AI agents.
-* Covers advanced agentic architectures and workflows, including agentic retrieval-augmented generation (RAG) and multi-agent coordination.
-* Integrates prominent enterprise development ecosystems and frameworks such as Microsoft AutoGen and Semantic Kernel.
+* Curricula structured as 18 modular Jupyter Notebook lessons covering foundational concepts in autonomous agent design and implementation.
+* Integrates prominent enterprise frameworks including Semantic Kernel and AutoGen for multi-agent orchestration and workflow automation.
+* Explores advanced architectural patterns such as agentic RAG (Retrieval-Augmented Generation) and localized agent runtimes.
 
 ## Why It Matters
 
@@ -41,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: microsoft
-- Stars: 82493
-- Forks: 26950
+- Stars: 82695
+- Forks: 27036
 - Language: Jupyter Notebook
 - Topics: agentic-ai, agentic-framework, agentic-rag, ai-agents, ai-agents-framework, autogen, foundry, foundry-local, generative-ai, microsoft-foundry, semantic-kernel
-- Last Updated: 2026-12-08T15:45:32Z
+- Last Updated: 2026-12-10T08:59:48Z
 - License: MIT
 - Archived: No
 - Created At: 2024-11-28T10:42:52Z
-- Pushed At: 2026-12-08T14:00:09Z
+- Pushed At: 2026-12-10T06:19:04Z
 
 ## Possible Use Cases
 

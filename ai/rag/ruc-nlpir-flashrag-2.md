@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/RUC-NLPIR/FlashRAG
-collected_at: '2026-12-09T23:37:22.837520+05:30'
-published_at: '2026-12-07T22:02:01Z'
+collected_at: '2026-12-10T14:32:12.620940+05:30'
+published_at: '2026-12-10T05:24:17Z'
 tags:
 - benchmark
 - dataset
@@ -13,7 +13,7 @@ tags:
 - python
 - rag
 - reddit
-stars: 3628
+stars: 3629
 language: Python
 status: active
 license: MIT
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-03-14T01:40:33Z'
 pushed_at: '2026-12-08T07:49:41Z'
 resource_id: github:ruc-nlpir/flashrag
-first_seen: '2026-12-09T23:37:22.837520+05:30'
-last_seen: '2026-12-09T23:37:22.837520+05:30'
-last_checked: '2026-12-09T23:37:22.837520+05:30'
+first_seen: '2026-12-10T14:32:12.620940+05:30'
+last_seen: '2026-12-10T14:32:12.620940+05:30'
+last_checked: '2026-12-10T14:32:12.620940+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,8 @@ health_score: 100
 
 ## Summary
 
-* Provides a Python-based modular framework designed specifically for efficient Retrieval-Augmented Generation (RAG) research and pipeline experimentation.
-* Includes comprehensive benchmarking tools supporting multiple standard datasets and large language models for rigorous evaluation.
-* Implements optimized components to streamline the integration, testing, and scaling of custom retrieval and generation strategies.
+* Provides a modular Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and experimentation.
+* Includes comprehensive benchmarking capabilities across
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: RUC-NLPIR
-- Stars: 3628
+- Stars: 3629
 - Forks: 335
 - Language: Python
 - Topics: benchmark, datasets, large-language-models, retrieval-augmented-generation
-- Last Updated: 2026-12-07T22:02:01Z
+- Last Updated: 2026-12-10T05:24:17Z
 - License: MIT
 - Archived: No
 - Created At: 2024-03-14T01:40:33Z

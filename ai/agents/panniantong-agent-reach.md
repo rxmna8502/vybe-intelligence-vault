@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Panniantong/Agent-Reach
-collected_at: '2026-12-08T21:14:27.439388+05:30'
-published_at: '2026-12-08T15:42:38Z'
+collected_at: '2026-12-10T14:32:57.587718+05:30'
+published_at: '2026-12-10T08:56:51Z'
 tags:
 - agents
 - anthropic
@@ -15,7 +15,7 @@ tags:
 - scripts
 - workflows
 - youtube
-stars: 118640
+stars: 119172
 language: Python
 status: active
 license: MIT
@@ -23,9 +23,9 @@ archived: false
 created_at: '2026-02-24T02:10:24Z'
 pushed_at: '2026-12-04T13:06:06Z'
 resource_id: github:panniantong/agent-reach
-first_seen: '2026-12-08T21:14:27.439388+05:30'
-last_seen: '2026-12-08T21:14:27.439388+05:30'
-last_checked: '2026-12-08T21:14:27.439388+05:30'
+first_seen: '2026-12-10T14:32:57.587718+05:30'
+last_seen: '2026-12-10T14:32:57.587718+05:30'
+last_checked: '2026-12-10T14:32:57.587718+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a unified CLI and Model Context Protocol (MCP) infrastructure to equip AI agents with real-time access to major platforms (Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu) without requiring paid API keys.
-* Implements high-performance web-scraping and transcript-extraction pipelines designed specifically for LLM tool-use, enabling seamless integration with development environments like Claude Code and Cursor.
-* Serves as an open-source agent infrastructure written in Python, optimizing search and data-retrieval workflows for automated LLM context generation.
+* Provides a zero-API-fee CLI framework that equips AI agents with direct web-scraping capabilities across major platforms like Twitter, Reddit, YouTube, and GitHub.
+* Functions as an agent infrastructure supporting MCP (Model Context Protocol) and LLM tools for seamless integration with development environments like Claude Code and Cursor.
+* Automates multi-platform data retrieval including social media feeds, video transcripts, and code repositories directly within Python-based automation workflows.
 
 ## Why It Matters
 
@@ -44,11 +44,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Panniantong
-- Stars: 118640
-- Forks: 10734
+- Stars: 119172
+- Forks: 10791
 - Language: Python
 - Topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code, cli, cursor, free-api, llm-tools, mcp, python, reddit-scraper, twitter-scraper, web-scraper, xiaohongshu, youtube-transcript
-- Last Updated: 2026-12-08T15:42:38Z
+- Last Updated: 2026-12-10T08:56:51Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-24T02:10:24Z

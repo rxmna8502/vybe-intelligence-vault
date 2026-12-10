@@ -4,15 +4,16 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Shubhamsaboo/awesome-llm-apps
-collected_at: '2026-12-09T23:36:42.711252+05:30'
-published_at: '2026-12-09T18:06:20Z'
+collected_at: '2026-12-10T14:31:27.594648+05:30'
+published_at: '2026-12-10T08:32:53Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - python
 - rag
 - workflows
-stars: 147442
+stars: 147502
 language: Python
 status: active
 license: Apache-2.0
@@ -20,9 +21,9 @@ archived: false
 created_at: '2024-04-29T05:30:25Z'
 pushed_at: '2026-12-08T21:44:42Z'
 resource_id: github:shubhamsaboo/awesome-llm-apps
-first_seen: '2026-12-09T23:36:42.711252+05:30'
-last_seen: '2026-12-09T23:36:42.711252+05:30'
-last_checked: '2026-12-09T23:36:42.711252+05:30'
+first_seen: '2026-12-10T14:31:27.594648+05:30'
+last_seen: '2026-12-10T14:31:27.594648+05:30'
+last_checked: '2026-12-10T14:31:27.594648+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository containing over 100 open-source AI agents, agent skills, and Retrieval-Augmented Generation (RAG) applications implemented in Python.
-* Designed for developers building advanced Large Language Model (LLM) architectures, autonomous workflows, and contextual search systems.
-* Highly active open-source project with nearly 147,500 GitHub stars and comprehensive implementation examples.
+* Provides over 100 open-source Python implementations of LLM-based applications, including autonomous AI agents, agent skill modules, and Retrieval-Augmented Generation (RAG) pipelines.
+* Serves as a comprehensive technical reference repository featuring nearly 148,000 GitHub stars and extensive architectural patterns for deploying advanced generative AI workflows.
+* Covers modular AI infrastructure use cases designed for rapid prototyping and integration of complex LLM architectures.
 
 ## Why It Matters
 
@@ -41,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Shubhamsaboo
-- Stars: 147442
-- Forks: 21775
+- Stars: 147502
+- Forks: 21783
 - Language: Python
 - Topics: agents, llms, python, rag
-- Last Updated: 2026-12-09T18:06:20Z
+- Last Updated: 2026-12-10T08:32:53Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-04-29T05:30:25Z

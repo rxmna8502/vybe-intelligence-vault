@@ -23,10 +23,10 @@ https://github.com/guardrails-ai/guardrails (Guardrails AI)
 https://github.com/neuri-ai/llm-guard (LLM Guard)
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit)
 - [ProjectRecon/awesome-ai-agents-security](https://github.com/ProjectRecon/awesome-ai-agents-security)
-- [msoedov/agentic_security](https://github.com/msoedov/agentic_security)
 - [0sec-labs/0security](https://github.com/0sec-labs/0security)
-- [TatarinBlack/ai-runtime-security-sandbox](https://github.com/TatarinBlack/ai-runtime-security-sandbox)
+- [msoedov/agentic_security](https://github.com/msoedov/agentic_security)
 - [raga-ai-hub/raga-llm-hub](https://github.com/raga-ai-hub/raga-llm-hub)
+- [CyberSunil/LLMVault](https://github.com/CyberSunil/LLMVault)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/neuri-ai/llm-guard (LLM Guard)
 
 ---
 
-*Last updated: 2026-12-09 23:54 IST*
+*Last updated: 2026-12-10 14:49 IST*

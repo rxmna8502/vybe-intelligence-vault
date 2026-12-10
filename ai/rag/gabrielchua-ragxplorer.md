@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-09T23:36:52.699175+05:30'
-published_at: '2026-12-05T01:07:20Z'
+collected_at: '2026-12-10T14:31:37.601392+05:30'
+published_at: '2026-12-09T18:09:52Z'
 tags:
 - github-repo
 - jupyter notebook
 - rag
-stars: 1220
+stars: 1221
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-09T23:36:52.699175+05:30'
-last_seen: '2026-12-09T23:36:52.699175+05:30'
-last_checked: '2026-12-09T23:36:52.699175+05:30'
+first_seen: '2026-12-10T14:31:37.601392+05:30'
+last_seen: '2026-12-10T14:31:37.601392+05:30'
+last_checked: '2026-12-10T14:31:37.601392+05:30'
 health_score: 100
 ---
 
@@ -28,8 +28,7 @@ health_score: 100
 
 ## Summary
 
-* Provides an interactive Streamlit-based user interface for visualizing Retrieval-Augmented Generation (RAG) vector spaces and embeddings in a 2D/3D space.
-* Integr
+* Provides
 
 ## Why It Matters
 
@@ -38,11 +37,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: gabrielchua
-- Stars: 1220
+- Stars: 1221
 - Forks: 111
 - Language: Jupyter Notebook
 - Topics: interactive, llm, python, rag, streamlit, visualization
-- Last Updated: 2026-12-05T01:07:20Z
+- Last Updated: 2026-12-09T18:09:52Z
 - License: MIT
 - Archived: No
 - Created At: 2024-01-11T15:31:36Z

@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials
-collected_at: '2026-12-09T07:30:50.308816+05:30'
+collected_at: '2026-12-10T14:32:57.694325+05:30'
 published_at: '2026-12-06T18:27:24Z'
 tags:
 - agents
-- frontend_ui
 - github-repo
 - jupyter notebook
 - rag
@@ -20,9 +19,9 @@ archived: false
 created_at: '2025-05-15T09:00:54Z'
 pushed_at: '2026-11-06T23:04:28Z'
 resource_id: github:marktechpost-ai-media-inc/ai-agents-projects-tutorials
-first_seen: '2026-12-09T07:30:50.308816+05:30'
-last_seen: '2026-12-09T07:30:50.308816+05:30'
-last_checked: '2026-12-09T07:30:50.308816+05:30'
+first_seen: '2026-12-10T14:32:57.694325+05:30'
+last_seen: '2026-12-10T14:32:57.694325+05:30'
+last_checked: '2026-12-10T14:32:57.694325+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements multi-agent system architectures featuring modular agent collaboration and communication primitives within Jupyter Notebook environments.
-* Integrates advanced cognitive components including persistent memory modules, automated task planning engines, and iterative reasoning loops (e.g., ReAct frameworks).
-* Provides practical implementations for agentic workflows, specifically focusing on agent skills, code generation, and retrieval-augmented generation (Agentic RAG).
+* Implements advanced agentic workflows featuring multi-agent architectures, structured memory management, and iterative planning modules within Jupyter Notebooks.
+* Provides comprehensive tutorials and code examples for developing autonomous reasoning loops, agent skills, and specialized agentic coding systems.
+* Integrates agentic Retrieval-Augmented Generation (RAG) paradigms to enhance context retrieval and decision-making accuracy in complex AI applications.
 
 ## Why It Matters
 
@@ -42,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: MARKTECHPOST-AI-MEDIA-INC
 - Stars: 2955
-- Forks: 616
+- Forks: 615
 - Language: Jupyter Notebook
 - Topics: agent-skills, agentic-ai, agentic-ai-development, agentic-coding, agentic-engineering, agentic-framework, agentic-rag, agentic-workflow, ai, aiagent, aiagents
 - Last Updated: 2026-12-06T18:27:24Z

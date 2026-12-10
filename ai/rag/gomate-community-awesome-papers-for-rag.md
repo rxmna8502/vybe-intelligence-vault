@@ -4,11 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gomate-community/awesome-papers-for-rag
-collected_at: '2026-12-09T23:37:23.043961+05:30'
+collected_at: '2026-12-10T14:32:07.725153+05:30'
 published_at: '2026-11-21T17:27:02Z'
 tags:
-- benchmark
 - github-repo
+- hackernews
 - paper
 - python
 - rag
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-02-23T08:38:47Z'
 pushed_at: '2025-10-31T14:16:08Z'
 resource_id: github:gomate-community/awesome-papers-for-rag
-first_seen: '2026-12-09T23:37:23.043961+05:30'
-last_seen: '2026-12-09T23:37:23.043961+05:30'
-last_checked: '2026-12-09T23:37:23.043961+05:30'
+first_seen: '2026-12-10T14:32:07.725153+05:30'
+last_seen: '2026-12-10T14:32:07.725153+05:30'
+last_checked: '2026-12-10T14:32:07.725153+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating academic papers, architectures, and benchmarks specifically focused on Retrieval-Augmented Generation (RAG).
-* Covers advanced retrieval paradigms, re-ranking mechanisms, and generation-augmentation strategies to mitigate large language model hallucinations.
-* Provides a structured taxonomy of RAG methodologies to guide research and implementation in knowledge-intensive NLP
+* Curated collection of academic literature and advanced technical resources focused exclusively on Retrieval-Augmented Generation (RAG) paradigms.
+* Categorizes state-of-the-art research papers addressing information retrieval, knowledge integration, and hallucination mitigation in Large Language Models (LLMs).
+* Serves as an open-source reference index for developers and researchers optimizing neural search pipelines and generative architectures.
 
 ## Why It Matters
 

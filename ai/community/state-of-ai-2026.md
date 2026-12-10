@@ -13,13 +13,14 @@ collected_at: '2026-12-09T23:33:45.405231+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:state-of-ai-2026
 first_seen: '2026-12-09T07:28:05.919777+05:30'
 last_seen: '2026-12-09T23:33:45.405231+05:30'
 last_checked: '2026-12-09T23:33:45.405231+05:30'
 health_score: 100
 ---
+
 
 # State of AI, 2026
 

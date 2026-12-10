@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template
-collected_at: '2026-12-09T07:31:00.252079+05:30'
-published_at: '2026-12-07T12:19:57Z'
+collected_at: '2026-12-10T14:33:12.631500+05:30'
+published_at: '2026-12-10T00:29:58Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 2770
+- workflows
+stars: 2772
 language: Python
 status: active
 license: MIT
@@ -18,9 +19,9 @@ archived: false
 created_at: '2025-04-07T16:54:25Z'
 pushed_at: '2026-10-17T06:53:31Z'
 resource_id: github:wassim249/fastapi-langgraph-agent-production-ready-template
-first_seen: '2026-12-09T07:31:00.252079+05:30'
-last_seen: '2026-12-09T07:31:00.252079+05:30'
-last_checked: '2026-12-09T07:31:00.252079+05:30'
+first_seen: '2026-12-10T14:33:12.631500+05:30'
+last_seen: '2026-12-10T14:33:12.631500+05:30'
+last_checked: '2026-12-10T14:33:12.631500+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a production-ready asynchronous web service architecture by combining FastAPI with LangGraph for scalable AI agent deployment.
-* Integrates persistent state management and memory handling natively within the LangChain and LangGraph Python execution loops.
-* Containerized via Docker to ensure reproducible, secure, and easily deployable microservice environments for LLM-driven applications.
+* Implements a production-ready FastAPI backend integrated with LangGraph for orchestrating scalable agentic AI workflows and stateful LLM interactions.
+* Features built-in persistence layers utilizing memory management to handle conversation states and agent execution histories reliably.
+* Packaged with Docker support to streamline deployment, ensuring isolated, secure, and maintainable microservice architectures for AI applications.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: wassim249
-- Stars: 2770
-- Forks: 651
+- Stars: 2772
+- Forks: 654
 - Language: Python
 - Topics: agent, agentic-ai, docker, fastapi, fastapi-template, langchain, langchain-python, langgraph, langgraph-python, llm, memory
-- Last Updated: 2026-12-07T12:19:57Z
+- Last Updated: 2026-12-10T00:29:58Z
 - License: MIT
 - Archived: No
 - Created At: 2025-04-07T16:54:25Z

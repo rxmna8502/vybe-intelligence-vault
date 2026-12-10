@@ -4,25 +4,26 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-09T23:36:32.714017+05:30'
-published_at: '2026-12-09T03:06:09Z'
+collected_at: '2026-12-10T14:31:17.556414+05:30'
+published_at: '2026-12-10T02:36:56Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - python
 - rag
 - workflows
-stars: 4039
+stars: 4038
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2017-07-13T19:46:01Z'
-pushed_at: '2026-12-05T21:11:46Z'
+pushed_at: '2026-12-09T18:48:07Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-09T23:36:32.714017+05:30'
-last_seen: '2026-12-09T23:36:32.714017+05:30'
-last_checked: '2026-12-09T23:36:32.714017+05:30'
+first_seen: '2026-12-10T14:31:17.556414+05:30'
+last_seen: '2026-12-10T14:31:17.556414+05:30'
+last_checked: '2026-12-10T14:31:17.556414+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides free, containerized hands-on AI tutorials via Synapsa Commons compatible with Google Colab, Kaggle, Binder, Codespaces, and local Jupyter environments with automated lesson grading.
-* Covers advanced MLOps and regulatory compliance topics, including EU AI Act conformity evidence, model validation, and predictive maintenance workflows.
-* Implements cutting-edge AI architectures such as retrieval-augmented generation (RAG), autonomous AI agents using MCP, document extraction, and MuJoCo-based humanoid robot simulation.
+* Provides free, autograded hands-on Python tutorials and AI courses compatible with execution environments like Google Colab, Kaggle, Binder, and Jupyter.
+* Implements advanced enterprise and regulatory workflows, including EU AI Act conformity evidence, MLOps, model validation, and risk management.
+* Covers cutting-edge technical domains such as Retrieval-Augmented Generation (RAG), AI agents with MCP, document extraction, predictive maintenance, and simulated humanoid robotics using MuJoCo.
 
 ## Why It Matters
 
@@ -41,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: TarrySingh
-- Stars: 4039
+- Stars: 4038
 - Forks: 1616
 - Language: Python
 - Topics: ai-agents, ai-governance, artificial-intelligence, autograding, deep-learning, document-ai, eu-ai-act, google-colab, humanoid-robotics, jupyter-notebook, machine-learning, mlops, model-risk-management, mujoco, online-course, predictive-maintenance, python, rag, responsible-ai, synapsa
-- Last Updated: 2026-12-09T03:06:09Z
+- Last Updated: 2026-12-10T02:36:56Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2017-07-13T19:46:01Z
-- Pushed At: 2026-12-05T21:11:46Z
+- Pushed At: 2026-12-09T18:48:07Z
 
 ## Possible Use Cases
 

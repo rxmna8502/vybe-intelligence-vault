@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/jamwithai/production-agentic-rag-course
-collected_at: '2026-12-09T23:37:42.768037+05:30'
-published_at: '2026-12-09T17:46:45Z'
+collected_at: '2026-12-10T14:32:27.658521+05:30'
+published_at: '2026-12-09T19:42:38Z'
 tags:
 - agents
-- benchmark
 - github-repo
 - python
 - rag
 - workflows
-stars: 10496
+stars: 10497
 language: Python
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2025-08-06T19:52:50Z'
 pushed_at: '2026-06-05T07:23:49Z'
 resource_id: github:jamwithai/production-agentic-rag-course
-first_seen: '2026-12-09T23:37:42.768037+05:30'
-last_seen: '2026-12-09T23:37:42.768037+05:30'
-last_checked: '2026-12-09T23:37:42.768037+05:30'
+first_seen: '2026-12-10T14:32:27.658521+05:30'
+last_seen: '2026-12-10T14:32:27.658521+05:30'
+last_checked: '2026-12-10T14:32:27.658521+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Agentic Retrieval-Augmented Generation (RAG) pipelines designed specifically for production-grade environments.
-* Utilizes Python to construct autonomous agent workflows capable of query decomposition, self-correction, and dynamic tool invocation.
-* Focuses on architectural scalability, latency optimization, and robust evaluation metrics for LLM-based applications.
+* Implements production-grade Retrieval-Augmented Generation (RAG) pipelines utilizing advanced agentic workflows in Python.
+* Integrates multi-agent orchestration frameworks designed to handle complex query decomposition, validation, and iterative refinement.
+* Provides scalable architectural patterns for optimizing retrieval accuracy, context handling, and LLM reasoning in enterprise environments.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: jamwithai
-- Stars: 10496
-- Forks: 2299
+- Stars: 10497
+- Forks: 2301
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-09T17:46:45Z
+- Last Updated: 2026-12-09T19:42:38Z
 - License: MIT
 - Archived: No
 - Created At: 2025-08-06T19:52:50Z

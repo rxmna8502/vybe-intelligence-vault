@@ -4,16 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/addyosmani/agent-skills
-collected_at: '2026-12-08T21:15:47.544445+05:30'
-published_at: '2026-12-08T15:44:08Z'
+collected_at: '2026-12-10T14:34:17.679310+05:30'
+published_at: '2026-12-10T08:54:40Z'
 tags:
 - agents
 - anthropic
 - github-repo
-- hackernews
 - javascript
 - workflows
-stars: 123492
+stars: 123866
 language: JavaScript
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-02-15T20:20:26Z'
 pushed_at: '2026-12-03T05:46:19Z'
 resource_id: github:addyosmani/agent-skills
-first_seen: '2026-12-08T21:15:47.544445+05:30'
-last_seen: '2026-12-08T21:15:47.544445+05:30'
-last_checked: '2026-12-08T21:15:47.544445+05:30'
+first_seen: '2026-12-10T14:34:17.679310+05:30'
+last_seen: '2026-12-10T14:34:17.679310+05:30'
+last_checked: '2026-12-10T14:34:17.679310+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-grade engineering skills and domain-specific heuristics optimized for AI coding agents across platforms like Claude Code and Cursor.
-* Encapsulates robust software architecture patterns, code quality standards, and refactoring guidelines to minimize hallucinations and technical debt.
-* Standardizes execution contexts for autonomous coding workflows, improving the determinism and reliability of agent-generated code modifications.
+* Provides a production-grade library of engineering skills specifically designed to extend the capabilities and output quality of AI coding assistants.
+* Integrates seamlessly with popular developer tools and agent runtimes including Claude Code, Cursor, Codex, and Antigravity.
+* Standardizes complex development workflows through modular JavaScript-based skill definitions for automated code generation and refactoring.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: addyosmani
-- Stars: 123492
-- Forks: 12839
+- Stars: 123866
+- Forks: 12879
 - Language: JavaScript
 - Topics: agent-skills, antigravity, claude-code, codex, cursor, skills
-- Last Updated: 2026-12-08T15:44:08Z
+- Last Updated: 2026-12-10T08:54:40Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-15T20:20:26Z

@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/sleeepeer/PoisonedRAG
-collected_at: '2026-12-09T23:37:32.731911+05:30'
+collected_at: '2026-12-10T14:32:22.607002+05:30'
 published_at: '2026-12-08T17:40:10Z'
 tags:
+- benchmark
 - github-repo
 - python
 - rag
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-02-09T04:25:56Z'
 pushed_at: '2026-01-27T15:29:32Z'
 resource_id: github:sleeepeer/poisonedrag
-first_seen: '2026-12-09T23:37:32.731911+05:30'
-last_seen: '2026-12-09T23:37:32.731911+05:30'
-last_checked: '2026-12-09T23:37:32.731911+05:30'
+first_seen: '2026-12-10T14:32:22.607002+05:30'
+last_seen: '2026-12-10T14:32:22.607002+05:30'
+last_checked: '2026-12-10T14:32:22.607002+05:30'
 health_score: 100
 ---
 
@@ -29,7 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements knowledge corruption attacks targeting Retrieval-Augmented Generation (
+* Implements PoisonedRAG, a novel knowledge corruption attack targeting Retrieval-Augmented Generation (RAG) frameworks in Large Language Models.
+* Evaluates vulnerabilities where malicious documents injected into external knowledge bases manipulate downstream generation outputs securely and stealthily.
+* Utilizes Python to benchmark security failure modes in RAG pipelines, highlighting robust defense requirements for trustworthy AI systems.
 
 ## Why It Matters
 

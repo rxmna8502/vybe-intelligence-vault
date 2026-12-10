@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/wgcyeo/UniversalRAG
-collected_at: '2026-12-08T21:14:17.543824+05:30'
+collected_at: '2026-12-10T14:32:47.632333+05:30'
 published_at: '2026-12-05T04:20:56Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-04-30T02:55:32Z'
 pushed_at: '2026-06-24T07:15:47Z'
 resource_id: github:wgcyeo/universalrag
-first_seen: '2026-12-08T21:14:17.543824+05:30'
-last_seen: '2026-12-08T21:14:17.543824+05:30'
-last_checked: '2026-12-08T21:14:17.543824+05:30'
+first_seen: '2026-12-10T14:32:47.632333+05:30'
+last_seen: '2026-12-10T14:32:47.632333+05:30'
+last_checked: '2026-12-10T14:32:47.632333+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a universal Retrieval-Augmented Generation (RAG) framework designed to handle corpora spanning diverse data modalities and varying granularities within a unified architecture.
-* Utilizes cross-modal indexing and alignment strategies to bridge semantic gaps between heterogeneous data sources (e.g., text, images, structured data) during the retrieval phase.
-* Optimizes end-to-end generation pipelines for large language models (LLMs) to dynamically synthesize multi-granularity retrieved contexts into coherent outputs.
+* Proposes UniversalRAG, a Retrieval-Augmented Generation framework designed to operate natively over heterogeneous corpora comprising diverse modalities (e.g., text, images, tables) and granularities.
+* Addresses cross-modal alignment and hierarchical context retrieval challenges by unifying disparate data representations into a joint semantic embedding space.
+* Optimized for large language models to synthesize fine-grained local details with broad contextual information across multi-modal inputs.
 
 ## Why It Matters
 

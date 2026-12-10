@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/GraphRAG-Bench/GraphRAG-Benchmark
-collected_at: '2026-12-09T23:37:22.871103+05:30'
+collected_at: '2026-12-10T14:32:12.792318+05:30'
 published_at: '2026-12-08T08:57:23Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-06-09T03:34:06Z'
 pushed_at: '2026-06-07T02:17:59Z'
 resource_id: github:graphrag-bench/graphrag-benchmark
-first_seen: '2026-12-09T23:37:22.871103+05:30'
-last_seen: '2026-12-09T23:37:22.871103+05:30'
-last_checked: '2026-12-09T23:37:22.871103+05:30'
+first_seen: '2026-12-10T14:32:12.792318+05:30'
+last_seen: '2026-12-10T14:32:12.792318+05:30'
+last_checked: '2026-12-10T14:32:12.792318+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized evaluation framework and benchmark dataset (GraphRAG-Bench) for assessing Graph Retrieval-Augmented Generation models.
-* Analyzes the specific conditions, structural properties, and querying modalities under which graph-based structures enhance RAG performance.
-* Implements a comprehensive Python-based testing suite for systematic comparative analysis of knowledge graph integration in generation pipelines.
+* Provides a standardized benchmarking framework and evaluation suite (GraphRAG-Bench) for assessing Graph Retrieval-Augmented Generation (GraphRAG) models.
+* Implements specialized datasets and analytical pipelines to determine optimal deployment scenarios for graph-based structures in RAG architectures.
+* Serves as the official evaluation repository accompanying the ICLR '26 study "When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation."
 
 ## Why It Matters
 

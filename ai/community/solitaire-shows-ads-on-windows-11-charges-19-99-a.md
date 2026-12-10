@@ -13,13 +13,14 @@ collected_at: '2026-12-09T23:33:43.808385+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:solitaire-shows-ads-on-windows-11-charges-19-99-a
 first_seen: '2026-12-09T23:33:43.808385+05:30'
 last_seen: '2026-12-09T23:33:43.808385+05:30'
 last_checked: '2026-12-09T23:33:43.808385+05:30'
 health_score: 100
 ---
+
 
 # Solitaire shows ads on Windows 11, charges $19.99 a year to remove them
 

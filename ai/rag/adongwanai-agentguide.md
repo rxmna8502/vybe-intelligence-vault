@@ -4,16 +4,16 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/adongwanai/AgentGuide
-collected_at: '2026-12-09T07:33:05.295126+05:30'
-published_at: '2026-12-09T01:38:45Z'
+collected_at: '2026-12-10T14:35:17.737897+05:30'
+published_at: '2026-12-10T09:04:12Z'
 tags:
 - agents
 - anthropic
 - github-repo
+- hackernews
 - mdx
-- models
 - rag
-stars: 12611
+stars: 12671
 language: MDX
 status: active
 license: CC-BY-4.0
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-11-03T10:46:38Z'
 pushed_at: '2026-12-08T03:14:09Z'
 resource_id: github:adongwanai/agentguide
-first_seen: '2026-12-09T07:33:05.295126+05:30'
-last_seen: '2026-12-09T07:33:05.295126+05:30'
-last_checked: '2026-12-09T07:33:05.295126+05:30'
+first_seen: '2026-12-10T14:35:17.737897+05:30'
+last_seen: '2026-12-10T14:35:17.737897+05:30'
+last_checked: '2026-12-10T14:35:17.737897+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive developer and researcher guide covering AI agent design patterns, agent harnesses, context engineering, and advanced RAG systems.
-* Practical implementations utilizing modern frameworks and paradigms including LangGraph, CrewAI, Model Context Protocol (MCP), and GraphRAG.
-* Advanced training and career preparation modules featuring agentic reinforcement learning (Agentic RL/GRPO), supervised fine-tuning (SFT), and an extensive curated repository of over 12,000 LLM interview questions.
+* Comprehensive technical curriculum covering AI agent development, including agent harnesses, context engineering, and advanced RAG architectures like GraphRAG.
+* In-depth implementation guides for modern agent frameworks and protocols, featuring LangGraph, CrewAI, MCP, and Agentic Reinforcement Learning (Agentic RL / GRPO).
+* Extensive career preparation resource containing over 12,000 large language model interview questions tailored for algorithms and software engineering roles.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: adongwanai
-- Stars: 12611
-- Forks: 1199
+- Stars: 12671
+- Forks: 1202
 - Language: MDX
 - Topics: agentic-rl, agenticrag, ai-agent, claude-code, crewai, graphrag, grpo, harness, interview, job-hunting, llm, rag, sft, tutorial
-- Last Updated: 2026-12-09T01:38:45Z
+- Last Updated: 2026-12-10T09:04:12Z
 - License: CC-BY-4.0
 - Archived: No
 - Created At: 2025-11-03T10:46:38Z

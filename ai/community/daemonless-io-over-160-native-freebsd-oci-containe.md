@@ -13,13 +13,14 @@ collected_at: '2026-12-09T23:33:45.989167+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:daemonless-io-over-160-native-freebsd-oci-containe
 first_seen: '2026-12-09T23:33:45.989167+05:30'
 last_seen: '2026-12-09T23:33:45.989167+05:30'
 last_checked: '2026-12-09T23:33:45.989167+05:30'
 health_score: 100
 ---
+
 
 # Daemonless.io: Over 160 native FreeBSD OCI containers
 

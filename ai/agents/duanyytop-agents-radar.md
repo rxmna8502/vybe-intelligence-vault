@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/duanyytop/agents-radar
-collected_at: '2026-12-08T21:14:22.413249+05:30'
-published_at: '2026-12-07T08:08:39Z'
+collected_at: '2026-12-10T14:32:52.656604+05:30'
+published_at: '2026-12-10T04:50:53Z'
 tags:
 - agents
 - github-repo
@@ -13,18 +13,17 @@ tags:
 - producthunt
 - scripts
 - typescript
-- workflows
-stars: 1172
+stars: 1175
 language: TypeScript
 status: active
 license: MIT
 archived: false
 created_at: '2026-02-23T03:22:26Z'
-pushed_at: '2026-12-08T07:56:43Z'
+pushed_at: '2026-12-10T06:52:37Z'
 resource_id: github:duanyytop/agents-radar
-first_seen: '2026-12-08T21:14:22.413249+05:30'
-last_seen: '2026-12-08T21:14:22.413249+05:30'
-last_checked: '2026-12-08T21:14:22.413249+05:30'
+first_seen: '2026-12-10T14:32:52.656604+05:30'
+last_seen: '2026-12-10T14:32:52.656604+05:30'
+last_checked: '2026-12-10T14:32:52.656604+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,8 @@ health_score: 100
 
 ## Summary
 
-* Aggregates daily AI ecosystem digests across 10 distinct developer and research platforms, including GitHub, ArXiv, Hacker News, and HuggingFace.
-* Automatically generates bilingual (ZH/EN) intelligence reports via scheduled GitHub Actions workflows.
-* Implemented entirely in TypeScript for robust data ingestion and report generation pipeline management.
+* Aggregates AI ecosystem updates daily from 10 distinct technical sources including GitHub, ArXiv, Hacker News, Hugging Face, and Product Hunt.
+* Generates bilingual (ZH/EN) automated intelligence
 
 ## Why It Matters
 
@@ -43,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: duanyytop
-- Stars: 1172
+- Stars: 1175
 - Forks: 226
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-07T08:08:39Z
+- Last Updated: 2026-12-10T04:50:53Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-23T03:22:26Z
-- Pushed At: 2026-12-08T07:56:43Z
+- Pushed At: 2026-12-10T06:52:37Z
 
 ## Possible Use Cases
 

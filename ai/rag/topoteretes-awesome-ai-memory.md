@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/topoteretes/awesome-ai-memory
-collected_at: '2026-12-09T23:37:17.912779+05:30'
+collected_at: '2026-12-10T14:32:07.598439+05:30'
 published_at: '2026-12-09T07:11:42Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-11-23T12:40:05Z'
 pushed_at: '2026-11-18T09:28:30Z'
 resource_id: github:topoteretes/awesome-ai-memory
-first_seen: '2026-12-09T23:37:17.912779+05:30'
-last_seen: '2026-12-09T23:37:17.912779+05:30'
-last_checked: '2026-12-09T23:37:17.912779+05:30'
+first_seen: '2026-12-10T14:32:07.598439+05:30'
+last_seen: '2026-12-10T14:32:07.598439+05:30'
+last_checked: '2026-12-10T14:32:07.598439+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated resource repository dedicated to AI memory architectures, management frameworks, and Retrieval-Augmented Generation (RAG) implementations.
-* Targets AI engineering and multi-agent systems requiring persistent state storage, context window optimization, and dynamic memory retrieval.
-* Aggregates open-source tools and libraries designed to handle long-term memory persistence and contextual recall in machine learning workflows.
+* Curates a comprehensive directory of open-source libraries, frameworks, and tools dedicated to implementing memory management architectures for AI agents.
+* Categorizes state-of-the-art implementations spanning context-window optimization, long-term vector storage, and hierarchical memory retrieval systems.
+* Focuses on engineering solutions that bridge the gap between static LLMs and persistent, stateful AI workflows via advanced RAG and memory mechanisms.
 
 ## Why It Matters
 
@@ -42,7 +42,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: topoteretes
 - Stars: 908
-- Forks: 203
+- Forks: 204
 - Language: HTML
 - Topics: ai, ai-agents, ai-engineering, ai-memory, ai-ml, memory-management, rag
 - Last Updated: 2026-12-09T07:11:42Z

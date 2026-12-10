@@ -13,13 +13,14 @@ collected_at: '2026-12-09T23:33:45.102324+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:i-am-curious-about-the-anti-ai-motivations
 first_seen: '2026-12-09T23:33:45.102324+05:30'
 last_seen: '2026-12-09T23:33:45.102324+05:30'
 last_checked: '2026-12-09T23:33:45.102324+05:30'
 health_score: 100
 ---
+
 
 # I am curious about the anti-AI motivations
 

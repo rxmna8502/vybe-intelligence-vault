@@ -4,25 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/amitshekhariitbhu/ai-agents-tutorial
-collected_at: '2026-12-09T07:30:55.256216+05:30'
+collected_at: '2026-12-10T14:33:07.627394+05:30'
 published_at: '2026-12-07T04:10:45Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - unknown
-- workflows
 stars: 235
 language: Unknown
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-07-02T04:58:22Z'
-pushed_at: '2026-12-08T03:04:47Z'
+pushed_at: '2026-12-09T03:50:13Z'
 resource_id: github:amitshekhariitbhu/ai-agents-tutorial
-first_seen: '2026-12-09T07:30:55.256216+05:30'
-last_seen: '2026-12-09T07:30:55.256216+05:30'
-last_checked: '2026-12-09T07:30:55.256216+05:30'
+first_seen: '2026-12-10T14:33:07.627394+05:30'
+last_seen: '2026-12-10T14:33:07.627394+05:30'
+last_checked: '2026-12-10T14:33:07.627394+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements foundational AI agent primitives, progressing from basic function and tool calling to iterative agent execution loops.
-* Covers advanced architectural patterns including multi-agent systems, task orchestration, and agentic workflows.
-* Integrates engineering frameworks focused on systematic agent evaluation and harness engineering practices.
+* Provides a comprehensive, step-by-step curriculum for building AI agents from scratch, starting with core function calling mechanisms.
+* Explores advanced architectural patterns including iterative agent loops, multi-agent orchestration, and complex system coordination.
+* Covers
 
 ## Why It Matters
 
@@ -49,7 +48,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-07-02T04:58:22Z
-- Pushed At: 2026-12-08T03:04:47Z
+- Pushed At: 2026-12-09T03:50:13Z
 
 ## Possible Use Cases
 

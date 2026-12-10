@@ -4,25 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/huangjia2019/ai-agents
-collected_at: '2026-12-08T21:14:57.488974+05:30'
-published_at: '2026-12-08T06:03:47Z'
+collected_at: '2026-12-10T14:33:27.618254+05:30'
+published_at: '2026-12-09T07:18:37Z'
 tags:
 - agents
 - github-repo
 - hackernews
 - jupyter notebook
 - openai
-- workflows
-stars: 538
+stars: 539
 language: Jupyter Notebook
 status: active
 archived: false
 created_at: '2024-05-10T10:40:28Z'
 pushed_at: '2025-11-05T04:12:34Z'
 resource_id: github:huangjia2019/ai-agents
-first_seen: '2026-12-08T21:14:57.488974+05:30'
-last_seen: '2026-12-08T21:14:57.488974+05:30'
-last_checked: '2026-12-08T21:14:57.488974+05:30'
+first_seen: '2026-12-10T14:33:27.618254+05:30'
+last_seen: '2026-12-10T14:33:27.618254+05:30'
+last_checked: '2026-12-10T14:33:27.618254+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides foundational, beginner-oriented Jupyter Notebook implementations for building LLM-based autonomous AI agents.
-* Serves as a code companion for the technical publication *大模型应用开发 动手做AI Agent* (Large Model Application Development: Hands-on AI Agent).
-* Demonstrates core agentic workflows and LLM integration patterns using Python to onboard developers to generative AI application development.
+* Provides foundational, beginner-friendly code examples implemented in Jupyter Notebooks specifically designed for building LLM-based autonomous AI agents.
+* Serves as the accompanying practical codebase for the technical book 《大模型应用开发 动手做AI Agent》 (Large Model Application Development: Hands-on AI Agent).
+* Demonstrates core natural language processing and agent orchestration concepts intended to bootstrap developers into the LLM application ecosystem.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: huangjia2019
-- Stars: 538
+- Stars: 539
 - Forks: 135
 - Language: Jupyter Notebook
 - Topics: agent, ai, llm, nlp
-- Last Updated: 2026-12-08T06:03:47Z
+- Last Updated: 2026-12-09T07:18:37Z
 - Archived: No
 - Created At: 2024-05-10T10:40:28Z
 - Pushed At: 2025-11-05T04:12:34Z

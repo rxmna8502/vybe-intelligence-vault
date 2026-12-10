@@ -4,24 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AlexPEClub/ai-coding-starter-kit
-collected_at: '2026-12-09T07:31:00.253103+05:30'
-published_at: '2026-12-01T07:29:35Z'
+collected_at: '2026-12-10T14:33:12.633657+05:30'
+published_at: '2026-12-10T04:45:14Z'
 tags:
 - agents
 - frontend_ui
 - github-repo
 - typescript
 - workflows
-stars: 390
+stars: 391
 language: TypeScript
 status: active
 archived: false
 created_at: '2026-01-12T07:41:28Z'
 pushed_at: '2026-06-03T14:27:39Z'
 resource_id: github:alexpeclub/ai-coding-starter-kit
-first_seen: '2026-12-09T07:31:00.253103+05:30'
-last_seen: '2026-12-09T07:31:00.253103+05:30'
-last_checked: '2026-12-09T07:31:00.253103+05:30'
+first_seen: '2026-12-10T14:33:12.633657+05:30'
+last_seen: '2026-12-10T14:33:12.633657+05:30'
+last_checked: '2026-12-10T14:33:12.633657+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Integrates a production-ready Next.js architecture with a multi-agent AI development framework utilizing six specialized autonomous agents.
-* Streamlines automated code generation, refactoring, and debugging workflows within a strict TypeScript environment.
-* Optimized for scalable full-stack application development by embedding AI orchestration directly into the core project lifecycle.
+* Provides a production-ready Next.js template integrated with an AI-powered development workflow.
+* Incorporates six specialized autonomous agents designed to streamline coding and task execution.
+* Developed entirely in TypeScript with strong community adoption (871 forks).
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: AlexPEClub
-- Stars: 390
-- Forks: 873
+- Stars: 391
+- Forks: 871
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-01T07:29:35Z
+- Last Updated: 2026-12-10T04:45:14Z
 - Archived: No
 - Created At: 2026-01-12T07:41:28Z
 - Pushed At: 2026-06-03T14:27:39Z

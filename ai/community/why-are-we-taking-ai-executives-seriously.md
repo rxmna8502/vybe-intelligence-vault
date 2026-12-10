@@ -13,13 +13,14 @@ collected_at: '2026-12-09T23:33:43.170734+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:why-are-we-taking-ai-executives-seriously
 first_seen: '2026-12-09T23:33:43.170734+05:30'
 last_seen: '2026-12-09T23:33:43.170734+05:30'
 last_checked: '2026-12-09T23:33:43.170734+05:30'
 health_score: 100
 ---
+
 
 # Why are we taking AI executives seriously?
 

@@ -42,4 +42,4 @@ https://github.com/awesome-cursor-rules (Awesome Cursor Rules)
 
 ---
 
-*Last updated: 2026-12-09 23:53 IST*
+*Last updated: 2026-12-10 14:48 IST*

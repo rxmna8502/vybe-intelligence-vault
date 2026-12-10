@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Tencent/WeKnora
-collected_at: '2026-12-09T23:36:52.810090+05:30'
-published_at: '2026-12-09T17:48:45Z'
+collected_at: '2026-12-10T14:31:37.653539+05:30'
+published_at: '2026-12-10T08:54:59Z'
 tags:
 - agents
 - benchmark
@@ -15,18 +15,17 @@ tags:
 - models
 - openai
 - rag
-- workflows
-stars: 39199
+stars: 39254
 language: Go
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2025-07-22T08:01:23Z'
-pushed_at: '2026-12-09T08:34:50Z'
+pushed_at: '2026-12-10T08:55:29Z'
 resource_id: github:tencent/weknora
-first_seen: '2026-12-09T23:36:52.810090+05:30'
-last_seen: '2026-12-09T23:36:52.810090+05:30'
-last_checked: '2026-12-09T23:36:52.810090+05:30'
+first_seen: '2026-12-10T14:31:37.653539+05:30'
+last_seen: '2026-12-10T14:31:37.653539+05:30'
+last_checked: '2026-12-10T14:31:37.653539+05:30'
 health_score: 100
 ---
 
@@ -34,9 +33,7 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source, multi-tenant LLM knowledge platform in Go capable of transforming unstructured raw documents into queryable Retrieval-Augmented Generation (RAG) pipelines, autonomous reasoning agents, and self-maintaining wikis.
-* Integrates advanced semantic search capabilities utilizing vector embeddings and reranking mechanisms alongside native support for OpenAI and Ollama model backends.
-* Provides extensible architecture featuring evaluation metrics, dynamic query-answering workflows, and modular DSH-plugin support for enterprise knowledge-base management.
+* Implements a
 
 ## Why It Matters
 
@@ -45,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Tencent
-- Stars: 39199
-- Forks: 5578
+- Stars: 39254
+- Forks: 5591
 - Language: Go
 - Topics: agent, agentic, ai, chatbot, dsh-plugin, embeddings, evaluation, generative-ai, golang, knowledge-base, llm, multi-tenant, ollama, openai, question-answering, rag, reranking, semantic-search, vector-search, wiki
-- Last Updated: 2026-12-09T17:48:45Z
+- Last Updated: 2026-12-10T08:54:59Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-07-22T08:01:23Z
-- Pushed At: 2026-12-09T08:34:50Z
+- Pushed At: 2026-12-10T08:55:29Z
 
 ## Possible Use Cases
 

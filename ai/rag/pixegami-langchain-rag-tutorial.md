@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pixegami/langchain-rag-tutorial
-collected_at: '2026-12-09T23:36:27.766089+05:30'
+collected_at: '2026-12-10T14:31:12.526244+05:30'
 published_at: '2026-11-25T05:20:06Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 994
 language: Python
 status: active
@@ -17,9 +18,9 @@ archived: false
 created_at: '2023-11-13T09:14:54Z'
 pushed_at: '2024-07-31T23:46:44Z'
 resource_id: github:pixegami/langchain-rag-tutorial
-first_seen: '2026-12-09T23:36:27.766089+05:30'
-last_seen: '2026-12-09T23:36:27.766089+05:30'
-last_checked: '2026-12-09T23:36:27.766089+05:30'
+first_seen: '2026-12-10T14:31:12.526244+05:30'
+last_seen: '2026-12-10T14:31:12.526244+05:30'
+last_checked: '2026-12-10T14:31:12.526244+05:30'
 health_score: 100
 ---
 
@@ -27,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) pipeline leveraging LangChain and Python for context-aware document querying.
-* Utilizes vector embeddings to index local data sources for semantic similarity search and retrieval.
-* Integrates Large Language Models (LLMs) to synthesize retrieved context into accurate, grounded natural language responses.
+* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing the LangChain framework in Python.
+* Demonstrates foundational document ingestion, text chunking, and vector embedding generation workflows.
+* Integrates a vector database and a Large Language Model (LLM) to perform context-aware semantic search and question answering.
 
 ## Why It Matters
 

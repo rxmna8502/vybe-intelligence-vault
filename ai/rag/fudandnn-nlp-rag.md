@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FudanDNN-NLP/RAG
-collected_at: '2026-12-09T23:37:07.849151+05:30'
+collected_at: '2026-12-10T14:31:52.722350+05:30'
 published_at: '2026-11-19T06:54:12Z'
 tags:
 - benchmark
@@ -12,6 +12,7 @@ tags:
 - paper
 - python
 - rag
+- workflows
 stars: 349
 language: Python
 status: active
@@ -20,9 +21,9 @@ archived: false
 created_at: '2024-06-29T13:07:50Z'
 pushed_at: '2024-12-21T07:32:41Z'
 resource_id: github:fudandnn-nlp/rag
-first_seen: '2026-12-09T23:37:07.849151+05:30'
-last_seen: '2026-12-09T23:37:07.849151+05:30'
-last_checked: '2026-12-09T23:37:07.849151+05:30'
+first_seen: '2026-12-10T14:31:52.722350+05:30'
+last_seen: '2026-12-10T14:31:52.722350+05:30'
+last_checked: '2026-12-10T14:31:52.722350+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the systematic evaluation framework from "Searching for Best Practices in Retrieval-Augmented Generation" (EMNLP 2024).
-* Provides optimized Python modules for benchmarking and identifying optimal pipeline configurations in Retrieval-Augmented Generation systems.
-* Explores the impact of various retrieval, reranking, and generation hyperparameter choices on downstream LLM performance.
+* Implements the systematic investigation of best practices for Retrieval-Augmented Generation (RAG) as presented in EMNLP 2024.
+* Evaluates architectural design choices, retrieval configurations, and generation parameters to optimize end-to-end RAG pipeline performance.
+* Provides a modular Python-based codebase for benchmarking and reproducing state-of-the-art retrieval-augmented NLP workflows.
 
 ## Why It Matters
 

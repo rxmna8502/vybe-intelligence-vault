@@ -4,24 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/continuedev/continue
-collected_at: '2026-12-09T07:31:05.285328+05:30'
-published_at: '2026-12-08T23:49:46Z'
+collected_at: '2026-12-10T14:33:12.727546+05:30'
+published_at: '2026-12-10T08:33:54Z'
 tags:
 - agents
 - github-repo
 - typescript
 - workflows
-stars: 36640
+stars: 36647
 language: TypeScript
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2023-05-24T03:39:39Z'
-pushed_at: '2026-12-08T00:01:42Z'
+pushed_at: '2026-12-09T10:05:43Z'
 resource_id: github:continuedev/continue
-first_seen: '2026-12-09T07:31:05.285328+05:30'
-last_seen: '2026-12-09T07:31:05.285328+05:30'
-last_checked: '2026-12-09T07:31:05.285328+05:30'
+first_seen: '2026-12-10T14:33:12.727546+05:30'
+last_seen: '2026-12-10T14:33:12.727546+05:30'
+last_checked: '2026-12-10T14:33:12.727546+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source coding agent and developer tool integrating directly into IDEs via TypeScript.
-* Provides extensible architecture supporting CLI operations, custom AI models, and automated coding workflows.
-* Manages deep integration with software development lifecycles through modular agentic capabilities.
+* Open-source coding agent implemented in TypeScript designed for IDE integration and developer workflows.
+* Integrates directly into developer environments via CLI and extensible tooling to automate software engineering tasks.
+* Highly collaborative open-source project with over 36,000 GitHub stars and active community maintenance.
 
 ## Why It Matters
 
@@ -40,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: continuedev
-- Stars: 36640
-- Forks: 5617
+- Stars: 36647
+- Forks: 5623
 - Language: TypeScript
 - Topics: agent, ai, cli, developer-tools, open-source
-- Last Updated: 2026-12-08T23:49:46Z
+- Last Updated: 2026-12-10T08:33:54Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2023-05-24T03:39:39Z
-- Pushed At: 2026-12-08T00:01:42Z
+- Pushed At: 2026-12-09T10:05:43Z
 
 ## Possible Use Cases
 

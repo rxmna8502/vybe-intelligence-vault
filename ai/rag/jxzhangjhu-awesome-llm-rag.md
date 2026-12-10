@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/jxzhangjhu/Awesome-LLM-RAG
-collected_at: '2026-12-09T23:37:17.755418+05:30'
+collected_at: '2026-12-10T14:32:02.592064+05:30'
 published_at: '2026-12-04T23:57:08Z'
 tags:
 - github-repo
 - hackernews
-- paper
 - rag
 - unknown
 stars: 1376
@@ -19,9 +18,9 @@ archived: false
 created_at: '2023-10-26T17:47:05Z'
 pushed_at: '2026-11-26T19:19:39Z'
 resource_id: github:jxzhangjhu/awesome-llm-rag
-first_seen: '2026-12-09T23:37:17.755418+05:30'
-last_seen: '2026-12-09T23:37:17.755418+05:30'
-last_checked: '2026-12-09T23:37:17.755418+05:30'
+first_seen: '2026-12-10T14:32:02.592064+05:30'
+last_seen: '2026-12-10T14:32:02.592064+05:30'
+last_checked: '2026-12-10T14:32:02.592064+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated resource repository focusing on advanced Retrieval-Augmented Generation (RAG) methodologies for Large Language Models.
-* Aggregates academic papers, open-source tools, and architectural frameworks related to vector embeddings and information retrieval.
-* Serves as a centralized reference for optimizing context injection, search-augmented generation, and LLM grounding techniques.
+* Curated collection of advanced Retrieval-Augmented Generation (RAG) techniques, architectures, and methodologies for Large Language Models.
+* Comprehensive resource encompassing state-of-the-art embedding models, vector search optimization, and information retrieval strategies.
+* Centralized repository tracking cutting-edge literature, frameworks, and tools designed to mitigate LLM hallucination through external knowledge grounding.
 
 ## Why It Matters
 
