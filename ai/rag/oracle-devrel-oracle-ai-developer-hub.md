@@ -4,24 +4,23 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/oracle-devrel/oracle-ai-developer-hub
-collected_at: '2026-12-09T07:31:15.403822+05:30'
-published_at: '2026-12-08T05:12:14Z'
+collected_at: '2026-12-11T11:36:45.850982+05:30'
+published_at: '2026-12-11T05:58:41Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - rag
-- workflows
-stars: 4517
+stars: 4522
 language: Jupyter Notebook
 status: active
 archived: false
 created_at: '2024-01-16T18:43:15Z'
-pushed_at: '2026-12-08T02:04:19Z'
+pushed_at: '2026-12-10T11:53:30Z'
 resource_id: github:oracle-devrel/oracle-ai-developer-hub
-first_seen: '2026-12-09T07:31:15.403822+05:30'
-last_seen: '2026-12-09T07:31:15.403822+05:30'
-last_checked: '2026-12-09T07:31:15.403822+05:30'
+first_seen: '2026-12-11T11:36:45.850982+05:30'
+last_seen: '2026-12-11T11:36:45.850982+05:30'
+last_checked: '2026-12-11T11:36:45.850982+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides reference architectures, Jupyter notebooks, and workshops implementing RAG, vector search, and hybrid search using Oracle AI Database and OCI Generative AI.
-* Implements autonomous AI agents and agent memory persistence leveraging frameworks like LangChain and LangGraph.
-* Serves as a comprehensive developer hub targeting LLM integration, vector database operations, and generative AI workflows on Oracle infrastructure.
+* Provides reference architectures, Jupyter notebooks, and workshops implementing RAG, vector search, and hybrid search using the Oracle AI Database and OCI Generative AI.
+* Integrates orchestration frameworks like LangChain and LangGraph to build advanced LLM-powered AI agents.
+* Implements specialized agent components including persistent agent memory and database-backed vector indexing.
 
 ## Why It Matters
 
@@ -40,14 +39,14 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: oracle-devrel
-- Stars: 4517
+- Stars: 4522
 - Forks: 865
 - Language: Jupyter Notebook
 - Topics: agent-memory, agentmemory, agents, ai, ai-agents, ai-developer, artificial-intelligence, generative-ai, hybrid-search, langchain, langgraph, llm, oracle-database, oracleaidatabase, rag, vector-database, vector-search
-- Last Updated: 2026-12-08T05:12:14Z
+- Last Updated: 2026-12-11T05:58:41Z
 - Archived: No
 - Created At: 2024-01-16T18:43:15Z
-- Pushed At: 2026-12-08T02:04:19Z
+- Pushed At: 2026-12-10T11:53:30Z
 
 ## Possible Use Cases
 

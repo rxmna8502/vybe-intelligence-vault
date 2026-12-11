@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials
-collected_at: '2026-12-10T14:32:57.694325+05:30'
+collected_at: '2026-12-11T11:36:20.653208+05:30'
 published_at: '2026-12-06T18:27:24Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-05-15T09:00:54Z'
 pushed_at: '2026-11-06T23:04:28Z'
 resource_id: github:marktechpost-ai-media-inc/ai-agents-projects-tutorials
-first_seen: '2026-12-10T14:32:57.694325+05:30'
-last_seen: '2026-12-10T14:32:57.694325+05:30'
-last_checked: '2026-12-10T14:32:57.694325+05:30'
+first_seen: '2026-12-11T11:36:20.653208+05:30'
+last_seen: '2026-12-11T11:36:20.653208+05:30'
+last_checked: '2026-12-11T11:36:20.653208+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced agentic workflows featuring multi-agent architectures, structured memory management, and iterative planning modules within Jupyter Notebooks.
-* Provides comprehensive tutorials and code examples for developing autonomous reasoning loops, agent skills, and specialized agentic coding systems.
-* Integrates agentic Retrieval-Augmented Generation (RAG) paradigms to enhance context retrieval and decision-making accuracy in complex AI applications.
+* Implements multi-agent orchestration frameworks focusing on autonomous collaboration, task delegation, and role-based specialization.
+* Incorporates advanced reasoning loops utilizing iterative planning, reflection mechanisms, and dynamic prompt engineering.
+* Integrates persistent memory architectures and retrieval-augmented generation (RAG) pipelines for context-aware execution.
 
 ## Why It Matters
 

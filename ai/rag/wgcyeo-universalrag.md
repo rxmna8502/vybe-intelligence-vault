@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/wgcyeo/UniversalRAG
-collected_at: '2026-12-10T14:32:47.632333+05:30'
+collected_at: '2026-12-11T11:36:05.633721+05:30'
 published_at: '2026-12-05T04:20:56Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-04-30T02:55:32Z'
 pushed_at: '2026-06-24T07:15:47Z'
 resource_id: github:wgcyeo/universalrag
-first_seen: '2026-12-10T14:32:47.632333+05:30'
-last_seen: '2026-12-10T14:32:47.632333+05:30'
-last_checked: '2026-12-10T14:32:47.632333+05:30'
+first_seen: '2026-12-11T11:36:05.633721+05:30'
+last_seen: '2026-12-11T11:36:05.633721+05:30'
+last_checked: '2026-12-11T11:36:05.633721+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Proposes UniversalRAG, a Retrieval-Augmented Generation framework designed to operate natively over heterogeneous corpora comprising diverse modalities (e.g., text, images, tables) and granularities.
-* Addresses cross-modal alignment and hierarchical context retrieval challenges by unifying disparate data representations into a joint semantic embedding space.
-* Optimized for large language models to synthesize fine-grained local details with broad contextual information across multi-modal inputs.
+* Implements a unified Retrieval-Augmented Generation (RAG) framework capable of processing and retrieving information across corpora with highly diverse data modalities.
+* Handles multi-granularity document structures, bridging the gap between fine-grained passages and coarse-grained multimodal contexts for large language models.
+* Designed as an advanced research codebase leveraging Python for scalable, multimodal retrieval tasks in LLM pipelines.
 
 ## Why It Matters
 

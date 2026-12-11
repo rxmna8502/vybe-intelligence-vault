@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/towardsai/ragbook-notebooks
-collected_at: '2026-12-08T21:14:02.464157+05:30'
-published_at: '2026-12-03T13:49:40Z'
+collected_at: '2026-12-11T11:35:50.604003+05:30'
+published_at: '2026-12-09T02:49:50Z'
 tags:
 - agents
 - github-repo
@@ -13,16 +13,17 @@ tags:
 - meta-ai
 - models
 - rag
-stars: 572
+- workflows
+stars: 573
 language: Jupyter Notebook
 status: active
 archived: false
 created_at: '2024-04-10T14:18:01Z'
 pushed_at: '2026-10-09T02:42:28Z'
 resource_id: github:towardsai/ragbook-notebooks
-first_seen: '2026-12-08T21:14:02.464157+05:30'
-last_seen: '2026-12-08T21:14:02.464157+05:30'
-last_checked: '2026-12-08T21:14:02.464157+05:30'
+first_seen: '2026-12-11T11:35:50.604003+05:30'
+last_seen: '2026-12-11T11:35:50.604003+05:30'
+last_checked: '2026-12-11T11:35:50.604003+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-grade Jupyter Notebook implementations accompanying the "Building LLMs for Production" book by Towards AI.
-* Focuses on Retrieval-Augmented Generation (RAG) pipelines and autonomous agent architectures utilizing Python frameworks such as LangChain and LlamaIndex.
-* Designed for deploying and scaling large language models in enterprise environments.
+* Provides production-grade Jupyter Notebook implementations for the "Building LLMs for Production" book by Towards AI, focusing on Retrieval-Augmented Generation (RAG).
+* Utilizes core orchestration and agentic frameworks including LangChain and LlamaIndex within a Python ecosystem.
+* Covers advanced LLM operational topics such as multi-agent architectures, pipeline optimization, and deployment workflows.
 
 ## Why It Matters
 
@@ -41,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: towardsai
-- Stars: 572
+- Stars: 573
 - Forks: 200
 - Language: Jupyter Notebook
 - Topics: agent, agents, ai, langchain, llamaindex, llm, llms, python, rag
-- Last Updated: 2026-12-03T13:49:40Z
+- Last Updated: 2026-12-09T02:49:50Z
 - Archived: No
 - Created At: 2024-04-10T14:18:01Z
 - Pushed At: 2026-10-09T02:42:28Z

@@ -4,24 +4,23 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/agent0ai/agent-zero
-collected_at: '2026-12-09T07:32:20.413545+05:30'
-published_at: '2026-12-08T21:51:43Z'
+collected_at: '2026-12-11T11:37:50.873182+05:30'
+published_at: '2026-12-11T04:03:37Z'
 tags:
 - agents
 - github-repo
 - python
-- workflows
-stars: 20086
+stars: 20098
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2024-06-10T09:10:45Z'
-pushed_at: '2026-12-09T01:56:10Z'
+pushed_at: '2026-12-11T02:29:45Z'
 resource_id: github:agent0ai/agent-zero
-first_seen: '2026-12-09T07:32:20.413545+05:30'
-last_seen: '2026-12-09T07:32:20.413545+05:30'
-last_checked: '2026-12-09T07:32:20.413545+05:30'
+first_seen: '2026-12-11T11:37:50.873182+05:30'
+last_seen: '2026-12-11T11:37:50.873182+05:30'
+last_checked: '2026-12-11T11:37:50.873182+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a generalized, fully autonomous AI agent framework capable of executing complex multi-step workflows in Python.
-* Integrates native Linux environment interaction, enabling programmatic system execution, tool use, and self-directed problem-solving.
-* Features a modular architecture designed for extensible agent capabilities, dynamic context management, and autonomous task orchestration.
+* Implements a highly autonomous, general-purpose AI agent framework designed for complex multi-step task execution.
+* Provides deep OS-level integration with native Linux environment execution capabilities for dynamic code generation and tool usage.
+* Features a modular architecture supporting customizable agent behaviors, extensible toolsets, and multi-agent coordination.
 
 ## Why It Matters
 
@@ -40,15 +39,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: agent0ai
-- Stars: 20086
-- Forks: 3916
+- Stars: 20098
+- Forks: 3914
 - Language: Python
 - Topics: agent, ai, assistant, autonomous, linux, zero
-- Last Updated: 2026-12-08T21:51:43Z
+- Last Updated: 2026-12-11T04:03:37Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-06-10T09:10:45Z
-- Pushed At: 2026-12-09T01:56:10Z
+- Pushed At: 2026-12-11T02:29:45Z
 
 ## Possible Use Cases
 

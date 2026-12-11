@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/RaguTeam/RAGU
-collected_at: '2026-12-10T14:32:42.660369+05:30'
+collected_at: '2026-12-11T11:36:00.634539+05:30'
 published_at: '2026-12-09T18:24:18Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 151
 language: Python
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2025-02-04T16:52:42Z'
 pushed_at: '2026-12-09T13:00:51Z'
 resource_id: github:raguteam/ragu
-first_seen: '2026-12-10T14:32:42.660369+05:30'
-last_seen: '2026-12-10T14:32:42.660369+05:30'
-last_checked: '2026-12-10T14:32:42.660369+05:30'
+first_seen: '2026-12-11T11:36:00.634539+05:30'
+last_seen: '2026-12-11T11:36:00.634539+05:30'
+last_checked: '2026-12-11T11:36:00.634539+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular GraphRAG framework designed for advanced knowledge graph integration with Large Language Models.
-* Leverages structured graph representations to enhance retrieval-augmented generation (RAG) pipelines for complex natural language processing tasks.
-* Provides extensible Python components for customizable graph-based data ingestion, indexing, and context retrieval.
+* Implements a modular GraphRAG framework designed for advanced knowledge graph construction and retrieval-augmented generation pipelines using Large Language Models.
+* Integrates structured graph-based representations with natural language processing workflows to enhance context retrieval and reduce hallucination rates in LLMs.
+* Provides a Python-based architecture optimized for scalable graph querying, entity extraction, and relational reasoning tasks within NLP applications.
 
 ## Why It Matters
 

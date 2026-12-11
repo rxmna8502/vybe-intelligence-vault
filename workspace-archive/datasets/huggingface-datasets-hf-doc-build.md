@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: hf-doc-build/doc-build-dev (Likes: 12, Downloads: 2439658)
+Trending Hugging Face dataset: hf-doc-build/doc-build-dev (Likes: 12, Downloads: 2655707)
 
 ## Use Cases
 

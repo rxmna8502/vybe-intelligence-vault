@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/PacktPublishing/LLM-Engineers-Handbook
-collected_at: '2026-12-10T14:31:52.594067+05:30'
-published_at: '2026-12-10T07:21:52Z'
+collected_at: '2026-12-11T11:35:15.599955+05:30'
+published_at: '2026-12-11T02:57:09Z'
 tags:
 - benchmark
 - github-repo
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-04-09T10:56:03Z'
 pushed_at: '2026-04-22T08:25:03Z'
 resource_id: github:packtpublishing/llm-engineers-handbook
-first_seen: '2026-12-10T14:31:52.594067+05:30'
-last_seen: '2026-12-10T14:31:52.594067+05:30'
-last_checked: '2026-12-10T14:31:52.594067+05:30'
+first_seen: '2026-12-11T11:35:15.599955+05:30'
+last_seen: '2026-12-11T11:35:15.599955+05:30'
+last_checked: '2026-12-11T11:35:15.599955+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, production-oriented guide for building, fine-tuning, and evaluating Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) pipelines.
-* Focuses on modern LLMOps and machine learning system design principles for scalable cloud deployment on AWS.
-* Implemented entirely in Python, covering end-to-end workflows from foundational concepts to advanced application architectures.
+* Provides a comprehensive, practical guide for building, fine-tuning, and deploying advanced Large Language Model (LLM) and Retrieval-Augmented Generation (RAG) applications.
+* Implements robust ML system design and LLMOps best practices using Python for production-grade workflows.
+* Focuses on cloud-native deployments and scalable pipelines targeting Amazon Web Services (AWS) infrastructure.
 
 ## Why It Matters
 
@@ -46,7 +46,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 1353
 - Language: Python
 - Topics: aws, fine-tuning-llm, genai, llm, llm-evaluation, llmops, ml-system-design, mlops, rag
-- Last Updated: 2026-12-10T07:21:52Z
+- Last Updated: 2026-12-11T02:57:09Z
 - License: MIT
 - Archived: No
 - Created At: 2024-04-09T10:56:03Z

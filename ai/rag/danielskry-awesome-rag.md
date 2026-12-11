@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Danielskry/Awesome-RAG
-collected_at: '2026-12-10T14:32:02.589534+05:30'
+collected_at: '2026-12-11T11:35:20.724176+05:30'
 published_at: '2026-12-07T15:57:56Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-04-12T14:45:44Z'
 pushed_at: '2026-11-23T09:24:40Z'
 resource_id: github:danielskry/awesome-rag
-first_seen: '2026-12-10T14:32:02.589534+05:30'
-last_seen: '2026-12-10T14:32:02.589534+05:30'
-last_checked: '2026-12-10T14:32:02.589534+05:30'
+first_seen: '2026-12-11T11:35:20.724176+05:30'
+last_seen: '2026-12-11T11:35:20.724176+05:30'
+last_checked: '2026-12-11T11:35:20.724176+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating state-of-the-art tools, frameworks, and architectures for Retrieval-Augmented Generation (RAG) within Generative AI pipelines.
-* Serves as a comprehensive resource index for optimizing Large Language Model (LLM) factual accuracy, context management, and external knowledge retrieval.
-* Categorizes diverse RAG implementation methodologies, including vector databases, evaluation frameworks, and domain-specific production applications.
+* Curated repository aggregating specialized Retrieval-Augmented Generation (RAG) frameworks, libraries, and generative AI deployment tools.
+* Comprehensive index spanning foundational RAG architectures, evaluation methodologies, and vector database integrations.
+* Serves as a centralized developer resource for implementing context-aware large language model applications and information retrieval pipelines.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Danielskry
 - Stars: 1443
-- Forks: 302
+- Forks: 304
 - Language: Unknown
 - Topics: artificial-intelligence, generative-ai, large-language-models, rag, retrieval-augmented-generation
 - Last Updated: 2026-12-07T15:57:56Z

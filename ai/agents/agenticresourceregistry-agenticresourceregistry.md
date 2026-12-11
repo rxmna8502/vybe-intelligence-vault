@@ -4,15 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AgenticResourceRegistry/AgenticResourceRegistry
-collected_at: '2026-12-09T07:32:35.376088+05:30'
-published_at: '2026-12-08T20:13:52Z'
+collected_at: '2026-12-11T11:38:05.859710+05:30'
+published_at: '2026-12-11T03:41:59Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - python
-- workflows
-stars: 4158
+stars: 4161
 language: Python
 status: active
 license: Apache-2.0
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-03-30T16:05:36Z'
 pushed_at: '2026-12-07T11:37:00Z'
 resource_id: github:agenticresourceregistry/agenticresourceregistry
-first_seen: '2026-12-09T07:32:35.376088+05:30'
-last_seen: '2026-12-09T07:32:35.376088+05:30'
-last_checked: '2026-12-09T07:32:35.376088+05:30'
+first_seen: '2026-12-11T11:38:05.859710+05:30'
+last_seen: '2026-12-11T11:38:05.859710+05:30'
+last_checked: '2026-12-11T11:38:05.859710+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a self-hosted, Python-based registry for sharing and discovering coding agent resources (such as skills and configurations) across development teams.
-* Integrates natively with multiple AI coding assistants and IDEs including Claude Code, Cursor, Kiro, Codex, and Pi.
-* Provides built-in analytics, insights, and playground tooling to monitor and optimize multi-agent workflows under an Apache 2.0 license.
+* Self-hosted, Apache 2.0-licensed repository designed for sharing and discovering coding agent resources across engineering teams.
+* Integrates natively with multiple AI coding assistants and CLI tools, including Claude Code, Kiro, Cursor, Codex, and Pi.
+* Built using Python with integrated support for metrics analytics, insights, and Model Context Protocol (MCP) ecosystems.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: AgenticResourceRegistry
-- Stars: 4158
-- Forks: 1162
+- Stars: 4161
+- Forks: 1164
 - Language: Python
 - Topics: agents, analytics, antigravity, claude-code, cli-tool, codex, cursor, cursor-ai, insights, kiro, large-language-models, mcp, open-source, pi, playground, registry, self-hosted, skills
-- Last Updated: 2026-12-08T20:13:52Z
+- Last Updated: 2026-12-11T03:41:59Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-03-30T16:05:36Z

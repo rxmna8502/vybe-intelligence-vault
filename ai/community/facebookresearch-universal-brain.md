@@ -13,13 +13,14 @@ collected_at: '2026-12-10T14:27:39.235348+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: github:facebookresearch/universal-brain
 first_seen: '2026-12-10T14:27:39.235348+05:30'
 last_seen: '2026-12-10T14:27:39.235348+05:30'
 last_checked: '2026-12-10T14:27:39.235348+05:30'
 health_score: 100
 ---
+
 
 # Meta's Universal Brain Model: one encoder for five brain devices, 113k hours
 

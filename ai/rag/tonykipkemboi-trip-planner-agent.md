@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/tonykipkemboi/trip_planner_agent
-collected_at: '2026-12-05T04:58:48.182872+05:30'
+collected_at: '2026-12-11T11:38:40.935605+05:30'
 published_at: '2026-11-19T07:54:18Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-01-16T09:09:17Z'
 pushed_at: '2024-06-19T15:04:05Z'
 resource_id: github:tonykipkemboi/trip_planner_agent
-first_seen: '2026-12-05T04:58:48.182872+05:30'
-last_seen: '2026-12-05T04:58:48.182872+05:30'
-last_checked: '2026-12-05T04:58:48.182872+05:30'
+first_seen: '2026-12-11T11:38:40.935605+05:30'
+last_seen: '2026-12-11T11:38:40.935605+05:30'
+last_checked: '2026-12-11T11:38:40.935605+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a multi-agent orchestration framework utilizing CrewAI and large language models (LLMs) to automate collaborative travel itinerary generation.
-* Leverages Python-based LLM integrations to parse natural language user prompts and distribute specialized planning sub-tasks across autonomous agents.
-* Coordinates specialized sequential workflows for destination research, scheduling, and logistical optimization via OpenAI-powered agents.
+* Implements a multi-agent orchestration framework using CrewAI to automate end-to-end vacation planning workflows.
+* Utilizes Large Language Models (LLMs), specifically OpenAI, to process natural language inputs and generate structured travel itineraries.
+* Leverages Python-based agent architectures to coordinate specialized tasks such as destination research, scheduling, and logistics.
 
 ## Why It Matters
 

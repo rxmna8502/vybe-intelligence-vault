@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IntelLabs/fastRAG
-collected_at: '2026-12-10T14:32:17.720242+05:30'
-published_at: '2026-12-07T03:33:06Z'
+collected_at: '2026-12-11T11:35:40.590524+05:30'
+published_at: '2026-12-10T09:43:03Z'
 tags:
 - benchmark
 - github-repo
 - python
 - rag
-stars: 1780
+stars: 1781
 language: Python
 status: active
 license: Apache-2.0
@@ -19,9 +19,9 @@ archived: true
 created_at: '2023-01-23T16:25:35Z'
 pushed_at: '2026-01-12T19:58:22Z'
 resource_id: github:intellabs/fastrag
-first_seen: '2026-12-10T14:32:17.720242+05:30'
-last_seen: '2026-12-10T14:32:17.720242+05:30'
-last_checked: '2026-12-10T14:32:17.720242+05:30'
+first_seen: '2026-12-11T11:35:40.590524+05:30'
+last_seen: '2026-12-11T11:35:40.590524+05:30'
+last_checked: '2026-12-11T11:35:40.590524+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Optimizes Retrieval-Augmented Generation (RAG) pipelines for efficient execution on Intel hardware using advanced transformer and sentence-transformers integration.
-* Incorporates high-performance components for semantic search, multi-modal retrieval, ColBERTa-based models, and knowledge graph integration.
-* Provides modular benchmarking and generative AI capabilities designed for low-latency question-answering and summarization tasks.
+* Provides a high-performance Python framework optimized for efficient Retrieval-Augmented Generation (RAG) pipelines, semantic search, and knowledge-intensive question answering.
+* Integrates advanced information retrieval and generative AI components, supporting dense retrievers like Sentence-Transformers, ColBERT, and multi-modal architectures.
+* Includes robust benchmarking capabilities and leverages hardware optimizations tailored for scalable NLP, summarization, and knowledge graph integration.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: IntelLabs
-- Stars: 1780
+- Stars: 1781
 - Forks: 166
 - Language: Python
 - Topics: benchmark, colbert, diffusion, generative-ai, information-retrieval, knowledge-graph, llm, multi-modal, nlp, question-answering, semantic-search, sentence-transformers, summarization, transformers
-- Last Updated: 2026-12-07T03:33:06Z
+- Last Updated: 2026-12-10T09:43:03Z
 - License: Apache-2.0
 - Archived: Yes
 - Created At: 2023-01-23T16:25:35Z

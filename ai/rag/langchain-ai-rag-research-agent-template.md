@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/rag-research-agent-template
-collected_at: '2026-12-10T14:31:22.676087+05:30'
+collected_at: '2026-12-11T11:34:45.772914+05:30'
 published_at: '2026-10-26T21:57:16Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: true
 created_at: '2024-10-14T20:06:54Z'
 pushed_at: '2024-12-03T14:41:47Z'
 resource_id: github:langchain-ai/rag-research-agent-template
-first_seen: '2026-12-10T14:31:22.676087+05:30'
-last_seen: '2026-12-10T14:31:22.676087+05:30'
-last_checked: '2026-12-10T14:31:22.676087+05:30'
+first_seen: '2026-12-11T11:34:45.772914+05:30'
+last_seen: '2026-12-11T11:34:45.772914+05:30'
+last_checked: '2026-12-11T11:34:45.772914+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,8 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular agentic Retrieval-Augmented Generation (RAG) template leveraging LangChain for automated research workflows.
-* Utilizes Python to orchestrate multi-step information retrieval, synthesis, and iterative query refinement loops.
-* Provides a foundational architecture for deploying autonomous research agents capable of querying external data sources dynamically.
+* Implements a modular Python template utilizing LangChain primitives designed for orchestrating autonomous Retrieval-Augmented Generation (RAG) research workflows.
+* Features multi-agent coordination frameworks to dynamically
 
 ## Why It Matters
 
@@ -42,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: langchain-ai
 - Stars: 313
-- Forks: 79
+- Forks: 78
 - Language: Python
 - Topics: None
 - Last Updated: 2026-10-26T21:57:16Z

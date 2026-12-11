@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/open-swe
-collected_at: '2026-12-06T07:24:54.690194+05:30'
-published_at: '2026-12-05T14:25:28Z'
+collected_at: '2026-12-11T11:36:35.779909+05:30'
+published_at: '2026-12-11T05:23:04Z'
 tags:
 - agents
 - anthropic
@@ -13,17 +13,17 @@ tags:
 - openai
 - python
 - workflows
-stars: 11287
+stars: 11305
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2025-05-21T21:44:24Z'
-pushed_at: '2026-12-06T01:07:28Z'
+pushed_at: '2026-12-11T04:30:57Z'
 resource_id: github:langchain-ai/open-swe
-first_seen: '2026-12-06T07:24:54.690194+05:30'
-last_seen: '2026-12-06T07:24:54.690194+05:30'
-last_checked: '2026-12-06T07:24:54.690194+05:30'
+first_seen: '2026-12-11T11:36:35.779909+05:30'
+last_seen: '2026-12-11T11:36:35.779909+05:30'
+last_checked: '2026-12-11T11:36:35.779909+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source, asynchronous execution architecture specifically designed for autonomous software engineering agents.
-* Integrates natively with advanced Large Language Models (LLMs) including Anthropic Claude and OpenAI models for code generation and reasoning.
-* Utilizes a modular Python framework to support complex, multi-step coding workflows, repository navigation, and automated patch application.
+* Implements an open-source, asynchronous coding agent architecture designed for automated software engineering workflows using large language models.
+* Integrates natively with advanced LLM providers including Anthropic and OpenAI to execute complex, multi-step code generation and modification tasks.
+* Employs Python-based asynchronous execution primitives to optimize concurrency and responsiveness during repository-level operations and tool calls.
 
 ## Why It Matters
 
@@ -42,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 11287
-- Forks: 1333
+- Stars: 11305
+- Forks: 1329
 - Language: Python
 - Topics: agent, agents, ai, anthropic, claudecode, llm, llms, openai
-- Last Updated: 2026-12-05T14:25:28Z
+- Last Updated: 2026-12-11T05:23:04Z
 - License: MIT
 - Archived: No
 - Created At: 2025-05-21T21:44:24Z
-- Pushed At: 2026-12-06T01:07:28Z
+- Pushed At: 2026-12-11T04:30:57Z
 
 ## Possible Use Cases
 

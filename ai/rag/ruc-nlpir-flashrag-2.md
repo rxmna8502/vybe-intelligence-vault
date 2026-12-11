@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/RUC-NLPIR/FlashRAG
-collected_at: '2026-12-10T14:32:12.620940+05:30'
-published_at: '2026-12-10T05:24:17Z'
+collected_at: '2026-12-11T11:35:30.698034+05:30'
+published_at: '2026-12-11T03:48:26Z'
 tags:
 - benchmark
 - dataset
@@ -13,7 +13,8 @@ tags:
 - python
 - rag
 - reddit
-stars: 3629
+- workflows
+stars: 3628
 language: Python
 status: active
 license: MIT
@@ -21,9 +22,9 @@ archived: false
 created_at: '2024-03-14T01:40:33Z'
 pushed_at: '2026-12-08T07:49:41Z'
 resource_id: github:ruc-nlpir/flashrag
-first_seen: '2026-12-10T14:32:12.620940+05:30'
-last_seen: '2026-12-10T14:32:12.620940+05:30'
-last_checked: '2026-12-10T14:32:12.620940+05:30'
+first_seen: '2026-12-11T11:35:30.698034+05:30'
+last_seen: '2026-12-11T11:35:30.698034+05:30'
+last_checked: '2026-12-11T11:35:30.698034+05:30'
 health_score: 100
 ---
 
@@ -31,8 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a modular Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and experimentation.
-* Includes comprehensive benchmarking capabilities across
+* Provides a modular Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and pipeline construction.
+* Includes comprehensive benchmarking capabilities across various large language models and standard RAG datasets.
+* Optimized for high-performance execution of retrieval, reranking, and generation components within RAG workflows.
 
 ## Why It Matters
 
@@ -41,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: RUC-NLPIR
-- Stars: 3629
+- Stars: 3628
 - Forks: 335
 - Language: Python
 - Topics: benchmark, datasets, large-language-models, retrieval-augmented-generation
-- Last Updated: 2026-12-10T05:24:17Z
+- Last Updated: 2026-12-11T03:48:26Z
 - License: MIT
 - Archived: No
 - Created At: 2024-03-14T01:40:33Z

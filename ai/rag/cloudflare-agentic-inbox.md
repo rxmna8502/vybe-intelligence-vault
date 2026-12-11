@@ -4,15 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/cloudflare/agentic-inbox
-collected_at: '2026-12-09T07:32:35.351112+05:30'
-published_at: '2026-12-09T02:00:57Z'
+collected_at: '2026-12-11T11:38:06.110353+05:30'
+published_at: '2026-12-11T05:54:40Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
-- workflows
-stars: 8970
+stars: 8982
 language: TypeScript
 status: active
 license: Apache-2.0
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-04-10T00:26:27Z'
 pushed_at: '2026-04-23T21:04:17Z'
 resource_id: github:cloudflare/agentic-inbox
-first_seen: '2026-12-09T07:32:35.351112+05:30'
-last_seen: '2026-12-09T07:32:35.351112+05:30'
-last_checked: '2026-12-09T07:32:35.351112+05:30'
+first_seen: '2026-12-11T11:38:06.110353+05:30'
+last_seen: '2026-12-11T11:38:06.110353+05:30'
+last_checked: '2026-12-11T11:38:06.110353+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a serverless, self-hosted email client operating entirely within the Cloudflare Workers edge computing environment.
-* Integrates native AI agent capabilities directly into the email pipeline for automated processing and interaction using TypeScript.
-* Utilizes serverless infrastructure primitives to manage email routing, storage, and agentic workflows without traditional backend servers.
+* Implements a self-hosted, serverless email client and autonomous AI agent running entirely on Cloudflare Workers infrastructure.
+* Leverages Cloudflare primitives (such as Workers, Email Routing, and KV/D1 storage) for low-latency, scalable email ingestion and processing.
+* Built using TypeScript to handle asynchronous message parsing, LLM orchestration, and user interface rendering at the network edge.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: cloudflare
-- Stars: 8970
-- Forks: 1181
+- Stars: 8982
+- Forks: 1182
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-09T02:00:57Z
+- Last Updated: 2026-12-11T05:54:40Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-10T00:26:27Z

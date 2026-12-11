@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/daveshap/OpenAI_Agent_Swarm
-collected_at: '2026-12-06T07:26:09.597886+05:30'
-published_at: '2026-11-30T07:30:40Z'
+collected_at: '2026-12-11T11:37:50.817687+05:30'
+published_at: '2026-12-09T12:18:18Z'
 tags:
 - agents
 - github-repo
@@ -13,7 +13,7 @@ tags:
 - python
 - rag
 - workflows
-stars: 3092
+stars: 3093
 language: Python
 status: active
 license: MIT
@@ -21,9 +21,9 @@ archived: true
 created_at: '2023-11-07T23:12:05Z'
 pushed_at: '2024-02-16T17:12:05Z'
 resource_id: github:daveshap/openai_agent_swarm
-first_seen: '2026-12-06T07:26:09.597886+05:30'
-last_seen: '2026-12-06T07:26:09.597886+05:30'
-last_checked: '2026-12-06T07:26:09.597886+05:30'
+first_seen: '2026-12-11T11:37:50.817687+05:30'
+last_seen: '2026-12-11T11:37:50.817687+05:30'
+last_checked: '2026-12-11T11:37:50.817687+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Hierarchical Autonomous Agent Swarm (HAAS) framework leveraging OpenAI architectures for decentralized, multi-agent task execution.
-* Utilizes Python-based orchestration logic to coordinate asynchronous agent interactions, communication protocols, and role-based specialization.
-* Designed for scalable, autonomous problem-solving workflows with dynamic delegation structures across hierarchical agent topologies.
+* Implements a Hierarchical Autonomous Agent Swarm (HAAS) architecture utilizing Python for multi-agent coordination.
+* Leverages OpenAI's model ecosystem to orchestrate distributed task execution and autonomous decision-making loops.
+* Structures agents in a tiered hierarchy to delegate, manage, and execute complex workflows programmatically.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: daveshap
-- Stars: 3092
+- Stars: 3093
 - Forks: 387
 - Language: Python
 - Topics: agent, autonomous, swarm
-- Last Updated: 2026-11-30T07:30:40Z
+- Last Updated: 2026-12-09T12:18:18Z
 - License: MIT
 - Archived: Yes
 - Created At: 2023-11-07T23:12:05Z

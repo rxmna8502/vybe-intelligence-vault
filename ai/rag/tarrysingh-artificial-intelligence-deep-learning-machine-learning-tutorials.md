@@ -4,15 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-10T14:31:17.556414+05:30'
+collected_at: '2026-12-11T11:34:40.514818+05:30'
 published_at: '2026-12-10T02:36:56Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - python
 - rag
-- workflows
 stars: 4038
 language: Python
 status: active
@@ -21,9 +19,9 @@ archived: false
 created_at: '2017-07-13T19:46:01Z'
 pushed_at: '2026-12-09T18:48:07Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-10T14:31:17.556414+05:30'
-last_seen: '2026-12-10T14:31:17.556414+05:30'
-last_checked: '2026-12-10T14:31:17.556414+05:30'
+first_seen: '2026-12-11T11:34:40.514818+05:30'
+last_seen: '2026-12-11T11:34:40.514818+05:30'
+last_checked: '2026-12-11T11:34:40.514818+05:30'
 health_score: 100
 ---
 
@@ -31,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides free, autograded hands-on Python tutorials and AI courses compatible with execution environments like Google Colab, Kaggle, Binder, and Jupyter.
-* Implements advanced enterprise and regulatory workflows, including EU AI Act conformity evidence, MLOps, model validation, and risk management.
-* Covers cutting-edge technical domains such as Retrieval-Augmented Generation (RAG), AI agents with MCP, document extraction, predictive maintenance, and simulated humanoid robotics using MuJoCo.
+* Provides platform-agnostic, hands-on Python tutorials (Colab, Kaggle, Binder, Jupyter) featuring automated lesson grading.
+* Covers advanced MLOps and regulatory topics, including EU AI Act conformity evidence, model validation, and risk management.
+* Implements cutting-edge AI architectures such as RAG, AI agents with Model Context Protocol (MCP), and MuJoCo-based humanoid robotics simulations.
 
 ## Why It Matters
 

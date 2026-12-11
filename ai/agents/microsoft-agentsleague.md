@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/microsoft/agentsleague
-collected_at: '2026-12-10T14:32:57.718506+05:30'
+collected_at: '2026-12-11T11:36:15.702292+05:30'
 published_at: '2026-11-30T06:10:02Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-12-15T11:55:32Z'
 pushed_at: '2026-08-24T11:27:17Z'
 resource_id: github:microsoft/agentsleague
-first_seen: '2026-12-10T14:32:57.718506+05:30'
-last_seen: '2026-12-10T14:32:57.718506+05:30'
-last_checked: '2026-12-10T14:32:57.718506+05:30'
+first_seen: '2026-12-11T11:36:15.702292+05:30'
+last_seen: '2026-12-11T11:36:15.702292+05:30'
+last_checked: '2026-12-11T11:36:15.702292+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an e-sports-inspired competitive framework for agentic AI systems featuring live battles and asynchronous community challenges.
-* Utilizes a GitHub-based submission architecture for programmatic evaluation and ranking of autonomous agent performance.
-* Designed for developer-driven benchmarking and rapid iteration of AI agent capabilities within a gamified ecosystem.
+* Features competitive e-sports-style live AI battles designed to benchmark and stress-test autonomous agent performance in real-time.
+* Utilizes asynchronous community challenges driven by GitHub-based code submissions to evaluate distributed multi-agent logic.
+* Implements a gamified framework for developers to deploy, iterate, and pit custom AI agents against each other in structured scenarios.
 
 ## Why It Matters
 

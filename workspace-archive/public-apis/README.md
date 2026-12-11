@@ -8,6 +8,7 @@ Public developer APIs supply external context and utilities for LLM tools.
 
 ## Top Matched Resources
 
+- [NanGePlus/CrewAITest](https://github.com/NanGePlus/CrewAITest) (framework - ESSENTIAL Tier)
 - [pathwaycom/llm-app](https://github.com/pathwaycom/llm-app) (template - ESSENTIAL Tier)
 - [BuddyPress Developer Resources | Your best buddies ever to help you code.](https://developer.buddypress.org) (tutorial - USEFUL Tier)
 - [WordPress Developer Resources | Developer.WordPress.org](https://developer.wordpress.org) (framework - USEFUL Tier)
@@ -15,11 +16,11 @@ Public developer APIs supply external context and utilities for LLM tools.
 - [ollama/ollama-python](https://github.com/ollama/ollama-python) (framework - USEFUL Tier)
 - [supabase/supabase](https://github.com/supabase/supabase) (template - USEFUL Tier)
 - [AgoraSim: A Hybrid Agent-Based Modeling Framework](https://arxiv.org/abs/2607.05999) (framework - USEFUL Tier)
-- [Newest 'tensorflow' Questions - Stack Overflow](https://stackoverflow.com/questions/tagged/tensorflow) (dataset - USEFUL Tier)
 
 ## Best GitHub Repositories
 
 https://github.com/public-apis/public-apis (Public APIs)
+- [NanGePlus/CrewAITest](https://github.com/NanGePlus/CrewAITest)
 - [pathwaycom/llm-app](https://github.com/pathwaycom/llm-app)
 - [ollama/ollama-python](https://github.com/ollama/ollama-python)
 - [supabase/supabase](https://github.com/supabase/supabase)
@@ -40,4 +41,4 @@ https://github.com/public-apis/public-apis (Public APIs)
 
 ---
 
-*Last updated: 2026-12-10 14:49 IST*
+*Last updated: 2026-12-11 11:54 IST*

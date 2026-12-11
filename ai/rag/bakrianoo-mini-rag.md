@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bakrianoo/mini-rag
-collected_at: '2026-12-10T14:32:32.617247+05:30'
-published_at: '2026-12-10T00:53:00Z'
+collected_at: '2026-12-11T11:35:50.601850+05:30'
+published_at: '2026-12-10T16:58:20Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 782
 language: Python
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-02-27T13:39:48Z'
 pushed_at: '2025-08-15T05:41:12Z'
 resource_id: github:bakrianoo/mini-rag
-first_seen: '2026-12-10T14:32:32.617247+05:30'
-last_seen: '2026-12-10T14:32:32.617247+05:30'
-last_checked: '2026-12-10T14:32:32.617247+05:30'
+first_seen: '2026-12-11T11:35:50.601850+05:30'
+last_seen: '2026-12-11T11:35:50.601850+05:30'
+last_checked: '2026-12-11T11:35:50.601850+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a production-ready Retrieval-Augmented Generation (RAG) architecture using Python and FastAPI for educational purposes.
-* Provides a step-by-step development guide for integrating generative AI pipelines with vector storage and retrieval mechanisms.
-* Containerizes the application stack utilizing Docker to ensure reproducible and deployable environments.
+* Implements an educational, step-by-step Python codebase designed to teach the architecture of production-ready Retrieval-Augmented Generation (RAG) systems.
+* Integrates FastAPI to serve backend inference pipelines and orchestration endpoints for the generative AI application.
+* Containerizes the entire RAG workflow using Docker to ensure reproducible deployments and environment parity.
 
 ## Why It Matters
 
@@ -40,10 +41,10 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: bakrianoo
 - Stars: 782
-- Forks: 353
+- Forks: 354
 - Language: Python
 - Topics: docker, education, fastapi, genai, python, rag
-- Last Updated: 2026-12-10T00:53:00Z
+- Last Updated: 2026-12-10T16:58:20Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-02-27T13:39:48Z

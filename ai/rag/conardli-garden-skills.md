@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ConardLi/garden-skills
-collected_at: '2026-12-10T14:31:37.632078+05:30'
-published_at: '2026-12-10T08:48:27Z'
+collected_at: '2026-12-11T11:35:00.589816+05:30'
+published_at: '2026-12-11T05:50:42Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - javascript
 - rag
-- workflows
-stars: 16518
+stars: 16561
 language: JavaScript
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-04-21T11:56:17Z'
 pushed_at: '2026-12-09T15:10:57Z'
 resource_id: github:conardli/garden-skills
-first_seen: '2026-12-10T14:31:37.632078+05:30'
-last_seen: '2026-12-10T14:31:37.632078+05:30'
-last_checked: '2026-12-10T14:31:37.632078+05:30'
+first_seen: '2026-12-11T11:35:00.589816+05:30'
+last_seen: '2026-12-11T11:35:00.589816+05:30'
+last_checked: '2026-12-11T11:35:00.589816+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular collection of extensible agent skills targeting domains such as automated web design, advanced knowledge retrieval, and image generation.
-* Integrates directly with LLM ecosystems like Claude and GPT-based architectures to enhance zero-shot task execution and multimodal workflows.
-* Leverages JavaScript to build lightweight, interoperable execution primitives specifically optimized for Retrieval-Augmented Generation (RAG) and autonomous agent architectures.
+* Curates a modular JavaScript-based collection of agentic skills designed for integration with LLM frameworks like Claude and GPT.
+* Implements specialized tooling protocols for automated web design, multi-modal image generation, and knowledge retrieval-augmented generation (RAG).
+* Provides extensible, ready-to-use capability modules optimized for augmenting autonomous AI agent architectures.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ConardLi
-- Stars: 16518
-- Forks: 1843
+- Stars: 16561
+- Forks: 1850
 - Language: JavaScript
 - Topics: agent, claude, gpt-image-2, rag, skills, web-design
-- Last Updated: 2026-12-10T08:48:27Z
+- Last Updated: 2026-12-11T05:50:42Z
 - License: MIT
 - Archived: No
 - Created At: 2026-04-21T11:56:17Z

@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/zapier/AutomationBench
-collected_at: '2026-12-08T21:15:27.574677+05:30'
-published_at: '2026-12-07T17:13:00Z'
+collected_at: '2026-12-11T11:37:15.843653+05:30'
+published_at: '2026-12-11T05:43:35Z'
 tags:
 - agents
 - benchmark
@@ -14,7 +14,7 @@ tags:
 - reddit
 - scripts
 - workflows
-stars: 435
+stars: 446
 language: Python
 status: active
 license: NOASSERTION
@@ -22,9 +22,9 @@ archived: false
 created_at: '2026-02-23T23:53:18Z'
 pushed_at: '2026-08-04T21:42:22Z'
 resource_id: github:zapier/automationbench
-first_seen: '2026-12-08T21:15:27.574677+05:30'
-last_seen: '2026-12-08T21:15:27.574677+05:30'
-last_checked: '2026-12-08T21:15:27.574677+05:30'
+first_seen: '2026-12-11T11:37:15.843653+05:30'
+last_seen: '2026-12-11T11:37:15.843653+05:30'
+last_checked: '2026-12-11T11:37:15.843653+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates AI agents on realistic, multi-step business automation workflows using Zapier integrations.
-* Provides a standardized benchmarking framework for assessing Large Language Model (LLM) performance in tool use and task execution.
-* Implements programmatic evaluation metrics specifically designed for complex API-driven scenarios.
+* Evaluates large language model (LLM) agents on realistic, multi-step business automation workflows typical of SaaS integration platforms like Zapier.
+* Provides a standardized benchmark framework designed to measure agentic execution accuracy, API interaction handling, and state management over complex enterprise tasks.
+* Implements programmatic evaluation environments in Python to rigorously test automated decision-making and tool-use capabilities in production-like scenarios.
 
 ## Why It Matters
 
@@ -43,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: zapier
-- Stars: 435
+- Stars: 446
 - Forks: 81
 - Language: Python
 - Topics: benchmarks, evals, llm, primeintellect
-- Last Updated: 2026-12-07T17:13:00Z
+- Last Updated: 2026-12-11T05:43:35Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2026-02-23T23:53:18Z

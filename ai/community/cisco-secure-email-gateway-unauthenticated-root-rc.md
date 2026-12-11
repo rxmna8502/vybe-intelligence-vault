@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - reddit
-status: active
+status: inactive
 resource_id: hackernews:cisco-secure-email-gateway-unauthenticated-root-rc
 first_seen: '2026-12-10T14:27:39.743321+05:30'
 last_seen: '2026-12-10T14:27:39.743321+05:30'
 last_checked: '2026-12-10T14:27:39.743321+05:30'
 health_score: 100
 ---
+
 
 # Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation
 

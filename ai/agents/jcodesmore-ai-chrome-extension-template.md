@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/JCodesMore/ai-chrome-extension-template
-collected_at: '2026-12-08T21:15:57.500242+05:30'
+collected_at: '2026-12-11T11:37:45.784730+05:30'
 published_at: '2026-12-04T22:58:29Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-07-12T09:46:45Z'
 pushed_at: '2026-08-15T00:48:02Z'
 resource_id: github:jcodesmore/ai-chrome-extension-template
-first_seen: '2026-12-08T21:15:57.500242+05:30'
-last_seen: '2026-12-08T21:15:57.500242+05:30'
-last_checked: '2026-12-08T21:15:57.500242+05:30'
+first_seen: '2026-12-11T11:37:45.784730+05:30'
+last_seen: '2026-12-11T11:37:45.784730+05:30'
+last_checked: '2026-12-11T11:37:45.784730+05:30'
 health_score: 100
 ---
 
@@ -29,7 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Im
+* Implements an autonomous development loop (plan, build, test, iterate, package, and release) specifically tailored for building Chrome extensions using AI agents.
+* Utilizes a Manifest V3 (MV3) architecture template integrated with advanced coding assistants and LLM skill sets.
+* Features automated real-browser testing capabilities to validate extension functionality directly within the execution pipeline.
 
 ## Why It Matters
 

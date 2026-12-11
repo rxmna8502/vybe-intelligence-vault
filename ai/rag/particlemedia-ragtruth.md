@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ParticleMedia/RAGTruth
-collected_at: '2026-12-10T14:31:02.366704+05:30'
-published_at: '2026-12-07T07:27:00Z'
+collected_at: '2026-12-11T11:34:25.520289+05:30'
+published_at: '2026-12-10T17:47:30Z'
 tags:
-- benchmark
 - github-repo
 - python
 - rag
-stars: 296
+stars: 297
 language: Python
 status: active
 license: MIT
@@ -19,9 +18,9 @@ archived: false
 created_at: '2023-12-26T05:41:01Z'
 pushed_at: '2024-12-02T21:28:34Z'
 resource_id: github:particlemedia/ragtruth
-first_seen: '2026-12-10T14:31:02.366704+05:30'
-last_seen: '2026-12-10T14:31:02.366704+05:30'
-last_checked: '2026-12-10T14:31:02.366704+05:30'
+first_seen: '2026-12-11T11:34:25.520289+05:30'
+last_seen: '2026-12-11T11:34:25.520289+05:30'
+last_checked: '2026-12-11T11:34:25.520289+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,7 @@ health_score: 100
 
 ## Summary
 
-* Provides a specialized hallucination corpus designed for evaluating and developing trustworthy Retrieval-Augmented Generation (RAG) language models.
-* Contains fine-grained annotations identifying data sources, contexts, and generated responses to pinpoint factual inconsistencies and fabrication.
-* Implements Python-based utilities and processing scripts to analyze model outputs and benchmark hallucination detection metrics in RAG pipelines.
+* Provides a specialized corpus designed for detecting and evaluating
 
 ## Why It Matters
 
@@ -40,11 +37,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ParticleMedia
-- Stars: 296
+- Stars: 297
 - Forks: 36
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-07T07:27:00Z
+- Last Updated: 2026-12-10T17:47:30Z
 - License: MIT
 - Archived: No
 - Created At: 2023-12-26T05:41:01Z

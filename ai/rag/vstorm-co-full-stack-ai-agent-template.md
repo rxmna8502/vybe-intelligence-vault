@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vstorm-co/full-stack-ai-agent-template
-collected_at: '2026-12-10T14:31:22.566355+05:30'
+collected_at: '2026-12-11T11:34:45.546699+05:30'
 published_at: '2026-12-10T00:28:39Z'
 tags:
 - agents
@@ -12,6 +12,7 @@ tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 2028
 language: Python
 status: active
@@ -20,9 +21,9 @@ archived: false
 created_at: '2025-12-19T12:23:15Z'
 pushed_at: '2026-12-09T01:23:15Z'
 resource_id: github:vstorm-co/full-stack-ai-agent-template
-first_seen: '2026-12-10T14:31:22.566355+05:30'
-last_seen: '2026-12-10T14:31:22.566355+05:30'
-last_checked: '2026-12-10T14:31:22.566355+05:30'
+first_seen: '2026-12-11T11:34:45.546699+05:30'
+last_seen: '2026-12-11T11:34:45.546699+05:30'
+last_checked: '2026-12-11T11:34:45.546699+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Combines a FastAPI Python backend with a Next.js TypeScript frontend, supporting real-time streaming via WebSockets and out-of-the-box authentication.
-* Integrates multiple AI agent frameworks and orchestration tools, including LangChain, LangGraph, CrewAI, and Pydantic-AI.
-* Features pre-configured RAG capabilities, PostgreSQL persistence, Docker containerization, and over 20 third-party integrations.
+* Implements a full-stack architecture pairing a FastAPI Python backend with a Next.js and TypeScript frontend, supporting real-time communication via WebSockets and streaming responses.
+* Integrates advanced AI agent frameworks and workflows including CrewAI, LangChain, LangGraph, and Pydantic-AI to orchestrate LLM execution and retrieval-augmented generation (RAG).
+* Ships with over 20 pre-configured third-party integrations, containerized via Docker, and backed by a PostgreSQL database with built-in authentication.
 
 ## Why It Matters
 
@@ -42,7 +43,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: vstorm-co
 - Stars: 2028
-- Forks: 408
+- Forks: 409
 - Language: Python
 - Topics: agent-framework, ai-agent-template, ai-agents, crewai, docker, fastapi, full-stack, langchain, langgraph, llm, nextjs, postgresql, pydantic-ai, pydantic-deep, python, rag, react, typescript, vstorm, websocket
 - Last Updated: 2026-12-10T00:28:39Z

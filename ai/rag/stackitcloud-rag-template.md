@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/stackitcloud/rag-template
-collected_at: '2026-12-10T14:31:27.661080+05:30'
-published_at: '2026-11-28T10:24:53Z'
+collected_at: '2026-12-11T11:34:50.613816+05:30'
+published_at: '2026-12-10T09:43:43Z'
 tags:
 - github-repo
 - meta-ai
 - models
 - python
 - rag
-stars: 87
+stars: 88
 language: Python
 status: active
 license: Apache-2.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-01-16T12:14:53Z'
 pushed_at: '2026-12-06T00:29:19Z'
 resource_id: github:stackitcloud/rag-template
-first_seen: '2026-12-10T14:31:27.661080+05:30'
-last_seen: '2026-12-10T14:31:27.661080+05:30'
-last_checked: '2026-12-10T14:31:27.661080+05:30'
+first_seen: '2026-12-11T11:34:50.613816+05:30'
+last_seen: '2026-12-11T11:34:50.613816+05:30'
+last_checked: '2026-12-11T11:34:50.613816+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) architecture for AI chatbots and document management utilizing Python, FastAPI, and vector search.
-* Integrates containerization and orchestration tooling via Docker and Kubernetes for scalable deployment.
-* Leverages Ollama to support local Large Language Model (LLM) execution within the RAG pipeline.
+* Implements a Retrieval-Augmented Generation (RAG) architecture for AI chatbots and document management utilizing vector search.
+* Built with Python and FastAPI to provide a robust, high-performance RESTful API backend.
+* Containerized and orchestratable via Docker and Kubernetes, supporting local LLM inference through Ollama.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: stackitcloud
-- Stars: 87
+- Stars: 88
 - Forks: 11
 - Language: Python
 - Topics: ai, api, docker, fastapi, kubernetes, llm, ollama, python, rag, rag-chatbot, retrieval-augmented-generation, stackit, vector-database
-- Last Updated: 2026-11-28T10:24:53Z
+- Last Updated: 2026-12-10T09:43:43Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-01-16T12:14:53Z

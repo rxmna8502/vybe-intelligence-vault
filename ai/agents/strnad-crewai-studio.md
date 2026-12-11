@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/strnad/CrewAI-Studio
-collected_at: '2026-12-10T14:35:17.713378+05:30'
+collected_at: '2026-12-11T11:38:35.818930+05:30'
 published_at: '2026-12-09T02:44:43Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-05-30T08:15:40Z'
 pushed_at: '2026-08-03T11:44:15Z'
 resource_id: github:strnad/crewai-studio
-first_seen: '2026-12-10T14:35:17.713378+05:30'
-last_seen: '2026-12-10T14:35:17.713378+05:30'
-last_checked: '2026-12-10T14:35:17.713378+05:30'
+first_seen: '2026-12-11T11:38:35.818930+05:30'
+last_seen: '2026-12-11T11:38:35.818930+05:30'
+last_checked: '2026-12-11T11:38:35.818930+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a multi-platform Streamlit-based graphical user interface for zero-code orchestration and execution of CrewAI multi-agent workflows and tasks.
-* Supports isolated execution environments including both Conda and standard Python virtual environments.
-* Designed for local management and deployment of AI agent pipelines without requiring manual script configuration.
+* Provides a no-code, multi-platform graphical user interface built with Streamlit for orchestrating and executing CrewAI agents and tasks.
+* Supports isolated execution environments, including native integration with both Conda and standard Python virtual environments.
+* Designed for localized workflow management, bridging the gap between complex multi-agent LLM logic and user-friendly interaction without requiring direct script modification.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: strnad
 - Stars: 1375
-- Forks: 332
+- Forks: 331
 - Language: Python
 - Topics: agents, ai, crewai, crewaigui, crewaiui, gui, no-code, streamlit
 - Last Updated: 2026-12-09T02:44:43Z

@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/ai-agents-from-scratch
-collected_at: '2026-12-10T14:33:02.653631+05:30'
-published_at: '2026-12-09T20:10:52Z'
+collected_at: '2026-12-11T11:36:20.671472+05:30'
+published_at: '2026-12-10T14:35:38Z'
 tags:
 - agents
 - frontend_ui
@@ -13,8 +13,7 @@ tags:
 - javascript
 - meta-ai
 - models
-- workflows
-stars: 4933
+stars: 4934
 language: JavaScript
 status: active
 license: MIT
@@ -22,9 +21,9 @@ archived: false
 created_at: '2025-10-23T19:39:04Z'
 pushed_at: '2026-07-24T15:40:39Z'
 resource_id: github:pguso/ai-agents-from-scratch
-first_seen: '2026-12-10T14:33:02.653631+05:30'
-last_seen: '2026-12-10T14:33:02.653631+05:30'
-last_checked: '2026-12-10T14:33:02.653631+05:30'
+first_seen: '2026-12-11T11:36:20.671472+05:30'
+last_seen: '2026-12-11T11:36:20.671472+05:30'
+last_checked: '2026-12-11T11:36:20.671472+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements autonomous AI agent architectures from scratch in JavaScript using local Large Language Models without third-party agent frameworks.
-* Demonstrates core agentic primitives including programmatic function calling, conversational memory management, and execution loops.
-* Utilizes the ReAct (Reasoning and Acting) pattern via `node-llama-cpp` to execute deterministic tool-use workflows transparently.
+* Implements custom AI agents from scratch using JavaScript and local LLMs via `node-llama-cpp`, eliminating proprietary framework abstractions.
+* Demonstrates core agentic architectures by explicitly coding foundational mechanisms, including stateful memory management and deterministic function calling.
+* Explores the standard ReAct (Reason + Act) design pattern to build transparent, self-contained reasoning loops without black-box dependencies.
 
 ## Why It Matters
 
@@ -43,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: pguso
-- Stars: 4933
+- Stars: 4934
 - Forks: 715
 - Language: JavaScript
 - Topics: ai-agents, educational, function-calling, llm, llm-agent, node-llama-cpp, react-agent, tutorial
-- Last Updated: 2026-12-09T20:10:52Z
+- Last Updated: 2026-12-10T14:35:38Z
 - License: MIT
 - Archived: No
 - Created At: 2025-10-23T19:39:04Z

@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: m-a-p/FineFineWeb (Likes: 165, Downloads: 1854111)
+Trending Hugging Face dataset: m-a-p/FineFineWeb (Likes: 165, Downloads: 2357287)
 
 ## Use Cases
 

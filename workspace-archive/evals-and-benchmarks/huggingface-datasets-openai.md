@@ -34,7 +34,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: openai/gsm8k (Likes: 1608, Downloads: 1623111)
+Trending Hugging Face dataset: openai/gsm8k (Likes: 1697, Downloads: 1740589)
 
 ## Use Cases
 

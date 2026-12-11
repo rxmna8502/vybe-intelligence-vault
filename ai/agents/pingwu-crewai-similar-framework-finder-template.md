@@ -4,13 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pingwu/crewai-similar-framework-finder-template
-collected_at: '2026-12-10T14:35:07.711286+05:30'
+collected_at: '2026-12-11T11:38:25.847753+05:30'
 published_at: '2024-11-27T05:39:44Z'
 tags:
 - agents
+- benchmark
 - github-repo
 - python
-- workflows
 stars: 1
 language: Python
 status: active
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-11-10T19:48:54Z'
 pushed_at: '2024-11-10T21:06:54Z'
 resource_id: github:pingwu/crewai-similar-framework-finder-template
-first_seen: '2026-12-10T14:35:07.711286+05:30'
-last_seen: '2026-12-10T14:35:07.711286+05:30'
-last_checked: '2026-12-10T14:35:07.711286+05:30'
+first_seen: '2026-12-11T11:38:25.847753+05:30'
+last_seen: '2026-12-11T11:38:25.847753+05:30'
+last_checked: '2026-12-11T11:38:25.847753+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Python-based template and search mechanism specifically designed to discover and evaluate frameworks analogous to CrewAI.
-* Provides a structured repository baseline for developers researching multi-agent orchestration systems and autonomous workflow architectures.
-* Facilitates comparative analysis of agentic frameworks by standardizing discovery parameters and integration patterns.
+* Implements a Python-based template and tool for discovering and evaluating multi-agent orchestration frameworks analogous to CrewAI.
+* Designed to assist developers in benchmarking architectural paradigms, dependency structures, and execution models across competitive agentic frameworks.
+* Provides a foundational structure for automated repository analysis, metadata extraction, and capability matching within the multi-agent systems ecosystem.
 
 ## Why It Matters
 

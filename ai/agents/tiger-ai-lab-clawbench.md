@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TIGER-AI-Lab/ClawBench
-collected_at: '2026-12-08T21:15:22.507377+05:30'
-published_at: '2026-12-08T14:07:56Z'
+collected_at: '2026-12-11T11:37:10.831977+05:30'
+published_at: '2026-12-11T01:09:31Z'
 tags:
 - agents
 - benchmark
@@ -13,17 +13,17 @@ tags:
 - github-repo
 - python
 - scripts
-stars: 1425
+stars: 1435
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-04-10T01:59:17Z'
-pushed_at: '2026-12-07T10:25:18Z'
+pushed_at: '2026-12-09T23:40:09Z'
 resource_id: github:tiger-ai-lab/clawbench
-first_seen: '2026-12-08T21:15:22.507377+05:30'
-last_seen: '2026-12-08T21:15:22.507377+05:30'
-last_checked: '2026-12-08T21:15:22.507377+05:30'
+first_seen: '2026-12-11T11:37:10.831977+05:30'
+last_seen: '2026-12-11T11:37:10.831977+05:30'
+last_checked: '2026-12-11T11:37:10.831977+05:30'
 health_score: 100
 ---
 
@@ -32,8 +32,8 @@ health_score: 100
 ## Summary
 
 * Evaluates browser-based AI agents on complex, real-world everyday tasks using Python and Chrome automation.
-* Provides a standardized dataset and framework for benchmarking the performance and execution accuracy of LLM-driven web agents.
-* Measures agent capabilities across online environments through a dedicated browser extension and evaluation pipeline.
+* Provides a standardized dataset and framework for benchmarking web-agent capabilities, LLM performance, and online task execution.
+* Utilizes a Chrome extension architecture to facilitate browser interaction and agent evaluation in live web environments.
 
 ## Why It Matters
 
@@ -42,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: TIGER-AI-Lab
-- Stars: 1425
-- Forks: 85
+- Stars: 1435
+- Forks: 88
 - Language: Python
 - Topics: agent-evaluation, agentic-ai, ai-agent-benchmark, ai-agents, benchmark, browser-agent, browser-automation, browser-use, chrome-agent, chrome-extension, computer-use, dataset, evaluation, everyday-tasks, llm, llm-evaluation, online-tasks, real-world-benchmark, web-agent, web-agents
-- Last Updated: 2026-12-08T14:07:56Z
+- Last Updated: 2026-12-11T01:09:31Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-10T01:59:17Z
-- Pushed At: 2026-12-07T10:25:18Z
+- Pushed At: 2026-12-09T23:40:09Z
 
 ## Possible Use Cases
 

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/whobot-ai/awesome-voice-agents
-collected_at: '2026-12-08T21:15:02.674084+05:30'
+collected_at: '2026-12-11T11:36:50.833033+05:30'
 published_at: '2026-12-07T09:53:56Z'
 tags:
 - agents
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-11-03T02:20:30Z'
 pushed_at: '2026-11-01T03:16:27Z'
 resource_id: github:whobot-ai/awesome-voice-agents
-first_seen: '2026-12-08T21:15:02.674084+05:30'
-last_seen: '2026-12-08T21:15:02.674084+05:30'
-last_checked: '2026-12-08T21:15:02.674084+05:30'
+first_seen: '2026-12-11T11:36:50.833033+05:30'
+last_seen: '2026-12-11T11:36:50.833033+05:30'
+last_checked: '2026-12-11T11:36:50.833033+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curates open-source frameworks, tools, and best practices for developing real-time voice AI agents and conversational assistants.
-* Highlights foundational pipeline components including Speech-to-Text (STT), Text-to-Speech (TTS), and Voice Activity Detection (VAD).
-* Includes specialized resources for advanced audio processing tasks such as voice cloning, voice conversion, and real-time speech recognition.
+* Curated repository aggregating open-source frameworks, tools, and best practices for developing real-time voice AI agents.
+* Focuses on foundational voice pipeline components including Speech-to-Text (STT), Text-to-Speech (TTS), and Voice Activity Detection (VAD).
+* Includes specialized resources for advanced audio capabilities such as voice cloning and voice conversion.
 
 ## Why It Matters
 
@@ -40,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: whobot-ai
 - Stars: 79
-- Forks: 120
+- Forks: 130
 - Language: Unknown
 - Topics: agents, realtime-chat, stt, tts, vad, voice-activity-detection, voice-agents, voice-assistant, voice-cloning, voice-conversion, voice-recognition, voice-synthesis
 - Last Updated: 2026-12-07T09:53:56Z

@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/uber/ADR
-collected_at: '2026-12-08T21:15:22.532781+05:30'
-published_at: '2026-12-08T11:10:28Z'
+collected_at: '2026-12-11T11:37:10.840252+05:30'
+published_at: '2026-12-11T02:05:11Z'
 tags:
 - agents
 - anthropic
@@ -13,17 +13,18 @@ tags:
 - github-repo
 - python
 - reddit
-stars: 2167
+- workflows
+stars: 2175
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-04-19T18:01:42Z'
-pushed_at: '2026-12-07T19:19:23Z'
+pushed_at: '2026-12-08T21:20:14Z'
 resource_id: github:uber/adr
-first_seen: '2026-12-08T21:15:22.532781+05:30'
-last_seen: '2026-12-08T21:15:22.532781+05:30'
-last_checked: '2026-12-08T21:15:22.532781+05:30'
+first_seen: '2026-12-11T11:37:10.840252+05:30'
+last_seen: '2026-12-11T11:37:10.840252+05:30'
+last_checked: '2026-12-11T11:37:10.840252+05:30'
 health_score: 100
 ---
 
@@ -31,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides comprehensive observability and threat detection mechanisms specifically designed to secure enterprise AI agents and Large Language Models (LLMs).
-* Incorporates security benchmarking tools to evaluate vulnerabilities such as prompt injection and risks associated with the Model Context Protocol (MCP).
-* Implements production-grade runtime defenses currently deployed at scale within Uber's infrastructure.
+* Provides enterprise-grade observability, security benchmarking, and threat detection specifically designed to secure autonomous AI agents.
+* Integrates natively with modern LLM workflows and protocols, supporting ecosystems like Anthropic Claude, Codex, Cursor, and the Model Context Protocol (MCP).
+* Mitigates critical agent vulnerabilities including prompt injection and unauthorized context manipulation in production environments.
 
 ## Why It Matters
 
@@ -42,15 +43,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: uber
-- Stars: 2167
-- Forks: 234
+- Stars: 2175
+- Forks: 235
 - Language: Python
 - Topics: agent-security, ai-agents, ai-security, benchmark, claude, claude-code, codex, cursor, llm-security, mcp, model-context-protocol, prompt-injection, threat-detection
-- Last Updated: 2026-12-08T11:10:28Z
+- Last Updated: 2026-12-11T02:05:11Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-19T18:01:42Z
-- Pushed At: 2026-12-07T19:19:23Z
+- Pushed At: 2026-12-08T21:20:14Z
 
 ## Possible Use Cases
 

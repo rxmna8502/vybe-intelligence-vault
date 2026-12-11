@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - youtube
-status: active
+status: inactive
 resource_id: hackernews:vevo-is-ending-operations-but-the-music-videos-wil
 first_seen: '2026-12-10T14:27:38.919936+05:30'
 last_seen: '2026-12-10T14:27:38.919936+05:30'
 last_checked: '2026-12-10T14:27:38.919936+05:30'
 health_score: 100
 ---
+
 
 # Vevo Is Ending Operations, but the Music Videos Will Remain
 

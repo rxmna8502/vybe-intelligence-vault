@@ -4,25 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/azure-openai-rag-workshop-template
-collected_at: '2026-12-10T14:31:22.652323+05:30'
-published_at: '2026-09-26T16:04:54Z'
+collected_at: '2026-12-11T11:34:45.539140+05:30'
+published_at: '2026-12-10T13:09:50Z'
 tags:
 - github-repo
 - openai
 - rag
 - typescript
-- workflows
 stars: 22
 language: TypeScript
 status: active
 license: MIT
-archived: false
+archived: true
 created_at: '2023-11-07T15:26:56Z'
 pushed_at: '2024-06-11T20:54:41Z'
 resource_id: github:azure-samples/azure-openai-rag-workshop-template
-first_seen: '2026-12-10T14:31:22.652323+05:30'
-last_seen: '2026-12-10T14:31:22.652323+05:30'
-last_checked: '2026-12-10T14:31:22.652323+05:30'
+first_seen: '2026-12-11T11:34:45.539140+05:30'
+last_seen: '2026-12-11T11:34:45.539140+05:30'
+last_checked: '2026-12-11T11:34:45.539140+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a TypeScript-based template for implementing Retrieval-Augmented Generation (RAG) architectures using Azure OpenAI services.
-* Designed specifically as a hands-on workshop baseline for deploying custom, ChatGPT-style conversational interfaces integrated with enterprise data.
-* Structurally aligns with Azure cloud native primitives to facilitate rapid prototyping of semantic search and LLM orchestration workflows.
+* Implements a Retrieval-Augmented Generation (RAG) architecture using Azure OpenAI services for custom ChatGPT deployment.
+* Built with TypeScript to provide a modern, type-safe development and execution environment.
+* Serves as a structured workshop template optimized for rapid cloud-native AI application provisioning.
 
 ## Why It Matters
 
@@ -42,12 +41,12 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Azure-Samples
 - Stars: 22
-- Forks: 42
+- Forks: 40
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-09-26T16:04:54Z
+- Last Updated: 2026-12-10T13:09:50Z
 - License: MIT
-- Archived: No
+- Archived: Yes
 - Created At: 2023-11-07T15:26:56Z
 - Pushed At: 2024-06-11T20:54:41Z
 

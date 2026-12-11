@@ -4,25 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/slavakurilyak/awesome-ai-agents
-collected_at: '2026-12-08T21:15:12.480388+05:30'
-published_at: '2026-12-08T05:32:13Z'
+collected_at: '2026-12-11T11:37:00.819056+05:30'
+published_at: '2026-12-11T01:58:59Z'
 tags:
 - agents
 - github-repo
 - go
-- hackernews
 - workflows
-stars: 3088
+stars: 3094
 language: Go
 status: active
 license: MIT
 archived: false
 created_at: '2024-01-15T12:48:42Z'
-pushed_at: '2026-12-04T06:51:03Z'
+pushed_at: '2026-12-10T11:07:37Z'
 resource_id: github:slavakurilyak/awesome-ai-agents
-first_seen: '2026-12-08T21:15:12.480388+05:30'
-last_seen: '2026-12-08T21:15:12.480388+05:30'
-last_checked: '2026-12-08T21:15:12.480388+05:30'
+first_seen: '2026-12-11T11:37:00.819056+05:30'
+last_seen: '2026-12-11T11:37:00.819056+05:30'
+last_checked: '2026-12-11T11:37:00.819056+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository containing over 300 technical resources, frameworks, and tools dedicated to agentic artificial intelligence.
-* Aggregates documentation, implementations, and architectural patterns specifically focused on autonomous AI agents.
-* Serves as a comprehensive reference guide for developers building multi-agent systems and goal-directed workflows.
+* Curates a comprehensive directory of over 300 agentic AI resources, frameworks, and tools.
+* Categorizes multi-agent systems, agent design patterns, and deployment architectures for autonomous workflows.
+*
 
 ## Why It Matters
 
@@ -41,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: slavakurilyak
-- Stars: 3088
-- Forks: 813
+- Stars: 3094
+- Forks: 820
 - Language: Go
 - Topics: agent, agentic, agents
-- Last Updated: 2026-12-08T05:32:13Z
+- Last Updated: 2026-12-11T01:58:59Z
 - License: MIT
 - Archived: No
 - Created At: 2024-01-15T12:48:42Z
-- Pushed At: 2026-12-04T06:51:03Z
+- Pushed At: 2026-12-10T11:07:37Z
 
 ## Possible Use Cases
 

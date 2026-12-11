@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/DavidZWZ/Awesome-Deep-Research
-collected_at: '2026-12-10T14:32:47.633720+05:30'
+collected_at: '2026-12-11T11:36:05.615522+05:30'
 published_at: '2026-12-10T02:57:08Z'
 tags:
 - agents
 - github-repo
-- paper
 - rag
 - unknown
 stars: 879
@@ -20,9 +19,9 @@ archived: false
 created_at: '2025-06-06T01:54:55Z'
 pushed_at: '2026-07-23T04:27:32Z'
 resource_id: github:davidzwz/awesome-deep-research
-first_seen: '2026-12-10T14:32:47.633720+05:30'
-last_seen: '2026-12-10T14:32:47.633720+05:30'
-last_checked: '2026-12-10T14:32:47.633720+05:30'
+first_seen: '2026-12-11T11:36:05.615522+05:30'
+last_seen: '2026-12-11T11:36:05.615522+05:30'
+last_checked: '2026-12-11T11:36:05.615522+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,7 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive collection of academic papers, architectures, and frameworks centered on agentic deep research and automated information retrieval systems.
-* Focuses on advanced methodologies integrating large language models (LLMs) with multi-step reasoning, dynamic search agents, and agentic RAG.
-* Serves as a foundational resource accompanying ACL 2026 KnowFM for researchers developing autonomous, long-horizon knowledge synthesis agents.
+* Curated repository of agentic deep research resources, frameworks, and Large
 
 ## Why It Matters
 

@@ -4,15 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MuhammadUsmanGM/claude-code-best-practices
-collected_at: '2026-12-08T21:15:07.451386+05:30'
-published_at: '2026-12-04T18:05:58Z'
+collected_at: '2026-12-11T11:36:55.760784+05:30'
+published_at: '2026-12-09T07:10:57Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - shell
 - workflows
-stars: 119
+stars: 120
 language: Shell
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-03-22T10:51:35Z'
 pushed_at: '2026-10-24T20:46:56Z'
 resource_id: github:muhammadusmangm/claude-code-best-practices
-first_seen: '2026-12-08T21:15:07.451386+05:30'
-last_seen: '2026-12-08T21:15:07.451386+05:30'
-last_checked: '2026-12-08T21:15:07.451386+05:30'
+first_seen: '2026-12-11T11:36:55.760784+05:30'
+last_seen: '2026-12-11T11:36:55.760784+05:30'
+last_checked: '2026-12-11T11:36:55.760784+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive wiki and configuration templates for optimizing Claude Code CLI setups, including specialized `CLAUDE.md` structures.
+* Provides a comprehensive configuration wiki and templates for initializing context via `CLAUDE.md` to optimize Anthropic's Claude Code CLI.
 * Implements multi-agent orchestration patterns and Model Context Protocol (MCP) integrations to streamline autonomous developer workflows.
-* Focuses on token economy and cost optimization strategies for large-scale LLM-driven software engineering tasks.
+* Focuses on cost optimization strategies and operational best practices for managing token consumption in agentic AI environments.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: MuhammadUsmanGM
-- Stars: 119
+- Stars: 120
 - Forks: 21
 - Language: Shell
 - Topics: agentic-ai, ai, anthropic, best-practices, claude, claude-code, cli, developer-tools, llm, mcp, templates
-- Last Updated: 2026-12-04T18:05:58Z
+- Last Updated: 2026-12-09T07:10:57Z
 - License: MIT
 - Archived: No
 - Created At: 2026-03-22T10:51:35Z
