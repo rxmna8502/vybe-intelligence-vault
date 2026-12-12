@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/alexfazio/crewAI-quickstart
-collected_at: '2026-12-11T11:38:40.903979+05:30'
+collected_at: '2026-12-13T01:24:53.271775+05:30'
 published_at: '2026-12-07T21:11:20Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-04-23T16:55:59Z'
 pushed_at: '2024-09-25T16:24:38Z'
 resource_id: github:alexfazio/crewai-quickstart
-first_seen: '2026-12-11T11:38:40.903979+05:30'
-last_seen: '2026-12-11T11:38:40.903979+05:30'
-last_checked: '2026-12-11T11:38:40.903979+05:30'
+first_seen: '2026-12-13T01:24:53.271775+05:30'
+last_seen: '2026-12-13T01:24:53.271775+05:30'
+last_checked: '2026-12-13T01:24:53.271775+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive collection of Jupyter Notebooks and recipes demonstrating CrewAI agentic workflow implementations and tool integrations.
-* Showcases practical patterns for orchestrating autonomous multi-agent systems using the CrewAI framework.
-* Serves as an educational quickstart resource for developers building LLM-based agent applications.
+* Provides a curated collection of Jupyter Notebooks, recipes, and cookbooks demonstrating agentic workflow implementations using the CrewAI framework.
+* Showcases practical integration patterns for autonomous multi-agent systems and custom tool utilization.
+* Serves as a hands-on developer quickstart guide for orchestrating collaborative AI agents.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: alexfazio
 - Stars: 426
-- Forks: 77
+- Forks: 76
 - Language: Jupyter Notebook
 - Topics: agents, cookbook, crewai
 - Last Updated: 2026-12-07T21:11:20Z

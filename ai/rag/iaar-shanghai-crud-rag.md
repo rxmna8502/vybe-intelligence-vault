@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IAAR-Shanghai/CRUD_RAG
-collected_at: '2026-12-11T11:35:40.681982+05:30'
+collected_at: '2026-12-13T01:21:53.278102+05:30'
 published_at: '2026-12-09T09:41:46Z'
 tags:
 - benchmark
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-01-26T08:37:25Z'
 pushed_at: '2025-05-20T08:38:28Z'
 resource_id: github:iaar-shanghai/crud_rag
-first_seen: '2026-12-11T11:35:40.681982+05:30'
-last_seen: '2026-12-11T11:35:40.681982+05:30'
-last_checked: '2026-12-11T11:35:40.681982+05:30'
+first_seen: '2026-12-13T01:21:53.278102+05:30'
+last_seen: '2026-12-13T01:21:53.278102+05:30'
+last_checked: '2026-12-13T01:21:53.278102+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a comprehensive Chinese benchmark suite designed to evaluate Retrieval-Augmented Generation (RAG) pipelines across Create, Read, Update, and Delete (CRUD) operations for large language models.
-* Assesses dynamic knowledge integration and state management capabilities within RAG architectures rather than relying solely on static retrieval and generation benchmarks.
-* Provides standardized evaluation metrics and Python-based execution scripts for measuring retrieval accuracy, data persistence handling, and LLM generation fidelity.
+* Evaluates Large Language Models on Chinese Retrieval-Augmented Generation (RAG) tasks across four core data operations: Creation, Reading, Updating, and Deletion.
+* Provides a standardized benchmark framework designed to assess the robustness, dynamic knowledge integration, and factual consistency of LLM-based RAG pipelines.
+* Implements automated evaluation metrics specifically tailored for complex knowledge-intensive generation and state-tracking scenarios in Chinese NLP.
 
 ## Why It Matters
 

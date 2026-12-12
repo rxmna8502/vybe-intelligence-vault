@@ -14,13 +14,14 @@ tags:
 - agents
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: github:baarai/artex
 first_seen: '2026-12-11T11:33:21.417188+05:30'
 last_seen: '2026-12-11T11:33:21.417188+05:30'
 last_checked: '2026-12-11T11:33:21.417188+05:30'
 health_score: 100
 ---
+
 
 # Artex: AI autonomous penetration testing system
 

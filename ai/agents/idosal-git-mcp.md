@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/idosal/git-mcp
-collected_at: '2026-12-11T11:36:15.630164+05:30'
-published_at: '2026-12-10T17:54:28Z'
+collected_at: '2026-12-13T01:22:28.264123+05:30'
+published_at: '2026-12-12T13:22:46Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - typescript
-stars: 8548
+stars: 8552
 language: TypeScript
 status: active
 license: Apache-2.0
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-03-29T00:44:19Z'
 pushed_at: '2026-05-08T14:21:24Z'
 resource_id: github:idosal/git-mcp
-first_seen: '2026-12-11T11:36:15.630164+05:30'
-last_seen: '2026-12-11T11:36:15.630164+05:30'
-last_checked: '2026-12-11T11:36:15.630164+05:30'
+first_seen: '2026-12-13T01:22:28.264123+05:30'
+last_seen: '2026-12-13T01:22:28.264123+05:30'
+last_checked: '2026-12-13T01:22:28.264123+05:30'
 health_score: 100
 ---
 
@@ -29,8 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a remote Model Context Protocol (MCP) server in TypeScript to provide AI agents and LLMs with direct, programmatic access to arbitrary GitHub repositories.
-* Mitigates code hallucinations by enabling
+* Implements a remote Model Context Protocol (MCP) server designed to ground LLM-based coding agents and assistants directly in GitHub repository context to mitigate hallucinations.
+* Built using TypeScript specifically to integrate with popular agentic AI environments and tools like Claude, Cursor, and GitHub Copilot.
+* Exposes Git and GitHub repository operations through standardized MCP interfaces to enable real-time, context-aware code retrieval and querying.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: idosal
-- Stars: 8548
-- Forks: 768
+- Stars: 8552
+- Forks: 769
 - Language: TypeScript
 - Topics: agentic-ai, agents, ai, claude, copilot, cursor, git, llm, mcp
-- Last Updated: 2026-12-10T17:54:28Z
+- Last Updated: 2026-12-12T13:22:46Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-03-29T00:44:19Z

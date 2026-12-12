@@ -8,24 +8,24 @@ Automated workflows connect AI models to tasks, databases, and cron schedules.
 
 ## Top Matched Resources
 
+- [steel-dev/awesome-web-agents](https://github.com/steel-dev/awesome-web-agents) (framework - ESSENTIAL Tier)
 - [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000) (template - ESSENTIAL Tier)
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) (template - ESSENTIAL Tier)
-- [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (tutorial - ESSENTIAL Tier)
 - [wassim249/fastapi-langgraph-agent-production-ready-template](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template) (template - ESSENTIAL Tier)
-- [langchain-ai/new-langgraphjs-project](https://github.com/langchain-ai/new-langgraphjs-project) (template - ESSENTIAL Tier)
-- [NanGePlus/CrewAITest](https://github.com/NanGePlus/CrewAITest) (framework - ESSENTIAL Tier)
+- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (workflow - ESSENTIAL Tier)
 - [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills) (framework - ESSENTIAL Tier)
 - [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) (tutorial - ESSENTIAL Tier)
+- [coleam00/ottomator-agents](https://github.com/coleam00/ottomator-agents) (template - ESSENTIAL Tier)
 
 ## Best GitHub Repositories
 
 https://github.com/n8n-io/n8n (n8n)
+- [steel-dev/awesome-web-agents](https://github.com/steel-dev/awesome-web-agents)
 - [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000)
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates)
-- [greensock/gsap-skills](https://github.com/greensock/gsap-skills)
 - [wassim249/fastapi-langgraph-agent-production-ready-template](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template)
-- [langchain-ai/new-langgraphjs-project](https://github.com/langchain-ai/new-langgraphjs-project)
-- [NanGePlus/CrewAITest](https://github.com/NanGePlus/CrewAITest)
+- [docker/compose-for-agents](https://github.com/docker/compose-for-agents)
+- [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills)
 
 ## Best Learning Resources
 
@@ -43,4 +43,4 @@ https://github.com/n8n-io/n8n (n8n)
 
 ---
 
-*Last updated: 2026-12-11 11:54 IST*
+*Last updated: 2026-12-13 01:39 IST*

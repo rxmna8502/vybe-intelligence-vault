@@ -14,13 +14,14 @@ tags:
 - ai
 - anthropic
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:pretraining-data-can-play-a-large-role-in-misalign
 first_seen: '2026-12-11T11:33:20.178787+05:30'
 last_seen: '2026-12-11T11:33:20.178787+05:30'
 last_checked: '2026-12-11T11:33:20.178787+05:30'
 health_score: 100
 ---
+
 
 # Pretraining data can play a large role in misalignment
 

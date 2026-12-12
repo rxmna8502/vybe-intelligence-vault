@@ -44396,6 +44396,7 @@ Resources organized by publisher feed and query sources.
   - [e2b-dev/awesome-ai-agents](../ai/agents/e2b-dev-awesome-ai-agents.md)
   - [earendil-works/pi](../ai/agents/earendil-works-pi.md)
   - [ed-donner/production](../ai/agents/ed-donner-production.md)
+  - [ehl-markets/R2R](../ai/rag/ehl-markets-r2r.md)
   - [ektogamat/r3f-webgpu-starter](../web-development/react-three-fiber/ektogamat-r3f-webgpu-starter.md)
   - [elder-plinius/T3MP3ST](../ai/rag/elder-plinius-t3mp3st.md)
   - [electron/electron](../ai/rag/electron-electron.md)
@@ -44932,12 +44933,9 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [Artex: AI autonomous penetration testing system](../ai/community/baarai-artex.md)
-  - [Is your son an open source AI hacker?](../ai/community/is-your-son-an-open-source-ai-hacker.md)
-  - [Pretraining data can play a large role in misalignment](../ai/community/pretraining-data-can-play-a-large-role-in-misalign.md)
-  - [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](../ai/community/show-hn-cekura-benchmarking-emotional-intelligence.md)
-  - [The Leverage Compiler: What the Diamond Age Got Right About the AI Divide](../ai/community/the-leverage-compiler-what-the-diamond-age-got-rig.md)
-  - [US govt and frontier AI labs plotting to quickly kill off open-weight AI models](../ai/community/us-govt-and-frontier-ai-labs-plotting-to-quickly-k.md)
+  - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](../ai/community/kodak-revives-microfilm-manufacturing-in-fight-aga.md)
+  - [OpenAI proves the abc conjecture [pdf]](../ai/community/openai-math.md)
+  - [Search smuggling: AI rigs its research to prove its point](../ai/community/search-smuggling-ai-rigs-its-research-to-prove-its.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -45582,6 +45580,7 @@ Resources organized by publisher feed and query sources.
   - [Pay for Hugging Face Hub with your Google Cloud Account](../ai/models/huggingface-blog-hub-gcp-marketplace.md)
   - [Perceiver IO: a scalable, fully-attentional model that works on any modality](../ai/models/huggingface-blog-perceiver.md)
   - [Personal Copilot: Train Your Own Coding Assistant](../ai/models/huggingface-blog-personal-copilot.md)
+  - [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](../ai/models/huggingface-blog-hf-s3ream.md)
   - [Phonon TTS now speaks 15 languages](../ai/models/huggingface-blog-phonon-15-languages.md)
   - [PipelineRL](../ai/models/huggingface-blog-servicenow-pipelinerl.md)
   - [Policy Gradient with PyTorch](../ai/models/huggingface-blog-deep-rl-pg.md)
@@ -45692,6 +45691,7 @@ Resources organized by publisher feed and query sources.
   - [Supercharged Customer Service with Machine Learning](../ai/models/huggingface-blog-supercharge-customer-service-with-machine-learning.md)
   - [Supercharged Searching on the 🤗 Hub](../ai/models/huggingface-blog-searching-the-hub.md)
   - [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](../ai/agents/huggingface-blog-training-swarms.md)
+  - [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](../ai/models/huggingface-blog-training-swarms-part-2.md)
   - [Swift Transformers Reaches 1.0 – and Looks to the Future](../ai/models/huggingface-blog-swift-transformers.md)
   - [Swift 🧨Diffusers - Fast Stable Diffusion for Mac](../ai/models/huggingface-blog-fast-mac-diffusers.md)
   - [SyGra: The One-Stop Framework for Building Data for LLMs and SLMs](../ai/models/huggingface-blog-servicenow-ai-sygra-data-gen-framework.md)
@@ -45884,9 +45884,9 @@ Resources organized by publisher feed and query sources.
   - [axisrobotics/Franka-Datasets-v2](../ai/models/huggingface-datasets-axisrobotics.md)
   - [hf-doc-build/doc-build-dev](../ai/models/huggingface-datasets-hf-doc-build.md)
   - [huggingface/documentation-images](../ai/models/huggingface-datasets-huggingface.md)
+  - [linxy/USDT-M_Perpetual_Futures](../ai/models/huggingface-datasets-linxy.md)
   - [m-a-p/FineFineWeb](../ai/models/huggingface-datasets-m-a-p.md)
   - [nvidia/simready-assets](../ai/models/huggingface-datasets-nvidia.md)
-  - [openai/gsm8k](../ai/models/huggingface-datasets-openai.md)
 
 ## Unknown Source (type: huggingface_model)
 
@@ -45899,7 +45899,7 @@ Resources organized by publisher feed and query sources.
   - [google-bert/bert-base-uncased](../ai/models/huggingface-google-bert-bert-base-uncased.md)
   - [openai-community/gpt2](../ai/models/huggingface-openai-community-gpt2.md)
   - [sentence-transformers/all-MiniLM-L6-v2](../ai/rag/huggingface-sentence-transformers-all-minilm-l6-v2.md)
-  - [sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2](../ai/rag/huggingface-sentence-transformers-paraphrase-multilingual-minilm-l12-v2.md)
+  - [unsloth/Qwen4-35B-A3B-GGUF](../ai/models/huggingface-unsloth-qwen4-35b-a3b-gguf.md)
 
 ## Unknown Source (type: huggingface_space)
 
@@ -48889,4 +48889,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-11T11:50:33.256700+05:30*
+*Index generated on 2026-12-13T01:36:34.710335+05:30*

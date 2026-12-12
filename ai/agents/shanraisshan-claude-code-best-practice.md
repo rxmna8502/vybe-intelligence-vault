@@ -4,25 +4,26 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/shanraisshan/claude-code-best-practice
-collected_at: '2026-12-08T21:15:02.470960+05:30'
-published_at: '2026-12-08T15:38:37Z'
+collected_at: '2026-12-13T01:23:03.226437+05:30'
+published_at: '2026-12-12T19:02:43Z'
 tags:
 - agents
 - anthropic
 - github-repo
+- hackernews
 - html
 - workflows
-stars: 69755
+stars: 69840
 language: HTML
 status: active
 license: MIT
 archived: false
 created_at: '2025-10-31T14:15:28Z'
-pushed_at: '2026-12-08T06:33:29Z'
+pushed_at: '2026-12-12T06:34:32Z'
 resource_id: github:shanraisshan/claude-code-best-practice
-first_seen: '2026-12-08T21:15:02.470960+05:30'
-last_seen: '2026-12-08T21:15:02.470960+05:30'
-last_checked: '2026-12-08T21:15:02.470960+05:30'
+first_seen: '2026-12-13T01:23:03.226437+05:30'
+last_seen: '2026-12-13T01:23:03.226437+05:30'
+last_checked: '2026-12-13T01:23:03.226437+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-grade engineering methodologies and optimization strategies for Claude Code CLI agents, transitioning workflows from naive prompt generation to autonomous agentic execution.
-* Focuses on context window engineering, state management, and token optimization to maintain high semantic relevance during complex, multi-file codebases modifications.
-* Details custom command orchestration, tool utilization patterns, and systematic prompt alignment to maximize deterministic outputs from LLM-driven development environments.
+* Establishes advanced methodologies for transitioning from casual "vibe coding" to structured agentic engineering workflows using Anthropic's Claude Code.
+* Provides comprehensive best practices, commands, and custom skills optimized for maximizing autonomous agent performance and code generation accuracy.
+* Focuses on context engineering techniques to manage token windows, maintain state across complex executions, and minimize hallucinations in large repositories.
 
 ## Why It Matters
 
@@ -41,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: shanraisshan
-- Stars: 69755
-- Forks: 6910
+- Stars: 69840
+- Forks: 6915
 - Language: HTML
 - Topics: agentic-ai, agentic-coding, agentic-engineering, agentic-workflow, ai, ai-agents, anthropic, best-practices, boris, claude, claude-ai, claude-code, claude-code-agents, claude-code-best-practices, claude-code-commands, claude-code-skills, context-engineering, pakistan, pakistani-developer, vibe-coding
-- Last Updated: 2026-12-08T15:38:37Z
+- Last Updated: 2026-12-12T19:02:43Z
 - License: MIT
 - Archived: No
 - Created At: 2025-10-31T14:15:28Z
-- Pushed At: 2026-12-08T06:33:29Z
+- Pushed At: 2026-12-12T06:34:32Z
 
 ## Possible Use Cases
 

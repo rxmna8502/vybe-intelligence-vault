@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Panniantong/Agent-Reach
-collected_at: '2026-12-11T11:36:15.618743+05:30'
-published_at: '2026-12-11T06:03:49Z'
+collected_at: '2026-12-13T01:22:28.173588+05:30'
+published_at: '2026-12-12T19:51:24Z'
 tags:
 - agents
 - anthropic
@@ -13,19 +13,18 @@ tags:
 - python
 - reddit
 - scripts
-- workflows
 - youtube
-stars: 119452
+stars: 119833
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2026-02-24T02:10:24Z'
-pushed_at: '2026-12-04T13:06:06Z'
+pushed_at: '2026-12-12T07:17:28Z'
 resource_id: github:panniantong/agent-reach
-first_seen: '2026-12-11T11:36:15.618743+05:30'
-last_seen: '2026-12-11T11:36:15.618743+05:30'
-last_checked: '2026-12-11T11:36:15.618743+05:30'
+first_seen: '2026-12-13T01:22:28.173588+05:30'
+last_seen: '2026-12-13T01:22:28.173588+05:30'
+last_checked: '2026-12-13T01:22:28.173588+05:30'
 health_score: 100
 ---
 
@@ -33,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a Python-based CLI infrastructure designed to grant AI agents zero-API-cost read and search capabilities across major platforms including Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu.
-* Implements multi-platform web-scraping and transcript extraction utilities optimized for LLM tool integration, agent automation, and MCP (Model Context Protocol) workflows.
-* Eliminates paid rate-limited API dependencies for high-volume data retrieval, serving as a unified search and discovery backend for autonomous coding assistants and AI agents.
+* Implements a zero-API-fee, CLI-driven web and social media scraping infrastructure supporting platforms like Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu.
+* Provides native integration tools (MCP) designed to equip LLM-based AI agents and coding assistants like Claude Code and Cursor with real-time internet search capabilities.
+* Utilizes Python to automate cross-platform data extraction, serving as scalable agent infrastructure for autonomous web research and information retrieval.
 
 ## Why It Matters
 
@@ -44,15 +43,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Panniantong
-- Stars: 119452
-- Forks: 10822
+- Stars: 119833
+- Forks: 10859
 - Language: Python
 - Topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code, cli, cursor, free-api, llm-tools, mcp, python, reddit-scraper, twitter-scraper, web-scraper, xiaohongshu, youtube-transcript
-- Last Updated: 2026-12-11T06:03:49Z
+- Last Updated: 2026-12-12T19:51:24Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-24T02:10:24Z
-- Pushed At: 2026-12-04T13:06:06Z
+- Pushed At: 2026-12-12T07:17:28Z
 
 ## Possible Use Cases
 

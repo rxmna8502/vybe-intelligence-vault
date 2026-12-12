@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/zhengxuJosh/Awesome-RAG-Vision
-collected_at: '2026-12-10T14:32:07.626671+05:30'
+collected_at: '2026-12-13T01:21:43.181382+05:30'
 published_at: '2026-12-01T16:25:49Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2024-11-21T07:35:07Z'
 pushed_at: '2026-11-16T02:25:14Z'
 resource_id: github:zhengxujosh/awesome-rag-vision
-first_seen: '2026-12-10T14:32:07.626671+05:30'
-last_seen: '2026-12-10T14:32:07.626671+05:30'
-last_checked: '2026-12-10T14:32:07.626671+05:30'
+first_seen: '2026-12-13T01:21:43.181382+05:30'
+last_seen: '2026-12-13T01:21:43.181382+05:30'
+last_checked: '2026-12-13T01:21:43.181382+05:30'
 health_score: 100
 ---
 
@@ -28,8 +28,8 @@ health_score: 100
 ## Summary
 
 * Curated repository aggregating state-of-the-art literature, frameworks, and methodologies for Vision-based Retrieval-Augmented Generation (RAG).
-* Focuses on bridging multi-modal vision models and information retrieval systems to enhance visual question answering and scene understanding.
-* Serves as a centralized resource for tracking advancements in cross-modal embedding spaces, visual indexing, and large multi-modal model hallucination mitigation.
+* Focuses on bridging multimodal foundation models with external visual knowledge bases to enhance grounding, reduce hallucinations, and improve downstream task performance.
+* Structures advanced research paradigms spanning cross-modal retrieval, visual indexing, and multi-modal generation pipelines.
 
 ## Why It Matters
 

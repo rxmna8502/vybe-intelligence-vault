@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/VideoRAG
-collected_at: '2026-12-10T14:32:37.627225+05:30'
-published_at: '2026-12-10T03:37:15Z'
+collected_at: '2026-12-13T01:22:13.253298+05:30'
+published_at: '2026-12-11T16:19:43Z'
 tags:
 - dataset
 - github-repo
 - python
 - rag
 - youtube
-stars: 3548
+stars: 3550
 language: Python
 status: active
 license: NOASSERTION
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-02-03T03:59:11Z'
 pushed_at: '2026-03-18T08:33:07Z'
 resource_id: github:hkuds/videorag
-first_seen: '2026-12-10T14:32:37.627225+05:30'
-last_seen: '2026-12-10T14:32:37.627225+05:30'
-last_checked: '2026-12-10T14:32:37.627225+05:30'
+first_seen: '2026-12-13T01:22:13.253298+05:30'
+last_seen: '2026-12-13T01:22:13.253298+05:30'
+last_checked: '2026-12-13T01:22:13.253298+05:30'
 health_score: 100
 ---
 
@@ -31,8 +31,8 @@ health_score: 100
 ## Summary
 
 * Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal large language models (MLLMs).
-* Combines visual and textual retrieval mechanisms to efficiently index, query, and chat with extensive video datasets.
-* Built with Python to process and analyze video content for advanced downstream AI applications.
+* Utilizes advanced video indexing and retrieval mechanisms to efficiently parse, query, and chat with extensive video datasets.
+* Developed in Python as part of the HKUDS research ecosystem, targeting scalable and context-aware video QA tasks.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: HKUDS
-- Stars: 3548
-- Forks: 497
+- Stars: 3550
+- Forks: 496
 - Language: Python
 - Topics: large-language-models, llms, long-video-understanding, multi-modal-llms, rag, retrieval-augmented-generation
-- Last Updated: 2026-12-10T03:37:15Z
+- Last Updated: 2026-12-11T16:19:43Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-02-03T03:59:11Z

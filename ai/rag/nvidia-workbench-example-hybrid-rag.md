@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NVIDIA/workbench-example-hybrid-rag
-collected_at: '2026-12-11T11:35:00.608684+05:30'
+collected_at: '2026-12-13T01:21:13.167388+05:30'
 published_at: '2026-12-10T08:56:34Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-03-11T15:57:29Z'
 pushed_at: '2025-08-12T17:57:18Z'
 resource_id: github:nvidia/workbench-example-hybrid-rag
-first_seen: '2026-12-11T11:35:00.608684+05:30'
-last_seen: '2026-12-11T11:35:00.608684+05:30'
-last_checked: '2026-12-11T11:35:00.608684+05:30'
+first_seen: '2026-12-13T01:21:13.167388+05:30'
+last_seen: '2026-12-13T01:21:13.167388+05:30'
+last_checked: '2026-12-13T01:21:13.167388+05:30'
 health_score: 100
 ---
 
@@ -31,7 +31,7 @@ health_score: 100
 
 * Implements a hybrid Retrieval-Augmented Generation (RAG) pipeline optimized for execution within the NVIDIA AI Workbench environment.
 * Utilizes Python for orchestrating data retrieval, vector search, and LLM generation workflows.
-* Designed for hybrid infrastructure execution, allowing seamless scaling of AI workloads across local and cloud environments.
+* Designed for containerized portability and seamless deployment across local workstations, data centers, and cloud infrastructure.
 
 ## Why It Matters
 

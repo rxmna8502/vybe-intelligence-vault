@@ -4,25 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/freddy-schuetz/n8n-claw
-collected_at: '2026-12-08T21:15:52.523142+05:30'
-published_at: '2026-12-06T18:42:27Z'
+collected_at: '2026-12-13T01:23:53.266349+05:30'
+published_at: '2026-12-08T15:52:37Z'
 tags:
 - agents
 - github-repo
 - rag
-- scripts
 - shell
 - workflows
-stars: 566
+stars: 565
 language: Shell
 status: active
 archived: false
 created_at: '2026-02-28T18:13:35Z'
 pushed_at: '2026-11-17T05:40:58Z'
 resource_id: github:freddy-schuetz/n8n-claw
-first_seen: '2026-12-08T21:15:52.523142+05:30'
-last_seen: '2026-12-08T21:15:52.523142+05:30'
-last_checked: '2026-12-08T21:15:52.523142+05:30'
+first_seen: '2026-12-13T01:23:53.266349+05:30'
+last_seen: '2026-12-13T01:23:53.266349+05:30'
+last_checked: '2026-12-13T01:23:53.266349+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an OpenClaw-inspired autonomous multi-agent architecture executed entirely within n8n, featuring hierarchical expert agents capable of delegating tasks to specialized sub-agents.
-* Incorporates adaptive Retrieval-Augmented Generation (RAG) backed by Supabase for persistent, context-aware agent memory alongside multi-modal media understanding capabilities.
-* Integrates standardized tool execution via Model Context Protocol (MCP) templates, complemented by external search and web scraping engines (SearXNG, Crawl4AI).
+* Implements an autonomous AI agent framework natively within n8n, featuring adaptive Retrieval-Augmented Generation (RAG) powered memory backed by Supabase.
+* Integrates Model Context Protocol (MCP) templates for modular skill execution, alongside support for Crawl4AI and SearXNG engines for real-time web data extraction and media understanding.
+* Employs a multi-agent architecture utilizing expert agents capable of task delegation to sub-agents, combined with proactive task management and automated setup scripts.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: freddy-schuetz
-- Stars: 566
-- Forks: 106
+- Stars: 565
+- Forks: 105
 - Language: Shell
 - Topics: agent, ai, ai-agent, ai-agent-framework, ai-agents, ai-agents-framework, crawl4ai, crawl4ai-scraper, framework, mcp, modelcontextprotocol, n8n, openclaw, searxng, searxng-engine, skills, supabase
-- Last Updated: 2026-12-06T18:42:27Z
+- Last Updated: 2026-12-08T15:52:37Z
 - Archived: No
 - Created At: 2026-02-28T18:13:35Z
 - Pushed At: 2026-11-17T05:40:58Z

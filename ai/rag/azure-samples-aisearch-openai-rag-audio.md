@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/aisearch-openai-rag-audio
-collected_at: '2026-12-11T11:35:10.607128+05:30'
+collected_at: '2026-12-13T01:21:23.210163+05:30'
 published_at: '2026-12-01T00:02:22Z'
 tags:
 - github-repo
@@ -18,11 +18,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2024-09-19T22:36:40Z'
-pushed_at: '2026-12-06T11:10:09Z'
+pushed_at: '2026-12-12T08:41:15Z'
 resource_id: github:azure-samples/aisearch-openai-rag-audio
-first_seen: '2026-12-11T11:35:10.607128+05:30'
-last_seen: '2026-12-11T11:35:10.607128+05:30'
-last_checked: '2026-12-11T11:35:10.607128+05:30'
+first_seen: '2026-12-13T01:21:23.210163+05:30'
+last_seen: '2026-12-13T01:21:23.210163+05:30'
+last_checked: '2026-12-13T01:21:23.210163+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the VoiceRAG architectural pattern to enable real-time, interactive voice-driven generative AI experiences utilizing Azure AI Search and Azure OpenAI's `gpt-4o-realtime-preview` model.
-* Combines vector database retrieval-augmented generation (RAG) with low-latency audio modalities for conversational information retrieval.
-* Provided as an Azure Developer CLI (`azd`) template optimized for rapid Python-based cloud deployment.
+* Implements the VoiceRAG architectural pattern to facilitate interactive voice generative AI experiences combining Retrieval-Augmented Generation with real-time audio modalities.
+* Integrates Azure AI Search as a vector database for context retrieval alongside Azure OpenAI's `gpt-4o-realtime-preview` model for low-latency speech-to-speech processing.
+* Built with Python and configured for rapid deployment via Azure Developer CLI (`azd`) templates.
 
 ## Why It Matters
 
@@ -49,7 +49,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: MIT
 - Archived: No
 - Created At: 2024-09-19T22:36:40Z
-- Pushed At: 2026-12-06T11:10:09Z
+- Pushed At: 2026-12-12T08:41:15Z
 
 ## Possible Use Cases
 

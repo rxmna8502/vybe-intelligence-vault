@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - rag
-status: active
+status: inactive
 resource_id: hackernews:the-leverage-compiler-what-the-diamond-age-got-rig
 first_seen: '2026-12-11T11:33:21.855075+05:30'
 last_seen: '2026-12-11T11:33:21.855075+05:30'
 last_checked: '2026-12-11T11:33:21.855075+05:30'
 health_score: 100
 ---
+
 
 # The Leverage Compiler: What the Diamond Age Got Right About the AI Divide
 

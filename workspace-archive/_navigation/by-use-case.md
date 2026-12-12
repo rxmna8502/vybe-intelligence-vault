@@ -6,33 +6,33 @@ This index groups resources by direct developer use-cases and design goals.
 - [Mintlify · GitHub](https://github.com/mintlify) (Category: `ai-coding-agents` | [`Local File`](../../ai/resources/mintlify-github.md))
 - [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) (Category: `mcp-registry` | [`Local File`](../../ai/resources/firecrawl-firecrawl-mcp-server.md))
 - [Detecting AI Coding Agents in Open Source: A Validated Multi-Method Census of 180 Million Repositories](https://arxiv.org/abs/2606.24429) (Category: `ai-coding-agents` | [`Local File`](../../ai/agents/arxiv-2606-24429.md))
+- [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (Category: `ai-coding-agents` | [`Local File`](../../ai/agents/greensock-gsap-skills.md))
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (Category: `ai-coding-agents` | [`Local File`](../../ai/agents/jcodesmore-ai-website-cloner-template.md))
 - [golf-mcp/golf](https://github.com/golf-mcp/golf) (Category: `mcp-registry` | [`Local File`](../../ai/agents/golf-mcp-golf.md))
 - [SonarSource/sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) (Category: `mcp-registry` | [`Local File`](../../ai/agents/sonarsource-sonarqube-mcp-server.md))
 - [redhat-data-and-ai/template-mcp-server](https://github.com/redhat-data-and-ai/template-mcp-server) (Category: `mcp-registry` | [`Local File`](../../ai/agents/redhat-data-and-ai-template-mcp-server.md))
-- [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) (Category: `mcp-registry` | [`Local File`](../../ai/agents/mergisi-awesome-openclaw-agents.md))
 
 ## Orchestrating Multi-Agent Logic
 
-- [datarobot-community/datarobot-agent-templates](https://github.com/datarobot-community/datarobot-agent-templates) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/datarobot-community-datarobot-agent-templates.md))
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/maunappl8-openai-agents-ts-kit.md))
-- [NanGePlus/CrewAITest](https://github.com/NanGePlus/CrewAITest) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/nangeplus-crewaitest.md))
-- [BrandPeng/Langchain1.0-Langgraph1.0-Learning](https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md))
 - [scotthavird/crewai-template](https://github.com/scotthavird/crewai-template) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/scotthavird-crewai-template.md))
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/deepset-ai-haystack.md))
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/fetchai-innovation-lab-examples.md))
 - [wassim249/fastapi-langgraph-agent-production-ready-template](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md))
+- [Sri-Krishna-V/awesome-adk-agents](https://github.com/Sri-Krishna-V/awesome-adk-agents) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/sri-krishna-v-awesome-adk-agents.md))
+- [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/mergisi-awesome-openclaw-agents.md))
+- [BrandPeng/Langchain1.0-Langgraph1.0-Learning](https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md))
 
 ## Document Knowledge base & Search (RAG)
 
 - [weaviate/Verba](https://github.com/weaviate/Verba) (Category: `rag-systems` | [`Local File`](../../ai/rag/weaviate-verba.md))
-- [pinecone-io/examples](https://github.com/pinecone-io/examples) (Category: `vector-databases` | [`Local File`](../../ai/rag/pinecone-io-examples.md))
 - [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) (Category: `vector-databases` | [`Local File`](../../ai/rag/pinecone-io-pinecone-claude-code-plugin.md))
 - [RAG Application Tutorial 2025: Build Production-Ready Retrieval Augmented Generation Systems · System Debug](https://sysdebug.com/posts/rag-application-tutorial-production-guide/) (Category: `rag-systems` | [`Local File`](../../ai/rag/rag-application-tutorial-2025-build-production-rea.md))
-- [aws-samples/amazon-bedrock-samples](https://github.com/aws-samples/amazon-bedrock-samples) (Category: `rag-systems` | [`Local File`](../../ai/rag/aws-samples-amazon-bedrock-samples.md))
 - [apecloud/ApeRAG](https://github.com/apecloud/ApeRAG) (Category: `rag-systems` | [`Local File`](../../ai/rag/apecloud-aperag.md))
 - [dannyblaker/rag-tutorial](https://github.com/dannyblaker/rag-tutorial) (Category: `rag-systems` | [`Local File`](../../ai/rag/dannyblaker-rag-tutorial.md))
 - [SciPhi-AI/R2R](https://github.com/SciPhi-AI/R2R) (Category: `rag-systems` | [`Local File`](../../ai/rag/sciphi-ai-r2r.md))
+- [neuml/txtai](https://github.com/neuml/txtai) (Category: `rag-systems` | [`Local File`](../../ai/rag/neuml-txtai.md))
+- [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) (Category: `rag-systems` | [`Local File`](../../ai/rag/pinecone-io-pinecone-claude-code-plugin.md))
 
 ## Model Selection, Inference & Cost Profiling
 
@@ -42,41 +42,41 @@ This index groups resources by direct developer use-cases and design goals.
 - [Quantize with Confidence? An Empirical Study of Quantization for Code Generation](https://arxiv.org/abs/2607.14181) (Category: `inference-local-llm` | [`Local File`](../../ai/research/arxiv-2607-14181.md))
 - [Broken on Arrival: Non-Functional Quantized LLM Artifacts in Public Model Registries and How to Catch Them](https://arxiv.org/abs/2609.05881) (Category: `inference-local-llm` | [`Local File`](../../ai/research/arxiv-2609-05881.md))
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit) (Category: `observability` | [`Local File`](../../ai/agents/maunappl8-openai-agents-ts-kit.md))
-- [OpenAI · GitHub](https://github.com/openai) (Category: `model-providers` | [`Local File`](../../ai/agents/openai-github.md))
-- [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (Category: `model-providers` | [`Local File`](../../ai/agents/jcodesmore-ai-website-cloner-template.md))
+- [ray-project/llm-applications](https://github.com/ray-project/llm-applications) (Category: `observability` | [`Local File`](../../ai/rag/ray-project-llm-applications.md))
+- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (Category: `model-providers` | [`Local File`](../../ai/agents/docker-compose-for-agents.md))
 
 ## Production Auditing & Prompt Injection Protection
 
 - [OpenAI · GitHub](https://github.com/openai) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/agents/openai-github.md))
+- [steel-dev/awesome-web-agents](https://github.com/steel-dev/awesome-web-agents) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/agents/steel-dev-awesome-web-agents.md))
 - [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/agents/googlecloudplatform-agent-starter-pack.md))
 - [microsoft/TREC-2019-Deep-Learning](https://github.com/microsoft/TREC-2019-Deep-Learning) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/resources/microsoft-trec-2019-deep-learning.md))
-- [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/kruxai-ragbuilder.md))
 - [weaviate/Verba](https://github.com/weaviate/Verba) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/weaviate-verba.md))
 - [pypi/warehouse](https://github.com/pypi/warehouse) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/resources/pypi-warehouse.md))
-- [aws-samples/amazon-bedrock-samples](https://github.com/aws-samples/amazon-bedrock-samples) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/aws-samples-amazon-bedrock-samples.md))
-- [apecloud/ApeRAG](https://github.com/apecloud/ApeRAG) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/apecloud-aperag.md))
+- [Pinecone · GitHub](https://github.com/pinecone-io) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/pinecone-github.md))
+- [ehl-markets/R2R](https://github.com/ehl-markets/R2R) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/ehl-markets-r2r.md))
 
 ## Script Automations & External API Integration
 
+- [steel-dev/awesome-web-agents](https://github.com/steel-dev/awesome-web-agents) (Category: `automation-workflows` | [`Local File`](../../ai/agents/steel-dev-awesome-web-agents.md))
 - [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000) (Category: `automation-workflows` | [`Local File`](../../ai/rag/ritik-prog-n8n-automation-templates-5000.md))
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) (Category: `automation-workflows` | [`Local File`](../../ai/rag/enescingoz-awesome-n8n-templates.md))
-- [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (Category: `automation-workflows` | [`Local File`](../../ai/agents/greensock-gsap-skills.md))
 - [wassim249/fastapi-langgraph-agent-production-ready-template](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template) (Category: `automation-workflows` | [`Local File`](../../ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md))
-- [langchain-ai/new-langgraphjs-project](https://github.com/langchain-ai/new-langgraphjs-project) (Category: `automation-workflows` | [`Local File`](../../ai/agents/langchain-ai-new-langgraphjs-project.md))
-- [NanGePlus/CrewAITest](https://github.com/NanGePlus/CrewAITest) (Category: `automation-workflows` | [`Local File`](../../ai/agents/nangeplus-crewaitest.md))
+- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (Category: `automation-workflows` | [`Local File`](../../ai/agents/docker-compose-for-agents.md))
 - [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills) (Category: `automation-workflows` | [`Local File`](../../ai/agents/langchain-ai-langchain-skills.md))
 - [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) (Category: `automation-workflows` | [`Local File`](../../ai/agents/daveebbelaar-ai-cookbook.md))
+- [coleam00/ottomator-agents](https://github.com/coleam00/ottomator-agents) (Category: `automation-workflows` | [`Local File`](../../ai/agents/coleam00-ottomator-agents.md))
 
 ## Streaming UI Layouts & Next.js AI SaaS Templates
 
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (Category: `frontend-ai-ui` | [`Local File`](../../ai/agents/jcodesmore-ai-website-cloner-template.md))
-- [xindoo/agentic-design-patterns](https://github.com/xindoo/agentic-design-patterns) (Category: `llm-app-templates` | [`Local File`](../../ai/agents/xindoo-agentic-design-patterns.md))
 - [ElevenLabs · GitHub](https://github.com/elevenlabs) (Category: `frontend-ai-ui` | [`Local File`](../../ai/rag/elevenlabs-github.md))
 - [Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks](https://arxiv.org/abs/2606.12344) (Category: `llm-app-templates` | [`Local File`](../../ai/agents/arxiv-2606-12344.md))
 - [RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development](https://arxiv.org/abs/2610.26826) (Category: `llm-app-templates` | [`Local File`](../../ai/agents/arxiv-2610-26826.md))
 - [Multi-Agent LLM Orchestration Achieves Deterministic, High-Quality Decision Support for Incident Response](https://arxiv.org/abs/2511.15755) (Category: `llm-app-templates` | [`Local File`](../../ai/agents/arxiv-2511-15755.md))
 - [MobilePA-Bench: Benchmarking Mobile Planner Agents on Complex Real-World Tasks](https://arxiv.org/abs/2608.23035) (Category: `llm-app-templates` | [`Local File`](../../ai/agents/arxiv-2608-23035.md))
 - [TRACE: A Self-Evolving Skill Bank for Consistent, Limit-Aware LLM Agents](https://arxiv.org/abs/2608.22793) (Category: `llm-app-templates` | [`Local File`](../../ai/agents/arxiv-2608-22793.md))
+- [Latent Preference Modeling for Multi-Session Personalized Tool Calling](https://arxiv.org/abs/2604.17886) (Category: `llm-app-templates` | [`Local File`](../../ai/agents/arxiv-2604-17886.md))
 
 ## WebGL / WebGPU 3D Experiences & Creative Design
 
@@ -91,8 +91,8 @@ This index groups resources by direct developer use-cases and design goals.
 
 ## Curriculums & Reference Projects
 
+- [BrandPeng/Langchain1.0-Langgraph1.0-Learning](https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning) (Category: `learning-paths` | [`Local File`](../../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md))
 - [github/roadmap](https://github.com/github/roadmap) (Category: `learning-paths` | [`Local File`](../../ai/resources/github-roadmap.md))
-- [didilili/ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero) (Category: `learning-paths` | [`Local File`](../../ai/rag/didilili-ai-agents-from-zero.md))
 - [scotthavird/crewai-template](https://github.com/scotthavird/crewai-template) (Category: `project-ideas` | [`Local File`](../../ai/rag/scotthavird-crewai-template.md))
 - [WebFovea: When the Model Is Right but the Click Is Wrong -- Reliable Round Trips for Vision-Based Web Agents on Live Websites](https://arxiv.org/abs/2610.03036) (Category: `learning-paths` | [`Local File`](../../ai/agents/arxiv-2610-03036.md))
 - [LangChain Community: Connect, Learn & Build AI Agents](https://www.langchain.com/community) (Category: `learning-paths` | [`Local File`](../../ai/agents/langchain-community-connect-learn-build-ai-agents.md))
@@ -101,4 +101,4 @@ This index groups resources by direct developer use-cases and design goals.
 - [Multimodal Information Fusion for Chart Understanding: A Survey of MLLMs -- Evolution, Limitations, and Cognitive Enhancement](https://arxiv.org/abs/2602.10138) (Category: `learning-paths` | [`Local File`](../../ai/rag/arxiv-2602-10138.md))
 
 ---
-*Last updated: 2026-12-11 11:54 IST*
+*Last updated: 2026-12-13 01:39 IST*

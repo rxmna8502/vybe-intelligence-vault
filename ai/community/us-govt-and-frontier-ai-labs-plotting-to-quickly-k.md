@@ -13,13 +13,14 @@ collected_at: '2026-12-11T11:33:20.554825+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:us-govt-and-frontier-ai-labs-plotting-to-quickly-k
 first_seen: '2026-12-11T11:33:20.554825+05:30'
 last_seen: '2026-12-11T11:33:20.554825+05:30'
 last_checked: '2026-12-11T11:33:20.554825+05:30'
 health_score: 100
 ---
+
 
 # US govt and frontier AI labs plotting to quickly kill off open-weight AI models
 

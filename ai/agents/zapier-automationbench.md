@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/zapier/AutomationBench
-collected_at: '2026-12-11T11:37:15.843653+05:30'
-published_at: '2026-12-11T05:43:35Z'
+collected_at: '2026-12-13T01:23:28.285837+05:30'
+published_at: '2026-12-12T01:27:01Z'
 tags:
 - agents
 - benchmark
@@ -14,17 +14,17 @@ tags:
 - reddit
 - scripts
 - workflows
-stars: 446
+stars: 447
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2026-02-23T23:53:18Z'
-pushed_at: '2026-08-04T21:42:22Z'
+pushed_at: '2026-12-12T01:40:21Z'
 resource_id: github:zapier/automationbench
-first_seen: '2026-12-11T11:37:15.843653+05:30'
-last_seen: '2026-12-11T11:37:15.843653+05:30'
-last_checked: '2026-12-11T11:37:15.843653+05:30'
+first_seen: '2026-12-13T01:23:28.285837+05:30'
+last_seen: '2026-12-13T01:23:28.285837+05:30'
+last_checked: '2026-12-13T01:23:28.285837+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates large language model (LLM) agents on realistic, multi-step business automation workflows typical of SaaS integration platforms like Zapier.
-* Provides a standardized benchmark framework designed to measure agentic execution accuracy, API interaction handling, and state management over complex enterprise tasks.
-* Implements programmatic evaluation environments in Python to rigorously test automated decision-making and tool-use capabilities in production-like scenarios.
+* Provides a standardized benchmark suite specifically designed to evaluate LLM-based AI agents on multi-step, real-world business workflows.
+* Integrates native support for Zapier's extensive ecosystem to simulate complex enterprise automation tasks and API interactions.
+* Implements execution tracking and programmatic evaluation metrics in Python to assess agent reliability and task completion accuracy.
 
 ## Why It Matters
 
@@ -43,15 +43,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: zapier
-- Stars: 446
-- Forks: 81
+- Stars: 447
+- Forks: 82
 - Language: Python
 - Topics: benchmarks, evals, llm, primeintellect
-- Last Updated: 2026-12-11T05:43:35Z
+- Last Updated: 2026-12-12T01:27:01Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2026-02-23T23:53:18Z
-- Pushed At: 2026-08-04T21:42:22Z
+- Pushed At: 2026-12-12T01:40:21Z
 
 ## Possible Use Cases
 

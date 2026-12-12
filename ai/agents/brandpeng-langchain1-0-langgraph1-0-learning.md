@@ -4,13 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning
-collected_at: '2026-12-11T11:38:20.834442+05:30'
-published_at: '2026-12-07T08:29:20Z'
+collected_at: '2026-12-13T01:24:33.289652+05:30'
+published_at: '2026-12-12T06:17:50Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 707
+stars: 708
 language: Python
 status: active
 license: MIT
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-12-13T13:19:40Z'
 pushed_at: '2026-10-07T13:16:41Z'
 resource_id: github:brandpeng/langchain1.0-langgraph1.0-learning
-first_seen: '2026-12-11T11:38:20.834442+05:30'
-last_seen: '2026-12-11T11:38:20.834442+05:30'
-last_checked: '2026-12-11T11:38:20.834442+05:30'
+first_seen: '2026-12-13T01:24:33.289652+05:30'
+last_seen: '2026-12-13T01:24:33.289652+05:30'
+last_checked: '2026-12-13T01:24:33.289652+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a comprehensive learning curriculum for LangChain 1.0 and LangGraph 1.0, focusing on advanced AI agent development paradigms.
-* Covers the complete architectural trajectory from foundational abstractions to production-ready, stateful multi-agent execution graphs in Python.
-* Integrates practical, project-based implementations demonstrating cyclic graph execution, state management, and tool integration for autonomous agents.
+* Comprehensive educational repository focused on Agent development using LangChain 1.0 and LangGraph 1.0.
+* Structured learning path spanning from foundational architectural concepts to production-ready practical projects.
+* Implemented in Python, targeting modern graph-based state management and orchestration for LLM applications.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: BrandPeng
-- Stars: 707
-- Forks: 129
+- Stars: 708
+- Forks: 130
 - Language: Python
 - Topics: agent, langchain, langgraph
-- Last Updated: 2026-12-07T08:29:20Z
+- Last Updated: 2026-12-12T06:17:50Z
 - License: MIT
 - Archived: No
 - Created At: 2025-12-13T13:19:40Z

@@ -4,22 +4,22 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ghuntley/how-to-build-a-coding-agent
-collected_at: '2026-12-11T11:36:25.710768+05:30'
-published_at: '2026-12-10T20:47:35Z'
+collected_at: '2026-12-13T01:22:38.232423+05:30'
+published_at: '2026-12-12T12:38:45Z'
 tags:
 - agents
 - github-repo
 - go
-stars: 5955
+stars: 5959
 language: Go
 status: active
 archived: false
 created_at: '2025-07-24T03:56:29Z'
-pushed_at: '2026-12-05T17:11:42Z'
+pushed_at: '2026-12-12T17:51:59Z'
 resource_id: github:ghuntley/how-to-build-a-coding-agent
-first_seen: '2026-12-11T11:36:25.710768+05:30'
-last_seen: '2026-12-11T11:36:25.710768+05:30'
-last_checked: '2026-12-11T11:36:25.710768+05:30'
+first_seen: '2026-12-13T01:22:38.232423+05:30'
+last_seen: '2026-12-13T01:22:38.232423+05:30'
+last_checked: '2026-12-13T01:22:38.232423+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive Go-based workshop framework for implementing autonomous coding agents equipped with tool-use capabilities.
-* Demonstrates architectural patterns for orchestrating Large Language Models to read, write, and execute code within development environments.
-* Implements core agentic primitives comparable to modern AI-assisted IDE extensions such as Cursor, Cline, and Windsurf.
+* Implements a workshop architecture in Go for constructing autonomous software engineering coding agents similar to Cursor and Cline.
+* Demonstrates core agentic design patterns including LLM prompt-response loops, tool execution, and context management.
+* Provides hands-on infrastructure for managing state, handling file system interactions, and executing terminal commands programmatically.
 
 ## Why It Matters
 
@@ -38,14 +38,14 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ghuntley
-- Stars: 5955
+- Stars: 5959
 - Forks: 683
 - Language: Go
 - Topics: agent, ai, cursor, tutorial, workshop
-- Last Updated: 2026-12-10T20:47:35Z
+- Last Updated: 2026-12-12T12:38:45Z
 - Archived: No
 - Created At: 2025-07-24T03:56:29Z
-- Pushed At: 2026-12-05T17:11:42Z
+- Pushed At: 2026-12-12T17:51:59Z
 
 ## Possible Use Cases
 

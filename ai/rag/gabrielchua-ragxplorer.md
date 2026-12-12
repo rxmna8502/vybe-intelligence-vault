@@ -4,14 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-11T11:35:00.511378+05:30'
+collected_at: '2026-12-13T01:21:13.139454+05:30'
 published_at: '2026-12-09T18:09:52Z'
 tags:
 - github-repo
-- hackernews
 - jupyter notebook
 - rag
-- workflows
 stars: 1221
 language: Jupyter Notebook
 status: active
@@ -20,9 +18,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-11T11:35:00.511378+05:30'
-last_seen: '2026-12-11T11:35:00.511378+05:30'
-last_checked: '2026-12-11T11:35:00.511378+05:30'
+first_seen: '2026-12-13T01:21:13.139454+05:30'
+last_seen: '2026-12-13T01:21:13.139454+05:30'
+last_checked: '2026-12-13T01:21:13.139454+05:30'
 health_score: 100
 ---
 
@@ -30,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides interactive visualization of Retrieval-Augmented Generation (RAG) vector spaces and document embeddings using Streamlit.
-* Utilizes dimensionality reduction techniques to map high-dimensional semantic spaces into navigable 2D/3D plots.
-* Integrates with Python-based LLM workflows to analyze document chunking, retrieval accuracy, and embedding distributions.
+* Integrates Streamlit and Jupyter Notebooks to provide an interactive visualization interface for Retrieval-Augmented Generation (RAG) vector embeddings.
+* Facilitates semantic space inspection, enabling developers to debug retrieval mechanics and analyze document-query alignment.
+* Open-source Python tool designed to map high-dimensional data points for improved transparency in LLM knowledge retrieval pipelines.
 
 ## Why It Matters
 

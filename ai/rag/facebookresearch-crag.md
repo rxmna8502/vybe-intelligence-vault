@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-11T11:35:35.785952+05:30'
+collected_at: '2026-12-13T01:21:48.189332+05:30'
 published_at: '2026-12-03T14:24:58Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-11T11:35:35.785952+05:30'
-last_seen: '2026-12-11T11:35:35.785952+05:30'
-last_checked: '2026-12-11T11:35:35.785952+05:30'
+first_seen: '2026-12-13T01:21:48.189332+05:30'
+last_seen: '2026-12-13T01:21:48.189332+05:30'
+last_checked: '2026-12-13T01:21:48.189332+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems across diverse knowledge domains.
-* Provides standardized datasets and testing harnesses to rigorously measure the retrieval accuracy, hallucination rates, and generation quality of language models.
-* Utilizes Jupyter Notebook environments to facilitate reproducible benchmarking, data analysis, and experimentation for advanced RAG architectures.
+* Provides a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems to measure factual accuracy and robustness.
+* Includes standardized datasets and evaluation metrics that simulate real-world, dynamic web search conditions and complex knowledge retrieval tasks.
+* Facilitates rigorous benchmarking of LLM hallucination mitigation, retrieval precision, and answer generation quality across diverse domains.
 
 ## Why It Matters
 

@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-11T11:34:40.514818+05:30'
-published_at: '2026-12-10T02:36:56Z'
+collected_at: '2026-12-13T01:20:53.588967+05:30'
+published_at: '2026-12-12T05:52:39Z'
 tags:
 - agents
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2017-07-13T19:46:01Z'
 pushed_at: '2026-12-09T18:48:07Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-11T11:34:40.514818+05:30'
-last_seen: '2026-12-11T11:34:40.514818+05:30'
-last_checked: '2026-12-11T11:34:40.514818+05:30'
+first_seen: '2026-12-13T01:20:53.588967+05:30'
+last_seen: '2026-12-13T01:20:53.588967+05:30'
+last_checked: '2026-12-13T01:20:53.588967+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides platform-agnostic, hands-on Python tutorials (Colab, Kaggle, Binder, Jupyter) featuring automated lesson grading.
-* Covers advanced MLOps and regulatory topics, including EU AI Act conformity evidence, model validation, and risk management.
-* Implements cutting-edge AI architectures such as RAG, AI agents with Model Context Protocol (MCP), and MuJoCo-based humanoid robotics simulations.
+* Provides free, portable, and autograded hands-on AI tutorials executable across multiple environments including Google Colab, Kaggle, Binder, GitHub Codespaces, and local Jupyter instances.
+* Covers advanced MLOps and responsible AI domains such as EU AI Act conformity evidence generation, model risk validation, and predictive maintenance.
+* Implements complex applied architectures including document extraction pipelines, Retrieval-Augmented Generation (RAG), autonomous AI agents utilizing Model Context Protocol (MCP), and MuJoCo-based humanoid robotics simulation.
 
 ## Why It Matters
 
@@ -44,7 +44,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 1616
 - Language: Python
 - Topics: ai-agents, ai-governance, artificial-intelligence, autograding, deep-learning, document-ai, eu-ai-act, google-colab, humanoid-robotics, jupyter-notebook, machine-learning, mlops, model-risk-management, mujoco, online-course, predictive-maintenance, python, rag, responsible-ai, synapsa
-- Last Updated: 2026-12-10T02:36:56Z
+- Last Updated: 2026-12-12T05:52:39Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2017-07-13T19:46:01Z

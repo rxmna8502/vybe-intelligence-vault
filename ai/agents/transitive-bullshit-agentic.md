@@ -4,14 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/transitive-bullshit/agentic
-collected_at: '2026-12-11T11:38:05.939164+05:30'
-published_at: '2026-12-11T04:47:18Z'
+collected_at: '2026-12-13T01:24:18.241843+05:30'
+published_at: '2026-12-12T10:34:52Z'
 tags:
 - agents
 - github-repo
 - openai
 - typescript
-- workflows
 stars: 18075
 language: TypeScript
 status: active
@@ -20,9 +19,9 @@ archived: true
 created_at: '2022-12-03T00:05:09Z'
 pushed_at: '2026-02-11T04:50:03Z'
 resource_id: github:transitive-bullshit/agentic
-first_seen: '2026-12-11T11:38:05.939164+05:30'
-last_seen: '2026-12-11T11:38:05.939164+05:30'
-last_checked: '2026-12-11T11:38:05.939164+05:30'
+first_seen: '2026-12-13T01:24:18.241843+05:30'
+last_seen: '2026-12-13T01:24:18.241843+05:30'
+last_checked: '2026-12-13T01:24:18.241843+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Bridges standard programmatic APIs and the Model Context Protocol (MCP) to enable instant monetization and LLM tool integration.
-* Written in TypeScript and designed natively for AI agent ecosystems, LLMs, and OpenAI-based architectures.
-* Facilitates automated, pay-per-use execution of external capabilities directly within agentic workflows.
+* Facilitates the instantaneous monetization of application programming interfaces by exposing them as paid Model Context Protocol (MCP) servers for large language models and autonomous agents.
+* Built using TypeScript, natively integrating with modern LLM ecosystems and OpenAI-driven agent architectures to handle service discovery and invocation dynamically.
+* Implements a streamlined mediation layer that bridges standard API endpoints with decentralized agentic payment and execution protocols.
 
 ## Why It Matters
 
@@ -45,7 +44,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 2194
 - Language: TypeScript
 - Topics: agents, ai, llms, openai
-- Last Updated: 2026-12-11T04:47:18Z
+- Last Updated: 2026-12-12T10:34:52Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2022-12-03T00:05:09Z

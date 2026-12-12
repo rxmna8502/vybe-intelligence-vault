@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/microsoft/promptflow-rag-project-template
-collected_at: '2026-12-11T11:34:50.637506+05:30'
+collected_at: '2026-12-13T01:21:03.175330+05:30'
 published_at: '2026-11-10T13:51:41Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: true
 created_at: '2023-12-14T01:47:16Z'
 pushed_at: '2024-09-06T22:11:58Z'
 resource_id: github:microsoft/promptflow-rag-project-template
-first_seen: '2026-12-11T11:34:50.637506+05:30'
-last_seen: '2026-12-11T11:34:50.637506+05:30'
-last_checked: '2026-12-11T11:34:50.637506+05:30'
+first_seen: '2026-12-13T01:21:03.175330+05:30'
+last_seen: '2026-12-13T01:21:03.175330+05:30'
+last_checked: '2026-12-13T01:21:03.175330+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an end-to-end Retrieval-Augmented Generation (RAG) lifecycle using Microsoft Promptflow for development, experimentation, evaluation, and deployment.
+* Implements an end-to-end Retrieval-Augmented Generation (RAG) pipeline utilizing Microsoft Promptflow for development, experimentation, evaluation, and deployment.
 * Integrates multiple enterprise-grade data stores and search backends, including Azure AI Search, Azure Cosmos DB, and PostgreSQL.
-* Utilizes Jupyter Notebooks to orchestrate and demonstrate iterative prompt engineering and RAG pipeline evaluation workflows.
+* Provides a complete Jupyter Notebook-based workflow for rapid prototyping, pipeline orchestration, and quantitative evaluation of LLM generation quality.
 
 ## Why It Matters
 

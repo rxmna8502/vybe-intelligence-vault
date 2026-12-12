@@ -4,25 +4,25 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/davila7/claude-code-templates
-collected_at: '2026-12-11T11:38:00.879710+05:30'
-published_at: '2026-12-11T06:03:55Z'
+collected_at: '2026-12-13T01:24:13.265900+05:30'
+published_at: '2026-12-12T18:37:30Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - python
 - workflows
-stars: 34959
+stars: 34973
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2025-07-04T01:26:26Z'
-pushed_at: '2026-12-11T03:11:44Z'
+pushed_at: '2026-12-12T16:33:57Z'
 resource_id: github:davila7/claude-code-templates
-first_seen: '2026-12-11T11:38:00.879710+05:30'
-last_seen: '2026-12-11T11:38:00.879710+05:30'
-last_checked: '2026-12-11T11:38:00.879710+05:30'
+first_seen: '2026-12-13T01:24:13.265900+05:30'
+last_seen: '2026-12-13T01:24:13.265900+05:30'
+last_checked: '2026-12-13T01:24:13.265900+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an open-source registry and command-line interface for managing modular Claude Code components, including agents, commands, skills, and hooks.
-* Facilitates the integration of Model Context Protocol (MCP) servers, custom settings, and system modifications within AI agent workflows.
-* Written in Python to streamline the discovery, installation, and deployment of Anthropic Claude Code plugins and templates.
+* Functions as an open-source registry and CLI tool for managing modular Claude Code components, including agents, custom commands, skills, and hooks.
+* Supports extensibility of AI workflows through integration with Model Context Protocol (MCP) servers, settings management, and system modifications.
+* Implements a Python-based architecture designed for discovering, sharing, and deploying reusable Anthropic Claude ecosystem templates.
 
 ## Why It Matters
 
@@ -41,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: davila7
-- Stars: 34959
-- Forks: 4362
+- Stars: 34973
+- Forks: 4359
 - Language: Python
 - Topics: agent-skills, ai-agents, anthropic, anthropic-claude, claude, claude-code, claude-code-plugins, cli, mcp, registry
-- Last Updated: 2026-12-11T06:03:55Z
+- Last Updated: 2026-12-12T18:37:30Z
 - License: MIT
 - Archived: No
 - Created At: 2025-07-04T01:26:26Z
-- Pushed At: 2026-12-11T03:11:44Z
+- Pushed At: 2026-12-12T16:33:57Z
 
 ## Possible Use Cases
 

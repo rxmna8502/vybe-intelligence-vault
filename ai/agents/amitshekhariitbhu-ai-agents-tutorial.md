@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/amitshekhariitbhu/ai-agents-tutorial
-collected_at: '2026-12-11T11:36:25.613717+05:30'
+collected_at: '2026-12-13T01:22:38.234500+05:30'
 published_at: '2026-12-07T04:10:45Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-07-02T04:58:22Z'
 pushed_at: '2026-12-11T03:25:09Z'
 resource_id: github:amitshekhariitbhu/ai-agents-tutorial
-first_seen: '2026-12-11T11:36:25.613717+05:30'
-last_seen: '2026-12-11T11:36:25.613717+05:30'
-last_checked: '2026-12-11T11:36:25.613717+05:30'
+first_seen: '2026-12-13T01:22:38.234500+05:30'
+last_seen: '2026-12-13T01:22:38.234500+05:30'
+last_checked: '2026-12-13T01:22:38.234500+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive educational roadmap covering foundational AI agent concepts, starting from basic function calling and extending to complex autonomous agent loops.
-* Advanced architectural implementations including multi-agent orchestration frameworks and collaborative system designs.
-* Dedicated focus on engineering practices such as rigorous agent evaluation methodologies and tool-calling mechanics.
+* Provides a comprehensive, step-by-step curriculum covering foundational AI agent concepts including function calling, core execution loops, and harness engineering.
+* Explores advanced architectural patterns such as multi-agent systems and complex orchestration frameworks.
+* Includes dedicated modules for rigorous agent evaluation and tool-calling implementation strategies.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: amitshekhariitbhu
 - Stars: 235
-- Forks: 56
+- Forks: 57
 - Language: Unknown
 - Topics: agent-evaluation, agent-loop, agent-orchestration, ai-agent, ai-agent-tutorial, ai-agents, harness-engineering, multi-agent-systems, tool-calling-agent
 - Last Updated: 2026-12-07T04:10:45Z

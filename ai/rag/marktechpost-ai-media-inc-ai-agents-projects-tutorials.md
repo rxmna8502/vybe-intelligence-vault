@@ -4,24 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials
-collected_at: '2026-12-11T11:36:20.653208+05:30'
-published_at: '2026-12-06T18:27:24Z'
+collected_at: '2026-12-13T01:22:33.254647+05:30'
+published_at: '2026-12-11T22:38:06Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - rag
 - workflows
-stars: 2955
+stars: 2956
 language: Jupyter Notebook
 status: active
 archived: false
 created_at: '2025-05-15T09:00:54Z'
 pushed_at: '2026-11-06T23:04:28Z'
 resource_id: github:marktechpost-ai-media-inc/ai-agents-projects-tutorials
-first_seen: '2026-12-11T11:36:20.653208+05:30'
-last_seen: '2026-12-11T11:36:20.653208+05:30'
-last_checked: '2026-12-11T11:36:20.653208+05:30'
+first_seen: '2026-12-13T01:22:33.254647+05:30'
+last_seen: '2026-12-13T01:22:33.254647+05:30'
+last_checked: '2026-12-13T01:22:33.254647+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements multi-agent orchestration frameworks focusing on autonomous collaboration, task delegation, and role-based specialization.
-* Incorporates advanced reasoning loops utilizing iterative planning, reflection mechanisms, and dynamic prompt engineering.
-* Integrates persistent memory architectures and retrieval-augmented generation (RAG) pipelines for context-aware execution.
+* Implements architectures for multi-agent systems featuring specialized agent coordination and communication patterns.
+* Incorporates persistent memory management strategies to maintain state across iterative reasoning loops.
+* Utilizes advanced planning frameworks and agentic retrieval-augmented generation (RAG) for dynamic task execution.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: MARKTECHPOST-AI-MEDIA-INC
-- Stars: 2955
+- Stars: 2956
 - Forks: 615
 - Language: Jupyter Notebook
 - Topics: agent-skills, agentic-ai, agentic-ai-development, agentic-coding, agentic-engineering, agentic-framework, agentic-rag, agentic-workflow, ai, aiagent, aiagents
-- Last Updated: 2026-12-06T18:27:24Z
+- Last Updated: 2026-12-11T22:38:06Z
 - Archived: No
 - Created At: 2025-05-15T09:00:54Z
 - Pushed At: 2026-11-06T23:04:28Z

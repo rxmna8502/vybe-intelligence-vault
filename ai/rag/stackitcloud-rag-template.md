@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/stackitcloud/rag-template
-collected_at: '2026-12-11T11:34:50.613816+05:30'
+collected_at: '2026-12-13T01:21:03.232465+05:30'
 published_at: '2026-12-10T09:43:43Z'
 tags:
 - github-repo
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-01-16T12:14:53Z'
 pushed_at: '2026-12-06T00:29:19Z'
 resource_id: github:stackitcloud/rag-template
-first_seen: '2026-12-11T11:34:50.613816+05:30'
-last_seen: '2026-12-11T11:34:50.613816+05:30'
-last_checked: '2026-12-11T11:34:50.613816+05:30'
+first_seen: '2026-12-13T01:21:03.232465+05:30'
+last_seen: '2026-12-13T01:21:03.232465+05:30'
+last_checked: '2026-12-13T01:21:03.232465+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) architecture for AI chatbots and document management utilizing vector search.
-* Built with Python and FastAPI to provide a robust, high-performance RESTful API backend.
-* Containerized and orchestratable via Docker and Kubernetes, supporting local LLM inference through Ollama.
+* Implements a Retrieval-Augmented Generation (RAG) architecture combining vector search with Large Language Models for AI chatbots and document management.
+* Provides a FastAPI-based backend API for handling queries, document ingestion, and context retrieval.
+* Containerized with Docker and configured for Kubernetes deployment, supporting local inference runtimes like Ollama.
 
 ## Why It Matters
 

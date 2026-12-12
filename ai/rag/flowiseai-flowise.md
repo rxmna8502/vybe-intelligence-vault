@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FlowiseAI/Flowise
-collected_at: '2026-12-08T21:15:52.553527+05:30'
-published_at: '2026-12-08T13:20:39Z'
+collected_at: '2026-12-13T01:23:53.306263+05:30'
+published_at: '2026-12-12T12:31:53Z'
 tags:
 - agents
 - frontend_ui
@@ -15,7 +15,7 @@ tags:
 - scripts
 - typescript
 - workflows
-stars: 55606
+stars: 55613
 language: TypeScript
 status: active
 license: NOASSERTION
@@ -23,9 +23,9 @@ archived: true
 created_at: '2023-03-31T12:23:09Z'
 pushed_at: '2026-08-13T12:38:19Z'
 resource_id: github:flowiseai/flowise
-first_seen: '2026-12-08T21:15:52.553527+05:30'
-last_seen: '2026-12-08T21:15:52.553527+05:30'
-last_checked: '2026-12-08T21:15:52.553527+05:30'
+first_seen: '2026-12-13T01:23:53.306263+05:30'
+last_seen: '2026-12-13T01:23:53.306263+05:30'
+last_checked: '2026-12-13T01:23:53.306263+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a low-code, visual interface built with React and TypeScript for orchestrating Large Language Model (LLM) workflows and multi-agent systems.
-* Integrates natively with LangChain to abstract complex programmatic chains, memory management, and prompt engineering into modular UI components.
-* Facilitates rapid deployment of customized retrieval-augmented generation (RAG) pipelines, chat applications, and autonomous agentic workflows.
+* Provides a low-code, visual drag-and-drop interface built with React and TypeScript for orchestrating Large Language Model (LLM) workflows and multi-agent systems.
+* Integrates natively with LangChain to abstract complex programmatic abstractions into modular, node-based components for Retrieval-Augmented Generation (RAG) and chat architectures.
+* Enables rapid deployment of automated, agentic pipelines supporting state management, tool execution, and extensibility across diverse LLM providers.
 
 ## Why It Matters
 
@@ -44,11 +44,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: FlowiseAI
-- Stars: 55606
-- Forks: 25080
+- Stars: 55613
+- Forks: 25082
 - Language: TypeScript
 - Topics: agentic-ai, agentic-workflow, agents, artificial-intelligence, chatbot, chatgpt, javascript, langchain, large-language-models, low-code, multiagent-systems, no-code, openai, rag, react, typescript, workflow-automation
-- Last Updated: 2026-12-08T13:20:39Z
+- Last Updated: 2026-12-12T12:31:53Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2023-03-31T12:23:09Z

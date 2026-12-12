@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/docker/compose-for-agents
-collected_at: '2026-12-05T04:56:48.150409+05:30'
-published_at: '2026-12-04T20:34:07Z'
+collected_at: '2026-12-13T01:22:53.259377+05:30'
+published_at: '2026-12-08T23:43:32Z'
 tags:
 - agents
 - github-repo
@@ -15,7 +15,7 @@ tags:
 - reddit
 - typescript
 - workflows
-stars: 1083
+stars: 1084
 language: TypeScript
 status: active
 license: Apache-2.0
@@ -23,9 +23,9 @@ archived: false
 created_at: '2025-05-09T09:20:04Z'
 pushed_at: '2026-10-23T20:09:28Z'
 resource_id: github:docker/compose-for-agents
-first_seen: '2026-12-05T04:56:48.150409+05:30'
-last_seen: '2026-12-05T04:56:48.150409+05:30'
-last_checked: '2026-12-05T04:56:48.150409+05:30'
+first_seen: '2026-12-13T01:22:53.259377+05:30'
+last_seen: '2026-12-13T01:22:53.259377+05:30'
+last_checked: '2026-12-13T01:22:53.259377+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Orchestrates multi-container AI agent workflows, open-source LLMs, tools, and runtimes natively using Docker Compose.
-* Provides ready-to-use self-hosted infrastructure examples integrating tools like `llama.cpp` and `openai-gym`.
-* Written in TypeScript with a focus on containerized agentic development and deployment patterns.
+* Orchestrates open-source LLMs, agent runtimes, and execution tools within containerized environments using Docker Compose.
+* Provides production-ready configuration examples for self-hosted AI agent architectures and complex agentic workflows.
+* Integrates foundational components like llama.cpp and OpenAI Gym to standardize local AI infrastructure deployment.
 
 ## Why It Matters
 
@@ -44,11 +44,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: docker
-- Stars: 1083
-- Forks: 486
+- Stars: 1084
+- Forks: 487
 - Language: TypeScript
 - Topics: agentic-workflows, ai-agents, docker, docker-compose, examples, large-language-models, llama-cpp, openai-gym, self-hosted
-- Last Updated: 2026-12-04T20:34:07Z
+- Last Updated: 2026-12-08T23:43:32Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-05-09T09:20:04Z

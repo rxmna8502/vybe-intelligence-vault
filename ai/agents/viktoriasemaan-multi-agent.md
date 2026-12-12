@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/viktoriasemaan/multi-agent
-collected_at: '2026-12-11T11:36:50.822492+05:30'
+collected_at: '2026-12-13T01:23:03.252447+05:30'
 published_at: '2026-11-22T08:45:39Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-01-26T19:36:33Z'
 pushed_at: '2025-02-14T23:29:55Z'
 resource_id: github:viktoriasemaan/multi-agent
-first_seen: '2026-12-11T11:36:50.822492+05:30'
-last_seen: '2026-12-11T11:36:50.822492+05:30'
-last_checked: '2026-12-11T11:36:50.822492+05:30'
+first_seen: '2026-12-13T01:23:03.252447+05:30'
+last_seen: '2026-12-13T01:23:03.252447+05:30'
+last_checked: '2026-12-13T01:23:03.252447+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,7 @@ health_score: 100
 
 ## Summary
 
-* Implements interactive Jupyter Notebooks demonstrating various architectural patterns for AI multi-agent systems and collaborative workflows.
-* Provides practical code examples showcasing autonomous agent communication, task decomposition, and orchestration strategies.
-* Serves as an educational repository for designing and testing decentralized or hierarchical LLM-based agent networks.
+* Provides executable Jupyter Notebook implementations demonstrating collaborative AI multi-agent workflows and
 
 ## Why It Matters
 

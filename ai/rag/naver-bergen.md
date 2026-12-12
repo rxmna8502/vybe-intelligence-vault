@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/naver/bergen
-collected_at: '2026-12-11T11:35:35.625057+05:30'
-published_at: '2026-12-09T11:38:36Z'
+collected_at: '2026-12-13T01:21:48.265167+05:30'
+published_at: '2026-12-11T06:13:47Z'
 tags:
 - benchmark
 - github-repo
 - jupyter notebook
 - rag
 - reddit
-- workflows
-stars: 284
+stars: 285
 language: Jupyter Notebook
 status: active
 license: NOASSERTION
@@ -21,9 +20,9 @@ archived: false
 created_at: '2024-05-09T14:13:44Z'
 pushed_at: '2026-07-14T11:04:39Z'
 resource_id: github:naver/bergen
-first_seen: '2026-12-11T11:35:35.625057+05:30'
-last_seen: '2026-12-11T11:35:35.625057+05:30'
-last_checked: '2026-12-11T11:35:35.625057+05:30'
+first_seen: '2026-12-13T01:21:48.265167+05:30'
+last_seen: '2026-12-13T01:21:48.265167+05:30'
+last_checked: '2026-12-13T01:21:48.265167+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,8 @@ health_score: 100
 
 ## Summary
 
-* Provides a specialized benchmarking framework for evaluating Retrieval-Augmented Generation (RAG) pipelines across diverse retrieval and generation components.
-* Integrates modular assessment workflows to measure the performance and accuracy of Large Language Models (LLMs) combined with external data augmentation.
-* Utilizes a Jupyter Notebook-based architecture to facilitate customizable experimentation and analysis of information retrieval strategies.
+* Provides a specialized benchmarking framework designed specifically for evaluating Retrieval-Augmented Generation (RAG) pipelines.
+* Implements modular testing protocols for both
 
 ## Why It Matters
 
@@ -42,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: naver
-- Stars: 284
+- Stars: 285
 - Forks: 34
 - Language: Jupyter Notebook
 - Topics: augmentation, generation, llms, rag, retrieval
-- Last Updated: 2026-12-09T11:38:36Z
+- Last Updated: 2026-12-11T06:13:47Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-05-09T14:13:44Z

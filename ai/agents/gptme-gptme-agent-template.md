@@ -4,24 +4,26 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gptme/gptme-agent-template
-collected_at: '2026-12-11T11:37:40.839010+05:30'
+collected_at: '2026-12-13T01:23:53.296441+05:30'
 published_at: '2026-12-10T20:30:08Z'
 tags:
 - agents
 - anthropic
 - github-repo
+- hackernews
 - python
 - scripts
+- workflows
 stars: 59
 language: Python
 status: active
 archived: false
 created_at: '2024-11-21T09:16:40Z'
-pushed_at: '2026-12-09T03:34:29Z'
+pushed_at: '2026-12-11T17:28:14Z'
 resource_id: github:gptme/gptme-agent-template
-first_seen: '2026-12-11T11:37:40.839010+05:30'
-last_seen: '2026-12-11T11:37:40.839010+05:30'
-last_checked: '2026-12-11T11:37:40.839010+05:30'
+first_seen: '2026-12-13T01:23:53.296441+05:30'
+last_seen: '2026-12-13T01:23:53.296441+05:30'
+last_checked: '2026-12-13T01:23:53.296441+05:30'
 health_score: 100
 ---
 
@@ -29,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized workspace template for deploying persistent, autonomous AI agents capable of software development, research, and system automation via `gptme`.
-* Incorporates state management features to support long-running agent execution, persistent memory retention, and iterative self-improvement across sessions.
-* Integrates native capabilities for local execution environments, enabling programmatic tool use, computer interaction, and multi-agent coordination.
+* Provides a persistent workspace template for deploying autonomous, stateful agents via the `gptme` ecosystem.
+* Supports complex automation workflows including software development, continuous learning, and multi-domain computer use.
+* Integrates native support for advanced LLM backends (such as Claude and Codex) to execute multi-step technical tasks.
 
 ## Why It Matters
 
@@ -47,7 +49,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Last Updated: 2026-12-10T20:30:08Z
 - Archived: No
 - Created At: 2024-11-21T09:16:40Z
-- Pushed At: 2026-12-09T03:34:29Z
+- Pushed At: 2026-12-11T17:28:14Z
 
 ## Possible Use Cases
 

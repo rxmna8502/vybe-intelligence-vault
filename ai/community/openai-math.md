@@ -1,35 +1,34 @@
 ---
-title: 'OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]'
+title: OpenAI proves the abc conjecture [pdf]
 category: ai/community
 source_type: hackernews
 source_name: Hacker News AI
 source_url: https://github.com/openai/math
-hn_url: https://news.ycombinator.com/item?id=50769342
-score: 241
-author: xhevahir
-comments_count: 151
-published_at: '2026-12-05T07:26:13+05:30'
-collected_at: '2026-12-05T22:53:01.884994+05:30'
+hn_url: https://news.ycombinator.com/item?id=50867875
+score: 255
+author: asdfologist
+comments_count: 218
+published_at: '2026-12-12T23:41:14+05:30'
+collected_at: '2026-12-13T01:19:49.755779+05:30'
 tags:
 - ai
 - hackernews
 - openai
 - paper
-status: inactive
+status: active
 resource_id: github:openai/math
 first_seen: '2026-10-07T05:26:27.198543+05:30'
-last_seen: '2026-12-05T22:53:01.884994+05:30'
-last_checked: '2026-12-05T22:53:01.884994+05:30'
+last_seen: '2026-12-13T01:19:49.755779+05:30'
+last_checked: '2026-12-13T01:19:49.755779+05:30'
 health_score: 100
 ---
 
-
-# OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]
+# OpenAI proves the abc conjecture [pdf]
 
 ## Summary
 
-Hacker News story by xhevahir. Score: 241, Comments: 151.
-Original Link: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+Hacker News story by asdfologist. Score: 255, Comments: 218.
+Original Link: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf
 
 ## Why It Matters
 
@@ -37,10 +36,10 @@ This is a trending discussion or resource collected from the Hacker News communi
 
 ## Discussion Details
 
-- Author: xhevahir
-- Score: 241 Upvotes
-- Comments: 151 Discussions
-- Hacker News Link: https://news.ycombinator.com/item?id=50769342
+- Author: asdfologist
+- Score: 255 Upvotes
+- Comments: 218 Discussions
+- Hacker News Link: https://news.ycombinator.com/item?id=50867875
 - Original Article: https://github.com/openai/math
 
 ## Implementation Notes

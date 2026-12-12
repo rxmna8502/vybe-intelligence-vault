@@ -14,13 +14,14 @@ tags:
 - ai
 - benchmark
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:show-hn-cekura-benchmarking-emotional-intelligence
 first_seen: '2026-12-11T11:33:23.270769+05:30'
 last_seen: '2026-12-11T11:33:23.270769+05:30'
 last_checked: '2026-12-11T11:33:23.270769+05:30'
 health_score: 100
 ---
+
 
 # Show HN: Cekura – Benchmarking emotional intelligence in voice AI
 

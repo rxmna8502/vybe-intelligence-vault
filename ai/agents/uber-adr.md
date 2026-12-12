@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/uber/ADR
-collected_at: '2026-12-11T11:37:10.840252+05:30'
-published_at: '2026-12-11T02:05:11Z'
+collected_at: '2026-12-13T01:23:23.301478+05:30'
+published_at: '2026-12-11T21:16:20Z'
 tags:
 - agents
 - anthropic
@@ -22,9 +22,9 @@ archived: false
 created_at: '2026-04-19T18:01:42Z'
 pushed_at: '2026-12-08T21:20:14Z'
 resource_id: github:uber/adr
-first_seen: '2026-12-11T11:37:10.840252+05:30'
-last_seen: '2026-12-11T11:37:10.840252+05:30'
-last_checked: '2026-12-11T11:37:10.840252+05:30'
+first_seen: '2026-12-13T01:23:23.301478+05:30'
+last_seen: '2026-12-13T01:23:23.301478+05:30'
+last_checked: '2026-12-13T01:23:23.301478+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides enterprise-grade observability, security benchmarking, and threat detection specifically designed to secure autonomous AI agents.
-* Integrates natively with modern LLM workflows and protocols, supporting ecosystems like Anthropic Claude, Codex, Cursor, and the Model Context Protocol (MCP).
-* Mitigates critical agent vulnerabilities including prompt injection and unauthorized context manipulation in production environments.
+* Provides enterprise-grade observability and runtime threat detection for autonomous AI agents and Model Context Protocol (MCP) interactions.
+* Implements specialized security benchmarking to evaluate agent resilience against prompt injection and sophisticated LLM exploit vectors.
+* Integrates directly into production AI workflows (including deployment at Uber) to monitor and secure multi-agent systems and coding assistants.
 
 ## Why It Matters
 
@@ -44,10 +44,10 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: uber
 - Stars: 2175
-- Forks: 235
+- Forks: 236
 - Language: Python
 - Topics: agent-security, ai-agents, ai-security, benchmark, claude, claude-code, codex, cursor, llm-security, mcp, model-context-protocol, prompt-injection, threat-detection
-- Last Updated: 2026-12-11T02:05:11Z
+- Last Updated: 2026-12-11T21:16:20Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-19T18:01:42Z

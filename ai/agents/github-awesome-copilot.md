@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/github/awesome-copilot
-collected_at: '2026-12-11T11:36:10.702402+05:30'
-published_at: '2026-12-11T05:39:27Z'
+collected_at: '2026-12-13T01:22:23.206719+05:30'
+published_at: '2026-12-12T19:00:46Z'
 tags:
 - agents
 - github-repo
 - javascript
 - workflows
-stars: 42028
+stars: 42070
 language: JavaScript
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-06-11T16:57:39Z'
 pushed_at: '2026-12-11T05:31:51Z'
 resource_id: github:github/awesome-copilot
-first_seen: '2026-12-11T11:36:10.702402+05:30'
-last_seen: '2026-12-11T11:36:10.702402+05:30'
-last_checked: '2026-12-11T11:36:10.702402+05:30'
+first_seen: '2026-12-13T01:22:23.206719+05:30'
+last_seen: '2026-12-13T01:22:23.206719+05:30'
+last_checked: '2026-12-13T01:22:23.206719+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated community repository containing custom instructions, agents, skills, and configurations designed to extend GitHub Copilot functionality.
-* Focuses on prompt engineering methodologies, custom agent architectures, and workflow optimizations for AI-assisted software development.
-* Open-source resource with over 42,000 stars, serving as a centralized hub for community-contributed extensions and hacktoberfest contributions.
+* Curated repository of community-contributed configurations, custom agents, and prompt engineering strategies designed to optimize GitHub Copilot workflows.
+* Extensible framework supporting specialized agent skills and developer instructions for context-aware code generation.
+* Collaborative ecosystem utilizing JavaScript-based tooling and community contributions to expand native AI coding assistant capabilities.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: github
-- Stars: 42028
-- Forks: 5541
+- Stars: 42070
+- Forks: 5562
 - Language: JavaScript
 - Topics: agent-skills, agents, ai, awesome, custom-agents, github-copilot, hacktoberfest, prompt-engineering
-- Last Updated: 2026-12-11T05:39:27Z
+- Last Updated: 2026-12-12T19:00:46Z
 - License: MIT
 - Archived: No
 - Created At: 2025-06-11T16:57:39Z

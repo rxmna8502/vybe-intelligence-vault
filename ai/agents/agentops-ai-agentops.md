@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AgentOps-AI/agentops
-collected_at: '2026-12-11T11:38:35.992391+05:30'
-published_at: '2026-12-11T03:42:53Z'
+collected_at: '2026-12-13T01:24:48.377876+05:30'
+published_at: '2026-12-11T19:32:12Z'
 tags:
 - agents
 - anthropic
@@ -16,7 +16,7 @@ tags:
 - models
 - openai
 - python
-stars: 6001
+stars: 6002
 language: Python
 status: active
 license: MIT
@@ -24,9 +24,9 @@ archived: false
 created_at: '2023-08-15T23:26:23Z'
 pushed_at: '2026-06-25T08:25:03Z'
 resource_id: github:agentops-ai/agentops
-first_seen: '2026-12-11T11:38:35.992391+05:30'
-last_seen: '2026-12-11T11:38:35.992391+05:30'
-last_checked: '2026-12-11T11:38:35.992391+05:30'
+first_seen: '2026-12-13T01:24:48.377876+05:30'
+last_seen: '2026-12-13T01:24:48.377876+05:30'
+last_checked: '2026-12-13T01:24:48.377876+05:30'
 health_score: 100
 ---
 
@@ -34,9 +34,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a Python SDK for comprehensive AI agent monitoring, telemetry, and execution tracing.
-* Features integrated LLM cost tracking, latency measurement, and performance benchmarking metrics.
-* Offers native integration with major agent frameworks and model providers including CrewAI, LangChain, AutoGen, and OpenAI.
+* Provides a Python SDK for comprehensive AI agent monitoring, real-time LLM cost tracking, and performance benchmarking.
+* Integrates natively with major agent frameworks and LLMs, including CrewAI, LangChain, AutoGen, and the OpenAI Agents SDK.
+* Supports advanced agent evaluation metrics, session recording, and automated test diagnostics for production deployments.
 
 ## Why It Matters
 
@@ -45,11 +45,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: AgentOps-AI
-- Stars: 6001
-- Forks: 666
+- Stars: 6002
+- Forks: 668
 - Language: Python
 - Topics: agent, agentops, agents-sdk, ai, anthropic, autogen, cost-estimation, crewai, evals, evaluation-metrics, groq, langchain, llm, mistral, ollama, openai, openai-agents
-- Last Updated: 2026-12-11T03:42:53Z
+- Last Updated: 2026-12-11T19:32:12Z
 - License: MIT
 - Archived: No
 - Created At: 2023-08-15T23:26:23Z

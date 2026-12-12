@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow
-collected_at: '2026-12-11T11:34:30.526848+05:30'
+collected_at: '2026-12-13T01:20:43.133861+05:30'
 published_at: '2025-09-16T07:09:35Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-12-13T09:33:23Z'
 pushed_at: '2025-02-06T08:58:10Z'
 resource_id: github:icensraghomework/icensraghomework-classroom01-rag2-hw02_workflow
-first_seen: '2026-12-11T11:34:30.526848+05:30'
-last_seen: '2026-12-11T11:34:30.526848+05:30'
-last_checked: '2026-12-11T11:34:30.526848+05:30'
+first_seen: '2026-12-13T01:20:43.133861+05:30'
+last_seen: '2026-12-13T01:20:43.133861+05:30'
+last_checked: '2026-12-13T01:20:43.133861+05:30'
 health_score: 100
 ---
 
@@ -28,7 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an educational assignment workflow focused on Retrieval-Augmented Generation (RAG)
+* Implements a Retrieval-Augmented Generation (RAG) workflow as part of an educational assignment repository.
+* Built using Python to process document retrieval and language model generation tasks.
+* Structured via GitHub Classroom for automated student submission and workflow management.
 
 ## Why It Matters
 

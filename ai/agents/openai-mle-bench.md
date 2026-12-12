@@ -4,12 +4,11 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/openai/mle-bench
-collected_at: '2026-12-11T11:37:15.803231+05:30'
+collected_at: '2026-12-13T01:23:28.251651+05:30'
 published_at: '2026-12-10T16:12:18Z'
 tags:
 - agents
 - benchmark
-- dataset
 - github-repo
 - openai
 - python
@@ -22,9 +21,9 @@ archived: false
 created_at: '2024-10-08T17:07:40Z'
 pushed_at: '2026-12-09T12:26:56Z'
 resource_id: github:openai/mle-bench
-first_seen: '2026-12-11T11:37:15.803231+05:30'
-last_seen: '2026-12-11T11:37:15.803231+05:30'
-last_checked: '2026-12-11T11:37:15.803231+05:30'
+first_seen: '2026-12-13T01:23:28.251651+05:30'
+last_seen: '2026-12-13T01:23:28.251651+05:30'
+last_checked: '2026-12-13T01:23:28.251651+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates AI agent capabilities in end-to-end machine learning engineering through standardized, competitive ML tasks.
-* Benchmark suites are derived from real-world data science challenges to test automated dataset processing, model training, and hyperparameter tuning.
-* Implements rigorous evaluation pipelines to quantify agent performance against human baselines on complex computational workflows.
+* Evaluates AI agent capabilities in machine learning engineering tasks across end-to-end data science workflows.
+* Incorporates a diverse suite of real-world ML problems, mirroring complex challenges found in competitive data science and software engineering.
+* Provides standardized evaluation metrics and execution environments for reproducible benchmarking of autonomous agents.
 
 ## Why It Matters
 
@@ -44,7 +43,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: openai
 - Stars: 1815
-- Forks: 268
+- Forks: 269
 - Language: Python
 - Topics: None
 - Last Updated: 2026-12-10T16:12:18Z

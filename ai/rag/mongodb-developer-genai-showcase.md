@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mongodb-developer/GenAI-Showcase
-collected_at: '2026-12-11T11:36:45.693024+05:30'
+collected_at: '2026-12-13T01:22:58.279921+05:30'
 published_at: '2026-12-09T18:04:54Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-01-30T14:20:36Z'
 pushed_at: '2026-11-20T21:00:33Z'
 resource_id: github:mongodb-developer/genai-showcase
-first_seen: '2026-12-11T11:36:45.693024+05:30'
-last_seen: '2026-12-11T11:36:45.693024+05:30'
-last_checked: '2026-12-11T11:36:45.693024+05:30'
+first_seen: '2026-12-13T01:22:58.279921+05:30'
+last_seen: '2026-12-13T01:22:58.279921+05:30'
+last_checked: '2026-12-13T01:22:58.279921+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive collection of Jupyter Notebooks and sample applications demonstrating RAG architectures, autonomous AI agents, and domain-specific generative AI use cases.
-* Integrates MongoDB Atlas vector search capabilities with major Large Language Model (LLM) orchestration frameworks and Python development stacks.
-* Serves as an exhaustive reference implementation for persisting, querying, and managing high-dimensional vector embeddings within a unified document database.
+* Comprehensive repository of sample applications implementing Retrieval-Augmented Generation (RAG), autonomous AI agents, and domain-specific generative AI use cases.
+* Built using Python and Jupyter Notebooks, leveraging MongoDB Atlas for vector search and data persistence across various LLM architectures.
+* Serves as an architectural reference and integration showcase for deploying production-grade AI solutions with MongoDB as the core backend.
 
 ## Why It Matters
 

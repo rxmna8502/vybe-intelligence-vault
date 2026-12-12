@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vndee/local-assistant-examples
-collected_at: '2026-12-11T11:35:10.605346+05:30'
+collected_at: '2026-12-13T01:21:23.175370+05:30'
 published_at: '2026-11-29T04:50:49Z'
 tags:
 - github-repo
@@ -20,9 +20,9 @@ archived: false
 created_at: '2023-11-30T15:51:33Z'
 pushed_at: '2025-10-20T09:08:40Z'
 resource_id: github:vndee/local-assistant-examples
-first_seen: '2026-12-11T11:35:10.605346+05:30'
-last_seen: '2026-12-11T11:35:10.605346+05:30'
-last_checked: '2026-12-11T11:35:10.605346+05:30'
+first_seen: '2026-12-13T01:21:23.175370+05:30'
+last_seen: '2026-12-13T01:21:23.175370+05:30'
+last_checked: '2026-12-13T01:21:23.175370+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a local Retrieval-Augmented Generation (RAG) pipeline to build private ChatPDF applications without external cloud dependencies.
-* Integrates LangChain orchestration frameworks with Ollama to execute local Large Language Model inference and vector embeddings.
-* Provides modular Python examples for local document ingestion, semantic search, and context-aware conversational retrieval.
+* Implements a local Retrieval-Augmented Generation (RAG) pipeline to build private ChatPDF applications without external API dependencies.
+* Leverages LangChain for orchestration and text splitting, integrating with Ollama to run large language models locally.
+* Provides a complete Python-based reference architecture for embedding, indexing, and querying unstructured document stores offline.
 
 ## Why It Matters
 

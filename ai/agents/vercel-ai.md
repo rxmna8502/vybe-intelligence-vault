@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel/ai
-collected_at: '2026-12-11T11:36:35.707004+05:30'
-published_at: '2026-12-11T04:03:40Z'
+collected_at: '2026-12-13T01:22:48.241177+05:30'
+published_at: '2026-12-12T18:26:27Z'
 tags:
 - agents
 - anthropic
@@ -13,18 +13,17 @@ tags:
 - github-repo
 - openai
 - typescript
-- workflows
-stars: 28493
+stars: 28523
 language: TypeScript
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2023-05-23T15:04:08Z'
-pushed_at: '2026-12-11T01:05:51Z'
+pushed_at: '2026-12-12T18:51:16Z'
 resource_id: github:vercel/ai
-first_seen: '2026-12-11T11:36:35.707004+05:30'
-last_seen: '2026-12-11T11:36:35.707004+05:30'
-last_checked: '2026-12-11T11:36:35.707004+05:30'
+first_seen: '2026-12-13T01:22:48.241177+05:30'
+last_seen: '2026-12-13T01:22:48.241177+05:30'
+last_checked: '2026-12-13T01:22:48.241177+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a unified TypeScript/JavaScript abstraction layer for interacting with multiple LLM providers (OpenAI, Anthropic, Google Gemini) via standardized APIs.
-* Implements robust primitives for building conversational agents and generative UI workflows within React, Next.js, Svelte, and Vue applications.
-* Features native support for streaming text, structured object generation, and tool-calling with type safety out of the box.
+* Provides a unified TypeScript/JavaScript interface for interacting with multiple LLM providers (OpenAI, Anthropic, Google Gemini) within full-stack frameworks like Next.js, Svelte, and Vue.
+* Implements robust abstractions for streaming text, generating structured objects, and managing multi-turn conversational agents with built-in tool calling support.
+* Facilitates the development of generative user interfaces by seamlessly streaming React components and UI state alongside model responses.
 
 ## Why It Matters
 
@@ -43,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel
-- Stars: 28493
-- Forks: 5900
+- Stars: 28523
+- Forks: 5908
 - Language: TypeScript
 - Topics: anthropic, artificial-intelligence, gemini, generative-ai, generative-ui, javascript, language-model, llm, nextjs, openai, react, svelte, typescript, vercel, vue
-- Last Updated: 2026-12-11T04:03:40Z
+- Last Updated: 2026-12-12T18:26:27Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2023-05-23T15:04:08Z
-- Pushed At: 2026-12-11T01:05:51Z
+- Pushed At: 2026-12-12T18:51:16Z
 
 ## Possible Use Cases
 

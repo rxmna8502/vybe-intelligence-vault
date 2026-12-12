@@ -4,13 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ProjectRecon/awesome-ai-agents-security
-collected_at: '2026-12-09T07:31:55.314647+05:30'
-published_at: '2026-12-05T07:28:06Z'
+collected_at: '2026-12-13T01:23:33.278713+05:30'
+published_at: '2026-12-09T21:55:02Z'
 tags:
 - agents
 - github-repo
 - unknown
-stars: 82
+stars: 83
 language: Unknown
 status: active
 license: NOASSERTION
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-12-08T07:58:57Z'
 pushed_at: '2026-06-12T10:52:03Z'
 resource_id: github:projectrecon/awesome-ai-agents-security
-first_seen: '2026-12-09T07:31:55.314647+05:30'
-last_seen: '2026-12-09T07:31:55.314647+05:30'
-last_checked: '2026-12-09T07:31:55.314647+05:30'
+first_seen: '2026-12-13T01:23:33.278713+05:30'
+last_seen: '2026-12-13T01:23:33.278713+05:30'
+last_checked: '2026-12-13T01:23:33.278713+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,7 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive security ecosystem map specifically targeting autonomous AI agents and large language model (LLM) architectures.
-* Categorizes critical threat vectors including prompt injection, jailbreaking, and vulnerabilities unique to generative AI deployments.
-* Compiles defensive tooling encompassing runtime protection, guardrails, sandboxing, vulnerability scanners, and automated red-teaming frameworks.
+* Curates a comprehensive directory of security tools
 
 ## Why It Matters
 
@@ -39,11 +37,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ProjectRecon
-- Stars: 82
-- Forks: 183
+- Stars: 83
+- Forks: 188
 - Language: Unknown
 - Topics: ai-agents, ai-security, autonomous-agents, awesome, awesome-list, cybersecurity, generative-ai, guardrails, jailbreak, large-language-models, llm, llm-ops, llm-security, prompt-injection, red-teaming, runtime-protection, sandboxing, secure-ai, static-analysis, vulnerability-scanners
-- Last Updated: 2026-12-05T07:28:06Z
+- Last Updated: 2026-12-09T21:55:02Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-12-08T07:58:57Z

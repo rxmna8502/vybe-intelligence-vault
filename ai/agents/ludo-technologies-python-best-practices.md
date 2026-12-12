@@ -4,15 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ludo-technologies/python-best-practices
-collected_at: '2026-12-11T11:37:00.773674+05:30'
-published_at: '2026-12-04T17:45:37Z'
+collected_at: '2026-12-13T01:23:13.226341+05:30'
+published_at: '2026-12-12T05:15:39Z'
 tags:
 - agents
 - github-repo
 - hackernews
 - unknown
 - workflows
-stars: 43
+stars: 44
 language: Unknown
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-01-27T17:41:32Z'
 pushed_at: '2026-10-21T02:21:17Z'
 resource_id: github:ludo-technologies/python-best-practices
-first_seen: '2026-12-11T11:37:00.773674+05:30'
-last_seen: '2026-12-11T11:37:00.773674+05:30'
-last_checked: '2026-12-11T11:37:00.773674+05:30'
+first_seen: '2026-12-13T01:23:13.226341+05:30'
+last_seen: '2026-12-13T01:23:13.226341+05:30'
+last_checked: '2026-12-13T01:23:13.226341+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides structured Python development guidelines specifically optimized for consumption by AI coding agents.
-* Enforces standardized project layouts, coding styles, and architectural patterns to minimize hallucination and syntax errors during automated generation.
-* Serves as an integrated skill module to enhance deterministic execution and maintainability in AI-driven software engineering workflows.
+* Provides a curated knowledge base of Python coding standards and architectural patterns specifically engineered for consumption by AI coding agents.
+* Codifies idioms for maintainability, type hinting, and robust error handling to minimize hallucinated or anti-pattern generation in automated workflows.
+* Integrates directly into agentic development environments to enforce consistent stylistic and logical paradigms across generated Python modules.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ludo-technologies
-- Stars: 43
+- Stars: 44
 - Forks: 6
 - Language: Unknown
 - Topics: python, skills
-- Last Updated: 2026-12-04T17:45:37Z
+- Last Updated: 2026-12-12T05:15:39Z
 - License: MIT
 - Archived: No
 - Created At: 2026-01-27T17:41:32Z
