@@ -4,14 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Leonxlnx/agentic-ai-prompt-research
-collected_at: '2026-12-13T01:23:38.193028+05:30'
+collected_at: '2026-12-13T14:20:04.405968+05:30'
 published_at: '2026-12-12T03:16:59Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - unknown
-- workflows
 stars: 2579
 language: Unknown
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2026-03-31T11:47:04Z'
 pushed_at: '2026-03-31T19:04:33Z'
 resource_id: github:leonxlnx/agentic-ai-prompt-research
-first_seen: '2026-12-13T01:23:38.193028+05:30'
-last_seen: '2026-12-13T01:23:38.193028+05:30'
-last_checked: '2026-12-13T01:23:38.193028+05:30'
+first_seen: '2026-12-13T14:20:04.405968+05:30'
+last_seen: '2026-12-13T14:20:04.405968+05:30'
+last_checked: '2026-12-13T14:20:04.405968+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Reconstructs and analyzes proprietary system prompt patterns and coordination workflows utilized by state-of-the-art agentic AI coding assistants like Claude.
-* Deconstructs multi-agent architectures, detailing how autonomous tasks, tool-use protocols, and context management are orchestrated across distributed execution loops.
-* Implements a security classification framework to evaluate prompt injection vulnerabilities, guardrail bypasses, and safety boundaries in code-generation agents
+* Reverse-engineers and categorizes the underlying system prompt patterns and hidden behavioral guidelines used by state-of-the-art agentic AI coding assistants.
+* Analyzes multi-agent coordination architectures, defining how autonomous loops, tool-calling sequences, and execution boundaries are managed.
+* Classifies security constraints, prompt injection mitigations, and safety guardrails implemented within modern LLM-driven development environments.
 
 ## Why It Matters
 

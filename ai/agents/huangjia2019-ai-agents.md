@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/huangjia2019/ai-agents
-collected_at: '2026-12-13T01:22:58.185286+05:30'
+collected_at: '2026-12-13T14:19:24.426371+05:30'
 published_at: '2026-12-09T07:18:37Z'
 tags:
 - agents
@@ -12,6 +12,7 @@ tags:
 - hackernews
 - jupyter notebook
 - openai
+- workflows
 stars: 539
 language: Jupyter Notebook
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-05-10T10:40:28Z'
 pushed_at: '2025-11-05T04:12:34Z'
 resource_id: github:huangjia2019/ai-agents
-first_seen: '2026-12-13T01:22:58.185286+05:30'
-last_seen: '2026-12-13T01:22:58.185286+05:30'
-last_checked: '2026-12-13T01:22:58.185286+05:30'
+first_seen: '2026-12-13T14:19:24.426371+05:30'
+last_seen: '2026-12-13T14:19:24.426371+05:30'
+last_checked: '2026-12-13T14:19:24.426371+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides foundational, beginner-friendly Jupyter Notebook examples for implementing LLM-based autonomous AI agents.
-* Serves as a companion code repository for the technical book 《大模型应用开发 动手做AI Agent》 focused on large language model application development.
-* Focuses on introductory orchestration patterns, serving as a conceptual bridge to advanced frameworks like OpenAI Cookbook and LangChain.
+* Provides foundational Jupyter Notebook implementations and introductory examples for building Large Language Model (LLM) agents.
+* Serves as a companion code repository for the technical book 《大模型应用开发 动手做AI Agent》 focused on LLM application development.
+* Demonstrates core natural language processing (NLP) workflow patterns to guide developers through initial AI agent design principles.
 
 ## Why It Matters
 

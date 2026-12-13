@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/zapier/AutomationBench
-collected_at: '2026-12-13T01:23:28.285837+05:30'
-published_at: '2026-12-12T01:27:01Z'
+collected_at: '2026-12-13T14:19:54.490126+05:30'
+published_at: '2026-12-12T22:52:16Z'
 tags:
 - agents
 - benchmark
@@ -14,7 +14,7 @@ tags:
 - reddit
 - scripts
 - workflows
-stars: 447
+stars: 448
 language: Python
 status: active
 license: NOASSERTION
@@ -22,9 +22,9 @@ archived: false
 created_at: '2026-02-23T23:53:18Z'
 pushed_at: '2026-12-12T01:40:21Z'
 resource_id: github:zapier/automationbench
-first_seen: '2026-12-13T01:23:28.285837+05:30'
-last_seen: '2026-12-13T01:23:28.285837+05:30'
-last_checked: '2026-12-13T01:23:28.285837+05:30'
+first_seen: '2026-12-13T14:19:54.490126+05:30'
+last_seen: '2026-12-13T14:19:54.490126+05:30'
+last_checked: '2026-12-13T14:19:54.490126+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized benchmark suite specifically designed to evaluate LLM-based AI agents on multi-step, real-world business workflows.
-* Integrates native support for Zapier's extensive ecosystem to simulate complex enterprise automation tasks and API interactions.
-* Implements execution tracking and programmatic evaluation metrics in Python to assess agent reliability and task completion accuracy.
+* Evaluates AI agents on complex, multi-step business automation workflows using realistic Zapier scenarios.
+* Provides a standardized benchmark framework designed for testing Large Language Model (LLM) decision-making and tool-use capabilities.
+* Written in Python and integrated with evaluation ecosystems like Prime Intellect.
 
 ## Why It Matters
 
@@ -43,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: zapier
-- Stars: 447
+- Stars: 448
 - Forks: 82
 - Language: Python
 - Topics: benchmarks, evals, llm, primeintellect
-- Last Updated: 2026-12-12T01:27:01Z
+- Last Updated: 2026-12-12T22:52:16Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2026-02-23T23:53:18Z

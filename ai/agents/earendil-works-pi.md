@@ -4,23 +4,23 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/earendil-works/pi
-collected_at: '2026-12-08T21:15:47.561116+05:30'
-published_at: '2026-12-08T15:45:08Z'
+collected_at: '2026-12-13T14:20:14.508075+05:30'
+published_at: '2026-12-13T08:38:56Z'
 tags:
 - agents
 - github-repo
 - typescript
-stars: 126209
+stars: 126934
 language: TypeScript
 status: active
 license: MIT
 archived: false
 created_at: '2025-08-09T14:03:50Z'
-pushed_at: '2026-12-08T14:59:29Z'
+pushed_at: '2026-12-13T07:54:25Z'
 resource_id: github:earendil-works/pi
-first_seen: '2026-12-08T21:15:47.561116+05:30'
-last_seen: '2026-12-08T21:15:47.561116+05:30'
-last_checked: '2026-12-08T21:15:47.561116+05:30'
+first_seen: '2026-12-13T14:20:14.508075+05:30'
+last_seen: '2026-12-13T14:20:14.508075+05:30'
+last_checked: '2026-12-13T14:20:14.508075+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a unified TypeScript-based API abstraction layer for multi-provider Large Language Model integrations.
-* Features a high-performance, asynchronous agent execution loop designed for autonomous task processing and tool orchestration.
-* Provides a dual-interface architecture consisting of an interactive Terminal User Interface (TUI) and a dedicated command-line interface (CLI) for coding agents.
+* Provides a unified Large Language Model (LLM) API abstraction layer for seamless multi-provider integration.
+* Implements a core autonomous agent execution loop designed for complex multi-step reasoning and tool usage.
+* Features a built-in Terminal User Interface (TUI) alongside a dedicated coding agent command-line interface (CLI).
 
 ## Why It Matters
 
@@ -39,15 +39,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: earendil-works
-- Stars: 126209
-- Forks: 16334
+- Stars: 126934
+- Forks: 16460
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-08T15:45:08Z
+- Last Updated: 2026-12-13T08:38:56Z
 - License: MIT
 - Archived: No
 - Created At: 2025-08-09T14:03:50Z
-- Pushed At: 2026-12-08T14:59:29Z
+- Pushed At: 2026-12-13T07:54:25Z
 
 ## Possible Use Cases
 

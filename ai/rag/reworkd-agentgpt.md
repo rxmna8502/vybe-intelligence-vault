@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/reworkd/AgentGPT
-collected_at: '2026-12-11T11:37:30.837227+05:30'
-published_at: '2026-12-11T03:06:18Z'
+collected_at: '2026-12-13T14:20:09.475783+05:30'
+published_at: '2026-12-13T07:29:26Z'
 tags:
 - agents
 - frontend_ui
@@ -14,7 +14,7 @@ tags:
 - rag
 - typescript
 - workflows
-stars: 36264
+stars: 36268
 language: TypeScript
 status: active
 license: GPL-3.0
@@ -22,9 +22,9 @@ archived: true
 created_at: '2023-04-07T02:29:19Z'
 pushed_at: '2025-04-29T01:19:32Z'
 resource_id: github:reworkd/agentgpt
-first_seen: '2026-12-11T11:37:30.837227+05:30'
-last_seen: '2026-12-11T11:37:30.837227+05:30'
-last_checked: '2026-12-11T11:37:30.837227+05:30'
+first_seen: '2026-12-13T14:20:09.475783+05:30'
+last_seen: '2026-12-13T14:20:09.475783+05:30'
+last_checked: '2026-12-13T14:20:09.475783+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Leverages Next.js and the T3 Stack (TypeScript) to provide a web-based platform for assembling, configuring, and deploying autonomous AI agents directly within the browser.
-* Integrates LangChain and Large Language Models (such as OpenAI GPT) to orchestrate goal-driven agent workflows, task generation, and execution loops akin to AutoGPT and BabyAGI.
-* Implements a modular architecture designed for multi-step reasoning, dynamic task delegation, and persistent state management across agent execution cycles.
+* Leverages the T3 Stack (TypeScript, Next.js, Tailwind CSS) alongside LangChain and OpenAI models to orchestrate browser-based autonomous AI agents.
+* Implements a recursive agent architecture capable of goal decomposition, autonomous task generation, and execution loops analogous to AutoGPT and BabyAGI.
+* Provides a modular web interface for configuring agent parameters, monitoring real-time execution states, and deploying workflows directly within client environments.
 
 ## Why It Matters
 
@@ -43,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: reworkd
-- Stars: 36264
-- Forks: 9141
+- Stars: 36268
+- Forks: 9139
 - Language: TypeScript
 - Topics: agent, agentgpt, agents, agi, ai, ai-agents, autogpt, baby-agi, gpt, langchain, llm, next, openai, t3, t3-stack
-- Last Updated: 2026-12-11T03:06:18Z
+- Last Updated: 2026-12-13T07:29:26Z
 - License: GPL-3.0
 - Archived: Yes
 - Created At: 2023-04-07T02:29:19Z

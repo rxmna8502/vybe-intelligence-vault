@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/techwithtim/Langflow-RAG-Tutorial
-collected_at: '2026-12-13T01:20:53.587250+05:30'
+collected_at: '2026-12-13T14:17:19.303619+05:30'
 published_at: '2026-09-02T19:05:21Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-04-17T10:56:19Z'
 pushed_at: '2024-07-18T10:50:24Z'
 resource_id: github:techwithtim/langflow-rag-tutorial
-first_seen: '2026-12-13T01:20:53.587250+05:30'
-last_seen: '2026-12-13T01:20:53.587250+05:30'
-last_checked: '2026-12-13T01:20:53.587250+05:30'
+first_seen: '2026-12-13T14:17:19.303619+05:30'
+last_seen: '2026-12-13T14:17:19.303619+05:30'
+last_checked: '2026-12-13T14:17:19.303619+05:30'
 health_score: 100
 ---
 
@@ -29,8 +29,8 @@ health_score: 100
 ## Summary
 
 * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Langflow for visual node-based workflow orchestration.
-* Integrates vector store indexing and retrieval mechanisms to augment Large Language Model prompts with custom contextual data.
-* Designed as an educational codebase for demonstrating end-to-end conversational AI application development without extensive boilerplate code.
+* Integrates vector store indexing and retrieval mechanisms to augment Large Language Model (LLM) context windows with external documentation.
+* Configures prompt templates and document loaders to ingest, chunk, and query unstructured data sources programmatically.
 
 ## Why It Matters
 

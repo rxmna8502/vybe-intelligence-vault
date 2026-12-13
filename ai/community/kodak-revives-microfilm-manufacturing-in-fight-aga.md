@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - youtube
-status: active
+status: inactive
 resource_id: hackernews:kodak-revives-microfilm-manufacturing-in-fight-aga
 first_seen: '2026-12-13T01:19:50.127830+05:30'
 last_seen: '2026-12-13T01:19:50.127830+05:30'
 last_checked: '2026-12-13T01:19:50.127830+05:30'
 health_score: 100
 ---
+
 
 # Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks
 

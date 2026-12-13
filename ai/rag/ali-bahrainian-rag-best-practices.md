@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-13T01:21:28.162617+05:30'
+collected_at: '2026-12-13T14:17:54.337779+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-13T01:21:28.162617+05:30'
-last_seen: '2026-12-13T01:21:28.162617+05:30'
-last_checked: '2026-12-13T01:21:28.162617+05:30'
+first_seen: '2026-12-13T14:17:54.337779+05:30'
+last_seen: '2026-12-13T14:17:54.337779+05:30'
+last_checked: '2026-12-13T14:17:54.337779+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search, query rewriting, and context reranking using cross-encoder models.
-* Features modular Python pipelines designed for iterative chunking strategy evaluation, embedding model benchmarking, and vector database integration.
-* Incorporates evaluation frameworks to measure retrieval precision/recall and generation hallucination rates to systematically tune RAG performance.
+* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search, semantic chunking, and re-ranking mechanisms to improve retrieval precision.
+* Incorporates evaluation frameworks using metrics like faithfulness, answer relevance, and context recall to systematically assess and mitigate hallucinations.
+* Utilizes Python-based orchestration tools to streamline data ingestion pipelines, vector database integration, and context-window management.
 
 ## Why It Matters
 

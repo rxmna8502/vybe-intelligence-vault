@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/raganwald/raganwald.github.com
-collected_at: '2026-12-13T01:20:38.073572+05:30'
+collected_at: '2026-12-13T14:16:59.224053+05:30'
 published_at: '2026-07-08T15:07:53Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2012-02-19T03:15:00Z'
 pushed_at: '2026-07-08T15:06:30Z'
 resource_id: github:raganwald/raganwald.github.com
-first_seen: '2026-12-13T01:20:38.073572+05:30'
-last_seen: '2026-12-13T01:20:38.073572+05:30'
-last_checked: '2026-12-13T01:20:38.073572+05:30'
+first_seen: '2026-12-13T14:16:59.224053+05:30'
+last_seen: '2026-12-13T14:16:59.224053+05:30'
+last_checked: '2026-12-13T14:16:59.224053+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Serves as the static site source repository for raganwald.com, built using the Jekyll static site generator.
-* Utilizes HTML and associated web assets to publish technical essays, programming concepts, and literate programming examples.
-* Managed via GitHub Pages for automated deployment and version control of the author's personal blog.
+* Serves as the static site repository and Jekyll source code for the personal technical blog raganwald.com.
+* Utilizes HTML, Markdown, and Jekyll templating to generate and structure decentralized publishing content.
+* Maintained via GitHub Pages for continuous deployment and hosting of software engineering essays.
 
 ## Why It Matters
 

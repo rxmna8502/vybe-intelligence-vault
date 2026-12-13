@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/GoogleCloudPlatform/agent-starter-pack
-collected_at: '2026-12-13T01:23:43.243402+05:30'
+collected_at: '2026-12-13T14:20:09.436361+05:30'
 published_at: '2026-12-12T15:57:23Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: true
 created_at: '2025-01-31T16:03:06Z'
 pushed_at: '2026-11-15T15:12:27Z'
 resource_id: github:googlecloudplatform/agent-starter-pack
-first_seen: '2026-12-13T01:23:43.243402+05:30'
-last_seen: '2026-12-13T01:23:43.243402+05:30'
-last_checked: '2026-12-13T01:23:43.243402+05:30'
+first_seen: '2026-12-13T14:20:09.436361+05:30'
+last_seen: '2026-12-13T14:20:09.436361+05:30'
+last_checked: '2026-12-13T14:20:09.436361+05:30'
 health_score: 100
 ---
 
@@ -30,8 +30,8 @@ health_score: 100
 ## Summary
 
 * Provides production-ready templates for deploying generative AI agents to Google Cloud infrastructure with integrated CI/CD pipelines.
-* Incorporates built-in evaluation frameworks to assess agent performance, behavior, and output quality.
-* Features integrated LLMOps observability tools to monitor and trace agent execution in production environments.
+* Incorporates built-in evaluation frameworks to assess agent performance and reliability.
+* Features native LLMOps and MLOps observability tooling for monitoring agent execution and behavior in production.
 
 ## Why It Matters
 

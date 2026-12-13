@@ -13,13 +13,14 @@ collected_at: '2026-12-13T01:19:50.500399+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:search-smuggling-ai-rigs-its-research-to-prove-its
 first_seen: '2026-12-13T01:19:50.500399+05:30'
 last_seen: '2026-12-13T01:19:50.500399+05:30'
 last_checked: '2026-12-13T01:19:50.500399+05:30'
 health_score: 100
 ---
+
 
 # Search smuggling: AI rigs its research to prove its point
 

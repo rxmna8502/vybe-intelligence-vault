@@ -4,14 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/greensock/gsap-skills
-collected_at: '2026-12-13T01:23:03.240073+05:30'
-published_at: '2026-12-12T19:45:07Z'
+collected_at: '2026-12-13T14:19:29.440991+05:30'
+published_at: '2026-12-13T08:32:31Z'
 tags:
 - agents
 - animation
 - github-repo
 - unknown
-stars: 19865
+- workflows
+stars: 19886
 language: Unknown
 status: active
 license: MIT
@@ -19,9 +20,9 @@ archived: false
 created_at: '2026-03-04T17:22:35Z'
 pushed_at: '2026-07-29T17:36:08Z'
 resource_id: github:greensock/gsap-skills
-first_seen: '2026-12-13T01:23:03.240073+05:30'
-last_seen: '2026-12-13T01:23:03.240073+05:30'
-last_checked: '2026-12-13T01:23:03.240073+05:30'
+first_seen: '2026-12-13T14:19:29.440991+05:30'
+last_seen: '2026-12-13T14:19:29.440991+05:30'
+last_checked: '2026-12-13T14:19:29.440991+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides official AI coding agent instructions and knowledge bases for correctly implementing GreenSock Animation Platform (GSAP) syntax and APIs.
-* Enforces framework-specific animation best practices, performance optimization patterns, and memory management guidelines.
-* Details proper integration methodologies for advanced GSAP plugins, easing equations, and timeline orchestrations.
+* Provides official, specialized AI skill definitions designed to train coding agents in accurate GSAP (GreenSock Animation Platform) syntax and API usage.
+* Encodes platform best practices, standard animation workflows, and architectural patterns to prevent common LLM hallucination errors in frontend development.
+* Details explicit instructions for integrating advanced GSAP plugins and managing complex timeline orchestration.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: greensock
-- Stars: 19865
-- Forks: 1301
+- Stars: 19886
+- Forks: 1302
 - Language: Unknown
 - Topics: None
-- Last Updated: 2026-12-12T19:45:07Z
+- Last Updated: 2026-12-13T08:32:31Z
 - License: MIT
 - Archived: No
 - Created At: 2026-03-04T17:22:35Z

@@ -4,13 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Robonomics/autonomous_agent_template
-collected_at: '2026-12-08T21:15:57.564411+05:30'
+collected_at: '2026-12-13T14:20:24.426647+05:30'
 published_at: '2026-08-25T21:50:31Z'
 tags:
 - agents
 - github-repo
 - python
-- workflows
 stars: 1
 language: Python
 status: active
@@ -19,9 +18,9 @@ archived: true
 created_at: '2018-09-26T13:56:23Z'
 pushed_at: '2019-12-02T22:03:37Z'
 resource_id: github:robonomics/autonomous_agent_template
-first_seen: '2026-12-08T21:15:57.564411+05:30'
-last_seen: '2026-12-08T21:15:57.564411+05:30'
-last_checked: '2026-12-08T21:15:57.564411+05:30'
+first_seen: '2026-12-13T14:20:24.426647+05:30'
+last_seen: '2026-12-13T14:20:24.426647+05:30'
+last_checked: '2026-12-13T14:20:24.426647+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular autonomous agent architecture utilizing the Autonomous Intelligent Robot Agent (AIRA) framework for decentralized robotics.
-* Integrates Robot Operating System (ROS) nodes to handle inter-process communication and sensor-actuator abstraction within the agent pipeline.
-* Utilizes Python for orchestrating agent logic, task execution workflows, and Web
+* Provides a modular Python implementation framework for autonomous agents utilizing the Autonomous Intelligent Robot Agent (AIRA) architecture.
+* Integrates Robot Operating System (ROS) primitives to facilitate standardized robotics control and inter-process communication.
+* Designed as an extensible template for deploying decentralized, blockchain-connected autonomous robotic systems.
 
 ## Why It Matters
 

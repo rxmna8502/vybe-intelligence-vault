@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/openai/mle-bench
-collected_at: '2026-12-13T01:23:28.251651+05:30'
+collected_at: '2026-12-13T14:19:54.470872+05:30'
 published_at: '2026-12-10T16:12:18Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-10-08T17:07:40Z'
 pushed_at: '2026-12-09T12:26:56Z'
 resource_id: github:openai/mle-bench
-first_seen: '2026-12-13T01:23:28.251651+05:30'
-last_seen: '2026-12-13T01:23:28.251651+05:30'
-last_checked: '2026-12-13T01:23:28.251651+05:30'
+first_seen: '2026-12-13T14:19:54.470872+05:30'
+last_seen: '2026-12-13T14:19:54.470872+05:30'
+last_checked: '2026-12-13T14:19:54.470872+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates AI agent capabilities in machine learning engineering tasks across end-to-end data science workflows.
-* Incorporates a diverse suite of real-world ML problems, mirroring complex challenges found in competitive data science and software engineering.
-* Provides standardized evaluation metrics and execution environments for reproducible benchmarking of autonomous agents.
+* Evaluates AI agent capabilities in end-to-end machine learning engineering tasks, including data preprocessing, model training, and hyperparameter tuning.
+* Utilizes a diverse suite of benchmark environments derived from real-world machine learning competitions and workflows.
+* Implements rigorous evaluation metrics to quantify autonomous agent performance against human baselines in ML development pipelines.
 
 ## Why It Matters
 

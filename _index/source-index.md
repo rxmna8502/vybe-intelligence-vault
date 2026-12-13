@@ -44933,9 +44933,8 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [Kodak Revives Microfilm Manufacturing in Fight Against Cyberattacks](../ai/community/kodak-revives-microfilm-manufacturing-in-fight-aga.md)
-  - [OpenAI proves the abc conjecture [pdf]](../ai/community/openai-math.md)
-  - [Search smuggling: AI rigs its research to prove its point](../ai/community/search-smuggling-ai-rigs-its-research-to-prove-its.md)
+  - [HumanWare BrailleNote Apex and FreeBSD via Bluetooth](../ai/community/humanware-braillenote-apex-and-freebsd-via-bluetoo.md)
+  - [Seagate has sold out all of next years HDD supply, raising prices to test demand](../ai/community/seagate-has-sold-out-all-of-next-years-hdd-supply.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -48889,4 +48888,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-13T01:36:34.710335+05:30*
+*Index generated on 2026-12-13T14:33:03.614976+05:30*

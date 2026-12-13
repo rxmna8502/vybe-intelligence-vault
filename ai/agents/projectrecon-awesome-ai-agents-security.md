@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ProjectRecon/awesome-ai-agents-security
-collected_at: '2026-12-13T01:23:33.278713+05:30'
+collected_at: '2026-12-13T14:20:04.485712+05:30'
 published_at: '2026-12-09T21:55:02Z'
 tags:
 - agents
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-12-08T07:58:57Z'
 pushed_at: '2026-06-12T10:52:03Z'
 resource_id: github:projectrecon/awesome-ai-agents-security
-first_seen: '2026-12-13T01:23:33.278713+05:30'
-last_seen: '2026-12-13T01:23:33.278713+05:30'
-last_checked: '2026-12-13T01:23:33.278713+05:30'
+first_seen: '2026-12-13T14:20:04.485712+05:30'
+last_seen: '2026-12-13T14:20:04.485712+05:30'
+last_checked: '2026-12-13T14:20:04.485712+05:30'
 health_score: 100
 ---
 
@@ -28,7 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive directory of security tools
+* Aggregates threat intelligence, mitigation frameworks, and security tools specifically targeting autonomous AI agents and LLM architectures.
+* Categorizes attack vectors and defense mechanisms across multiple domains, including prompt injection, jailbreaking, static analysis, and runtime sandboxing.
+* Serves as a centralized, open-source mapping resource for AI red-teaming, vulnerability scanning, and LLMOps security posture management.
 
 ## Why It Matters
 

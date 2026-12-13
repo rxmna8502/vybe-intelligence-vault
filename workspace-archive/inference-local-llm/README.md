@@ -8,9 +8,9 @@ Local LLM serving enables cost-free, private, and offline AI application archite
 
 ## Top Matched Resources
 
+- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (template - ESSENTIAL Tier)
 - [Quantize with Confidence? An Empirical Study of Quantization for Code Generation](https://arxiv.org/abs/2607.14181) (framework - ESSENTIAL Tier)
 - [Broken on Arrival: Non-Functional Quantized LLM Artifacts in Public Model Registries and How to Catch Them](https://arxiv.org/abs/2609.05881) (framework - ESSENTIAL Tier)
-- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (workflow - ESSENTIAL Tier)
 - [llamasearchai/OpenAGI-Customization](https://github.com/llamasearchai/OpenAGI-Customization) (api - ESSENTIAL Tier)
 - [pathwaycom/llm-app](https://github.com/pathwaycom/llm-app) (template - ESSENTIAL Tier)
 - [ray-project/llm-applications](https://github.com/ray-project/llm-applications) (benchmark - ESSENTIAL Tier)
@@ -26,7 +26,6 @@ https://github.com/vllm-project/vllm (vLLM)
 - [llamasearchai/OpenAGI-Customization](https://github.com/llamasearchai/OpenAGI-Customization)
 - [pathwaycom/llm-app](https://github.com/pathwaycom/llm-app)
 - [ray-project/llm-applications](https://github.com/ray-project/llm-applications)
-- [stackitcloud/rag-template](https://github.com/stackitcloud/rag-template)
 
 ## Best Learning Resources
 
@@ -44,4 +43,4 @@ https://github.com/vllm-project/vllm (vLLM)
 
 ---
 
-*Last updated: 2026-12-13 01:39 IST*
+*Last updated: 2026-12-13 14:35 IST*

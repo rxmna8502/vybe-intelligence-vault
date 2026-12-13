@@ -24,8 +24,8 @@ https://github.com/f/awesome-chatgpt-prompts (Awesome Prompts)
 - [yzfly/awesome-context-engineering](https://github.com/yzfly/awesome-context-engineering)
 - [github/awesome-copilot](https://github.com/github/awesome-copilot)
 - [Leonxlnx/agentic-ai-prompt-research](https://github.com/Leonxlnx/agentic-ai-prompt-research)
+- [ghuntley/how-to-build-a-coding-agent](https://github.com/ghuntley/how-to-build-a-coding-agent)
 - [jaypanchal18/production-ai-agents-and-llm-platform](https://github.com/jaypanchal18/production-ai-agents-and-llm-platform)
-- [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)
 - [mlflow/mlflow](https://github.com/mlflow/mlflow)
 
 ## Best Learning Resources
@@ -44,4 +44,4 @@ https://github.com/f/awesome-chatgpt-prompts (Awesome Prompts)
 
 ---
 
-*Last updated: 2026-12-13 01:39 IST*
+*Last updated: 2026-12-13 14:35 IST*

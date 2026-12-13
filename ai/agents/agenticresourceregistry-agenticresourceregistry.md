@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AgenticResourceRegistry/AgenticResourceRegistry
-collected_at: '2026-12-13T01:24:18.333990+05:30'
-published_at: '2026-12-12T11:06:19Z'
+collected_at: '2026-12-13T14:20:44.474290+05:30'
+published_at: '2026-12-13T02:54:49Z'
 tags:
 - agents
 - anthropic
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-03-30T16:05:36Z'
 pushed_at: '2026-12-07T11:37:00Z'
 resource_id: github:agenticresourceregistry/agenticresourceregistry
-first_seen: '2026-12-13T01:24:18.333990+05:30'
-last_seen: '2026-12-13T01:24:18.333990+05:30'
-last_checked: '2026-12-13T01:24:18.333990+05:30'
+first_seen: '2026-12-13T14:20:44.474290+05:30'
+last_seen: '2026-12-13T14:20:44.474290+05:30'
+last_checked: '2026-12-13T14:20:44.474290+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Self-hosted, Apache 2.0-licensed Python platform designed for sharing and discovering coding agent resources across engineering teams.
-* Integrates natively with multiple AI coding assistants and workflows, including Claude Code, Cursor, Kiro, Codex, and Pi.
-* Provides centralized analytics, insights, and a playground specifically tailored for managing large-language-model-driven development tools and MCP modules.
+* Provides a self-hosted, open-source (Apache 2.0) registry and analytics platform for sharing, discovering, and managing coding agent resources across engineering teams.
+* Integrates natively with multiple AI coding assistants and runtimes, including Claude Code, Kiro, Cursor, Codex, Pi, and Model Context Protocol (MCP) workflows.
+* Written in Python and equipped with CLI tooling to track agent performance metrics, telemetry, and execution insights within a centralized playground.
 
 ## Why It Matters
 
@@ -45,7 +45,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 1166
 - Language: Python
 - Topics: agents, analytics, antigravity, claude-code, cli-tool, codex, cursor, cursor-ai, insights, kiro, large-language-models, mcp, open-source, pi, playground, registry, self-hosted, skills
-- Last Updated: 2026-12-12T11:06:19Z
+- Last Updated: 2026-12-13T02:54:49Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-03-30T16:05:36Z

@@ -4,14 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ludo-technologies/python-best-practices
-collected_at: '2026-12-13T01:23:13.226341+05:30'
+collected_at: '2026-12-13T14:19:39.478299+05:30'
 published_at: '2026-12-12T05:15:39Z'
 tags:
 - agents
 - github-repo
 - hackernews
 - unknown
-- workflows
 stars: 44
 language: Unknown
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-01-27T17:41:32Z'
 pushed_at: '2026-10-21T02:21:17Z'
 resource_id: github:ludo-technologies/python-best-practices
-first_seen: '2026-12-13T01:23:13.226341+05:30'
-last_seen: '2026-12-13T01:23:13.226341+05:30'
-last_checked: '2026-12-13T01:23:13.226341+05:30'
+first_seen: '2026-12-13T14:19:39.478299+05:30'
+last_seen: '2026-12-13T14:19:39.478299+05:30'
+last_checked: '2026-12-13T14:19:39.478299+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a curated knowledge base of Python coding standards and architectural patterns specifically engineered for consumption by AI coding agents.
-* Codifies idioms for maintainability, type hinting, and robust error handling to minimize hallucinated or anti-pattern generation in automated workflows.
-* Integrates directly into agentic development environments to enforce consistent stylistic and logical paradigms across generated Python modules.
+* Provides deterministic Python coding guidelines and architectural standards tailored specifically for AI agents.
+* Enforces idiomatic patterns, strict typing practices, and robust error handling frameworks to minimize hallucinated or brittle code generation.
+* Serves as an external skill module to enhance the reasoning and execution reliability of LLM-based software development tools.
 
 ## Why It Matters
 

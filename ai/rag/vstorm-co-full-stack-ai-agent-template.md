@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vstorm-co/full-stack-ai-agent-template
-collected_at: '2026-12-13T01:20:58.186138+05:30'
+collected_at: '2026-12-13T14:17:24.372097+05:30'
 published_at: '2026-12-12T08:02:23Z'
 tags:
 - agents
@@ -12,6 +12,7 @@ tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 2028
 language: Python
 status: active
@@ -20,9 +21,9 @@ archived: false
 created_at: '2025-12-19T12:23:15Z'
 pushed_at: '2026-12-12T12:48:39Z'
 resource_id: github:vstorm-co/full-stack-ai-agent-template
-first_seen: '2026-12-13T01:20:58.186138+05:30'
-last_seen: '2026-12-13T01:20:58.186138+05:30'
-last_checked: '2026-12-13T01:20:58.186138+05:30'
+first_seen: '2026-12-13T14:17:24.372097+05:30'
+last_seen: '2026-12-13T14:17:24.372097+05:30'
+last_checked: '2026-12-13T14:17:24.372097+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a full-stack architecture combining a FastAPI Python backend with a Next.js TypeScript frontend, featuring native support for real-time streaming and WebSockets.
-* Integrates advanced AI orchestration frameworks including CrewAI, LangChain, LangGraph, and PydanticAI for autonomous agent execution and RAG pipelines.
-* Bundles containerized deployment setups via Docker alongside PostgreSQL persistence and over 20 pre-configured third-party integrations and authentication modules.
+* Implements a full-stack architecture combining a FastAPI Python backend with a Next.js TypeScript frontend, featuring native real-time WebSocket communication and token streaming.
+* Integrates advanced AI orchestration frameworks including LangChain, LangGraph, CrewAI, and Pydantic AI for modular agent workflows and RAG pipelines.
+* Bundles over 20 pre-configured third-party integrations, built-in user authentication, PostgreSQL persistence, and Docker deployment configurations out of the box.
 
 ## Why It Matters
 

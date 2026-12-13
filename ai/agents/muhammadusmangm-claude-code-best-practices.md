@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MuhammadUsmanGM/claude-code-best-practices
-collected_at: '2026-12-13T01:23:08.249371+05:30'
+collected_at: '2026-12-13T14:19:34.467738+05:30'
 published_at: '2026-12-09T07:10:57Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-03-22T10:51:35Z'
 pushed_at: '2026-10-24T20:46:56Z'
 resource_id: github:muhammadusmangm/claude-code-best-practices
-first_seen: '2026-12-13T01:23:08.249371+05:30'
-last_seen: '2026-12-13T01:23:08.249371+05:30'
-last_checked: '2026-12-13T01:23:08.249371+05:30'
+first_seen: '2026-12-13T14:19:34.467738+05:30'
+last_seen: '2026-12-13T14:19:34.467738+05:30'
+last_checked: '2026-12-13T14:19:34.467738+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Establishes standardized configuration templates and `CLAUDE.md` structures for optimizing agentic behavior in command-line environments.
-* Implements multi-agent coordination patterns and Model Context Protocol (MCP) integrations to streamline complex developer workflows.
-* Focuses on cost optimization strategies to minimize token consumption during extensive LLM-driven coding tasks.
+* Establishes standardized configuration templates (`CLAUDE.md`) and setup protocols for optimizing Anthropic's Claude Code CLI tool in agentic workflows.
+* Implements multi-agent patterns and Model Context Protocol (MCP) integrations to structure complex, autonomous software engineering tasks.
+* Details token and cost optimization strategies for managing large-scale LLM developer tool interactions via the command line.
 
 ## Why It Matters
 

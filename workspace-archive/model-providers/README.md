@@ -11,7 +11,7 @@ Understanding the pricing, capabilities, and APIs of different model providers i
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) (framework - ESSENTIAL Tier)
 - [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) (tutorial - ESSENTIAL Tier)
 - [Genkit - Open-source AI framework by Google in JavaScript, Go and Python](https://genkit.dev) (framework - ESSENTIAL Tier)
-- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (workflow - ESSENTIAL Tier)
+- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (template - ESSENTIAL Tier)
 - [OpenAI · GitHub](https://github.com/openai) (framework - ESSENTIAL Tier)
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (template - ESSENTIAL Tier)
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit) (template - ESSENTIAL Tier)
@@ -44,4 +44,4 @@ https://github.com/google/generative-ai-python (Gemini SDK)
 
 ---
 
-*Last updated: 2026-12-13 01:39 IST*
+*Last updated: 2026-12-13 14:35 IST*

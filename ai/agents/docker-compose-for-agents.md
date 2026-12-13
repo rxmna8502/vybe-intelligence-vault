@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/docker/compose-for-agents
-collected_at: '2026-12-13T01:22:53.259377+05:30'
+collected_at: '2026-12-13T14:19:19.424459+05:30'
 published_at: '2026-12-08T23:43:32Z'
 tags:
 - agents
@@ -23,9 +23,9 @@ archived: false
 created_at: '2025-05-09T09:20:04Z'
 pushed_at: '2026-10-23T20:09:28Z'
 resource_id: github:docker/compose-for-agents
-first_seen: '2026-12-13T01:22:53.259377+05:30'
-last_seen: '2026-12-13T01:22:53.259377+05:30'
-last_checked: '2026-12-13T01:22:53.259377+05:30'
+first_seen: '2026-12-13T14:19:19.424459+05:30'
+last_seen: '2026-12-13T14:19:19.424459+05:30'
+last_checked: '2026-12-13T14:19:19.424459+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Orchestrates open-source LLMs, agent runtimes, and execution tools within containerized environments using Docker Compose.
-* Provides production-ready configuration examples for self-hosted AI agent architectures and complex agentic workflows.
-* Integrates foundational components like llama.cpp and OpenAI Gym to standardize local AI infrastructure deployment.
+* Orchestrates multi-container AI agent workflows, open-source large language models, and agent runtimes using standardized Docker Compose configurations.
+* Provides production-ready templates and reference architectures integrating local inference backends like `llama.cpp` with tool execution environments.
+* Facilitates self-hosted, reproducible agentic development and testing environments via containerized infrastructure.
 
 ## Why It Matters
 

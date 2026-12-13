@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/MiniRAG
-collected_at: '2026-12-13T01:21:08.159378+05:30'
+collected_at: '2026-12-13T14:17:39.380423+05:30'
 published_at: '2026-12-10T14:45:48Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-01-11T13:24:14Z'
 pushed_at: '2025-10-16T07:43:16Z'
 resource_id: github:hkuds/minirag
-first_seen: '2026-12-13T01:21:08.159378+05:30'
-last_seen: '2026-12-13T01:21:08.159378+05:30'
-last_checked: '2026-12-13T01:21:08.159378+05:30'
+first_seen: '2026-12-13T14:17:39.380423+05:30'
+last_seen: '2026-12-13T14:17:39.380423+05:30'
+last_checked: '2026-12-13T14:17:39.380423+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a streamlined Retrieval-Augmented Generation (RAG) framework optimized specifically for small-scale, open-source Large Language Models.
-* Eliminates complex pipeline heuristics to reduce computational overhead while maintaining competitive generation performance in resource-constrained environments.
-* Leverages advanced local embedding and retrieval mechanisms to enhance semantic context matching and minimize hallucination rates without relying on proprietary APIs.
+* Introduces an optimized Retrieval-Augmented Generation framework designed specifically for small-scale, open-source Large Language Models to reduce system complexity.
+* Streamlines standard RAG pipelines by eliminating heavy auxiliary modules and reliance on proprietary APIs, minimizing inference latency and computational overhead.
+* Leverages targeted prompt engineering and modular retrieval-generation alignment to maximize factual accuracy and contextual relevance within resource-constrained environments.
 
 ## Why It Matters
 

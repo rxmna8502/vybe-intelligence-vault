@@ -4,13 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gptme/gptme-agent-template
-collected_at: '2026-12-13T01:23:53.296441+05:30'
+collected_at: '2026-12-13T14:20:19.516267+05:30'
 published_at: '2026-12-10T20:30:08Z'
 tags:
 - agents
 - anthropic
 - github-repo
-- hackernews
 - python
 - scripts
 - workflows
@@ -21,9 +20,9 @@ archived: false
 created_at: '2024-11-21T09:16:40Z'
 pushed_at: '2026-12-11T17:28:14Z'
 resource_id: github:gptme/gptme-agent-template
-first_seen: '2026-12-13T01:23:53.296441+05:30'
-last_seen: '2026-12-13T01:23:53.296441+05:30'
-last_checked: '2026-12-13T01:23:53.296441+05:30'
+first_seen: '2026-12-13T14:20:19.516267+05:30'
+last_seen: '2026-12-13T14:20:19.516267+05:30'
+last_checked: '2026-12-13T14:20:19.516267+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a persistent workspace template for deploying autonomous, stateful agents via the `gptme` ecosystem.
-* Supports complex automation workflows including software development, continuous learning, and multi-domain computer use.
-* Integrates native support for advanced LLM backends (such as Claude and Codex) to execute multi-step technical tasks.
+* Provides a standardized workspace template for deploying persistent, autonomous agents via the `gptme` ecosystem.
+* Supports advanced AI workflows including software engineering, autonomous learning, research, and computer-use automation.
+* Integrates state persistence mechanisms to maintain long-term context and memory across agent execution sessions.
 
 ## Why It Matters
 

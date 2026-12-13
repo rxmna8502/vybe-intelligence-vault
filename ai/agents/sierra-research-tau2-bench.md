@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/sierra-research/tau2-bench
-collected_at: '2026-12-13T01:23:23.255369+05:30'
+collected_at: '2026-12-13T14:19:49.517724+05:30'
 published_at: '2026-12-12T12:32:28Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-06-09T23:46:17Z'
 pushed_at: '2026-12-10T01:01:26Z'
 resource_id: github:sierra-research/tau2-bench
-first_seen: '2026-12-13T01:23:23.255369+05:30'
-last_seen: '2026-12-13T01:23:23.255369+05:30'
-last_checked: '2026-12-13T01:23:23.255369+05:30'
+first_seen: '2026-12-13T14:19:49.517724+05:30'
+last_seen: '2026-12-13T14:19:49.517724+05:30'
+last_checked: '2026-12-13T14:19:49.517724+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates LLM-based agents on complex tool-use and multi-turn conversational dynamics within simulated real-world user interaction domains.
-* Models realistic user behaviors, intent shifts, and environment interactions to measure conversational agent robustness and execution reliability.
-* Provides a standardized Python benchmark framework for quantifying task completion success rates in multi-agent and tool-integrated ecosystems.
+* Implements $\tau$-bench, a specialized evaluation framework designed to benchmark LLM-based tool-use agents within complex, multi-turn conversational environments involving simulated human users.
+* Models realistic interactions across complex real-world domains by combining API tool execution with dynamic, stateful user behavior simulation.
+* Provides standardized metrics and infrastructure for assessing agent reliability, error recovery, and adherence to constraints during end-to-end task completion.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: sierra-research
 - Stars: 2611
-- Forks: 704
+- Forks: 707
 - Language: Python
 - Topics: ai, benchmark, conversational-agents, language-model-agent, llm
 - Last Updated: 2026-12-12T12:32:28Z

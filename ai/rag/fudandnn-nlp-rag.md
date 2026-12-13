@@ -4,13 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FudanDNN-NLP/RAG
-collected_at: '2026-12-13T01:21:28.216565+05:30'
+collected_at: '2026-12-13T14:17:54.358269+05:30'
 published_at: '2026-11-19T06:54:12Z'
 tags:
+- benchmark
 - github-repo
 - paper
 - python
 - rag
+- workflows
 stars: 349
 language: Python
 status: active
@@ -19,9 +21,9 @@ archived: false
 created_at: '2024-06-29T13:07:50Z'
 pushed_at: '2024-12-21T07:32:41Z'
 resource_id: github:fudandnn-nlp/rag
-first_seen: '2026-12-13T01:21:28.216565+05:30'
-last_seen: '2026-12-13T01:21:28.216565+05:30'
-last_checked: '2026-12-13T01:21:28.216565+05:30'
+first_seen: '2026-12-13T14:17:54.358269+05:30'
+last_seen: '2026-12-13T14:17:54.358269+05:30'
+last_checked: '2026-12-13T14:17:54.358269+05:30'
 health_score: 100
 ---
 
@@ -29,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the systematic empirical study on retrieval-augmented generation (RAG) best practices presented at EMNLP 2024 by Fudan DNN-NLP.
-* Evaluates architectural variations across different pipeline stages, including query transformation, chunking strategies, retriever selection, and reranking mechanisms.
-* Provides modular Python implementations to optimize end-to-end RAG system performance based on identified empirical configurations.
+* Implements systematic empirical evaluations and best practices for Retrieval-Augmented Generation (RAG) pipelines as detailed in the EMNLP 2024 study.
+* Optimizes core RAG workflow components, including document parsing, chunking strategies, embedding models, and retrieval-reranking mechanisms.
+* Provides modular Python implementations designed to benchmark and enhance generation faithfulness and retrieval accuracy in LLM applications.
 
 ## Why It Matters
 

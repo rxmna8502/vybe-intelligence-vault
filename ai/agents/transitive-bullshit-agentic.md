@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/transitive-bullshit/agentic
-collected_at: '2026-12-13T01:24:18.241843+05:30'
+collected_at: '2026-12-13T14:20:44.468039+05:30'
 published_at: '2026-12-12T10:34:52Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: true
 created_at: '2022-12-03T00:05:09Z'
 pushed_at: '2026-02-11T04:50:03Z'
 resource_id: github:transitive-bullshit/agentic
-first_seen: '2026-12-13T01:24:18.241843+05:30'
-last_seen: '2026-12-13T01:24:18.241843+05:30'
-last_checked: '2026-12-13T01:24:18.241843+05:30'
+first_seen: '2026-12-13T14:20:44.468039+05:30'
+last_seen: '2026-12-13T14:20:44.468039+05:30'
+last_checked: '2026-12-13T14:20:44.468039+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Facilitates the instantaneous monetization of application programming interfaces by exposing them as paid Model Context Protocol (MCP) servers for large language models and autonomous agents.
-* Built using TypeScript, natively integrating with modern LLM ecosystems and OpenAI-driven agent architectures to handle service discovery and invocation dynamically.
-* Implements a streamlined mediation layer that bridges standard API endpoints with decentralized agentic payment and execution protocols.
+* Provides a TypeScript framework designed to instantly monetize arbitrary backend APIs by exposing them as Model Context Protocol (MCP) servers for LLM agents.
+* Integrates directly with OpenAI and other major LLM tooling ecosystems to facilitate seamless agentic function calling and dynamic tool discovery.
+* Simplifies the payment and authentication gating layer required to expose programmatic endpoints to autonomous AI agents.
 
 ## Why It Matters
 

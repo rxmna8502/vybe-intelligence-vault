@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/KruxAI/ragbuilder
-collected_at: '2026-12-13T01:22:08.260909+05:30'
+collected_at: '2026-12-13T14:18:34.396566+05:30'
 published_at: '2026-12-02T13:16:11Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-06-24T07:25:00Z'
 pushed_at: '2026-10-02T02:28:43Z'
 resource_id: github:kruxai/ragbuilder
-first_seen: '2026-12-13T01:22:08.260909+05:30'
-last_seen: '2026-12-13T01:22:08.260909+05:30'
-last_checked: '2026-12-13T01:22:08.260909+05:30'
+first_seen: '2026-12-13T14:18:34.396566+05:30'
+last_seen: '2026-12-13T14:18:34.396566+05:30'
+last_checked: '2026-12-13T14:18:34.396566+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Automated experimentation framework for benchmarking and identifying optimal Retrieval-Augmented Generation (RAG) pipeline configurations.
-* Modular Python toolkit supporting diverse embedding models, vector databases, and chunking strategies tailored for production environments.
-* Integrates evaluation metrics to systematically assess and compare RAG pipeline accuracy and retrieval performance.
+* Automates the generation and evaluation of production-ready Retrieval-Augmented Generation (RAG) pipelines across multiple data configurations.
+* Benchmarks varying combinations of embedding models, vector databases, chunking strategies, and LLMs to determine optimal system performance.
+* Provides a modular Python toolkit for developers to systematically iterate, test, and deploy optimized GenAI retrieval architectures.
 
 ## Why It Matters
 

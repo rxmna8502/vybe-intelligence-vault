@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bakrianoo/mini-rag
-collected_at: '2026-12-13T01:22:03.120958+05:30'
+collected_at: '2026-12-13T14:18:29.430135+05:30'
 published_at: '2026-12-10T16:58:20Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-02-27T13:39:48Z'
 pushed_at: '2025-08-15T05:41:12Z'
 resource_id: github:bakrianoo/mini-rag
-first_seen: '2026-12-13T01:22:03.120958+05:30'
-last_seen: '2026-12-13T01:22:03.120958+05:30'
-last_checked: '2026-12-13T01:22:03.120958+05:30'
+first_seen: '2026-12-13T14:18:29.430135+05:30'
+last_seen: '2026-12-13T14:18:29.430135+05:30'
+last_checked: '2026-12-13T14:18:29.430135+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an educational, step-by-step architecture for building production-ready Retrieval-Augmented Generation (RAG) applications using Python and FastAPI.
-* Integrates containerized workflows and deployment patterns via Docker to mirror scalable, real-world Generative AI microservice design.
-* Serves as a hands-on reference implementation bridging core embedding/retrieval mechanics with robust backend API engineering.
+* Implements a step-by-step educational architecture for building production-ready Retrieval-Augmented Generation (RAG) pipelines in Python.
+* Exposes core backend functionality via a high-performance FastAPI service wrapped in containerized Docker environments.
+* Demonstrates end-to-end GenAI application workflows combining vector retrieval systems with generative LLM inference.
 
 ## Why It Matters
 

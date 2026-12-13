@@ -4,14 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/The-Pocket/PocketFlow-Template-Python
-collected_at: '2026-12-13T01:24:13.273330+05:30'
+collected_at: '2026-12-13T14:20:39.456180+05:30'
 published_at: '2026-12-08T19:52:16Z'
 tags:
 - agents
 - github-repo
 - python
-- scripts
-- workflows
 stars: 397
 language: Python
 status: active
@@ -19,9 +17,9 @@ archived: false
 created_at: '2025-02-18T04:15:32Z'
 pushed_at: '2025-08-04T00:27:57Z'
 resource_id: github:the-pocket/pocketflow-template-python
-first_seen: '2026-12-13T01:24:13.273330+05:30'
-last_seen: '2026-12-13T01:24:13.273330+05:30'
-last_checked: '2026-12-13T01:24:13.273330+05:30'
+first_seen: '2026-12-13T14:20:39.456180+05:30'
+last_seen: '2026-12-13T14:20:39.456180+05:30'
+last_checked: '2026-12-13T14:20:39.456180+05:30'
 health_score: 100
 ---
 
@@ -29,9 +27,7 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized Python project template specifically engineered for agentic coding workflows.
-* Integrates automated configuration and structure designed to support AI-driven software development paradigms.
-* Streamlines repository initialization for deploying agent-managed codebases and scalable software automation.
+* Provides a standardized Python project template specifically
 
 ## Why It Matters
 
