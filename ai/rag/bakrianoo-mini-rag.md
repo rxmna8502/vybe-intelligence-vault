@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bakrianoo/mini-rag
-collected_at: '2026-12-14T09:28:18.811656+05:30'
+collected_at: '2026-12-15T02:40:01.094624+05:30'
 published_at: '2026-12-10T16:58:20Z'
 tags:
 - github-repo
 - python
 - rag
-- workflows
 stars: 782
 language: Python
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-02-27T13:39:48Z'
 pushed_at: '2025-08-15T05:41:12Z'
 resource_id: github:bakrianoo/mini-rag
-first_seen: '2026-12-14T09:28:18.811656+05:30'
-last_seen: '2026-12-14T09:28:18.811656+05:30'
-last_checked: '2026-12-14T09:28:18.811656+05:30'
+first_seen: '2026-12-15T02:40:01.094624+05:30'
+last_seen: '2026-12-15T02:40:01.094624+05:30'
+last_checked: '2026-12-15T02:40:01.094624+05:30'
 health_score: 100
 ---
 
@@ -30,8 +29,8 @@ health_score: 100
 ## Summary
 
 * Implements a production-ready Retrieval-Augmented Generation (RAG) architecture using Python and FastAPI for educational purposes.
-* Incorporates containerization via Docker to ensure reproducible and deployable environments for generative AI workflows.
-* Demonstrates modular, step-by-step pipeline construction integrating document ingestion, vector retrieval, and LLM generation.
+* Containerized via Docker to ensure reproducible deployments and standardized execution environments.
+* Focuses on modular design patterns for integrating generative AI pipelines with vector retrieval systems.
 
 ## Why It Matters
 
@@ -41,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: bakrianoo
 - Stars: 782
-- Forks: 353
+- Forks: 354
 - Language: Python
 - Topics: docker, education, fastapi, genai, python, rag
 - Last Updated: 2026-12-10T16:58:20Z

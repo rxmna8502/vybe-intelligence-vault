@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/docker/compose-for-agents
-collected_at: '2026-12-13T14:19:19.424459+05:30'
-published_at: '2026-12-08T23:43:32Z'
+collected_at: '2026-12-15T02:40:51.124924+05:30'
+published_at: '2026-12-14T12:36:08Z'
 tags:
 - agents
 - github-repo
@@ -15,7 +15,7 @@ tags:
 - reddit
 - typescript
 - workflows
-stars: 1084
+stars: 1085
 language: TypeScript
 status: active
 license: Apache-2.0
@@ -23,9 +23,9 @@ archived: false
 created_at: '2025-05-09T09:20:04Z'
 pushed_at: '2026-10-23T20:09:28Z'
 resource_id: github:docker/compose-for-agents
-first_seen: '2026-12-13T14:19:19.424459+05:30'
-last_seen: '2026-12-13T14:19:19.424459+05:30'
-last_checked: '2026-12-13T14:19:19.424459+05:30'
+first_seen: '2026-12-15T02:40:51.124924+05:30'
+last_seen: '2026-12-15T02:40:51.124924+05:30'
+last_checked: '2026-12-15T02:40:51.124924+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,7 @@ health_score: 100
 
 ## Summary
 
-* Orchestrates multi-container AI agent workflows, open-source large language models, and agent runtimes using standardized Docker Compose configurations.
-* Provides production-ready templates and reference architectures integrating local inference backends like `llama.cpp` with tool execution environments.
-* Facilitates self-hosted, reproducible agentic development and testing environments via containerized infrastructure.
+* Orche
 
 ## Why It Matters
 
@@ -44,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: docker
-- Stars: 1084
-- Forks: 487
+- Stars: 1085
+- Forks: 486
 - Language: TypeScript
 - Topics: agentic-workflows, ai-agents, docker, docker-compose, examples, large-language-models, llama-cpp, openai-gym, self-hosted
-- Last Updated: 2026-12-08T23:43:32Z
+- Last Updated: 2026-12-14T12:36:08Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-05-09T09:20:04Z

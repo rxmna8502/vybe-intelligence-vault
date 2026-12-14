@@ -25,8 +25,8 @@ https://github.com/steven-tey/precedent (Precedent Next.js Template)
 - [kylestratis/ai_agents_mcp_examples](https://github.com/kylestratis/ai_agents_mcp_examples)
 - [vonzosten/awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph)
 - [secureagentics/Adrian](https://github.com/secureagentics/Adrian)
+- [ghuntley/how-to-build-a-coding-agent](https://github.com/ghuntley/how-to-build-a-coding-agent)
 - [Tencent/AI-Infra-Guard](https://github.com/tencent/ai-infra-guard)
-- [vin67/crewai_docker](https://github.com/vin67/crewai_docker)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/steven-tey/precedent (Precedent Next.js Template)
 
 ---
 
-*Last updated: 2026-12-14 09:45 IST*
+*Last updated: 2026-12-15 02:55 IST*

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/felladrin/awesome-ai-web-search
-collected_at: '2026-12-14T09:27:58.847151+05:30'
+collected_at: '2026-12-15T02:39:41.120685+05:30'
 published_at: '2026-12-13T20:31:31Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-11-09T19:13:37Z'
 pushed_at: '2026-12-10T20:39:25Z'
 resource_id: github:felladrin/awesome-ai-web-search
-first_seen: '2026-12-14T09:27:58.847151+05:30'
-last_seen: '2026-12-14T09:27:58.847151+05:30'
-last_checked: '2026-12-14T09:27:58.847151+05:30'
+first_seen: '2026-12-15T02:39:41.120685+05:30'
+last_seen: '2026-12-15T02:39:41.120685+05:30'
+last_checked: '2026-12-15T02:39:41.120685+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive directory of software and tools integrating artificial intelligence with web search capabilities.
-* Focuses on implementations utilizing retrieval-augmented generation (RAG), LLM inference, and advanced information retrieval paradigms.
-* Acts as a centralized resource for developers tracking generative AI tools, question-answering systems, and metasearch engines.
+* Curated collection of software and platforms integrating artificial intelligence with web search and information retrieval systems.
+* Focuses on implementations utilizing Retrieval-Augmented Generation (RAG), LLM inference, and AI-assisted metasearch capabilities.
+* Serves as an open-source directory for developers building generative AI question-answering tools and intelligent search engines.
 
 ## Why It Matters
 

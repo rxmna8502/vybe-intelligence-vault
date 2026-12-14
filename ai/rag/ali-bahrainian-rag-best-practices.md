@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-14T09:27:43.822198+05:30'
+collected_at: '2026-12-15T02:39:26.055615+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-14T09:27:43.822198+05:30'
-last_seen: '2026-12-14T09:27:43.822198+05:30'
-last_checked: '2026-12-14T09:27:43.822198+05:30'
+first_seen: '2026-12-15T02:39:26.055615+05:30'
+last_seen: '2026-12-15T02:39:26.055615+05:30'
+last_checked: '2026-12-15T02:39:26.055615+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,8 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search strategies, query expansion, and cross-encoder re-ranking mechanisms.
-* Utilizes modular Python pipelines for chunking strategy experimentation, embedding model benchmarking, and context window compression to mitigate hallucination rates.
-* Incorporates evaluation frameworks using RAG triad metrics (context relevance, groundedness, and answer relevance) to systematically tune retrieval and generation hyperparameters.
+* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search, semantic chunking, and re-ranking mechanisms to improve retrieval precision.
+* Incorporates evaluation frameworks using metrics like faithfulness, answer relevance, and context recall to systematically assess and mitigate hallucinations.
 
 ## Why It Matters
 

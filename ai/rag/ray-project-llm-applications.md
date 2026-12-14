@@ -4,10 +4,9 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ray-project/llm-applications
-collected_at: '2026-12-14T09:28:23.931272+05:30'
+collected_at: '2026-12-15T02:40:06.161879+05:30'
 published_at: '2026-12-11T15:57:58Z'
 tags:
-- benchmark
 - github-repo
 - jupyter notebook
 - meta-ai
@@ -23,9 +22,9 @@ archived: false
 created_at: '2023-08-16T04:41:26Z'
 pushed_at: '2026-08-15T00:14:04Z'
 resource_id: github:ray-project/llm-applications
-first_seen: '2026-12-14T09:28:23.931272+05:30'
-last_seen: '2026-12-14T09:28:23.931272+05:30'
-last_checked: '2026-12-14T09:28:23.931272+05:30'
+first_seen: '2026-12-15T02:40:06.161879+05:30'
+last_seen: '2026-12-15T02:40:06.161879+05:30'
+last_checked: '2026-12-15T02:40:06.161879+05:30'
 health_score: 100
 ---
 
@@ -33,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-grade architectures and code examples for building scalable Retrieval-Augmented Generation (RAG) pipelines using Ray.
-* Integrates distributed machine learning workflows for LLM fine-tuning, evaluation, and downstream inference across cluster environments.
-* Utilizes Anyscale infrastructure patterns to optimize throughput, latency, and resource utilization for open-source models like Llama 2 alongside proprietary APIs.
+* Provides a production-grade framework for building and scaling Retrieval-Augmented Generation (RAG) pipelines using Ray and Anyscale.
+* Implements distributed machine learning workflows for high-throughput LLM fine-tuning and inference.
+* Integrates open-source foundation models (such as Llama 2) with external vector search and data ingestion paradigms.
 
 ## Why It Matters
 

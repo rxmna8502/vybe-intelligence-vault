@@ -24,9 +24,9 @@ https://github.com/neuri-ai/llm-guard (LLM Guard)
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit)
 - [ProjectRecon/awesome-ai-agents-security](https://github.com/ProjectRecon/awesome-ai-agents-security)
 - [msoedov/agentic_security](https://github.com/msoedov/agentic_security)
-- [CyberSunil/LLMVault](https://github.com/CyberSunil/LLMVault)
 - [Leonxlnx/agentic-ai-prompt-research](https://github.com/Leonxlnx/agentic-ai-prompt-research)
 - [0sec-labs/0security](https://github.com/0sec-labs/0security)
+- [CyberSunil/LLMVault](https://github.com/CyberSunil/LLMVault)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/neuri-ai/llm-guard (LLM Guard)
 
 ---
 
-*Last updated: 2026-12-14 09:46 IST*
+*Last updated: 2026-12-15 02:56 IST*

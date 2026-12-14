@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/CALLE-AI/awesome-phone-call-agents
-collected_at: '2026-12-14T09:29:08.902041+05:30'
+collected_at: '2026-12-15T02:40:51.107045+05:30'
 published_at: '2026-12-08T00:20:48Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-05-08T06:45:28Z'
 pushed_at: '2026-11-28T02:14:38Z'
 resource_id: github:calle-ai/awesome-phone-call-agents
-first_seen: '2026-12-14T09:29:08.902041+05:30'
-last_seen: '2026-12-14T09:29:08.902041+05:30'
-last_checked: '2026-12-14T09:29:08.902041+05:30'
+first_seen: '2026-12-15T02:40:51.107045+05:30'
+last_seen: '2026-12-15T02:40:51.107045+05:30'
+last_checked: '2026-12-15T02:40:51.107045+05:30'
 health_score: 100
 ---
 
@@ -30,8 +30,8 @@ health_score: 100
 ## Summary
 
 * Provides portable phone-call agent skills, applications, examples, adapters, and scheduler recipes implemented in TypeScript.
-* Integrates telephony capabilities to enable AI agents to execute automated, programmatic voice interactions and phone-based workflows.
-* Features a modular architecture designed for extensibility across various telecommunication backends and AI execution engines.
+* Designed to facilitate the integration and deployment of voice-based AI communication workflows.
+* Serves as a centralized resource and toolkit for building programmable telephony agents.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: CALLE-AI
 - Stars: 119
-- Forks: 509
+- Forks: 507
 - Language: TypeScript
 - Topics: None
 - Last Updated: 2026-12-08T00:20:48Z

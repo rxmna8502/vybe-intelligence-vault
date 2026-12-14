@@ -4,24 +4,25 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/hoodini/ai-agents-skills
-collected_at: '2026-12-13T14:18:54.384596+05:30'
-published_at: '2026-12-04T09:32:31Z'
+collected_at: '2026-12-15T02:40:21.220636+05:30'
+published_at: '2026-12-14T13:37:58Z'
 tags:
 - agents
 - anthropic
 - github-repo
-- hackernews
 - python
-stars: 306
+- scripts
+- workflows
+stars: 307
 language: Python
 status: active
 archived: false
 created_at: '2026-01-07T15:25:35Z'
 pushed_at: '2026-11-29T06:46:18Z'
 resource_id: github:hoodini/ai-agents-skills
-first_seen: '2026-12-13T14:18:54.384596+05:30'
-last_seen: '2026-12-13T14:18:54.384596+05:30'
-last_checked: '2026-12-13T14:18:54.384596+05:30'
+first_seen: '2026-12-15T02:40:21.220636+05:30'
+last_seen: '2026-12-15T02:40:21.220636+05:30'
+last_checked: '2026-12-15T02:40:21.220636+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curates specialized technical capabilities and skills specifically designed for AI coding agents including Claude Code, GitHub Copilot, Cursor, and Windsurf.
-* Developed and structured primarily using Python as the core implementation language within a VS Code Insiders ecosystem.
-* Serves as a modular framework to extend the deterministic execution pathways and contextual awareness of LLM-based development assistants.
+* Curated repository containing specialized modular skill definitions designed to extend the capabilities of AI coding agents like Claude Code, GitHub Copilot, Cursor, and Windsurf.
+* Implemented primarily in Python to handle task automation, context generation, and agent workflow orchestration within developer environments.
+* Optimized for IDE integrations such as VS Code Insiders, providing structured domain knowledge and executable instructions to improve agent generation accuracy.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: hoodini
-- Stars: 306
+- Stars: 307
 - Forks: 79
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-04T09:32:31Z
+- Last Updated: 2026-12-14T13:37:58Z
 - Archived: No
 - Created At: 2026-01-07T15:25:35Z
 - Pushed At: 2026-11-29T06:46:18Z

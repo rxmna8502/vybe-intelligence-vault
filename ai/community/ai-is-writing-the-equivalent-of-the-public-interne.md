@@ -13,13 +13,14 @@ collected_at: '2026-12-14T09:26:07.413263+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:ai-is-writing-the-equivalent-of-the-public-interne
 first_seen: '2026-12-14T09:26:07.413263+05:30'
 last_seen: '2026-12-14T09:26:07.413263+05:30'
 last_checked: '2026-12-14T09:26:07.413263+05:30'
 health_score: 100
 ---
+
 
 # AI is writing the equivalent of the public internet every 15 days
 

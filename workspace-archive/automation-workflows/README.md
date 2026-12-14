@@ -11,7 +11,7 @@ Automated workflows connect AI models to tasks, databases, and cron schedules.
 - [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000) (template - ESSENTIAL Tier)
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) (template - ESSENTIAL Tier)
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (prompt - ESSENTIAL Tier)
-- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (template - ESSENTIAL Tier)
+- [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) (workflow - ESSENTIAL Tier)
 - [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills) (framework - ESSENTIAL Tier)
 - [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) (tutorial - ESSENTIAL Tier)
 - [xindoo/agentic-design-patterns](https://github.com/xindoo/agentic-design-patterns) (tutorial - ESSENTIAL Tier)
@@ -23,7 +23,7 @@ https://github.com/n8n-io/n8n (n8n)
 - [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000)
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates)
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills)
-- [docker/compose-for-agents](https://github.com/docker/compose-for-agents)
+- [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)
 - [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills)
 - [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook)
 
@@ -43,4 +43,4 @@ https://github.com/n8n-io/n8n (n8n)
 
 ---
 
-*Last updated: 2026-12-14 09:47 IST*
+*Last updated: 2026-12-15 02:56 IST*

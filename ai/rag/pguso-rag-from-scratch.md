@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/rag-from-scratch
-collected_at: '2026-12-14T09:27:08.749882+05:30'
+collected_at: '2026-12-15T02:38:51.188480+05:30'
 published_at: '2026-12-13T06:52:29Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-10-27T16:19:58Z'
 pushed_at: '2026-03-11T11:44:33Z'
 resource_id: github:pguso/rag-from-scratch
-first_seen: '2026-12-14T09:27:08.749882+05:30'
-last_seen: '2026-12-14T09:27:08.749882+05:30'
-last_checked: '2026-12-14T09:27:08.749882+05:30'
+first_seen: '2026-12-15T02:38:51.188480+05:30'
+last_seen: '2026-12-15T02:38:51.188480+05:30'
+last_checked: '2026-12-15T02:38:51.188480+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a local Retrieval-Augmented Generation (RAG) pipeline from scratch in Node.js using `node-llama-cpp` to eliminate third-party API black boxes and external dependencies.
-* Exposes underlying RAG mechanics including text chunking, embedding generation, semantic vector search, and context injection for LLM prompt augmentation.
-* Demonstrates modular AI architecture principles suitable for building educational RAG chatbots and autonomous agents natively in JavaScript.
+* Implements a complete Retrieval-Augmented Generation (RAG) pipeline natively in JavaScript and Node.js without relying on high-level abstraction black boxes.
+* Utilizes `node-llama-cpp` to execute local Large Language Models (LLMs) and local embedding generation entirely on-device.
+* Demonstrates foundational mechanics including vector search algorithms, contextual data retrieval, and prompt context augmentation.
 
 ## Why It Matters
 

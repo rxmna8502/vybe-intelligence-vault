@@ -13,13 +13,14 @@ collected_at: '2026-12-14T09:26:06.738421+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:at-17-hannah-cairo-solved-a-major-math-mystery-202
 first_seen: '2026-12-14T09:26:06.738421+05:30'
 last_seen: '2026-12-14T09:26:06.738421+05:30'
 last_checked: '2026-12-14T09:26:06.738421+05:30'
 health_score: 100
 ---
+
 
 # At 17, Hannah Cairo Solved a Major Math Mystery (2025)
 

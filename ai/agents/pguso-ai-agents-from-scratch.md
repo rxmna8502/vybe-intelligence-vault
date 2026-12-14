@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/ai-agents-from-scratch
-collected_at: '2026-12-13T01:22:33.212874+05:30'
-published_at: '2026-12-12T11:14:31Z'
+collected_at: '2026-12-15T02:40:31.093861+05:30'
+published_at: '2026-12-14T03:22:28Z'
 tags:
 - agents
 - frontend_ui
@@ -13,7 +13,7 @@ tags:
 - javascript
 - meta-ai
 - models
-stars: 4936
+stars: 4937
 language: JavaScript
 status: active
 license: MIT
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-10-23T19:39:04Z'
 pushed_at: '2026-07-24T15:40:39Z'
 resource_id: github:pguso/ai-agents-from-scratch
-first_seen: '2026-12-13T01:22:33.212874+05:30'
-last_seen: '2026-12-13T01:22:33.212874+05:30'
-last_checked: '2026-12-13T01:22:33.212874+05:30'
+first_seen: '2026-12-15T02:40:31.093861+05:30'
+last_seen: '2026-12-15T02:40:31.093861+05:30'
+last_checked: '2026-12-15T02:40:31.093861+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements custom AI agents from scratch using JavaScript and local LLMs via `node-llama-cpp`, eliminating high-level abstraction black boxes.
-* Demonstrates core agent architecture mechanics, specifically programmatic function calling and memory management.
-* Provides hands-on implementations of Reasoning and Acting (ReAct) patterns for deterministic task execution and tool utilization.
+* Implements local AI agents from scratch using JavaScript and `node-llama-cpp` to eliminate black-box abstractions and provide low-level control.
+* Demonstrates core agentic architectures by manually coding ReAct (Reasoning and Acting) loops and state management.
+* Teaches the mechanics of LLM function calling and persistent memory systems without relying on high-level orchestration frameworks.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: pguso
-- Stars: 4936
-- Forks: 714
+- Stars: 4937
+- Forks: 713
 - Language: JavaScript
 - Topics: ai-agents, educational, function-calling, llm, llm-agent, node-llama-cpp, react-agent, tutorial
-- Last Updated: 2026-12-12T11:14:31Z
+- Last Updated: 2026-12-14T03:22:28Z
 - License: MIT
 - Archived: No
 - Created At: 2025-10-23T19:39:04Z

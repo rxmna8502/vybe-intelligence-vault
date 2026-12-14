@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NVIDIA/workbench-example-hybrid-rag
-collected_at: '2026-12-14T09:27:28.840776+05:30'
+collected_at: '2026-12-15T02:39:11.087904+05:30'
 published_at: '2026-12-10T08:56:34Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 386
 language: Python
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-03-11T15:57:29Z'
 pushed_at: '2025-08-12T17:57:18Z'
 resource_id: github:nvidia/workbench-example-hybrid-rag
-first_seen: '2026-12-14T09:27:28.840776+05:30'
-last_seen: '2026-12-14T09:27:28.840776+05:30'
-last_checked: '2026-12-14T09:27:28.840776+05:30'
+first_seen: '2026-12-15T02:39:11.087904+05:30'
+last_seen: '2026-12-15T02:39:11.087904+05:30'
+last_checked: '2026-12-15T02:39:11.087904+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing NVIDIA AI Workbench for hybrid search capabilities.
-* Integrates vector-based semantic search with traditional keyword-based retrieval to optimize context precision for LLM generation.
-* Designed for containerized execution within local or cloud environments leveraging NVIDIA's hardware acceleration stack.
+* Implements a hybrid Retrieval-Augmented Generation (RAG) pipeline optimized for execution within the NVIDIA AI Workbench environment.
+* Combines sparse and dense retrieval methodologies to improve context relevance and semantic search accuracy for large language models.
+* Utilizes Python for orchestrating data ingestion, vector database integration, and LLM generation workflows.
 
 ## Why It Matters
 

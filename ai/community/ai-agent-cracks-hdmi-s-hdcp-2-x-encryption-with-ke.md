@@ -14,13 +14,14 @@ tags:
 - agents
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-ke
 first_seen: '2026-12-14T09:26:06.656358+05:30'
 last_seen: '2026-12-14T09:26:06.656358+05:30'
 last_checked: '2026-12-14T09:26:06.656358+05:30'
 health_score: 100
 ---
+
 
 # AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors
 

@@ -4,10 +4,9 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/sleeepeer/PoisonedRAG
-collected_at: '2026-12-13T01:21:53.386925+05:30'
+collected_at: '2026-12-15T02:39:51.042815+05:30'
 published_at: '2026-12-10T12:39:02Z'
 tags:
-- benchmark
 - github-repo
 - python
 - rag
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-02-09T04:25:56Z'
 pushed_at: '2026-01-27T15:29:32Z'
 resource_id: github:sleeepeer/poisonedrag
-first_seen: '2026-12-13T01:21:53.386925+05:30'
-last_seen: '2026-12-13T01:21:53.386925+05:30'
-last_checked: '2026-12-13T01:21:53.386925+05:30'
+first_seen: '2026-12-15T02:39:51.042815+05:30'
+last_seen: '2026-12-15T02:39:51.042815+05:30'
+last_checked: '2026-12-15T02:39:51.042815+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements Knowledge Corruption Attacks targeting Retrieval-Augmented Generation (RAG) systems in Large Language Models, as presented at USENIX Security 2025.
-* Evaluates vulnerabilities in the retrieval pipeline by injecting poisoned passages into external knowledge bases to manipulate downstream LLM generation.
-* Provides a Python-based experimental framework for benchmarking the robustness and security of trustworthy AI architectures against data poisoning.
+* Introduces PoisonedRAG, a novel knowledge corruption attack vector targeting Retrieval-Augmented Generation (RAG) frameworks in Large Language Models (USENIX Security 2025).
+* Demonstrates how injecting meticulously crafted malicious passages into external retrieval databases can manipulate downstream LLM generation behavior and outputs.
+* Evaluates the vulnerability of contemporary RAG pipelines to data poisoning, highlighting critical trust and security challenges in retrieval-augmented AI systems.
 
 ## Why It Matters
 

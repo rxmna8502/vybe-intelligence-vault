@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vivy-yi/rag-tutorial
-collected_at: '2026-12-14T09:27:08.794239+05:30'
+collected_at: '2026-12-15T02:38:51.188170+05:30'
 published_at: '2026-12-08T07:03:08Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-02-10T16:43:21Z'
 pushed_at: '2026-02-11T01:29:17Z'
 resource_id: github:vivy-yi/rag-tutorial
-first_seen: '2026-12-14T09:27:08.794239+05:30'
-last_seen: '2026-12-14T09:27:08.794239+05:30'
-last_checked: '2026-12-14T09:27:08.794239+05:30'
+first_seen: '2026-12-15T02:38:51.188170+05:30'
+last_seen: '2026-12-15T02:38:51.188170+05:30'
+last_checked: '2026-12-15T02:38:51.188170+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, 4-module RAG curriculum spanning fundamental concepts to production deployment across 20 chapters and 17 Jupyter Notebooks.
-* Implements vector database integration and retrieval optimization techniques using LangChain and modern LLM frameworks.
-* Features 6 enterprise-grade practical case studies tailored for production-ready Retrieval-Augmented Generation architectures.
+* Provides a comprehensive, 20-chapter technical curriculum across 4 distinct modules spanning RAG fundamentals to production-ready deployment.
+* Includes 17 interactive Jupyter Notebooks demonstrating hands-on implementation details using LangChain, LLMs, and vector databases.
+* Features 6 enterprise-grade practical case studies designed for real-world retrieval-augmented generation architectures.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: vivy-yi
 - Stars: 127
-- Forks: 23
+- Forks: 24
 - Language: Jupyter Notebook
 - Topics: chinese, langchain, llm, rag, retrieval-augmented-generation, tutorial, vector-database
 - Last Updated: 2026-12-08T07:03:08Z

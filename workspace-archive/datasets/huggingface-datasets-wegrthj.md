@@ -1,5 +1,5 @@
 ---
-title: wegrthj/e94fjt-qi9l-raw
+title: wegrthj/l36l5h-qi9l-data
 archive_category: datasets
 source_category: ai/models
 source_url: https://huggingface.co/datasets/wegrthj
@@ -19,7 +19,7 @@ selection_reason:
 - Valuable developer reference
 ---
 
-# wegrthj/e94fjt-qi9l-raw
+# wegrthj/l36l5h-qi9l-data
 
 ## Why This Is In The Archive
 
@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: wegrthj/e94fjt-qi9l-raw (Likes: 12, Downloads: 2748576)
+Trending Hugging Face dataset: wegrthj/l36l5h-qi9l-data (Likes: 3, Downloads: 2138521)
 
 ## Use Cases
 

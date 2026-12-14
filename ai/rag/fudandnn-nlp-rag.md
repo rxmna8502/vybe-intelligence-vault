@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FudanDNN-NLP/RAG
-collected_at: '2026-12-14T09:27:43.793907+05:30'
+collected_at: '2026-12-15T02:39:26.076331+05:30'
 published_at: '2026-11-19T06:54:12Z'
 tags:
 - benchmark
@@ -12,6 +12,7 @@ tags:
 - paper
 - python
 - rag
+- scripts
 stars: 349
 language: Python
 status: active
@@ -20,9 +21,9 @@ archived: false
 created_at: '2024-06-29T13:07:50Z'
 pushed_at: '2024-12-21T07:32:41Z'
 resource_id: github:fudandnn-nlp/rag
-first_seen: '2026-12-14T09:27:43.793907+05:30'
-last_seen: '2026-12-14T09:27:43.793907+05:30'
-last_checked: '2026-12-14T09:27:43.793907+05:30'
+first_seen: '2026-12-15T02:39:26.076331+05:30'
+last_seen: '2026-12-15T02:39:26.076331+05:30'
+last_checked: '2026-12-15T02:39:26.076331+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements "Searching for Best Practices in Retrieval-Augmented Generation" (EMNLP 2024), focusing on optimizing RAG pipeline components.
-* Provides modular Python implementations for systematic evaluation of retrieval, reranking, and generation strategies.
-* Analyzes architectural trade-offs to determine optimal configurations for knowledge-intensive NLP tasks.
+* Implements the systematic evaluation framework from the EMNLP 2024 paper "Searching for Best Practices in Retrieval-Augmented Generation" to optimize pipeline components.
+* Analyzes and benchmarks critical RAG design choices, including chunking strategies, embedding models, retrieval top-k parameters, and re-ranking mechanisms.
+* Provides modular Python scripts for reproducing empirical findings on optimal configurations for knowledge-intensive NLP tasks.
 
 ## Why It Matters
 

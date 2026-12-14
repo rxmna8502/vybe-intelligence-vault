@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/workflow-builder-template
-collected_at: '2026-12-14T09:28:58.907773+05:30'
+collected_at: '2026-12-15T02:40:41.101175+05:30'
 published_at: '2026-12-14T01:37:49Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-11-03T17:14:16Z'
 pushed_at: '2026-11-10T17:23:41Z'
 resource_id: github:vercel-labs/workflow-builder-template
-first_seen: '2026-12-14T09:28:58.907773+05:30'
-last_seen: '2026-12-14T09:28:58.907773+05:30'
-last_checked: '2026-12-14T09:28:58.907773+05:30'
+first_seen: '2026-12-15T02:40:41.101175+05:30'
+last_seen: '2026-12-15T02:40:41.101175+05:30'
+last_checked: '2026-12-15T02:40:41.101175+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a visual node-based graph interface for orchestrating multi-agent AI workflows and automated pipelines in TypeScript.
-* Leverages Vercel's infrastructure primitives to execute distributed, asynchronous state machines and step functions.
-* Provides modular execution primitives designed for extensibility, allowing custom LLM node types and tool integration.
+* Implements a visual node-based editor interface specifically designed for orchestrating complex AI agent pipelines and data flows in TypeScript.
+* Integrates modular execution runtimes capable of chaining LLM calls, conditional branching, and custom tool execution.
+* Leverages modern web standards and Vercel infrastructure primitives to optimize state management and workflow rendering performance.
 
 ## Why It Matters
 

@@ -4,23 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/jxzhangjhu/Awesome-LLM-RAG
-collected_at: '2026-12-14T09:27:53.795651+05:30'
-published_at: '2026-12-13T13:16:19Z'
+collected_at: '2026-12-15T02:39:36.022716+05:30'
+published_at: '2026-12-14T06:37:00Z'
 tags:
 - github-repo
 - hackernews
+- paper
 - rag
 - unknown
-stars: 1376
+stars: 1377
 language: Unknown
 status: active
 archived: false
 created_at: '2023-10-26T17:47:05Z'
 pushed_at: '2026-12-13T16:39:10Z'
 resource_id: github:jxzhangjhu/awesome-llm-rag
-first_seen: '2026-12-14T09:27:53.795651+05:30'
-last_seen: '2026-12-14T09:27:53.795651+05:30'
-last_checked: '2026-12-14T09:27:53.795651+05:30'
+first_seen: '2026-12-15T02:39:36.022716+05:30'
+last_seen: '2026-12-15T02:39:36.022716+05:30'
+last_checked: '2026-12-15T02:39:36.022716+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository focusing on advanced Retrieval-Augmented Generation (RAG) methodologies for Large Language Models.
-* Aggregates foundational research, libraries, and tools related to vector embeddings and information retrieval.
-* Serves as an index for state-of-the-art techniques aimed at mitigating hallucinations and improving context-grounded generation in LLMs.
+* Curated resource repository dedicated to advanced Retrieval-Augmented Generation (RAG) techniques for Large Language Models.
+* Aggregates academic papers, methodologies, and tools focusing on information retrieval, embedding models, and contextual generation.
+* Serves as a centralized directory for tracking state-of-the-art architectures optimizing knowledge integration in LLMs.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: jxzhangjhu
-- Stars: 1376
-- Forks: 123
+- Stars: 1377
+- Forks: 125
 - Language: Unknown
 - Topics: embeddings, large-language-models, llm, rag, rag-embeddings, retrieval-augmented-generation, retrieval-information
-- Last Updated: 2026-12-13T13:16:19Z
+- Last Updated: 2026-12-14T06:37:00Z
 - Archived: No
 - Created At: 2023-10-26T17:47:05Z
 - Pushed At: 2026-12-13T16:39:10Z

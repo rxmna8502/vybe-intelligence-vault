@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pipeshub-ai/pipeshub-ai
-collected_at: '2026-12-14T09:28:38.899952+05:30'
-published_at: '2026-12-13T18:37:52Z'
+collected_at: '2026-12-15T02:40:21.169853+05:30'
+published_at: '2026-12-14T15:39:30Z'
 tags:
 - agents
 - anthropic
@@ -14,17 +14,18 @@ tags:
 - models
 - python
 - rag
-stars: 4208
+- workflows
+stars: 4209
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2025-03-06T18:51:10Z'
-pushed_at: '2026-12-14T03:54:04Z'
+pushed_at: '2026-12-14T21:09:19Z'
 resource_id: github:pipeshub-ai/pipeshub-ai
-first_seen: '2026-12-14T09:28:38.899952+05:30'
-last_seen: '2026-12-14T09:28:38.899952+05:30'
-last_checked: '2026-12-14T09:28:38.899952+05:30'
+first_seen: '2026-12-15T02:40:21.169853+05:30'
+last_seen: '2026-12-15T02:40:21.169853+05:30'
+last_checked: '2026-12-15T02:40:21.169853+05:30'
 health_score: 100
 ---
 
@@ -32,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an open-source context layer and enterprise AI search engine supporting agentic RAG, hybrid search, and knowledge graph construction across 30+ data sources (Slack, Google Drive, Jira, GitHub, M365).
-* Implements granular, permission-aware access controls to ensure secure information retrieval for both human users and AI agents.
-* Integrates natively with the Model Context Protocol (MCP), providing dedicated SDKs and built-in agents for self-hosted or cloud deployments.
+* Implements a permission-aware enterprise context layer and hybrid search engine aggregating data across 30+ enterprise sources (Slack, Drive, Jira, GitHub, M365) for autonomous AI agents and RAG pipelines.
+* Supports agentic workflows and deep research via integration with the Model Context Protocol (MCP), native SDKs, and built-in execution agents.
+* Utilizes a knowledge graph architecture combined with context engineering for localized, self-hosted, or cloud deployment.
 
 ## Why It Matters
 
@@ -43,15 +44,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: pipeshub-ai
-- Stars: 4208
+- Stars: 4209
 - Forks: 708
 - Language: Python
 - Topics: agentic-rag, ai-agents, claude-code, context-engineering, context-layer, deep-research, enterprise-ai-search, enterprise-rag, enterprise-search, glean-alternative, graphrag, hybrid-search, knowledge-graph, mcp, mcp-server, ollama, private-ai, rag, self-hosted, workplace-ai
-- Last Updated: 2026-12-13T18:37:52Z
+- Last Updated: 2026-12-14T15:39:30Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-03-06T18:51:10Z
-- Pushed At: 2026-12-14T03:54:04Z
+- Pushed At: 2026-12-14T21:09:19Z
 
 ## Possible Use Cases
 

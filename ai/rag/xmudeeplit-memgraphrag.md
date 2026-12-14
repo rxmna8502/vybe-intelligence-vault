@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/XMUDeepLIT/MemGraphRAG
-collected_at: '2026-12-14T09:28:33.882414+05:30'
+collected_at: '2026-12-15T02:40:16.323097+05:30'
 published_at: '2026-12-13T09:10:38Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
-- workflows
 stars: 238
 language: Python
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-02-02T03:16:55Z'
 pushed_at: '2026-06-20T23:54:03Z'
 resource_id: github:xmudeeplit/memgraphrag
-first_seen: '2026-12-14T09:28:33.882414+05:30'
-last_seen: '2026-12-14T09:28:33.882414+05:30'
-last_checked: '2026-12-14T09:28:33.882414+05:30'
+first_seen: '2026-12-15T02:40:16.323097+05:30'
+last_seen: '2026-12-15T02:40:16.323097+05:30'
+last_checked: '2026-12-15T02:40:16.323097+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a memory-based multi-agent architecture specifically designed for Graph Retrieval-Augmented Generation (GraphRAG).
-* Utilizes automated ontology construction and graph-building pipelines to structure complex data for retrieval tasks.
-* Coordinates collaborative multi-agent workflows to optimize information extraction and reasoning over interconnected knowledge graphs.
+* Implements a multi-agent system utilizing structured memory mechanisms to optimize Graph Retrieval-Augmented Generation (GraphRAG).
+* Incorporates automated ontology construction and graph-building pipelines to structure complex raw data for retrieval.
+* Leverages agent-driven memory architectures to enhance contextual reasoning and multi-hop information synthesis over large-scale graphs.
 
 ## Why It Matters
 

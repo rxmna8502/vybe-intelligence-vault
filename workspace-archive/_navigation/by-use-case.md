@@ -20,48 +20,48 @@ This index groups resources by direct developer use-cases and design goals.
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/deepset-ai-haystack.md))
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/fetchai-innovation-lab-examples.md))
 - [wassim249/fastapi-langgraph-agent-production-ready-template](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md))
+- [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/ashishpatel26-500-ai-agents-projects.md))
 - [Sri-Krishna-V/awesome-adk-agents](https://github.com/Sri-Krishna-V/awesome-adk-agents) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/sri-krishna-v-awesome-adk-agents.md))
-- [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/mergisi-awesome-openclaw-agents.md))
 
 ## Document Knowledge base & Search (RAG)
 
+- [bangoc123/retrieval-backend-with-rag](https://github.com/bangoc123/retrieval-backend-with-rag) (Category: `rag-systems` | [`Local File`](../../ai/rag/bangoc123-retrieval-backend-with-rag.md))
 - [weaviate/Verba](https://github.com/weaviate/Verba) (Category: `rag-systems` | [`Local File`](../../ai/rag/weaviate-verba.md))
 - [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) (Category: `vector-databases` | [`Local File`](../../ai/rag/pinecone-io-pinecone-claude-code-plugin.md))
 - [RAG Application Tutorial 2025: Build Production-Ready Retrieval Augmented Generation Systems · System Debug](https://sysdebug.com/posts/rag-application-tutorial-production-guide/) (Category: `rag-systems` | [`Local File`](../../ai/rag/rag-application-tutorial-2025-build-production-rea.md))
-- [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices) (Category: `rag-systems` | [`Local File`](../../ai/rag/chaoql-rag-best-practices.md))
 - [apecloud/ApeRAG](https://github.com/apecloud/ApeRAG) (Category: `rag-systems` | [`Local File`](../../ai/rag/apecloud-aperag.md))
-- [ehl-markets/R2R](https://github.com/ehl-markets/R2R) (Category: `rag-systems` | [`Local File`](../../ai/rag/ehl-markets-r2r.md))
-- [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder) (Category: `rag-systems` | [`Local File`](../../ai/rag/kruxai-ragbuilder.md))
-- [bakrianoo/mini-rag](https://github.com/bakrianoo/mini-rag) (Category: `rag-systems` | [`Local File`](../../ai/rag/bakrianoo-mini-rag.md))
+- [coree/awesome-rag](https://github.com/coree/awesome-rag) (Category: `rag-systems` | [`Local File`](../../ai/rag/coree-awesome-rag.md))
+- [mongodb-developer/GenAI-Showcase](https://github.com/mongodb-developer/GenAI-Showcase) (Category: `rag-systems` | [`Local File`](../../ai/rag/mongodb-developer-genai-showcase.md))
+- [Yigtwxx/awesome-rag-production](https://github.com/Yigtwxx/awesome-rag-production) (Category: `rag-systems` | [`Local File`](../../ai/rag/yigtwxx-awesome-rag-production.md))
 
 ## Model Selection, Inference & Cost Profiling
 
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) (Category: `model-providers` | [`Local File`](../../ai/rag/fetchai-innovation-lab-examples.md))
 - [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) (Category: `model-providers` | [`Local File`](../../ai/agents/daveebbelaar-ai-cookbook.md))
-- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (Category: `inference-local-llm` | [`Local File`](../../ai/agents/docker-compose-for-agents.md))
 - [Genkit - Open-source AI framework by Google in JavaScript, Go and Python](https://genkit.dev) (Category: `model-providers` | [`Local File`](../../ai/rag/genkit-open-source-ai-framework-by-google-in-javas.md))
 - [Quantize with Confidence? An Empirical Study of Quantization for Code Generation](https://arxiv.org/abs/2607.14181) (Category: `inference-local-llm` | [`Local File`](../../ai/research/arxiv-2607-14181.md))
 - [Broken on Arrival: Non-Functional Quantized LLM Artifacts in Public Model Registries and How to Catch Them](https://arxiv.org/abs/2609.05881) (Category: `inference-local-llm` | [`Local File`](../../ai/research/arxiv-2609-05881.md))
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit) (Category: `observability` | [`Local File`](../../ai/agents/maunappl8-openai-agents-ts-kit.md))
-- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (Category: `model-providers` | [`Local File`](../../ai/agents/docker-compose-for-agents.md))
+- [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices) (Category: `observability` | [`Local File`](../../ai/rag/chaoql-rag-best-practices.md))
+- [OpenAI · GitHub](https://github.com/openai) (Category: `model-providers` | [`Local File`](../../ai/agents/openai-github.md))
 
 ## Production Auditing & Prompt Injection Protection
 
 - [OpenAI · GitHub](https://github.com/openai) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/agents/openai-github.md))
 - [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/agents/googlecloudplatform-agent-starter-pack.md))
 - [microsoft/TREC-2019-Deep-Learning](https://github.com/microsoft/TREC-2019-Deep-Learning) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/resources/microsoft-trec-2019-deep-learning.md))
-- [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/chaoql-rag-best-practices.md))
 - [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/kruxai-ragbuilder.md))
 - [weaviate/Verba](https://github.com/weaviate/Verba) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/weaviate-verba.md))
 - [pypi/warehouse](https://github.com/pypi/warehouse) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/resources/pypi-warehouse.md))
-- [Azure-Samples/chat-with-your-data-solution-accelerator](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/azure-samples-chat-with-your-data-solution-accelerator.md))
+- [bangoc123/retrieval-backend-with-rag](https://github.com/bangoc123/retrieval-backend-with-rag) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/bangoc123-retrieval-backend-with-rag.md))
+- [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/chaoql-rag-best-practices.md))
 
 ## Script Automations & External API Integration
 
 - [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000) (Category: `automation-workflows` | [`Local File`](../../ai/rag/ritik-prog-n8n-automation-templates-5000.md))
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) (Category: `automation-workflows` | [`Local File`](../../ai/rag/enescingoz-awesome-n8n-templates.md))
 - [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (Category: `automation-workflows` | [`Local File`](../../ai/agents/greensock-gsap-skills.md))
-- [docker/compose-for-agents](https://github.com/docker/compose-for-agents) (Category: `automation-workflows` | [`Local File`](../../ai/agents/docker-compose-for-agents.md))
+- [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) (Category: `automation-workflows` | [`Local File`](../../ai/agents/ashishpatel26-500-ai-agents-projects.md))
 - [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills) (Category: `automation-workflows` | [`Local File`](../../ai/agents/langchain-ai-langchain-skills.md))
 - [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) (Category: `automation-workflows` | [`Local File`](../../ai/agents/daveebbelaar-ai-cookbook.md))
 - [xindoo/agentic-design-patterns](https://github.com/xindoo/agentic-design-patterns) (Category: `automation-workflows` | [`Local File`](../../ai/agents/xindoo-agentic-design-patterns.md))
@@ -101,4 +101,4 @@ This index groups resources by direct developer use-cases and design goals.
 - [Staircase AI](https://education.gainsight.com/page/staircase-ai) (Category: `learning-paths` | [`Local File`](../../ai/rag/staircase-ai.md))
 
 ---
-*Last updated: 2026-12-14 09:47 IST*
+*Last updated: 2026-12-15 02:56 IST*

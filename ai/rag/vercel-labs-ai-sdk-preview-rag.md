@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/ai-sdk-preview-rag
-collected_at: '2026-12-14T09:27:13.752021+05:30'
-published_at: '2026-12-06T05:22:27Z'
+collected_at: '2026-12-15T02:38:56.010287+05:30'
+published_at: '2026-12-14T13:24:58Z'
 tags:
 - frontend_ui
 - github-repo
 - rag
 - typescript
-stars: 409
+stars: 408
 language: TypeScript
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: true
 created_at: '2024-07-10T16:28:52Z'
 pushed_at: '2026-04-19T20:34:23Z'
 resource_id: github:vercel-labs/ai-sdk-preview-rag
-first_seen: '2026-12-14T09:27:13.752021+05:30'
-last_seen: '2026-12-14T09:27:13.752021+05:30'
-last_checked: '2026-12-14T09:27:13.752021+05:30'
+first_seen: '2026-12-15T02:38:56.010287+05:30'
+last_seen: '2026-12-15T02:38:56.010287+05:30'
+last_checked: '2026-12-15T02:38:56.010287+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a retrieval-augmented generation (RAG) architecture using TypeScript and the Vercel AI SDK.
-* Integrates with Next.js for full-stack application routing and server-side processing.
-* Designed as a template for building context-aware generative AI applications with external data sources.
+* Implements a retrieval-augmented generation (RAG) architecture natively integrated with the Vercel AI SDK and Next.js.
+* Designed as a full-stack TypeScript template for context-aware LLM application development.
+* Utilizes vector-based information retrieval pipelines to augment prompt generation dynamically.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel-labs
-- Stars: 409
+- Stars: 408
 - Forks: 83
 - Language: TypeScript
 - Topics: ai-sdk, nextjs, rag
-- Last Updated: 2026-12-06T05:22:27Z
+- Last Updated: 2026-12-14T13:24:58Z
 - License: MIT
 - Archived: Yes
 - Created At: 2024-07-10T16:28:52Z

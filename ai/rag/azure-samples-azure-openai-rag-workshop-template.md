@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/azure-openai-rag-workshop-template
-collected_at: '2026-12-14T09:27:13.825445+05:30'
+collected_at: '2026-12-15T02:38:56.096647+05:30'
 published_at: '2026-12-10T13:09:50Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: true
 created_at: '2023-11-07T15:26:56Z'
 pushed_at: '2024-06-11T20:54:41Z'
 resource_id: github:azure-samples/azure-openai-rag-workshop-template
-first_seen: '2026-12-14T09:27:13.825445+05:30'
-last_seen: '2026-12-14T09:27:13.825445+05:30'
-last_checked: '2026-12-14T09:27:13.825445+05:30'
+first_seen: '2026-12-15T02:38:56.096647+05:30'
+last_seen: '2026-12-15T02:38:56.096647+05:30'
+last_checked: '2026-12-15T02:38:56.096647+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a workshop template for building custom ChatGPT-like applications utilizing Retrieval-Augmented Generation (RAG) patterns.
-* Implements the core architecture using TypeScript for integrating Azure OpenAI services with external data retrieval mechanisms.
-* Designed as a foundational codebase for deploying scalable, context-aware LLM solutions on Azure infrastructure.
+* Provides a full-stack TypeScript template for implementing Retrieval-Augmented Generation (RAG) architectures leveraging Azure OpenAI Services.
+* Structures a workshop environment designed for deploying custom ChatGPT-like conversational interfaces integrated with enterprise data sources.
+* Implements vector search and retrieval patterns tailored for cloud-native deployment on Microsoft Azure infrastructure.
 
 ## Why It Matters
 

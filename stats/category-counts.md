@@ -5,11 +5,23 @@ Below is the file distribution across the vault categories.
 | Folder | Files |
 | :--- | ---: |
 | `/` | 1 |
+<<<<<<< Updated upstream
 | `ai/agents/` | 7860 |
 | `ai/community/` | 7 |
 | `ai/rag/` | 14483 |
+=======
+| `ai/agents/` | 8019 |
+| `ai/community/` | 5 |
+| `ai/companies/` | 10 |
+| `ai/companies/anthropic/` | 10 |
+| `ai/companies/deepmind/` | 5 |
+| `ai/companies/mistral/` | 10 |
+| `ai/companies/openai/` | 6 |
+| `ai/models/` | 870 |
+| `ai/rag/` | 14687 |
+>>>>>>> Stashed changes
 | `ai/releases/` | 1 |
-| `ai/research/` | 23702 |
+| `ai/research/` | 24013 |
 | `ai/resources/` | 1537 |
 | `ai/trending/` | 5 |
 | `web-development/` | 39 |

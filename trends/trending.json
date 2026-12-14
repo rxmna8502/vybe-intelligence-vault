@@ -1,4 +1,5 @@
 {
+<<<<<<< Updated upstream
   "generated_at": "2026-12-15T02:58:32.804591+05:30",
   "trending_resources": [
     {
@@ -153,6 +154,17 @@
       "source_type": "github",
       "url": "https://github.com/stanford-oval/storm",
       "file_path": "ai/rag/stanford-oval-storm.md",
+=======
+  "generated_at": "2026-12-15T02:58:04.105857+05:30",
+  "trending_resources": [
+    {
+      "id": "github:viktoriasemaan/multi-agent",
+      "title": "viktoriasemaan/multi-agent",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/viktoriasemaan/multi-agent",
+      "file_path": "ai/agents/viktoriasemaan-multi-agent.md",
+>>>>>>> Stashed changes
       "score": 0,
       "score_change": 0,
       "rank_change": 17226,
@@ -160,6 +172,7 @@
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:tauricresearch/tradingagents",
       "title": "TauricResearch/TradingAgents",
       "category": "ai/rag",
@@ -169,10 +182,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1097,
+=======
+      "id": "github:mongodb-developer/genai-showcase",
+      "title": "mongodb-developer/GenAI-Showcase",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/mongodb-developer/genai-showcase",
+      "file_path": "ai/rag/mongodb-developer-genai-showcase.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 57,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:bittersecurity/decepticon",
       "title": "BitterSecurity/Decepticon",
       "category": "ai/agents",
@@ -182,10 +207,100 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1097,
+=======
+      "id": "github:oracle-devrel/oracle-ai-developer-hub",
+      "title": "oracle-devrel/oracle-ai-developer-hub",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/oracle-devrel/oracle-ai-developer-hub",
+      "file_path": "ai/rag/oracle-devrel-oracle-ai-developer-hub.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 55,
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+      "id": "github:wenyuchiou/awesome-agentic-ai-zh",
+      "title": "WenyuChiou/awesome-agentic-ai-zh",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/wenyuchiou/awesome-agentic-ai-zh",
+      "file_path": "ai/rag/wenyuchiou-awesome-agentic-ai-zh.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1299,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:huangjia2019/ai-agents",
+      "title": "huangjia2019/ai-agents",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/huangjia2019/ai-agents",
+      "file_path": "ai/agents/huangjia2019-ai-agents.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1297,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:ashishpatel26/500-ai-agents-projects",
+      "title": "ashishpatel26/500-AI-Agents-Projects",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/ashishpatel26/500-ai-agents-projects",
+      "file_path": "ai/agents/ashishpatel26-500-ai-agents-projects.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 56,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:docker/compose-for-agents",
+      "title": "docker/compose-for-agents",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/docker/compose-for-agents",
+      "file_path": "ai/agents/docker-compose-for-agents.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1297,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:openmontageinc/openmontage",
+      "title": "OpenMontageInc/OpenMontage",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/openmontageinc/openmontage",
+      "file_path": "ai/agents/openmontageinc-openmontage.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 52,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:calle-ai/awesome-phone-call-agents",
+      "title": "CALLE-AI/awesome-phone-call-agents",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/calle-ai/awesome-phone-call-agents",
+      "file_path": "ai/agents/calle-ai-awesome-phone-call-agents.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 52,
+>>>>>>> Stashed changes
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+<<<<<<< Updated upstream
       "id": "github:virattt/dexter",
       "title": "virattt/dexter",
       "category": "ai/rag",
@@ -234,10 +349,37 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1097,
+=======
+      "id": "github:coleam00/ottomator-agents",
+      "title": "coleam00/ottomator-agents",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/coleam00/ottomator-agents",
+      "file_path": "ai/agents/coleam00-ottomator-agents.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 53,
+      "new_resource": false,
+      "tier": "tier-3"
+    }
+  ],
+  "fastest_rising_tools": [
+    {
+      "id": "github:code-and-sorts/awesome-copilot-agents",
+      "title": "Code-and-Sorts/awesome-copilot-agents",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/code-and-sorts/awesome-copilot-agents",
+      "file_path": "ai/agents/code-and-sorts-awesome-copilot-agents.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1320,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:freddy-schuetz/n8n-claw",
       "title": "freddy-schuetz/n8n-claw",
       "category": "ai/rag",
@@ -247,10 +389,22 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1097,
+=======
+      "id": "github:ai-application-and-integration-lab/megarag",
+      "title": "AI-Application-and-Integration-Lab/MegaRAG",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/ai-application-and-integration-lab/megarag",
+      "file_path": "ai/rag/ai-application-and-integration-lab-megarag.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1309,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     },
     {
+<<<<<<< Updated upstream
       "id": "github:daimon111/daimon-template",
       "title": "daimon111/daimon-template",
       "category": "ai/agents",
@@ -260,18 +414,311 @@
       "score": 0,
       "score_change": 0,
       "rank_change": 1097,
+=======
+      "id": "github:amitshekhariitbhu/ai-agents-tutorial",
+      "title": "amitshekhariitbhu/ai-agents-tutorial",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/amitshekhariitbhu/ai-agents-tutorial",
+      "file_path": "ai/agents/amitshekhariitbhu-ai-agents-tutorial.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1308,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:didilili/ai-agents-from-zero",
+      "title": "didilili/ai-agents-from-zero",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/didilili/ai-agents-from-zero",
+      "file_path": "ai/rag/didilili-ai-agents-from-zero.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1306,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:pguso/ai-agents-from-scratch",
+      "title": "pguso/ai-agents-from-scratch",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/pguso/ai-agents-from-scratch",
+      "file_path": "ai/agents/pguso-ai-agents-from-scratch.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1306,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:idosal/git-mcp",
+      "title": "idosal/git-mcp",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/idosal/git-mcp",
+      "file_path": "ai/agents/idosal-git-mcp.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1305,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:panniantong/agent-reach",
+      "title": "Panniantong/Agent-Reach",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/panniantong/agent-reach",
+      "file_path": "ai/agents/panniantong-agent-reach.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1304,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:viktoriasemaan/multi-agent",
+      "title": "viktoriasemaan/multi-agent",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/viktoriasemaan/multi-agent",
+      "file_path": "ai/agents/viktoriasemaan-multi-agent.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1300,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:wenyuchiou/awesome-agentic-ai-zh",
+      "title": "WenyuChiou/awesome-agentic-ai-zh",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/wenyuchiou/awesome-agentic-ai-zh",
+      "file_path": "ai/rag/wenyuchiou-awesome-agentic-ai-zh.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1299,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:huangjia2019/ai-agents",
+      "title": "huangjia2019/ai-agents",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/huangjia2019/ai-agents",
+      "file_path": "ai/agents/huangjia2019-ai-agents.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1297,
+>>>>>>> Stashed changes
       "new_resource": false,
       "tier": "tier-3"
     }
   ],
   "new_discoveries": [
     {
+<<<<<<< Updated upstream
       "id": "blog:category",
       "title": "[CATEGORY] - ",
       "category": "",
       "source_type": "",
       "url": "",
       "file_path": ".github/ISSUE_TEMPLATE/category-request.md",
+=======
+      "id": "hackernews:ask-hn-how-do-you-deal-with-ai-anxiety",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "file_path": "ai/community/ask-hn-how-do-you-deal-with-ai-anxiety.md",
+      "score": 446,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:gradiated/grad",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://github.com/gradiated/grad",
+      "file_path": "ai/community/gradiated-grad.md",
+      "score": 95,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "huggingface:datasets/wegrthj",
+      "title": "wegrthj/l36l5h-qi9l-data",
+      "category": "ai/models",
+      "source_type": "huggingface_dataset",
+      "url": "https://huggingface.co/datasets/wegrthj",
+      "file_path": "ai/models/huggingface-datasets-wegrthj.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "category": "ai/rag",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.17132",
+      "file_path": "ai/rag/arxiv-2612-17132.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.16990",
+      "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+      "category": "ai/research",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.16990",
+      "file_path": "ai/research/arxiv-2612-16990.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.16913",
+      "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes",
+      "category": "ai/rag",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.16913",
+      "file_path": "ai/rag/arxiv-2612-16913.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.16907",
+      "title": "MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature",
+      "category": "ai/rag",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.16907",
+      "file_path": "ai/rag/arxiv-2612-16907.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.15683",
+      "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+      "category": "ai/research",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.15683",
+      "file_path": "ai/research/arxiv-2612-15683.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.15539",
+      "title": "Political Bias in Large Language Models Is a Curve, Not a Point",
+      "category": "ai/research",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.15539",
+      "file_path": "ai/research/arxiv-2612-15539.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.14021",
+      "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+      "category": "ai/research",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.14021",
+      "file_path": "ai/research/arxiv-2612-14021.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.14010",
+      "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
+      "category": "ai/agents",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.14010",
+      "file_path": "ai/agents/arxiv-2612-14010.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.09483",
+      "title": "Can Coding Agents Verify Their Own Diagnoses?",
+      "category": "ai/agents",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.09483",
+      "file_path": "ai/agents/arxiv-2612-09483.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.08465",
+      "title": "Moved by Reasons: An Adaptive Method to Measure Normative Competence",
+      "category": "ai/agents",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08465",
+      "file_path": "ai/agents/arxiv-2612-08465.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2612.08359",
+      "title": "Canonifier: Byzantine Fault-Tolerant, Deterministic LLM Inference Across Heterogeneous GPUs",
+      "category": "ai/agents",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2612.08359",
+      "file_path": "ai/agents/arxiv-2612-08359.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 0,
+      "new_resource": true,
+      "tier": "tier-3"
+    },
+    {
+      "id": "arxiv:2611.30793",
+      "title": "How Systems Treat Intent: A Faceted Taxonomy of Intent for Human-AI Co-Creation",
+      "category": "ai/research",
+      "source_type": "arxiv",
+      "url": "https://arxiv.org/abs/2611.30793",
+      "file_path": "ai/research/arxiv-2611-30793.md",
+>>>>>>> Stashed changes
       "score": 0,
       "score_change": 0,
       "rank_change": 0,
@@ -279,7 +726,44 @@
       "tier": "tier-3"
     }
   ],
+<<<<<<< Updated upstream
   "recently_inactive_resources": [],
+=======
+  "recently_inactive_resources": [
+    {
+      "id": "hackernews:ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-ke",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "file_path": "ai/community/ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-ke.md"
+    },
+    {
+      "id": "hackernews:ai-is-writing-the-equivalent-of-the-public-interne",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://sid.ai/research/llm-output-vs-human-text",
+      "file_path": "ai/community/ai-is-writing-the-equivalent-of-the-public-interne.md"
+    },
+    {
+      "id": "hackernews:young-viewers-are-losing-interest-in-ai-made-conte",
+      "title": "Young viewers are losing interest in AI-made content",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
+      "file_path": "ai/community/young-viewers-are-losing-interest-in-ai-made-conte.md"
+    },
+    {
+      "id": "hackernews:at-17-hannah-cairo-solved-a-major-math-mystery-202",
+      "title": "At 17, Hannah Cairo Solved a Major Math Mystery (2025)",
+      "category": "ai/community",
+      "source_type": "hackernews",
+      "url": "https://quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801",
+      "file_path": "ai/community/at-17-hannah-cairo-solved-a-major-math-mystery-202.md"
+    }
+  ],
+>>>>>>> Stashed changes
   "entered_essential": [],
   "left_essential": []
 }

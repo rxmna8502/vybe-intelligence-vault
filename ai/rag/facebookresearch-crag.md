@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-14T09:28:03.913889+05:30'
+collected_at: '2026-12-15T02:39:46.108814+05:30'
 published_at: '2026-12-03T14:24:58Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-14T09:28:03.913889+05:30'
-last_seen: '2026-12-14T09:28:03.913889+05:30'
-last_checked: '2026-12-14T09:28:03.913889+05:30'
+first_seen: '2026-12-15T02:39:46.108814+05:30'
+last_seen: '2026-12-15T02:39:46.108814+05:30'
+last_checked: '2026-12-15T02:39:46.108814+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates retrieval-augmented generation (RAG) systems using comprehensive, diverse benchmarks across multiple knowledge domains and question types.
-* Measures generation robustness, hallucination rates, and retrieval precision against a standardized corpus to identify failure modes in LLM pipelines.
-* Provides reproducible Jupyter Notebook implementations for analyzing model performance and benchmarking external retrieval engines.
+* Implements a comprehensive evaluation benchmark specifically designed to assess and stress-test Retrieval-Augmented Generation (RAG) pipelines across diverse knowledge domains.
+* Evaluates model robustness against real-world complexities such as noise, conflicting information, and unanswerable queries within retrieved contexts.
+* Utilizes standardized Jupyter Notebook environments to facilitate reproducible benchmarking, data analysis, and comparative performance tracking for RAG architectures.
 
 ## Why It Matters
 

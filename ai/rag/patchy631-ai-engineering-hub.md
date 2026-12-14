@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/patchy631/ai-engineering-hub
-collected_at: '2026-12-14T09:27:03.767695+05:30'
-published_at: '2026-12-14T03:23:30Z'
+collected_at: '2026-12-15T02:38:46.027781+05:30'
+published_at: '2026-12-14T20:53:50Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - jupyter notebook
 - rag
 - workflows
-stars: 42383
+stars: 42390
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2024-10-21T10:43:24Z'
 pushed_at: '2026-11-01T04:39:16Z'
 resource_id: github:patchy631/ai-engineering-hub
-first_seen: '2026-12-14T09:27:03.767695+05:30'
-last_seen: '2026-12-14T09:27:03.767695+05:30'
-last_checked: '2026-12-14T09:27:03.767695+05:30'
+first_seen: '2026-12-15T02:38:46.027781+05:30'
+last_seen: '2026-12-15T02:38:46.027781+05:30'
+last_checked: '2026-12-15T02:38:46.027781+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides comprehensive Jupyter Notebook-based tutorials focusing on Large Language Models (LLMs) and advanced Retrieval-Augmented Generation (RAG) architectures.
-* Implements practical, real-world AI agent workflows and integration patterns, including Model Context Protocol (MCP) applications.
-* Serves as a heavily starred (42k+) technical resource for machine learning engineers building production-grade AI systems.
+* Provides advanced Jupyter Notebook-based tutorials focusing on Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) architectures, and production-ready AI agent frameworks.
+* Covers implementation details for Model Context Protocol (MCP) standards to facilitate secure, bi-directional communication between LLMs and external data sources or tools.
+* Designed for practical machine learning engineering, emphasizing real-world deployment patterns and scalable orchestration of agentic workflows.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: patchy631
-- Stars: 42383
-- Forks: 6765
+- Stars: 42390
+- Forks: 6768
 - Language: Jupyter Notebook
 - Topics: agents, ai, llms, machine-learning, mcp, rag
-- Last Updated: 2026-12-14T03:23:30Z
+- Last Updated: 2026-12-14T20:53:50Z
 - License: MIT
 - Archived: No
 - Created At: 2024-10-21T10:43:24Z
