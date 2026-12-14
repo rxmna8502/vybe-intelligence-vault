@@ -4,7 +4,7 @@
 | -------------------- | ----: |
 | Active resources     | 47747 |
 | Inactive resources   |  1748 |
-| Markdown files       | 837462 |
+| Markdown files       | 843199 |
 | Archive files        |  2597 |
 | Archive categories   |    26 |
 | Skill files          |    19 |
@@ -16,7 +16,7 @@
 | Examples             |     8 |
 | Search index entries | 49847 |
 
-Last Generated: 2026-12-13 17:41 IST
+Last Generated: 2026-12-14 09:45 IST
 
 ## Top Categories
 - **Ai/Research**: 23702 files

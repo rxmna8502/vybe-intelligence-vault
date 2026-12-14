@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T17:41:37.757903+05:30",
-  "last_updated": "2026-12-13 17:41 IST",
+  "generated_at": "2026-12-14T09:45:27.972575+05:30",
+  "last_updated": "2026-12-14 09:45 IST",
   "total_resources": 49495,
   "active_resources": 47747,
   "inactive_resources": 1748,
-  "total_markdown_files": 837462,
+  "total_markdown_files": 843199,
   "archive_files": 2597,
   "archive_categories": 26,
   "workspace_archive_categories": 26,
@@ -17,7 +17,7 @@
   "examples_count": 8,
   "search_index_entries": 49847,
   "latest_resource_date": "2026-12-13T14:21:04.639539+05:30",
-  "latest_update_time": "2026-12-13T17:41:37.757956+05:30",
+  "latest_update_time": "2026-12-14T09:45:27.972630+05:30",
   "top_categories": [
     {
       "name": "ai/research",
