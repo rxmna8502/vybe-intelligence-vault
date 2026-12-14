@@ -13,13 +13,14 @@ collected_at: '2026-12-13T14:16:07.346093+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:seagate-has-sold-out-all-of-next-years-hdd-supply
 first_seen: '2026-12-13T14:16:07.346093+05:30'
 last_seen: '2026-12-13T14:16:07.346093+05:30'
 last_checked: '2026-12-13T14:16:07.346093+05:30'
 health_score: 100
 ---
+
 
 # Seagate has sold out all of next years HDD supply, raising prices to test demand
 

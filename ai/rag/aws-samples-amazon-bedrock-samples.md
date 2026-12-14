@@ -4,16 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/aws-samples/amazon-bedrock-samples
-collected_at: '2026-12-13T14:17:49.480956+05:30'
-published_at: '2026-12-10T12:32:43Z'
+collected_at: '2026-12-14T09:27:39.009127+05:30'
+published_at: '2026-12-13T09:21:33Z'
 tags:
-- agents
 - github-repo
 - jupyter notebook
-- models
 - rag
-- workflows
-stars: 1547
+stars: 1546
 language: Jupyter Notebook
 status: active
 license: MIT-0
@@ -21,9 +18,9 @@ archived: false
 created_at: '2023-07-05T18:23:34Z'
 pushed_at: '2026-11-20T20:14:55Z'
 resource_id: github:aws-samples/amazon-bedrock-samples
-first_seen: '2026-12-13T14:17:49.480956+05:30'
-last_seen: '2026-12-13T14:17:49.480956+05:30'
-last_checked: '2026-12-13T14:17:49.480956+05:30'
+first_seen: '2026-12-14T09:27:39.009127+05:30'
+last_seen: '2026-12-14T09:27:39.009127+05:30'
+last_checked: '2026-12-14T09:27:39.009127+05:30'
 health_score: 100
 ---
 
@@ -31,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides hands-on Jupyter Notebook implementations for integrating and orchestrating all foundational models available through the Amazon Bedrock service.
-* Demonstrates advanced Retrieval-Augmented Generation (RAG) pipelines utilizing Amazon Bedrock Knowledge Bases, vector embeddings, and LangChain frameworks.
-* Includes production-ready code samples covering multimodal generation, model fine-tuning workflows, and agentic application architectures.
+* Provides hands-on Jupyter Notebook implementations for integrating and utilizing all available foundation models within the Amazon Bedrock service.
+* Demonstrates end-to-end generative AI pipelines, including embeddings generation and Retrieval-Augmented Generation (RAG) architectures.
+* Integrates third-party orchestration frameworks like LangChain with AWS native AI primitives and knowledge bases.
 
 ## Why It Matters
 
@@ -42,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: aws-samples
-- Stars: 1547
+- Stars: 1546
 - Forks: 757
 - Language: Jupyter Notebook
 - Topics: amazon-bedrock, amazon-titan, bedrock, embeddings, generative-ai, knowledge-base, langchain, rag
-- Last Updated: 2026-12-10T12:32:43Z
+- Last Updated: 2026-12-13T09:21:33Z
 - License: MIT-0
 - Archived: No
 - Created At: 2023-07-05T18:23:34Z

@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ehl-markets/R2R
-collected_at: '2026-12-13T01:22:08.214437+05:30'
+collected_at: '2026-12-14T09:28:23.987520+05:30'
 published_at: '2026-12-12T05:39:38Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
+- workflows
 stars: 8136
 language: Python
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-02-12T03:24:27Z'
 pushed_at: '2025-11-07T01:02:44Z'
 resource_id: github:ehl-markets/r2r
-first_seen: '2026-12-13T01:22:08.214437+05:30'
-last_seen: '2026-12-13T01:22:08.214437+05:30'
-last_checked: '2026-12-13T01:22:08.214437+05:30'
+first_seen: '2026-12-14T09:28:23.987520+05:30'
+last_seen: '2026-12-14T09:28:23.987520+05:30'
+last_checked: '2026-12-14T09:28:23.987520+05:30'
 health_score: 100
 ---
 
@@ -30,8 +31,8 @@ health_score: 100
 ## Summary
 
 * Implements an agentic Retrieval-Augmented Generation (RAG) architecture exposed via a production-ready RESTful API.
-* Designed as a state-of-the-art search and question-answering system leveraging large language models for advanced information retrieval.
-* Built using Python to provide a scalable, end-to-end framework for document processing and semantic search operations.
+* Utilizes advanced semantic search and AI retrieval pipelines optimized for large language model (LLM) workflows.
+* Built with Python to support scalable question-answering and context-aware data retrieval tasks.
 
 ## Why It Matters
 

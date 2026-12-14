@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vndee/local-assistant-examples
-collected_at: '2026-12-13T14:17:49.366501+05:30'
+collected_at: '2026-12-14T09:27:38.831043+05:30'
 published_at: '2026-11-29T04:50:49Z'
 tags:
 - github-repo
@@ -20,9 +20,9 @@ archived: false
 created_at: '2023-11-30T15:51:33Z'
 pushed_at: '2025-10-20T09:08:40Z'
 resource_id: github:vndee/local-assistant-examples
-first_seen: '2026-12-13T14:17:49.366501+05:30'
-last_seen: '2026-12-13T14:17:49.366501+05:30'
-last_checked: '2026-12-13T14:17:49.366501+05:30'
+first_seen: '2026-12-14T09:27:38.831043+05:30'
+last_seen: '2026-12-14T09:27:38.831043+05:30'
+last_checked: '2026-12-14T09:27:38.831043+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a local Retrieval-Augmented Generation (RAG) pipeline to build private ChatPDF applications without external API dependencies.
-* Leverages LangChain for orchestration and text splitting, integrating with Ollama to run large language models locally.
-* Provides end-to-end Python examples for parsing documents, generating vector embeddings, and executing local similarity searches.
+* Implements a local Retrieval-Augmented Generation (RAG) pipeline to build a privacy-first ChatPDF application using Python.
+* Leverages LangChain orchestration integrated with Ollama to execute local Large Language Model inference without external API dependencies.
+* Processes, embeds, and indexes document corpora locally to enable efficient similarity search and context-aware querying.
 
 ## Why It Matters
 

@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-13T01:21:13.139454+05:30'
+collected_at: '2026-12-14T09:27:28.767708+05:30'
 published_at: '2026-12-09T18:09:52Z'
 tags:
+- dataset
 - github-repo
 - jupyter notebook
 - rag
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-13T01:21:13.139454+05:30'
-last_seen: '2026-12-13T01:21:13.139454+05:30'
-last_checked: '2026-12-13T01:21:13.139454+05:30'
+first_seen: '2026-12-14T09:27:28.767708+05:30'
+last_seen: '2026-12-14T09:27:28.767708+05:30'
+last_checked: '2026-12-14T09:27:28.767708+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Integrates Streamlit and Jupyter Notebooks to provide an interactive visualization interface for Retrieval-Augmented Generation (RAG) vector embeddings.
-* Facilitates semantic space inspection, enabling developers to debug retrieval mechanics and analyze document-query alignment.
-* Open-source Python tool designed to map high-dimensional data points for improved transparency in LLM knowledge retrieval pipelines.
+* Utilizes dimensionality reduction algorithms (e.g., t-SNE, PCA, UMAP) to project high-dimensional vector embeddings into interactive 2D and 3D visualization spaces.
+* Integrates with Streamlit to provide real-time visual debugging of Retrieval-Augmented Generation (RAG) pipelines, enabling inspection of document chunks and query vector proximities.
+* Built using Python and Jupyter Notebooks to facilitate seamless experimentation with custom embedding models, chunking strategies, and retrieval datasets.
 
 ## Why It Matters
 

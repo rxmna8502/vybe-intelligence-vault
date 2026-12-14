@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IBM/mt-rag-benchmark
-collected_at: '2026-12-13T01:21:48.214132+05:30'
+collected_at: '2026-12-14T09:28:03.875817+05:30'
 published_at: '2026-12-11T08:04:23Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-12-17T19:26:10Z'
 pushed_at: '2026-10-29T02:15:06Z'
 resource_id: github:ibm/mt-rag-benchmark
-first_seen: '2026-12-13T01:21:48.214132+05:30'
-last_seen: '2026-12-13T01:21:48.214132+05:30'
-last_checked: '2026-12-13T01:21:48.214132+05:30'
+first_seen: '2026-12-14T09:28:03.875817+05:30'
+last_seen: '2026-12-14T09:28:03.875817+05:30'
+last_checked: '2026-12-14T09:28:03.875817+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates Retrieval-Augmented Generation (RAG) systems specifically across complex, multi-turn conversational interactions.
-* Measures pipeline performance under stateful dialogue constraints, addressing context persistence and query evolution over multiple turns.
-* Implements standardized Python-based benchmarking protocols to quantify retrieval accuracy and generation faithfulness in dialogue scenarios.
+* Implements a comprehensive benchmarking framework specifically designed to evaluate Multi-Turn Retrieval-Augmented Generation (MT-RAG) systems.
+* Measures complex conversational interactions, context retention, and multi-step retrieval accuracy across dialogue turns.
+* Built as a Python-based testing suite to standardize the performance analysis of LLMs handling multi-turn RAG pipelines.
 
 ## Why It Matters
 

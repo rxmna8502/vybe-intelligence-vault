@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TatarinBlack/ai-runtime-security-sandbox
-collected_at: '2026-12-13T01:21:58.183334+05:30'
+collected_at: '2026-12-14T09:28:13.869781+05:30'
 published_at: '2026-12-07T13:10:32Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
-- workflows
 stars: 35
 language: Python
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-07-11T11:39:26Z'
 pushed_at: '2026-08-24T12:26:04Z'
 resource_id: github:tatarinblack/ai-runtime-security-sandbox
-first_seen: '2026-12-13T01:21:58.183334+05:30'
-last_seen: '2026-12-13T01:21:58.183334+05:30'
-last_checked: '2026-12-13T01:21:58.183334+05:30'
+first_seen: '2026-12-14T09:28:13.869781+05:30'
+last_seen: '2026-12-14T09:28:13.869781+05:30'
+last_checked: '2026-12-14T09:28:13.869781+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a live Retrieval-Augmented Generation (RAG) chatbot security demonstration targeting vulnerabilities like prompt injection, unauthorized tool abuse, and excessive agency.
-* Serves as an interactive runtime security sandbox for evaluating AI agent boundaries, execution guardrails, and threat mitigation strategies.
-* Built entirely in Python to simulate and intercept malicious payload execution within LLM-driven application workflows.
+* Demonstrates live Retrieval-Augmented Generation (RAG) chatbot security vulnerabilities, including prompt injection, tool abuse, and excessive agency.
+* Provides a Python-based runtime security sandbox environment for testing and evaluating AI agent threat vectors.
+* Implements live simulation scenarios to audit LLM application boundaries and runtime behavior.
 
 ## Why It Matters
 

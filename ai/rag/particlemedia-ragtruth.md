@@ -4,9 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ParticleMedia/RAGTruth
-collected_at: '2026-12-13T14:17:04.291370+05:30'
+collected_at: '2026-12-14T09:26:53.617807+05:30'
 published_at: '2026-12-10T17:47:30Z'
 tags:
+- benchmark
+- dataset
 - github-repo
 - python
 - rag
@@ -18,9 +20,9 @@ archived: false
 created_at: '2023-12-26T05:41:01Z'
 pushed_at: '2024-12-02T21:28:34Z'
 resource_id: github:particlemedia/ragtruth
-first_seen: '2026-12-13T14:17:04.291370+05:30'
-last_seen: '2026-12-13T14:17:04.291370+05:30'
-last_checked: '2026-12-13T14:17:04.291370+05:30'
+first_seen: '2026-12-14T09:26:53.617807+05:30'
+last_seen: '2026-12-14T09:26:53.617807+05:30'
+last_checked: '2026-12-14T09:26:53.617807+05:30'
 health_score: 100
 ---
 
@@ -29,7 +31,8 @@ health_score: 100
 ## Summary
 
 * Provides a specialized hallucination corpus designed for evaluating and developing trustworthy Retrieval-Augmented Generation (RAG) language models.
-* Contains fine-grained annotations tracking source attribution and factual inconsistencies
+* Contains fine-grained annotations identifying various types of hallucinations and source attribution errors within model-generated responses.
+* Implements Python-based tools and datasets to benchmark and mitigate factual inaccuracies in retrieval-augmented pipelines.
 
 ## Why It Matters
 

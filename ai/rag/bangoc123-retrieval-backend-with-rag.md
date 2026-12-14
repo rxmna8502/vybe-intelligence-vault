@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bangoc123/retrieval-backend-with-rag
-collected_at: '2026-12-13T14:17:49.378614+05:30'
+collected_at: '2026-12-14T09:27:38.824039+05:30'
 published_at: '2026-12-04T21:27:45Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2024-06-13T03:43:42Z'
 pushed_at: '2025-10-03T03:29:43Z'
 resource_id: github:bangoc123/retrieval-backend-with-rag
-first_seen: '2026-12-13T14:17:49.378614+05:30'
-last_seen: '2026-12-13T14:17:49.378614+05:30'
-last_checked: '2026-12-13T14:17:49.378614+05:30'
+first_seen: '2026-12-14T09:27:38.824039+05:30'
+last_seen: '2026-12-14T09:27:38.824039+05:30'
+last_checked: '2026-12-14T09:27:38.824039+05:30'
 health_score: 100
 ---
 
@@ -29,7 +29,7 @@ health_score: 100
 
 * Implements production-ready Retrieval-Augmented Generation (RAG) backend architecture specifically optimized for the Vietnamese language.
 * Incorporates advanced text retrieval and preprocessing pipelines to handle linguistic nuances and tokenization challenges unique to Vietnamese NLP.
-* Leverages Python-based modern orchestration and vector search frameworks to deliver scalable document querying and context generation.
+* Utilizes Python to integrate vector databases and embedding models for scalable semantic search and document retrieval.
 
 ## Why It Matters
 

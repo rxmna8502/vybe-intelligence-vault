@@ -4,10 +4,9 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/VideoRAG
-collected_at: '2026-12-13T14:18:39.393936+05:30'
+collected_at: '2026-12-14T09:28:28.865703+05:30'
 published_at: '2026-12-11T16:19:43Z'
 tags:
-- dataset
 - github-repo
 - python
 - rag
@@ -20,9 +19,9 @@ archived: false
 created_at: '2025-02-03T03:59:11Z'
 pushed_at: '2026-03-18T08:33:07Z'
 resource_id: github:hkuds/videorag
-first_seen: '2026-12-13T14:18:39.393936+05:30'
-last_seen: '2026-12-13T14:18:39.393936+05:30'
-last_checked: '2026-12-13T14:18:39.393936+05:30'
+first_seen: '2026-12-14T09:28:28.865703+05:30'
+last_seen: '2026-12-14T09:28:28.865703+05:30'
+last_checked: '2026-12-14T09:28:28.865703+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal large language models (MLLMs).
-* Integrates advanced video indexing and retrieval mechanisms to efficiently parse, query, and chat with extensive video datasets.
-* Utilizes Python-based pipelines designed to scale multi-modal context processing for high-throughput video question-answering tasks.
+* Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal Large Language Models (LLMs).
+* Combines visual and textual retrieval pipelines to extract precise temporal segments and semantic contexts from video data for query processing.
+* Built with Python to facilitate scalable, low-latency video querying and conversational interaction within multimodal AI systems.
 
 ## Why It Matters
 

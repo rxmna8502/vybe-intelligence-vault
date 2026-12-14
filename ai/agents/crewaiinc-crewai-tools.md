@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/crewAIInc/crewAI-tools
-collected_at: '2026-12-13T01:24:48.314613+05:30'
-published_at: '2026-12-08T19:12:03Z'
+collected_at: '2026-12-14T09:31:04.034870+05:30'
+published_at: '2026-12-13T23:26:55Z'
 tags:
 - agents
 - github-repo
@@ -20,9 +20,9 @@ archived: true
 created_at: '2024-01-11T17:29:13Z'
 pushed_at: '2025-10-23T18:08:34Z'
 resource_id: github:crewaiinc/crewai-tools
-first_seen: '2026-12-13T01:24:48.314613+05:30'
-last_seen: '2026-12-13T01:24:48.314613+05:30'
-last_checked: '2026-12-13T01:24:48.314613+05:30'
+first_seen: '2026-12-14T09:31:04.034870+05:30'
+last_seen: '2026-12-14T09:31:04.034870+05:30'
+last_checked: '2026-12-14T09:31:04.034870+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides modular, plug-and-play Python tool integrations specifically engineered to extend the execution capabilities of CrewAI autonomous agents.
-* Includes native wrappers for common APIs, web scraping utilities, database connectors, and search engines to facilitate complex multi-agent workflows.
-* Standardizes tool interfaces using Python type hints and Pydantic validation to ensure deterministic parameter parsing by LLM-driven agents.
+* Provides modular, plug-and-play Python tools designed to extend the execution and data retrieval capabilities of CrewAI autonomous agents.
+* Integrates specialized utilities for web scraping, database querying, API interactions, and code execution directly into multi-agent workflows.
+* Implements standardized interfaces allowing developers to easily wrap custom functions or third-party SDKs into agent-compatible tool objects.
 
 ## Why It Matters
 
@@ -45,7 +45,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 559
 - Language: Python
 - Topics: ai, aiagents, crewai, crewai-tools
-- Last Updated: 2026-12-08T19:12:03Z
+- Last Updated: 2026-12-13T23:26:55Z
 - License: MIT
 - Archived: Yes
 - Created At: 2024-01-11T17:29:13Z

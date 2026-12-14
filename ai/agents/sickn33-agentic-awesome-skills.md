@@ -4,25 +4,25 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/sickn33/agentic-awesome-skills
-collected_at: '2026-12-13T14:20:44.475669+05:30'
-published_at: '2026-12-13T07:42:19Z'
+collected_at: '2026-12-14T09:30:33.950589+05:30'
+published_at: '2026-12-14T02:23:56Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - python
 - workflows
-stars: 51418
+stars: 51460
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2026-01-14T17:48:09Z'
-pushed_at: '2026-12-13T08:40:23Z'
+pushed_at: '2026-12-13T21:06:39Z'
 resource_id: github:sickn33/agentic-awesome-skills
-first_seen: '2026-12-13T14:20:44.475669+05:30'
-last_seen: '2026-12-13T14:20:44.475669+05:30'
-last_checked: '2026-12-13T14:20:44.475669+05:30'
+first_seen: '2026-12-14T09:30:33.950589+05:30'
+last_seen: '2026-12-14T09:30:33.950589+05:30'
+last_checked: '2026-12-14T09:30:33.950589+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive repository of over 3,000 reusable AI agent skills integrated with major developer environments including Claude Code, Codex, Cursor, and Gemini CLI.
-* Incorporates AAS Core architecture to enable local catalog discovery, agent-owned skill selection, and deterministic execution plan previews.
-* Supports multiple interaction surfaces via a dedicated CLI, Model Context Protocol (MCP) servers, and native editor plugins.
+* Provides a comprehensive repository of over 3,000 reusable AI agent skills compatible with CLI tools and editors including Claude Code, Codex, Cursor, and Gemini CLI.
+* Integrates AAS Core to enable local catalog discovery, autonomous agent-owned skill selection, and execution plan previews.
+* Supports multiple interaction vectors including a command-line interface, Model Context Protocol (MCP) servers, and native plugins.
 
 ## Why It Matters
 
@@ -41,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: sickn33
-- Stars: 51418
-- Forks: 7490
+- Stars: 51460
+- Forks: 7492
 - Language: Python
 - Topics: agent-skills, agentic-skills, ai-agent-skills, ai-agents, ai-coding, ai-workflows, antigravity, antigravity-skills, claude-code, claude-code-skills, codex-cli, codex-skills, cursor, cursor-skills, developer-tools, gemini-cli, gemini-skills, kiro, mcp, skill-library
-- Last Updated: 2026-12-13T07:42:19Z
+- Last Updated: 2026-12-14T02:23:56Z
 - License: MIT
 - Archived: No
 - Created At: 2026-01-14T17:48:09Z
-- Pushed At: 2026-12-13T08:40:23Z
+- Pushed At: 2026-12-13T21:06:39Z
 
 ## Possible Use Cases
 

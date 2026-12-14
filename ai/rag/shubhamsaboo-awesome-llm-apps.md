@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Shubhamsaboo/awesome-llm-apps
-collected_at: '2026-12-13T01:21:03.145948+05:30'
-published_at: '2026-12-12T19:50:56Z'
+collected_at: '2026-12-14T09:27:18.775486+05:30'
+published_at: '2026-12-14T03:50:50Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
 - workflows
-stars: 147768
+stars: 148014
 language: Python
 status: active
 license: Apache-2.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-04-29T05:30:25Z'
 pushed_at: '2026-12-11T20:29:35Z'
 resource_id: github:shubhamsaboo/awesome-llm-apps
-first_seen: '2026-12-13T01:21:03.145948+05:30'
-last_seen: '2026-12-13T01:21:03.145948+05:30'
-last_checked: '2026-12-13T01:21:03.145948+05:30'
+first_seen: '2026-12-14T09:27:18.775486+05:30'
+last_seen: '2026-12-14T09:27:18.775486+05:30'
+last_checked: '2026-12-14T09:27:18.775486+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a collection of over 100 open-source Python applications focusing on autonomous AI agents, specialized agent skills, and Retrieval-Augmented Generation (RAG) architectures.
-* Provides production-ready reference implementations leveraging modern Large Language Model (LLM) orchestration frameworks and integration patterns.
-* Serves as a centralized repository for developers to study and deploy advanced generative AI workflows, multi-agent systems, and contextual search pipelines.
+* Provides a comprehensive, open-source collection of over 100 Python-based Large Language Model (LLM) applications, including advanced AI agents and Retrieval-Augmented Generation (RAG) systems.
+* Implements modular agent skills and architectures designed to streamline the development and orchestration of autonomous AI workflows.
+* Serves as a heavily starred (148k+ stars) community-driven repository for practical, production-ready patterns in applied generative AI.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Shubhamsaboo
-- Stars: 147768
-- Forks: 21830
+- Stars: 148014
+- Forks: 21865
 - Language: Python
 - Topics: agents, llms, python, rag
-- Last Updated: 2026-12-12T19:50:56Z
+- Last Updated: 2026-12-14T03:50:50Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-04-29T05:30:25Z

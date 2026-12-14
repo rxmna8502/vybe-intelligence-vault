@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Chaelsoo/Zetsu
-collected_at: '2026-12-13T14:18:29.409335+05:30'
+collected_at: '2026-12-14T09:28:18.810335+05:30'
 published_at: '2026-11-18T19:07:16Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2026-07-13T01:44:01Z'
 pushed_at: '2026-08-11T16:24:07Z'
 resource_id: github:chaelsoo/zetsu
-first_seen: '2026-12-13T14:18:29.409335+05:30'
-last_seen: '2026-12-13T14:18:29.409335+05:30'
-last_checked: '2026-12-13T14:18:29.409335+05:30'
+first_seen: '2026-12-14T09:28:18.810335+05:30'
+last_seen: '2026-12-14T09:28:18.810335+05:30'
+last_checked: '2026-12-14T09:28:18.810335+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a domain-specific Retrieval-Augmented Generation (RAG) architecture tailored for offensive security knowledge retrieval and analysis.
-* Built using Python to ingest, parse, and query specialized cybersecurity documentation, exploit databases, and penetration testing methodologies.
-* Leverages vector embeddings to provide context-aware LLM responses regarding vulnerability research and attack techniques.
+* Implements a localized Retrieval-Augmented Generation (RAG) architecture tailored specifically for querying and synthesizing offensive security intelligence and documentation.
+* Leverages Python-based orchestration to ingest, embed, and index technical exploit data, methodologies, and penetration testing references.
+* Provides a specialized knowledge retrieval pipeline optimized for cybersecurity research, vulnerability analysis, and adversarial tactics.
 
 ## Why It Matters
 

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/plusai-solutions/ai-scrum-master-template
-collected_at: '2026-12-13T14:20:24.519743+05:30'
+collected_at: '2026-12-14T09:30:13.948012+05:30'
 published_at: '2026-11-27T01:03:35Z'
 tags:
 - agents
@@ -12,7 +12,6 @@ tags:
 - github-repo
 - scripts
 - unknown
-- workflows
 stars: 27
 language: Unknown
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-03-18T13:11:16Z'
 pushed_at: '2026-03-19T12:36:58Z'
 resource_id: github:plusai-solutions/ai-scrum-master-template
-first_seen: '2026-12-13T14:20:24.519743+05:30'
-last_seen: '2026-12-13T14:20:24.519743+05:30'
-last_checked: '2026-12-13T14:20:24.519743+05:30'
+first_seen: '2026-12-14T09:30:13.948012+05:30'
+last_seen: '2026-12-14T09:30:13.948012+05:30'
+last_checked: '2026-12-14T09:30:13.948012+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an autonomous software development team via GitHub Actions that orchestrates Claude-based AI agents within a structured scrum framework.
-* Directs automated agent workflows to manage project lifecycles, parse requirements, and construct codebases natively from GitHub Issues.
-* Functions as an open-source repository template designed for immediate bootstrapping of self-managed, AI-driven software engineering pipelines.
+* Orchestrates autonomous AI development teams directly within GitHub repositories using GitHub Actions and Claude.
+* Implements a complete Agile/Scrum framework to automate issue management, sprint planning, and task execution.
+* Enables autonomous AI agents to build, test, and manage software implementations natively from repository Issues.
 
 ## Why It Matters
 

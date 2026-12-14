@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/malonge/RaGOO
-collected_at: '2026-12-13T14:17:04.241270+05:30'
+collected_at: '2026-12-14T09:26:53.601578+05:30'
 published_at: '2026-06-18T17:12:07Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 173
 language: Python
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2018-02-01T16:24:07Z'
 pushed_at: '2021-05-30T18:18:23Z'
 resource_id: github:malonge/ragoo
-first_seen: '2026-12-13T14:17:04.241270+05:30'
-last_seen: '2026-12-13T14:17:04.241270+05:30'
-last_checked: '2026-12-13T14:17:04.241270+05:30'
+first_seen: '2026-12-14T09:26:53.601578+05:30'
+last_seen: '2026-12-14T09:26:53.601578+05:30'
+last_checked: '2026-12-14T09:26:53.601578+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Deprecated bioinformatics tool designed for rapid genome assembly and scaffolding using a high-quality reference genome.
-* Implements python-based synteny-driven ordering and orienting of draft assembly contigs against reference sequences.
-* Officially superseded by RagTag, to which all ongoing development and support have been migrated.
+* Deprecated bioinformatics software previously used for genome assembly and scaffolding via reference-guided ordering and orienting.
+* Recommends migration to its successor tool, RagTag, for all future genomic analysis workflows.
+* Implemented in Python and historically utilized for comparative genomics and chromosome-level assembly.
 
 ## Why It Matters
 

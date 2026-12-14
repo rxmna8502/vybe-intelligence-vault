@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NicholasGoh/fastapi-mcp-langgraph-template
-collected_at: '2026-12-13T01:24:23.267394+05:30'
+collected_at: '2026-12-14T09:30:38.963057+05:30'
 published_at: '2026-12-08T08:11:22Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-04-16T13:47:46Z'
 pushed_at: '2026-03-03T23:35:58Z'
 resource_id: github:nicholasgoh/fastapi-mcp-langgraph-template
-first_seen: '2026-12-13T01:24:23.267394+05:30'
-last_seen: '2026-12-13T01:24:23.267394+05:30'
-last_checked: '2026-12-13T01:24:23.267394+05:30'
+first_seen: '2026-12-14T09:30:38.963057+05:30'
+last_seen: '2026-12-14T09:30:38.963057+05:30'
+last_checked: '2026-12-14T09:30:38.963057+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Integrates FastAPI, LangGraph, and the Model Context Protocol (MCP) to provide a scalable, modern architecture for agentic workflow orchestration and rapid iteration.
-* Leverages SQLModel and Supabase for robust relational database management and persistent state handling within Python-based agent applications.
-* Incorporates a comprehensive observability and monitoring stack utilizing Prometheus, Grafana, and Langfuse alongside Nginx and Docker Compose for production deployment.
+* Integrates FastAPI, LangGraph, and the Model Context Protocol (MCP) to provide a standardized architecture for scalable, agentic orchestration and rapid iteration.
+* Utilizes SQLModel and Supabase for robust database management and persistent state handling within asynchronous Python workflows.
+* Incorporates an observability and monitoring stack leveraging Prometheus, Grafana, and Langfuse alongside Nginx and Docker Compose for production deployment.
 
 ## Why It Matters
 

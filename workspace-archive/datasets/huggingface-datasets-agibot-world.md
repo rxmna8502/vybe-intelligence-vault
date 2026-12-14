@@ -33,7 +33,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: agibot-world/AgiBotWorld2026 (Likes: 113, Downloads: 5169790)
+Trending Hugging Face dataset: agibot-world/AgiBotWorld2026 (Likes: 113, Downloads: 5157160)
 
 ## Use Cases
 

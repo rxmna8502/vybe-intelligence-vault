@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/transitive-bullshit/agentic
-collected_at: '2026-12-13T14:20:44.468039+05:30'
-published_at: '2026-12-12T10:34:52Z'
+collected_at: '2026-12-14T09:30:33.966277+05:30'
+published_at: '2026-12-13T13:57:36Z'
 tags:
 - agents
 - github-repo
 - openai
 - typescript
+- workflows
 stars: 18075
 language: TypeScript
 status: active
@@ -19,9 +20,9 @@ archived: true
 created_at: '2022-12-03T00:05:09Z'
 pushed_at: '2026-02-11T04:50:03Z'
 resource_id: github:transitive-bullshit/agentic
-first_seen: '2026-12-13T14:20:44.468039+05:30'
-last_seen: '2026-12-13T14:20:44.468039+05:30'
-last_checked: '2026-12-13T14:20:44.468039+05:30'
+first_seen: '2026-12-14T09:30:33.966277+05:30'
+last_seen: '2026-12-14T09:30:33.966277+05:30'
+last_checked: '2026-12-14T09:30:33.966277+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a TypeScript framework designed to instantly monetize arbitrary backend APIs by exposing them as Model Context Protocol (MCP) servers for LLM agents.
-* Integrates directly with OpenAI and other major LLM tooling ecosystems to facilitate seamless agentic function calling and dynamic tool discovery.
-* Simplifies the payment and authentication gating layer required to expose programmatic endpoints to autonomous AI agents.
+* Provides a TypeScript framework to instantly monetize Model Context Protocol (MCP) servers and APIs for AI agents.
+* Integrates directly with LLM function-calling workflows, specifically supporting OpenAI and general agentic architectures.
+* Simplifies backend service exposure, bridging standard web APIs with agent-executable monetization layers.
 
 ## Why It Matters
 
@@ -44,7 +45,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 2194
 - Language: TypeScript
 - Topics: agents, ai, llms, openai
-- Last Updated: 2026-12-12T10:34:52Z
+- Last Updated: 2026-12-13T13:57:36Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2022-12-03T00:05:09Z

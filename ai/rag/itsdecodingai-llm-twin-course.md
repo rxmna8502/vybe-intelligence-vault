@@ -4,15 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/itsdecodingai/llm-twin-course
-collected_at: '2026-12-13T01:21:33.236165+05:30'
-published_at: '2026-12-11T04:00:38Z'
+collected_at: '2026-12-14T09:27:48.841114+05:30'
+published_at: '2026-12-13T14:47:46Z'
 tags:
 - github-repo
-- hackernews
 - python
 - rag
-- workflows
-stars: 4423
+stars: 4424
 language: Python
 status: active
 license: MIT
@@ -20,9 +18,9 @@ archived: false
 created_at: '2024-03-08T09:21:28Z'
 pushed_at: '2026-04-20T10:53:45Z'
 resource_id: github:itsdecodingai/llm-twin-course
-first_seen: '2026-12-13T01:21:33.236165+05:30'
-last_seen: '2026-12-13T01:21:33.236165+05:30'
-last_checked: '2026-12-13T01:21:33.236165+05:30'
+first_seen: '2026-12-14T09:27:48.841114+05:30'
+last_seen: '2026-12-14T09:27:48.841114+05:30'
+last_checked: '2026-12-14T09:27:48.841114+05:30'
 health_score: 100
 ---
 
@@ -30,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an end-to-end LLM and RAG system architecture following production-grade MLOps best practices, utilizing Python across 12 hands-on lessons.
-* Integrates a comprehensive technology stack for data processing, vector search, and infrastructure orchestration, including Bytewax, Qdrant, Comet ML, Qwak, and Pulumi for AWS.
-* Focuses on machine learning engineering workflows for generative AI, covering system design, containerization with Docker, and infrastructure-as-code deployments.
+* Implements an end-to-end production-ready LLM and RAG system architecture emphasizing enterprise LLMOps best practices across 12 hands-on lessons.
+* Integrates a modern Python-based data streaming and vector search stack utilizing Bytewax, Qdrant, and Superlinked for real-time data ingestion and retrieval.
+* Leverages cloud infrastructure and tracking tools including Docker, AWS, Pulumi, Qwak, and Comet ML for automated deployment and machine learning experiment management.
 
 ## Why It Matters
 
@@ -41,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: itsdecodingai
-- Stars: 4423
+- Stars: 4424
 - Forks: 731
 - Language: Python
 - Topics: aws, bytewax, comet-ml, course, docker, generative-ai, infrastructure-as-code, large-language-models, llmops, machine-learning-engineering, ml-system-design, mlops, pulumi, qdrant, qwak, rag, superlinked
-- Last Updated: 2026-12-11T04:00:38Z
+- Last Updated: 2026-12-13T14:47:46Z
 - License: MIT
 - Archived: No
 - Created At: 2024-03-08T09:21:28Z

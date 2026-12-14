@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator
-collected_at: '2026-12-13T14:17:59.458302+05:30'
+collected_at: '2026-12-14T09:27:48.857525+05:30'
 published_at: '2026-12-10T01:46:33Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-06-06T01:40:48Z'
 pushed_at: '2026-12-01T17:40:03Z'
 resource_id: github:azure-samples/chat-with-your-data-solution-accelerator
-first_seen: '2026-12-13T14:17:59.458302+05:30'
-last_seen: '2026-12-13T14:17:59.458302+05:30'
-last_checked: '2026-12-13T14:17:59.458302+05:30'
+first_seen: '2026-12-14T09:27:48.857525+05:30'
+last_seen: '2026-12-14T09:27:48.857525+05:30'
+last_checked: '2026-12-14T09:27:48.857525+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) architecture leveraging Azure OpenAI large language models and Azure AI Search for scalable enterprise Q&A experiences.
-* Integrates production-grade design patterns and best practices for secure data ingestion, vector indexing, and conversational context management.
-* Utilizes Azure Developer CLI (`azd`) templates to streamline provisioning and deployment across Azure cloud environments.
+* Implements the Retrieval-Augmented Generation (RAG) architectural pattern on Azure using Azure AI Search and Azure OpenAI large language models.
+* Provides production-ready templates and deployment configurations via Azure Developer CLI (`azd`) incorporating enterprise best practices.
+* Powers scalable, ChatGPT-style conversational and document Q&A interfaces over private enterprise data sources.
 
 ## Why It Matters
 

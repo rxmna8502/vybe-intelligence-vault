@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ashishpatel26/500-AI-Agents-Projects
-collected_at: '2026-12-13T14:19:19.430710+05:30'
-published_at: '2026-12-13T08:24:16Z'
+collected_at: '2026-12-14T09:29:08.867547+05:30'
+published_at: '2026-12-14T01:49:47Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 41305
+- workflows
+stars: 41313
 language: Python
 status: active
 license: MIT
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-12-20T13:37:15Z'
 pushed_at: '2026-11-24T10:35:47Z'
 resource_id: github:ashishpatel26/500-ai-agents-projects
-first_seen: '2026-12-13T14:19:19.430710+05:30'
-last_seen: '2026-12-13T14:19:19.430710+05:30'
-last_checked: '2026-12-13T14:19:19.430710+05:30'
+first_seen: '2026-12-14T09:29:08.867547+05:30'
+last_seen: '2026-12-14T09:29:08.867547+05:30'
+last_checked: '2026-12-14T09:29:08.867547+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curates 500 practical AI agent use cases spanning critical industry verticals including healthcare, finance, education, and retail.
-* Provides direct links to open-source implementations and functional architectures for Generative AI applications.
-* Serves as an extensive reference repository for Python-based autonomous agent development and deployment patterns.
+* Curated repository containing 500 practical AI agent use cases and implementations across diverse vertical domains including healthcare, finance, education, and retail.
+* Provides direct links to open-source Python projects and frameworks demonstrating autonomous agent workflows and Generative AI applications.
+* Serves as a comprehensive reference index for developers building domain-specific autonomous systems and multi-agent architectures.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ashishpatel26
-- Stars: 41305
+- Stars: 41313
 - Forks: 7384
 - Language: Python
 - Topics: ai-agents, genai
-- Last Updated: 2026-12-13T08:24:16Z
+- Last Updated: 2026-12-14T01:49:47Z
 - License: MIT
 - Archived: No
 - Created At: 2024-12-20T13:37:15Z

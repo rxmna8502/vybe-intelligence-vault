@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/elder-plinius/T3MP3ST
-collected_at: '2026-12-13T01:23:33.199944+05:30'
-published_at: '2026-12-12T18:19:14Z'
+collected_at: '2026-12-14T09:29:48.878635+05:30'
+published_at: '2026-12-13T23:58:52Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
 - workflows
-stars: 7239
+stars: 7253
 language: TypeScript
 status: active
 license: AGPL-3.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-07-02T17:53:55Z'
 pushed_at: '2026-09-08T16:37:44Z'
 resource_id: github:elder-plinius/t3mp3st
-first_seen: '2026-12-13T01:23:33.199944+05:30'
-last_seen: '2026-12-13T01:23:33.199944+05:30'
-last_checked: '2026-12-13T01:23:33.199944+05:30'
+first_seen: '2026-12-14T09:29:48.878635+05:30'
+last_seen: '2026-12-14T09:29:48.878635+05:30'
+last_checked: '2026-12-14T09:29:48.878635+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an autonomous multi-agent meta-harness designed specifically for offensive security operations and automated red teaming workflows.
-* Leverages agentic orchestration in TypeScript to execute decentralized attack chains and coordinate adversarial tasks without continuous human intervention.
-* Provides a modular architecture for deploying dynamic AI-driven exploit vectors, reconnaissance scripts, and tactical feedback loops.
+* Implements an autonomous multi-agent meta-harness designed for orchestrating complex offensive security operations and automated red teaming workflows.
+* Leverages distributed AI agent architectures to autonomously execute multi-step exploitation chains, vulnerability discovery, and reconnaissance tasks.
+* Built entirely in TypeScript, integrating modular agentic primitives specifically tailored for automated adversarial simulation.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: elder-plinius
-- Stars: 7239
-- Forks: 1512
+- Stars: 7253
+- Forks: 1520
 - Language: TypeScript
 - Topics: agents, ai, multi-agent, offensive-security, redteam
-- Last Updated: 2026-12-12T18:19:14Z
+- Last Updated: 2026-12-13T23:58:52Z
 - License: AGPL-3.0
 - Archived: No
 - Created At: 2026-07-02T17:53:55Z

@@ -4,12 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/muhammad-uzair-yasin/CrewAi_starter_template
-collected_at: '2026-12-13T01:24:43.257273+05:30'
+collected_at: '2026-12-14T09:30:59.010293+05:30'
 published_at: '2025-09-09T15:50:32Z'
 tags:
 - agents
 - github-repo
 - python
+- scripts
 - workflows
 stars: 7
 language: Python
@@ -18,9 +19,9 @@ archived: false
 created_at: '2025-01-29T19:06:15Z'
 pushed_at: '2025-02-04T07:49:45Z'
 resource_id: github:muhammad-uzair-yasin/crewai_starter_template
-first_seen: '2026-12-13T01:24:43.257273+05:30'
-last_seen: '2026-12-13T01:24:43.257273+05:30'
-last_checked: '2026-12-13T01:24:43.257273+05:30'
+first_seen: '2026-12-14T09:30:59.010293+05:30'
+last_seen: '2026-12-14T09:30:59.010293+05:30'
+last_checked: '2026-12-14T09:30:59.010293+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a foundational Python-based boilerplate designed to initialize multi-agent orchestration workflows utilizing the CrewAI framework.
-* Integrates modular structures for defining custom agent roles, task parameters, and sequential or hierarchical execution processes.
-* Facilitates rapid prototyping of LLM-powered applications by standardizing environment configurations and dependency management for agent interactions.
+* Implements a foundational starter template utilizing the CrewAI Python framework for orchestrating multi-agent systems.
+* Facilitates the configuration and coordination of autonomous agent roles, tasks, and sequential or hierarchical workflows.
+* Provides a boilerplate structure designed to accelerate the development of LLM-powered collaborative automation pipelines.
 
 ## Why It Matters
 

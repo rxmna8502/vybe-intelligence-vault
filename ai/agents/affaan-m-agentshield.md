@@ -4,16 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/affaan-m/agentshield
-collected_at: '2026-12-13T01:22:23.217424+05:30'
-published_at: '2026-12-12T17:06:31Z'
+collected_at: '2026-12-14T09:28:38.841299+05:30'
+published_at: '2026-12-14T02:20:58Z'
 tags:
 - agents
 - anthropic
 - github-repo
-- reddit
 - scripts
 - typescript
-stars: 1523
+stars: 1529
 language: TypeScript
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-02-11T06:31:44Z'
 pushed_at: '2026-10-18T02:39:18Z'
 resource_id: github:affaan-m/agentshield
-first_seen: '2026-12-13T01:22:23.217424+05:30'
-last_seen: '2026-12-13T01:22:23.217424+05:30'
-last_checked: '2026-12-13T01:22:23.217424+05:30'
+first_seen: '2026-12-14T09:28:38.841299+05:30'
+last_seen: '2026-12-14T09:28:38.841299+05:30'
+last_checked: '2026-12-14T09:28:38.841299+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Performs automated static analysis and security auditing specifically targeted at AI agent configurations, Model Context Protocol (MCP) servers, and underlying tool permissions.
-* Implements multi-surface deployment capabilities including a command-line interface (CLI), GitHub Actions, editor/IDE extensions (ECC plugin), and a native GitHub App integration.
-* Engineered in TypeScript to parse and validate agentic execution paths, preventing privilege escalation and misconfigured security policies.
+* Analyzes AI agent configurations, Model Context Protocol (MCP) servers, and tool permission boundaries for security vulnerabilities.
+* Implements static analysis and policy checks natively within TypeScript across multiple integration surfaces, including CLI, GitHub Actions, and GitHub Apps.
+* Targets ecosystem-specific risks inherent to autonomous LLM frameworks like Claude Code and Anthropic-based architectures.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: affaan-m
-- Stars: 1523
-- Forks: 332
+- Stars: 1529
+- Forks: 334
 - Language: TypeScript
 - Topics: ai-agent, anthropic, claude-code, hackathon, mcp, opus, security
-- Last Updated: 2026-12-12T17:06:31Z
+- Last Updated: 2026-12-14T02:20:58Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-11T06:31:44Z

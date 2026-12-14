@@ -4,15 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/Agentic-LanggraphCrash-course
-collected_at: '2026-12-10T14:35:02.746993+05:30'
-published_at: '2026-12-08T11:51:19Z'
+collected_at: '2026-12-14T09:30:48.947887+05:30'
+published_at: '2026-12-10T13:05:38Z'
 tags:
 - agents
 - github-repo
 - hackernews
 - jupyter notebook
 - workflows
-stars: 239
+stars: 240
 language: Jupyter Notebook
 status: active
 license: GPL-3.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-06-18T17:08:17Z'
 pushed_at: '2025-08-02T11:48:08Z'
 resource_id: github:krishnaik06/agentic-langgraphcrash-course
-first_seen: '2026-12-10T14:35:02.746993+05:30'
-last_seen: '2026-12-10T14:35:02.746993+05:30'
-last_checked: '2026-12-10T14:35:02.746993+05:30'
+first_seen: '2026-12-14T09:30:48.947887+05:30'
+last_seen: '2026-12-14T09:30:48.947887+05:30'
+last_checked: '2026-12-14T09:30:48.947887+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements foundational and advanced stateful multi-agent architectures utilizing the LangGraph framework via Jupyter Notebooks.
-* Demonstrates deterministic graph construction, cyclic routing, and node-state management for LLM-based autonomous workflows.
-* Provides practical code examples for orchestrating agent interactions, persistence, and human-in-the-loop decision-making processes.
+* Implements foundational concepts of stateful, multi-actor agent architectures using LangGraph within interactive Jupyter Notebooks.
+* Demonstrates the orchestration of cyclical graph topologies, conditional edges, and shared state persistence for complex LLM workflows.
+* Provides hands-on code examples for building autonomous agents capable of tool execution, memory management, and iterative reasoning loops.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: krishnaik06
-- Stars: 239
+- Stars: 240
 - Forks: 225
 - Language: Jupyter Notebook
 - Topics: None
-- Last Updated: 2026-12-08T11:51:19Z
+- Last Updated: 2026-12-10T13:05:38Z
 - License: GPL-3.0
 - Archived: No
 - Created At: 2025-06-18T17:08:17Z

@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-13T01:21:48.189332+05:30'
+collected_at: '2026-12-14T09:28:03.913889+05:30'
 published_at: '2026-12-03T14:24:58Z'
 tags:
 - benchmark
-- dataset
 - github-repo
 - jupyter notebook
 - rag
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-13T01:21:48.189332+05:30'
-last_seen: '2026-12-13T01:21:48.189332+05:30'
-last_checked: '2026-12-13T01:21:48.189332+05:30'
+first_seen: '2026-12-14T09:28:03.913889+05:30'
+last_seen: '2026-12-14T09:28:03.913889+05:30'
+last_checked: '2026-12-14T09:28:03.913889+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems to measure factual accuracy and robustness.
-* Includes standardized datasets and evaluation metrics that simulate real-world, dynamic web search conditions and complex knowledge retrieval tasks.
-* Facilitates rigorous benchmarking of LLM hallucination mitigation, retrieval precision, and answer generation quality across diverse domains.
+* Evaluates retrieval-augmented generation (RAG) systems using comprehensive, diverse benchmarks across multiple knowledge domains and question types.
+* Measures generation robustness, hallucination rates, and retrieval precision against a standardized corpus to identify failure modes in LLM pipelines.
+* Provides reproducible Jupyter Notebook implementations for analyzing model performance and benchmarking external retrieval engines.
 
 ## Why It Matters
 

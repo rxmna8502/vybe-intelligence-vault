@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NanGePlus/CrewAITest
-collected_at: '2026-12-13T01:24:53.332697+05:30'
+collected_at: '2026-12-14T09:31:09.053609+05:30'
 published_at: '2026-12-08T06:57:18Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-09-11T02:58:44Z'
 pushed_at: '2024-10-20T14:37:28Z'
 resource_id: github:nangeplus/crewaitest
-first_seen: '2026-12-13T01:24:53.332697+05:30'
-last_seen: '2026-12-13T01:24:53.332697+05:30'
-last_checked: '2026-12-13T01:24:53.332697+05:30'
+first_seen: '2026-12-14T09:31:09.053609+05:30'
+last_seen: '2026-12-14T09:31:09.053609+05:30'
+last_checked: '2026-12-14T09:31:09.053609+05:30'
 health_score: 100
 ---
 
@@ -32,8 +32,8 @@ health_score: 100
 ## Summary
 
 * Integrates CrewAI multi-agent orchestration frameworks with FastAPI to expose automated agent workflows as external RESTful APIs.
-* Supports execution across diverse backend LLM providers, including OpenAI GPT models, domestic Chinese commercial LLMs, and local instances via Ollama.
-* Implements a modular Python architecture designed for scalable, programmatic multi-agent task execution and deployment.
+* Implements a model-agnostic architecture supporting OpenAI GPT, domestic LLMs, and locally deployed models via Ollama.
+* Provides a Python-based backend implementation for scalable, cooperative agentic execution and deployment.
 
 ## Why It Matters
 

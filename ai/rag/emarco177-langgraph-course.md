@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/emarco177/langgraph-course
-collected_at: '2026-12-13T14:21:04.508305+05:30'
+collected_at: '2026-12-14T09:30:53.974517+05:30'
 published_at: '2026-12-13T08:12:11Z'
 tags:
 - agents
-- benchmark
 - frontend_ui
 - github-repo
 - rag
@@ -22,9 +21,9 @@ archived: false
 created_at: '2024-05-11T05:08:35Z'
 pushed_at: '2026-12-05T10:17:15Z'
 resource_id: github:emarco177/langgraph-course
-first_seen: '2026-12-13T14:21:04.508305+05:30'
-last_seen: '2026-12-13T14:21:04.508305+05:30'
-last_checked: '2026-12-13T14:21:04.508305+05:30'
+first_seen: '2026-12-14T09:30:53.974517+05:30'
+last_seen: '2026-12-14T09:30:53.974517+05:30'
+last_checked: '2026-12-14T09:30:53.974517+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements production-grade LLM agent architectures utilizing LangGraph, including custom state graphs and node execution logic.
-* Features advanced reasoning patterns such as ReAct (Reasoning and Acting) loops and self-correcting reflection workflows.
-* Incorporates Agentic RAG pipelines for dynamic retrieval, evaluation, and iterative refinement of context.
+* Implements production-grade LLM agent architectures utilizing LangGraph, LangChain, Agentic RAG, and ReAct paradigms.
+* Features hands-on workflows emphasizing advanced agent design patterns such as reflection and iterative self-correction.
+* Provides structured code repositories and templates for orchestrating stateful, multi-actor applications in Python.
 
 ## Why It Matters
 

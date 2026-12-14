@@ -44121,6 +44121,7 @@ Resources organized by publisher feed and query sources.
   - [JakeWharton/mosaic](../ai/rag/jakewharton-mosaic.md)
   - [JetBrains/kotlin](../ai/resources/jetbrains-kotlin.md)
   - [Jhonata-Matias/crewai-hackathon-2026](../ai/agents/jhonata-matias-crewai-hackathon-2026.md)
+  - [JocelynVelarde/rag-template](../ai/rag/jocelynvelarde-rag-template.md)
   - [JohannesKaufmann/html-to-markdown](../ai/resources/johanneskaufmann-html-to-markdown.md)
   - [JoshuaC215/agent-service-toolkit](../ai/agents/joshuac215-agent-service-toolkit.md)
   - [Jpisnice/shadcn-ui-mcp-server](../web-development/shadcn-ui/jpisnice-shadcn-ui-mcp-server.md)
@@ -44227,6 +44228,7 @@ Resources organized by publisher feed and query sources.
   - [WagnerAgent/awesome-mcp-servers-devops](../ai/rag/wagneragent-awesome-mcp-servers-devops.md)
   - [WenyuChiou/awesome-agentic-ai-zh](../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md)
   - [XMUDeepLIT/MemGraphRAG](../ai/rag/xmudeeplit-memgraphrag.md)
+  - [XiaomingX/awesome-ai-memory](../ai/rag/xiaomingx-awesome-ai-memory.md)
   - [Yigtwxx/awesome-rag-production](../ai/rag/yigtwxx-awesome-rag-production.md)
   - [Zijian-Ni/awesome-ai-agents-2026](../ai/agents/zijian-ni-awesome-ai-agents-2026.md)
   - [abacaj/code-eval](../ai/resources/abacaj-code-eval.md)
@@ -44933,8 +44935,10 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [HumanWare BrailleNote Apex and FreeBSD via Bluetooth](../ai/community/humanware-braillenote-apex-and-freebsd-via-bluetoo.md)
-  - [Seagate has sold out all of next years HDD supply, raising prices to test demand](../ai/community/seagate-has-sold-out-all-of-next-years-hdd-supply.md)
+  - [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](../ai/community/ai-agent-cracks-hdmi-s-hdcp-2-x-encryption-with-ke.md)
+  - [AI is writing the equivalent of the public internet every 15 days](../ai/community/ai-is-writing-the-equivalent-of-the-public-interne.md)
+  - [At 17, Hannah Cairo Solved a Major Math Mystery (2025)](../ai/community/at-17-hannah-cairo-solved-a-major-math-mystery-202.md)
+  - [Young viewers are losing interest in AI-made content](../ai/community/young-viewers-are-losing-interest-in-ai-made-conte.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -45876,11 +45880,11 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: huggingface_dataset)
 
+  - [Benjy/typed_digital_signatures](../ai/models/huggingface-datasets-benjy.md)
   - [IaLoverSpaghetti/LocaIAinHTML](../ai/models/huggingface-datasets-ialoverspaghetti.md)
   - [Salesforce/wikitext](../ai/models/huggingface-datasets-salesforce.md)
   - [agibot-world/AgiBotWorld2026](../ai/models/huggingface-datasets-agibot-world.md)
   - [allenai/objaverse](../ai/models/huggingface-datasets-allenai.md)
-  - [axisrobotics/Franka-Datasets-v2](../ai/models/huggingface-datasets-axisrobotics.md)
   - [hf-doc-build/doc-build-dev](../ai/models/huggingface-datasets-hf-doc-build.md)
   - [huggingface/documentation-images](../ai/models/huggingface-datasets-huggingface.md)
   - [linxy/USDT-M_Perpetual_Futures](../ai/models/huggingface-datasets-linxy.md)
@@ -48888,4 +48892,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-13T14:33:03.614976+05:30*
+*Index generated on 2026-12-14T09:43:04.107090+05:30*

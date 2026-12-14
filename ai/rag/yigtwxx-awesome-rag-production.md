@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Yigtwxx/awesome-rag-production
-collected_at: '2026-12-13T14:17:54.363446+05:30'
+collected_at: '2026-12-14T09:27:43.803177+05:30'
 published_at: '2026-12-10T10:15:36Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-12-19T08:13:33Z'
 pushed_at: '2026-12-12T07:00:09Z'
 resource_id: github:yigtwxx/awesome-rag-production
-first_seen: '2026-12-13T14:17:54.363446+05:30'
-last_seen: '2026-12-13T14:17:54.363446+05:30'
-last_checked: '2026-12-13T14:17:54.363446+05:30'
+first_seen: '2026-12-14T09:27:43.803177+05:30'
+last_seen: '2026-12-14T09:27:43.803177+05:30'
+last_checked: '2026-12-14T09:27:43.803177+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of production-grade tools, frameworks, and architectural patterns designed for scaling Retrieval-Augmented Generation (RAG) pipelines.
-* Focuses on enterprise-ready components including vector databases, embedding models, LLMOps monitoring, and orchestration frameworks like LangChain.
-* Highlights battle-tested best practices for optimizing latency, retrieval accuracy, and system reliability in real-world machine learning deployments.
+* Curated collection of battle-tested tools, frameworks, and architectural patterns designed for building scalable, production-grade Retrieval-Augmented Generation (RAG) systems.
+* Covers critical components of the RAG lifecycle including vector databases, embedding generation, orchestration frameworks, and LLMOps monitoring.
+* Focuses on engineering best practices for deploying reliable generative AI applications using Python.
 
 ## Why It Matters
 
@@ -40,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Yigtwxx
 - Stars: 304
-- Forks: 107
+- Forks: 110
 - Language: Python
 - Topics: ai, ai-engineering, artificial-intelligence, awesome, awesome-list, curated-list, embeddings, generative-ai, langchain, large-language-models, list, llm, llmops, machine-learning, mlops, production, python, rag, retrieval-augmented-generation, vector-database
 - Last Updated: 2026-12-10T10:15:36Z

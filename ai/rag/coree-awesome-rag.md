@@ -4,13 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/coree/awesome-rag
-collected_at: '2026-12-13T01:21:38.170046+05:30'
+collected_at: '2026-12-14T09:27:53.772576+05:30'
 published_at: '2026-12-07T14:02:52Z'
 tags:
-- benchmark
 - github-repo
-- hackernews
-- paper
 - rag
 - unknown
 stars: 457
@@ -21,9 +18,9 @@ archived: false
 created_at: '2024-02-10T12:01:04Z'
 pushed_at: '2025-12-01T08:45:44Z'
 resource_id: github:coree/awesome-rag
-first_seen: '2026-12-13T01:21:38.170046+05:30'
-last_seen: '2026-12-13T01:21:38.170046+05:30'
-last_checked: '2026-12-13T01:21:38.170046+05:30'
+first_seen: '2026-12-14T09:27:53.772576+05:30'
+last_seen: '2026-12-14T09:27:53.772576+05:30'
+last_checked: '2026-12-14T09:27:53.772576+05:30'
 health_score: 100
 ---
 
@@ -31,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating resources, papers, tools, and frameworks specifically focused on Retrieval-Augmented Generation (RAG) for large language models.
-* Covers foundational components of RAG architectures, including dense vector embeddings, vector databases, and semantic retrieval systems.
-* Acts as an index for developers and researchers exploring advanced RAG methodologies, optimization techniques, and evaluation pipelines.
+* Comprehensive curated repository of resources, frameworks, and libraries dedicated to Retrieval-Augmented Generation (RAG) architectures in Large Language Models.
+* Highlights state-of-the-art methodologies for optimizing dense vector embeddings, semantic search, and hybrid retrieval systems.
+* Provides structured references for improving LLM factual grounding, knowledge integration, and context window management.
 
 ## Why It Matters
 

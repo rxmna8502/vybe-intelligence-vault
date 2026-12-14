@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/towardsai/ragbook-notebooks
-collected_at: '2026-12-13T01:22:03.233362+05:30'
+collected_at: '2026-12-14T09:28:18.893975+05:30'
 published_at: '2026-12-09T02:49:50Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-04-10T14:18:01Z'
 pushed_at: '2026-10-09T02:42:28Z'
 resource_id: github:towardsai/ragbook-notebooks
-first_seen: '2026-12-13T01:22:03.233362+05:30'
-last_seen: '2026-12-13T01:22:03.233362+05:30'
-last_checked: '2026-12-13T01:22:03.233362+05:30'
+first_seen: '2026-12-14T09:28:18.893975+05:30'
+last_seen: '2026-12-14T09:28:18.893975+05:30'
+last_checked: '2026-12-14T09:28:18.893975+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-grade Jupyter Notebook implementations for building Retrieval-Augmented Generation (RAG) systems and LLM applications.
-* Integrates core orchestration frameworks including LangChain and LlamaIndex for advanced vector search and data retrieval workflows.
-* Focuses on architectural patterns for developing autonomous AI agents and deploying Large Language Models in production environments.
+* Provides implementation code and Jupyter Notebooks for production-grade Large Language Model (LLM) and Retrieval-Augmented Generation (RAG) workflows.
+* Implements orchestration and integration patterns utilizing Python, LangChain, and LlamaIndex libraries.
+* Focuses on building, evaluating, and deploying autonomous AI agents and production RAG pipelines.
 
 ## Why It Matters
 

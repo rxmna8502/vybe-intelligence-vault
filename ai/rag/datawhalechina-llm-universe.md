@@ -4,22 +4,23 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/llm-universe
-collected_at: '2026-12-13T14:17:04.359965+05:30'
-published_at: '2026-12-13T07:15:05Z'
+collected_at: '2026-12-14T09:26:53.709681+05:30'
+published_at: '2026-12-14T02:22:44Z'
 tags:
 - github-repo
+- hackernews
 - jupyter notebook
 - rag
-stars: 14383
+stars: 14385
 language: Jupyter Notebook
 status: active
 archived: false
 created_at: '2023-10-29T16:01:22Z'
 pushed_at: '2026-11-25T02:03:27Z'
 resource_id: github:datawhalechina/llm-universe
-first_seen: '2026-12-13T14:17:04.359965+05:30'
-last_seen: '2026-12-13T14:17:04.359965+05:30'
-last_checked: '2026-12-13T14:17:04.359965+05:30'
+first_seen: '2026-12-14T09:26:53.709681+05:30'
+last_seen: '2026-12-14T09:26:53.709681+05:30'
+last_checked: '2026-12-14T09:26:53.709681+05:30'
 health_score: 100
 ---
 
@@ -27,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive tutorial for building Large Language Model (LLM) applications utilizing Python and Jupyter Notebooks.
-* Core focus on Retrieval-Augmented Generation (RAG) pipelines and integration frameworks like LangChain.
-* Designed for beginner-to-intermediate developers entering the LLM deployment and application ecosystem.
+* Provides a comprehensive, beginner-friendly development tutorial for building Large Language Model (LLM) applications using Jupyter Notebooks.
+* Covers core technical implementations including Retrieval-Augmented Generation (RAG) pipelines and LangChain integration.
+* Serves as an open-source educational resource hosted online for developers entering the LLM application ecosystem.
 
 ## Why It Matters
 
@@ -38,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: datawhalechina
-- Stars: 14383
-- Forks: 1459
+- Stars: 14385
+- Forks: 1460
 - Language: Jupyter Notebook
 - Topics: langchain, rag
-- Last Updated: 2026-12-13T07:15:05Z
+- Last Updated: 2026-12-14T02:22:44Z
 - Archived: No
 - Created At: 2023-10-29T16:01:22Z
 - Pushed At: 2026-11-25T02:03:27Z

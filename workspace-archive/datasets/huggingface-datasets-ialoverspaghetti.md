@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 4, Downloads: 4887585)
+Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 4, Downloads: 4704732)
 
 ## Use Cases
 
