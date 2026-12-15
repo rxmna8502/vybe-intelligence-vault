@@ -4,15 +4,8 @@ Distribution of original signal ingestion sources across processed URLs:
 
 | Source Domain | Resource Count |
 | :--- | ---: |
-<<<<<<< Updated upstream
-| arxiv | 44018 |
-| github | 1047 |
-=======
-| arxiv | 44585 |
+| arxiv | 44584 |
 | github | 1048 |
-| huggingface | 989 |
-| nextjs.org | 91 |
->>>>>>> Stashed changes
 | semanticscholar.org | 72 |
 | youtube | 66 |
 | support.google.com | 59 |
@@ -170,11 +163,7 @@ Distribution of original signal ingestion sources across processed URLs:
 | tubitak.gov.tr | 3 |
 | torproject.org | 3 |
 | images.cnrs.fr | 3 |
-<<<<<<< Updated upstream
 | nextjs.org | 3 |
-| quantamagazine.org | 2 |
-=======
->>>>>>> Stashed changes
 | git-scm.com | 2 |
 | barchart.com | 2 |
 | jamsadr.com | 2 |
