@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vonzosten/awesome-LangGraph
-collected_at: '2026-12-14T09:30:38.934788+05:30'
+collected_at: '2026-12-16T01:20:42.762028+05:30'
 published_at: '2026-12-12T14:32:49Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-11-02T15:54:00Z'
 pushed_at: '2026-10-15T14:52:47Z'
 resource_id: github:vonzosten/awesome-langgraph
-first_seen: '2026-12-14T09:30:38.934788+05:30'
-last_seen: '2026-12-14T09:30:38.934788+05:30'
-last_checked: '2026-12-14T09:30:38.934788+05:30'
+first_seen: '2026-12-16T01:20:42.762028+05:30'
+last_seen: '2026-12-16T01:20:42.762028+05:30'
+last_checked: '2026-12-16T01:20:42.762028+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated, open-source repository indexing the LangChain and LangGraph ecosystem for LLM and multi-agent application development.
-* Comprehensive resource encompassing architectural concepts, third-party projects, developer tooling, and implementation templates.
-* Acts as a centralized knowledge base for building stateful, graph-based orchestration workflows using JavaScript-compatible AI frameworks.
+* Curated ecosystem index for LangChain and LangGraph focusing on LLM-based multi-agent application architectures.
+* Comprehensive resource collection encompassing core concepts, developer tools, integration templates, and deployment guides.
+* JavaScript-centric repository tracking community-contributed projects, frameworks, and extensions for stateful agent workflows.
 
 ## Why It Matters
 

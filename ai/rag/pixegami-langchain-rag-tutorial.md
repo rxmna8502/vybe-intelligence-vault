@@ -4,23 +4,22 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pixegami/langchain-rag-tutorial
-collected_at: '2026-12-15T02:38:46.001331+05:30'
-published_at: '2026-12-11T06:07:27Z'
+collected_at: '2026-12-16T01:17:07.412894+05:30'
+published_at: '2026-12-15T05:20:58Z'
 tags:
-- dataset
 - github-repo
 - python
 - rag
-stars: 996
+stars: 997
 language: Python
 status: active
 archived: false
 created_at: '2023-11-13T09:14:54Z'
 pushed_at: '2024-07-31T23:46:44Z'
 resource_id: github:pixegami/langchain-rag-tutorial
-first_seen: '2026-12-15T02:38:46.001331+05:30'
-last_seen: '2026-12-15T02:38:46.001331+05:30'
-last_checked: '2026-12-15T02:38:46.001331+05:30'
+first_seen: '2026-12-16T01:17:07.412894+05:30'
+last_seen: '2026-12-16T01:17:07.412894+05:30'
+last_checked: '2026-12-16T01:17:07.412894+05:30'
 health_score: 100
 ---
 
@@ -28,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) pipeline leveraging LangChain and Python for context-aware question answering.
-* Utilizes vector embeddings and a vector database to perform semantic similarity searches over custom document datasets.
-* Provides a modular architecture for ingesting data, chunking text, and querying a Large Language Model with retrieved context.
+* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing the LangChain framework for document processing and query handling.
+* Integrates vector database indexing and similarity search mechanisms to retrieve contextually relevant data for LLM context windows.
+* Provides a modular Python implementation for embedding generation, text chunking, and context-aware response synthesis.
 
 ## Why It Matters
 
@@ -39,11 +38,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: pixegami
-- Stars: 996
-- Forks: 521
+- Stars: 997
+- Forks: 522
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-11T06:07:27Z
+- Last Updated: 2026-12-15T05:20:58Z
 - Archived: No
 - Created At: 2023-11-13T09:14:54Z
 - Pushed At: 2024-07-31T23:46:44Z

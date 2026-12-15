@@ -13,13 +13,14 @@ collected_at: '2026-12-15T02:34:12.405464+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:ask-hn-how-do-you-deal-with-ai-anxiety
 first_seen: '2026-12-15T02:34:12.405464+05:30'
 last_seen: '2026-12-15T02:34:12.405464+05:30'
 last_checked: '2026-12-15T02:34:12.405464+05:30'
 health_score: 100
 ---
+
 
 # Ask HN: How do you deal with AI anxiety?
 

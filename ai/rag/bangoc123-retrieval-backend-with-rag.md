@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bangoc123/retrieval-backend-with-rag
-collected_at: '2026-12-15T02:39:21.006367+05:30'
+collected_at: '2026-12-16T01:17:42.604152+05:30'
 published_at: '2026-12-04T21:27:45Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2024-06-13T03:43:42Z'
 pushed_at: '2025-10-03T03:29:43Z'
 resource_id: github:bangoc123/retrieval-backend-with-rag
-first_seen: '2026-12-15T02:39:21.006367+05:30'
-last_seen: '2026-12-15T02:39:21.006367+05:30'
-last_checked: '2026-12-15T02:39:21.006367+05:30'
+first_seen: '2026-12-16T01:17:42.604152+05:30'
+last_seen: '2026-12-16T01:17:42.604152+05:30'
+last_checked: '2026-12-16T01:17:42.604152+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements production-ready Retrieval-Augmented Generation (RAG) backend pipelines specifically optimized for the Vietnamese language.
-* Integrates advanced text retrieval algorithms, vector embeddings, and LLM orchestration frameworks designed to handle Vietnamese NLP challenges.
-* Provides modular architecture and best-practice patterns for document ingestion, chunking strategies, and context reranking.
+* Implements a Retrieval-Augmented Generation (RAG) backend optimized specifically for Vietnamese language processing and text retrieval tasks.
+* Leverages Python to construct efficient document indexing, vector search, and context-injection pipelines following architectural best practices.
+* Designed as a production-ready template for scalable semantic search and context-aware large language model (LLM) applications.
 
 ## Why It Matters
 
@@ -39,7 +39,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: bangoc123
 - Stars: 266
-- Forks: 95
+- Forks: 94
 - Language: Python
 - Topics: None
 - Last Updated: 2026-12-04T21:27:45Z

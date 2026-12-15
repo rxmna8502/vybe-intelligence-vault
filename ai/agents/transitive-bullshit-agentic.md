@@ -4,15 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/transitive-bullshit/agentic
-collected_at: '2026-12-14T09:30:33.966277+05:30'
-published_at: '2026-12-13T13:57:36Z'
+collected_at: '2026-12-16T01:20:37.642141+05:30'
+published_at: '2026-12-15T17:47:06Z'
 tags:
 - agents
 - github-repo
 - openai
 - typescript
 - workflows
-stars: 18075
+stars: 18071
 language: TypeScript
 status: active
 license: NOASSERTION
@@ -20,9 +20,9 @@ archived: true
 created_at: '2022-12-03T00:05:09Z'
 pushed_at: '2026-02-11T04:50:03Z'
 resource_id: github:transitive-bullshit/agentic
-first_seen: '2026-12-14T09:30:33.966277+05:30'
-last_seen: '2026-12-14T09:30:33.966277+05:30'
-last_checked: '2026-12-14T09:30:33.966277+05:30'
+first_seen: '2026-12-16T01:20:37.642141+05:30'
+last_seen: '2026-12-16T01:20:37.642141+05:30'
+last_checked: '2026-12-16T01:20:37.642141+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a TypeScript framework to instantly monetize Model Context Protocol (MCP) servers and APIs for AI agents.
-* Integrates directly with LLM function-calling workflows, specifically supporting OpenAI and general agentic architectures.
-* Simplifies backend service exposure, bridging standard web APIs with agent-executable monetization layers.
+* Exposes standard APIs as paid Model Context Protocol (MCP) servers to enable seamless monetization and interaction for AI agents and Large Language Models.
+* Built using TypeScript to provide robust type safety and extensibility for modern server-side LLM tool integrations.
+* Integrates directly with OpenAI and general agentic workflows, streamlining the deployment of monetizable AI capabilities.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: transitive-bullshit
-- Stars: 18075
-- Forks: 2194
+- Stars: 18071
+- Forks: 2193
 - Language: TypeScript
 - Topics: agents, ai, llms, openai
-- Last Updated: 2026-12-13T13:57:36Z
+- Last Updated: 2026-12-15T17:47:06Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2022-12-03T00:05:09Z

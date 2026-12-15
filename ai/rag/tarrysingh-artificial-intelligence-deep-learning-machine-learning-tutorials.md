@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-15T02:38:51.192440+05:30'
+collected_at: '2026-12-16T01:17:12.555560+05:30'
 published_at: '2026-12-13T00:01:14Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2017-07-13T19:46:01Z'
 pushed_at: '2026-12-09T18:48:07Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-15T02:38:51.192440+05:30'
-last_seen: '2026-12-15T02:38:51.192440+05:30'
-last_checked: '2026-12-15T02:38:51.192440+05:30'
+first_seen: '2026-12-16T01:17:12.555560+05:30'
+last_seen: '2026-12-16T01:17:12.555560+05:30'
+last_checked: '2026-12-16T01:17:12.555560+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Offers free, autograded hands-on AI tutorials executing across multiple cloud and local environments including Google Colab, Kaggle, Binder, GitHub Codespaces, and native Jupyter notebooks.
-* Covers advanced MLOps and responsible AI domains, explicitly providing EU AI Act conformity evidence, model risk validation, and predictive maintenance frameworks.
-* Implements modern architectures spanning Retrieval-Augmented Generation (RAG), AI agents utilizing the Model Context Protocol (MCP), document extraction, and MuJoCo-based humanoid simulation.
+* Provides free, container-agnostic hands-on AI tutorials executing across diverse environments including Google Colab, Kaggle, Binder, GitHub Codespaces, and local Jupyter instances with integrated autograding for every lesson.
+* Covers advanced MLOps and regulatory frameworks, incorporating EU AI Act conformity evidence, model validation, and predictive maintenance pipelines.
+* Implements modern architectures such as Retrieval-Augmented Generation (RAG), document extraction, AI agents utilizing the Model Context Protocol (MCP), and simulated humanoid robotics via MuJoCo.
 
 ## Why It Matters
 

@@ -4,24 +4,25 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator
-collected_at: '2026-12-15T02:39:31.114993+05:30'
+collected_at: '2026-12-16T01:17:52.625164+05:30'
 published_at: '2026-12-14T12:09:03Z'
 tags:
 - github-repo
 - openai
 - python
 - rag
+- workflows
 stars: 1186
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2023-06-06T01:40:48Z'
-pushed_at: '2026-12-01T17:40:03Z'
+pushed_at: '2026-12-15T05:43:04Z'
 resource_id: github:azure-samples/chat-with-your-data-solution-accelerator
-first_seen: '2026-12-15T02:39:31.114993+05:30'
-last_seen: '2026-12-15T02:39:31.114993+05:30'
-last_checked: '2026-12-15T02:39:31.114993+05:30'
+first_seen: '2026-12-16T01:17:52.625164+05:30'
+last_seen: '2026-12-16T01:17:52.625164+05:30'
+last_checked: '2026-12-16T01:17:52.625164+05:30'
 health_score: 100
 ---
 
@@ -29,7 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the Retrieval-Augmented Generation (RAG) architecture using Azure AI Search for scalable data retrieval and Azure OpenAI large language models for generative
+* Implements the Retrieval-Augmented Generation (RAG) architecture using Azure OpenAI LLMs and Azure AI Search for enterprise-grade Q&A and chat experiences.
+* Packaged as an Azure Developer CLI (`azd`) template integrating standard deployment best practices and common enterprise requirements.
+* Developed entirely in Python for orchestrating data retrieval, indexing, and LLM inference workflows on Azure.
 
 ## Why It Matters
 
@@ -46,7 +49,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: MIT
 - Archived: No
 - Created At: 2023-06-06T01:40:48Z
-- Pushed At: 2026-12-01T17:40:03Z
+- Pushed At: 2026-12-15T05:43:04Z
 
 ## Possible Use Cases
 

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/JCodesMore/ai-chrome-extension-template
-collected_at: '2026-12-13T01:23:58.293161+05:30'
+collected_at: '2026-12-16T01:20:17.708653+05:30'
 published_at: '2026-12-04T22:58:29Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-07-12T09:46:45Z'
 pushed_at: '2026-08-15T00:48:02Z'
 resource_id: github:jcodesmore/ai-chrome-extension-template
-first_seen: '2026-12-13T01:23:58.293161+05:30'
-last_seen: '2026-12-13T01:23:58.293161+05:30'
-last_checked: '2026-12-13T01:23:58.293161+05:30'
+first_seen: '2026-12-16T01:20:17.708653+05:30'
+last_seen: '2026-12-16T01:20:17.708653+05:30'
+last_checked: '2026-12-16T01:20:17.708653+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an autonomous development loop utilizing AI agents for planning, building, iterative testing in a real browser, packaging, and releasing Chrome extensions.
-* Targets modern browser architecture by supporting Manifest V3 (MV3) extension standards and JavaScript environments.
-* Integrates specialized tooling like Claude Code and Codex to execute programmatic coding tasks and manage skill-based workflows.
+* Implements an autonomous development loop utilizing AI agents for planning, building, testing, iterating, packaging, and releasing Chrome extensions.
+* Targets Manifest V3 (MV3) architecture standards for modern Chrome extension development using JavaScript.
+* Integrates automated browser-based testing capabilities directly into the agentic workflow to validate extension functionality.
 
 ## Why It Matters
 

@@ -4,6 +4,7 @@ The latest resources synchronized from public feeds, ordered chronologically.
 
 | Date | Resource | Category |
 | :--- | :--- | :--- |
+| 2026-12-02 | [AI-Prompt-Development/rag-prompt-templates](https://github.com/AI-Prompt-Development/rag-prompt-templates) | `rag-systems/` |
 | 2026-10-31 | [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype) | `rag-systems/` |
 | 2026-10-29 | [pwnedlabs/ai-security-labs](https://github.com/pwnedlabs/ai-security-labs) | `rag-systems/` |
 | 2026-08-19 | [0sec-labs/0security](https://github.com/0sec-labs/0security) | `ai-coding-agents/` |
@@ -33,4 +34,3 @@ The latest resources synchronized from public feeds, ordered chronologically.
 | 2026-05-31 | [PentesterFlow/agent](https://github.com/PentesterFlow/agent) | `ai-coding-agents/` |
 | 2026-05-27 | [scadastrangelove/awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) | `rag-systems/` |
 | 2026-05-18 | [Doorman11991/smallcode](https://github.com/Doorman11991/smallcode) | `ai-coding-agents/` |
-| 2026-05-15 | [wxmb01/codex-app-autonomous-runs](https://github.com/wxmb01/codex-app-autonomous-runs) | `ai-coding-agents/` |

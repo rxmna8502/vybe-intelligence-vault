@@ -4,14 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/cloudflare/agentic-inbox
-collected_at: '2026-12-13T01:24:18.334218+05:30'
-published_at: '2026-12-12T18:56:37Z'
+collected_at: '2026-12-16T01:20:37.890251+05:30'
+published_at: '2026-12-15T15:29:59Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
-stars: 8998
+- workflows
+stars: 9013
 language: TypeScript
 status: active
 license: Apache-2.0
@@ -19,9 +20,9 @@ archived: false
 created_at: '2026-04-10T00:26:27Z'
 pushed_at: '2026-04-23T21:04:17Z'
 resource_id: github:cloudflare/agentic-inbox
-first_seen: '2026-12-13T01:24:18.334218+05:30'
-last_seen: '2026-12-13T01:24:18.334218+05:30'
-last_checked: '2026-12-13T01:24:18.334218+05:30'
+first_seen: '2026-12-16T01:20:37.890251+05:30'
+last_seen: '2026-12-16T01:20:37.890251+05:30'
+last_checked: '2026-12-16T01:20:37.890251+05:30'
 health_score: 100
 ---
 
@@ -30,8 +31,8 @@ health_score: 100
 ## Summary
 
 * Implements a serverless, self-hosted email client architecture executing entirely on Cloudflare Workers utilizing TypeScript.
-* Integrates native AI agent capabilities for automated email processing, parsing, and response generation at the edge.
-* Leverages Cloudflare distributed storage and runtime primitives for low-latency state management and mail handling.
+* Integrates autonomous AI agents directly within the serverless runtime to process, triage, and manage incoming email workflows.
+* Leverages edge-native storage and compute primitives to ensure low-latency, stateful email operations without traditional backend infrastructure.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: cloudflare
-- Stars: 8998
-- Forks: 1182
+- Stars: 9013
+- Forks: 1185
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-12T18:56:37Z
+- Last Updated: 2026-12-15T15:29:59Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-10T00:26:27Z

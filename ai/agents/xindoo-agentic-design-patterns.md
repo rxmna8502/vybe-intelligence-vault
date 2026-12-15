@@ -4,24 +4,23 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/xindoo/agentic-design-patterns
-collected_at: '2026-12-14T09:30:38.970364+05:30'
-published_at: '2026-12-14T02:05:06Z'
+collected_at: '2026-12-16T01:20:42.712241+05:30'
+published_at: '2026-12-15T15:44:44Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - html
-- workflows
-stars: 8645
+- youtube
+stars: 8652
 language: HTML
 status: active
 archived: false
 created_at: '2025-09-30T03:58:49Z'
 pushed_at: '2026-11-27T06:11:12Z'
 resource_id: github:xindoo/agentic-design-patterns
-first_seen: '2026-12-14T09:30:38.970364+05:30'
-last_seen: '2026-12-14T09:30:38.970364+05:30'
-last_checked: '2026-12-14T09:30:38.970364+05:30'
+first_seen: '2026-12-16T01:20:42.712241+05:30'
+last_seen: '2026-12-16T01:20:42.712241+05:30'
+last_checked: '2026-12-16T01:20:42.712241+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive Chinese translation and continuously optimized adaptation of Google's official guide on Agentic Design Patterns.
-* Covers core architectural patterns for Large Language Model (LLM) agents, detailing strategies for autonomy, multi-agent collaboration, and workflow orchestration.
-* Available in multiple formats including online reading, PDF, and EPUB for technical study and reference.
+* Provides a comprehensive Chinese translation and ongoing optimization of Google's foundational text on Agentic Design Patterns.
+* Covers architectural patterns and best practices for building, orchestrating, and scaling autonomous LLM agents.
+* Offers multi-format distribution channels, including online reading platforms, PDF, and EPUB exports for offline accessibility.
 
 ## Why It Matters
 
@@ -40,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: xindoo
-- Stars: 8645
-- Forks: 1254
+- Stars: 8652
+- Forks: 1255
 - Language: HTML
 - Topics: None
-- Last Updated: 2026-12-14T02:05:06Z
+- Last Updated: 2026-12-15T15:44:44Z
 - Archived: No
 - Created At: 2025-09-30T03:58:49Z
 - Pushed At: 2026-11-27T06:11:12Z

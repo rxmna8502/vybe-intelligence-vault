@@ -4,26 +4,26 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/ai-agents-from-scratch
-collected_at: '2026-12-15T02:40:31.093861+05:30'
-published_at: '2026-12-14T03:22:28Z'
+collected_at: '2026-12-16T01:18:52.633256+05:30'
+published_at: '2026-12-15T17:41:51Z'
 tags:
 - agents
 - frontend_ui
 - github-repo
-- javascript
 - meta-ai
 - models
-stars: 4937
-language: JavaScript
+- typescript
+stars: 4942
+language: TypeScript
 status: active
 license: MIT
 archived: false
 created_at: '2025-10-23T19:39:04Z'
-pushed_at: '2026-07-24T15:40:39Z'
+pushed_at: '2026-12-14T22:28:44Z'
 resource_id: github:pguso/ai-agents-from-scratch
-first_seen: '2026-12-15T02:40:31.093861+05:30'
-last_seen: '2026-12-15T02:40:31.093861+05:30'
-last_checked: '2026-12-15T02:40:31.093861+05:30'
+first_seen: '2026-12-16T01:18:52.633256+05:30'
+last_seen: '2026-12-16T01:18:52.633256+05:30'
+last_checked: '2026-12-16T01:18:52.633256+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements local AI agents from scratch using JavaScript and `node-llama-cpp` to eliminate black-box abstractions and provide low-level control.
-* Demonstrates core agentic architectures by manually coding ReAct (Reasoning and Acting) loops and state management.
-* Teaches the mechanics of LLM function calling and persistent memory systems without relying on high-level orchestration frameworks.
+* Implements core AI agent architectures from scratch using TypeScript without black-box framework abstractions, featuring explicit implementations of memory, function calling, and the ReAct (Reason + Act) pattern.
+* Integrates local LLM execution via `node-llama-cpp` to enable fully offline, transparent inference and runtime control.
+* Serves as an educational resource focused on demystifying agentic control loops, state management, and tool-use mechanics in Node.js environments.
 
 ## Why It Matters
 
@@ -42,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: pguso
-- Stars: 4937
-- Forks: 713
-- Language: JavaScript
+- Stars: 4942
+- Forks: 714
+- Language: TypeScript
 - Topics: ai-agents, educational, function-calling, llm, llm-agent, node-llama-cpp, react-agent, tutorial
-- Last Updated: 2026-12-14T03:22:28Z
+- Last Updated: 2026-12-15T17:41:51Z
 - License: MIT
 - Archived: No
 - Created At: 2025-10-23T19:39:04Z
-- Pushed At: 2026-07-24T15:40:39Z
+- Pushed At: 2026-12-14T22:28:44Z
 
 ## Possible Use Cases
 

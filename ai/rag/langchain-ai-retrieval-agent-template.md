@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/retrieval-agent-template
-collected_at: '2026-12-14T09:30:44.133439+05:30'
+collected_at: '2026-12-16T01:20:47.847411+05:30'
 published_at: '2026-11-15T13:07:32Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-08-21T20:47:35Z'
 pushed_at: '2026-12-06T22:15:34Z'
 resource_id: github:langchain-ai/retrieval-agent-template
-first_seen: '2026-12-14T09:30:44.133439+05:30'
-last_seen: '2026-12-14T09:30:44.133439+05:30'
-last_checked: '2026-12-14T09:30:44.133439+05:30'
+first_seen: '2026-12-16T01:20:47.847411+05:30'
+last_seen: '2026-12-16T01:20:47.847411+05:30'
+last_checked: '2026-12-16T01:20:47.847411+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a stateful retrieval agent architecture utilizing Python and the LangGraph framework for orchestrating complex LLM workflows.
-* Provides a standardized project structure optimized for building, testing, and deploying modular Retrieval-Augmented Generation (RAG) applications.
-* Leverages LangGraph-native state management to handle multi-turn conversational memory, query rewriting, and iterative document retrieval loops.
+* Implements a stateful retrieval agent architecture utilizing Python and LangGraph for deterministic and cyclical orchestration.
+* Provides a standardized project structure optimized for deploying customizable RAG (Retrieval-Augmented Generation) pipelines.
+* Integrates native LangChain components to manage context, tool calling, and document retrieval workflows.
 
 ## Why It Matters
 

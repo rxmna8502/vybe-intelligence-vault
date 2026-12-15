@@ -4,14 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/crewAIInc/crewAI-tools
-collected_at: '2026-12-14T09:31:04.034870+05:30'
+collected_at: '2026-12-16T01:21:07.755394+05:30'
 published_at: '2026-12-13T23:26:55Z'
 tags:
 - agents
 - github-repo
 - python
 - scripts
-- workflows
 stars: 1489
 language: Python
 status: active
@@ -20,9 +19,9 @@ archived: true
 created_at: '2024-01-11T17:29:13Z'
 pushed_at: '2025-10-23T18:08:34Z'
 resource_id: github:crewaiinc/crewai-tools
-first_seen: '2026-12-14T09:31:04.034870+05:30'
-last_seen: '2026-12-14T09:31:04.034870+05:30'
-last_checked: '2026-12-14T09:31:04.034870+05:30'
+first_seen: '2026-12-16T01:21:07.755394+05:30'
+last_seen: '2026-12-16T01:21:07.755394+05:30'
+last_checked: '2026-12-16T01:21:07.755394+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides modular, plug-and-play Python tools designed to extend the execution and data retrieval capabilities of CrewAI autonomous agents.
-* Integrates specialized utilities for web scraping, database querying, API interactions, and code execution directly into multi-agent workflows.
-* Implements standardized interfaces allowing developers to easily wrap custom functions or third-party SDKs into agent-compatible tool objects.
+* Provides modular Python utility tools designed to natively extend the functional capabilities and operational scope of CrewAI autonomous agents.
+* Integrates specialized interfaces for data retrieval, web scraping, and API interactions to augment agent execution pipelines.
+* Serves as an official companion library to the core CrewAI framework for streamlined multi-agent tool execution and orchestration.
 
 ## Why It Matters
 
@@ -42,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: crewAIInc
 - Stars: 1489
-- Forks: 559
+- Forks: 560
 - Language: Python
 - Topics: ai, aiagents, crewai, crewai-tools
 - Last Updated: 2026-12-13T23:26:55Z

@@ -4,23 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Leonxlnx/agentic-ai-prompt-research
-collected_at: '2026-12-13T14:20:04.405968+05:30'
-published_at: '2026-12-12T03:16:59Z'
+collected_at: '2026-12-16T01:19:57.676581+05:30'
+published_at: '2026-12-15T10:11:36Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - unknown
-stars: 2579
+- workflows
+stars: 2580
 language: Unknown
 status: active
 archived: false
 created_at: '2026-03-31T11:47:04Z'
 pushed_at: '2026-03-31T19:04:33Z'
 resource_id: github:leonxlnx/agentic-ai-prompt-research
-first_seen: '2026-12-13T14:20:04.405968+05:30'
-last_seen: '2026-12-13T14:20:04.405968+05:30'
-last_checked: '2026-12-13T14:20:04.405968+05:30'
+first_seen: '2026-12-16T01:19:57.676581+05:30'
+last_seen: '2026-12-16T01:19:57.676581+05:30'
+last_checked: '2026-12-16T01:19:57.676581+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Reverse-engineers and categorizes the underlying system prompt patterns and hidden behavioral guidelines used by state-of-the-art agentic AI coding assistants.
-* Analyzes multi-agent coordination architectures, defining how autonomous loops, tool-calling sequences, and execution boundaries are managed.
-* Classifies security constraints, prompt injection mitigations, and safety guardrails implemented within modern LLM-driven development environments.
+* Reconstructs foundational system prompt patterns and behavioral instructions utilized by modern agentic AI coding assistants.
+* Analyzes multi-agent coordination strategies, workflow orchestration frameworks, and task delegation mechanisms.
+* Categorizes security boundaries, vulnerability vectors, and guardrail enforcement strategies within autonomous AI environments.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Leonxlnx
-- Stars: 2579
-- Forks: 1036
+- Stars: 2580
+- Forks: 1035
 - Language: Unknown
 - Topics: agentic-ai, ai-research, claude, prompt-engineering, system-prompts
-- Last Updated: 2026-12-12T03:16:59Z
+- Last Updated: 2026-12-15T10:11:36Z
 - Archived: No
 - Created At: 2026-03-31T11:47:04Z
 - Pushed At: 2026-03-31T19:04:33Z

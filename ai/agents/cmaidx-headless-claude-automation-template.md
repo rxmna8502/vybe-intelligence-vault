@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/cmAIdx/headless-claude-automation-template
-collected_at: '2026-12-13T14:20:24.471049+05:30'
+collected_at: '2026-12-16T01:20:17.729037+05:30'
 published_at: '2026-11-10T15:39:38Z'
 tags:
 - agents
@@ -12,7 +12,6 @@ tags:
 - github-repo
 - scripts
 - shell
-- workflows
 stars: 18
 language: Shell
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-02-28T19:33:02Z'
 pushed_at: '2026-03-02T03:11:44Z'
 resource_id: github:cmaidx/headless-claude-automation-template
-first_seen: '2026-12-13T14:20:24.471049+05:30'
-last_seen: '2026-12-13T14:20:24.471049+05:30'
-last_checked: '2026-12-13T14:20:24.471049+05:30'
+first_seen: '2026-12-16T01:20:17.729037+05:30'
+last_seen: '2026-12-16T01:20:17.729037+05:30'
+last_checked: '2026-12-16T01:20:17.729037+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,7 @@ health_score: 100
 
 ## Summary
 
-* Implements autonomous software delivery pipelines utilizing headless Claude agents integrated directly into CI/CD workflows.
-* Automates end-to-end code generation by consuming structured requirements documents and outputting fully implemented pull requests.
-* Combines multi-agent orchestration with external issue tracking systems like Linear to drive hands-free, event-driven coding tasks.
+* Im
 
 ## Why It Matters
 

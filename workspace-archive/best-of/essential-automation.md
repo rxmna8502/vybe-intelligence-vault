@@ -8,14 +8,44 @@ This guide consolidates the highest-priority tools, frameworks, and reference fi
 
 ## Curated Top Resources
 
+### [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates)
+- **Category**: `ai/rag` | **Kind**: `TEMPLATE` | **Tier**: `ESSENTIAL`
+- **Score**: `89` | **Path**: [`enescingoz-awesome-n8n-templates.md`](../../ai/rag/enescingoz-awesome-n8n-templates.md)
+- **Selection Reason**: Strong keyword match, Useful for project building
+
 ### [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000)
 - **Category**: `ai/rag` | **Kind**: `TEMPLATE` | **Tier**: `ESSENTIAL`
 - **Score**: `89` | **Path**: [`ritik-prog-n8n-automation-templates-5000.md`](../../ai/rag/ritik-prog-n8n-automation-templates-5000.md)
 - **Selection Reason**: Strong keyword match, Useful for project building
 
-### [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates)
-- **Category**: `ai/rag` | **Kind**: `TEMPLATE` | **Tier**: `ESSENTIAL`
-- **Score**: `89` | **Path**: [`enescingoz-awesome-n8n-templates.md`](../../ai/rag/enescingoz-awesome-n8n-templates.md)
+### [Black Forest Labs · GitHub](https://github.com/black-forest-labs)
+- **Category**: `ai/resources` | **Kind**: `MCP-SERVER` | **Tier**: `ESSENTIAL`
+- **Score**: `87` | **Path**: [`black-forest-labs-github.md`](../../ai/resources/black-forest-labs-github.md)
+- **Selection Reason**: Strong keyword match, Useful for project building
+
+### [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook)
+- **Category**: `ai/agents` | **Kind**: `TUTORIAL` | **Tier**: `ESSENTIAL`
+- **Score**: `87` | **Path**: [`daveebbelaar-ai-cookbook.md`](../../ai/agents/daveebbelaar-ai-cookbook.md)
+- **Selection Reason**: Strong keyword match, Active open-source repository
+
+### [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills)
+- **Category**: `ai/agents` | **Kind**: `FRAMEWORK` | **Tier**: `ESSENTIAL`
+- **Score**: `87` | **Path**: [`langchain-ai-langchain-skills.md`](../../ai/agents/langchain-ai-langchain-skills.md)
+- **Selection Reason**: Strong keyword match, Useful for project building
+
+### [AlexPEClub/ai-coding-starter-kit](https://github.com/AlexPEClub/ai-coding-starter-kit)
+- **Category**: `ai/agents` | **Kind**: `TEMPLATE` | **Tier**: `ESSENTIAL`
+- **Score**: `87` | **Path**: [`alexpeclub-ai-coding-starter-kit.md`](../../ai/agents/alexpeclub-ai-coding-starter-kit.md)
+- **Selection Reason**: Strong keyword match, Useful for project building
+
+### [mergisi/awesome-openclaw-agents](https://github.com/mergisi/awesome-openclaw-agents)
+- **Category**: `ai/agents` | **Kind**: `TEMPLATE` | **Tier**: `ESSENTIAL`
+- **Score**: `87` | **Path**: [`mergisi-awesome-openclaw-agents.md`](../../ai/agents/mergisi-awesome-openclaw-agents.md)
+- **Selection Reason**: Strong keyword match, Useful for project building
+
+### [panaversity/langgraph-agents-template](https://github.com/panaversity/langgraph-agents-template)
+- **Category**: `ai/agents` | **Kind**: `TEMPLATE` | **Tier**: `ESSENTIAL`
+- **Score**: `87` | **Path**: [`panaversity-langgraph-agents-template.md`](../../ai/agents/panaversity-langgraph-agents-template.md)
 - **Selection Reason**: Strong keyword match, Useful for project building
 
 ### [greensock/gsap-skills](https://github.com/greensock/gsap-skills)
@@ -28,39 +58,9 @@ This guide consolidates the highest-priority tools, frameworks, and reference fi
 - **Score**: `87` | **Path**: [`ashishpatel26-500-ai-agents-projects.md`](../../ai/agents/ashishpatel26-500-ai-agents-projects.md)
 - **Selection Reason**: Strong keyword match, Active open-source repository
 
-### [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills)
-- **Category**: `ai/agents` | **Kind**: `FRAMEWORK` | **Tier**: `ESSENTIAL`
-- **Score**: `87` | **Path**: [`langchain-ai-langchain-skills.md`](../../ai/agents/langchain-ai-langchain-skills.md)
-- **Selection Reason**: Strong keyword match, Useful for project building
-
-### [daveebbelaar/ai-cookbook](https://github.com/daveebbelaar/ai-cookbook)
-- **Category**: `ai/agents` | **Kind**: `TUTORIAL` | **Tier**: `ESSENTIAL`
-- **Score**: `87` | **Path**: [`daveebbelaar-ai-cookbook.md`](../../ai/agents/daveebbelaar-ai-cookbook.md)
-- **Selection Reason**: Strong keyword match, Active open-source repository
-
-### [xindoo/agentic-design-patterns](https://github.com/xindoo/agentic-design-patterns)
-- **Category**: `ai/agents` | **Kind**: `TUTORIAL` | **Tier**: `ESSENTIAL`
-- **Score**: `87` | **Path**: [`xindoo-agentic-design-patterns.md`](../../ai/agents/xindoo-agentic-design-patterns.md)
-- **Selection Reason**: Strong keyword match, Active open-source repository
-
-### [AlexPEClub/ai-coding-starter-kit](https://github.com/AlexPEClub/ai-coding-starter-kit)
-- **Category**: `ai/agents` | **Kind**: `TEMPLATE` | **Tier**: `ESSENTIAL`
-- **Score**: `87` | **Path**: [`alexpeclub-ai-coding-starter-kit.md`](../../ai/agents/alexpeclub-ai-coding-starter-kit.md)
-- **Selection Reason**: Strong keyword match, Useful for project building
-
-### [Black Forest Labs · GitHub](https://github.com/black-forest-labs)
-- **Category**: `ai/resources` | **Kind**: `MCP-SERVER` | **Tier**: `ESSENTIAL`
-- **Score**: `87` | **Path**: [`black-forest-labs-github.md`](../../ai/resources/black-forest-labs-github.md)
-- **Selection Reason**: Strong keyword match, Useful for project building
-
-### [datarobot-community/datarobot-agent-templates](https://github.com/datarobot-community/datarobot-agent-templates)
-- **Category**: `ai/rag` | **Kind**: `TEMPLATE` | **Tier**: `ESSENTIAL`
-- **Score**: `87` | **Path**: [`datarobot-community-datarobot-agent-templates.md`](../../ai/rag/datarobot-community-datarobot-agent-templates.md)
-- **Selection Reason**: Strong keyword match, Useful for project building
-
-### [ElevenLabs · GitHub](https://github.com/elevenlabs)
+### [explosion/spaCy](https://github.com/explosion/spaCy)
 - **Category**: `ai/rag` | **Kind**: `FRAMEWORK` | **Tier**: `ESSENTIAL`
-- **Score**: `87` | **Path**: [`elevenlabs-github.md`](../../ai/rag/elevenlabs-github.md)
+- **Score**: `87` | **Path**: [`explosion-spacy.md`](../../ai/rag/explosion-spacy.md)
 - **Selection Reason**: Strong keyword match, Useful for project building
 
 ### [coree/awesome-rag](https://github.com/coree/awesome-rag)
@@ -89,4 +89,4 @@ This guide consolidates the highest-priority tools, frameworks, and reference fi
 
 *Curated by Harvester Engine*
 
-*Last updated: 2026-12-15 02:56 IST*
+*Last updated: 2026-12-16 01:35 IST*

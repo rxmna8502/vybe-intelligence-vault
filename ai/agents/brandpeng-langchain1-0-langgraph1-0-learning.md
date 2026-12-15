@@ -4,13 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning
-collected_at: '2026-12-14T09:30:48.931282+05:30'
+collected_at: '2026-12-16T01:20:52.687275+05:30'
 published_at: '2026-12-13T03:59:07Z'
 tags:
 - agents
 - github-repo
 - python
-- workflows
 stars: 707
 language: Python
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2025-12-13T13:19:40Z'
 pushed_at: '2026-10-07T13:16:41Z'
 resource_id: github:brandpeng/langchain1.0-langgraph1.0-learning
-first_seen: '2026-12-14T09:30:48.931282+05:30'
-last_seen: '2026-12-14T09:30:48.931282+05:30'
-last_checked: '2026-12-14T09:30:48.931282+05:30'
+first_seen: '2026-12-16T01:20:52.687275+05:30'
+last_seen: '2026-12-16T01:20:52.687275+05:30'
+last_checked: '2026-12-16T01:20:52.687275+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive learning curriculum and practical implementation path for agent development using LangChain 1.0 and LangGraph 1.0.
-* Covers foundational orchestration concepts through advanced real-world project deployments in Python.
-* Designed for developers mastering stateful, multi-agent workflow architectures and tool-use frameworks.
+* Comprehensive educational repository covering agent development using LangChain 1.0 and LangGraph 1.0 frameworks.
+* Structures learning pathways from fundamental core concepts to advanced, end-to-end practical projects in Python.
+* Designed for developers mastering stateful, multi-agent orchestration and graph-based execution flows.
 
 ## Why It Matters
 

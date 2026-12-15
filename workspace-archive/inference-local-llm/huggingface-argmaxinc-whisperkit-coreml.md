@@ -29,7 +29,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 227, Downloads: 104185906)
+Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 229, Downloads: 103581232)
 
 ## Use Cases
 

@@ -1,19 +1,30 @@
 ---
-title: "exasol/mcp-server"
-content_type: "repo"
-engine: "v2"
-category: "Tooling"
-tech_stack: ["Python", "Model Context Protocol (MCP)", "FastMCP", "Exasol Database", "uv (package manager)", "ASGI (for HTTP deployment)"]
+title: exasol/mcp-server
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-15
+tech_stack:
+- Python
+- Model Context Protocol (MCP)
+- FastMCP
+- Exasol Database
+- uv (package manager)
+- ASGI (for HTTP deployment)
 quality_score: 8
 rag_relevance: 9
-deployment_complexity: "Medium"
-tags: ["database access", "LLM integration", "metadata retrieval", "SQL execution", "Exasol"]
-source: "https://github.com/exasol/mcp-server"
+deployment_complexity: Medium
+tags:
+- database access
+- LLM integration
+- metadata retrieval
+- SQL execution
+- Exasol
+source: https://github.com/exasol/mcp-server
 stars: 18
-language: "Python"
-last_updated: "2026-09-02T08:14:11Z"
-discovered_at: "2026-09-02T08:22:43Z"
-evaluated_by: "mistral-small-latest"
+language: Python
+last_updated: '2026-09-02T08:14:11Z'
+discovered_at: '2026-09-02T08:22:43Z'
+evaluated_by: mistral-small-latest
 ---
 
 ## Summary

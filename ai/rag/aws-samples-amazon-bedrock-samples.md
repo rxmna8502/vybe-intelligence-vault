@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/aws-samples/amazon-bedrock-samples
-collected_at: '2026-12-15T02:39:21.192298+05:30'
+collected_at: '2026-12-16T01:17:42.742044+05:30'
 published_at: '2026-12-13T09:21:33Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-07-05T18:23:34Z'
 pushed_at: '2026-11-20T20:14:55Z'
 resource_id: github:aws-samples/amazon-bedrock-samples
-first_seen: '2026-12-15T02:39:21.192298+05:30'
-last_seen: '2026-12-15T02:39:21.192298+05:30'
-last_checked: '2026-12-15T02:39:21.192298+05:30'
+first_seen: '2026-12-16T01:17:42.742044+05:30'
+last_seen: '2026-12-16T01:17:42.742044+05:30'
+last_checked: '2026-12-16T01:17:42.742044+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides programmatic implementation examples and Jupyter Notebooks for integrating Amazon Bedrock foundational models across various modalities.
-* Demonstrates advanced Retrieval-Augmented Generation (RAG) architectures leveraging integrated knowledge bases and embedding models.
-* Integrates orchestration frameworks like LangChain to build complex generative AI pipelines and workflows on AWS infrastructure.
+* Provides foundational implementation examples and Jupyter notebooks for integrating and utilizing all available foundational models within the Amazon Bedrock service.
+* Demonstrates advanced generative AI workflows including Retrieval-Augmented Generation (RAG), embedding generation, and knowledge base configurations.
+* Integrates orchestration frameworks such as LangChain to streamline interactions with Amazon Titan and other supported LLMs.
 
 ## Why It Matters
 

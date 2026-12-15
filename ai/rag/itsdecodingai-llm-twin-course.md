@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/itsdecodingai/llm-twin-course
-collected_at: '2026-12-15T02:39:31.129728+05:30'
+collected_at: '2026-12-16T01:17:52.613659+05:30'
 published_at: '2026-12-13T14:47:46Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-03-08T09:21:28Z'
 pushed_at: '2026-04-20T10:53:45Z'
 resource_id: github:itsdecodingai/llm-twin-course
-first_seen: '2026-12-15T02:39:31.129728+05:30'
-last_seen: '2026-12-15T02:39:31.129728+05:30'
-last_checked: '2026-12-15T02:39:31.129728+05:30'
+first_seen: '2026-12-16T01:17:52.613659+05:30'
+last_seen: '2026-12-16T01:17:52.613659+05:30'
+last_checked: '2026-12-16T01:17:52.613659+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,7 @@ health_score: 100
 
 ## Summary
 
-* Implements an end-to-end LLM and RAG system architecture emphasizing production-grade LLMOps and ML system design best practices across twelve hands-on Python lessons.
-* Integrates specialized MLOps, vector database, and streaming infrastructure tooling including Bytewax, Qdrant, Superlinked, Comet ML, and Qwak.
-* Utilizes Infrastructure-as-Code (IaC) with Pulumi for automated provisioning and deployment of machine learning pipelines on AWS infrastructure.
+* Implements an
 
 ## Why It Matters
 

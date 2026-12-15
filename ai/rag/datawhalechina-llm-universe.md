@@ -4,23 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/llm-universe
-collected_at: '2026-12-15T02:38:36.127728+05:30'
-published_at: '2026-12-14T02:22:44Z'
+collected_at: '2026-12-16T01:16:57.479888+05:30'
+published_at: '2026-12-15T15:49:11Z'
 tags:
+- agents
 - github-repo
 - jupyter notebook
 - rag
 - workflows
-stars: 14385
+stars: 14397
 language: Jupyter Notebook
 status: active
 archived: false
 created_at: '2023-10-29T16:01:22Z'
 pushed_at: '2026-11-25T02:03:27Z'
 resource_id: github:datawhalechina/llm-universe
-first_seen: '2026-12-15T02:38:36.127728+05:30'
-last_seen: '2026-12-15T02:38:36.127728+05:30'
-last_checked: '2026-12-15T02:38:36.127728+05:30'
+first_seen: '2026-12-16T01:16:57.479888+05:30'
+last_seen: '2026-12-16T01:16:57.479888+05:30'
+last_checked: '2026-12-16T01:16:57.479888+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, beginner-friendly LLM application development tutorial utilizing Jupyter Notebooks.
-* Focuses on core implementation stacks including LangChain and Retrieval-Augmented Generation (RAG) architectures.
-* Serves as an open-source educational resource hosted for online learning and practical engineering workflows.
+* Implements end-to-end Large Language Model (LLM) application development tutorials utilizing LangChain for orchestration.
+* Focuss on Retrieval-Augmented Generation (RAG) architecture, covering data ingestion, vector database integration, and prompt engineering.
+* Provides executable Jupyter Notebooks demonstrating practical LLM workflow implementations and agent construction.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: datawhalechina
-- Stars: 14385
-- Forks: 1461
+- Stars: 14397
+- Forks: 1462
 - Language: Jupyter Notebook
 - Topics: langchain, rag
-- Last Updated: 2026-12-14T02:22:44Z
+- Last Updated: 2026-12-15T15:49:11Z
 - Archived: No
 - Created At: 2023-10-29T16:01:22Z
 - Pushed At: 2026-11-25T02:03:27Z

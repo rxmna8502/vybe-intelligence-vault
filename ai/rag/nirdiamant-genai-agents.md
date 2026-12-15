@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NirDiamant/GenAI_Agents
-collected_at: '2026-12-15T02:40:31.127394+05:30'
-published_at: '2026-12-14T16:33:12Z'
+collected_at: '2026-12-16T01:18:52.575504+05:30'
+published_at: '2026-12-15T15:48:39Z'
 tags:
 - agents
 - github-repo
@@ -14,7 +14,7 @@ tags:
 - openai
 - rag
 - workflows
-stars: 25270
+stars: 25272
 language: Jupyter Notebook
 status: active
 license: NOASSERTION
@@ -22,9 +22,9 @@ archived: false
 created_at: '2024-09-09T20:10:19Z'
 pushed_at: '2026-11-24T09:20:28Z'
 resource_id: github:nirdiamant/genai_agents
-first_seen: '2026-12-15T02:40:31.127394+05:30'
-last_seen: '2026-12-15T02:40:31.127394+05:30'
-last_checked: '2026-12-15T02:40:31.127394+05:30'
+first_seen: '2026-12-16T01:18:52.575504+05:30'
+last_seen: '2026-12-16T01:18:52.575504+05:30'
+last_checked: '2026-12-16T01:18:52.575504+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides 50+ programmatic implementations and tutorials covering foundational conversational bots to advanced autonomous multi-agent architectures in Python.
-* Integrates contemporary orchestration frameworks and protocols including LangChain, LangGraph, and Model Context Protocol (MCP).
-* Implements complex GenAI workflows incorporating Retrieval-Augmented Generation (RAG) and multi-agent system coordination patterns.
+* Provides over 50 programmatic tutorials and implementations covering architectures ranging from basic conversational bots to complex, autonomous multi-agent systems.
+* Implements core generative AI and agentic workflows utilizing modern orchestration frameworks such as LangChain and LangGraph.
+* Incorporates advanced technical topics including retrieval-augmented generation (RAG), machine learning integration, and Model Context Protocol (MCP) standards.
 
 ## Why It Matters
 
@@ -43,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: NirDiamant
-- Stars: 25270
-- Forks: 4229
+- Stars: 25272
+- Forks: 4228
 - Language: Jupyter Notebook
 - Topics: agentic-ai, agents, ai, ai-agents, autonomous-agents, genai, generative-ai, langchain, langgraph, llm, llms, machine-learning, mcp, multi-agent, multi-agent-systems, openai, python, rag, tutorials
-- Last Updated: 2026-12-14T16:33:12Z
+- Last Updated: 2026-12-15T15:48:39Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-09-09T20:10:19Z

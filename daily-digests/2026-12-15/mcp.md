@@ -1,19 +1,30 @@
 ---
-title: "awslabs/mcp"
-content_type: "repo"
-engine: "v2"
-category: "Tooling"
-tech_stack: ["Python", "Model Context Protocol (MCP)", "AWS SDK", "FastMCP", "HTTP/Streamable Transport", "Docker"]
+title: awslabs/mcp
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-15
+tech_stack:
+- Python
+- Model Context Protocol (MCP)
+- AWS SDK
+- FastMCP
+- HTTP/Streamable Transport
+- Docker
 quality_score: 9
 rag_relevance: 8
-deployment_complexity: "Medium"
-tags: ["MCP", "AWS", "AI integration", "cloud automation", "developer tools"]
-source: "https://github.com/awslabs/mcp"
+deployment_complexity: Medium
+tags:
+- MCP
+- AWS
+- AI integration
+- cloud automation
+- developer tools
+source: https://github.com/awslabs/mcp
 stars: 9653
-language: "Python"
-last_updated: "2026-09-01T22:17:19Z"
-discovered_at: "2026-09-01T22:18:58Z"
-evaluated_by: "mistral-small-latest"
+language: Python
+last_updated: '2026-09-01T22:17:19Z'
+discovered_at: '2026-09-01T22:18:58Z'
+evaluated_by: mistral-small-latest
 ---
 
 ## Summary

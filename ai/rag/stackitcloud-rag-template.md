@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/stackitcloud/rag-template
-collected_at: '2026-12-15T02:39:01.117057+05:30'
-published_at: '2026-12-10T09:43:43Z'
+collected_at: '2026-12-16T01:17:22.614380+05:30'
+published_at: '2026-12-15T15:03:48Z'
 tags:
 - github-repo
 - meta-ai
 - models
 - python
 - rag
-stars: 88
+stars: 89
 language: Python
 status: active
 license: Apache-2.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-01-16T12:14:53Z'
 pushed_at: '2026-12-13T00:25:43Z'
 resource_id: github:stackitcloud/rag-template
-first_seen: '2026-12-15T02:39:01.117057+05:30'
-last_seen: '2026-12-15T02:39:01.117057+05:30'
-last_checked: '2026-12-15T02:39:01.117057+05:30'
+first_seen: '2026-12-16T01:17:22.614380+05:30'
+last_seen: '2026-12-16T01:17:22.614380+05:30'
+last_checked: '2026-12-16T01:17:22.614380+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) architecture combining vector search with Large Language Models for document management and AI chatbots.
-* Exposes a high-performance backend API built using Python and FastAPI for efficient query handling and retrieval pipelines.
-* Containerized and orchestratable via Docker and Kubernetes, with native support for local execution models using Ollama.
+* Implements a Retrieval-Augmented Generation (RAG) architecture for AI chatbots and document management utilizing integrated vector search capabilities.
+* Exposes core functionality via a high-performance FastAPI backend interface designed for Python-based LLM orchestration.
+* Provides containerization and deployment configurations supporting Docker and Kubernetes alongside Ollama integration.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: stackitcloud
-- Stars: 88
+- Stars: 89
 - Forks: 11
 - Language: Python
 - Topics: ai, api, docker, fastapi, kubernetes, llm, ollama, python, rag, rag-chatbot, retrieval-augmented-generation, stackit, vector-database
-- Last Updated: 2026-12-10T09:43:43Z
+- Last Updated: 2026-12-15T15:03:48Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-01-16T12:14:53Z

@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/chaoql/rag-best-practices
-collected_at: '2026-12-15T02:39:25.994077+05:30'
+collected_at: '2026-12-16T01:17:47.630535+05:30'
 published_at: '2026-11-25T08:47:36Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 98
 language: Python
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-07-23T09:37:21Z'
 pushed_at: '2024-09-04T09:54:21Z'
 resource_id: github:chaoql/rag-best-practices
-first_seen: '2026-12-15T02:39:25.994077+05:30'
-last_seen: '2026-12-15T02:39:25.994077+05:30'
-last_checked: '2026-12-15T02:39:25.994077+05:30'
+first_seen: '2026-12-16T01:17:47.630535+05:30'
+last_seen: '2026-12-16T01:17:47.630535+05:30'
+last_checked: '2026-12-16T01:17:47.630535+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Compiles engineering guidelines and architectural patterns for Retrieval-Augmented Generation (RAG) pipelines using Large Language Models.
-* Focuses on optimization strategies for data ingestion, vector retrieval, and generation phases to minimize hallucinations and latency.
-* Provides production-ready Python implementations and best practices for domain-specific knowledge integration.
+* Provides comprehensive implementation patterns and architectural best practices for Retrieval-Augmented Generation (RAG) systems powered by Large Language Models.
+* Focuses on optimizing the end-to-end RAG pipeline, encompassing data ingestion, chunking strategies, vector embeddings, and retrieval mechanisms.
+* Employs Python-based solutions to enhance generation accuracy, context relevance, and system scalability within LLM workflows.
 
 ## Why It Matters
 

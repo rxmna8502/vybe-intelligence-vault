@@ -13,13 +13,14 @@ collected_at: '2026-12-15T02:34:10.813473+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: github:gradiated/grad
 first_seen: '2026-12-15T02:34:10.813473+05:30'
 last_seen: '2026-12-15T02:34:10.813473+05:30'
 last_checked: '2026-12-15T02:34:10.813473+05:30'
 health_score: 100
 ---
+
 
 # Show HN: Grad – open-source post-training stack for developers
 
