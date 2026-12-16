@@ -4,15 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/greensock/gsap-skills
-collected_at: '2026-12-13T14:19:29.440991+05:30'
-published_at: '2026-12-13T08:32:31Z'
+collected_at: '2026-12-16T14:52:44.536305+05:30'
+published_at: '2026-12-16T08:50:03Z'
 tags:
 - agents
 - animation
 - github-repo
 - unknown
-- workflows
-stars: 19886
+stars: 20015
 language: Unknown
 status: active
 license: MIT
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-03-04T17:22:35Z'
 pushed_at: '2026-07-29T17:36:08Z'
 resource_id: github:greensock/gsap-skills
-first_seen: '2026-12-13T14:19:29.440991+05:30'
-last_seen: '2026-12-13T14:19:29.440991+05:30'
-last_checked: '2026-12-13T14:19:29.440991+05:30'
+first_seen: '2026-12-16T14:52:44.536305+05:30'
+last_seen: '2026-12-16T14:52:44.536305+05:30'
+last_checked: '2026-12-16T14:52:44.536305+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides official, specialized AI skill definitions designed to train coding agents in accurate GSAP (GreenSock Animation Platform) syntax and API usage.
-* Encodes platform best practices, standard animation workflows, and architectural patterns to prevent common LLM hallucination errors in frontend development.
-* Details explicit instructions for integrating advanced GSAP plugins and managing complex timeline orchestration.
+* Provides official AI coding agent instructions and knowledge bases for correctly implementing the GreenSock Animation Platform (GSAP).
+* Codifies framework-specific best practices, architectural animation patterns, and correct sequencing methodologies.
+* Details proper usage guidelines for advanced GSAP plugins to prevent common implementation anti-patterns by LLMs.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: greensock
-- Stars: 19886
-- Forks: 1302
+- Stars: 20015
+- Forks: 1323
 - Language: Unknown
 - Topics: None
-- Last Updated: 2026-12-13T08:32:31Z
+- Last Updated: 2026-12-16T08:50:03Z
 - License: MIT
 - Archived: No
 - Created At: 2026-03-04T17:22:35Z

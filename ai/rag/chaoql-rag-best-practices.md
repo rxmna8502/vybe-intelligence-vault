@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/chaoql/rag-best-practices
-collected_at: '2026-12-16T01:17:47.630535+05:30'
+collected_at: '2026-12-16T14:51:09.461188+05:30'
 published_at: '2026-11-25T08:47:36Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-07-23T09:37:21Z'
 pushed_at: '2024-09-04T09:54:21Z'
 resource_id: github:chaoql/rag-best-practices
-first_seen: '2026-12-16T01:17:47.630535+05:30'
-last_seen: '2026-12-16T01:17:47.630535+05:30'
-last_checked: '2026-12-16T01:17:47.630535+05:30'
+first_seen: '2026-12-16T14:51:09.461188+05:30'
+last_seen: '2026-12-16T14:51:09.461188+05:30'
+last_checked: '2026-12-16T14:51:09.461188+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides comprehensive implementation patterns and architectural best practices for Retrieval-Augmented Generation (RAG) systems powered by Large Language Models.
-* Focuses on optimizing the end-to-end RAG pipeline, encompassing data ingestion, chunking strategies, vector embeddings, and retrieval mechanisms.
-* Employs Python-based solutions to enhance generation accuracy, context relevance, and system scalability within LLM workflows.
+* Implements production-ready Retrieval-Augmented Generation (RAG) workflows tailored for large language models.
+* Focuses on optimizing retrieval accuracy, chunking strategies, and context ingestion pipelines using Python.
+* Synthesizes architectural patterns and design principles for mitigating hallucination in LLM applications.
 
 ## Why It Matters
 

@@ -8,24 +8,24 @@ Discovering modern AI productivity tools allows developers to streamline their d
 
 ## Top Matched Resources
 
-- [Mintlify · GitHub](https://github.com/mintlify) (template - ESSENTIAL Tier)
 - [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills) (framework - ESSENTIAL Tier)
-- [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) (workflow - ESSENTIAL Tier)
+- [Mintlify · GitHub](https://github.com/mintlify) (template - ESSENTIAL Tier)
 - [pathwaycom/llm-app](https://github.com/pathwaycom/llm-app) (template - ESSENTIAL Tier)
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) (framework - ESSENTIAL Tier)
-- [datarobot-community/datarobot-agent-templates](https://github.com/datarobot-community/datarobot-agent-templates) (template - ESSENTIAL Tier)
 - [Genkit - Open-source AI framework by Google in JavaScript, Go and Python](https://genkit.dev) (framework - USEFUL Tier)
+- [Nonuniformity Principle in Human-AI Coworking](https://arxiv.org/abs/2607.16530) (framework - USEFUL Tier)
+- [Rewriting the Past: How an AI-Assisted Benefits Model Handles Dated Rules](https://arxiv.org/abs/2612.04685) (framework - USEFUL Tier)
 - [An Evaluation Framework for Agentic AI in Manufacturing Standard Operation and Maintenance Procedures](https://arxiv.org/abs/2612.05633) (framework - USEFUL Tier)
 
 ## Best GitHub Repositories
 
 https://github.com/steven-tey/charlie (Charlie Directory App)
-- [Mintlify · GitHub](https://github.com/mintlify)
 - [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills)
-- [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)
+- [Mintlify · GitHub](https://github.com/mintlify)
 - [pathwaycom/llm-app](https://github.com/pathwaycom/llm-app)
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples)
-- [datarobot-community/datarobot-agent-templates](https://github.com/datarobot-community/datarobot-agent-templates)
+- [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx)
+- [uber/ADR](https://github.com/uber/ADR)
 
 ## Best Learning Resources
 
@@ -42,4 +42,4 @@ https://github.com/steven-tey/charlie (Charlie Directory App)
 
 ---
 
-*Last updated: 2026-12-16 01:35 IST*
+*Last updated: 2026-12-16 15:09 IST*

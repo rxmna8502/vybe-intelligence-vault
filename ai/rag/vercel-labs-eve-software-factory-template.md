@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/eve-software-factory-template
-collected_at: '2026-12-08T21:15:42.545914+05:30'
-published_at: '2026-12-06T20:35:22Z'
+collected_at: '2026-12-16T14:53:24.605932+05:30'
+published_at: '2026-12-16T03:26:29Z'
 tags:
 - agents
 - github-repo
 - rag
-- scripts
 - typescript
 - workflows
-stars: 1213
+stars: 1220
 language: TypeScript
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-08-12T12:34:43Z'
 pushed_at: '2026-11-25T02:24:54Z'
 resource_id: github:vercel-labs/eve-software-factory-template
-first_seen: '2026-12-08T21:15:42.545914+05:30'
-last_seen: '2026-12-08T21:15:42.545914+05:30'
-last_checked: '2026-12-08T21:15:42.545914+05:30'
+first_seen: '2026-12-16T14:53:24.605932+05:30'
+last_seen: '2026-12-16T14:53:24.605932+05:30'
+last_checked: '2026-12-16T14:53:24.605932+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an autonomous AI agent template named "Foreman" designed to orchestrate software development workflows within the Eve Software Factory ecosystem.
-* Built using TypeScript to interface with modern serverless and edge primitives optimized for Vercel deployment infrastructure.
-* Leverages agentic automation patterns to streamline repository management, code generation, and CI/CD pipelines.
+* Implements an AI agent-driven software factory template named Foreman, leveraging TypeScript within the Vercel ecosystem.
+* Designed for automated software development workflows using agentic architectures and integration with the EVE platform.
+* Provides a foundational boilerplate for orchestrating autonomous coding, testing, and deployment pipelines via LLM agents.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel-labs
-- Stars: 1213
-- Forks: 88
+- Stars: 1220
+- Forks: 89
 - Language: TypeScript
 - Topics: agent, ai, eve, vercel
-- Last Updated: 2026-12-06T20:35:22Z
+- Last Updated: 2026-12-16T03:26:29Z
 - License: MIT
 - Archived: No
 - Created At: 2026-08-12T12:34:43Z

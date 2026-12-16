@@ -13,13 +13,14 @@ collected_at: '2026-12-16T01:12:00.207666+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:wisdom-believed-to-be-the-oldest-wild-bird-spotted
 first_seen: '2026-12-16T01:12:00.207666+05:30'
 last_seen: '2026-12-16T01:12:00.207666+05:30'
 last_checked: '2026-12-16T01:12:00.207666+05:30'
 health_score: 100
 ---
+
 
 # Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island
 

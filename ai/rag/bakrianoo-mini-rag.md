@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bakrianoo/mini-rag
-collected_at: '2026-12-15T02:40:01.094624+05:30'
-published_at: '2026-12-10T16:58:20Z'
+collected_at: '2026-12-16T14:51:44.516150+05:30'
+published_at: '2026-12-16T07:55:17Z'
 tags:
 - github-repo
 - python
 - rag
-stars: 782
+stars: 784
 language: Python
 status: active
 license: Apache-2.0
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-02-27T13:39:48Z'
 pushed_at: '2025-08-15T05:41:12Z'
 resource_id: github:bakrianoo/mini-rag
-first_seen: '2026-12-15T02:40:01.094624+05:30'
-last_seen: '2026-12-15T02:40:01.094624+05:30'
-last_checked: '2026-12-15T02:40:01.094624+05:30'
+first_seen: '2026-12-16T14:51:44.516150+05:30'
+last_seen: '2026-12-16T14:51:44.516150+05:30'
+last_checked: '2026-12-16T14:51:44.516150+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a production-ready Retrieval-Augmented Generation (RAG) architecture using Python and FastAPI for educational purposes.
-* Containerized via Docker to ensure reproducible deployments and standardized execution environments.
-* Focuses on modular design patterns for integrating generative AI pipelines with vector retrieval systems.
+* Implements a step-by-step educational pipeline for constructing production-ready Retrieval-Augmented Generation (RAG) applications using Python.
+* Exposes system functionality through a FastAPI backend designed for scalable microservice integration.
+* Containerizes the application stack with Docker to ensure reproducible deployments and environment consistency.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: bakrianoo
-- Stars: 782
-- Forks: 354
+- Stars: 784
+- Forks: 355
 - Language: Python
 - Topics: docker, education, fastapi, genai, python, rag
-- Last Updated: 2026-12-10T16:58:20Z
+- Last Updated: 2026-12-16T07:55:17Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-02-27T13:39:48Z

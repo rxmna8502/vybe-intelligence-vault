@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ray-project/llm-applications
-collected_at: '2026-12-15T02:40:06.161879+05:30'
-published_at: '2026-12-11T15:57:58Z'
+collected_at: '2026-12-16T14:51:49.503031+05:30'
+published_at: '2026-12-16T08:49:52Z'
 tags:
 - github-repo
 - jupyter notebook
@@ -14,7 +14,7 @@ tags:
 - openai
 - rag
 - workflows
-stars: 1872
+stars: 1871
 language: Jupyter Notebook
 status: active
 license: CC-BY-4.0
@@ -22,9 +22,9 @@ archived: false
 created_at: '2023-08-16T04:41:26Z'
 pushed_at: '2026-08-15T00:14:04Z'
 resource_id: github:ray-project/llm-applications
-first_seen: '2026-12-15T02:40:06.161879+05:30'
-last_seen: '2026-12-15T02:40:06.161879+05:30'
-last_checked: '2026-12-15T02:40:06.161879+05:30'
+first_seen: '2026-12-16T14:51:49.503031+05:30'
+last_seen: '2026-12-16T14:51:49.503031+05:30'
+last_checked: '2026-12-16T14:51:49.503031+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a production-grade framework for building and scaling Retrieval-Augmented Generation (RAG) pipelines using Ray and Anyscale.
-* Implements distributed machine learning workflows for high-throughput LLM fine-tuning and inference.
-* Integrates open-source foundation models (such as Llama 2) with external vector search and data ingestion paradigms.
+* Provides an end-to-end production guide for building, scaling, and deploying Retrieval-Augmented Generation (RAG) applications using Ray.
+* Features reference implementations for distributed LLM inference, fine-tuning workflows, and model serving utilizing models like Llama 2 and OpenAI APIs.
+* Leverages Ray's distributed computing framework to handle high-throughput machine learning pipelines and infrastructure orchestration for LLM applications.
 
 ## Why It Matters
 
@@ -43,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ray-project
-- Stars: 1872
+- Stars: 1871
 - Forks: 258
 - Language: Jupyter Notebook
 - Topics: anyscale, fine-tuning, llama2, llms, machine-learning, openai, ray, serving
-- Last Updated: 2026-12-11T15:57:58Z
+- Last Updated: 2026-12-16T08:49:52Z
 - License: CC-BY-4.0
 - Archived: No
 - Created At: 2023-08-16T04:41:26Z

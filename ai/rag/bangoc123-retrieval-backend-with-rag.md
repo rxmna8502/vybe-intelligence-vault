@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bangoc123/retrieval-backend-with-rag
-collected_at: '2026-12-16T01:17:42.604152+05:30'
+collected_at: '2026-12-16T14:51:04.479666+05:30'
 published_at: '2026-12-04T21:27:45Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 266
 language: Python
 status: active
@@ -17,9 +18,9 @@ archived: false
 created_at: '2024-06-13T03:43:42Z'
 pushed_at: '2025-10-03T03:29:43Z'
 resource_id: github:bangoc123/retrieval-backend-with-rag
-first_seen: '2026-12-16T01:17:42.604152+05:30'
-last_seen: '2026-12-16T01:17:42.604152+05:30'
-last_checked: '2026-12-16T01:17:42.604152+05:30'
+first_seen: '2026-12-16T14:51:04.479666+05:30'
+last_seen: '2026-12-16T14:51:04.479666+05:30'
+last_checked: '2026-12-16T14:51:04.479666+05:30'
 health_score: 100
 ---
 
@@ -27,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) backend optimized specifically for Vietnamese language processing and text retrieval tasks.
-* Leverages Python to construct efficient document indexing, vector search, and context-injection pipelines following architectural best practices.
-* Designed as a production-ready template for scalable semantic search and context-aware large language model (LLM) applications.
+* Implements production-grade Retrieval-Augmented Generation (RAG) backend architecture specifically optimized for the Vietnamese language.
+* Incorporates advanced text retrieval and preprocessing pipelines to handle low-resource NLP tokenization and semantic search challenges in Vietnamese data.
+* Integrates modular vector database management and LLM orchestration designed for scalable enterprise search and QA workflows.
 
 ## Why It Matters
 

@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/OpenMontageInc/OpenMontage
-collected_at: '2026-12-15T02:40:51.123731+05:30'
-published_at: '2026-12-14T21:01:38Z'
+collected_at: '2026-12-16T14:52:34.498224+05:30'
+published_at: '2026-12-16T09:17:35Z'
 tags:
 - agents
 - anthropic
@@ -13,17 +13,17 @@ tags:
 - openai
 - python
 - youtube
-stars: 87609
+stars: 88841
 language: Python
 status: active
 license: AGPL-3.0
 archived: false
 created_at: '2026-03-29T15:23:22Z'
-pushed_at: '2026-12-14T21:10:37Z'
+pushed_at: '2026-12-16T00:43:17Z'
 resource_id: github:openmontageinc/openmontage
-first_seen: '2026-12-15T02:40:51.123731+05:30'
-last_seen: '2026-12-15T02:40:51.123731+05:30'
-last_checked: '2026-12-15T02:40:51.123731+05:30'
+first_seen: '2026-12-16T14:52:34.498224+05:30'
+last_seen: '2026-12-16T14:52:34.498224+05:30'
+last_checked: '2026-12-16T14:52:34.498224+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an agentic AI video production pipeline that translates natural language prompts into fully rendered videos, handling automated scripting, animation, and editing.
-* Integrates multimodal models and services—including OpenAI, Claude, Flux, Stable Diffusion, and ElevenLabs—for text-to-video, image generation, and text-to-speech synthesis.
-* Utilizes FFmpeg and Remotion for programmatic media manipulation and final rendering within a Python-based open-source architecture.
+* Implements an agentic AI video production pipeline that translates natural language prompts into fully rendered videos, orchestrating automated scripting, animation, and multi-modal asset generation.
+* Integrates state-of-the-art foundation models and APIs—including OpenAI, Claude, ElevenLabs, Flux, and Stable Diffusion—for synchronized text-to-speech, image generation, and text-to-video capabilities.
+* Utilizes Remotion and FFmpeg backend architectures to programmatically construct, edit, and compile final video outputs within a Python-driven ecosystem.
 
 ## Why It Matters
 
@@ -42,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: OpenMontageInc
-- Stars: 87609
-- Forks: 12016
+- Stars: 88841
+- Forks: 12145
 - Language: Python
 - Topics: agent, agentic-ai, ai, claude, copilot, cursor, elevenlabs, ffmpeg, flux, image-generation, open-source, openai, python, remotion, stable-diffusion, text-to-speech, text-to-video, video-generation, video-production
-- Last Updated: 2026-12-14T21:01:38Z
+- Last Updated: 2026-12-16T09:17:35Z
 - License: AGPL-3.0
 - Archived: No
 - Created At: 2026-03-29T15:23:22Z
-- Pushed At: 2026-12-14T21:10:37Z
+- Pushed At: 2026-12-16T00:43:17Z
 
 ## Possible Use Cases
 

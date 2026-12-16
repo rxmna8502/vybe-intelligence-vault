@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/VideoRAG
-collected_at: '2026-12-15T02:40:11.364212+05:30'
-published_at: '2026-12-14T06:44:17Z'
+collected_at: '2026-12-16T14:51:54.449739+05:30'
+published_at: '2026-12-16T02:40:37Z'
 tags:
 - github-repo
 - python
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-02-03T03:59:11Z'
 pushed_at: '2026-03-18T08:33:07Z'
 resource_id: github:hkuds/videorag
-first_seen: '2026-12-15T02:40:11.364212+05:30'
-last_seen: '2026-12-15T02:40:11.364212+05:30'
-last_checked: '2026-12-15T02:40:11.364212+05:30'
+first_seen: '2026-12-16T14:51:54.449739+05:30'
+last_seen: '2026-12-16T14:51:54.449739+05:30'
+last_checked: '2026-12-16T14:51:54.449739+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-form video understanding and querying using Large Language Models (LLMs).
-* Combines multi-modal embeddings and dense retrieval mechanisms to pinpoint and extract relevant video segments corresponding to user queries.
-* Integrates vision-language models to process and synthesize retrieved spatio-temporal video features into coherent textual responses.
+* Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal large language models (MLLMs).
+* Utilizes advanced Python-based video indexing and retrieval mechanisms to facilitate natural language querying and contextual chat over arbitrary video content.
+* Designed for scalable multi-modal processing, addressing the computational bottlenecks of directly feeding long-duration
 
 ## Why It Matters
 
@@ -41,10 +41,10 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: HKUDS
 - Stars: 3551
-- Forks: 496
+- Forks: 498
 - Language: Python
 - Topics: large-language-models, llms, long-video-understanding, multi-modal-llms, rag, retrieval-augmented-generation
-- Last Updated: 2026-12-14T06:44:17Z
+- Last Updated: 2026-12-16T02:40:37Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-02-03T03:59:11Z

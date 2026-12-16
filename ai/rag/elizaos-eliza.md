@@ -4,25 +4,25 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/elizaOS/eliza
-collected_at: '2026-12-16T01:17:27.619587+05:30'
-published_at: '2026-12-15T15:41:56Z'
+collected_at: '2026-12-16T14:50:49.454188+05:30'
+published_at: '2026-12-16T05:49:53Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
 - workflows
-stars: 19985
+stars: 19989
 language: TypeScript
 status: active
 license: MIT
 archived: false
 created_at: '2024-07-09T07:55:40Z'
-pushed_at: '2026-12-15T19:30:22Z'
+pushed_at: '2026-12-16T06:47:50Z'
 resource_id: github:elizaos/eliza
-first_seen: '2026-12-16T01:17:27.619587+05:30'
-last_seen: '2026-12-16T01:17:27.619587+05:30'
-last_checked: '2026-12-16T01:17:27.619587+05:30'
+first_seen: '2026-12-16T14:50:49.454188+05:30'
+last_seen: '2026-12-16T14:50:49.454188+05:30'
+last_checked: '2026-12-16T14:50:49.454188+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an agentic operating system framework in TypeScript designed for orchestrating autonomous AI agents, multi-agent swarms, and intelligent chatbots.
-* Features a modular plugin architecture supporting Retrieval-Augmented Generation (RAG) and native integrations with communication platforms such as Discord, Slack, and Telegram.
-* Provides specialized capabilities and tooling tailored for decentralized applications and crypto-native agent workflows.
+* Open-source TypeScript-based agentic operating system and multi-agent framework designed for autonomous system orchestration and swarm coordination.
+* Features modular plugin architecture supporting Retrieval-Augmented Generation (RAG) and native integrations across messaging platforms like Discord, Slack, and Telegram.
+* Extensible execution environment optimized for cryptographic and decentralized AI workflows.
 
 ## Why It Matters
 
@@ -41,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: elizaOS
-- Stars: 19985
-- Forks: 5923
+- Stars: 19989
+- Forks: 5924
 - Language: TypeScript
 - Topics: agent, agentic, ai, autonomous, chatbot, crypto, discord, eliza, elizaos, framework, plugins, rag, slack, swarm, telegram
-- Last Updated: 2026-12-15T15:41:56Z
+- Last Updated: 2026-12-16T05:49:53Z
 - License: MIT
 - Archived: No
 - Created At: 2024-07-09T07:55:40Z
-- Pushed At: 2026-12-15T19:30:22Z
+- Pushed At: 2026-12-16T06:47:50Z
 
 ## Possible Use Cases
 

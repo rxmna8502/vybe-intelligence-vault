@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/XiaomingX/awesome-ai-memory
-collected_at: '2026-12-15T02:39:41.029372+05:30'
+collected_at: '2026-12-16T14:51:24.482166+05:30'
 published_at: '2026-12-13T11:10:41Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-12-04T06:34:08Z'
 pushed_at: '2026-10-06T12:33:17Z'
 resource_id: github:xiaomingx/awesome-ai-memory
-first_seen: '2026-12-15T02:39:41.029372+05:30'
-last_seen: '2026-12-15T02:39:41.029372+05:30'
-last_checked: '2026-12-15T02:39:41.029372+05:30'
+first_seen: '2026-12-16T14:51:24.482166+05:30'
+last_seen: '2026-12-16T14:51:24.482166+05:30'
+last_checked: '2026-12-16T14:51:24.482166+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated list of open-source and commercial projects focused on implementing long-term memory architectures for AI agents and Large Language Models.
-* Categorizes tools addressing contextual limitations, state persistence, and retrieval-augmented generation (RAG) paradigms.
-* Serves as a centralized reference for developers building stateful, memory-augmented conversational and autonomous AI systems.
+* Curated collection of open-source and commercial projects dedicated to long-term memory architectures for artificial intelligence systems and autonomous agents.
+* Focuses on advanced knowledge retrieval and persistence frameworks (RAG) designed to extend the context windows and state retention of Large Language Models (LLMs).
+* Categorizes tools addressing multi-session tracking, vector database integrations, and dynamic state management for conversational AI.
 
 ## Why It Matters
 

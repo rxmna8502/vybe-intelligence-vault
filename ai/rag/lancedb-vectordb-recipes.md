@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/lancedb/vectordb-recipes
-collected_at: '2026-12-16T01:17:12.545909+05:30'
-published_at: '2026-11-25T11:00:32Z'
+collected_at: '2026-12-16T14:50:34.502577+05:30'
+published_at: '2026-12-15T23:27:22Z'
 tags:
 - agents
 - github-repo
@@ -15,7 +15,7 @@ tags:
 - openai
 - rag
 - workflows
-stars: 995
+stars: 994
 language: Jupyter Notebook
 status: active
 license: Apache-2.0
@@ -23,9 +23,9 @@ archived: false
 created_at: '2023-06-25T06:10:35Z'
 pushed_at: '2026-11-04T06:49:01Z'
 resource_id: github:lancedb/vectordb-recipes
-first_seen: '2026-12-16T01:17:12.545909+05:30'
-last_seen: '2026-12-16T01:17:12.545909+05:30'
-last_checked: '2026-12-16T01:17:12.545909+05:30'
+first_seen: '2026-12-16T14:50:34.502577+05:30'
+last_seen: '2026-12-16T14:50:34.502577+05:30'
+last_checked: '2026-12-16T14:50:34.502577+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Provides executable Jupyter Notebook implementations and architectural examples for building multimodal AI applications, Retrieval-Augmented Generation (RAG) pipelines, and autonomous agents.
-* Integrates LanceDB with modern LLM orchestration frameworks such as LangChain and LlamaIndex for high-performance vector search workflows.
-* Demonstrates advanced machine learning use cases including embedding generation, model fine-tuning, and GPT-4-Vision-based multimodal processing.
+* Provides production-oriented code examples, notebooks, and tutorials for implementing Retrieval-Augmented Generation (RAG) and autonomous AI agents using LanceDB.
+* Features specialized guides for multimodal AI pipelines leveraging vision-language models like GPT-4 Vision alongside embedding-based vector search.
+* Integrates seamlessly with popular LLM orchestration frameworks such as LangChain and LlamaIndex for advanced machine learning workflows.
 
 ## Why It Matters
 
@@ -44,11 +44,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: lancedb
-- Stars: 995
-- Forks: 173
+- Stars: 994
+- Forks: 174
 - Language: Jupyter Notebook
 - Topics: agents, ai, deep-learning, embeddings, fine-tuning, gpt, gpt-4-vision, lancedb, langchain, llama-index, llms, machine-learning, multimodal, multimodal-ai, openai, rag, vector-database
-- Last Updated: 2026-11-25T11:00:32Z
+- Last Updated: 2026-12-15T23:27:22Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2023-06-25T06:10:35Z

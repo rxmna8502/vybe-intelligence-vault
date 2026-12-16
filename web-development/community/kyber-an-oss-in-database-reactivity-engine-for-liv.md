@@ -15,13 +15,14 @@ tags:
 - hackernews
 - paper
 - react
-status: active
+status: inactive
 resource_id: hackernews:kyber-an-oss-in-database-reactivity-engine-for-liv
 first_seen: '2026-12-16T01:12:00.270992+05:30'
 last_seen: '2026-12-16T01:12:00.270992+05:30'
 last_checked: '2026-12-16T01:12:00.270992+05:30'
 health_score: 100
 ---
+
 
 # Kyber – An OSS in-database reactivity engine for live queries in Postgres
 

@@ -1,6 +1,6 @@
 # Latest Vault Update
 
-Last Synchronized: 2026-12-16 01:36 IST
-Latest Resource Ingested: 2026-12-16T01:21:12.774936+05:30
-Total Active Resources: 50050
-Total Inactive Resources: 1756
+Last Synchronized: 2026-12-16 15:11 IST
+Latest Resource Ingested: 2026-12-16T14:54:34.689293+05:30
+Total Active Resources: 50030
+Total Inactive Resources: 1761

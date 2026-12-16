@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/itsdecodingai/llm-twin-course
-collected_at: '2026-12-16T01:17:52.613659+05:30'
+collected_at: '2026-12-16T14:51:14.513475+05:30'
 published_at: '2026-12-13T14:47:46Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-03-08T09:21:28Z'
 pushed_at: '2026-04-20T10:53:45Z'
 resource_id: github:itsdecodingai/llm-twin-course
-first_seen: '2026-12-16T01:17:52.613659+05:30'
-last_seen: '2026-12-16T01:17:52.613659+05:30'
-last_checked: '2026-12-16T01:17:52.613659+05:30'
+first_seen: '2026-12-16T14:51:14.513475+05:30'
+last_seen: '2026-12-16T14:51:14.513475+05:30'
+last_checked: '2026-12-16T14:51:14.513475+05:30'
 health_score: 100
 ---
 
@@ -28,7 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an
+* Implements an end-to-end production-ready LLM and RAG system integrating MLOps best practices across 12 hands-on Python lessons.
+* Utilizes a robust enterprise stack including Bytewax for data streaming, Qdrant for vector search, and Superlinked for embedding generation.
+* Deploys infrastructure via Pulumi and Docker, tracking experiments and managing model lifecycles with Comet ML and Qwak on AWS.
 
 ## Why It Matters
 
@@ -38,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: itsdecodingai
 - Stars: 4424
-- Forks: 731
+- Forks: 730
 - Language: Python
 - Topics: aws, bytewax, comet-ml, course, docker, generative-ai, infrastructure-as-code, large-language-models, llmops, machine-learning-engineering, ml-system-design, mlops, pulumi, qdrant, qwak, rag, superlinked
 - Last Updated: 2026-12-13T14:47:46Z

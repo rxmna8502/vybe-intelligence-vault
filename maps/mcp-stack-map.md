@@ -10,11 +10,11 @@ MCP client-server architecture, JSON-RPC, tools, resources, prompts.
 Claude Desktop, MCP Python SDK, MCP TypeScript SDK.
 
 ## Recommended Resources from the Vault
-*   [Tools - Model Context Protocol](https://modelcontextprotocol.io/specification/latest/server/tools)
-*   [github/github-mcp-server](https://github.com/github/github-mcp-server)
+*   [Jpisnice/shadcn-ui-mcp-server](https://github.com/jpisnice/shadcn-ui-mcp-server)
+*   [udecode/plate](https://github.com/udecode/plate)
+*   [Prompts - Model Context Protocol](https://modelcontextprotocol.io/specification/latest/server/prompts)
+*   [FuzzingLabs/mcp-security-hub](https://github.com/FuzzingLabs/mcp-security-hub)
 *   [jlbadano/ig-mcp](https://github.com/jlbadano/ig-mcp)
-*   [Welcome to the Planetary Data System](https://pds.nasa.gov)
-*   [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)
 
 ## Project Ideas
 *   Create an MCP server that retrieves database schemas and writes SQL queries.

@@ -4,17 +4,16 @@ Distribution of original signal ingestion sources across processed URLs:
 
 | Source Domain | Resource Count |
 | :--- | ---: |
-| arxiv | 45196 |
-| github | 1048 |
+| arxiv | 45194 |
+| github | 1049 |
 | huggingface | 991 |
-| nextjs.org | 91 |
+| nextjs.org | 92 |
 | semanticscholar.org | 72 |
 | youtube | 66 |
 | support.google.com | 59 |
 | react.dev | 25 |
 | developers.google.com | 23 |
 | apple.com | 22 |
-| importai.substack.com | 20 |
 | doi.org | 20 |
 | developer.chrome.com | 20 |
 | cloud.google.com | 19 |
@@ -168,7 +167,7 @@ Distribution of original signal ingestion sources across processed URLs:
 | torproject.org | 3 |
 | images.cnrs.fr | 3 |
 | go.dev | 2 |
-| raw.githubusercontent.com | 2 |
+| simonsfoundation.org | 2 |
 | git-scm.com | 2 |
 | barchart.com | 2 |
 | jamsadr.com | 2 |
@@ -306,10 +305,10 @@ Distribution of original signal ingestion sources across processed URLs:
 | unistra.fr | 2 |
 | anaconda.com | 2 |
 | globalprivacyassembly.com | 2 |
-| apnews.com | 1 |
-| ericdidierbolton.com | 1 |
+| thepricer.org | 1 |
 | jo3-l.dev | 1 |
-| kybersql.com | 1 |
+| krebsonsecurity.com | 1 |
+| blog.voyageai.com | 1 |
 | noworneverev.github.io | 1 |
 | githubstatus.com | 1 |
 | incident.io | 1 |
@@ -452,7 +451,6 @@ Distribution of original signal ingestion sources across processed URLs:
 | vandenbrouckelab.sites.vib.be | 1 |
 | spdx.github.io | 1 |
 | thetransmitter.org | 1 |
-| simonsfoundation.org | 1 |
 | sites.google.com | 1 |
 | lesscss.org | 1 |
 | thegithubshop.com | 1 |
@@ -1356,6 +1354,7 @@ Distribution of original signal ingestion sources across processed URLs:
 | developer.wordpress.org | 1 |
 | designtech.cornell.edu | 1 |
 | ai-sdk.dev | 1 |
+| raw.githubusercontent.com | 1 |
 | bewellbruin.ucla.edu | 1 |
 | utexas.instructure.com | 1 |
 | lil.nlp.cornell.edu | 1 |

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/masumi-network/crewai-masumi-quickstart-template
-collected_at: '2026-12-14T09:30:54.026304+05:30'
+collected_at: '2026-12-16T14:54:19.581063+05:30'
 published_at: '2026-04-12T20:15:37Z'
 tags:
 - agents
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-01-29T04:25:31Z'
 pushed_at: '2025-12-19T23:33:44Z'
 resource_id: github:masumi-network/crewai-masumi-quickstart-template
-first_seen: '2026-12-14T09:30:54.026304+05:30'
-last_seen: '2026-12-14T09:30:54.026304+05:30'
-last_checked: '2026-12-14T09:30:54.026304+05:30'
+first_seen: '2026-12-16T14:54:19.581063+05:30'
+last_seen: '2026-12-16T14:54:19.581063+05:30'
+last_checked: '2026-12-16T14:54:19.581063+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an integration template combining the CrewAI multi-agent framework with Masumi Network infrastructure for decentralized AI agent workflows.
-* Implements a Python-based boilerplate designed to bootstrap autonomous agent deployments with secure execution capabilities.
-* Serves as a quickstart configuration for orchestrating collaborative AI tasks within the Masumi ecosystem.
+* Implements a rapid deployment template integrating CrewAI multi-agent frameworks with the Masumi Network infrastructure.
+* Utilizes Python for orchestrating autonomous agent workflows and decentralized protocol interactions.
+* Facilitates quick-start instantiation for executing decentralized AI agent tasks and network settlements.
 
 ## Why It Matters
 

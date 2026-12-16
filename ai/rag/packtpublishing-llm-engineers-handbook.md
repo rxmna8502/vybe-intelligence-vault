@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/PacktPublishing/LLM-Engineers-Handbook
-collected_at: '2026-12-16T01:17:47.599895+05:30'
-published_at: '2026-12-15T19:24:25Z'
+collected_at: '2026-12-16T14:51:09.564607+05:30'
+published_at: '2026-12-16T03:04:12Z'
 tags:
 - benchmark
 - github-repo
@@ -13,7 +13,7 @@ tags:
 - python
 - rag
 - workflows
-stars: 5475
+stars: 5478
 language: Python
 status: active
 license: MIT
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-04-09T10:56:03Z'
 pushed_at: '2026-04-22T08:25:03Z'
 resource_id: github:packtpublishing/llm-engineers-handbook
-first_seen: '2026-12-16T01:17:47.599895+05:30'
-last_seen: '2026-12-16T01:17:47.599895+05:30'
-last_checked: '2026-12-16T01:17:47.599895+05:30'
+first_seen: '2026-12-16T14:51:09.564607+05:30'
+last_seen: '2026-12-16T14:51:09.564607+05:30'
+last_checked: '2026-12-16T14:51:09.564607+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive implementation guide covering end-to-end LLM application development, from foundational concepts to advanced Retrieval-Augmented Generation (RAG) architectures.
-* Implements rigorous LLMOps best practices, including automated model evaluation, system design patterns, and fine-tuning pipelines.
-* Features production-grade cloud deployment scripts and workflows targeting AWS infrastructure using Python.
+* Provides end-to-end architectures for building, fine-tuning, and evaluating Large Language Models and Retrieval-Augmented Generation (RAG) pipelines in Python.
+* Implements robust LLMOps workflows incorporating ML system design patterns for scalable cloud deployment.
+* Integrates native AWS infrastructure tooling for production-grade lifecycle management of generative AI applications.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: PacktPublishing
-- Stars: 5475
+- Stars: 5478
 - Forks: 1354
 - Language: Python
 - Topics: aws, fine-tuning-llm, genai, llm, llm-evaluation, llmops, ml-system-design, mlops, rag
-- Last Updated: 2026-12-15T19:24:25Z
+- Last Updated: 2026-12-16T03:04:12Z
 - License: MIT
 - Archived: No
 - Created At: 2024-04-09T10:56:03Z

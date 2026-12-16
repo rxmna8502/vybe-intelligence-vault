@@ -4,14 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/GoogleCloudPlatform/agent-starter-pack
-collected_at: '2026-12-13T14:20:09.436361+05:30'
-published_at: '2026-12-12T15:57:23Z'
+collected_at: '2026-12-16T14:53:24.556869+05:30'
+published_at: '2026-12-14T12:10:06Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - unknown
-stars: 6600
+- workflows
+stars: 6599
 language: Unknown
 status: active
 license: Apache-2.0
@@ -19,9 +20,9 @@ archived: true
 created_at: '2025-01-31T16:03:06Z'
 pushed_at: '2026-11-15T15:12:27Z'
 resource_id: github:googlecloudplatform/agent-starter-pack
-first_seen: '2026-12-13T14:20:09.436361+05:30'
-last_seen: '2026-12-13T14:20:09.436361+05:30'
-last_checked: '2026-12-13T14:20:09.436361+05:30'
+first_seen: '2026-12-16T14:53:24.556869+05:30'
+last_seen: '2026-12-16T14:53:24.556869+05:30'
+last_checked: '2026-12-16T14:53:24.556869+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-ready templates for deploying generative AI agents to Google Cloud infrastructure with integrated CI/CD pipelines.
+* Provides production-ready templates for deploying generative AI agents to Google Cloud with integrated CI/CD pipelines.
 * Incorporates built-in evaluation frameworks to assess agent performance and reliability.
-* Features native LLMOps and MLOps observability tooling for monitoring agent execution and behavior in production.
+* Features native observability tools tailored for LLMOps and MLOps workflows using GCP services.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: GoogleCloudPlatform
-- Stars: 6600
-- Forks: 1503
+- Stars: 6599
+- Forks: 1505
 - Language: Unknown
 - Topics: agents, gcp, gemini, genai-agents, generative-ai, llmops, mlops, observability
-- Last Updated: 2026-12-12T15:57:23Z
+- Last Updated: 2026-12-14T12:10:06Z
 - License: Apache-2.0
 - Archived: Yes
 - Created At: 2025-01-31T16:03:06Z

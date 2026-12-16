@@ -4,16 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/coree/awesome-rag
-collected_at: '2026-12-15T02:39:36.061061+05:30'
-published_at: '2026-12-07T14:02:52Z'
+collected_at: '2026-12-16T14:51:19.451471+05:30'
+published_at: '2026-12-15T17:58:03Z'
 tags:
 - github-repo
 - hackernews
-- paper
 - rag
 - unknown
-- workflows
-stars: 457
+stars: 456
 language: Unknown
 status: active
 license: CC0-1.0
@@ -21,9 +19,9 @@ archived: false
 created_at: '2024-02-10T12:01:04Z'
 pushed_at: '2025-12-01T08:45:44Z'
 resource_id: github:coree/awesome-rag
-first_seen: '2026-12-15T02:39:36.061061+05:30'
-last_seen: '2026-12-15T02:39:36.061061+05:30'
-last_checked: '2026-12-15T02:39:36.061061+05:30'
+first_seen: '2026-12-16T14:51:19.451471+05:30'
+last_seen: '2026-12-16T14:51:19.451471+05:30'
+last_checked: '2026-12-16T14:51:19.451471+05:30'
 health_score: 100
 ---
 
@@ -31,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating resources, papers, frameworks, and tools specifically focused on Retrieval-Augmented Generation (RAG) architectures for Large Language Models.
-* Encompasses technical components essential for RAG pipelines, including embedding generation, vector databases, and advanced retrieval-system optimization techniques.
-* Serves as an up-to-date reference index for developers and researchers implementing context-enhanced LLM inference workflows.
+* Curated repository aggregating state-of-the-art resources, libraries, and frameworks for Retrieval-Augmented Generation (RAG) architectures in Large Language Models.
+* Focuses on foundational components including dense and sparse vector embeddings, semantic search indexes, and advanced retrieval optimization techniques.
+* Serves as an index for developers and researchers building domain-specific LLM applications with external knowledge grounding.
 
 ## Why It Matters
 
@@ -42,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: coree
-- Stars: 457
-- Forks: 67
+- Stars: 456
+- Forks: 68
 - Language: Unknown
 - Topics: awesome-list, awesome-resources, embeddings, large-language-models, llm, rag, rag-model, retrieval-augmented, retrieval-augmented-generation, retrieval-systems
-- Last Updated: 2026-12-07T14:02:52Z
+- Last Updated: 2026-12-15T17:58:03Z
 - License: CC0-1.0
 - Archived: No
 - Created At: 2024-02-10T12:01:04Z

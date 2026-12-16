@@ -13,13 +13,14 @@ collected_at: '2026-12-16T01:12:01.433116+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:amazons-email-campaign-against-nycs-intro-518-the
 first_seen: '2026-12-16T01:12:01.433116+05:30'
 last_seen: '2026-12-16T01:12:01.433116+05:30'
 last_checked: '2026-12-16T01:12:01.433116+05:30'
 health_score: 100
 ---
+
 
 # Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act
 

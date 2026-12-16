@@ -15,13 +15,14 @@ tags:
 - hackernews
 - openai
 - paper
-status: active
+status: inactive
 resource_id: hackernews:beal-s-conjecture-has-been-solved-by-openai-pdf
 first_seen: '2026-12-16T01:12:00.610059+05:30'
 last_seen: '2026-12-16T01:12:00.610059+05:30'
 last_checked: '2026-12-16T01:12:00.610059+05:30'
 health_score: 100
 ---
+
 
 # Beal's Conjecture has been solved by OpenAI [pdf]
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/ai-sdk-preview-rag
-collected_at: '2026-12-16T01:17:17.572030+05:30'
+collected_at: '2026-12-16T14:50:39.403973+05:30'
 published_at: '2026-12-14T13:24:58Z'
 tags:
 - frontend_ui
@@ -19,9 +19,9 @@ archived: true
 created_at: '2024-07-10T16:28:52Z'
 pushed_at: '2026-04-19T20:34:23Z'
 resource_id: github:vercel-labs/ai-sdk-preview-rag
-first_seen: '2026-12-16T01:17:17.572030+05:30'
-last_seen: '2026-12-16T01:17:17.572030+05:30'
-last_checked: '2026-12-16T01:17:17.572030+05:30'
+first_seen: '2026-12-16T14:50:39.403973+05:30'
+last_seen: '2026-12-16T14:50:39.403973+05:30'
+last_checked: '2026-12-16T14:50:39.403973+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements Retrieval-Augmented Generation (RAG) architecture natively integrated with the Vercel AI SDK and Next.js.
-* Written entirely in TypeScript for type-safe LLM orchestration and data retrieval pipelines.
-* Designed as a boilerplate template for deploying context-aware AI applications with vector search capabilities.
+* Implements a retrieval-augmented generation (RAG) architecture using the Vercel AI SDK and Next.js.
+* Utilizes TypeScript for end-to-end type safety across the vector retrieval and generation pipeline.
+* Designed as a template for integrating contextual document search with large language model completions.
 
 ## Why It Matters
 

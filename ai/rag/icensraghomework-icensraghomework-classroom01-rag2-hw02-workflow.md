@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow
-collected_at: '2026-12-16T01:17:02.439387+05:30'
+collected_at: '2026-12-16T14:50:24.313881+05:30'
 published_at: '2025-09-16T07:09:35Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-12-13T09:33:23Z'
 pushed_at: '2025-02-06T08:58:10Z'
 resource_id: github:icensraghomework/icensraghomework-classroom01-rag2-hw02_workflow
-first_seen: '2026-12-16T01:17:02.439387+05:30'
-last_seen: '2026-12-16T01:17:02.439387+05:30'
-last_checked: '2026-12-16T01:17:02.439387+05:30'
+first_seen: '2026-12-16T14:50:24.313881+05:30'
+last_seen: '2026-12-16T14:50:24.313881+05:30'
+last_checked: '2026-12-16T14:50:24.313881+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) workflow as part of an educational assignment repository using Python.
-* Designed as a classroom exercise (homework 02) focusing on advanced RAG pipeline orchestration.
-* Features high fork utilization (68 forks) relative to its star count, indicating active student usage in an instructional environment.
+* Implements an educational assignment workflow focused on Retrieval-Augmented Generation (RAG) architectures using Python.
+* Designed for classroom environments via GitHub Classroom integration to facilitate automated student assignments and submissions.
+* Explores multi-step RAG pipeline mechanics, including retrieval, context augmentation, and generation workflows.
 
 ## Why It Matters
 
