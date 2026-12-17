@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/DEEP-PolyU/LinearRAG
-collected_at: '2026-12-16T14:51:54.467940+05:30'
+collected_at: '2026-12-17T11:44:12.624431+05:30'
 published_at: '2026-12-10T07:33:15Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-10-27T02:16:18Z'
 pushed_at: '2026-07-05T00:55:44Z'
 resource_id: github:deep-polyu/linearrag
-first_seen: '2026-12-16T14:51:54.467940+05:30'
-last_seen: '2026-12-16T14:51:54.467940+05:30'
-last_checked: '2026-12-16T14:51:54.467940+05:30'
+first_seen: '2026-12-17T11:44:12.624431+05:30'
+last_seen: '2026-12-17T11:44:12.624431+05:30'
+last_checked: '2026-12-17T11:44:12.624431+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Introduces LinearRAG, a linear graph retrieval-augmented generation framework designed for scaling over large-scale corpora.
-* Leverages structured graph representations to improve context retrieval efficiency and generation accuracy for large language models.
-* Optimizes retrieval complexity to linear time, addressing computational bottlenecks inherent in traditional complex graph RAG architectures.
+* Implements LinearRAG, an ICLR 2026 framework for linear graph retrieval-augmented generation designed for scalable multi-hop and relational reasoning over large-scale corpora.
+* Optimizes graph traversal and retrieval efficiency by linearizing graph structures, mitigating the cubic or quadratic computational bottlenecks inherent in traditional graph-based RAG methods.
+* Integrates seamlessly with Large Language Models (LLMs) to enhance contextual precision and factuality in knowledge-intensive NLP tasks using graph-structured data.
 
 ## Why It Matters
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ray-project/llm-applications
-collected_at: '2026-12-16T14:51:49.503031+05:30'
+collected_at: '2026-12-17T11:44:07.661701+05:30'
 published_at: '2026-12-16T08:49:52Z'
 tags:
 - github-repo
@@ -22,9 +22,9 @@ archived: false
 created_at: '2023-08-16T04:41:26Z'
 pushed_at: '2026-08-15T00:14:04Z'
 resource_id: github:ray-project/llm-applications
-first_seen: '2026-12-16T14:51:49.503031+05:30'
-last_seen: '2026-12-16T14:51:49.503031+05:30'
-last_checked: '2026-12-16T14:51:49.503031+05:30'
+first_seen: '2026-12-17T11:44:07.661701+05:30'
+last_seen: '2026-12-17T11:44:07.661701+05:30'
+last_checked: '2026-12-17T11:44:07.661701+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an end-to-end production guide for building, scaling, and deploying Retrieval-Augmented Generation (RAG) applications using Ray.
-* Features reference implementations for distributed LLM inference, fine-tuning workflows, and model serving utilizing models like Llama 2 and OpenAI APIs.
-* Leverages Ray's distributed computing framework to handle high-throughput machine learning pipelines and infrastructure orchestration for LLM applications.
+* Provides a production-focused guide and architecture patterns for building retrieval-augmented generation (RAG) and large language model (LLM) applications using Ray.
+* Integrates distributed machine learning workflows for scaling open-source models like Llama 2 alongside commercial APIs like OpenAI.
+* Implements distributed orchestration pipelines specifically optimized for high-throughput LLM serving and model fine-tuning.
 
 ## Why It Matters
 

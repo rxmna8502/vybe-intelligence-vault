@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MuhammadUsmanGM/claude-code-best-practices
-collected_at: '2026-12-16T14:52:49.546835+05:30'
+collected_at: '2026-12-17T11:45:07.806996+05:30'
 published_at: '2026-12-09T07:10:57Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-03-22T10:51:35Z'
 pushed_at: '2026-10-24T20:46:56Z'
 resource_id: github:muhammadusmangm/claude-code-best-practices
-first_seen: '2026-12-16T14:52:49.546835+05:30'
-last_seen: '2026-12-16T14:52:49.546835+05:30'
-last_checked: '2026-12-16T14:52:49.546835+05:30'
+first_seen: '2026-12-17T11:45:07.806996+05:30'
+last_seen: '2026-12-17T11:45:07.806996+05:30'
+last_checked: '2026-12-17T11:45:07.806996+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive configuration and workflow wiki for Claude Code, focusing on `CLAUDE.md` template structures for repository-specific context injection.
-* Implements advanced agentic patterns, including multi-agent orchestration strategies and Model Context Protocol (MCP) integrations via CLI.
-* Incorporates token economy guidelines and operational strategies specifically tuned for cost optimization in LLM-driven development environments.
+* Provides standardized `CLAUDE.md` configuration templates to optimize context initialization and repository-specific behavior for Claude Code.
+* Implements multi-agent orchestration patterns and Model Context Protocol (MCP) integrations to streamline complex CLI-based developer workflows.
+* Outlines prompt engineering and execution strategies focused on token reduction and cost optimization for LLM-driven development.
 
 ## Why It Matters
 

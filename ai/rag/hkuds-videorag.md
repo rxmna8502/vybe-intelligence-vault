@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/VideoRAG
-collected_at: '2026-12-16T14:51:54.449739+05:30'
-published_at: '2026-12-16T02:40:37Z'
+collected_at: '2026-12-17T11:44:12.621457+05:30'
+published_at: '2026-12-17T04:00:56Z'
 tags:
 - github-repo
 - python
 - rag
 - youtube
-stars: 3551
+stars: 3553
 language: Python
 status: active
 license: NOASSERTION
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-02-03T03:59:11Z'
 pushed_at: '2026-03-18T08:33:07Z'
 resource_id: github:hkuds/videorag
-first_seen: '2026-12-16T14:51:54.449739+05:30'
-last_seen: '2026-12-16T14:51:54.449739+05:30'
-last_checked: '2026-12-16T14:51:54.449739+05:30'
+first_seen: '2026-12-17T11:44:12.621457+05:30'
+last_seen: '2026-12-17T11:44:12.621457+05:30'
+last_checked: '2026-12-17T11:44:12.621457+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal large language models (MLLMs).
-* Utilizes advanced Python-based video indexing and retrieval mechanisms to facilitate natural language querying and contextual chat over arbitrary video content.
-* Designed for scalable multi-modal processing, addressing the computational bottlenecks of directly feeding long-duration
+* Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal large language models.
+* Integrates specialized video retrieval mechanisms to process, index, and query extensive visual content efficiently with LLMs.
+* Designed for scalable conversational interaction ("chat with your videos") using advanced Python-based multi-modal pipelines.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: HKUDS
-- Stars: 3551
+- Stars: 3553
 - Forks: 498
 - Language: Python
 - Topics: large-language-models, llms, long-video-understanding, multi-modal-llms, rag, retrieval-augmented-generation
-- Last Updated: 2026-12-16T02:40:37Z
+- Last Updated: 2026-12-17T04:00:56Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-02-03T03:59:11Z

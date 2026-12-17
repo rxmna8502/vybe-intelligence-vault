@@ -14,13 +14,14 @@ collected_at: '2026-12-16T14:49:29.596386+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:can-ai-models-think-creatively-scientists-fed-them
 first_seen: '2026-12-16T14:49:29.596386+05:30'
 last_seen: '2026-12-16T14:49:29.596386+05:30'
 last_checked: '2026-12-16T14:49:29.596386+05:30'
 health_score: 100
 ---
+
 
 # Can AI models think creatively? Scientists fed them fake universes to find out
 

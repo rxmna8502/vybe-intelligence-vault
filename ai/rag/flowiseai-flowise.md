@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FlowiseAI/Flowise
-collected_at: '2026-12-16T01:20:12.728491+05:30'
-published_at: '2026-12-15T18:29:45Z'
+collected_at: '2026-12-17T11:45:52.722552+05:30'
+published_at: '2026-12-17T05:11:54Z'
 tags:
 - agents
 - frontend_ui
@@ -23,9 +23,9 @@ archived: true
 created_at: '2023-03-31T12:23:09Z'
 pushed_at: '2026-08-13T12:38:19Z'
 resource_id: github:flowiseai/flowise
-first_seen: '2026-12-16T01:20:12.728491+05:30'
-last_seen: '2026-12-16T01:20:12.728491+05:30'
-last_checked: '2026-12-16T01:20:12.728491+05:30'
+first_seen: '2026-12-17T11:45:52.722552+05:30'
+last_seen: '2026-12-17T11:45:52.722552+05:30'
+last_checked: '2026-12-17T11:45:52.722552+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a TypeScript-based low-code/no-code UI utilizing React to visually orchestrate LangChain-powered Large Language Model workflows, Retrieval-Augmented Generation (RAG) pipelines, and multi-agent systems.
-* Facilitates the composition and execution of complex agentic workflows and automated loops without requiring extensive programmatic boilerplate.
-* Provides native integration infrastructure for connecting disparate LLM providers, vector databases, and external APIs within an interactive graph-based environment.
+* Open-source, low-code/no-code TypeScript platform built on top of LangChain for visually constructing LLM-based applications and multi-agent workflows.
+* Enables end-to-end orchestration of Retrieval-Augmented Generation (RAG) pipelines, chat interfaces, and autonomous agent systems using a node-based visual editor.
+* Integrates a wide array of LLM providers, vector databases, and memory modules to streamline the deployment of complex generative AI architectures.
 
 ## Why It Matters
 
@@ -45,10 +45,10 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: FlowiseAI
 - Stars: 55619
-- Forks: 25082
+- Forks: 25078
 - Language: TypeScript
 - Topics: agentic-ai, agentic-workflow, agents, artificial-intelligence, chatbot, chatgpt, javascript, langchain, large-language-models, low-code, multiagent-systems, no-code, openai, rag, react, typescript, workflow-automation
-- Last Updated: 2026-12-15T18:29:45Z
+- Last Updated: 2026-12-17T05:11:54Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2023-03-31T12:23:09Z

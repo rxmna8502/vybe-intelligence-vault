@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/hoodini/ai-agents-skills
-collected_at: '2026-12-16T14:52:04.506039+05:30'
+collected_at: '2026-12-17T11:44:22.638637+05:30'
 published_at: '2026-12-15T07:05:33Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-01-07T15:25:35Z'
 pushed_at: '2026-11-29T06:46:18Z'
 resource_id: github:hoodini/ai-agents-skills
-first_seen: '2026-12-16T14:52:04.506039+05:30'
-last_seen: '2026-12-16T14:52:04.506039+05:30'
-last_checked: '2026-12-16T14:52:04.506039+05:30'
+first_seen: '2026-12-17T11:44:22.638637+05:30'
+last_seen: '2026-12-17T11:44:22.638637+05:30'
+last_checked: '2026-12-17T11:44:22.638637+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository containing specialized modular skills and capabilities designed to extend AI coding agents like Claude Code, GitHub Copilot, Cursor, and Windsurf.
-* Developed utilizing advanced AI-assisted engineering workflows via GitHub Copilot and VS Code Insiders.
-* Implements Python-based tooling structures optimized for expanding context-aware agent behaviors and development automation.
+* Curated repository containing specialized modular skill definitions designed to extend the capabilities of AI coding agents like Claude Code, GitHub Copilot, Cursor, and Windsurf.
+* Implemented primarily in Python, providing extensible automation scripts and programmatic logic modules for agent workflows.
+* Streamlines developer productivity by bundling reusable prompt-engineering frameworks and task-specific execution blueprints for integrated development environments.
 
 ## Why It Matters
 

@@ -4,16 +4,17 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/steel-dev/awesome-web-agents
-collected_at: '2026-12-13T14:19:44.590041+05:30'
-published_at: '2026-12-11T22:04:08Z'
+collected_at: '2026-12-17T11:45:17.862385+05:30'
+published_at: '2026-12-17T05:42:14Z'
 tags:
 - agents
 - benchmark
+- dataset
 - github-repo
 - python
 - scripts
 - workflows
-stars: 1628
+stars: 1633
 language: Python
 status: active
 license: NOASSERTION
@@ -21,9 +22,9 @@ archived: false
 created_at: '2025-03-06T05:23:47Z'
 pushed_at: '2026-11-10T20:42:56Z'
 resource_id: github:steel-dev/awesome-web-agents
-first_seen: '2026-12-13T14:19:44.590041+05:30'
-last_seen: '2026-12-13T14:19:44.590041+05:30'
-last_checked: '2026-12-13T14:19:44.590041+05:30'
+first_seen: '2026-12-17T11:45:17.862385+05:30'
+last_seen: '2026-12-17T11:45:17.862385+05:30'
+last_checked: '2026-12-17T11:45:17.862385+05:30'
 health_score: 100
 ---
 
@@ -31,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of tools, frameworks, and resources specifically designed for developing autonomous AI web agents and browser automation workflows.
-* Focuses on integrating Large Language Models (LLMs) with web scraping, browser control, and execution environments.
-* Includes benchmarking resources and evaluation suites to measure the performance and reliability of AI agents in web-based tasks.
+* Curates a comprehensive collection of frameworks, tools, and libraries specifically designed for developing autonomous AI web agents and browser automation workflows.
+* Features resources focused on Large Language Model (LLM) integration for parsing Document Object Models (DOMs), generating browser actions, and handling visual perception tasks.
+* Includes benchmarking suites and evaluation datasets tailored for measuring the performance and reliability of web-navigation agents.
 
 ## Why It Matters
 
@@ -42,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: steel-dev
-- Stars: 1628
-- Forks: 348
+- Stars: 1633
+- Forks: 359
 - Language: Python
 - Topics: ai, ai-agents, awesome, awesome-list, browser-automation, llms, llms-benchmarking
-- Last Updated: 2026-12-11T22:04:08Z
+- Last Updated: 2026-12-17T05:42:14Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-03-06T05:23:47Z

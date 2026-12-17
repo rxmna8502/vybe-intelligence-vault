@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/tonyzedginidze/awesome-opensource-ai
-collected_at: '2026-12-16T14:51:19.444000+05:30'
-published_at: '2026-12-15T19:39:04Z'
+collected_at: '2026-12-17T11:43:37.603850+05:30'
+published_at: '2026-12-17T04:37:08Z'
 tags:
 - agents
 - github-repo
@@ -17,11 +17,11 @@ status: active
 license: CC0-1.0
 archived: false
 created_at: '2026-03-24T15:58:22Z'
-pushed_at: '2026-12-16T07:31:28Z'
+pushed_at: '2026-12-16T10:02:48Z'
 resource_id: github:tonyzedginidze/awesome-opensource-ai
-first_seen: '2026-12-16T14:51:19.444000+05:30'
-last_seen: '2026-12-16T14:51:19.444000+05:30'
-last_checked: '2026-12-16T14:51:19.444000+05:30'
+first_seen: '2026-12-17T11:43:37.603850+05:30'
+last_seen: '2026-12-17T11:43:37.603850+05:30'
+last_checked: '2026-12-17T11:43:37.603850+05:30'
 health_score: 100
 ---
 
@@ -29,8 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating high-quality, genuinely open-source AI projects, models, tools, and infrastructure.
-* Encompasses modern machine learning domains including LLMs, generative AI, autonomous
+* Curated, daily-updated repository tracking top-tier open-source artificial intelligence projects, models, tooling, and infrastructure.
+* Focuses exclusively on genuinely open-source AI artifacts across domains such as generative models, LLMs, agents, and MLOps.
+* Serves as a comprehensive developer resource with over 5,100 stars, categorizing foundational ML libraries and RAG frameworks.
 
 ## Why It Matters
 
@@ -40,14 +41,14 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: tonyzedginidze
 - Stars: 5120
-- Forks: 870
+- Forks: 873
 - Language: Python
 - Topics: agents, ai, artificial-intelligence, awesome, awesome-list, generative-ai, llm, machine-learning, mlops, open-source, open-source-ai, rag
-- Last Updated: 2026-12-15T19:39:04Z
+- Last Updated: 2026-12-17T04:37:08Z
 - License: CC0-1.0
 - Archived: No
 - Created At: 2026-03-24T15:58:22Z
-- Pushed At: 2026-12-16T07:31:28Z
+- Pushed At: 2026-12-16T10:02:48Z
 
 ## Possible Use Cases
 

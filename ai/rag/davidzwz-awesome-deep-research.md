@@ -4,10 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/DavidZWZ/Awesome-Deep-Research
-collected_at: '2026-12-15T02:40:16.326225+05:30'
+collected_at: '2026-12-17T11:44:17.602530+05:30'
 published_at: '2026-12-13T05:35:51Z'
 tags:
 - agents
+- benchmark
 - github-repo
 - paper
 - rag
@@ -20,9 +21,9 @@ archived: false
 created_at: '2025-06-06T01:54:55Z'
 pushed_at: '2026-07-23T04:27:32Z'
 resource_id: github:davidzwz/awesome-deep-research
-first_seen: '2026-12-15T02:40:16.326225+05:30'
-last_seen: '2026-12-15T02:40:16.326225+05:30'
-last_checked: '2026-12-15T02:40:16.326225+05:30'
+first_seen: '2026-12-17T11:44:17.602530+05:30'
+last_seen: '2026-12-17T11:44:17.602530+05:30'
+last_checked: '2026-12-17T11:44:17.602530+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of academic papers, architectures, and open-source implementations focused on agentic deep research systems and advanced reasoning agents.
-* Covers methodologies for autonomous information retrieval, multi-hop web search, and dynamic synthesis tailored for large language models.
-* Integrates state-of-the-art frameworks intersecting agentic Retrieval-Augmented Generation (RAG) and long-horizon planning.
+* Curates a comprehensive collection of academic papers, open-source implementations, and frameworks focused on agentic deep research and autonomous multi-step reasoning systems.
+* Highlights advancements in agentic Retrieval-Augmented Generation (RAG), dynamic query decomposition, and web-browsing orchestration using large language models.
+* Categorizes resources by foundational methodologies, evaluation benchmarks, and domain-specific applications connected to the ACL 2026 KnowFM ecosystem.
 
 ## Why It Matters
 

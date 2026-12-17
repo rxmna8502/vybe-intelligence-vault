@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/rohitg00/agentmemory
-collected_at: '2026-12-13T01:23:23.171213+05:30'
-published_at: '2026-12-12T17:47:53Z'
+collected_at: '2026-12-17T11:45:22.722171+05:30'
+published_at: '2026-12-17T04:51:44Z'
 tags:
 - agents
 - anthropic
@@ -13,17 +13,17 @@ tags:
 - github-repo
 - rag
 - typescript
-stars: 30893
+stars: 30961
 language: TypeScript
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-02-25T07:32:52Z'
-pushed_at: '2026-12-12T19:08:28Z'
+pushed_at: '2026-12-17T05:23:40Z'
 resource_id: github:rohitg00/agentmemory
-first_seen: '2026-12-13T01:23:23.171213+05:30'
-last_seen: '2026-12-13T01:23:23.171213+05:30'
-last_checked: '2026-12-13T01:23:23.171213+05:30'
+first_seen: '2026-12-17T11:45:22.722171+05:30'
+last_seen: '2026-12-17T11:45:22.722171+05:30'
+last_checked: '2026-12-17T11:45:22.722171+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a persistent, benchmark-validated memory architecture specifically designed for AI coding agents to retain contextual state across sessions.
-* Built in TypeScript to natively integrate with modern developer toolchains, CLI environments, and prominent coding harnesses.
-* Optimizes context retrieval and storage mechanics to minimize token overhead while maximizing instruction fidelity for models like Claude and Copilot.
+* Implements persistent, benchmark-driven memory architectures specifically optimized for AI coding agents and LLM orchestration tools.
+* Built with TypeScript to integrate directly into agent harnesses, plugins, and development environments like Cursor and Claude Code.
+* Leverages structured retrieval mechanisms to maintain long-term context and state across discrete agent execution sessions.
 
 ## Why It Matters
 
@@ -42,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: rohitg00
-- Stars: 30893
-- Forks: 2762
+- Stars: 30961
+- Forks: 2771
 - Language: TypeScript
 - Topics: agentmemory, agents, ai, claude, claudecode, codex, copilot, cursor, dsh-plugin, genai, harness, hermes, memory, omp, openclaw, opencode, pi
-- Last Updated: 2026-12-12T17:47:53Z
+- Last Updated: 2026-12-17T04:51:44Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-02-25T07:32:52Z
-- Pushed At: 2026-12-12T19:08:28Z
+- Pushed At: 2026-12-17T05:23:40Z
 
 ## Possible Use Cases
 

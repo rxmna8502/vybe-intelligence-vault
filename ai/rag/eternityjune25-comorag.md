@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/EternityJune25/ComoRAG
-collected_at: '2026-12-16T14:51:54.449431+05:30'
+collected_at: '2026-12-17T11:44:12.634064+05:30'
 published_at: '2026-12-02T08:15:13Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-08-18T09:12:16Z'
 pushed_at: '2025-08-28T14:34:38Z'
 resource_id: github:eternityjune25/comorag
-first_seen: '2026-12-16T14:51:54.449431+05:30'
-last_seen: '2026-12-16T14:51:54.449431+05:30'
-last_checked: '2026-12-16T14:51:54.449431+05:30'
+first_seen: '2026-12-17T11:44:12.634064+05:30'
+last_seen: '2026-12-17T11:44:12.634064+05:30'
+last_checked: '2026-12-17T11:44:12.634064+05:30'
 health_score: 100
 ---
 
@@ -29,8 +29,8 @@ health_score: 100
 ## Summary
 
 * Implements a cognitive-inspired memory-organized architecture (ComoRAG) designed specifically for stateful long narrative reasoning tasks.
-* Leverages advanced memory organization and state management strategies to handle multi-step, context-heavy document and narrative generation pipelines.
-* Architected as a specialized Retrieval-Augmented Generation (RAG) framework presented as an AAAI 2026 poster.
+* Operates as an advanced Retrieval-Augmented Generation (RAG) framework optimized to maintain and track complex, evolving narrative states across extended contexts.
+* Released as an open-source Python repository accepted as a poster presentation at AAAI 2026.
 
 ## Why It Matters
 
@@ -40,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: EternityJune25
 - Stars: 349
-- Forks: 48
+- Forks: 47
 - Language: Python
 - Topics: None
 - Last Updated: 2026-12-02T08:15:13Z

@@ -4,22 +4,22 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/KnowledgeXLab/LeanRAG
-collected_at: '2026-12-16T14:51:59.536368+05:30'
-published_at: '2026-12-11T00:32:46Z'
+collected_at: '2026-12-17T11:44:17.671910+05:30'
+published_at: '2026-12-16T10:34:54Z'
 tags:
 - github-repo
 - python
 - rag
-stars: 266
+stars: 267
 language: Python
 status: active
 archived: false
 created_at: '2025-05-19T09:31:30Z'
 pushed_at: '2026-07-07T06:10:59Z'
 resource_id: github:knowledgexlab/leanrag
-first_seen: '2026-12-16T14:51:59.536368+05:30'
-last_seen: '2026-12-16T14:51:59.536368+05:30'
-last_checked: '2026-12-16T14:51:59.536368+05:30'
+first_seen: '2026-12-17T11:44:17.671910+05:30'
+last_seen: '2026-12-17T11:44:17.671910+05:30'
+last_checked: '2026-12-17T11:44:17.671910+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a knowledge-graph-based Retrieval-Augmented Generation (RAG) framework leveraging semantic aggregation to densify relational context representation.
-* Utilizes a hierarchical retrieval mechanism to optimize multi-hop reasoning and traverse complex knowledge structures efficiently.
-* Employs structured graph topologies to mitigate hallucinations and enhance factual grounding in large language model generation tasks.
+* Implements a knowledge-graph-based Retrieval-Augmented Generation (RAG) framework optimized via semantic aggregation to enhance contextual representation.
+* Utilizes a hierarchical retrieval mechanism to efficiently process and extract multi-scale structural dependencies from complex graph data.
+* Designed for high-performance retrieval and generation pipelines, aimed at mitigating hallucination and improving factual consistency in large language models.
 
 ## Why It Matters
 
@@ -38,11 +38,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: KnowledgeXLab
-- Stars: 266
+- Stars: 267
 - Forks: 28
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-11T00:32:46Z
+- Last Updated: 2026-12-16T10:34:54Z
 - Archived: No
 - Created At: 2025-05-19T09:31:30Z
 - Pushed At: 2026-07-07T06:10:59Z

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vstorm-co/full-stack-ai-agent-template
-collected_at: '2026-12-16T14:50:39.462205+05:30'
+collected_at: '2026-12-17T11:42:57.563466+05:30'
 published_at: '2026-12-16T08:10:42Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-12-19T12:23:15Z'
 pushed_at: '2026-12-16T04:29:38Z'
 resource_id: github:vstorm-co/full-stack-ai-agent-template
-first_seen: '2026-12-16T14:50:39.462205+05:30'
-last_seen: '2026-12-16T14:50:39.462205+05:30'
-last_checked: '2026-12-16T14:50:39.462205+05:30'
+first_seen: '2026-12-17T11:42:57.563466+05:30'
+last_seen: '2026-12-17T11:42:57.563466+05:30'
+last_checked: '2026-12-17T11:42:57.563466+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Combines a FastAPI Python backend with a Next.js/TypeScript frontend, featuring built-in authentication, PostgreSQL persistence, and containerized Docker orchestration.
-* Integrates advanced AI architectures supporting agentic frameworks (CrewAI, LangGraph, Pydantic AI), Retrieval-Augmented Generation (RAG), and real-time streaming via WebSockets.
-* Provides over 20 pre-configured enterprise integrations out-of-the-box to accelerate full-stack AI application deployment.
+* Combines a FastAPI Python backend utilizing CrewAI, LangChain, LangGraph, and Pydantic-AI with a Next.js and TypeScript frontend.
+* Implements full-stack AI infrastructure out-of-the-box, including Retrieval-Augmented Generation (RAG), real-time token streaming via WebSockets, and authentication backed by PostgreSQL.
+* Ships with containerized Docker deployment configurations and over 20 pre-built third-party integrations for rapid production scaffolding.
 
 ## Why It Matters
 

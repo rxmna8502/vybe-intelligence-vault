@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/SecurityClaw/SecurityClaw
-collected_at: '2026-12-16T14:51:34.492332+05:30'
+collected_at: '2026-12-17T11:43:52.676288+05:30'
 published_at: '2026-12-08T23:59:38Z'
 tags:
 - agents
@@ -12,7 +12,6 @@ tags:
 - python
 - rag
 - scripts
-- workflows
 stars: 280
 language: Python
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-03-03T04:38:03Z'
 pushed_at: '2026-10-19T15:39:16Z'
 resource_id: github:securityclaw/securityclaw
-first_seen: '2026-12-16T14:51:34.492332+05:30'
-last_seen: '2026-12-16T14:51:34.492332+05:30'
-last_checked: '2026-12-16T14:51:34.492332+05:30'
+first_seen: '2026-12-17T11:43:52.676288+05:30'
+last_seen: '2026-12-17T11:43:52.676288+05:30'
+last_checked: '2026-12-17T11:43:52.676288+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular, skill-based autonomous SOC agent architecture in Python for real-time threat detection and anomaly validation using LLMs.
-* Integrates with OpenSearch and Elasticsearch data sources to continuously monitor telemetry and execute automated threat hunting workflows.
-* Utilizes Retrieval-Augmented Generation (RAG) to construct and query behavioral memory for contextualized security incident analysis.
+* Implements a modular, skill-based autonomous SOC agent framework in Python designed to continuously monitor OpenSearch and Elasticsearch data streams.
+* Integrates Retrieval-Augmented Generation (RAG) to construct historical behavioral memory for contextual anomaly validation.
+* Utilizes Large Language Models (LLMs) to perform real-time anomaly validation and automate threat hunting operations.
 
 ## Why It Matters
 

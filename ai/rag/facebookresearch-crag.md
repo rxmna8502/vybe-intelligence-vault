@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-16T14:51:29.550573+05:30'
+collected_at: '2026-12-17T11:43:47.616805+05:30'
 published_at: '2026-12-15T05:24:59Z'
 tags:
 - benchmark
-- dataset
 - github-repo
 - jupyter notebook
 - rag
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-16T14:51:29.550573+05:30'
-last_seen: '2026-12-16T14:51:29.550573+05:30'
-last_checked: '2026-12-16T14:51:29.550573+05:30'
+first_seen: '2026-12-17T11:43:47.616805+05:30'
+last_seen: '2026-12-17T11:43:47.616805+05:30'
+last_checked: '2026-12-17T11:43:47.616805+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems to measure factual accuracy and retrieval robustness.
-* Features diverse, web-scale question-answer datasets mapped to complex information-seeking behaviors across multiple domains and entity types.
-* Evaluates pipeline components independently, covering both retriever relevancy and generator hallucination or faithfulness metrics.
+* Implements a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems across diverse knowledge domains.
+* Utilizes realistic and challenging question-answer pairs derived from web search logs to test retriever robustness and generator factual accuracy.
+* Provides standardized evaluation metrics and Jupyter Notebook pipelines to assess LLM performance under various retrieval conditions and hallucination vectors.
 
 ## Why It Matters
 

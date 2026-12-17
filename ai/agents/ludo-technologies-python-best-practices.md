@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ludo-technologies/python-best-practices
-collected_at: '2026-12-16T14:52:54.573891+05:30'
+collected_at: '2026-12-17T11:45:12.747594+05:30'
 published_at: '2026-12-16T03:35:40Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-01-27T17:41:32Z'
 pushed_at: '2026-10-21T02:21:17Z'
 resource_id: github:ludo-technologies/python-best-practices
-first_seen: '2026-12-16T14:52:54.573891+05:30'
-last_seen: '2026-12-16T14:52:54.573891+05:30'
-last_checked: '2026-12-16T14:52:54.573891+05:30'
+first_seen: '2026-12-17T11:45:12.747594+05:30'
+last_seen: '2026-12-17T11:45:12.747594+05:30'
+last_checked: '2026-12-17T11:45:12.747594+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a curated set of Python coding standards and idioms specifically formatted as a skill set for AI coding agents.
-* Enforces deterministic, high-quality code generation by codifying modern Python best practices, design patterns, and architectural guidelines.
-* Integrates directly into AI development workflows to automate adherence to PEP 8, type hinting, and robust error-handling conventions.
+* Provides a curated skill set and rule repository tailored for AI coding agents to generate idiomatic, production-grade Python code.
+* Focuses on enforcing modern Python best practices, standardizing architectural patterns, and minimizing common anti-patterns during automated code generation.
+* Integrates directly into AI agent workflows to serve as a deterministic reference for syntax, type hinting, and project structuring.
 
 ## Why It Matters
 

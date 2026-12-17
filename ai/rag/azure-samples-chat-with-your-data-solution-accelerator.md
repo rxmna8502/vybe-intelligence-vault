@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator
-collected_at: '2026-12-16T14:51:14.498582+05:30'
+collected_at: '2026-12-17T11:43:32.743898+05:30'
 published_at: '2026-12-14T12:09:03Z'
 tags:
 - github-repo
 - openai
 - python
 - rag
-- reddit
 stars: 1186
 language: Python
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2023-06-06T01:40:48Z'
 pushed_at: '2026-12-15T05:43:04Z'
 resource_id: github:azure-samples/chat-with-your-data-solution-accelerator
-first_seen: '2026-12-16T14:51:14.498582+05:30'
-last_seen: '2026-12-16T14:51:14.498582+05:30'
-last_checked: '2026-12-16T14:51:14.498582+05:30'
+first_seen: '2026-12-17T11:43:32.743898+05:30'
+last_seen: '2026-12-17T11:43:32.743898+05:30'
+last_checked: '2026-12-17T11:43:32.743898+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the Retrieval-Augmented Generation (RAG) architectural pattern leveraging Azure AI Search as the vector/hybrid retrieval engine and Azure OpenAI models for contextual LLM generation.
-* Deploys an enterprise-grade chat and Q&A infrastructure adhering to Azure cloud best practices, automated via Azure Developer CLI (`azd`) templates.
-* Provides a production-ready Python solution accelerator designed to handle common enterprise requirements including secure data integration, scalable indexing, and conversational state management.
+* Implements the Retrieval-Augmented Generation (RAG) architecture on Azure utilizing Azure AI Search for context retrieval and Azure OpenAI large language models for generative Q&A.
+* Designed as a production-grade solution accelerator incorporating standard enterprise requirements and best practices for ChatGPT-style applications.
+* Built primarily in Python and packaged as an Azure Developer CLI (`azd`) template for rapid provisioning and deployment.
 
 ## Why It Matters
 
@@ -42,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Azure-Samples
 - Stars: 1186
-- Forks: 652
+- Forks: 651
 - Language: Python
 - Topics: ai-search, azd-templates, azure, azure-openai, openai
 - Last Updated: 2026-12-14T12:09:03Z

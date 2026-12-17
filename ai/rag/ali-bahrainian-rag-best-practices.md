@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-16T14:51:09.434899+05:30'
+collected_at: '2026-12-17T11:43:27.618176+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
+- benchmark
 - github-repo
 - hackernews
 - python
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-16T14:51:09.434899+05:30'
-last_seen: '2026-12-16T14:51:09.434899+05:30'
-last_checked: '2026-12-16T14:51:09.434899+05:30'
+first_seen: '2026-12-17T11:43:27.618176+05:30'
+last_seen: '2026-12-17T11:43:27.618176+05:30'
+last_checked: '2026-12-17T11:43:27.618176+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search, hierarchical indexing, and re-ranking pipelines using Python.
-* Integrates state-of-the-art embedding models and vector database querying strategies to minimize hallucination rates and enhance contextual precision.
-* Provides modular, production-ready code architectures designed for evaluating and scaling large language model retrieval systems.
+* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search, semantic chunking, and re-ranking mechanisms.
+* Utilizes vector databases and embedding models to maximize contextual precision and minimize hallucination rates in LLM generation.
+* Integrates evaluation frameworks to quantitatively assess retrieval relevance, faithfulness, and answer correctness
 
 ## Why It Matters
 

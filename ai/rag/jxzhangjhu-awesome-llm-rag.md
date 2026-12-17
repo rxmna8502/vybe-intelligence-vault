@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/jxzhangjhu/Awesome-LLM-RAG
-collected_at: '2026-12-16T14:51:19.460800+05:30'
+collected_at: '2026-12-17T11:43:37.564534+05:30'
 published_at: '2026-12-15T17:57:32Z'
 tags:
 - github-repo
 - hackernews
-- paper
 - rag
 - unknown
 stars: 1377
@@ -17,11 +16,11 @@ language: Unknown
 status: active
 archived: false
 created_at: '2023-10-26T17:47:05Z'
-pushed_at: '2026-12-13T16:39:10Z'
+pushed_at: '2026-12-16T22:18:18Z'
 resource_id: github:jxzhangjhu/awesome-llm-rag
-first_seen: '2026-12-16T14:51:19.460800+05:30'
-last_seen: '2026-12-16T14:51:19.460800+05:30'
-last_checked: '2026-12-16T14:51:19.460800+05:30'
+first_seen: '2026-12-17T11:43:37.564534+05:30'
+last_seen: '2026-12-17T11:43:37.564534+05:30'
+last_checked: '2026-12-17T11:43:37.564534+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating research papers, frameworks, and tools focused on advanced Retrieval-Augmented Generation (RAG) techniques for Large Language Models.
-* Categorizes resources spanning embedding models, information retrieval algorithms, vector databases, and pipeline optimization strategies.
-* Serves as a centralized knowledge base tracking state-of-the-art methodologies for enhancing LLM grounding and mitigating hallucination via external knowledge integration.
+* Curated collection of advanced Retrieval-Augmented Generation (RAG) research, methodologies, and architectural patterns for Large Language Models.
+* Comprehensive resource covering state-of-the-art embedding models, vector databases, and retrieval optimization techniques.
+* Structured repository tracking cutting-edge developments in reducing LLM hallucination and enhancing knowledge-intensive generation tasks.
 
 ## Why It Matters
 
@@ -41,13 +40,13 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: jxzhangjhu
 - Stars: 1377
-- Forks: 126
+- Forks: 129
 - Language: Unknown
 - Topics: embeddings, large-language-models, llm, rag, rag-embeddings, retrieval-augmented-generation, retrieval-information
 - Last Updated: 2026-12-15T17:57:32Z
 - Archived: No
 - Created At: 2023-10-26T17:47:05Z
-- Pushed At: 2026-12-13T16:39:10Z
+- Pushed At: 2026-12-16T22:18:18Z
 
 ## Possible Use Cases
 

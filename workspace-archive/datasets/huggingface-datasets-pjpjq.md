@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: pjpjq/blofin-oi-data (Likes: 2, Downloads: 2415138)
+Trending Hugging Face dataset: pjpjq/blofin-oi-data (Likes: 2, Downloads: 3131819)
 
 ## Use Cases
 

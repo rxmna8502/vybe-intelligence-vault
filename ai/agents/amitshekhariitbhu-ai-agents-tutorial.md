@@ -4,24 +4,25 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/amitshekhariitbhu/ai-agents-tutorial
-collected_at: '2026-12-16T14:52:19.529684+05:30'
+collected_at: '2026-12-17T11:44:37.720700+05:30'
 published_at: '2026-12-07T04:10:45Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - unknown
+- workflows
 stars: 235
 language: Unknown
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-07-02T04:58:22Z'
-pushed_at: '2026-12-16T02:01:40Z'
+pushed_at: '2026-12-17T02:11:03Z'
 resource_id: github:amitshekhariitbhu/ai-agents-tutorial
-first_seen: '2026-12-16T14:52:19.529684+05:30'
-last_seen: '2026-12-16T14:52:19.529684+05:30'
-last_checked: '2026-12-16T14:52:19.529684+05:30'
+first_seen: '2026-12-17T11:44:37.720700+05:30'
+last_seen: '2026-12-17T11:44:37.720700+05:30'
+last_checked: '2026-12-17T11:44:37.720700+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, step-by-step curriculum covering foundational AI agent concepts ranging from basic function calling to autonomous agent loops.
-* Implements advanced architectural patterns including multi-agent systems, complex orchestration frameworks, and harness engineering.
-* Includes dedicated methodologies and tooling focused on systematic agent evaluation and performance assessment.
+* Comprehensive educational curriculum covering foundational AI agent primitives, starting from basic function/tool calling up to autonomous agent execution loops.
+* Advanced architectural implementations focusing on multi-agent systems, complex orchestration patterns, and workflow coordination.
+* Dedicated focus on harnessing engineering principles and systematic agent evaluation methodologies to measure performance and reliability.
 
 ## Why It Matters
 
@@ -48,7 +49,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-07-02T04:58:22Z
-- Pushed At: 2026-12-16T02:01:40Z
+- Pushed At: 2026-12-17T02:11:03Z
 
 ## Possible Use Cases
 

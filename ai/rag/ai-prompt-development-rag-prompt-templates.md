@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AI-Prompt-Development/rag-prompt-templates
-collected_at: '2026-12-16T14:50:44.401727+05:30'
+collected_at: '2026-12-17T11:43:02.613595+05:30'
 published_at: '2026-12-15T18:03:43Z'
 tags:
 - github-repo
 - rag
 - unknown
-- workflows
 stars: 22
 language: Unknown
 status: active
@@ -18,9 +17,9 @@ archived: false
 created_at: '2026-12-02T13:13:18Z'
 pushed_at: '2026-12-02T13:13:33Z'
 resource_id: github:ai-prompt-development/rag-prompt-templates
-first_seen: '2026-12-16T14:50:44.401727+05:30'
-last_seen: '2026-12-16T14:50:44.401727+05:30'
-last_checked: '2026-12-16T14:50:44.401727+05:30'
+first_seen: '2026-12-17T11:43:02.613595+05:30'
+last_seen: '2026-12-17T11:43:02.613595+05:30'
+last_checked: '2026-12-17T11:43:02.613595+05:30'
 health_score: 100
 ---
 
@@ -28,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-ready Retrieval-Augmented Generation (RAG) prompt templates optimized for zero-hallucination and verifiable grounded answers.
-* Designed for document question-answering workflows leveraging underlying vector search and information retrieval systems.
-* Implements strict constraint prompting to force Large Language Models to restrict outputs exclusively to provided context sources.
+* Provides production-ready prompt templates specifically optimized for Retrieval-Augmented Generation (RAG) pipelines to enforce grounded, context-dependent answers.
+* Implements strict constraint mechanisms within prompts to eliminate out-of-context hallucinations during document Q&A tasks.
+* Designed for integration with vector search systems and large language models to standardize contextual response generation.
 
 ## Why It Matters
 

@@ -4,24 +4,25 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/scaleapi/rsi-benchmark
-collected_at: '2026-12-13T01:23:28.303254+05:30'
-published_at: '2026-12-11T08:02:34Z'
+collected_at: '2026-12-17T11:45:27.832251+05:30'
+published_at: '2026-12-17T05:59:26Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - python
-stars: 168
+- workflows
+stars: 167
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2026-07-30T14:53:49Z'
-pushed_at: '2026-12-01T21:48:53Z'
+pushed_at: '2026-12-16T19:42:25Z'
 resource_id: github:scaleapi/rsi-benchmark
-first_seen: '2026-12-13T01:23:28.303254+05:30'
-last_seen: '2026-12-13T01:23:28.303254+05:30'
-last_checked: '2026-12-13T01:23:28.303254+05:30'
+first_seen: '2026-12-17T11:45:27.832251+05:30'
+last_seen: '2026-12-17T11:45:27.832251+05:30'
+last_checked: '2026-12-17T11:45:27.832251+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates autonomous AI agent capabilities specifically required to advance recursive self-improvement and AI research and development (R&D).
-* Implements a rigorous benchmarking framework designed to test advanced algorithmic generation, experimentation, and optimization skills.
-* Maintained by Scale AI as an ongoing initiative to track and measure the frontier of automated AI researcher competencies.
+* Evaluates AI agents on their capability to autonomously execute and advance complex AI research and development (R&D) tasks.
+* Implements rigorous benchmarking frameworks in Python to measure iterative self-improvement and algorithmic innovation in automated systems.
+* Tracks specialized metrics focused on the upper bounds of agentic reasoning, code synthesis, and experimental design within machine learning workflows.
 
 ## Why It Matters
 
@@ -40,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: scaleapi
-- Stars: 168
-- Forks: 70
+- Stars: 167
+- Forks: 72
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-11T08:02:34Z
+- Last Updated: 2026-12-17T05:59:26Z
 - License: MIT
 - Archived: No
 - Created At: 2026-07-30T14:53:49Z
-- Pushed At: 2026-12-01T21:48:53Z
+- Pushed At: 2026-12-16T19:42:25Z
 
 ## Possible Use Cases
 

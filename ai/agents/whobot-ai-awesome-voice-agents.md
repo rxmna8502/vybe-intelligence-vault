@@ -4,11 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/whobot-ai/awesome-voice-agents
-collected_at: '2026-12-13T14:19:29.433093+05:30'
+collected_at: '2026-12-17T11:45:02.732154+05:30'
 published_at: '2026-12-07T09:53:56Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - unknown
 stars: 79
 language: Unknown
@@ -18,9 +19,9 @@ archived: false
 created_at: '2025-11-03T02:20:30Z'
 pushed_at: '2026-11-01T03:16:27Z'
 resource_id: github:whobot-ai/awesome-voice-agents
-first_seen: '2026-12-13T14:19:29.433093+05:30'
-last_seen: '2026-12-13T14:19:29.433093+05:30'
-last_checked: '2026-12-13T14:19:29.433093+05:30'
+first_seen: '2026-12-17T11:45:02.732154+05:30'
+last_seen: '2026-12-17T11:45:02.732154+05:30'
+last_checked: '2026-12-17T11:45:02.732154+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive collection of frameworks, tools, and best practices for developing real-time conversational voice AI agents.
-* Covers critical audio pipeline components including Speech-to-Text (STT), Text-to-Speech (TTS), and Voice Activity Detection (VAD).
-* Includes specialized resources for advanced audio capabilities such as voice cloning, voice conversion, and real-time voice synthesis.
+* Curated repository aggregating open-source frameworks, software development kits, and tooling for building real-time conversational voice AI agents.
+* Comprehensive categorization of core pipeline components, including Speech-to-Text (STT), Text-to-Speech (TTS), Voice Activity Detection (VAD), and voice cloning models.
+* Technical resource directory for architectural best practices, low-latency audio streaming pipelines, and multi-modal voice assistant integration.
 
 ## Why It Matters
 
@@ -40,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: whobot-ai
 - Stars: 79
-- Forks: 131
+- Forks: 135
 - Language: Unknown
 - Topics: agents, realtime-chat, stt, tts, vad, voice-activity-detection, voice-agents, voice-assistant, voice-cloning, voice-conversion, voice-recognition, voice-synthesis
 - Last Updated: 2026-12-07T09:53:56Z

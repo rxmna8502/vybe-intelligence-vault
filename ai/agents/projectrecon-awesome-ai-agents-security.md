@@ -4,13 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ProjectRecon/awesome-ai-agents-security
-collected_at: '2026-12-14T09:29:53.952970+05:30'
-published_at: '2026-12-09T21:55:02Z'
+collected_at: '2026-12-17T11:45:32.764005+05:30'
+published_at: '2026-12-15T00:49:13Z'
 tags:
 - agents
 - github-repo
 - unknown
-stars: 83
+stars: 84
 language: Unknown
 status: active
 license: NOASSERTION
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-12-08T07:58:57Z'
 pushed_at: '2026-06-12T10:52:03Z'
 resource_id: github:projectrecon/awesome-ai-agents-security
-first_seen: '2026-12-14T09:29:53.952970+05:30'
-last_seen: '2026-12-14T09:29:53.952970+05:30'
-last_checked: '2026-12-14T09:29:53.952970+05:30'
+first_seen: '2026-12-17T11:45:32.764005+05:30'
+last_seen: '2026-12-17T11:45:32.764005+05:30'
+last_checked: '2026-12-17T11:45:32.764005+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive security taxonomy and resource map specifically targeting autonomous AI agent architectures and generative LLM ecosystems.
-* Categorizes defensive tooling across runtime protection, guardrails, input sandboxing, static analysis, and vulnerability scanners.
-* Compiles offensive security vectors including multi-turn prompt injection, jailbreaking mechanics, and LLM-specific red-teaming methodologies.
+* Curates a comprehensive directory of security tools, frameworks, and resources specifically targeting autonomous AI agents and LLM architectures.
+* Categorizes critical threat vectors including prompt injection, jailbreaking, runtime vulnerabilities, and insecure agentic tool execution.
+* Serves as an open-source knowledge base for LLMOps security, emphasizing guardrails, sandboxing, static analysis, and red-teaming methodologies.
 
 ## Why It Matters
 
@@ -39,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ProjectRecon
-- Stars: 83
-- Forks: 189
+- Stars: 84
+- Forks: 193
 - Language: Unknown
 - Topics: ai-agents, ai-security, autonomous-agents, awesome, awesome-list, cybersecurity, generative-ai, guardrails, jailbreak, large-language-models, llm, llm-ops, llm-security, prompt-injection, red-teaming, runtime-protection, sandboxing, secure-ai, static-analysis, vulnerability-scanners
-- Last Updated: 2026-12-09T21:55:02Z
+- Last Updated: 2026-12-15T00:49:13Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-12-08T07:58:57Z

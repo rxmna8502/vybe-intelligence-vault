@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: linxy/USDT-M_Perpetual_Futures (Likes: 8, Downloads: 2835017)
+Trending Hugging Face dataset: linxy/USDT-M_Perpetual_Futures (Likes: 8, Downloads: 3224146)
 
 ## Use Cases
 

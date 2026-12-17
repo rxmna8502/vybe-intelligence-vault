@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/duanyytop/agents-radar
-collected_at: '2026-12-16T14:52:04.509637+05:30'
-published_at: '2026-12-16T03:24:46Z'
+collected_at: '2026-12-17T11:44:22.604986+05:30'
+published_at: '2026-12-17T00:55:44Z'
 tags:
 - agents
 - github-repo
@@ -14,17 +14,17 @@ tags:
 - scripts
 - typescript
 - workflows
-stars: 1175
+stars: 1176
 language: TypeScript
 status: active
 license: MIT
 archived: false
 created_at: '2026-02-23T03:22:26Z'
-pushed_at: '2026-12-15T16:17:41Z'
+pushed_at: '2026-12-17T02:52:27Z'
 resource_id: github:duanyytop/agents-radar
-first_seen: '2026-12-16T14:52:04.509637+05:30'
-last_seen: '2026-12-16T14:52:04.509637+05:30'
-last_checked: '2026-12-16T14:52:04.509637+05:30'
+first_seen: '2026-12-17T11:44:22.604986+05:30'
+last_seen: '2026-12-17T11:44:22.604986+05:30'
+last_checked: '2026-12-17T11:44:22.604986+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Automated daily AI ecosystem aggregation pipeline pulling data concurrently from 10 distinct industry sources, including GitHub, ArXiv, Hacker News, HuggingFace, and Product Hunt.
-* Implements bilingual (ZH/EN) automated report generation and publishing workflows orchestrated natively via GitHub Actions.
-* Built entirely in TypeScript to ingest, parse, and structure multi-platform technical intelligence into unified daily digests.
+* Aggregates daily AI ecosystem data across 10 distinct developer and research platforms, including GitHub, ArXiv, Hacker News, and Hugging Face.
+* Automates content processing and bilingual (ZH/EN) report generation utilizing GitHub Actions workflows.
+* Implemented in TypeScript to track emerging trends, repositories, and models within the autonomous agents landscape.
 
 ## Why It Matters
 
@@ -43,15 +43,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: duanyytop
-- Stars: 1175
+- Stars: 1176
 - Forks: 226
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-16T03:24:46Z
+- Last Updated: 2026-12-17T00:55:44Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-23T03:22:26Z
-- Pushed At: 2026-12-15T16:17:41Z
+- Pushed At: 2026-12-17T02:52:27Z
 
 ## Possible Use Cases
 

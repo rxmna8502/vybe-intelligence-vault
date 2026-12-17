@@ -4,25 +4,25 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/slavakurilyak/awesome-ai-agents
-collected_at: '2026-12-13T14:19:39.459336+05:30'
-published_at: '2026-12-13T05:57:32Z'
+collected_at: '2026-12-17T11:45:12.718501+05:30'
+published_at: '2026-12-16T04:01:32Z'
 tags:
 - agents
 - github-repo
 - go
-- hackernews
+- scripts
 - workflows
-stars: 3098
+stars: 3103
 language: Go
 status: active
 license: MIT
 archived: false
 created_at: '2024-01-15T12:48:42Z'
-pushed_at: '2026-12-11T11:16:43Z'
+pushed_at: '2026-12-15T08:14:04Z'
 resource_id: github:slavakurilyak/awesome-ai-agents
-first_seen: '2026-12-13T14:19:39.459336+05:30'
-last_seen: '2026-12-13T14:19:39.459336+05:30'
-last_checked: '2026-12-13T14:19:39.459336+05:30'
+first_seen: '2026-12-17T11:45:12.718501+05:30'
+last_seen: '2026-12-17T11:45:12.718501+05:30'
+last_checked: '2026-12-17T11:45:12.718501+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository containing over 300 technical resources, frameworks, and tools dedicated to agentic artificial intelligence systems.
-* Categorizes complex autonomous agent architectures, multi-agent communication protocols, and execution environments.
-* Serves as an open-source knowledge base for developers building and deploying goal-directed LLM workflows.
+* Curates a comprehensive directory of over 300 agentic AI resources, frameworks, and tools.
+* Aggregates state-of-the-art repositories and research dedicated to autonomous AI agent architectures.
+* Serves as a centralized reference for developers building workflow automation and multi-agent systems.
 
 ## Why It Matters
 
@@ -41,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: slavakurilyak
-- Stars: 3098
-- Forks: 828
+- Stars: 3103
+- Forks: 844
 - Language: Go
 - Topics: agent, agentic, agents
-- Last Updated: 2026-12-13T05:57:32Z
+- Last Updated: 2026-12-16T04:01:32Z
 - License: MIT
 - Archived: No
 - Created At: 2024-01-15T12:48:42Z
-- Pushed At: 2026-12-11T11:16:43Z
+- Pushed At: 2026-12-15T08:14:04Z
 
 ## Possible Use Cases
 

@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bakrianoo/mini-rag
-collected_at: '2026-12-16T14:51:44.516150+05:30'
+collected_at: '2026-12-17T11:44:02.638415+05:30'
 published_at: '2026-12-16T07:55:17Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 784
 language: Python
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-02-27T13:39:48Z'
 pushed_at: '2025-08-15T05:41:12Z'
 resource_id: github:bakrianoo/mini-rag
-first_seen: '2026-12-16T14:51:44.516150+05:30'
-last_seen: '2026-12-16T14:51:44.516150+05:30'
-last_checked: '2026-12-16T14:51:44.516150+05:30'
+first_seen: '2026-12-17T11:44:02.638415+05:30'
+last_seen: '2026-12-17T11:44:02.638415+05:30'
+last_checked: '2026-12-17T11:44:02.638415+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a step-by-step educational pipeline for constructing production-ready Retrieval-Augmented Generation (RAG) applications using Python.
-* Exposes system functionality through a FastAPI backend designed for scalable microservice integration.
-* Containerizes the application stack with Docker to ensure reproducible deployments and environment consistency.
+* Implements an educational, step-by-step architecture for building production-ready Retrieval-Augmented Generation (RAG) pipelines in Python.
+* Exposes system functionality through a FastAPI backend designed for scalable GenAI application deployment.
+* Containerizes the entire workflow using Docker to ensure reproducible and isolated environments.
 
 ## Why It Matters
 

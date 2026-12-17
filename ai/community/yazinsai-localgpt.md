@@ -14,13 +14,14 @@ tags:
 - hackernews
 - llm
 - openai
-status: active
+status: inactive
 resource_id: github:yazinsai/localgpt
 first_seen: '2026-12-16T14:49:29.165440+05:30'
 last_seen: '2026-12-16T14:49:29.165440+05:30'
 last_checked: '2026-12-16T14:49:29.165440+05:30'
 health_score: 100
 ---
+
 
 # Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server
 

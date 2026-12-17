@@ -13,13 +13,14 @@ collected_at: '2026-12-16T14:49:28.968101+05:30'
 tags:
 - hackernews
 - llm
-status: active
+status: inactive
 resource_id: hackernews:go-contributions-in-the-llm-era
 first_seen: '2026-12-16T01:11:58.266199+05:30'
 last_seen: '2026-12-16T14:49:28.968101+05:30'
 last_checked: '2026-12-16T14:49:28.968101+05:30'
 health_score: 100
 ---
+
 
 # Go Contributions in the LLM Era
 

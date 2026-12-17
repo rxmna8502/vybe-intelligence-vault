@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/aws-samples/amazon-bedrock-samples
-collected_at: '2026-12-16T14:51:04.620354+05:30'
+collected_at: '2026-12-17T11:43:22.773405+05:30'
 published_at: '2026-12-13T09:21:33Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-07-05T18:23:34Z'
 pushed_at: '2026-11-20T20:14:55Z'
 resource_id: github:aws-samples/amazon-bedrock-samples
-first_seen: '2026-12-16T14:51:04.620354+05:30'
-last_seen: '2026-12-16T14:51:04.620354+05:30'
-last_checked: '2026-12-16T14:51:04.620354+05:30'
+first_seen: '2026-12-17T11:43:22.773405+05:30'
+last_seen: '2026-12-17T11:43:22.773405+05:30'
+last_checked: '2026-12-17T11:43:22.773405+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides comprehensive Jupyter Notebook implementations and code examples for integrating and utilizing foundational models via the Amazon Bedrock service.
-* Features reference architectures and patterns for implementing Retrieval-Augmented Generation (RAG), embedding generation, and knowledge bases using various LLMs.
-* Demonstrates integration workflows with popular orchestration frameworks like LangChain across multiple modalities and available model providers.
+* Provides implementation examples and code notebooks for integrating and utilizing Amazon Bedrock foundational models across various modalities.
+* Includes reference architectures and pipelines for Retrieval-Augmented Generation (RAG) leveraging vector embeddings, knowledge bases, and LangChain.
+* Demonstrates orchestration patterns and API usage for specialized AWS-native generative AI workflows using models such as Amazon Titan.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: aws-samples
 - Stars: 1546
-- Forks: 757
+- Forks: 758
 - Language: Jupyter Notebook
 - Topics: amazon-bedrock, amazon-titan, bedrock, embeddings, generative-ai, knowledge-base, langchain, rag
 - Last Updated: 2026-12-13T09:21:33Z

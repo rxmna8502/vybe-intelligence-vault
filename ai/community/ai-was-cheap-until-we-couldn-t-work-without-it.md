@@ -13,13 +13,14 @@ collected_at: '2026-12-16T14:49:29.098761+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:ai-was-cheap-until-we-couldn-t-work-without-it
 first_seen: '2026-12-16T14:49:29.098761+05:30'
 last_seen: '2026-12-16T14:49:29.098761+05:30'
 last_checked: '2026-12-16T14:49:29.098761+05:30'
 health_score: 100
 ---
+
 
 # AI was cheap until we couldn't work without it
 
