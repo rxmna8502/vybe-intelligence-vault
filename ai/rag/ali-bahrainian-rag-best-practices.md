@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-17T11:43:27.618176+05:30'
+collected_at: '2026-12-18T02:15:44.362993+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-17T11:43:27.618176+05:30'
-last_seen: '2026-12-17T11:43:27.618176+05:30'
-last_checked: '2026-12-17T11:43:27.618176+05:30'
+first_seen: '2026-12-18T02:15:44.362993+05:30'
+last_seen: '2026-12-18T02:15:44.362993+05:30'
+last_checked: '2026-12-18T02:15:44.362993+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search, semantic chunking, and re-ranking mechanisms.
-* Utilizes vector databases and embedding models to maximize contextual precision and minimize hallucination rates in LLM generation.
-* Integrates evaluation frameworks to quantitatively assess retrieval relevance, faithfulness, and answer correctness
+* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search, semantic chunking, and re-ranking mechanisms to minimize hallucination rates.
+* Utilizes Python-based vector database integrations and embedding pipelines to benchmark retrieval latency and context precision.
+* Provides modular architectural patterns for query expansion, contextual compression, and evaluation metrics tailored for production LLM deployments.
 
 ## Why It Matters
 

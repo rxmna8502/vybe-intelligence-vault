@@ -4,11 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vonzosten/awesome-LangGraph
-collected_at: '2026-12-17T20:51:25.520047+05:30'
+collected_at: '2026-12-18T02:18:39.540648+05:30'
 published_at: '2026-12-12T14:32:49Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - javascript
 - workflows
 stars: 2050
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-11-02T15:54:00Z'
 pushed_at: '2026-10-15T14:52:47Z'
 resource_id: github:vonzosten/awesome-langgraph
-first_seen: '2026-12-17T20:51:25.520047+05:30'
-last_seen: '2026-12-17T20:51:25.520047+05:30'
-last_checked: '2026-12-17T20:51:25.520047+05:30'
+first_seen: '2026-12-18T02:18:39.540648+05:30'
+last_seen: '2026-12-18T02:18:39.540648+05:30'
+last_checked: '2026-12-18T02:18:39.540648+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated directory indexing the LangChain and LangGraph ecosystem, encompassing core architectural concepts, developer tools, and deployment templates.
-* Specialized resource tailored for building and scaling stateful, multi-agent Large Language Model applications.
-* Community-driven repository capturing implementation guides, boilerplate code, and integration patterns for advanced agentic workflows.
+* Curated ecosystem index for LangChain and LangGraph focusing on Large Language Model (LLM) and multi-agent application development.
+* Comprehensive compilation of technical resources including core architectural concepts, production-ready templates, and development tools.
+* Open-source reference repository tracking community-driven guides and implementations for stateful, graph-based agent workflows.
 
 ## Why It Matters
 
@@ -41,7 +42,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: vonzosten
 - Stars: 2050
-- Forks: 324
+- Forks: 325
 - Language: JavaScript
 - Topics: ai, awesome, awesome-list, langchain, langgraph, llm, llm-agents
 - Last Updated: 2026-12-12T14:32:49Z

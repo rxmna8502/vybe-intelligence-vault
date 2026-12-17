@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/WenyuChiou/awesome-agentic-ai-zh
-collected_at: '2026-12-17T11:44:57.742122+05:30'
-published_at: '2026-12-17T06:06:37Z'
+collected_at: '2026-12-18T02:17:14.411025+05:30'
+published_at: '2026-12-17T15:03:50Z'
 tags:
 - agents
 - anthropic
@@ -14,17 +14,17 @@ tags:
 - python
 - rag
 - workflows
-stars: 9295
+stars: 9296
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2026-05-04T22:18:51Z'
-pushed_at: '2026-12-17T06:01:15Z'
+pushed_at: '2026-12-17T12:18:29Z'
 resource_id: github:wenyuchiou/awesome-agentic-ai-zh
-first_seen: '2026-12-17T11:44:57.742122+05:30'
-last_seen: '2026-12-17T11:44:57.742122+05:30'
-last_checked: '2026-12-17T11:44:57.742122+05:30'
+first_seen: '2026-12-18T02:17:14.411025+05:30'
+last_seen: '2026-12-18T02:17:14.411025+05:30'
+last_checked: '2026-12-18T02:17:14.411025+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a trilingual (Traditional Chinese, English, Simplified Chinese) comprehensive learning roadmap spanning foundational LLMs, agentic workflows, and complex multi-agent architectures.
-* Curates over 240 technical resources alongside practical, Python-based hands-on examples focusing on modern tooling like Model Context Protocol (MCP) and CLI integrations.
-* Focuses on advanced agentic paradigms including prompt engineering, Retrieval-Augmented Generation (RAG), and autonomous agent execution loops.
+* Provides a trilingual (Traditional Chinese, English, Simplified Chinese) learning roadmap spanning foundational LLMs to advanced multi-agent systems with over 240 curated resources.
+* Features hands-on implementations covering core agentic workflow patterns, Retrieval-Augmented Generation (RAG), and prompt engineering techniques.
+* Integrates modern ecosystem standards and tooling, including the Model Context Protocol (MCP), CLI interfaces, and Claude-specific capabilities.
 
 ## Why It Matters
 
@@ -43,15 +43,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: WenyuChiou
-- Stars: 9295
+- Stars: 9296
 - Forks: 1144
 - Language: Python
 - Topics: agentic-ai, agentic-workflows, ai-agent, ai-agents, awesome-list, chinese-llm, claude-code, claude-skills, cli, learning-roadmap, llm, llm-agents, mcp, model-context-protocol, multi-agent-systems, prompt-engineering, rag, trilingual, tutorial
-- Last Updated: 2026-12-17T06:06:37Z
+- Last Updated: 2026-12-17T15:03:50Z
 - License: MIT
 - Archived: No
 - Created At: 2026-05-04T22:18:51Z
-- Pushed At: 2026-12-17T06:01:15Z
+- Pushed At: 2026-12-17T12:18:29Z
 
 ## Possible Use Cases
 

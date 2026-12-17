@@ -4,12 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/The-Swarm-Corporation/Multi-Agent-Template-App
-collected_at: '2026-12-17T20:51:45.662984+05:30'
+collected_at: '2026-12-18T02:18:59.641112+05:30'
 published_at: '2026-11-03T10:01:53Z'
 tags:
 - agents
 - github-repo
 - shell
+- workflows
 stars: 49
 language: Shell
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-06-06T03:06:47Z'
 pushed_at: '2025-12-08T06:12:42Z'
 resource_id: github:the-swarm-corporation/multi-agent-template-app
-first_seen: '2026-12-17T20:51:45.662984+05:30'
-last_seen: '2026-12-17T20:51:45.662984+05:30'
-last_checked: '2026-12-17T20:51:45.662984+05:30'
+first_seen: '2026-12-18T02:18:59.641112+05:30'
+last_seen: '2026-12-18T02:18:59.641112+05:30'
+last_checked: '2026-12-18T02:18:59.641112+05:30'
 health_score: 100
 ---
 
@@ -28,8 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a streamlined, high-performance boilerplate for rapidly deploying multi-agent AI applications and frameworks.
-* Integrates seamlessly with prominent agentic and LLM ecosystems, including AutoGen, CrewAI, LangChain, and
+* Provides a minimalist, high-performance boilerplate for rapidly bootstrapping multi-agent applications and agentic workflows.
+* Integrates prominent agent frameworks, LLM libraries, and model ecosystems including AutoGen, CrewAI, LangChain, and Hugging Face Transformers.
+* Includes built-in tooling for agent operations (AgentOps), testing, and orchestration of distributed swarms.
 
 ## Why It Matters
 

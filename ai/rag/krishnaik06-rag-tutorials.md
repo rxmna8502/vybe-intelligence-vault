@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/RAG-Tutorials
-collected_at: '2026-12-17T20:47:50.324824+05:30'
+collected_at: '2026-12-18T02:15:04.253602+05:30'
 published_at: '2026-12-13T16:24:35Z'
 tags:
 - github-repo
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-09-03T03:41:25Z'
 pushed_at: '2026-04-03T17:43:05Z'
 resource_id: github:krishnaik06/rag-tutorials
-first_seen: '2026-12-17T20:47:50.324824+05:30'
-last_seen: '2026-12-17T20:47:50.324824+05:30'
-last_checked: '2026-12-17T20:47:50.324824+05:30'
+first_seen: '2026-12-18T02:15:04.253602+05:30'
+last_seen: '2026-12-18T02:15:04.253602+05:30'
+last_checked: '2026-12-18T02:15:04.253602+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides hands-on Jupyter notebooks implementing Retrieval-Augmented Generation (RAG) pipelines using Python.
-* Demonstrates integration workflows for vector databases, document loaders, and Large Language Models (LLMs).
-* Serves as an educational codebase for querying external data sources to enhance LLM context generation.
+* Implements end-to-end Retrieval-Augmented Generation (RAG) pipelines utilizing Jupyter Notebooks for hands-on experimentation.
+* Demonstrates integration workflows between large language models and external knowledge bases for context-aware generation.
+* Focuses on practical text embedding, vector database storage, and retrieval mechanisms using Python-based data science stacks.
 
 ## Why It Matters
 

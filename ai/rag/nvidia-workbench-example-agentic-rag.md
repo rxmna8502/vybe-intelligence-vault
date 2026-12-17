@@ -4,10 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NVIDIA/workbench-example-agentic-rag
-collected_at: '2026-12-17T20:48:20.420381+05:30'
-published_at: '2026-12-10T08:56:36Z'
+collected_at: '2026-12-18T02:15:34.393504+05:30'
+published_at: '2026-12-17T16:46:44Z'
 tags:
 - agents
+- benchmark
 - github-repo
 - jupyter notebook
 - rag
@@ -16,13 +17,13 @@ stars: 177
 language: Jupyter Notebook
 status: active
 license: Apache-2.0
-archived: false
+archived: true
 created_at: '2024-08-14T17:08:04Z'
-pushed_at: '2026-06-11T22:51:59Z'
+pushed_at: '2026-12-17T16:46:21Z'
 resource_id: github:nvidia/workbench-example-agentic-rag
-first_seen: '2026-12-17T20:48:20.420381+05:30'
-last_seen: '2026-12-17T20:48:20.420381+05:30'
-last_checked: '2026-12-17T20:48:20.420381+05:30'
+first_seen: '2026-12-18T02:15:34.393504+05:30'
+last_seen: '2026-12-18T02:15:34.393504+05:30'
+last_checked: '2026-12-18T02:15:34.393504+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an Agentic Retrieval-Augmented Generation (RAG) pipeline designed for execution within the NVIDIA AI Workbench development environment.
-* Utilizes Jupyter Notebooks to orchestrate intelligent agent workflows, combining dynamic query routing, retrieval, and synthesis mechanisms.
-* Integrates NVIDIA's software ecosystem primitives to streamline the deployment and testing of agentic LLM applications.
+* Implements an agentic Retrieval-Augmented Generation (RAG) architecture natively containerized and configured for NVIDIA AI Workbench execution.
+* Leverages Jupyter Notebook environments for interactive orchestration, evaluation, and visualization of multi-step autonomous agent workflows.
+* Integrates NVIDIA-optimized AI components to streamline context retrieval, tool invocation, and large language model response generation.
 
 ## Why It Matters
 
@@ -45,11 +46,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 231
 - Language: Jupyter Notebook
 - Topics: None
-- Last Updated: 2026-12-10T08:56:36Z
+- Last Updated: 2026-12-17T16:46:44Z
 - License: Apache-2.0
-- Archived: No
+- Archived: Yes
 - Created At: 2024-08-14T17:08:04Z
-- Pushed At: 2026-06-11T22:51:59Z
+- Pushed At: 2026-12-17T16:46:21Z
 
 ## Possible Use Cases
 

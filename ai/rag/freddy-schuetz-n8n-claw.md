@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/freddy-schuetz/n8n-claw
-collected_at: '2026-12-17T11:45:52.755190+05:30'
+collected_at: '2026-12-18T02:18:09.528518+05:30'
 published_at: '2026-12-14T13:43:30Z'
 tags:
 - agents
 - github-repo
 - rag
-- scripts
 - shell
 - workflows
 stars: 566
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-02-28T18:13:35Z'
 pushed_at: '2026-11-17T05:40:58Z'
 resource_id: github:freddy-schuetz/n8n-claw
-first_seen: '2026-12-17T11:45:52.755190+05:30'
-last_seen: '2026-12-17T11:45:52.755190+05:30'
-last_checked: '2026-12-17T11:45:52.755190+05:30'
+first_seen: '2026-12-18T02:18:09.528518+05:30'
+last_seen: '2026-12-18T02:18:09.528518+05:30'
+last_checked: '2026-12-18T02:18:09.528518+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a self-hosted, autonomous multi-agent architecture entirely within n8n, featuring expert agents capable of delegating tasks to specialized sub-agents.
-* Integrates adaptive Retrieval-Augmented Generation (RAG) for persistent memory management alongside Model Context Protocol (MCP) templates for extensible agent skills.
-* Leverages advanced tooling including Crawl4AI for media understanding and scraping, SearXNG for search capabilities, and Supabase for backend data persistence.
+* Implements an autonomous AI agent framework natively within n8n, utilizing adaptive RAG-powered memory and Supabase for persistent context.
+* Integrates Model Context Protocol (MCP) templates for extensible tool execution and Crawl4AI/SearXNG engines for dynamic web data retrieval and media understanding.
+* Features a multi-agent architecture supporting expert agents with delegated sub-agents and proactive task management via automated setup scripts.
 
 ## Why It Matters
 

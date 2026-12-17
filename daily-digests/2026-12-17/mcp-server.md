@@ -1,19 +1,30 @@
 ---
-title: "openfacet/mcp-server"
-content_type: "repo"
-engine: "v2"
-category: "Tooling"
-tech_stack: ["JavaScript", "Model Context Protocol (MCP)", "Node.js", "Cloudflare Workers", "HTTP", "JSON-RPC"]
+title: openfacet/mcp-server
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-17
+tech_stack:
+- JavaScript
+- Model Context Protocol (MCP)
+- Node.js
+- Cloudflare Workers
+- HTTP
+- JSON-RPC
 quality_score: 8
 rag_relevance: 6
-deployment_complexity: "Medium"
-tags: ["diamond pricing", "real-time analytics", "MCP server", "market data", "interpolation algorithms"]
-source: "https://github.com/openfacet/mcp-server"
+deployment_complexity: Medium
+tags:
+- diamond pricing
+- real-time analytics
+- MCP server
+- market data
+- interpolation algorithms
+source: https://github.com/openfacet/mcp-server
 stars: 2
-language: "JavaScript"
-last_updated: "2026-08-08T03:24:30Z"
-discovered_at: "2026-08-08T03:28:07Z"
-evaluated_by: "mistral-small-latest"
+language: JavaScript
+last_updated: '2026-08-08T03:24:30Z'
+discovered_at: '2026-08-08T03:28:07Z'
+evaluated_by: mistral-small-latest
 ---
 
 ## Summary

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/The-Swarm-Corporation/Multi-Agent-RAG-Template
-collected_at: '2026-12-17T20:51:45.670616+05:30'
+collected_at: '2026-12-18T02:18:59.703890+05:30'
 published_at: '2026-12-11T18:37:07Z'
 tags:
 - agents
@@ -22,9 +22,9 @@ archived: false
 created_at: '2024-11-11T19:34:21Z'
 pushed_at: '2025-01-13T21:43:05Z'
 resource_id: github:the-swarm-corporation/multi-agent-rag-template
-first_seen: '2026-12-17T20:51:45.670616+05:30'
-last_seen: '2026-12-17T20:51:45.670616+05:30'
-last_checked: '2026-12-17T20:51:45.670616+05:30'
+first_seen: '2026-12-18T02:18:59.703890+05:30'
+last_seen: '2026-12-18T02:18:59.703890+05:30'
+last_checked: '2026-12-18T02:18:59.703890+05:30'
 health_score: 100
 ---
 
@@ -33,8 +33,8 @@ health_score: 100
 ## Summary
 
 * Implements a collaborative multi-agent architecture using frameworks like AutoGen, CrewAI, LangChain, and Swarms for distributed document processing and insight generation.
-* Integrates multiple vector database backends including ChromaDB, Pinecone, and Weaviate to facilitate efficient Retrieval-Augmented Generation (RAG) pipelines.
-* Leverages advanced LLM providers (OpenAI, Anthropic) via Python to orchestrate specialized agent roles for handling complex, multi-step analytical workflows.
+* Integrates vector databases including ChromaDB, Pinecone, and Weaviate to facilitate context-aware Retrieval-Augmented Generation (RAG) pipelines.
+* Leverages advanced large language models—including OpenAI GPT models and Anthropic APIs—coordinated via asynchronous agent workflows.
 
 ## Why It Matters
 

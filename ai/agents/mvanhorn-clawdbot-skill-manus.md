@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mvanhorn/clawdbot-skill-manus
-collected_at: '2026-12-16T01:20:17.643825+05:30'
+collected_at: '2026-12-18T02:18:14.516300+05:30'
 published_at: '2026-10-22T19:39:43Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-01-22T01:48:25Z'
 pushed_at: '2026-03-16T05:09:31Z'
 resource_id: github:mvanhorn/clawdbot-skill-manus
-first_seen: '2026-12-16T01:20:17.643825+05:30'
-last_seen: '2026-12-16T01:20:17.643825+05:30'
-last_checked: '2026-12-16T01:20:17.643825+05:30'
+first_seen: '2026-12-18T02:18:14.516300+05:30'
+last_seen: '2026-12-18T02:18:14.516300+05:30'
+last_checked: '2026-12-18T02:18:14.516300+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an OpenClaw skill (`clawdbot-skill-manus`) to delegate complex autonomous workflows—including web browsing, data scraping, code generation, and report synthesis—to the Manus AI engine.
-* Features built-in execution monitoring and cost-tracking primitives to manage resource utilization during long-running agentic operations.
-* Provides pre-configured task templates designed for standardized execution of web research and multi-step automation pipelines.
+* Integrates Manus AI agent capabilities—such as autonomous web browsing, report generation, and data scraping—directly into the OpenClaw agent ecosystem via a specialized skill wrapper.
+* Provides built-in orchestration primitives including predefined task templates, real-time execution monitoring, and programmatic cost tracking for delegated multi-step workflows.
+* Implements a shell-based execution layer to handle complex asynchronous data pipelines and cross-platform task handoffs seamlessly.
 
 ## Why It Matters
 

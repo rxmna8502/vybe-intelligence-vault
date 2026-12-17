@@ -13,13 +13,14 @@ collected_at: '2026-12-17T20:44:51.105326+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:ai-undermines-decades-of-research-on-effective-pro
 first_seen: '2026-12-17T11:35:04.570277+05:30'
 last_seen: '2026-12-17T20:44:51.105326+05:30'
 last_checked: '2026-12-17T20:44:51.105326+05:30'
 health_score: 100
 ---
+
 
 # AI undermines decades of research on effective problem solving
 

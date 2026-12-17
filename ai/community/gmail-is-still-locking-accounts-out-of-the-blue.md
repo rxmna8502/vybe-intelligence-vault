@@ -1,31 +1,31 @@
 ---
-title: Gmail is still locking accounts out of the blue
+title: 'Ask HN: Google disabled my company''s billing mail out of the blue'
 category: ai/community
 source_type: hackernews
 source_name: Hacker News AI
 source_url: https://news.ycombinator.com/item?id=50936177
 hn_url: https://news.ycombinator.com/item?id=50936177
-score: 37
+score: 520
 author: natezwe
-comments_count: 2
+comments_count: 198
 published_at: '2026-12-17T19:54:41+05:30'
-collected_at: '2026-12-17T20:44:49.211127+05:30'
+collected_at: '2026-12-18T02:14:00.558536+05:30'
 tags:
 - ai
 - hackernews
 status: active
 resource_id: hackernews:gmail-is-still-locking-accounts-out-of-the-blue
 first_seen: '2026-12-17T20:44:49.211127+05:30'
-last_seen: '2026-12-17T20:44:49.211127+05:30'
-last_checked: '2026-12-17T20:44:49.211127+05:30'
+last_seen: '2026-12-18T02:14:00.558536+05:30'
+last_checked: '2026-12-18T02:14:00.558536+05:30'
 health_score: 100
 ---
 
-# Gmail is still locking accounts out of the blue
+# Ask HN: Google disabled my company's billing mail out of the blue
 
 ## Summary
 
-Hacker News story by natezwe. Score: 37, Comments: 2.
+Hacker News story by natezwe. Score: 520, Comments: 198.
 Original Link: None
 
 ## Why It Matters
@@ -35,8 +35,8 @@ This is a trending discussion or resource collected from the Hacker News communi
 ## Discussion Details
 
 - Author: natezwe
-- Score: 37 Upvotes
-- Comments: 2 Discussions
+- Score: 520 Upvotes
+- Comments: 198 Discussions
 - Hacker News Link: https://news.ycombinator.com/item?id=50936177
 - Original Article: https://news.ycombinator.com/item?id=50936177
 

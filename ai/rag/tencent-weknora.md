@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Tencent/WeKnora
-collected_at: '2026-12-17T11:43:12.673038+05:30'
-published_at: '2026-12-17T06:07:31Z'
+collected_at: '2026-12-18T02:15:29.347657+05:30'
+published_at: '2026-12-17T17:04:43Z'
 tags:
 - agents
 - benchmark
@@ -15,17 +15,18 @@ tags:
 - models
 - openai
 - rag
-stars: 39598
+- workflows
+stars: 39638
 language: Go
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2025-07-22T08:01:23Z'
-pushed_at: '2026-12-16T12:22:47Z'
+pushed_at: '2026-12-17T07:45:15Z'
 resource_id: github:tencent/weknora
-first_seen: '2026-12-17T11:43:12.673038+05:30'
-last_seen: '2026-12-17T11:43:12.673038+05:30'
-last_checked: '2026-12-17T11:43:12.673038+05:30'
+first_seen: '2026-12-18T02:15:29.347657+05:30'
+last_seen: '2026-12-18T02:15:29.347657+05:30'
+last_checked: '2026-12-18T02:15:29.347657+05:30'
 health_score: 100
 ---
 
@@ -33,9 +34,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Go-based open-source Retrieval-Augmented Generation (RAG) platform that converts raw unstructured documents into queryable knowledge bases.
-* Features autonomous reasoning agent capabilities combined with a self-maintaining Wiki architecture for dynamic knowledge synthesis.
-* Provides multi-tenant support integrated with semantic search, vector indexing, embeddings, and reranking pipelines.
+* Implements an open-source, multi-tenant LLM knowledge platform in Go that converts unstructured documents into semantic vector search indices and queryable RAG pipelines.
+* Integrates advanced autonomous reasoning agent workflows capable of multi-step problem solving and dynamic knowledge retrieval.
+* Features a self-maintaining Wiki architecture supporting automated content generation, embedding reranking, and extensible plugin systems.
 
 ## Why It Matters
 
@@ -44,15 +45,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Tencent
-- Stars: 39598
-- Forks: 5666
+- Stars: 39638
+- Forks: 5679
 - Language: Go
 - Topics: agent, agentic, ai, chatbot, dsh-plugin, embeddings, evaluation, generative-ai, golang, knowledge-base, llm, multi-tenant, ollama, openai, question-answering, rag, reranking, semantic-search, vector-search, wiki
-- Last Updated: 2026-12-17T06:07:31Z
+- Last Updated: 2026-12-17T17:04:43Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-07-22T08:01:23Z
-- Pushed At: 2026-12-16T12:22:47Z
+- Pushed At: 2026-12-17T07:45:15Z
 
 ## Possible Use Cases
 

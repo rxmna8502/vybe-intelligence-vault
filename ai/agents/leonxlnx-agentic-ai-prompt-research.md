@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Leonxlnx/agentic-ai-prompt-research
-collected_at: '2026-12-17T11:45:37.719167+05:30'
+collected_at: '2026-12-18T02:17:54.485484+05:30'
 published_at: '2026-12-15T10:11:36Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-03-31T11:47:04Z'
 pushed_at: '2026-03-31T19:04:33Z'
 resource_id: github:leonxlnx/agentic-ai-prompt-research
-first_seen: '2026-12-17T11:45:37.719167+05:30'
-last_seen: '2026-12-17T11:45:37.719167+05:30'
-last_checked: '2026-12-17T11:45:37.719167+05:30'
+first_seen: '2026-12-18T02:17:54.485484+05:30'
+last_seen: '2026-12-18T02:17:54.485484+05:30'
+last_checked: '2026-12-18T02:17:54.485484+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Reconstructs core system prompts and hidden instructions utilized by state-of-the-art agentic AI coding assistants like Claude.
-* Analyzes multi-agent coordination strategies, workflow orchestration patterns, and execution loops underlying autonomous software engineering tools.
-* Classifies security boundaries, vulnerability surfaces, and prompt injection vectors inherent to agent-driven code generation environments.
+* Reconstructs proprietary system prompts and internal coordination patterns used by state-of-the-art agentic AI coding assistants.
+* Analyzes multi-agent orchestration workflows, detailing task delegation, context window management, and iterative self-correction loops.
+* Categorizes security vulnerabilities and prompt injection vectors specific to autonomous code generation and execution environments.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Leonxlnx
 - Stars: 2580
-- Forks: 1034
+- Forks: 1033
 - Language: Unknown
 - Topics: agentic-ai, ai-research, claude, prompt-engineering, system-prompts
 - Last Updated: 2026-12-15T10:11:36Z

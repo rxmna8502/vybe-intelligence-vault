@@ -10,11 +10,11 @@ Semantic search, vector embeddings, chunking strategies, reranking, hybrid searc
 Qdrant, Pinecone, Milvus, pgvector, llamaindex, LangChain.
 
 ## Recommended Resources from the Vault
-*   [Retrieval Augmented Generation with Huggingface Transformers and Ray](https://huggingface.co/blog/ray-rag)
-*   [Train a Sentence Embedding Model with 1B Training Pairs](https://huggingface.co/blog/1b-sentence-embeddings)
-*   [Making automatic speech recognition work on large files with Wav2Vec2 in 🤗 Transformers](https://huggingface.co/blog/asr-chunking)
-*   [Deploy Embedding Models with Hugging Face Inference Endpoints](https://huggingface.co/blog/inference-endpoints-embeddings)
-*   [Train 400x faster Static Embedding Models with Sentence Transformers](https://huggingface.co/blog/static-embeddings)
+*   [jln13x/ui.jln.dev](https://github.com/jln13x/ui.jln.dev)
+*   [marmelab/atomic-crm](https://github.com/marmelab/atomic-crm)
+*   [zerostaticthemes/square-ui](https://github.com/zerostaticthemes/square-ui)
+*   [huntabyte/shadcn-svelte](https://github.com/huntabyte/shadcn-svelte)
+*   [salimi-my/shadcn-ui-sidebar](https://github.com/salimi-my/shadcn-ui-sidebar)
 
 ## Project Ideas
 *   PDF QA script that processes papers and saves vector embeddings to pgvector.

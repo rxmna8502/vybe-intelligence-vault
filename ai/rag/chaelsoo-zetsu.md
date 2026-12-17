@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Chaelsoo/Zetsu
-collected_at: '2026-12-17T11:44:02.636135+05:30'
+collected_at: '2026-12-18T02:16:19.436081+05:30'
 published_at: '2026-11-18T19:07:16Z'
 tags:
 - github-repo
-- hackernews
 - python
 - rag
 stars: 180
@@ -18,9 +17,9 @@ archived: false
 created_at: '2026-07-13T01:44:01Z'
 pushed_at: '2026-08-11T16:24:07Z'
 resource_id: github:chaelsoo/zetsu
-first_seen: '2026-12-17T11:44:02.636135+05:30'
-last_seen: '2026-12-17T11:44:02.636135+05:30'
-last_checked: '2026-12-17T11:44:02.636135+05:30'
+first_seen: '2026-12-18T02:16:19.436081+05:30'
+last_seen: '2026-12-18T02:16:19.436081+05:30'
+last_checked: '2026-12-18T02:16:19.436081+05:30'
 health_score: 100
 ---
 
@@ -29,8 +28,8 @@ health_score: 100
 ## Summary
 
 * Implements a domain-specific Retrieval-Augmented Generation (RAG) architecture tailored for offensive security knowledge retrieval and analysis.
-* Utilizes a Python-based backend to ingest, embed, and query specialized cybersecurity documentation, exploit data, and tactical references.
-* Functions as a personal intelligence augmentation tool for security researchers to query complex adversarial techniques and methodologies.
+* Utilizes a Python-based backend to ingest, embed, and query specialized cybersecurity documentation, exploits, and methodologies.
+* Leverages vector search mechanisms to provide context-aware, precise answers for security research and penetration testing operations.
 
 ## Why It Matters
 

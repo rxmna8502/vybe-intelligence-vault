@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/EternityJune25/ComoRAG
-collected_at: '2026-12-17T11:44:12.634064+05:30'
+collected_at: '2026-12-18T02:16:29.436554+05:30'
 published_at: '2026-12-02T08:15:13Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-08-18T09:12:16Z'
 pushed_at: '2025-08-28T14:34:38Z'
 resource_id: github:eternityjune25/comorag
-first_seen: '2026-12-17T11:44:12.634064+05:30'
-last_seen: '2026-12-17T11:44:12.634064+05:30'
-last_checked: '2026-12-17T11:44:12.634064+05:30'
+first_seen: '2026-12-18T02:16:29.436554+05:30'
+last_seen: '2026-12-18T02:16:29.436554+05:30'
+last_checked: '2026-12-18T02:16:29.436554+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a cognitive-inspired memory-organized architecture (ComoRAG) designed specifically for stateful long narrative reasoning tasks.
-* Operates as an advanced Retrieval-Augmented Generation (RAG) framework optimized to maintain and track complex, evolving narrative states across extended contexts.
-* Released as an open-source Python repository accepted as a poster presentation at AAAI 2026.
+* Implements a cognitive-inspired memory-organized Retrieval-Augmented Generation (ComoRAG) architecture tailored for stateful long narrative reasoning.
+* Utilizes structured memory organization to maintain context, state, and narrative coherence across extended text sequences.
+* Designed for complex multi-step reasoning tasks over extensive documents, addressing limitations of traditional stateless RAG systems in long-form generation.
 
 ## Why It Matters
 

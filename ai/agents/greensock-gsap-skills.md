@@ -4,15 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/greensock/gsap-skills
-collected_at: '2026-12-17T11:45:02.716780+05:30'
-published_at: '2026-12-17T06:12:10Z'
+collected_at: '2026-12-18T02:17:19.507957+05:30'
+published_at: '2026-12-17T20:41:26Z'
 tags:
 - agents
 - animation
 - github-repo
 - unknown
-- workflows
-stars: 20048
+stars: 20079
 language: Unknown
 status: active
 license: MIT
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-03-04T17:22:35Z'
 pushed_at: '2026-07-29T17:36:08Z'
 resource_id: github:greensock/gsap-skills
-first_seen: '2026-12-17T11:45:02.716780+05:30'
-last_seen: '2026-12-17T11:45:02.716780+05:30'
-last_checked: '2026-12-17T11:45:02.716780+05:30'
+first_seen: '2026-12-18T02:17:19.507957+05:30'
+last_seen: '2026-12-18T02:17:19.507957+05:30'
+last_checked: '2026-12-18T02:17:19.507957+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides official domain-specific AI skills to train coding agents on accurate GreenSock Animation Platform (GSAP) syntax and ecosystem APIs.
-* Enforces framework best practices, architectural design patterns, and idiomatic usage to prevent common animation logic errors in AI-generated code.
-* Covers advanced plugin integration workflows and core timeline mechanics to ensure optimal rendering performance in web animations.
+* Provides official GreenSock Animation Platform (GSAP) skill sets and instructions specifically optimized for AI coding agents.
+* Codifies institutional best practices, standardized animation architecture patterns, and correct syntax methodologies.
+* Details proper integration guidelines and usage paradigms for core GSAP libraries and specialized plugins.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: greensock
-- Stars: 20048
-- Forks: 1330
+- Stars: 20079
+- Forks: 1336
 - Language: Unknown
 - Topics: None
-- Last Updated: 2026-12-17T06:12:10Z
+- Last Updated: 2026-12-17T20:41:26Z
 - License: MIT
 - Archived: No
 - Created At: 2026-03-04T17:22:35Z

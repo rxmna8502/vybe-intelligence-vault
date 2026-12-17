@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-17T20:48:15.464097+05:30'
+collected_at: '2026-12-18T02:15:29.323452+05:30'
 published_at: '2026-12-09T18:09:52Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-17T20:48:15.464097+05:30'
-last_seen: '2026-12-17T20:48:15.464097+05:30'
-last_checked: '2026-12-17T20:48:15.464097+05:30'
+first_seen: '2026-12-18T02:15:29.323452+05:30'
+last_seen: '2026-12-18T02:15:29.323452+05:30'
+last_checked: '2026-12-18T02:15:29.323452+05:30'
 health_score: 100
 ---
 
@@ -28,7 +28,7 @@ health_score: 100
 
 ## Summary
 
-* Provides
+* Provides an interactive Streamlit-based web interface specifically designed to visualize Retrieval-Augmented Generation (RAG) vector embeddings and search
 
 ## Why It Matters
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vivy-yi/rag-tutorial
-collected_at: '2026-12-17T20:47:55.414099+05:30'
+collected_at: '2026-12-18T02:15:09.403505+05:30'
 published_at: '2026-12-08T07:03:08Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2026-02-10T16:43:21Z'
 pushed_at: '2026-02-11T01:29:17Z'
 resource_id: github:vivy-yi/rag-tutorial
-first_seen: '2026-12-17T20:47:55.414099+05:30'
-last_seen: '2026-12-17T20:47:55.414099+05:30'
-last_checked: '2026-12-17T20:47:55.414099+05:30'
+first_seen: '2026-12-18T02:15:09.403505+05:30'
+last_seen: '2026-12-18T02:15:09.403505+05:30'
+last_checked: '2026-12-18T02:15:09.403505+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,8 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive Retrieval-Augmented Generation (RAG) tutorial structured across 4 modular sections, 20 chapters, and 17 executable Jupyter Notebooks.
-* Covers the complete lifecycle of RAG systems, progressing from foundational vector database and retrieval concepts to production-grade deployment strategies.
-* Includes 6 enterprise-level practical use cases leveraging frameworks like LangChain to demonstrate real-world implementation patterns.
+* Comprehensive RAG curriculum structured across 4 modules and 20 chapters, spanning foundational concepts to production-grade deployment strategies.
+* Includes 17 practical Jupyter Notebooks utilizing modern LL
 
 ## Why It Matters
 

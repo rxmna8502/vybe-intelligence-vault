@@ -4,23 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NVIDIA/workbench-example-hybrid-rag
-collected_at: '2026-12-17T20:48:15.445943+05:30'
-published_at: '2026-12-10T08:56:34Z'
+collected_at: '2026-12-18T02:15:29.343790+05:30'
+published_at: '2026-12-17T16:54:28Z'
 tags:
 - github-repo
 - python
 - rag
+- workflows
 stars: 386
 language: Python
 status: active
 license: Apache-2.0
-archived: false
+archived: true
 created_at: '2024-03-11T15:57:29Z'
-pushed_at: '2025-08-12T17:57:18Z'
+pushed_at: '2026-12-17T16:50:37Z'
 resource_id: github:nvidia/workbench-example-hybrid-rag
-first_seen: '2026-12-17T20:48:15.445943+05:30'
-last_seen: '2026-12-17T20:48:15.445943+05:30'
-last_checked: '2026-12-17T20:48:15.445943+05:30'
+first_seen: '2026-12-18T02:15:29.343790+05:30'
+last_seen: '2026-12-18T02:15:29.343790+05:30'
+last_checked: '2026-12-18T02:15:29.343790+05:30'
 health_score: 100
 ---
 
@@ -29,8 +30,8 @@ health_score: 100
 ## Summary
 
 * Implements a hybrid Retrieval-Augmented Generation (RAG) pipeline optimized for execution within the NVIDIA AI Workbench environment.
-* Combines sparse and dense retrieval methodologies to enhance context relevance and accuracy for large language model generation tasks.
-* Written in Python, leveraging NVIDIA's hardware acceleration and AI ecosystem tools for scalable deployment.
+* Utilizes Python for orchestrating document retrieval, context integration, and generative model inference workflows.
+* Combines sparse and dense retrieval methodologies to improve relevance and accuracy in domain-specific QA tasks.
 
 ## Why It Matters
 
@@ -43,11 +44,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 993
 - Language: Python
 - Topics: None
-- Last Updated: 2026-12-10T08:56:34Z
+- Last Updated: 2026-12-17T16:54:28Z
 - License: Apache-2.0
-- Archived: No
+- Archived: Yes
 - Created At: 2024-03-11T15:57:29Z
-- Pushed At: 2025-08-12T17:57:18Z
+- Pushed At: 2026-12-17T16:50:37Z
 
 ## Possible Use Cases
 

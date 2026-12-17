@@ -4,14 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-17T11:43:47.616805+05:30'
-published_at: '2026-12-15T05:24:59Z'
+collected_at: '2026-12-18T02:16:04.443990+05:30'
+published_at: '2026-12-17T09:05:12Z'
 tags:
 - benchmark
+- dataset
 - github-repo
 - jupyter notebook
 - rag
-stars: 319
+stars: 320
 language: Jupyter Notebook
 status: active
 license: NOASSERTION
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-17T11:43:47.616805+05:30'
-last_seen: '2026-12-17T11:43:47.616805+05:30'
-last_checked: '2026-12-17T11:43:47.616805+05:30'
+first_seen: '2026-12-18T02:16:04.443990+05:30'
+last_seen: '2026-12-18T02:16:04.443990+05:30'
+last_checked: '2026-12-18T02:16:04.443990+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems across diverse knowledge domains.
-* Utilizes realistic and challenging question-answer pairs derived from web search logs to test retriever robustness and generator factual accuracy.
-* Provides standardized evaluation metrics and Jupyter Notebook pipelines to assess LLM performance under various retrieval conditions and hallucination vectors.
+* Serves as a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems.
+* Implements rigorous evaluation methodologies using Jupyter Notebook environments for data analysis and pipeline testing.
+* Provides standardized tasks and datasets to measure the retrieval accuracy and generation quality of large language model architectures.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: facebookresearch
-- Stars: 319
+- Stars: 320
 - Forks: 42
 - Language: Jupyter Notebook
 - Topics: None
-- Last Updated: 2026-12-15T05:24:59Z
+- Last Updated: 2026-12-17T09:05:12Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-03-08T00:05:15Z

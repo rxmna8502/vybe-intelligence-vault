@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials
-collected_at: '2026-12-17T11:44:32.735764+05:30'
+collected_at: '2026-12-18T02:16:49.427114+05:30'
 published_at: '2026-12-17T01:47:18Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-05-15T09:00:54Z'
 pushed_at: '2026-11-06T23:04:28Z'
 resource_id: github:marktechpost-ai-media-inc/ai-agents-projects-tutorials
-first_seen: '2026-12-17T11:44:32.735764+05:30'
-last_seen: '2026-12-17T11:44:32.735764+05:30'
-last_checked: '2026-12-17T11:44:32.735764+05:30'
+first_seen: '2026-12-18T02:16:49.427114+05:30'
+last_seen: '2026-12-18T02:16:49.427114+05:30'
+last_checked: '2026-12-18T02:16:49.427114+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements multi-agent architectures utilizing iterative reasoning loops, advanced memory retention systems, and autonomous planning capabilities.
-* Focuses on agentic workflows and engineering patterns including agent skills, agentic Retrieval-Augmented Generation (RAG), and automated coding.
-* Provides practical, Jupyter Notebook-based tutorials and projects for developing and deploying modular AI agent frameworks.
+* Implements multi-agent orchestration patterns focusing on decentralized reasoning loops, task decomposition, and collaborative agent workflows.
+* Integrates explicit memory management modules and planning algorithms to optimize autonomous task execution and state persistence in LLM applications.
+* Features hands-on Jupyter Notebook tutorials covering advanced agentic paradigms including agentic RAG, dynamic tool usage, and custom skill execution.
 
 ## Why It Matters
 

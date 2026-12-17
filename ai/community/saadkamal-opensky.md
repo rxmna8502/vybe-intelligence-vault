@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: github:saadkamal/opensky
 first_seen: '2026-12-17T11:35:05.063669+05:30'
 last_seen: '2026-12-17T20:44:51.715226+05:30'
 last_checked: '2026-12-17T20:44:51.715226+05:30'
 health_score: 100
 ---
+
 
 # Opensky – Open-source alternative to OpenAI Skydive
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/nicknochnack/Llama2RAG
-collected_at: '2026-12-17T20:48:20.396174+05:30'
+collected_at: '2026-12-18T02:15:34.384892+05:30'
 published_at: '2026-11-20T06:51:44Z'
 tags:
 - github-repo
@@ -13,7 +13,6 @@ tags:
 - meta-ai
 - models
 - rag
-- workflows
 stars: 367
 language: Jupyter Notebook
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2023-08-18T00:18:33Z'
 pushed_at: '2023-08-18T00:23:09Z'
 resource_id: github:nicknochnack/llama2rag
-first_seen: '2026-12-17T20:48:20.396174+05:30'
-last_seen: '2026-12-17T20:48:20.396174+05:30'
-last_checked: '2026-12-17T20:48:20.396174+05:30'
+first_seen: '2026-12-18T02:15:34.384892+05:30'
+last_seen: '2026-12-18T02:15:34.384892+05:30'
+last_checked: '2026-12-18T02:15:34.384892+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing the Llama 2 70B large language model.
-* Integrates LlamaIndex for efficient document indexing, data ingestion, and semantic context retrieval.
-* Provided as an interactive Jupyter Notebook demonstrating end-to-end local execution of the RAG workflow.
+* Implements a Retrieval-Augmented Generation (RAG) pipeline leveraging the Llama 2 70B large language model.
+* Utilizes the LlamaIndex framework for efficient document indexing, data ingestion, and semantic retrieval operations.
+* Provided as an interactive Jupyter Notebook demonstrating end-to-end setup and query execution for context-aware LLM responses.
 
 ## Why It Matters
 

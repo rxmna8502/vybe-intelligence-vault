@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HoangNguyen0403/agent-skills-standard
-collected_at: '2026-12-17T11:45:07.690332+05:30'
+collected_at: '2026-12-18T02:17:24.490171+05:30'
 published_at: '2026-12-14T09:01:45Z'
 tags:
 - agents
 - frontend_ui
 - github-repo
+- hackernews
 - typescript
-- workflows
 stars: 600
 language: TypeScript
 status: active
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-01-15T15:33:38Z'
 pushed_at: '2026-12-16T15:50:27Z'
 resource_id: github:hoangnguyen0403/agent-skills-standard
-first_seen: '2026-12-17T11:45:07.690332+05:30'
-last_seen: '2026-12-17T11:45:07.690332+05:30'
-last_checked: '2026-12-17T11:45:07.690332+05:30'
+first_seen: '2026-12-18T02:17:24.490171+05:30'
+last_seen: '2026-12-18T02:17:24.490171+05:30'
+last_checked: '2026-12-18T02:17:24.490171+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a structured collection of agent skills and coding standards to enforce language- and framework-specific best practices in AI coding assistants.
-* Integrates configuration rules directly into development workflows (such as Cursor) to guide agentic AI code generation across diverse tech stacks.
-* Supports a wide variety of modern platforms and frameworks, including TypeScript, React, Next.js, Angular, Spring Boot, Go, Laravel, and mobile development ecosystems (iOS/Android).
+* Provides a standardized collection of coding rules, best practices, and agent skills designed to guide AI coding assistants across various programming languages and frameworks.
+* Integrates directly with AI development environments like Cursor via structured configuration rules to enforce language-specific architectural patterns and conventions.
+* Covers a diverse ecosystem of modern technology stacks, including TypeScript, React, Next.js, Angular, NestJS, Spring Boot, Laravel, Go, and native mobile development platforms.
 
 ## Why It Matters
 

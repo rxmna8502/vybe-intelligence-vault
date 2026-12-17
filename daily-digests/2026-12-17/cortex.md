@@ -1,19 +1,31 @@
 ---
-title: "Obelyth/cortex"
-content_type: "repo"
-engine: "v2"
-category: "Orchestrator"
-tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "GitHub API", "Vercel (for deployment)", "Markdown", "Git"]
+title: Obelyth/cortex
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-17
+tech_stack:
+- TypeScript
+- Node.js
+- MCP (Model Context Protocol)
+- GitHub API
+- Vercel (for deployment)
+- Markdown
+- Git
 quality_score: 9
 rag_relevance: 10
-deployment_complexity: "Medium"
-tags: ["MCP", "private knowledge base", "citation verification", "markdown notes", "AI assistant integration"]
-source: "https://github.com/Obelyth/cortex"
+deployment_complexity: Medium
+tags:
+- MCP
+- private knowledge base
+- citation verification
+- markdown notes
+- AI assistant integration
+source: https://github.com/Obelyth/cortex
 stars: 1
-language: "TypeScript"
-last_updated: "2026-08-05T02:09:05Z"
-discovered_at: "2026-08-05T02:18:05Z"
-evaluated_by: "mistral-small-latest"
+language: TypeScript
+last_updated: '2026-08-05T02:09:05Z'
+discovered_at: '2026-08-05T02:18:05Z'
+evaluated_by: mistral-small-latest
 ---
 
 ## Summary

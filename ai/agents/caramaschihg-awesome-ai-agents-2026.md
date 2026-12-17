@@ -4,15 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/caramaschiHG/awesome-ai-agents-2026
-collected_at: '2026-12-17T11:45:17.730043+05:30'
-published_at: '2026-12-16T18:32:33Z'
+collected_at: '2026-12-18T02:17:34.459296+05:30'
+published_at: '2026-12-17T18:57:34Z'
 tags:
 - agents
 - github-repo
 - hackernews
 - openai
 - unknown
-stars: 2109
+stars: 2112
 language: Unknown
 status: active
 license: NOASSERTION
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-03-07T13:21:09Z'
 pushed_at: '2026-06-10T16:46:10Z'
 resource_id: github:caramaschihg/awesome-ai-agents-2026
-first_seen: '2026-12-17T11:45:17.730043+05:30'
-last_seen: '2026-12-17T11:45:17.730043+05:30'
-last_checked: '2026-12-17T11:45:17.730043+05:30'
+first_seen: '2026-12-18T02:17:34.459296+05:30'
+last_seen: '2026-12-18T02:17:34.459296+05:30'
+last_checked: '2026-12-18T02:17:34.459296+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated index containing 300+ resources categorized across 20+ distinct segments dedicated to modern autonomous AI agents, frameworks, and supporting tooling.
-* Encompasses foundational LLM orchestration libraries, multi-agent communication protocols, and specialized execution environments updated on a monthly cadence.
-* Serves as a comprehensive technical reference for selecting agentic architectures, development frameworks, and deployment utilities within the AI engineering ecosystem.
+* Curated, highly comprehensive repository containing over 300 AI agent resources, frameworks, and tools categorized into more than 20 distinct technical domains.
+* Serves as an up-to-date index for modern LLM application development, featuring prominent ecosystems like LangChain and various multi-agent architectures.
+* Maintained with monthly updates to track the rapidly evolving landscape of artificial intelligence agents and machine learning orchestration tools.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: caramaschiHG
-- Stars: 2109
-- Forks: 917
+- Stars: 2112
+- Forks: 924
 - Language: Unknown
 - Topics: 2026, ai-agents, artificial-intelligence, awesome-list, chatgpt, langchain, llm, machine-learning
-- Last Updated: 2026-12-16T18:32:33Z
+- Last Updated: 2026-12-17T18:57:34Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2026-03-07T13:21:09Z

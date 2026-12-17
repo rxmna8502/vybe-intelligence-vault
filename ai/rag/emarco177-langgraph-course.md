@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/emarco177/langgraph-course
-collected_at: '2026-12-16T01:20:57.675994+05:30'
+collected_at: '2026-12-18T02:18:54.508751+05:30'
 published_at: '2026-12-13T08:12:11Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-05-11T05:08:35Z'
 pushed_at: '2026-12-05T10:17:15Z'
 resource_id: github:emarco177/langgraph-course
-first_seen: '2026-12-16T01:20:57.675994+05:30'
-last_seen: '2026-12-16T01:20:57.675994+05:30'
-last_checked: '2026-12-16T01:20:57.675994+05:30'
+first_seen: '2026-12-18T02:18:54.508751+05:30'
+last_seen: '2026-12-18T02:18:54.508751+05:30'
+last_checked: '2026-12-18T02:18:54.508751+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements production-grade LLM agent architectures utilizing LangGraph, including custom state management and multi-agent coordination.
-* Features advanced execution patterns such as Agentic RAG, ReAct reasoning loops, and iterative reflection workflows.
-* Provides hands-on codebase structures designed for deploying robust, deterministic decision-making pipelines atop non-deterministic language models.
+* Implements production-grade LLM agent architectures utilizing LangGraph, LangChain, and structured workflow patterns.
+* Features hands-on implementations of advanced design paradigms including Agentic RAG, ReAct reasoning loops, and iterative reflection workflows.
+* Designed for building robust, stateful multi-agent systems with explicit control flow and state management.
 
 ## Why It Matters
 

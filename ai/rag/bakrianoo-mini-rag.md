@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bakrianoo/mini-rag
-collected_at: '2026-12-17T11:44:02.638415+05:30'
-published_at: '2026-12-16T07:55:17Z'
+collected_at: '2026-12-18T02:16:19.439964+05:30'
+published_at: '2026-12-17T16:42:05Z'
 tags:
 - github-repo
 - python
 - rag
-- workflows
-stars: 784
+stars: 785
 language: Python
 status: active
 license: Apache-2.0
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-02-27T13:39:48Z'
 pushed_at: '2025-08-15T05:41:12Z'
 resource_id: github:bakrianoo/mini-rag
-first_seen: '2026-12-17T11:44:02.638415+05:30'
-last_seen: '2026-12-17T11:44:02.638415+05:30'
-last_checked: '2026-12-17T11:44:02.638415+05:30'
+first_seen: '2026-12-18T02:16:19.439964+05:30'
+last_seen: '2026-12-18T02:16:19.439964+05:30'
+last_checked: '2026-12-18T02:16:19.439964+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an educational, step-by-step architecture for building production-ready Retrieval-Augmented Generation (RAG) pipelines in Python.
-* Exposes system functionality through a FastAPI backend designed for scalable GenAI application deployment.
-* Containerizes the entire workflow using Docker to ensure reproducible and isolated environments.
+* Implements a production-ready Retrieval-Augmented Generation (RAG) architecture using Python and FastAPI for educational purposes.
+* Incorporates containerization via Docker to ensure consistent deployment and execution environments for the GenAI pipeline.
+* Focuses on modular, step-by-step system design patterns for scalable vector search and context retrieval.
 
 ## Why It Matters
 
@@ -40,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: bakrianoo
-- Stars: 784
+- Stars: 785
 - Forks: 355
 - Language: Python
 - Topics: docker, education, fastapi, genai, python, rag
-- Last Updated: 2026-12-16T07:55:17Z
+- Last Updated: 2026-12-17T16:42:05Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-02-27T13:39:48Z

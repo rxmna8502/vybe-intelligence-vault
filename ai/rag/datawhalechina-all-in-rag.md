@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/all-in-rag
-collected_at: '2026-12-17T20:47:40.208706+05:30'
+collected_at: '2026-12-18T02:14:49.397193+05:30'
 published_at: '2026-12-17T13:43:56Z'
 tags:
 - github-repo
@@ -13,6 +13,8 @@ tags:
 - models
 - python
 - rag
+- reddit
+- workflows
 stars: 13723
 language: Python
 status: active
@@ -20,9 +22,9 @@ archived: false
 created_at: '2025-06-05T08:12:35Z'
 pushed_at: '2026-11-16T11:47:34Z'
 resource_id: github:datawhalechina/all-in-rag
-first_seen: '2026-12-17T20:47:40.208706+05:30'
-last_seen: '2026-12-17T20:47:40.208706+05:30'
-last_checked: '2026-12-17T20:47:40.208706+05:30'
+first_seen: '2026-12-18T02:14:49.397193+05:30'
+last_seen: '2026-12-18T02:14:49.397193+05:30'
+last_checked: '2026-12-18T02:14:49.397193+05:30'
 health_score: 100
 ---
 
@@ -30,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive full-stack Retrieval-Augmented Generation (RAG) technical guide integrating advanced LLMs (DeepSeek, Kimi-k2), frameworks (LangChain, LlamaIndex), and multi-modal data processing pipelines.
-* Implementation of hybrid storage and retrieval architectures utilizing vector databases (Milvus) alongside graph databases (Neo4j) for structured knowledge representation.
-* Production-ready Python codebases and architectural patterns for building scalable, context-aware AI application pipelines.
+* Comprehensive open-source RAG technical guide covering full-stack LLM application development workflows, embedding strategies, and multimodal retrieval techniques.
+* Integrates prominent AI orchestration frameworks and vector/graph databases including LangChain, LlamaIndex, Milvus, and Neo4j.
+* Features practical implementations leveraging advanced models like DeepSeek and Kimi-k2 for production-grade retrieval-augmented generation systems.
 
 ## Why It Matters
 

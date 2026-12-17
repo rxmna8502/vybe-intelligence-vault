@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Cinnamon/kotaemon
-collected_at: '2026-12-17T20:48:10.553189+05:30'
-published_at: '2026-12-17T04:18:03Z'
+collected_at: '2026-12-18T02:15:24.394705+05:30'
+published_at: '2026-12-17T18:13:30Z'
 tags:
 - github-repo
 - python
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-03-25T08:16:42Z'
 pushed_at: '2026-07-14T16:53:59Z'
 resource_id: github:cinnamon/kotaemon
-first_seen: '2026-12-17T20:48:10.553189+05:30'
-last_seen: '2026-12-17T20:48:10.553189+05:30'
-last_checked: '2026-12-17T20:48:10.553189+05:30'
+first_seen: '2026-12-18T02:15:24.394705+05:30'
+last_seen: '2026-12-18T02:15:24.394705+05:30'
+last_checked: '2026-12-18T02:15:24.394705+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source Retrieval-Augmented Generation (RAG) framework optimized for context-aware document querying and conversational AI.
-* Utilizes Python to integrate Large Language Models (LLMs) with advanced vector search and document parsing pipelines.
-* Provides a modular architecture for custom embedding generation, semantic retrieval, and multi-format document ingestion.
+* Implements an end-to-end Retrieval-Augmented Generation (RAG) framework optimized for document-based question answering and conversational search.
+* Integrates multi-modal document processing pipelines to parse, index, and retrieve unstructured data across diverse file formats.
+* Provides a modular architecture leveraging Python for seamless orchestration of large language models, vector embeddings, and retrieval engines.
 
 ## Why It Matters
 
@@ -43,7 +43,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 2176
 - Language: Python
 - Topics: chatbot, llms, open-source, rag
-- Last Updated: 2026-12-17T04:18:03Z
+- Last Updated: 2026-12-17T18:13:30Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-03-25T08:16:42Z

@@ -13,13 +13,14 @@ collected_at: '2026-12-17T20:44:49.874766+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:if-ai-takes-all-the-jobs-what-will-people-do-all-d
 first_seen: '2026-12-17T20:44:49.874766+05:30'
 last_seen: '2026-12-17T20:44:49.874766+05:30'
 last_checked: '2026-12-17T20:44:49.874766+05:30'
 health_score: 100
 ---
+
 
 # If AI takes all the jobs, what will people do all day?
 

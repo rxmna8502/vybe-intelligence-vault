@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Code-and-Sorts/awesome-copilot-agents
-collected_at: '2026-12-17T11:44:27.772348+05:30'
-published_at: '2026-12-16T14:48:11Z'
+collected_at: '2026-12-18T02:16:44.441107+05:30'
+published_at: '2026-12-17T11:43:58Z'
 tags:
 - agents
 - github-repo
+- scripts
 - typescript
-- workflows
-stars: 606
+stars: 607
 language: TypeScript
 status: active
 license: CC0-1.0
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-04-19T17:37:01Z'
 pushed_at: '2026-04-29T06:42:59Z'
 resource_id: github:code-and-sorts/awesome-copilot-agents
-first_seen: '2026-12-17T11:44:27.772348+05:30'
-last_seen: '2026-12-17T11:44:27.772348+05:30'
-last_checked: '2026-12-17T11:44:27.772348+05:30'
+first_seen: '2026-12-18T02:16:44.441107+05:30'
+last_seen: '2026-12-18T02:16:44.441107+05:30'
+last_checked: '2026-12-18T02:16:44.441107+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository providing GitHub instructions, prompts, and agent markdown files designed to optimize GitHub Copilot workflows.
-* Features resources focused on custom AI agents, prompt engineering, and agent skills within VS Code Copilot Chat.
-* Incorporates Model Context Protocol (MCP) integrations to extend the capabilities and contextual awareness of GitHub Copilot.
+* Curated repository aggregating custom GitHub Copilot instructions, prompts, skills, Model Context Protocols (MCPs), and agent markdown configurations.
+* Designed to enhance and extend the extensibility, contextual awareness, and automation capabilities of VS Code Copilot Chat and AI agents.
+* Open-source resource providing standardized patterns for prompt engineering and specialized agent development within the GitHub ecosystem.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Code-and-Sorts
-- Stars: 606
+- Stars: 607
 - Forks: 112
 - Language: TypeScript
 - Topics: agent-skills, ai-agents, awesome, awesome-list, copilot-instructions, copilot-prompting, custom-agents, github-copilot, mcp, prompt-engineering, vscode-copilot-chat
-- Last Updated: 2026-12-16T14:48:11Z
+- Last Updated: 2026-12-17T11:43:58Z
 - License: CC0-1.0
 - Archived: No
 - Created At: 2025-04-19T17:37:01Z

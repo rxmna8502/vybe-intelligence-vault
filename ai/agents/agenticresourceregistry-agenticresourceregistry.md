@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AgenticResourceRegistry/AgenticResourceRegistry
-collected_at: '2026-12-17T20:51:20.513508+05:30'
+collected_at: '2026-12-18T02:18:34.601471+05:30'
 published_at: '2026-12-17T08:22:05Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-03-30T16:05:36Z'
 pushed_at: '2026-12-07T11:37:00Z'
 resource_id: github:agenticresourceregistry/agenticresourceregistry
-first_seen: '2026-12-17T20:51:20.513508+05:30'
-last_seen: '2026-12-17T20:51:20.513508+05:30'
-last_checked: '2026-12-17T20:51:20.513508+05:30'
+first_seen: '2026-12-18T02:18:34.601471+05:30'
+last_seen: '2026-12-18T02:18:34.601471+05:30'
+last_checked: '2026-12-18T02:18:34.601471+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Self-hosted, Apache 2.0-licensed Python platform designed for sharing and discovering coding agent resources and skills across development teams.
-* Integrates natively with multiple AI coding assistants and CLI tools, including Claude Code, Kiro, Cursor, Codex, Pi, and the Model Context Protocol (MCP).
-* Features built-in analytics, insights, and a playground environment to track and optimize agent resource utilization.
+* Provides a self-hosted, Apache 2.0-licensed registry for sharing and discovering coding agent resources and skills across development teams.
+* Integrates with multiple coding assistants and tools including Claude Code, Kiro, Cursor, Codex, and Pi.
+* Features built-in analytics, insights, and a playground for managing and monitoring large language model agent configurations.
 
 ## Why It Matters
 

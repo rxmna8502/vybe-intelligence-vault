@@ -13,13 +13,14 @@ collected_at: '2026-12-17T20:44:50.627284+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:show-hn-i-m-80-and-built-a-wisdom-playground-with
 first_seen: '2026-12-17T11:35:04.066744+05:30'
 last_seen: '2026-12-17T20:44:50.627284+05:30'
 last_checked: '2026-12-17T20:44:50.627284+05:30'
 health_score: 100
 ---
+
 
 # Show HN: I'm 80 and built a wisdom playground with AI
 

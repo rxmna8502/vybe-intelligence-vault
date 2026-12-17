@@ -4,23 +4,23 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/agent0ai/agent-zero
-collected_at: '2026-12-16T01:20:22.755711+05:30'
-published_at: '2026-12-15T18:19:21Z'
+collected_at: '2026-12-18T02:18:19.570694+05:30'
+published_at: '2026-12-17T20:42:55Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 20140
+stars: 20170
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2024-06-10T09:10:45Z'
-pushed_at: '2026-12-15T02:00:56Z'
+pushed_at: '2026-12-17T17:11:52Z'
 resource_id: github:agent0ai/agent-zero
-first_seen: '2026-12-16T01:20:22.755711+05:30'
-last_seen: '2026-12-16T01:20:22.755711+05:30'
-last_checked: '2026-12-16T01:20:22.755711+05:30'
+first_seen: '2026-12-18T02:18:19.570694+05:30'
+last_seen: '2026-12-18T02:18:19.570694+05:30'
+last_checked: '2026-12-18T02:18:19.570694+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular, autonomous AI agent framework designed for dynamic, multi-step problem solving in Linux environments.
-* Utilizes a Python-based architecture focused on tool execution, context management, and adaptive reasoning loops.
-* Supports extensible agent capabilities, enabling
+* Implements an autonomous AI agent framework designed for deep execution capabilities, including direct interaction with local Linux environments and system tools.
+* Features a modular architecture supporting dynamic code generation, multi-agent collaboration, and real-time execution feedback loops.
+* Integrates extensible toolsets for system administration, web navigation, and programmable problem-solving directly within the host infrastructure.
 
 ## Why It Matters
 
@@ -39,15 +39,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: agent0ai
-- Stars: 20140
-- Forks: 3924
+- Stars: 20170
+- Forks: 3929
 - Language: Python
 - Topics: agent, ai, assistant, autonomous, linux, zero
-- Last Updated: 2026-12-15T18:19:21Z
+- Last Updated: 2026-12-17T20:42:55Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-06-10T09:10:45Z
-- Pushed At: 2026-12-15T02:00:56Z
+- Pushed At: 2026-12-17T17:11:52Z
 
 ## Possible Use Cases
 

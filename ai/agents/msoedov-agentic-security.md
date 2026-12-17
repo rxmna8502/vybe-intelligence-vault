@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/msoedov/agentic_security
-collected_at: '2026-12-17T20:50:40.549324+05:30'
+collected_at: '2026-12-18T02:17:54.475069+05:30'
 published_at: '2026-12-17T12:59:32Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-04-11T17:18:54Z'
 pushed_at: '2026-12-16T10:42:48Z'
 resource_id: github:msoedov/agentic_security
-first_seen: '2026-12-17T20:50:40.549324+05:30'
-last_seen: '2026-12-17T20:50:40.549324+05:30'
-last_checked: '2026-12-17T20:50:40.549324+05:30'
+first_seen: '2026-12-18T02:17:54.475069+05:30'
+last_seen: '2026-12-18T02:17:54.475069+05:30'
+last_checked: '2026-12-18T02:17:54.475069+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an agent-driven vulnerability scanner and automated AI red-teaming framework designed to probe Large Language Models for security flaws.
-* Features specialized modules for LLM fuzzing, jailbreak generation, prompt testing, and evaluating the robustness of underlying guardrails.
-* Utilizes an agentic architecture to dynamically adapt attack vectors and aggregate evaluation results for comprehensive security assessments.
+* Implements an agent-driven vulnerability scanner and AI red teaming framework designed to automate the discovery of LLM security flaws, jailbreaks, and guardrail bypasses.
+* Utilizes iterative LLM fuzzing and prompt-testing strategies to evaluate and stress-test target AI models and agent frameworks.
+* Aggregates vulnerability metrics and evaluation data to benchmark the robustness and safety compliance of deployed language models.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: msoedov
 - Stars: 2077
-- Forks: 347
+- Forks: 348
 - Language: Python
 - Topics: agent-framework, agent-security, ai-red-team, llm-evaluation, llm-evaluation-framework, llm-fuzzer, llm-fuzzer-aggregator, llm-fuzzing, llm-guardrails, llm-jailbreaks, llm-scanner, llm-security, llm-vulnerabilities, prompt-testing
 - Last Updated: 2026-12-17T12:59:32Z

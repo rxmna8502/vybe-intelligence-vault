@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/labring/sealos
-collected_at: '2026-12-17T20:49:30.491573+05:30'
+collected_at: '2026-12-18T02:16:44.455695+05:30'
 published_at: '2026-12-17T06:24:41Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2018-08-15T12:22:50Z'
 pushed_at: '2026-11-23T12:22:53Z'
 resource_id: github:labring/sealos
-first_seen: '2026-12-17T20:49:30.491573+05:30'
-last_seen: '2026-12-17T20:49:30.491573+05:30'
-last_checked: '2026-12-17T20:49:30.491573+05:30'
+first_seen: '2026-12-18T02:16:44.455695+05:30'
+last_seen: '2026-12-18T02:16:44.455695+05:30'
+last_checked: '2026-12-18T02:16:44.455695+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements high-availability Kubernetes cluster deployment and lifecycle management leveraging low-level kernel components like IPVS and Kubeadm.
-* Provides a cloud operating system abstraction layer designed for containerized workloads and automated container infrastructure operations.
-* Integrates AI-powered operational workflows to autonomously maintain and run applications deployed directly from source repositories or coding agents.
+* Cloud operating system leveraging Kubernetes and IPVS to facilitate high-availability cluster installation and container orchestration.
+* Integrates automated deployment workflows for real projects originating from GitHub or AI coding agents.
+* Incorporates AI-driven operational capabilities to maintain continuous application uptime and cluster management.
 
 ## Why It Matters
 

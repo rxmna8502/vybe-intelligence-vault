@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FlowiseAI/Flowise
-collected_at: '2026-12-17T20:50:55.510743+05:30'
-published_at: '2026-12-17T14:27:52Z'
+collected_at: '2026-12-18T02:18:09.537625+05:30'
+published_at: '2026-12-17T20:46:11Z'
 tags:
 - agents
 - frontend_ui
@@ -15,7 +15,7 @@ tags:
 - scripts
 - typescript
 - workflows
-stars: 55619
+stars: 55620
 language: TypeScript
 status: active
 license: NOASSERTION
@@ -23,9 +23,9 @@ archived: true
 created_at: '2023-03-31T12:23:09Z'
 pushed_at: '2026-08-13T12:38:19Z'
 resource_id: github:flowiseai/flowise
-first_seen: '2026-12-17T20:50:55.510743+05:30'
-last_seen: '2026-12-17T20:50:55.510743+05:30'
-last_checked: '2026-12-17T20:50:55.510743+05:30'
+first_seen: '2026-12-18T02:18:09.537625+05:30'
+last_seen: '2026-12-18T02:18:09.537625+05:30'
+last_checked: '2026-12-18T02:18:09.537625+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,7 @@ health_score: 100
 
 ## Summary
 
-* Low-code/no-code TypeScript framework designed for visually constructing custom LLM applications, multi-agent systems, and RAG pipelines.
-* Integrates directly with LangChain to orchestrate complex agentic workflows and automated LLM-based task execution.
-* Leverages a React-based frontend and Node.js backend to provide an interactive graphical canvas for workflow automation.
+* Utilizes TypeScript
 
 ## Why It Matters
 
@@ -44,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: FlowiseAI
-- Stars: 55619
-- Forks: 25078
+- Stars: 55620
+- Forks: 25077
 - Language: TypeScript
 - Topics: agentic-ai, agentic-workflow, agents, artificial-intelligence, chatbot, chatgpt, javascript, langchain, large-language-models, low-code, multiagent-systems, no-code, openai, rag, react, typescript, workflow-automation
-- Last Updated: 2026-12-17T14:27:52Z
+- Last Updated: 2026-12-17T20:46:11Z
 - License: NOASSERTION
 - Archived: Yes
 - Created At: 2023-03-31T12:23:09Z

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/streamlit/example-app-langchain-rag
-collected_at: '2026-12-17T11:43:17.628338+05:30'
+collected_at: '2026-12-18T02:15:34.404061+05:30'
 published_at: '2026-10-30T08:14:30Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-03-01T22:26:37Z'
 pushed_at: '2024-08-12T19:19:14Z'
 resource_id: github:streamlit/example-app-langchain-rag
-first_seen: '2026-12-17T11:43:17.628338+05:30'
-last_seen: '2026-12-17T11:43:17.628338+05:30'
-last_checked: '2026-12-17T11:43:17.628338+05:30'
+first_seen: '2026-12-18T02:15:34.404061+05:30'
+last_seen: '2026-12-18T02:15:34.404061+05:30'
+last_checked: '2026-12-18T02:15:34.404061+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) architecture using LangChain for contextual document querying.
-* Integrates a vector store backend to support similarity search and hybrid search methodologies.
-* Provides an interactive Streamlit user interface for real-time natural language interaction with custom data sources.
+* Implements a Retrieval-Augmented Generation (RAG) pipeline leveraging LangChain for document processing and context retrieval.
+* Integrates a vector store backend to support semantic similarity and hybrid search capabilities.
+* Provides an interactive Streamlit user interface for querying data and visualizing retrieved context.
 
 ## Why It Matters
 

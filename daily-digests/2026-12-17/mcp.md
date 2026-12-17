@@ -1,19 +1,31 @@
 ---
-title: "fouradata/mcp"
-content_type: "repo"
-engine: "v2"
-category: "Tooling"
-tech_stack: ["JavaScript", "Node.js", "TypeScript", "Model Context Protocol (MCP)", "HTTP/HTTPS", "Proxy Rotation", "Browser Automation (via MCP tools)"]
+title: fouradata/mcp
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-17
+tech_stack:
+- JavaScript
+- Node.js
+- TypeScript
+- Model Context Protocol (MCP)
+- HTTP/HTTPS
+- Proxy Rotation
+- Browser Automation (via MCP tools)
 quality_score: 9
 rag_relevance: 8
-deployment_complexity: "Medium"
-tags: ["web scraping", "MCP server", "AI agents", "proxy rotation", "browser automation"]
-source: "https://github.com/fouradata/mcp"
+deployment_complexity: Medium
+tags:
+- web scraping
+- MCP server
+- AI agents
+- proxy rotation
+- browser automation
+source: https://github.com/fouradata/mcp
 stars: 4
-language: "JavaScript"
-last_updated: "2026-07-13T10:18:45Z"
-discovered_at: "2026-07-13T10:24:22Z"
-evaluated_by: "mistral-small-latest"
+language: JavaScript
+last_updated: '2026-07-13T10:18:45Z'
+discovered_at: '2026-07-13T10:24:22Z'
+evaluated_by: mistral-small-latest
 ---
 
 ## Summary

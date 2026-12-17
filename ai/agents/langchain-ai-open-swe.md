@@ -4,26 +4,25 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/open-swe
-collected_at: '2026-12-16T14:52:29.563091+05:30'
-published_at: '2026-12-16T03:40:48Z'
+collected_at: '2026-12-18T02:17:04.490242+05:30'
+published_at: '2026-12-17T17:18:16Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - openai
 - python
-- workflows
-stars: 11317
+stars: 11325
 language: Python
 status: active
 license: MIT
 archived: false
 created_at: '2025-05-21T21:44:24Z'
-pushed_at: '2026-12-16T08:22:03Z'
+pushed_at: '2026-12-17T20:16:59Z'
 resource_id: github:langchain-ai/open-swe
-first_seen: '2026-12-16T14:52:29.563091+05:30'
-last_seen: '2026-12-16T14:52:29.563091+05:30'
-last_checked: '2026-12-16T14:52:29.563091+05:30'
+first_seen: '2026-12-18T02:17:04.490242+05:30'
+last_seen: '2026-12-18T02:17:04.490242+05:30'
+last_checked: '2026-12-18T02:17:04.490242+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source, asynchronous coding agent architecture in Python designed for autonomous software engineering workflows.
-* Integrates with advanced Large Language Models (LLMs), including Anthropic's Claude and OpenAI models, to execute complex multi-step coding tasks.
-* Provides extensible agentic primitives optimized for repository-level code analysis, editing, and execution loops.
+* Implements an open-source, asynchronous architecture designed for autonomous software engineering agents.
+* Integrates natively with advanced Large Language Models (LLMs) including Anthropic (Claude Code) and OpenAI models.
+* Utilizes asynchronous execution patterns for efficient task handling, multi-step reasoning, and codebase manipulation.
 
 ## Why It Matters
 
@@ -42,15 +41,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 11317
+- Stars: 11325
 - Forks: 1326
 - Language: Python
 - Topics: agent, agents, ai, anthropic, claudecode, llm, llms, openai
-- Last Updated: 2026-12-16T03:40:48Z
+- Last Updated: 2026-12-17T17:18:16Z
 - License: MIT
 - Archived: No
 - Created At: 2025-05-21T21:44:24Z
-- Pushed At: 2026-12-16T08:22:03Z
+- Pushed At: 2026-12-17T20:16:59Z
 
 ## Possible Use Cases
 

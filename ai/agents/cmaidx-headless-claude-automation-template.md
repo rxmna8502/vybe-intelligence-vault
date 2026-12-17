@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/cmAIdx/headless-claude-automation-template
-collected_at: '2026-12-17T20:51:00.538095+05:30'
+collected_at: '2026-12-18T02:18:14.524033+05:30'
 published_at: '2026-11-10T15:39:38Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2026-02-28T19:33:02Z'
 pushed_at: '2026-03-02T03:11:44Z'
 resource_id: github:cmaidx/headless-claude-automation-template
-first_seen: '2026-12-17T20:51:00.538095+05:30'
-last_seen: '2026-12-17T20:51:00.538095+05:30'
-last_checked: '2026-12-17T20:51:00.538095+05:30'
+first_seen: '2026-12-18T02:18:14.524033+05:30'
+last_seen: '2026-12-18T02:18:14.524033+05:30'
+last_checked: '2026-12-18T02:18:14.524033+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Utilizes headless Claude agents within CI/CD pipelines to ingest requirements documents and autonomously execute end-to-end software delivery workflows.
-* Integrates with issue tracking systems like Linear and version control platforms to automate feature implementation and generate pull requests.
-* Orchestrates multi-agent coordination via GitHub Actions to streamline autonomous coding and minimize human intervention in the development lifecycle.
+* Implements a headless agent execution pipeline using Claude Code to drive autonomous software delivery directly from input requirements documents.
+* Integrates with CI/CD workflows and GitHub Actions to automatically generate, test, and submit pull requests for review.
+* Coordinates multi-agent task execution and issue tracking synchronization via integrated project management tools like Linear.
 
 ## Why It Matters
 

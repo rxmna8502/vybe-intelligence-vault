@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/run-llama/ParseBench
-collected_at: '2026-12-17T11:45:22.754223+05:30'
+collected_at: '2026-12-18T02:17:39.528966+05:30'
 published_at: '2026-12-16T05:48:41Z'
 tags:
 - agents
@@ -14,18 +14,17 @@ tags:
 - models
 - python
 - rag
-- workflows
 stars: 670
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-04-10T20:46:33Z'
-pushed_at: '2026-12-17T05:12:46Z'
+pushed_at: '2026-12-17T17:45:31Z'
 resource_id: github:run-llama/parsebench
-first_seen: '2026-12-17T11:45:22.754223+05:30'
-last_seen: '2026-12-17T11:45:22.754223+05:30'
-last_checked: '2026-12-17T11:45:22.754223+05:30'
+first_seen: '2026-12-18T02:17:39.528966+05:30'
+last_seen: '2026-12-18T02:17:39.528966+05:30'
+last_checked: '2026-12-18T02:17:39.528966+05:30'
 health_score: 100
 ---
 
@@ -33,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive evaluation benchmark specifically designed to assess document parsing and information extraction capabilities in AI agents and Vision-Language Models (VLMs).
-* Measures model performance across critical document AI subtasks, including complex PDF parsing, OCR, and structured table extraction.
-* Integrates directly with the LlamaIndex ecosystem to streamline evaluation workflows for machine learning practitioners working with document-heavy retrieval-augmented generation (RAG) systems.
+* Evaluates and benchmarks document-parsing capabilities, OCR, and table-extraction performance specifically tailored for AI agents and vision-language models.
+* Integrates directly with the LlamaIndex ecosystem to streamline standardized evaluation pipelines for unstructured PDF and document ingestion.
+* Measures parsing fidelity across complex multi-modal layouts to assess the production-readiness of large language models and machine learning parsers.
 
 ## Why It Matters
 
@@ -52,7 +51,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-10T20:46:33Z
-- Pushed At: 2026-12-17T05:12:46Z
+- Pushed At: 2026-12-17T17:45:31Z
 
 ## Possible Use Cases
 
