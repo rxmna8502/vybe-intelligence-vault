@@ -14,14 +14,14 @@ This index groups resources by direct developer use-cases and design goals.
 
 ## Orchestrating Multi-Agent Logic
 
-- [crewAIInc/crewAI-tools](https://github.com/crewAIInc/crewAI-tools) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/crewaiinc-crewai-tools.md))
+- [datarobot-community/datarobot-agent-templates](https://github.com/datarobot-community/datarobot-agent-templates) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/datarobot-community-datarobot-agent-templates.md))
 - [BrandPeng/Langchain1.0-Langgraph1.0-Learning](https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md))
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/maunappl8-openai-agents-ts-kit.md))
 - [panaversity/langgraph-agents-template](https://github.com/panaversity/langgraph-agents-template) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/panaversity-langgraph-agents-template.md))
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/deepset-ai-haystack.md))
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/fetchai-innovation-lab-examples.md))
 - [scotthavird/crewai-template](https://github.com/scotthavird/crewai-template) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/scotthavird-crewai-template.md))
-- [wassim249/fastapi-langgraph-agent-production-ready-template](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md))
+- [lgesuellip/langgraph-whatsapp-agent](https://github.com/lgesuellip/langgraph-whatsapp-agent) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/lgesuellip-langgraph-whatsapp-agent.md))
 
 ## Document Knowledge base & Search (RAG)
 
@@ -54,13 +54,13 @@ This index groups resources by direct developer use-cases and design goals.
 - [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/kruxai-ragbuilder.md))
 - [weaviate/Verba](https://github.com/weaviate/Verba) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/weaviate-verba.md))
 - [pypi/warehouse](https://github.com/pypi/warehouse) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/resources/pypi-warehouse.md))
-- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/shubhamsaboo-awesome-llm-apps.md))
+- [coree/awesome-rag](https://github.com/coree/awesome-rag) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/coree-awesome-rag.md))
 
 ## Script Automations & External API Integration
 
 - [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000) (Category: `automation-workflows` | [`Local File`](../../ai/rag/ritik-prog-n8n-automation-templates-5000.md))
 - [Black Forest Labs · GitHub](https://github.com/black-forest-labs) (Category: `automation-workflows` | [`Local File`](../../ai/resources/black-forest-labs-github.md))
-- [crewAIInc/crewAI-tools](https://github.com/crewAIInc/crewAI-tools) (Category: `automation-workflows` | [`Local File`](../../ai/agents/crewaiinc-crewai-tools.md))
+- [lgesuellip/langgraph-whatsapp-agent](https://github.com/lgesuellip/langgraph-whatsapp-agent) (Category: `automation-workflows` | [`Local File`](../../ai/agents/lgesuellip-langgraph-whatsapp-agent.md))
 - [langchain-ai/langchain-skills](https://github.com/langchain-ai/langchain-skills) (Category: `automation-workflows` | [`Local File`](../../ai/agents/langchain-ai-langchain-skills.md))
 - [BrandPeng/Langchain1.0-Langgraph1.0-Learning](https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning) (Category: `automation-workflows` | [`Local File`](../../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md))
 - [AlexPEClub/ai-coding-starter-kit](https://github.com/AlexPEClub/ai-coding-starter-kit) (Category: `automation-workflows` | [`Local File`](../../ai/agents/alexpeclub-ai-coding-starter-kit.md))
@@ -101,4 +101,4 @@ This index groups resources by direct developer use-cases and design goals.
 - [cuArms: GPU-Accelerated Conflict-Based Planning for Multi-Arm Manipulation](https://arxiv.org/abs/2610.36250) (Category: `learning-paths` | [`Local File`](../../ai/research/arxiv-2610-36250.md))
 
 ---
-*Last updated: 2026-12-17 12:01 IST*
+*Last updated: 2026-12-17 21:06 IST*

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/Agentic-LanggraphCrash-course
-collected_at: '2026-12-16T01:20:52.695547+05:30'
+collected_at: '2026-12-17T20:51:35.507155+05:30'
 published_at: '2026-12-10T13:05:38Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-06-18T17:08:17Z'
 pushed_at: '2025-08-02T11:48:08Z'
 resource_id: github:krishnaik06/agentic-langgraphcrash-course
-first_seen: '2026-12-16T01:20:52.695547+05:30'
-last_seen: '2026-12-16T01:20:52.695547+05:30'
-last_checked: '2026-12-16T01:20:52.695547+05:30'
+first_seen: '2026-12-17T20:51:35.507155+05:30'
+last_seen: '2026-12-17T20:51:35.507155+05:30'
+last_checked: '2026-12-17T20:51:35.507155+05:30'
 health_score: 100
 ---
 
@@ -30,7 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements stateful, multi-agent workflow orchestration using LangGraph primitives
+* Implements foundational and advanced agentic workflows utilizing the LangGraph framework within interactive Jupyter Notebooks.
+* Demonstrates state management, cyclical graph architectures, and multi-agent coordination patterns for Large Language Models.
+* Provides hands-on code examples for building autonomous decision-making loops and tool-calling execution pipelines.
 
 ## Why It Matters
 
@@ -40,7 +42,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: krishnaik06
 - Stars: 240
-- Forks: 225
+- Forks: 227
 - Language: Jupyter Notebook
 - Topics: None
 - Last Updated: 2026-12-10T13:05:38Z

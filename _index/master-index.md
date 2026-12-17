@@ -4,7 +4,7 @@ Welcome to your private local Intelligence Vault.
 
 ## AI
 
-- **ai/agents**: 8188 files
+- **ai/agents**: 8287 files
 - **ai/community**: 9 files
 - **ai/companies**: 10 files
 - **ai/companies/anthropic**: 10 files
@@ -12,9 +12,9 @@ Welcome to your private local Intelligence Vault.
 - **ai/companies/mistral**: 10 files
 - **ai/companies/openai**: 6 files
 - **ai/models**: 875 files
-- **ai/rag**: 14870 files
+- **ai/rag**: 14953 files
 - **ai/releases**: 1 files
-- **ai/research**: 24290 files
+- **ai/research**: 24405 files
 - **ai/resources**: 1537 files
 - **ai/trending**: 5 files
 
@@ -22,7 +22,7 @@ Welcome to your private local Intelligence Vault.
 
 - **web-development/framer-motion**: 3 files
 - **web-development/gsap**: 3 files
-- **web-development/nextjs**: 87 files
+- **web-development/nextjs**: 88 files
 - **web-development/react-three-fiber**: 22 files
 - **web-development/shadcn-ui**: 26 files
 - **web-development/tailwind**: 3 files
@@ -57,4 +57,4 @@ Welcome to your private local Intelligence Vault.
 - [Skill Index](skill-index.md)
 
 ---
-*Index generated on 2026-12-17T11:58:25.404315+05:30*
+*Index generated on 2026-12-17T21:03:29.346509+05:30*

@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: Salesforce/wikitext (Likes: 765, Downloads: 4136778)
+Trending Hugging Face dataset: Salesforce/wikitext (Likes: 766, Downloads: 4202392)
 
 ## Use Cases
 

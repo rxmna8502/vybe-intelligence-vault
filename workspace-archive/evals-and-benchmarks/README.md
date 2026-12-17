@@ -15,7 +15,7 @@ Rigorous evaluations protect against regressions in model behavior, prompt drift
 - [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder) (framework - ESSENTIAL Tier)
 - [weaviate/Verba](https://github.com/weaviate/Verba) (benchmark - ESSENTIAL Tier)
 - [pypi/warehouse](https://github.com/pypi/warehouse) (benchmark - ESSENTIAL Tier)
-- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (benchmark - ESSENTIAL Tier)
+- [coree/awesome-rag](https://github.com/coree/awesome-rag) (framework - ESSENTIAL Tier)
 
 ## Best GitHub Repositories
 
@@ -44,4 +44,4 @@ https://github.com/explodinggradients/ragas (Ragas)
 
 ---
 
-*Last updated: 2026-12-17 12:00 IST*
+*Last updated: 2026-12-17 21:05 IST*

@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/reworkd/AgentGPT
-collected_at: '2026-12-17T11:45:42.763167+05:30'
-published_at: '2026-12-17T01:55:42Z'
+collected_at: '2026-12-17T20:50:45.484284+05:30'
+published_at: '2026-12-17T14:32:53Z'
 tags:
 - agents
 - frontend_ui
@@ -13,7 +13,8 @@ tags:
 - openai
 - rag
 - typescript
-stars: 36265
+- workflows
+stars: 36263
 language: TypeScript
 status: active
 license: GPL-3.0
@@ -21,9 +22,9 @@ archived: true
 created_at: '2023-04-07T02:29:19Z'
 pushed_at: '2025-04-29T01:19:32Z'
 resource_id: github:reworkd/agentgpt
-first_seen: '2026-12-17T11:45:42.763167+05:30'
-last_seen: '2026-12-17T11:45:42.763167+05:30'
-last_checked: '2026-12-17T11:45:42.763167+05:30'
+first_seen: '2026-12-17T20:50:45.484284+05:30'
+last_seen: '2026-12-17T20:50:45.484284+05:30'
+last_checked: '2026-12-17T20:50:45.484284+05:30'
 health_score: 100
 ---
 
@@ -31,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Implements browser-based autonomous AI agent orchestration leveraging Large Language Models (LLMs) and LangChain primitives for recursive task execution.
-* Built on the T3 Stack using TypeScript, integrating Next.js for full-stack architecture and real-time state management.
-* Utilizes iterative feedback loops to decompose high-level user objectives into dynamically generated sub-tasks and executed tool calls.
+* Implements a full-stack web application using TypeScript and the T3 Stack (Next.js, Tailwind CSS, Prisma) to deploy autonomous AI agents directly within the browser.
+* Integrates LangChain and OpenAI LLMs to orchestrate iterative task generation, execution loops, and goal-directed agent reasoning.
+* Utilizes asynchronous execution pipelines and vector database integrations to manage agent memory, context windows, and multi-step workflows.
 
 ## Why It Matters
 
@@ -42,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: reworkd
-- Stars: 36265
+- Stars: 36263
 - Forks: 9132
 - Language: TypeScript
 - Topics: agent, agentgpt, agents, agi, ai, ai-agents, autogpt, baby-agi, gpt, langchain, llm, next, openai, t3, t3-stack
-- Last Updated: 2026-12-17T01:55:42Z
+- Last Updated: 2026-12-17T14:32:53Z
 - License: GPL-3.0
 - Archived: Yes
 - Created At: 2023-04-07T02:29:19Z

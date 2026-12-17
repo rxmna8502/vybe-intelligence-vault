@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial
-collected_at: '2026-12-16T01:20:52.749054+05:30'
-published_at: '2026-12-14T10:23:27Z'
+collected_at: '2026-12-17T20:51:35.571567+05:30'
+published_at: '2026-12-17T08:10:41Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
-stars: 1124
+- workflows
+stars: 1125
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-12-14T14:33:57Z'
 pushed_at: '2025-09-18T07:01:44Z'
 resource_id: github:langchain-opentutorial/langchain-opentutorial
-first_seen: '2026-12-16T01:20:52.749054+05:30'
-last_seen: '2026-12-16T01:20:52.749054+05:30'
-last_checked: '2026-12-16T01:20:52.749054+05:30'
+first_seen: '2026-12-17T20:51:35.571567+05:30'
+last_seen: '2026-12-17T20:51:35.571567+05:30'
+last_checked: '2026-12-17T20:51:35.571567+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides comprehensive, Jupyter Notebook-based tutorials for mastering LangChain and LangGraph frameworks.
-* Focuses on practical implementation details for building stateful, multi-agent LLM systems and advanced retrieval pipelines.
-* Covers core orchestration concepts, prompt engineering patterns, and tool-use integration for AI application development.
+* Provides an open-source collection of Jupyter Notebook tutorials specifically designed for learning LangChain and LangGraph frameworks.
+* Focuses on practical implementations of advanced LLM application patterns, including autonomous agents and graph-based orchestration workflows.
+* Serves as an actively maintained educational resource for developers building stateful, multi-agent AI systems.
 
 ## Why It Matters
 
@@ -39,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: LangChain-OpenTutorial
-- Stars: 1124
+- Stars: 1125
 - Forks: 347
 - Language: Jupyter Notebook
 - Topics: agent, langchain, langgraph
-- Last Updated: 2026-12-14T10:23:27Z
+- Last Updated: 2026-12-17T08:10:41Z
 - License: MIT
 - Archived: No
 - Created At: 2024-12-14T14:33:57Z

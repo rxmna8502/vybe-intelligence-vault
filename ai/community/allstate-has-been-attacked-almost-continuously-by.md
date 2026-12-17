@@ -13,13 +13,14 @@ collected_at: '2026-12-17T11:35:05.306368+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:allstate-has-been-attacked-almost-continuously-by
 first_seen: '2026-12-17T11:35:05.306368+05:30'
 last_seen: '2026-12-17T11:35:05.306368+05:30'
 last_checked: '2026-12-17T11:35:05.306368+05:30'
 health_score: 100
 ---
+
 
 # Allstate has been attacked almost continuously by AI tools
 

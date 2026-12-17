@@ -14,13 +14,14 @@ tags:
 - anthropic
 - hackernews
 - reddit
-status: active
+status: inactive
 resource_id: hackernews:condemn-alpoge-and-anthropic-s-anti-scientific-beh
 first_seen: '2026-12-17T11:35:03.102134+05:30'
 last_seen: '2026-12-17T11:35:03.102134+05:30'
 last_checked: '2026-12-17T11:35:03.102134+05:30'
 health_score: 100
 ---
+
 
 # Condemn Alpöge and Anthropic's anti-scientific behavior
 

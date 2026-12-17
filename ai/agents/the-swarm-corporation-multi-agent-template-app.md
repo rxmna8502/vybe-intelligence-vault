@@ -4,13 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/The-Swarm-Corporation/Multi-Agent-Template-App
-collected_at: '2026-12-16T01:21:02.868353+05:30'
+collected_at: '2026-12-17T20:51:45.662984+05:30'
 published_at: '2026-11-03T10:01:53Z'
 tags:
 - agents
 - github-repo
 - shell
-- workflows
 stars: 49
 language: Shell
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-06-06T03:06:47Z'
 pushed_at: '2025-12-08T06:12:42Z'
 resource_id: github:the-swarm-corporation/multi-agent-template-app
-first_seen: '2026-12-16T01:21:02.868353+05:30'
-last_seen: '2026-12-16T01:21:02.868353+05:30'
-last_checked: '2026-12-16T01:21:02.868353+05:30'
+first_seen: '2026-12-17T20:51:45.662984+05:30'
+last_seen: '2026-12-17T20:51:45.662984+05:30'
+last_checked: '2026-12-17T20:51:45.662984+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,8 @@ health_score: 100
 
 ## Summary
 
-* Provides a high-performance, minimalist boilerplate for rapidly bootstrapping multi-agent LLM applications and agentic workflows.
-* Integrates foundational agent frameworks and operational tools including AutoGen, CrewAI, LangChain, and AgentOps.
-* Supports diverse transformer models and Hugging Face pipelines for scalable, multi-agent experimentation and deployment.
+* Provides a streamlined, high-performance boilerplate for rapidly deploying multi-agent AI applications and frameworks.
+* Integrates seamlessly with prominent agentic and LLM ecosystems, including AutoGen, CrewAI, LangChain, and
 
 ## Why It Matters
 

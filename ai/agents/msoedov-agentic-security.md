@@ -4,15 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/msoedov/agentic_security
-collected_at: '2026-12-17T11:45:37.721613+05:30'
-published_at: '2026-12-16T18:01:43Z'
+collected_at: '2026-12-17T20:50:40.549324+05:30'
+published_at: '2026-12-17T12:59:32Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - python
-- workflows
-stars: 2074
+stars: 2077
 language: Python
 status: active
 license: Apache-2.0
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-04-11T17:18:54Z'
 pushed_at: '2026-12-16T10:42:48Z'
 resource_id: github:msoedov/agentic_security
-first_seen: '2026-12-17T11:45:37.721613+05:30'
-last_seen: '2026-12-17T11:45:37.721613+05:30'
-last_checked: '2026-12-17T11:45:37.721613+05:30'
+first_seen: '2026-12-17T20:50:40.549324+05:30'
+last_seen: '2026-12-17T20:50:40.549324+05:30'
+last_checked: '2026-12-17T20:50:40.549324+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an agent-driven framework for automated AI red teaming, LLM vulnerability scanning, and fuzzing.
-* Evaluates Large Language Models against complex attack vectors, including jailbreaks, prompt injection, and guardrail bypasses.
-* Aggregates and executes specialized security testing payloads using configurable autonomous agent workflows.
+* Implements an agent-driven vulnerability scanner and automated AI red-teaming framework designed to probe Large Language Models for security flaws.
+* Features specialized modules for LLM fuzzing, jailbreak generation, prompt testing, and evaluating the robustness of underlying guardrails.
+* Utilizes an agentic architecture to dynamically adapt attack vectors and aggregate evaluation results for comprehensive security assessments.
 
 ## Why It Matters
 
@@ -41,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: msoedov
-- Stars: 2074
-- Forks: 346
+- Stars: 2077
+- Forks: 347
 - Language: Python
 - Topics: agent-framework, agent-security, ai-red-team, llm-evaluation, llm-evaluation-framework, llm-fuzzer, llm-fuzzer-aggregator, llm-fuzzing, llm-guardrails, llm-jailbreaks, llm-scanner, llm-security, llm-vulnerabilities, prompt-testing
-- Last Updated: 2026-12-16T18:01:43Z
+- Last Updated: 2026-12-17T12:59:32Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-04-11T17:18:54Z

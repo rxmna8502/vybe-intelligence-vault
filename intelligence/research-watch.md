@@ -14,6 +14,7 @@ Academic preprints, benchmark publications, and evaluation frameworks for large 
 | [Trustworthy Agent Network: Trust in Agent Networks Must Be Baked In, Not Bolted On](https://arxiv.org/abs/2605.19035) | `ai-coding-agents/` | 70 |
 | [EIO-Agents: The Missing Semantic Layer for AI Agent Evaluation](https://arxiv.org/abs/2610.07675) | `ai-coding-agents/` | 70 |
 | [MoMoVL: Modality-Aware Adaptive Compression for On-Device Sparsely-Activated Vision-Language Models](https://arxiv.org/abs/2611.23695) | `ai-coding-agents/` | 70 |
+| [ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems](https://arxiv.org/abs/2612.26013) | `ai-coding-agents/` | 70 |
 | [Marginal-Contribution Policy Gradients under Filtered Feedback for Multi-Agent LLMs](https://arxiv.org/abs/2604.22785) | `ai-coding-agents/` | 70 |
 | [The belief-action gap in language model agents](https://arxiv.org/abs/2610.17444) | `ai-coding-agents/` | 70 |
 | [PC-Diffuser: Path-Consistent Capsule CBF Safety Filtering for Diffusion-Based Trajectory Planner](https://arxiv.org/abs/2603.10330) | `ai-coding-agents/` | 70 |
@@ -28,6 +29,5 @@ Academic preprints, benchmark publications, and evaluation frameworks for large 
 | [Evidence-Driven Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](https://arxiv.org/abs/2612.16358) | `ai-coding-agents/` | 70 |
 | [Networked Intelligence: Active Shared Context Graphs for Human-AI Team Science](https://arxiv.org/abs/2607.13220) | `ai-coding-agents/` | 70 |
 | [A Low-Cost, Open Platform for End-to-End Autonomous Driving on a Miniature Ackermann Vehicle](https://arxiv.org/abs/2609.04147) | `ai-coding-agents/` | 70 |
-| [Agentic Cloud Decoys: A Deception-Driven Framework for Autonomous Intrusion Investigation](https://arxiv.org/abs/2607.24006) | `ai-coding-agents/` | 70 |
 
 More resources will appear as the harvester collects them.

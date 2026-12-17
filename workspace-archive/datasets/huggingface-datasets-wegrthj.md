@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face dataset: wegrthj/l36l5h-qi9l-data (Likes: 3, Downloads: 2533654)
+Trending Hugging Face dataset: wegrthj/l36l5h-qi9l-data (Likes: 3, Downloads: 2727548)
 
 ## Use Cases
 

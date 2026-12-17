@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/microsoft/promptflow-rag-project-template
-collected_at: '2026-12-17T11:43:02.639487+05:30'
+collected_at: '2026-12-17T20:48:05.474106+05:30'
 published_at: '2026-11-10T13:51:41Z'
 tags:
 - benchmark
 - github-repo
 - jupyter notebook
 - rag
+- workflows
 stars: 62
 language: Jupyter Notebook
 status: active
@@ -19,9 +20,9 @@ archived: true
 created_at: '2023-12-14T01:47:16Z'
 pushed_at: '2024-09-06T22:11:58Z'
 resource_id: github:microsoft/promptflow-rag-project-template
-first_seen: '2026-12-17T11:43:02.639487+05:30'
-last_seen: '2026-12-17T11:43:02.639487+05:30'
-last_checked: '2026-12-17T11:43:02.639487+05:30'
+first_seen: '2026-12-17T20:48:05.474106+05:30'
+last_seen: '2026-12-17T20:48:05.474106+05:30'
+last_checked: '2026-12-17T20:48:05.474106+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an end-to-end Retrieval-Augmented Generation (RAG) lifecycle using Microsoft Promptflow for development, experimentation, evaluation, and deployment.
-* Integrates multiple vector and relational search backends including Azure AI Search, Azure Cosmos DB, and PostgreSQL.
-* Utilizes Jupyter Notebooks to orchestrate and test RAG pipeline configurations against enterprise data sources.
+* Implements an end-to-end Retrieval-Augmented Generation (RAG) workflow utilizing Microsoft Promptflow for development, evaluation, and experimentation.
+* Integrates multiple enterprise-grade vector and relational data stores, including Azure AI Search, CosmosDB, and PostgreSQL.
+* Facilitates complete lifecycle management from local pipeline prototyping to cloud deployment.
 
 ## Why It Matters
 

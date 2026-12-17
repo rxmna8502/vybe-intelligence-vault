@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-17T11:42:52.568276+05:30'
+collected_at: '2026-12-17T20:47:55.394167+05:30'
 published_at: '2026-12-16T19:40:04Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
-- workflows
 stars: 4040
 language: Python
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2017-07-13T19:46:01Z'
 pushed_at: '2026-12-09T18:48:07Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-17T11:42:52.568276+05:30'
-last_seen: '2026-12-17T11:42:52.568276+05:30'
-last_checked: '2026-12-17T11:42:52.568276+05:30'
+first_seen: '2026-12-17T20:47:55.394167+05:30'
+last_seen: '2026-12-17T20:47:55.394167+05:30'
+last_checked: '2026-12-17T20:47:55.394167+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,7 @@ health_score: 100
 
 ## Summary
 
-* Offers free, interactive AI and machine learning tutorials (Synapsa Commons) with built-in autograding that execute across multiple cloud environments including Google Colab, Kaggle, Binder, and local Jupyter instances.
-* Covers advanced MLOps and responsible AI topics, specifically implementing EU AI Act conformity evidence collection, model validation, and risk management workflows.
-* Implements specialized domain tutorials encompassing Retrieval-Augmented Generation (RAG), autonomous AI agents, Model Context Protocol (MCP), document extraction, predictive maintenance, and MuJoCo-based humanoid robotics simulation.
+* Provides autograded, hands-on AI/ML and
 
 ## Why It Matters
 

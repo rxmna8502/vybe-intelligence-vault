@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/workflow-builder-template
-collected_at: '2026-12-15T02:40:41.101175+05:30'
-published_at: '2026-12-14T01:37:49Z'
+collected_at: '2026-12-17T20:49:45.459626+05:30'
+published_at: '2026-12-17T00:23:42Z'
 tags:
 - agents
 - github-repo
@@ -13,7 +13,7 @@ tags:
 - scripts
 - typescript
 - workflows
-stars: 1257
+stars: 1258
 language: TypeScript
 status: active
 license: NOASSERTION
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-11-03T17:14:16Z'
 pushed_at: '2026-11-10T17:23:41Z'
 resource_id: github:vercel-labs/workflow-builder-template
-first_seen: '2026-12-15T02:40:41.101175+05:30'
-last_seen: '2026-12-15T02:40:41.101175+05:30'
-last_checked: '2026-12-15T02:40:41.101175+05:30'
+first_seen: '2026-12-17T20:49:45.459626+05:30'
+last_seen: '2026-12-17T20:49:45.459626+05:30'
+last_checked: '2026-12-17T20:49:45.459626+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a visual node-based editor interface specifically designed for orchestrating complex AI agent pipelines and data flows in TypeScript.
-* Integrates modular execution runtimes capable of chaining LLM calls, conditional branching, and custom tool execution.
-* Leverages modern web standards and Vercel infrastructure primitives to optimize state management and workflow rendering performance.
+* Implements a visual node-based AI workflow automation architecture using TypeScript.
+* Integrates multi-agent orchestration capabilities for complex, conditional pipeline execution.
+* Leverages Vercel's ecosystem primitives for serverless scalability and real-time state management.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel-labs
-- Stars: 1257
-- Forks: 243
+- Stars: 1258
+- Forks: 242
 - Language: TypeScript
 - Topics: agents, ai, workflows
-- Last Updated: 2026-12-14T01:37:49Z
+- Last Updated: 2026-12-17T00:23:42Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-11-03T17:14:16Z

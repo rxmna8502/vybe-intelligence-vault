@@ -4,13 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/odsc2015/agentic-hackathon-template
-collected_at: '2026-12-16T01:20:32.697708+05:30'
+collected_at: '2026-12-17T20:51:15.477915+05:30'
 published_at: '2026-05-10T13:08:24Z'
 tags:
 - agents
+- benchmark
 - github-repo
 - unknown
-- workflows
 stars: 19
 language: Unknown
 status: active
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-07-24T08:33:29Z'
 pushed_at: '2025-07-25T16:42:10Z'
 resource_id: github:odsc2015/agentic-hackathon-template
-first_seen: '2026-12-16T01:20:32.697708+05:30'
-last_seen: '2026-12-16T01:20:32.697708+05:30'
-last_checked: '2026-12-16T01:20:32.697708+05:30'
+first_seen: '2026-12-17T20:51:15.477915+05:30'
+last_seen: '2026-12-17T20:51:15.477915+05:30'
+last_checked: '2026-12-17T20:51:15.477915+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Standardized repository template providing a pre-configured folder structure and reproducible environment specifications for Agentic AI App Hackathons.
-* Streamlines hackathon project submissions and judging processes by incorporating standardized documentation placeholders.
-* Designed for rapid prototyping and deployment of autonomous agent workflows within a consistent development framework.
+* Provides a standardized repository architecture and folder structure designed for rapid Agentic AI application development and hackathon submissions.
+* Includes a reproducible environment specification to ensure consistency across participant development setups and evaluation pipelines.
+* Features pre-configured documentation placeholders to
 
 ## Why It Matters
 
