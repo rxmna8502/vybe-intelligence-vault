@@ -1,53 +1,37 @@
 ---
-title: JonusNattapong/Oracle-memory
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-17
-tech_stack:
-- TypeScript
-- Node.js
-- MCP (Model Context Protocol)
-- BM25
-- Vector Embeddings (Xenova/all-MiniLM-L6-v2)
-- Entity Graph
-- JSON
-- HTTP/Streamable Transport
-quality_score: 9
+title: "OraclePersonal/Oracle-memory"
+content_type: "repo"
+engine: "v2"
+category: "Tooling"
+tech_stack: ["TypeScript", "MCP (Model Context Protocol)", "BM25", "Vector Search", "Node.js"]
+quality_score: 8
 rag_relevance: 9
-deployment_complexity: Low
-tags:
-- memory-server
-- MCP
-- hybrid-search
-- file-backed
-- agent-coordination
-source: https://github.com/JonusNattapong/Oracle-memory
+deployment_complexity: "Low"
+tags: ["memory persistence", "hybrid search", "agent tooling", "file-backed storage", "MCP server"]
+source: "https://github.com/OraclePersonal/Oracle-memory"
 stars: 1
-language: TypeScript
-last_updated: '2026-07-17T02:49:41Z'
-discovered_at: '2026-07-17T02:52:09Z'
-evaluated_by: mistral-small-latest
+language: "TypeScript"
+last_updated: "2026-07-20T02:33:36Z"
+discovered_at: "2026-07-20T02:44:59Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-Oracle Memory is a file-backed MCP memory server for AI agents that enables persistent, searchable memory across sessions without requiring a database. It combines BM25 keyword search, vector embeddings, and entity graphs for hybrid retrieval, while supporting structured memory types and atomic writes for data integrity.
+Oracle Memory is a file-backed MCP memory server for AI agents that enables persistent, searchable memory across sessions using hybrid keyword and semantic search. It eliminates the need for traditional databases by storing memories in JSON files with optional vector embeddings and entity graphs.
 
 ## Key Features
-- Hybrid search combining BM25 keyword, vector semantic, and entity graph ranking for high-precision recall
-- Four structured memory types (fact, insight, chunk, working) with automatic TTL and session management
-- Atomic writes and file-based storage for simplicity and data integrity without external databases
-- Built-in benchmarking for retrieval quality and temporal correctness to ensure reliability
-- Supports both stdio and HTTP transport modes with optional bearer token authentication
+- File-backed memory storage with atomic writes for reliability
+- Hybrid search combining BM25 keyword and vector semantic search
+- Automated memory lifecycle management (consolidation, promotion, pruning)
+- Entity relationship graph for contextual recall
+- Zero-database architecture with optional vector embeddings
 
 ## Why It Matters for RAG Builders
-Oracle Memory eliminates the need for external databases in AI agent memory systems while providing robust, hybrid search capabilities essential for RAG pipelines requiring persistent, session-spanning context.
+It provides a lightweight, persistent memory solution for AI agents that eliminates database dependencies while enabling advanced search and contextual recall.
 
 ## Tech Stack Deep Dive
 ### TypeScript
 Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Node.js
-Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### MCP (Model Context Protocol)
 Automated review identified **MCP (Model Context Protocol)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
@@ -55,17 +39,11 @@ Automated review identified **MCP (Model Context Protocol)** as a key module con
 ### BM25
 Automated review identified **BM25** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Vector Embeddings (Xenova/all-MiniLM-L6-v2)
-Automated review identified **Vector Embeddings (Xenova/all-MiniLM-L6-v2)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Vector Search
+Automated review identified **Vector Search** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Entity Graph
-Automated review identified **Entity Graph** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### JSON
-Automated review identified **JSON** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### HTTP/Streamable Transport
-Automated review identified **HTTP/Streamable Transport** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Node.js
+Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

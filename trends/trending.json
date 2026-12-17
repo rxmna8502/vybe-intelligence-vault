@@ -1,322 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:07:22.037964+05:30",
+  "generated_at": "2026-12-18T00:19:30.584295+05:30",
   "trending_resources": [
-    {
-      "id": "hackernews:show-hn-i-m-80-and-built-a-wisdom-playground-with",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://wisdomtable.ai",
-      "file_path": "ai/community/show-hn-i-m-80-and-built-a-wisdom-playground-with.md",
-      "score": 396,
-      "score_change": 177,
-      "rank_change": 1,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "hackernews:ai-undermines-decades-of-research-on-effective-pro",
-      "title": "AI undermines decades of research on effective problem solving",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://fast.ai/posts/2026-12-09-problem-finding",
-      "file_path": "ai/community/ai-undermines-decades-of-research-on-effective-pro.md",
-      "score": 568,
-      "score_change": 130,
-      "rank_change": 1,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:saadkamal/opensky",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://github.com/saadkamal/opensky",
-      "file_path": "ai/community/saadkamal-opensky.md",
-      "score": 568,
-      "score_change": 89,
-      "rank_change": 0,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:agentops-ai/agentops",
-      "title": "AgentOps-AI/agentops",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/agentops-ai/agentops",
-      "file_path": "ai/agents/agentops-ai-agentops.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1300,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:alexfazio/crewai-quickstart",
-      "title": "alexfazio/crewAI-quickstart",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/alexfazio/crewai-quickstart",
-      "file_path": "ai/agents/alexfazio-crewai-quickstart.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1302,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:nangeplus/crewaitest",
-      "title": "NanGePlus/CrewAITest",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/nangeplus/crewaitest",
-      "file_path": "ai/agents/nangeplus-crewaitest.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1299,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:crewaiinc/crewai-tools",
-      "title": "crewAIInc/crewAI-tools",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/crewaiinc/crewai-tools",
-      "file_path": "ai/agents/crewaiinc-crewai-tools.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1301,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:strnad/crewai-studio",
-      "title": "strnad/CrewAI-Studio",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/strnad/crewai-studio",
-      "file_path": "ai/agents/strnad-crewai-studio.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1301,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:adongwanai/agentguide",
-      "title": "adongwanai/AgentGuide",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/adongwanai/agentguide",
-      "file_path": "ai/rag/adongwanai-agentguide.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1301,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:the-swarm-corporation/multi-agent-rag-template",
-      "title": "The-Swarm-Corporation/Multi-Agent-RAG-Template",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/the-swarm-corporation/multi-agent-rag-template",
-      "file_path": "ai/rag/the-swarm-corporation-multi-agent-rag-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1301,
-      "new_resource": false,
-      "tier": "tier-3"
-    }
-  ],
-  "fastest_rising_tools": [
-    {
-      "id": "github:plusai-solutions/ai-scrum-master-template",
-      "title": "plusai-solutions/ai-scrum-master-template",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/plusai-solutions/ai-scrum-master-template",
-      "file_path": "ai/agents/plusai-solutions-ai-scrum-master-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 2501,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:vercel-labs/workflow-builder-template",
-      "title": "vercel-labs/workflow-builder-template",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/vercel-labs/workflow-builder-template",
-      "file_path": "ai/rag/vercel-labs-workflow-builder-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1922,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:secret-mars/loop-starter-kit",
-      "title": "secret-mars/loop-starter-kit",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/secret-mars/loop-starter-kit",
-      "file_path": "ai/agents/secret-mars-loop-starter-kit.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1317,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:cmaidx/headless-claude-automation-template",
-      "title": "cmAIdx/headless-claude-automation-template",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/cmaidx/headless-claude-automation-template",
-      "file_path": "ai/agents/cmaidx-headless-claude-automation-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1317,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:jcodesmore/ai-chrome-extension-template",
-      "title": "JCodesMore/ai-chrome-extension-template",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/jcodesmore/ai-chrome-extension-template",
-      "file_path": "ai/agents/jcodesmore-ai-chrome-extension-template.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1317,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:primeintellect-ai/prime-agent",
-      "title": "PrimeIntellect-ai/prime-agent",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/primeintellect-ai/prime-agent",
-      "file_path": "ai/agents/primeintellect-ai-prime-agent.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1316,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:davila7/claude-code-templates",
-      "title": "davila7/claude-code-templates",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/davila7/claude-code-templates",
-      "file_path": "ai/agents/davila7-claude-code-templates.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1315,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:activepieces/activepieces",
-      "title": "activepieces/activepieces",
-      "category": "ai/rag",
-      "source_type": "github",
-      "url": "https://github.com/activepieces/activepieces",
-      "file_path": "ai/rag/activepieces-activepieces.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1315,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:langchain-ai/react-agent",
-      "title": "langchain-ai/react-agent",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/langchain-ai/react-agent",
-      "file_path": "ai/agents/langchain-ai-react-agent.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1314,
-      "new_resource": false,
-      "tier": "tier-3"
-    },
-    {
-      "id": "github:the-pocket/pocketflow-template-python",
-      "title": "The-Pocket/PocketFlow-Template-Python",
-      "category": "ai/agents",
-      "source_type": "github",
-      "url": "https://github.com/the-pocket/pocketflow-template-python",
-      "file_path": "ai/agents/the-pocket-pocketflow-template-python.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 1314,
-      "new_resource": false,
-      "tier": "tier-3"
-    }
-  ],
-  "new_discoveries": [
-    {
-      "id": "hackernews:gmail-is-still-locking-accounts-out-of-the-blue",
-      "title": "Gmail is still locking accounts out of the blue",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "file_path": "ai/community/gmail-is-still-locking-accounts-out-of-the-blue.md",
-      "score": 37,
-      "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
-      "tier": "tier-3"
-    },
-    {
-      "id": "hackernews:if-ai-takes-all-the-jobs-what-will-people-do-all-d",
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "file_path": "ai/community/if-ai-takes-all-the-jobs-what-will-people-do-all-d.md",
-      "score": 8,
-      "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
-      "tier": "tier-3"
-    },
-    {
-      "id": "hackernews:the-campaign-to-push-northstar-web-browser-into-li",
-      "title": "The campaign to push Northstar web browser into Linux distributions",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://lwn.net/articles/1102738",
-      "file_path": "ai/community/the-campaign-to-push-northstar-web-browser-into-li.md",
-      "score": 4,
-      "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
-      "tier": "tier-3"
-    },
-    {
-      "id": "blog:deprecating-webpack-support-as-next-js-moves-to-tu",
-      "title": "Deprecating webpack support as Next.js moves to Turbopack",
-      "category": "web-development/nextjs",
-      "source_type": "rss",
-      "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
-      "file_path": "web-development/nextjs/deprecating-webpack-support-as-next-js-moves-to-tu.md",
-      "score": 0,
-      "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
-      "tier": "tier-3"
-    },
     {
       "id": "arxiv:2612.24445",
       "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
@@ -326,8 +10,8 @@
       "file_path": "ai/agents/arxiv-2612-24445.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -339,8 +23,8 @@
       "file_path": "ai/rag/arxiv-2612-23741.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -352,8 +36,8 @@
       "file_path": "ai/research/arxiv-2612-23735.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -365,8 +49,8 @@
       "file_path": "ai/research/arxiv-2612-23209.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -378,8 +62,8 @@
       "file_path": "ai/research/arxiv-2612-23184.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -391,8 +75,8 @@
       "file_path": "ai/research/arxiv-2612-16541.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -404,8 +88,8 @@
       "file_path": "ai/research/arxiv-2612-12968.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -417,8 +101,8 @@
       "file_path": "ai/agents/arxiv-2612-12436.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -430,8 +114,8 @@
       "file_path": "ai/agents/arxiv-2612-10746.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
@@ -443,17 +127,151 @@
       "file_path": "ai/research/arxiv-2612-00222.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 0,
-      "new_resource": true,
+      "rank_change": 1106,
+      "new_resource": false,
+      "tier": "tier-3"
+    }
+  ],
+  "fastest_rising_tools": [
+    {
+      "id": "blog:medium-privacy-policy-by-medium-medium-policy",
+      "title": "Medium Privacy Policy | by Medium | Medium Policy",
+      "category": "ai/rag",
+      "source_type": "web",
+      "url": "https://policy.medium.com/medium-privacy-policy-f03bf92035c9",
+      "file_path": "ai/rag/medium-privacy-policy-by-medium-medium-policy.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 9378,
+      "new_resource": false,
       "tier": "tier-3"
     },
     {
-      "id": "arxiv:2611.28573",
-      "title": "MACE: Memory-Augmented Crop-Disease Evaluation of Frozen Vision-Language Models",
-      "category": "ai/research",
-      "source_type": "arxiv",
-      "url": "https://arxiv.org/abs/2611.28573",
-      "file_path": "ai/research/arxiv-2611-28573.md",
+      "id": "github:stanford-oval/storm",
+      "title": "stanford-oval/storm",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/stanford-oval/storm",
+      "file_path": "ai/rag/stanford-oval-storm-2.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1123,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:freddy-schuetz/n8n-claw",
+      "title": "freddy-schuetz/n8n-claw",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/freddy-schuetz/n8n-claw",
+      "file_path": "ai/rag/freddy-schuetz-n8n-claw.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1122,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:gptme/gptme-agent-template",
+      "title": "gptme/gptme-agent-template",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/gptme/gptme-agent-template",
+      "file_path": "ai/agents/gptme-gptme-agent-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1122,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:daimon111/daimon-template",
+      "title": "daimon111/daimon-template",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/daimon111/daimon-template",
+      "file_path": "ai/agents/daimon111-daimon-template.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1122,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:microsoft/ai-agents-for-beginners",
+      "title": "microsoft/ai-agents-for-beginners",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "file_path": "ai/rag/microsoft-ai-agents-for-beginners.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1122,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:bojieli/ai-agent-book",
+      "title": "bojieli/ai-agent-book",
+      "category": "ai/rag",
+      "source_type": "github",
+      "url": "https://github.com/bojieli/ai-agent-book",
+      "file_path": "ai/rag/bojieli-ai-agent-book.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1122,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:nousresearch/hermes-agent",
+      "title": "NousResearch/hermes-agent",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/nousresearch/hermes-agent",
+      "file_path": "ai/agents/nousresearch-hermes-agent.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1122,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:addyosmani/agent-skills",
+      "title": "addyosmani/agent-skills",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "file_path": "ai/agents/addyosmani-agent-skills.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1122,
+      "new_resource": false,
+      "tier": "tier-3"
+    },
+    {
+      "id": "github:pentesterflow/agent",
+      "title": "PentesterFlow/agent",
+      "category": "ai/agents",
+      "source_type": "github",
+      "url": "https://github.com/pentesterflow/agent",
+      "file_path": "ai/agents/pentesterflow-agent.md",
+      "score": 0,
+      "score_change": 0,
+      "rank_change": 1122,
+      "new_resource": false,
+      "tier": "tier-3"
+    }
+  ],
+  "new_discoveries": [
+    {
+      "id": "blog:langchain-ai-langgraph",
+      "title": "langchain-ai/langgraph",
+      "category": "Agent Framework",
+      "source_type": "",
+      "url": "",
+      "file_path": "docs/sample-digest.md",
       "score": 0,
       "score_change": 0,
       "rank_change": 0,
@@ -461,32 +279,7 @@
       "tier": "tier-3"
     }
   ],
-  "recently_inactive_resources": [
-    {
-      "id": "hackernews:allstate-has-been-attacked-almost-continuously-by",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://allstate.com/serviceupdate",
-      "file_path": "ai/community/allstate-has-been-attacked-almost-continuously-by.md"
-    },
-    {
-      "id": "hackernews:condemn-alpoge-and-anthropic-s-anti-scientific-beh",
-      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
-      "file_path": "ai/community/condemn-alpoge-and-anthropic-s-anti-scientific-beh.md"
-    },
-    {
-      "id": "hackernews:rilke-in-spain-and-the-spirit-world",
-      "title": "Rilke in Spain and the Spirit World",
-      "category": "ai/community",
-      "source_type": "hackernews",
-      "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
-      "file_path": "ai/community/rilke-in-spain-and-the-spirit-world.md"
-    }
-  ],
+  "recently_inactive_resources": [],
   "entered_essential": [],
   "left_essential": []
 }

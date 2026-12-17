@@ -1,79 +1,76 @@
 ---
-title: dinglebear-ai/synapse
-content_type: repo
-engine: v2
-category: world/public/vault/daily-digests/2026-12-17
-tech_stack:
-- Rust
-- Model Context Protocol (MCP)
-- Docker
-- Docker Compose
-- SSH
-- ZFS
-- CLI
-- REST
-- OAuth
-- Python
+title: "manav-2812/synapse"
+content_type: "repo"
+engine: "v2"
+category: "Agent Framework"
+tech_stack: ["Python 3.11", "FastAPI", "React 19", "PostgreSQL 16", "ChromaDB", "TypeScript", "Tesseract OCR", "Groq API", "Gemini API", "Pydantic", "SQLAlchemy", "Alembic", "Vercel", "Docker"]
 quality_score: 9
-rag_relevance: 8
-deployment_complexity: Medium
-tags:
-- MCP server
-- container orchestration
-- host management
-- Docker control
-- SSH automation
-source: https://github.com/dinglebear-ai/synapse
+rag_relevance: 10
+deployment_complexity: "Medium"
+tags: ["RAG", "Study Assistant", "Document Processing", "Hybrid Retrieval", "Flashcards"]
+source: "https://github.com/manav-2812/synapse"
 stars: 1
-language: Rust
-last_updated: '2026-08-01T03:36:55Z'
-discovered_at: '2026-08-01T03:44:07Z'
-evaluated_by: mistral-small-latest
+language: "Python"
+last_updated: "2026-08-08T13:40:49Z"
+discovered_at: "2026-08-08T13:48:51Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-Synapse is a Rust-based MCP server and CLI tool for managing Docker, Compose, SSH, host inspection, logs, ZFS, and secure file operations. It serves as a full-parity port of the original TypeScript server, providing 59 production actions via two MCP tools (`flux` and `scout`) and equivalent CLI commands.
+Synapse is a production-ready RAG-based study assistant that enables users to upload documents (PDFs, DOCX, TXT, images) and interact with them via conversational chat, auto-generated quizzes, notes, and spaced-repetition flashcards. Every response is grounded in and cited to the source material for verifiability.
 
 ## Key Features
-- Full parity Rust port of a TypeScript MCP server with 59 production actions
-- Two MCP tools (`flux` for Docker/Compose and `scout` for SSH/host inspection) with CLI equivalents
-- Secure file transfer, ZFS introspection, and log retrieval with strict safety policies
-- Dual runtime surfaces: MCP for agents and CLI for operators, with optional REST and web interfaces
-- Strict authentication, confirmation gates for destructive actions, and allowlisted command execution
+- Multi-format document ingestion with OCR support for scanned images and PDFs
+- Hybrid retrieval combining dense semantic search (ChromaDB) and sparse BM25 keyword search
+- Streaming chat with grounded citations and real-time source verification
+- Automated generation of quizzes, notes, and SM-2 flashcards from uploaded material
+- Built-in retrieval evaluation dashboard with precision, recall, MRR, and NDCG metrics
 
 ## Why It Matters for RAG Builders
-Synapse provides essential orchestration and host management capabilities for AI agents, enabling secure Docker/Compose control, SSH-based host inspection, and safe file operations critical for RAG pipeline automation.
+Synapse provides a robust, end-to-end RAG framework with production-grade engineering, making it essential for AI stack builders who need a citable, scalable, and feature-rich study assistant system.
 
 ## Tech Stack Deep Dive
-### Rust
-Automated review identified **Rust** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Python 3.11
+Automated review identified **Python 3.11** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Model Context Protocol (MCP)
-Automated review identified **Model Context Protocol (MCP)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### FastAPI
+Automated review identified **FastAPI** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### React 19
+Automated review identified **React 19** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### PostgreSQL 16
+Automated review identified **PostgreSQL 16** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### ChromaDB
+Automated review identified **ChromaDB** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### TypeScript
+Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Tesseract OCR
+Automated review identified **Tesseract OCR** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Groq API
+Automated review identified **Groq API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Gemini API
+Automated review identified **Gemini API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Pydantic
+Automated review identified **Pydantic** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### SQLAlchemy
+Automated review identified **SQLAlchemy** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Alembic
+Automated review identified **Alembic** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Vercel
+Automated review identified **Vercel** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### Docker
 Automated review identified **Docker** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Docker Compose
-Automated review identified **Docker Compose** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### SSH
-Automated review identified **SSH** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### ZFS
-Automated review identified **ZFS** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### CLI
-Automated review identified **CLI** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### REST
-Automated review identified **REST** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### OAuth
-Automated review identified **OAuth** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Python
-Automated review identified **Python** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 
