@@ -1,9 +1,9 @@
 {
-  "last_successful_run": "2026-12-18T06:02:53.872123+05:30",
+  "last_successful_run": "2026-12-18T10:04:14.630916+05:30",
   "archive_status": "healthy",
   "validation_status": "healthy",
   "broken_links_count": 0,
   "resources_scanned": 51000,
-  "resources_added": 2,
+  "resources_added": 1,
   "resources_updated": 10
 }

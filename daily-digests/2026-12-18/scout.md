@@ -1,46 +1,49 @@
 ---
-title: "indigokarasu/scout"
+title: "tools-for-agents/scout"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
-tech_stack: ["Python", "OSINT tools (theHarvester, Maigret, Holehe, h8mail, PhoneInfoga, Sherlock)", "MCP (Model Context Protocol)", "OCAS (Open Context Architecture System)"]
-quality_score: 8
-rag_relevance: 7
-deployment_complexity: "Medium"
-tags: ["OSINT", "provenance tracking", "structured research", "entity verification", "source waterfall"]
-source: "https://github.com/indigokarasu/scout"
-stars: 1
-language: "Python"
-last_updated: "2026-07-21T04:04:43Z"
-discovered_at: "2026-07-21T04:14:49Z"
+tech_stack: ["Node.js", "SQLite (FTS5 for search)", "Regex-based HTML extraction", "MCP (Model Context Protocol) server", "CLI tools"]
+quality_score: 9
+rag_relevance: 9
+deployment_complexity: "Low"
+tags: ["web scraping", "content extraction", "markdown conversion", "caching", "searchable history"]
+source: "https://github.com/tools-for-agents/scout"
+stars: 0
+language: "HTML"
+last_updated: "2026-07-12T10:10:17Z"
+discovered_at: "2026-07-12T10:26:43Z"
 evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-Scout is a structured OSINT research tool designed for lawful investigation of people, companies, and organizations, emphasizing full provenance tracking for every claim. It enforces tiered source collection with permission gates and integrates with Chronicle for entity management.
+Scout is a zero-dependency web reader that fetches URLs and converts raw HTML into clean, readable markdown, typically reducing content size by ~90%. It caches pages for instant re-reads, enables searchable reading history, and integrates with other tools like Cortex for knowledge management.
 
 ## Key Features
-- Tiered source waterfall with explicit permission gates for escalation to paid databases
-- Full provenance tracking: URL, retrieval timestamp, and direct quote for every claim
-- Integration with curated OSINT tools and dynamic discovery of MCP-wrapped OSINT servers
-- Identity verification gate requiring 2+ overlapping data points for profile confirmation
-- Emits confirmed entities to Chronicle for downstream processing
+- Converts raw HTML to clean markdown with ~90% size reduction
+- Caches pages for instant re-reads and searchable history
+- CLI and MCP server for agent integration
+- Built-in SQLite FTS5 search for reading history
+- Reading room web interface for browsing cached content
 
 ## Why It Matters for RAG Builders
-Scout ensures lawful and traceable OSINT research, critical for building reliable RAG pipelines that require verified and sourced data.
+Scout drastically reduces token costs for RAG pipelines by converting web content into clean, searchable markdown while caching results for reuse, making it essential for efficient web-based knowledge ingestion.
 
 ## Tech Stack Deep Dive
-### Python
-Automated review identified **Python** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Node.js
+Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### OSINT tools (theHarvester, Maigret, Holehe, h8mail, PhoneInfoga, Sherlock)
-Automated review identified **OSINT tools (theHarvester, Maigret, Holehe, h8mail, PhoneInfoga, Sherlock)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### SQLite (FTS5 for search)
+Automated review identified **SQLite (FTS5 for search)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### MCP (Model Context Protocol)
-Automated review identified **MCP (Model Context Protocol)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Regex-based HTML extraction
+Automated review identified **Regex-based HTML extraction** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### OCAS (Open Context Architecture System)
-Automated review identified **OCAS (Open Context Architecture System)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### MCP (Model Context Protocol) server
+Automated review identified **MCP (Model Context Protocol) server** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### CLI tools
+Automated review identified **CLI tools** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

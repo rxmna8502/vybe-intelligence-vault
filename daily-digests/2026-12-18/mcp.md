@@ -1,43 +1,52 @@
 ---
-title: "xboxgameservice/mcp"
+title: "extensiondev/mcp"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
-tech_stack: ["Model Context Protocol (MCP)", "Windows OS", "Public Corporate Databases"]
-quality_score: 7
-rag_relevance: 7
-deployment_complexity: "Low"
-tags: ["corporate ownership", "AI agents", "data enrichment", "MCP server", "sales intelligence"]
-source: "https://github.com/xboxgameservice/mcp"
-stars: 1
-language: "None"
-last_updated: "2026-08-07T02:39:26Z"
-discovered_at: "2026-08-07T02:41:31Z"
+tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "Extension.js", "npm", "GitHub Actions"]
+quality_score: 9
+rag_relevance: 8
+deployment_complexity: "Medium"
+tags: ["browser automation", "AI agent tools", "cross-browser extensions", "MCP server", "extension development"]
+source: "https://github.com/extensiondev/mcp"
+stars: 0
+language: "TypeScript"
+last_updated: "2026-07-18T20:33:08Z"
+discovered_at: "2026-07-18T20:44:04Z"
 evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-mcp is a tool that enables AI agents to access corporate ownership data, including parent companies, private equity backers, and corporate branches. It enhances AI research capabilities by integrating with public databases through the Model Context Protocol (MCP).
+A Model Context Protocol (MCP) server that enables AI agents to build, run, inspect, debug, and publish cross-browser browser extensions with 30+ tools. It integrates with Claude Code, Cursor, and other MCP clients to provide real-time browser interaction and automation capabilities.
 
 ## Key Features
-- Provides corporate hierarchy and parent company identification
-- Identifies private equity and investment ties for companies
-- Supports batch processing for large lists of entities
-- Integrates seamlessly with AI agents via MCP
-- Enriches company data to reduce AI errors in research
+- 30+ MCP tools for scaffolding, running, inspecting, debugging, and publishing browser extensions
+- Real-time DOM inspection, log streaming, and live browser interaction for AI agents
+- Cross-browser support (Chrome, Firefox, Safari, Edge, Brave, Opera, Vivaldi, Yandex, Waterfox, LibreWolf)
+- Headless publishing and deployment to extension stores (Chrome Web Store, Firefox AMO, Edge Add-ons)
+- Integration with Claude Code, Cursor, and other MCP clients for seamless AI agent workflows
 
 ## Why It Matters for RAG Builders
-It enables AI agents to accurately identify corporate relationships and ownership structures, improving the quality of business research and decision-making.
+It empowers AI agents to autonomously develop, debug, and deploy browser extensions across multiple platforms, reducing manual intervention and accelerating the extension development lifecycle.
 
 ## Tech Stack Deep Dive
-### Model Context Protocol (MCP)
-Automated review identified **Model Context Protocol (MCP)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### TypeScript
+Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Windows OS
-Automated review identified **Windows OS** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Node.js
+Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Public Corporate Databases
-Automated review identified **Public Corporate Databases** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### MCP (Model Context Protocol)
+Automated review identified **MCP (Model Context Protocol)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Extension.js
+Automated review identified **Extension.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### npm
+Automated review identified **npm** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### GitHub Actions
+Automated review identified **GitHub Actions** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 
