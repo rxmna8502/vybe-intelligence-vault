@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/KnowledgeXLab/LeanRAG
-collected_at: '2026-12-18T11:10:23.364799+05:30'
+collected_at: '2026-12-18T20:47:27.205400+05:30'
 published_at: '2026-12-16T10:34:54Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2025-05-19T09:31:30Z'
 pushed_at: '2026-07-07T06:10:59Z'
 resource_id: github:knowledgexlab/leanrag
-first_seen: '2026-12-18T11:10:23.364799+05:30'
-last_seen: '2026-12-18T11:10:23.364799+05:30'
-last_checked: '2026-12-18T11:10:23.364799+05:30'
+first_seen: '2026-12-18T20:47:27.205400+05:30'
+last_seen: '2026-12-18T20:47:27.205400+05:30'
+last_checked: '2026-12-18T20:47:27.205400+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a knowledge-graph-based Retrieval-Augmented Generation (RAG) framework optimized for semantic aggregation and hierarchical retrieval.
-* Utilizes multi-level graph structures to reduce context redundancy and enhance the precision of retrieved contextual knowledge.
-* Employs Python-based indexing and retrieval pipelines designed for scalable, domain-specific large language model grounding.
+* Implements knowledge-graph-based retrieval-augmented generation (RAG) leveraging semantic aggregation to optimize context relevance and structural coherence.
+* Employs a hierarchical retrieval mechanism to efficiently navigate multi-level graph topologies and scale context extraction for large language models.
+* Designed as a Python framework targeting advanced graph-structured data integration and knowledge synthesis for LLM generation tasks.
 
 ## Why It Matters
 

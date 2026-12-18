@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/wgcyeo/UniversalRAG
-collected_at: '2026-12-17T11:44:17.605333+05:30'
-published_at: '2026-12-05T04:20:56Z'
+collected_at: '2026-12-18T20:47:27.201082+05:30'
+published_at: '2026-12-17T08:55:09Z'
 tags:
 - github-repo
 - python
 - rag
-stars: 178
+stars: 179
 language: Python
 status: active
 license: Apache-2.0
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-04-30T02:55:32Z'
 pushed_at: '2026-06-24T07:15:47Z'
 resource_id: github:wgcyeo/universalrag
-first_seen: '2026-12-17T11:44:17.605333+05:30'
-last_seen: '2026-12-17T11:44:17.605333+05:30'
-last_checked: '2026-12-17T11:44:17.605333+05:30'
+first_seen: '2026-12-18T20:47:27.201082+05:30'
+last_seen: '2026-12-18T20:47:27.201082+05:30'
+last_checked: '2026-12-18T20:47:27.201082+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,7 @@ health_score: 100
 
 ## Summary
 
-* Implements a unified Retrieval-Augmented Generation framework designed to operate across document corpora with diverse data modalities and granularities.
-* Leverages advanced cross-modal embedding spaces to bridge heterogeneous representations between structured text, unstructured text, and non-textual assets.
-* Employs hierarchical retrieval mechanisms to dynamically resolve multi-granular context windows required by large language models for complex query execution.
+* Implements a unified Retrieval-Augmented Generation (RAG) framework capable of processing and indexing corpora across diverse data modalities.
 
 ## Why It Matters
 
@@ -39,11 +37,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: wgcyeo
-- Stars: 178
+- Stars: 179
 - Forks: 15
 - Language: Python
 - Topics: ai, llm, multimodal, rag
-- Last Updated: 2026-12-05T04:20:56Z
+- Last Updated: 2026-12-17T08:55:09Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-04-30T02:55:32Z

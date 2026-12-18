@@ -4,10 +4,9 @@ Curated highlights from the current week's collection, representing high-quality
 
 ## Top Highlights
 
-*   [Codex is Open Sourcing AI models](https://huggingface.co/blog/hf-skills-training-codex) (Score: 70) - Category: `ai-coding-agents/`
-*   [Custom Kernels for All from Codex and Claude](https://huggingface.co/blog/custom-cuda-kernels-agent-skills) (Score: 70) - Category: `ai-coding-agents/`
 *   [ORCA-bench: How Ready Are Language Model Agents for Oncall?](https://arxiv.org/abs/2607.28545) (Score: 70) - Category: `ai-coding-agents/`
 *   [AeroCast: Probabilistic 3D Trajectory Prediction for Non-Cooperative Aerial Obstacles via Transformer-MDN Architecture](https://arxiv.org/abs/2606.25122) (Score: 70) - Category: `ai-coding-agents/`
+*   [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) (Score: 70) - Category: `ai-coding-agents/`
 *   [MCPEvol-Bench: Benchmarking LLM Agent Performance Across Dynamic Evolutions of MCP Servers](https://arxiv.org/abs/2607.14642) (Score: 70) - Category: `ai-coding-agents/`
 *   ["Do Not Mention This to the User": Detecting and Understanding Malicious Agent Skills in the Wild](https://arxiv.org/abs/2602.06547) (Score: 70) - Category: `ai-coding-agents/`
 *   [OGX: An Open-Source, Vendor-Neutral Generative AI Application Server](https://arxiv.org/abs/2608.14580) (Score: 70) - Category: `ai-coding-agents/`
@@ -19,5 +18,6 @@ Curated highlights from the current week's collection, representing high-quality
 *   [Backtrader-Bench: Benchmarking LLM Agents on Algorithmic Trading with Self-Generated MCQs](https://arxiv.org/abs/2608.11232) (Score: 70) - Category: `ai-coding-agents/`
 *   [Beyond Supra-Competitive Outcomes: Collusive Behaviour in Deep Reinforcement Learning for Optimal Execution Games](https://arxiv.org/abs/2610.00619) (Score: 70) - Category: `ai-coding-agents/`
 *   [Loading history and window geometry bound compact-state slip ranking during granular shear startup](https://arxiv.org/abs/2610.00124) (Score: 70) - Category: `ai-coding-agents/`
+*   [Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation](https://arxiv.org/abs/2612.25263) (Score: 70) - Category: `ai-coding-agents/`
 
 More resources will appear as the harvester collects them.

@@ -4,11 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/aws-samples/amazon-bedrock-samples
-collected_at: '2026-12-18T11:09:28.413126+05:30'
+collected_at: '2026-12-18T20:46:32.350629+05:30'
 published_at: '2026-12-13T09:21:33Z'
 tags:
 - github-repo
 - jupyter notebook
+- models
 - rag
 - workflows
 stars: 1546
@@ -19,9 +20,9 @@ archived: false
 created_at: '2023-07-05T18:23:34Z'
 pushed_at: '2026-11-20T20:14:55Z'
 resource_id: github:aws-samples/amazon-bedrock-samples
-first_seen: '2026-12-18T11:09:28.413126+05:30'
-last_seen: '2026-12-18T11:09:28.413126+05:30'
-last_checked: '2026-12-18T11:09:28.413126+05:30'
+first_seen: '2026-12-18T20:46:32.350629+05:30'
+last_seen: '2026-12-18T20:46:32.350629+05:30'
+last_checked: '2026-12-18T20:46:32.350629+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides programmatic implementations and Jupyter Notebooks for interacting with diverse foundational models via the Amazon Bedrock service.
-* Features reference architectures and code patterns for retrieval-augmented generation (RAG), embedding generation, and integration with frameworks like LangChain.
-* Demonstrates multi-model workflows and knowledge base configurations spanning Amazon Titan and other supported generative AI models.
+* Provides implementation code and architectural patterns for integrating all available foundational models via the Amazon Bedrock service.
+* Features multi-framework orchestration examples utilizing LangChain and custom pipelines for Retrieval-Augmented Generation (RAG).
+* Demonstrates embedding generation, model fine-tuning workflows, and knowledge base integration using Jupyter Notebooks.
 
 ## Why It Matters
 

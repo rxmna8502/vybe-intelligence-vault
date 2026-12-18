@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face model: BAAI/bge-m3 (Likes: 3700, Downloads: 33720640)
+Trending Hugging Face model: BAAI/bge-m3 (Likes: 3701, Downloads: 32931338)
 
 ## Use Cases
 

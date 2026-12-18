@@ -4,11 +4,9 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/KruxAI/ragbuilder
-collected_at: '2026-12-18T11:10:13.374640+05:30'
+collected_at: '2026-12-18T20:47:17.638865+05:30'
 published_at: '2026-12-02T13:16:11Z'
 tags:
-- benchmark
-- dataset
 - github-repo
 - python
 - rag
@@ -20,9 +18,9 @@ archived: false
 created_at: '2024-06-24T07:25:00Z'
 pushed_at: '2026-10-02T02:28:43Z'
 resource_id: github:kruxai/ragbuilder
-first_seen: '2026-12-18T11:10:13.374640+05:30'
-last_seen: '2026-12-18T11:10:13.374640+05:30'
-last_checked: '2026-12-18T11:10:13.374640+05:30'
+first_seen: '2026-12-18T20:47:17.638865+05:30'
+last_seen: '2026-12-18T20:47:17.638865+05:30'
+last_checked: '2026-12-18T20:47:17.638865+05:30'
 health_score: 100
 ---
 
@@ -30,9 +28,7 @@ health_score: 100
 
 ## Summary
 
-* Automates the generation and evaluation of production-ready Retrieval-Augmented Generation (RAG) pipelines across multiple configurations.
-* Facilitates systematic benchmarking of various embedding models, vector stores, and chunking strategies against custom datasets.
-* Provides a modular Python framework designed to optimize RAG architectures for specific domain data and retrieval constraints.
+* Provides an
 
 ## Why It Matters
 

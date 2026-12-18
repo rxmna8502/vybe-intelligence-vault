@@ -4,10 +4,9 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow
-collected_at: '2026-12-18T11:08:48.265885+05:30'
+collected_at: '2026-12-18T20:45:52.081239+05:30'
 published_at: '2025-02-14T09:55:08Z'
 tags:
-- benchmark
 - github-repo
 - python
 - rag
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-12-13T09:08:07Z'
 pushed_at: '2025-02-14T09:55:04Z'
 resource_id: github:icensraghomework/icensraghomework-classroom01-rag3-hw03_workflow
-first_seen: '2026-12-18T11:08:48.265885+05:30'
-last_seen: '2026-12-18T11:08:48.265885+05:30'
-last_checked: '2026-12-18T11:08:48.265885+05:30'
+first_seen: '2026-12-18T20:45:52.081239+05:30'
+last_seen: '2026-12-18T20:45:52.081239+05:30'
+last_checked: '2026-12-18T20:45:52.081239+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an educational RAG (Retrieval-Augmented Generation) workflow assignment for classroom environments using Python.
-* Focuses on advanced pipeline orchestration, combining document retrieval mechanisms with large language model generation tasks.
-* Structured as a GitHub Classroom repository to facilitate automated assignment distribution, student workflow submissions, and evaluation.
+* Implements a Retrieval-Augmented Generation (RAG) workflow assignment utilizing Python within a structured GitHub Classroom environment.
+* Focuses on advanced workflow orchestration, likely involving document ingestion, vector database indexing, and LLM response synthesis.
+* Serves as an educational repository for evaluating modular RAG pipeline components
 
 ## Why It Matters
 

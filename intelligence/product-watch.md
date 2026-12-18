@@ -4,14 +4,6 @@ New AI templates, platforms, context servers, and interface boilerplates for dev
 
 | Product | Focus Area | Score |
 | :--- | :--- | :--- |
-| [Adding MCP Tools to Reachy Mini](https://huggingface.co/blog/adding-mcp-tools-to-reachy-mini) | `mcp-registry/` | 70 |
-| [Generate Images with Claude and Hugging Face](https://huggingface.co/blog/claude-and-mcp) | `mcp-registry/` | 70 |
-| [MCP for Research: How to Connect AI to Research Tools](https://huggingface.co/blog/mcp-for-research) | `mcp-registry/` | 70 |
-| [Upskill your LLMs With Gradio MCP Servers](https://huggingface.co/blog/gradio-mcp-servers) | `mcp-registry/` | 70 |
-| [Implementing MCP Servers in Python: An AI Shopping Assistant with Gradio](https://huggingface.co/blog/gradio-vton-mcp) | `mcp-registry/` | 70 |
-| [Building the Hugging Face MCP Server](https://huggingface.co/blog/building-hf-mcp) | `mcp-registry/` | 70 |
-| [Five Big Improvements to Gradio MCP Servers](https://huggingface.co/blog/gradio-mcp-updates) | `mcp-registry/` | 70 |
-| [How to Build an MCP Server with Gradio](https://huggingface.co/blog/gradio-mcp) | `mcp-registry/` | 70 |
 | [API Platform | OpenAI](https://openai.com/api/) | `mcp-registry/` | 70 |
 | [Cross-Interface Authorization for AI Computer-Use Agents](https://arxiv.org/abs/2610.41397) | `mcp-registry/` | 70 |
 | [When Agents Act on Web3: An Attack-Surface Survey of MCP, Skills, and Tool Calling](https://arxiv.org/abs/2608.17275) | `mcp-registry/` | 70 |
@@ -24,5 +16,13 @@ New AI templates, platforms, context servers, and interface boilerplates for dev
 | [langgenius/dify](https://github.com/langgenius/dify) | `mcp-registry/` | 70 |
 | [From Privacy to Workflow Integrity: Communication-Graph Metadata in Autonomous Agent Interoperability](https://arxiv.org/abs/2606.07150) | `mcp-registry/` | 70 |
 | [ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents](https://arxiv.org/abs/2606.18037) | `mcp-registry/` | 70 |
+| [Cookies policy | Magnific](https://www.freepikcompany.com/cookie) | `mcp-registry/` | 70 |
+| [Firestore | Google Cloud](https://cloud.google.com/firestore) | `mcp-registry/` | 70 |
+| [Collaboration software for software, IT and business teams | Atlassian](https://www.atlassian.com) | `mcp-registry/` | 70 |
+| [Agentic AI – Personal RAG System - Hugo Atlantic](https://subhashydv.github.io/blog/2025/09/agentic-ai-personal-rag-system/) | `mcp-registry/` | 70 |
+| [ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents](https://arxiv.org/abs/2612.28010) | `mcp-registry/` | 70 |
+| [Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents](https://arxiv.org/abs/2611.27095) | `mcp-registry/` | 70 |
+| [Hybrid Analysis for Secure MCP Tool Use in LLM Agents](https://arxiv.org/abs/2607.25297) | `mcp-registry/` | 70 |
+| [Graph RAG Isn't a One-Shot Anymore — The Case for Agentic Graph RAG MCPs — ryantsuji.dev](https://ryantsuji.dev/posts/agentic-graph-rag-mcp) | `mcp-registry/` | 70 |
 
 More resources will appear as the harvester collects them.

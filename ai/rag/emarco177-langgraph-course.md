@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/emarco177/langgraph-course
-collected_at: '2026-12-18T02:18:54.508751+05:30'
-published_at: '2026-12-13T08:12:11Z'
+collected_at: '2026-12-18T20:49:47.350271+05:30'
+published_at: '2026-12-18T14:17:02Z'
 tags:
 - agents
 - frontend_ui
@@ -13,7 +13,7 @@ tags:
 - rag
 - unknown
 - workflows
-stars: 767
+stars: 768
 language: Unknown
 status: active
 license: Apache-2.0
@@ -21,9 +21,9 @@ archived: false
 created_at: '2024-05-11T05:08:35Z'
 pushed_at: '2026-12-05T10:17:15Z'
 resource_id: github:emarco177/langgraph-course
-first_seen: '2026-12-18T02:18:54.508751+05:30'
-last_seen: '2026-12-18T02:18:54.508751+05:30'
-last_checked: '2026-12-18T02:18:54.508751+05:30'
+first_seen: '2026-12-18T20:49:47.350271+05:30'
+last_seen: '2026-12-18T20:49:47.350271+05:30'
+last_checked: '2026-12-18T20:49:47.350271+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements production-grade LLM agent architectures utilizing LangGraph, LangChain, and structured workflow patterns.
-* Features hands-on implementations of advanced design paradigms including Agentic RAG, ReAct reasoning loops, and iterative reflection workflows.
-* Designed for building robust, stateful multi-agent systems with explicit control flow and state management.
+* Implements production-grade LLM agent architectures utilizing LangGraph, LangChain, and structured state graphs.
+* Features advanced orchestration patterns including Agentic Retrieval-Augmented Generation (RAG), ReAct reasoning loops, and iterative reflection workflows.
+* Provides hands-on codebase implementations designed for building and debugging complex, multi-agent conversational systems.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: emarco177
-- Stars: 767
-- Forks: 364
+- Stars: 768
+- Forks: 365
 - Language: Unknown
 - Topics: agentic-rag, langchain, langgraph, reflection
-- Last Updated: 2026-12-13T08:12:11Z
+- Last Updated: 2026-12-18T14:17:02Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-05-11T05:08:35Z

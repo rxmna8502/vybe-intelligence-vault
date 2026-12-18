@@ -4,14 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/coding-agent-template
-collected_at: '2026-12-18T02:16:59.509728+05:30'
-published_at: '2026-12-17T00:42:39Z'
+collected_at: '2026-12-18T20:47:52.312002+05:30'
+published_at: '2026-12-18T01:44:24Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
-stars: 1802
+- workflows
+stars: 1801
 language: TypeScript
 status: active
 license: NOASSERTION
@@ -19,9 +20,9 @@ archived: false
 created_at: '2025-09-23T14:00:46Z'
 pushed_at: '2026-08-25T14:46:27Z'
 resource_id: github:vercel-labs/coding-agent-template
-first_seen: '2026-12-18T02:16:59.509728+05:30'
-last_seen: '2026-12-18T02:16:59.509728+05:30'
-last_checked: '2026-12-18T02:16:59.509728+05:30'
+first_seen: '2026-12-18T20:47:52.312002+05:30'
+last_seen: '2026-12-18T20:47:52.312002+05:30'
+last_checked: '2026-12-18T20:47:52.312002+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a multi-agent AI coding platform architecture utilizing TypeScript for scalable state management and agent orchestration.
-* Integrates with Vercel Sandbox to provide secure, isolated execution environments for running and testing generated code.
-* Leverages Vercel AI Gateway for optimized, multi-model LLM routing and inference handling.
+* Implements a multi-agent AI coding architecture leveraging Vercel Sandbox for isolated code execution and environment management.
+* Integrates with Vercel AI Gateway to handle model orchestration, routing, and inference requests across multiple LLMs.
+* Built entirely in TypeScript to facilitate extensible, type-safe agent workflows and tool integrations for software development tasks.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vercel-labs
-- Stars: 1802
+- Stars: 1801
 - Forks: 304
 - Language: TypeScript
 - Topics: None
-- Last Updated: 2026-12-17T00:42:39Z
+- Last Updated: 2026-12-18T01:44:24Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-09-23T14:00:46Z

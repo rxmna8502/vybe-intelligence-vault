@@ -4,22 +4,22 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/xindoo/agentic-design-patterns
-collected_at: '2026-12-18T02:18:39.519703+05:30'
-published_at: '2026-12-17T09:52:58Z'
+collected_at: '2026-12-18T20:49:32.361259+05:30'
+published_at: '2026-12-18T02:40:32Z'
 tags:
 - agents
 - github-repo
 - html
-stars: 8663
+stars: 8664
 language: HTML
 status: active
 archived: false
 created_at: '2025-09-30T03:58:49Z'
 pushed_at: '2026-11-27T06:11:12Z'
 resource_id: github:xindoo/agentic-design-patterns
-first_seen: '2026-12-18T02:18:39.519703+05:30'
-last_seen: '2026-12-18T02:18:39.519703+05:30'
-last_checked: '2026-12-18T02:18:39.519703+05:30'
+first_seen: '2026-12-18T20:49:32.361259+05:30'
+last_seen: '2026-12-18T20:49:32.361259+05:30'
+last_checked: '2026-12-18T20:49:32.361259+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive Chinese translation and continuously optimized edition of Google's foundational text on Agentic Design Patterns.
-* Serves as a practical architectural guide for building, structuring, and scaling autonomous AI agent systems.
-* Offers multiple accessible formats, including online reading portals as well as downloadable PDF and EPUB versions.
+* Provides a comprehensive Chinese translation and optimization of Google's official guide on Agentic Design Patterns.
+* Covers foundational and advanced architectural patterns for building autonomous LLM-based agents.
+* Offers multi-format distribution including online reading, PDF, and EPUB exports for offline consumption.
 
 ## Why It Matters
 
@@ -38,11 +38,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: xindoo
-- Stars: 8663
-- Forks: 1255
+- Stars: 8664
+- Forks: 1254
 - Language: HTML
 - Topics: None
-- Last Updated: 2026-12-17T09:52:58Z
+- Last Updated: 2026-12-18T02:40:32Z
 - Archived: No
 - Created At: 2025-09-30T03:58:49Z
 - Pushed At: 2026-11-27T06:11:12Z

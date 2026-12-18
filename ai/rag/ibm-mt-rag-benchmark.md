@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IBM/mt-rag-benchmark
-collected_at: '2026-12-18T11:09:53.380570+05:30'
+collected_at: '2026-12-18T20:46:57.316181+05:30'
 published_at: '2026-12-11T08:04:23Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-12-17T19:26:10Z'
 pushed_at: '2026-10-29T02:15:06Z'
 resource_id: github:ibm/mt-rag-benchmark
-first_seen: '2026-12-18T11:09:53.380570+05:30'
-last_seen: '2026-12-18T11:09:53.380570+05:30'
-last_checked: '2026-12-18T11:09:53.380570+05:30'
+first_seen: '2026-12-18T20:46:57.316181+05:30'
+last_seen: '2026-12-18T20:46:57.316181+05:30'
+last_checked: '2026-12-18T20:46:57.316181+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates retrieval-augmented generation (RAG) systems specifically across multi-turn conversational interactions.
-* Implements benchmark tasks to measure context retention, dialogue history handling, and multi-step retrieval accuracy.
-* Provides a Python-based testing framework designed to analyze conversational state degradation in LLM pipelines.
+* Evaluates Retrieval-Augmented Generation (RAG) systems across multi-turn conversational interactions to assess context retention and query evolution.
+* Implements automated benchmarking pipelines in Python for testing LLM response accuracy and retrieval relevance over extended dialogue sessions.
+* Measures conversational degradation, entity tracking, and history-aware retrieval capabilities in complex information-seeking tasks.
 
 ## Why It Matters
 

@@ -50,11 +50,11 @@ This index groups resources by direct developer use-cases and design goals.
 - [OpenAI · GitHub](https://github.com/openai) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/agents/openai-github.md))
 - [coree/awesome-rag](https://github.com/coree/awesome-rag) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/coree-awesome-rag.md))
 - [weaviate/Verba](https://github.com/weaviate/Verba) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/weaviate-verba.md))
-- [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/kruxai-ragbuilder.md))
 - [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/agents/googlecloudplatform-agent-starter-pack.md))
 - [microsoft/TREC-2019-Deep-Learning](https://github.com/microsoft/TREC-2019-Deep-Learning) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/resources/microsoft-trec-2019-deep-learning.md))
 - [vivy-yi/rag-tutorial](https://github.com/vivy-yi/rag-tutorial) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/vivy-yi-rag-tutorial.md))
 - [AI-Prompt-Development/rag-prompt-templates](https://github.com/AI-Prompt-Development/rag-prompt-templates) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/ai-prompt-development-rag-prompt-templates.md))
+- [ehl-markets/R2R](https://github.com/ehl-markets/R2R) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/ehl-markets-r2r.md))
 
 ## Script Automations & External API Integration
 
@@ -101,4 +101,4 @@ This index groups resources by direct developer use-cases and design goals.
 - [FISHER: A Foundation Model for Multi-Modal Industrial Signal Comprehensive Representation](https://arxiv.org/abs/2507.16696) (Category: `learning-paths` | [`Local File`](../../ai/research/arxiv-2507-16696.md))
 
 ---
-*Last updated: 2026-12-18 11:28 IST*
+*Last updated: 2026-12-18 21:05 IST*
