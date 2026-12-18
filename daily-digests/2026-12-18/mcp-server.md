@@ -1,47 +1,37 @@
 ---
-title: roicai/mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-18
-tech_stack:
-- JavaScript
-- Node.js
-- Model Context Protocol (MCP)
-- REST API
-- npm
+title: "extentos/mcp-server"
+content_type: "repo"
+engine: "v2"
+category: "Tooling"
+tech_stack: ["TypeScript", "Node.js", "Model Context Protocol (MCP)", "Android SDK", "iOS SDK", "WebSocket", "npm"]
 quality_score: 9
-rag_relevance: 10
-deployment_complexity: Low
-tags:
-- financial data
-- MCP server
-- stock market
-- real-time data
-- AI assistants
-source: https://github.com/roicai/mcp-server
-stars: 2
-language: JavaScript
-last_updated: '2026-08-07T10:02:59Z'
-discovered_at: '2026-08-07T10:03:51Z'
-evaluated_by: mistral-small-latest
+rag_relevance: 8
+deployment_complexity: "Medium"
+tags: ["smart-glasses", "MCP server", "AI agent tools", "mobile SDK", "simulation"]
+source: "https://github.com/extentos/mcp-server"
+stars: 1
+language: "None"
+last_updated: "2026-08-01T08:47:23Z"
+discovered_at: "2026-08-01T09:06:47Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-A financial data MCP server that connects AI assistants to real-time and historical financial data for 60,000+ public companies via the Model Context Protocol (MCP). It provides standardized financial statements, ratios, valuation multiples, earnings call transcripts, and stock prices through a self-hosted or hosted solution.
+Extentos MCP Server enables AI coding agents to integrate smart-glasses capabilities (camera capture, voice triggers, live transcription, audio playback) into Android and iOS apps via the Model Context Protocol (MCP). It provides deterministic tools for discovery, scaffolding, validation, simulation, and production deployment.
 
 ## Key Features
-- 25+ read-only tools for financial analysis including income statements, balance sheets, cash flow, ratios, valuation multiples, and earnings call transcripts
-- Supports 60,000+ public companies across 70+ global exchanges with standardized financial data
-- Compatible with major AI assistants (Claude, ChatGPT, Cursor, VS Code, Codex) via MCP
-- Self-hosted or hosted solution with free API key access
-- Real-time and historical stock prices, financial ratios, and company profiles
+- Deterministic MCP tools for smart-glasses integration (discovery, scaffolding, validation, simulation)
+- Browser-based simulator for end-to-end testing without hardware dependencies
+- Multi-platform support (Android, iOS) with Meta smart glasses compatibility
+- Automated scaffolding of connection modules and configuration files
+- Production checklist and credential guidance for real-world deployment
 
 ## Why It Matters for RAG Builders
-It enables AI assistants to fetch clean, standardized financial data on demand, eliminating manual data retrieval and improving RAG accuracy for financial applications.
+It empowers AI agents to autonomously build and validate smart-glasses integrations, reducing manual effort and accelerating development cycles for wearable tech applications.
 
 ## Tech Stack Deep Dive
-### JavaScript
-Automated review identified **JavaScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### TypeScript
+Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### Node.js
 Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
@@ -49,8 +39,14 @@ Automated review identified **Node.js** as a key module contributing to infrastr
 ### Model Context Protocol (MCP)
 Automated review identified **Model Context Protocol (MCP)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### REST API
-Automated review identified **REST API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Android SDK
+Automated review identified **Android SDK** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### iOS SDK
+Automated review identified **iOS SDK** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### WebSocket
+Automated review identified **WebSocket** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### npm
 Automated review identified **npm** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
