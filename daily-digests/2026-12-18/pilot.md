@@ -1,59 +1,61 @@
 ---
-title: sujeito-operator/pilot
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-18
-tech_stack:
-- AI Agents
-- Autonomous Engineering
-- Testing Frameworks
-- API Integrations
-- Data Pipelines
-quality_score: 7
-rag_relevance: 6
-deployment_complexity: Low
-tags:
-- autonomous agents
-- scoped development
-- pay-on-merge
-- 48-hour delivery
-- verifiable work
-source: https://github.com/sujeito-operator/pilot
-stars: 0
-language: None
-last_updated: '2026-08-09T16:36:47Z'
-discovered_at: '2026-08-09T16:38:26Z'
-evaluated_by: mistral-small-latest
+title: "qf-studio/pilot"
+content_type: "repo"
+engine: "v2"
+category: "Agent Framework"
+tech_stack: ["Go", "Claude Code CLI", "Telegram Bot API", "GitHub API", "Linear/Jira/Asana APIs", "SQLite", "OpenAI API (optional)", "Anthropic API", "Bedrock/Vertex AI (optional)"]
+quality_score: 9
+rag_relevance: 8
+deployment_complexity: "Medium"
+tags: ["autonomous developer", "AI agent", "CI/CD automation", "issue resolution", "multi-platform integration"]
+source: "https://github.com/qf-studio/pilot"
+stars: 664
+language: "Go"
+last_updated: "2026-09-03T15:30:36Z"
+discovered_at: "2026-09-03T15:36:54Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-A service offering autonomous AI engineering agents to deliver scoped tickets (e.g., parsers, scrapers, or integrations) with a 48-hour turnaround, tested end-to-end, and paid only upon successful merge. The model emphasizes transparency, risk-sharing, and verifiable outcomes.
+Pilot is an AI-powered autonomous developer that automates ticket resolution by planning, coding, testing, and opening pull requests directly from issue trackers like GitHub, Linear, or Jira. It operates as a background agent or via a Telegram bot, handling tasks from prioritization to PR merging.
 
 ## Key Features
-- Delivers reviewable patches and tests within 48 hours of scope agreement
-- Flat $149 fee paid only if the work is merge-worthy
-- Focuses on verifiable tasks like parsers, scrapers, or deterministic test fixes
-- Emphasizes transparency with detailed notes on changes and limitations
-- Low-risk trial model for evaluating AI engineering suppliers
+- Autonomous ticket resolution from issue trackers (GitHub, Linear, Jira, etc.) with minimal human input
+- Multi-modal interaction via Telegram bot (text, voice, images) for natural task delegation
+- Autopilot modes (dev/stage/prod) with configurable autonomy levels and cost controls
+- Self-review and quality gates (testing, linting, build validation) before PR submission
+- Cross-project memory, epic decomposition, and sequential execution to prevent conflicts
 
 ## Why It Matters for RAG Builders
-It provides a low-risk, verifiable way to evaluate autonomous AI engineering agents for critical RAG stack tasks.
+Pilot automates the entire software development lifecycle for routine tasks, drastically reducing manual effort and accelerating delivery for RAG/AI stack builders.
 
 ## Tech Stack Deep Dive
-### AI Agents
-Automated review identified **AI Agents** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Go
+Automated review identified **Go** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Autonomous Engineering
-Automated review identified **Autonomous Engineering** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Claude Code CLI
+Automated review identified **Claude Code CLI** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Testing Frameworks
-Automated review identified **Testing Frameworks** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Telegram Bot API
+Automated review identified **Telegram Bot API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### API Integrations
-Automated review identified **API Integrations** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### GitHub API
+Automated review identified **GitHub API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Data Pipelines
-Automated review identified **Data Pipelines** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Linear/Jira/Asana APIs
+Automated review identified **Linear/Jira/Asana APIs** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### SQLite
+Automated review identified **SQLite** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### OpenAI API (optional)
+Automated review identified **OpenAI API (optional)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Anthropic API
+Automated review identified **Anthropic API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Bedrock/Vertex AI (optional)
+Automated review identified **Bedrock/Vertex AI (optional)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

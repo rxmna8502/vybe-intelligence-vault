@@ -1,75 +1,55 @@
 ---
-title: dinglebear-ai/cortex
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-18
-tech_stack:
-- Rust
-- SQLite
-- FTS5
-- MCP (Model Context Protocol)
-- REST API
-- Docker
-- OpenTelemetry (OTLP)
-- CLI
-- JavaScript/Node.js (npm package)
+title: "Obelyth/cortex"
+content_type: "repo"
+engine: "v2"
+category: "Orchestrator"
+tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "GitHub API", "Vercel (for deployment)", "Markdown", "Git"]
 quality_score: 9
-rag_relevance: 7
-deployment_complexity: Medium
-tags:
-- log aggregation
-- homelab monitoring
-- SQLite FTS
-- MCP integration
-- AI transcript indexing
-source: https://github.com/dinglebear-ai/cortex
-stars: 2
-language: Rust
-last_updated: '2026-08-01T03:36:07Z'
-discovered_at: '2026-08-01T03:44:13Z'
-evaluated_by: mistral-small-latest
+rag_relevance: 10
+deployment_complexity: "Medium"
+tags: ["MCP", "private knowledge base", "citation verification", "markdown notes", "AI assistant integration"]
+source: "https://github.com/Obelyth/cortex"
+stars: 1
+language: "TypeScript"
+last_updated: "2026-08-05T02:09:05Z"
+discovered_at: "2026-08-05T02:18:05Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-Cortex is a self-hosted log aggregation and investigation tool designed for homelabs and small private fleets. It aggregates syslog, Docker, OTLP, and AI transcripts into SQLite with FTS5 search, exposing data via MCP, CLI, and REST interfaces for operational intelligence and incident correlation.
+Cortex is a private markdown-based memory system served over MCP, enabling trusted AI assistants like Claude to access and cite your notes with verifiable accuracy. It acts as a bridge between your private GitHub repo (containing markdown notes) and MCP clients, ensuring every answer is backed by direct citations from your files.
 
 ## Key Features
-- Unified ingestion pipeline for syslog, Docker, OTLP, and AI transcripts with normalization and enrichment
-- SQLite with FTS5 for full-text search and bounded metadata storage
-- Multiple interfaces: CLI, REST API, MCP, and a bundled investigation workspace
-- Fleet intelligence with topology graphs, inventory, and host state correlation
-- AI session indexing for Claude, Codex, and Gemini transcripts with incident clustering
+- Private markdown brain stored in a GitHub repo with git history as the undo mechanism
+- Deterministic citation verification for every answer (no model-in-the-loop trust assumptions)
+- Nine MCP tools for reading, writing, and reviewing notes with granular access control
+- Model-agnostic architecture with allowlisted readers (Claude, OpenAI, Gemini) and default Claude due to proven accuracy
+- Guest mode for untrusted assistants with scoped read/propose capabilities and daily budgets
 
 ## Why It Matters for RAG Builders
-Cortex provides a lightweight, self-hosted solution for aggregating and correlating diverse operational and AI-generated logs, enabling RAG builders to integrate structured evidence and incident context directly into their AI workflows.
+Cortex provides a secure, verifiable way to integrate private knowledge bases with AI assistants, ensuring answers are grounded in direct citations from your files without relying on model-generated summaries.
 
 ## Tech Stack Deep Dive
-### Rust
-Automated review identified **Rust** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### TypeScript
+Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### SQLite
-Automated review identified **SQLite** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### FTS5
-Automated review identified **FTS5** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Node.js
+Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### MCP (Model Context Protocol)
 Automated review identified **MCP (Model Context Protocol)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### REST API
-Automated review identified **REST API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### GitHub API
+Automated review identified **GitHub API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Docker
-Automated review identified **Docker** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Vercel (for deployment)
+Automated review identified **Vercel (for deployment)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### OpenTelemetry (OTLP)
-Automated review identified **OpenTelemetry (OTLP)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Markdown
+Automated review identified **Markdown** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### CLI
-Automated review identified **CLI** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### JavaScript/Node.js (npm package)
-Automated review identified **JavaScript/Node.js (npm package)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Git
+Automated review identified **Git** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

@@ -1,51 +1,55 @@
 ---
-title: xboxgameservice/mcp
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-18
-tech_stack:
-- Model Context Protocol (MCP)
-- Windows OS
-- Public Corporate Databases
-quality_score: 7
-rag_relevance: 7
-deployment_complexity: Low
-tags:
-- corporate ownership
-- AI agents
-- data enrichment
-- MCP server
-- sales intelligence
-source: https://github.com/xboxgameservice/mcp
-stars: 1
-language: None
-last_updated: '2026-08-07T02:39:26Z'
-discovered_at: '2026-08-07T02:41:31Z'
-evaluated_by: mistral-small-latest
+title: "fouradata/mcp"
+content_type: "repo"
+engine: "v2"
+category: "Tooling"
+tech_stack: ["JavaScript", "Node.js", "TypeScript", "Model Context Protocol (MCP)", "HTTP/HTTPS", "Proxy Rotation", "Browser Automation (via MCP tools)"]
+quality_score: 9
+rag_relevance: 8
+deployment_complexity: "Medium"
+tags: ["web scraping", "MCP server", "AI agents", "proxy rotation", "browser automation"]
+source: "https://github.com/fouradata/mcp"
+stars: 4
+language: "JavaScript"
+last_updated: "2026-07-13T10:18:45Z"
+discovered_at: "2026-07-13T10:24:22Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-mcp is a tool that enables AI agents to access corporate ownership data, including parent companies, private equity backers, and corporate branches. It enhances AI research capabilities by integrating with public databases through the Model Context Protocol (MCP).
+FourA MCP provides reliable web access for AI agents through a Model Context Protocol (MCP) server, offering smart fetching, proxy rotation, and browser rendering capabilities. It simplifies web content retrieval for agents by handling bot challenges and providing structured, typed responses.
 
 ## Key Features
-- Provides corporate hierarchy and parent company identification
-- Identifies private equity and investment ties for companies
-- Supports batch processing for large lists of entities
-- Integrates seamlessly with AI agents via MCP
-- Enriches company data to reduce AI errors in research
+- Four specialized tools (foura_auto, foura_single, foura_proxy, foura_browser) for flexible web content retrieval
+- Structured, typed responses with predictable error envelopes for agent retries
+- Built-in prompts for common workflows like product extraction, article cleanup, and pricing monitoring
+- Support for both local stdio and hosted Streamable HTTP deployments
+- Provenance-signed npm package with MIT license and comprehensive documentation
 
 ## Why It Matters for RAG Builders
-It enables AI agents to accurately identify corporate relationships and ownership structures, improving the quality of business research and decision-making.
+It enables AI agents to reliably fetch and parse web content while handling bot challenges, reducing integration complexity for RAG pipelines.
 
 ## Tech Stack Deep Dive
+### JavaScript
+Automated review identified **JavaScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Node.js
+Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### TypeScript
+Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
 ### Model Context Protocol (MCP)
 Automated review identified **Model Context Protocol (MCP)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Windows OS
-Automated review identified **Windows OS** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### HTTP/HTTPS
+Automated review identified **HTTP/HTTPS** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Public Corporate Databases
-Automated review identified **Public Corporate Databases** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Proxy Rotation
+Automated review identified **Proxy Rotation** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Browser Automation (via MCP tools)
+Automated review identified **Browser Automation (via MCP tools)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

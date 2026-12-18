@@ -10,11 +10,11 @@ Quantization, inference optimization, model evaluations, security guardrails.
 Langfuse, Ollama, llama.cpp, vLLM, Phoenix.
 
 ## Recommended Resources from the Vault
-*   [Case Study: Millisecond Latency using Hugging Face Infinity and modern CPUs](https://huggingface.co/blog/infinity-cpu-performance)
-*   [Fetch Cuts ML Processing Latency by 50% Using Amazon SageMaker & Hugging Face](https://huggingface.co/blog/fetch-case-study)
-*   [Assisted Generation: a new direction toward low-latency text generation](https://huggingface.co/blog/assisted-generation)
 *   [Design Tech - Cornell University](https://designtech.cornell.edu/design-tech)
 *   [Sanjeev Arora](https://www.cs.princeton.edu/~arora)
+*   [Google - YouTube](https://www.youtube.com/user/Google)
+*   [Pinecone - YouTube](https://www.youtube.com/@pinecone-io)
+*   [Newly identified barrier cells seal off choroid plexus from CSF, rest of brain | The Transmitter: Neuroscience News and](https://www.thetransmitter.org/choroid-plexus/newly-identified-barrier-cells-seal-off-choroid-plexus-from-csf-rest-of-brain/)
 
 ## Project Ideas
 *   Self-hosted Ollama server with custom evaluators verifying response quality.

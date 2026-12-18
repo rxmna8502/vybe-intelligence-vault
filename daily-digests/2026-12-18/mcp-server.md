@@ -1,67 +1,52 @@
 ---
-title: extentos/mcp-server
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-18
-tech_stack:
-- TypeScript
-- Node.js
-- Model Context Protocol (MCP)
-- Android SDK
-- iOS SDK
-- WebSocket
-- npm
-quality_score: 9
-rag_relevance: 8
-deployment_complexity: Medium
-tags:
-- smart-glasses
-- MCP server
-- AI agent tools
-- mobile SDK
-- simulation
-source: https://github.com/extentos/mcp-server
-stars: 1
-language: None
-last_updated: '2026-08-01T08:47:23Z'
-discovered_at: '2026-08-01T09:06:47Z'
-evaluated_by: mistral-small-latest
+title: "openfacet/mcp-server"
+content_type: "repo"
+engine: "v2"
+category: "Tooling"
+tech_stack: ["JavaScript", "Model Context Protocol (MCP)", "Node.js", "Cloudflare Workers", "HTTP", "JSON-RPC"]
+quality_score: 8
+rag_relevance: 6
+deployment_complexity: "Medium"
+tags: ["diamond pricing", "real-time analytics", "MCP server", "market data", "interpolation algorithms"]
+source: "https://github.com/openfacet/mcp-server"
+stars: 2
+language: "JavaScript"
+last_updated: "2026-08-08T03:24:30Z"
+discovered_at: "2026-08-08T03:28:07Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-Extentos MCP Server enables AI coding agents to integrate smart-glasses capabilities (camera capture, voice triggers, live transcription, audio playback) into Android and iOS apps via the Model Context Protocol (MCP). It provides deterministic tools for discovery, scaffolding, validation, simulation, and production deployment.
+A Model Context Protocol (MCP) server implementation for OpenFacet's Diamond Pricing API, providing real-time diamond pricing data, interpolation algorithms, and market depth analytics via MCP-compliant tools.
 
 ## Key Features
-- Deterministic MCP tools for smart-glasses integration (discovery, scaffolding, validation, simulation)
-- Browser-based simulator for end-to-end testing without hardware dependencies
-- Multi-platform support (Android, iOS) with Meta smart glasses compatibility
-- Automated scaffolding of connection modules and configuration files
-- Production checklist and credential guidance for real-world deployment
+- Implements MCP 2026-07-28 protocol for structured tool calls and responses
+- Provides real-time diamond pricing with interpolation across carat, color, and clarity
+- Offers DCX Index and market depth analytics for trend tracking
+- Supports multiple deployment modes: Node.js HTTP server, Cloudflare Worker, and stdio transport
+- Zero external dependencies with vanilla JavaScript implementation
 
 ## Why It Matters for RAG Builders
-It empowers AI agents to autonomously build and validate smart-glasses integrations, reducing manual effort and accelerating development cycles for wearable tech applications.
+This MCP server enables AI agents to fetch real-time diamond pricing and market analytics, enhancing decision-making for e-commerce, financial modeling, or procurement applications.
 
 ## Tech Stack Deep Dive
-### TypeScript
-Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Node.js
-Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### JavaScript
+Automated review identified **JavaScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### Model Context Protocol (MCP)
 Automated review identified **Model Context Protocol (MCP)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Android SDK
-Automated review identified **Android SDK** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Node.js
+Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### iOS SDK
-Automated review identified **iOS SDK** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Cloudflare Workers
+Automated review identified **Cloudflare Workers** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### WebSocket
-Automated review identified **WebSocket** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### HTTP
+Automated review identified **HTTP** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### npm
-Automated review identified **npm** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### JSON-RPC
+Automated review identified **JSON-RPC** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 
