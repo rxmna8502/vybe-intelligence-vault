@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/opendataloader-project/opendataloader-pdf
-collected_at: '2026-12-18T02:15:24.361429+05:30'
-published_at: '2026-12-17T18:17:19Z'
+collected_at: '2026-12-18T11:09:13.258031+05:30'
+published_at: '2026-12-18T00:03:14Z'
 tags:
 - github-repo
 - java
 - rag
-- workflows
 stars: 30474
 language: Java
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2025-05-13T05:48:02Z'
 pushed_at: '2026-12-17T10:53:40Z'
 resource_id: github:opendataloader-project/opendataloader-pdf
-first_seen: '2026-12-18T02:15:24.361429+05:30'
-last_seen: '2026-12-18T02:15:24.361429+05:30'
-last_checked: '2026-12-18T02:15:24.361429+05:30'
+first_seen: '2026-12-18T11:09:13.258031+05:30'
+last_seen: '2026-12-18T11:09:13.258031+05:30'
+last_checked: '2026-12-18T11:09:13.258031+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Java-based PDF parsing engine specifically designed to convert unstructured documents into structured, AI-ready data formats including JSON, HTML, and Markdown.
-* Incorporates advanced document processing capabilities such as bounding-box extraction, layout analysis, and optical character recognition (OCR).
-* Optimized for Retrieval-Augmented Generation (RAG) pipelines and Large Language Model (LLM) training workflows by delivering clean, machine-readable text extractions.
+* High-performance Java-based PDF parsing engine specifically engineered to convert unstructured documents into AI-ready formats like Markdown, HTML, and JSON.
+* Integrates advanced OCR and bounding-box extraction algorithms to preserve precise spatial layouts and structural hierarchies for LLM and RAG pipelines.
+* Open-source architecture designed for scalable
 
 ## Why It Matters
 
@@ -41,10 +40,10 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: opendataloader-project
 - Stars: 30474
-- Forks: 2902
+- Forks: 2903
 - Language: Java
 - Topics: ai, bounding-box, document-parsing, html, java, json, llm, markdown, ocr, opendataloader, opendataloader-pdf, pdf, pdf-converter, pdf-extraction, pdf-parser, python, rag
-- Last Updated: 2026-12-17T18:17:19Z
+- Last Updated: 2026-12-18T00:03:14Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-05-13T05:48:02Z

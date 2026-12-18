@@ -8,24 +8,24 @@ LLMOps observability tracks costs, latencies, tokens, and trace histories of act
 
 ## Top Matched Resources
 
-- [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit) (template - ESSENTIAL Tier)
 - [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) (template - ESSENTIAL Tier)
-- [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices) (benchmark - ESSENTIAL Tier)
+- [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit) (template - ESSENTIAL Tier)
 - [AIRMap: AI-Generated Radio Maps for Wireless Digital Twins](https://arxiv.org/abs/2511.05522) (framework - USEFUL Tier)
-- [PeakBench: Benchmarking Resource-Aware Tool Invocation in LLM Agents](https://arxiv.org/abs/2608.24509) (framework - USEFUL Tier)
-- [The Economics of Autonomy: Real-Time Risk Indexing for Insurable AI-Driven 6G Systems](https://arxiv.org/abs/2607.18267) (framework - USEFUL Tier)
-- [Revisiting Outage for Edge Inference Systems](https://arxiv.org/abs/2504.03686) (framework - USEFUL Tier)
-- [Speculative Macro Commit for Faster Tool-Using Agents](https://arxiv.org/abs/2609.03236) (framework - USEFUL Tier)
+- [Multimodal Information Fusion for Chart Understanding: A Survey of MLLMs -- Evolution, Limitations, and Cognitive Enhancement](https://arxiv.org/abs/2602.10138) (framework - USEFUL Tier)
+- [TTM-Bench: A Framework for Text-to-Music System Performance Benchmarking](https://arxiv.org/abs/2609.18585) (framework - USEFUL Tier)
+- [A Generative AI Integrated Multimodal Framework for Low-Latency Multi-Camera Person Re-Identification](https://arxiv.org/abs/2609.14419) (framework - USEFUL Tier)
+- [Physics-Unrolled Neural Operator for Wireless Field Modeling](https://arxiv.org/abs/2608.18495) (framework - USEFUL Tier)
+- [Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents](https://arxiv.org/abs/2611.27095) (framework - USEFUL Tier)
 
 ## Best GitHub Repositories
 
 https://github.com/langfuse/langfuse (Langfuse)
 https://github.com/Arize-AI/phoenix (Arize Phoenix)
-- [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit)
 - [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack)
-- [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices)
+- [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit)
 - [dyronrh/awesome-agentops-landscape](https://github.com/dyronrh/awesome-agentops-landscape)
-- [gnikoloff/webgpu-raytracer](https://github.com/gnikoloff/webgpu-raytracer)
+- [ajac-zero/example-rag-app](https://github.com/ajac-zero/example-rag-app)
+- [pinecone-io/canopy](https://github.com/pinecone-io/canopy)
 
 ## Best Learning Resources
 
@@ -43,4 +43,4 @@ https://github.com/Arize-AI/phoenix (Arize Phoenix)
 
 ---
 
-*Last updated: 2026-12-18 02:34 IST*
+*Last updated: 2026-12-18 11:27 IST*

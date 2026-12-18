@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/all-in-rag
-collected_at: '2026-12-18T02:14:49.397193+05:30'
-published_at: '2026-12-17T13:43:56Z'
+collected_at: '2026-12-18T11:08:43.283506+05:30'
+published_at: '2026-12-18T03:03:23Z'
 tags:
 - github-repo
 - hackernews
@@ -13,18 +13,17 @@ tags:
 - models
 - python
 - rag
-- reddit
 - workflows
-stars: 13723
+stars: 13724
 language: Python
 status: active
 archived: false
 created_at: '2025-06-05T08:12:35Z'
 pushed_at: '2026-11-16T11:47:34Z'
 resource_id: github:datawhalechina/all-in-rag
-first_seen: '2026-12-18T02:14:49.397193+05:30'
-last_seen: '2026-12-18T02:14:49.397193+05:30'
-last_checked: '2026-12-18T02:14:49.397193+05:30'
+first_seen: '2026-12-18T11:08:43.283506+05:30'
+last_seen: '2026-12-18T11:08:43.283506+05:30'
+last_checked: '2026-12-18T11:08:43.283506+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive open-source RAG technical guide covering full-stack LLM application development workflows, embedding strategies, and multimodal retrieval techniques.
-* Integrates prominent AI orchestration frameworks and vector/graph databases including LangChain, LlamaIndex, Milvus, and Neo4j.
-* Features practical implementations leveraging advanced models like DeepSeek and Kimi-k2 for production-grade retrieval-augmented generation systems.
+* Comprehensive Python-based technical guide and production-ready implementation for building full-stack Retrieval-Augmented Generation (RAG) applications using modern LLMs.
+* Integrates prominent orchestration frameworks and vector databases, including LangChain, LlamaIndex, Milvus, and Neo4j for advanced graph-based retrieval strategies.
+* Covers advanced retrieval paradigms, embedding optimization, multimodal processing, and practical deployment workflows leveraging state-of-the-art models like DeepSeek and Kimi.
 
 ## Why It Matters
 
@@ -43,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: datawhalechina
-- Stars: 13723
+- Stars: 13724
 - Forks: 7050
 - Language: Python
 - Topics: ai, deepseek, embedding, kimi-k2, langchain, llama-index, llm, milvus, multimodal, neo4j, python, rag
-- Last Updated: 2026-12-17T13:43:56Z
+- Last Updated: 2026-12-18T03:03:23Z
 - Archived: No
 - Created At: 2025-06-05T08:12:35Z
 - Pushed At: 2026-11-16T11:47:34Z

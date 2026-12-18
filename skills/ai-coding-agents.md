@@ -20,11 +20,11 @@ AI coding agents significantly accelerate software development, automate repetit
 <!-- GENERATED:CURRENT_SIGNAL_START -->
 Active signals: 6595 resources matched in the intelligence vault.
 Recently detected signals:
-- [AgentOps-AI/agentops](../ai/agents/agentops-ai-agentops.md) (Source: Unknown Source) - Collected 2026-12-18
-- [alexfazio/crewAI-quickstart](../ai/agents/alexfazio-crewai-quickstart.md) (Source: Unknown Source) - Collected 2026-12-18
 - [NanGePlus/CrewAITest](../ai/agents/nangeplus-crewaitest.md) (Source: Unknown Source) - Collected 2026-12-18
+- [AgentOps-AI/agentops](../ai/agents/agentops-ai-agentops.md) (Source: Unknown Source) - Collected 2026-12-18
 - [tonykipkemboi/trip_planner_agent](../ai/rag/tonykipkemboi-trip-planner-agent.md) (Source: Unknown Source) - Collected 2026-12-18
-- [crewAIInc/crewAI-tools](../ai/agents/crewaiinc-crewai-tools.md) (Source: Unknown Source) - Collected 2026-12-18
+- [alexfazio/crewAI-quickstart](../ai/agents/alexfazio-crewai-quickstart.md) (Source: Unknown Source) - Collected 2026-12-18
+- [adongwanai/AgentGuide](../ai/rag/adongwanai-agentguide.md) (Source: Unknown Source) - Collected 2026-12-18
 <!-- GENERATED:CURRENT_SIGNAL_END -->
 
 ## Best Repositories
@@ -45,240 +45,240 @@ Recently detected signals:
 - Language: Unknown
 - Description: * Implements a LangGraph-based solution template specifically architected for the Model Context Protocol (MCP).
 
-### 4. [vstorm-co/full-stack-ai-agent-template](../ai/rag/vstorm-co-full-stack-ai-agent-template.md) ([GitHub](https://github.com/vstorm-co/full-stack-ai-agent-template))
+### 4. [The-Swarm-Corporation/Multi-Agent-RAG-Template](../ai/rag/the-swarm-corporation-multi-agent-rag-template.md) ([GitHub](https://github.com/the-swarm-corporation/multi-agent-rag-template))
 - Stars: 0
 - Language: Unknown
-- Description: * Integrates a FastAPI backend with a Next.js frontend, featuring pre-configured authentication, PostgreSQL persistence, and over 20 third-party service integrations.
+- Description: * Implements a collaborative multi-agent architecture using frameworks like AutoGen, CrewAI, and Swarms to process, analyze, and synthesize insights from documents.
 
-### 5. [The-Swarm-Corporation/Multi-Agent-RAG-Template](../ai/rag/the-swarm-corporation-multi-agent-rag-template.md) ([GitHub](https://github.com/the-swarm-corporation/multi-agent-rag-template))
+### 5. [vstorm-co/full-stack-ai-agent-template](../ai/rag/vstorm-co-full-stack-ai-agent-template.md) ([GitHub](https://github.com/vstorm-co/full-stack-ai-agent-template))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements a collaborative multi-agent architecture using frameworks like AutoGen, CrewAI, LangChain, and Swarms for distributed document processing and insight generation.
+- Description: * Integrates a FastAPI backend with a Next.js frontend, featuring native support for LLM streaming and real-time WebSocket communication.
 
 ### 6. [vercel-labs/eve-software-factory-template](../ai/rag/vercel-labs-eve-software-factory-template.md) ([GitHub](https://github.com/vercel-labs/eve-software-factory-template))
 - Stars: 0
 - Language: Unknown
 - Description: * Implements an autonomous AI-driven software development factory framework utilizing TypeScript and Vercel infrastructure.
 
-### 7. [NirDiamant/agents-towards-production](../ai/rag/nirdiamant-agents-towards-production.md) ([GitHub](https://github.com/nirdiamant/agents-towards-production))
+### 7. [enescingoz/awesome-n8n-templates](../ai/rag/enescingoz-awesome-n8n-templates.md) ([GitHub](https://github.com/enescingoz/awesome-n8n-templates))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides code-first tutorials and architectural patterns for transitioning generative AI agents from prototypes to enterprise-grade production environments.
+- Description: * Curates a comprehensive open-source collection of over 280 production-ready n8n workflow automation templates spanning messaging platforms, cloud storage, and productivity tools.
 
-### 8. [GoogleCloudPlatform/agent-starter-pack](../ai/agents/googlecloudplatform-agent-starter-pack.md) ([GitHub](https://github.com/googlecloudplatform/agent-starter-pack))
+### 8. [NVIDIA/workbench-example-agentic-rag](../ai/rag/nvidia-workbench-example-agentic-rag.md) ([GitHub](https://github.com/nvidia/workbench-example-agentic-rag))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides production-ready templates for deploying generative AI agents to Google Cloud infrastructure with integrated CI/CD pipelines.
+- Description: * Provides an NVIDIA AI Workbench reference implementation for deploying an Agentic Retrieval-Augmented Generation (RAG) pipeline.
 
-### 9. [kylestratis/ai_agents_mcp_examples](../ai/agents/kylestratis-ai-agents-mcp-examples.md) ([GitHub](https://github.com/kylestratis/ai_agents_mcp_examples))
+### 9. [datarobot-community/datarobot-agent-templates](../ai/rag/datarobot-community-datarobot-agent-templates.md) ([GitHub](https://github.com/datarobot-community/datarobot-agent-templates))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements Python-based examples demonstrating Model Context Protocol (MCP) integration with autonomous AI agents.
+- Description: * Provides standardized templates for building multi-agent AI workflows integrated with the DataRobot platform.
 
-### 10. [muhammad-uzair-yasin/CrewAi_starter_template](../ai/agents/muhammad-uzair-yasin-crewai-starter-template.md) ([GitHub](https://github.com/muhammad-uzair-yasin/crewai_starter_template))
+### 10. [freddy-schuetz/n8n-claw](../ai/rag/freddy-schuetz-n8n-claw.md) ([GitHub](https://github.com/freddy-schuetz/n8n-claw))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements a foundational starter template utilizing the CrewAI Python framework for orchestrating role-based autonomous multi-agent systems.
+- Description: * Implements an autonomous AI agent framework natively within n8n, utilizing adaptive RAG-powered memory and Supabase for persistent context.
 
 ### 11. [pingwu/crewai-similar-framework-finder-template](../ai/agents/pingwu-crewai-similar-framework-finder-template.md) ([GitHub](https://github.com/pingwu/crewai-similar-framework-finder-template))
 - Stars: 0
 - Language: Unknown
 - Description: * Implements a Python-based template specifically designed for discovering and evaluating multi-agent orchestration frameworks analogous to CrewAI.
 
-### 12. [datarobot-community/datarobot-agent-templates](../ai/rag/datarobot-community-datarobot-agent-templates.md) ([GitHub](https://github.com/datarobot-community/datarobot-agent-templates))
+### 12. [GoogleCloudPlatform/agent-starter-pack](../ai/agents/googlecloudplatform-agent-starter-pack.md) ([GitHub](https://github.com/googlecloudplatform/agent-starter-pack))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides standardized templates for building multi-agent AI workflows integrated with the DataRobot platform.
+- Description: * Provides production-ready templates for deploying generative AI agents to Google Cloud infrastructure with integrated CI/CD pipelines.
 
-### 13. [langchain-ai/rag-research-agent-template](../ai/rag/langchain-ai-rag-research-agent-template.md) ([GitHub](https://github.com/langchain-ai/rag-research-agent-template))
+### 13. [kylestratis/ai_agents_mcp_examples](../ai/agents/kylestratis-ai-agents-mcp-examples.md) ([GitHub](https://github.com/kylestratis/ai_agents_mcp_examples))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture utilizing LangChain for automated information retrieval and synthesis.
+- Description: * Implements Python-based examples demonstrating Model Context Protocol (MCP) integration with autonomous AI agents.
 
-### 14. [ritik-prog/n8n-automation-templates-5000](../ai/rag/ritik-prog-n8n-automation-templates-5000.md) ([GitHub](https://github.com/ritik-prog/n8n-automation-templates-5000))
+### 14. [langchain-ai/rag-research-agent-template](../ai/rag/langchain-ai-rag-research-agent-template.md) ([GitHub](https://github.com/langchain-ai/rag-research-agent-template))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides a curated collection of over 5,000 production-ready n8n workflow templates spanning AI, CRM, finance, e-commerce, and marketing domains.
+- Description: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture using LangChain for automated research workflows.
 
-### 15. [NVIDIA/workbench-example-agentic-rag](../ai/rag/nvidia-workbench-example-agentic-rag.md) ([GitHub](https://github.com/nvidia/workbench-example-agentic-rag))
+### 15. [NirDiamant/agents-towards-production](../ai/rag/nirdiamant-agents-towards-production.md) ([GitHub](https://github.com/nirdiamant/agents-towards-production))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture natively containerized and configured for NVIDIA AI Workbench execution.
+- Description: * Provides code-first tutorials for transitioning Generative AI agents from prototype development to enterprise-grade production deployment.
 
-### 16. [enescingoz/awesome-n8n-templates](../ai/rag/enescingoz-awesome-n8n-templates.md) ([GitHub](https://github.com/enescingoz/awesome-n8n-templates))
+### 16. [muhammad-uzair-yasin/CrewAi_starter_template](../ai/agents/muhammad-uzair-yasin-crewai-starter-template.md) ([GitHub](https://github.com/muhammad-uzair-yasin/crewai_starter_template))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides over 280 open-source, production-ready n8n workflow automation templates spanning integrations like Gmail, Telegram, Slack, and Google Drive.
+- Description: * Provides a Python-based boilerplate for initializing multi-agent workflows using the CrewAI framework.
 
-### 17. [freddy-schuetz/n8n-claw](../ai/rag/freddy-schuetz-n8n-claw.md) ([GitHub](https://github.com/freddy-schuetz/n8n-claw))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements an autonomous AI agent framework natively within n8n, utilizing adaptive RAG-powered memory and Supabase for persistent context.
-
-### 18. [towardsai/ragbook-notebooks](../ai/rag/towardsai-ragbook-notebooks.md) ([GitHub](https://github.com/towardsai/ragbook-notebooks))
-- Stars: 0
-- Language: Unknown
-- Description: * Contains production-focused Jupyter Notebook implementations for the "Building LLMs for Production" book by Towards AI.
-
-### 19. [didilili/ai-agents-from-zero](../ai/rag/didilili-ai-agents-from-zero.md) ([GitHub](https://github.com/didilili/ai-agents-from-zero))
+### 17. [didilili/ai-agents-from-zero](../ai/rag/didilili-ai-agents-from-zero.md) ([GitHub](https://github.com/didilili/ai-agents-from-zero))
 - Stars: 0
 - Language: Unknown
 - Description: * Comprehensive AI Agent engineering curriculum covering learning paths, enterprise-grade deployment, fine-tuning, and interview preparation aligned with LLM application developer roles.
 
-### 20. [fetchai/innovation-lab-examples](../ai/rag/fetchai-innovation-lab-examples.md) ([GitHub](https://github.com/fetchai/innovation-lab-examples))
+### 18. [fetchai/innovation-lab-examples](../ai/rag/fetchai-innovation-lab-examples.md) ([GitHub](https://github.com/fetchai/innovation-lab-examples))
 - Stars: 0
 - Language: Unknown
 - Description: - **Comprehensive AI Agent Examples**: Repository contains 80+ production-ready Python examples demonstrating autonomous agents, multi-agent systems, and agentic AI workflows using frameworks like ...
 
-### 21. [Phala-Network/ai-agent-template-openai](../ai/rag/phala-network-ai-agent-template-openai.md) ([GitHub](https://github.com/phala-network/ai-agent-template-openai))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a TypeScript-based smart contract template for integrating OpenAI LLMs within the Phala Network decentralized infrastructure.
-
-### 22. [infranodus/crewai-infranodus-templates](../ai/rag/infranodus-crewai-infranodus-templates.md) ([GitHub](https://github.com/infranodus/crewai-infranodus-templates))
+### 19. [infranodus/crewai-infranodus-templates](../ai/rag/infranodus-crewai-infranodus-templates.md) ([GitHub](https://github.com/infranodus/crewai-infranodus-templates))
 - Stars: 0
 - Language: Unknown
 - Description: * Implements CrewAI multi-agent workflow templates integrated with the InfraNodus API for dynamic knowledge graph construction.
 
-### 23. [NirDiamant/RAG_Techniques](../ai/rag/nirdiamant-rag-techniques.md) ([GitHub](https://github.com/nirdiamant/rag_techniques))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements modular Jupyter Notebook tutorials demonstrating advanced Retrieval-Augmented Generation (RAG) architectures, including agentic workflows and semantic search optimization.
-
-### 24. [TatarinBlack/ai-runtime-security-sandbox](../ai/rag/tatarinblack-ai-runtime-security-sandbox.md) ([GitHub](https://github.com/tatarinblack/ai-runtime-security-sandbox))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a live RAG chatbot security sandbox demonstrating vulnerabilities such as prompt injection, tool abuse, and excessive agency.
-
-### 25. [vercel-labs/coding-agent-template](../ai/rag/vercel-labs-coding-agent-template.md) ([GitHub](https://github.com/vercel-labs/coding-agent-template))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a multi-agent AI coding platform architecture utilizing TypeScript for scalable state management and agent orchestration.
-
-### 26. [lancedb/vectordb-recipes](../ai/rag/lancedb-vectordb-recipes.md) ([GitHub](https://github.com/lancedb/vectordb-recipes))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides reproducible code recipes, Jupyter notebooks, and tutorials implementing multimodal AI, Retrieval-Augmented Generation (RAG), and autonomous agents utilizing vector search and Large Lang...
-
-### 27. [pguso/rag-from-scratch](../ai/rag/pguso-rag-from-scratch.md) ([GitHub](https://github.com/pguso/rag-from-scratch))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a complete Retrieval-Augmented Generation (RAG) pipeline from scratch in Node.js without third-party black-box abstraction frameworks.
-
-### 28. [vercel-labs/workflow-builder-template](../ai/rag/vercel-labs-workflow-builder-template.md) ([GitHub](https://github.com/vercel-labs/workflow-builder-template))
+### 20. [vercel-labs/workflow-builder-template](../ai/rag/vercel-labs-workflow-builder-template.md) ([GitHub](https://github.com/vercel-labs/workflow-builder-template))
 - Stars: 0
 - Language: Unknown
 - Description: * Implements a visual node-based editor interface specifically designed for orchestrating complex AI agent pipelines and multi-step automation workflows.
 
-### 29. [pinecone-io/examples](../ai/rag/pinecone-io-examples.md) ([GitHub](https://github.com/pinecone-io/examples))
+### 21. [vercel-labs/coding-agent-template](../ai/rag/vercel-labs-coding-agent-template.md) ([GitHub](https://github.com/vercel-labs/coding-agent-template))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides executable Jupyter Notebook implementations for hands-on integration with the Pinecone vector database using Python.
+- Description: * Implements a multi-agent AI coding platform architecture utilizing TypeScript for scalable state management and agent orchestration.
 
-### 30. [oracle-devrel/oracle-ai-developer-hub](../ai/rag/oracle-devrel-oracle-ai-developer-hub.md) ([GitHub](https://github.com/oracle-devrel/oracle-ai-developer-hub))
+### 22. [Phala-Network/ai-agent-template-openai](../ai/rag/phala-network-ai-agent-template-openai.md) ([GitHub](https://github.com/phala-network/ai-agent-template-openai))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides reference architectures, Jupyter notebooks, and workshops implementing RAG, hybrid search, and vector databases on the Oracle AI Database.
+- Description: * Implements a TypeScript-based smart contract template for integrating OpenAI LLMs within the Phala Network decentralized infrastructure.
 
-### 31. [mongodb-developer/GenAI-Showcase](../ai/rag/mongodb-developer-genai-showcase.md) ([GitHub](https://github.com/mongodb-developer/genai-showcase))
+### 23. [NirDiamant/RAG_Techniques](../ai/rag/nirdiamant-rag-techniques.md) ([GitHub](https://github.com/nirdiamant/rag_techniques))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements modular Jupyter Notebook tutorials for advanced Retrieval-Augmented Generation (RAG) paradigms, including agentic workflows, multi-representation indexing, and hierarchical retrieval.
+
+### 24. [mongodb-developer/GenAI-Showcase](../ai/rag/mongodb-developer-genai-showcase.md) ([GitHub](https://github.com/mongodb-developer/genai-showcase))
 - Stars: 0
 - Language: Unknown
 - Description: * Provides comprehensive implementations of Retrieval-Augmented Generation (RAG) pipelines and autonomous AI agents leveraging MongoDB Atlas.
 
-### 32. [WenyuChiou/awesome-agentic-ai-zh](../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) ([GitHub](https://github.com/wenyuchiou/awesome-agentic-ai-zh))
+### 25. [WenyuChiou/awesome-agentic-ai-zh](../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) ([GitHub](https://github.com/wenyuchiou/awesome-agentic-ai-zh))
 - Stars: 0
 - Language: Unknown
 - Description: * Provides a trilingual (Traditional Chinese, English, Simplified Chinese) learning roadmap spanning foundational LLMs to advanced multi-agent systems with over 240 curated resources.
 
-### 33. [tonyzedginidze/awesome-opensource-ai](../ai/rag/tonyzedginidze-awesome-opensource-ai.md) ([GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai))
+### 26. [oracle-devrel/oracle-ai-developer-hub](../ai/rag/oracle-devrel-oracle-ai-developer-hub.md) ([GitHub](https://github.com/oracle-devrel/oracle-ai-developer-hub))
 - Stars: 0
 - Language: Unknown
-- Description: * Curated repository aggregating fully open-source AI projects, models, tools, and infrastructure with daily automated updates.
+- Description: * Provides reference architectures, Jupyter notebooks, and workshops implementing RAG, hybrid search, and vector databases on the Oracle AI Database.
 
-### 34. [bojieli/ai-agent-book](../ai/rag/bojieli-ai-agent-book.md) ([GitHub](https://github.com/bojieli/ai-agent-book))
+### 27. [bojieli/ai-agent-book](../ai/rag/bojieli-ai-agent-book.md) ([GitHub](https://github.com/bojieli/ai-agent-book))
 - Stars: 0
 - Language: Unknown
 - Description: * Open-source comprehensive repository for the book *Deep Understanding of AI Agents: Design Principles and Engineering Practice* by Bojie Li, containing full text, compiled PDFs, and chapter-by-ch...
 
-### 35. [aws-samples/amazon-bedrock-samples](../ai/rag/aws-samples-amazon-bedrock-samples.md) ([GitHub](https://github.com/aws-samples/amazon-bedrock-samples))
+### 28. [pinecone-io/examples](../ai/rag/pinecone-io-examples.md) ([GitHub](https://github.com/pinecone-io/examples))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides comprehensive Jupyter Notebook implementations and code examples for integrating and utilizing all available foundational models within the Amazon Bedrock service.
+- Description: * Provides hands-on Jupyter Notebook implementations for integrating and querying vector embeddings within Pinecone vector databases.
 
-### 36. [vercel-labs/knowledge-agent-template](../ai/rag/vercel-labs-knowledge-agent-template.md) ([GitHub](https://github.com/vercel-labs/knowledge-agent-template))
+### 29. [towardsai/ragbook-notebooks](../ai/rag/towardsai-ragbook-notebooks.md) ([GitHub](https://github.com/towardsai/ragbook-notebooks))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides production-grade Jupyter Notebook implementations for building Retrieval-Augmented Generation (RAG) systems as detailed in the "Building LLMs for Production" guide.
+
+### 30. [Azure/agent-innovator-lab](../ai/rag/azure-agent-innovator-lab.md) ([GitHub](https://github.com/azure/agent-innovator-lab))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements advanced search optimization and Retrieval-Augmented Generation (RAG) architectural best practices using Azure services.
+
+### 31. [topoteretes/awesome-ai-memory](../ai/rag/topoteretes-awesome-ai-memory.md) ([GitHub](https://github.com/topoteretes/awesome-ai-memory))
+- Stars: 0
+- Language: Unknown
+- Description: * Curated repository aggregating open-source AI memory management systems, architectures, and retrieval-augmented generation (RAG) frameworks.
+
+### 32. [vercel-labs/knowledge-agent-template](../ai/rag/vercel-labs-knowledge-agent-template.md) ([GitHub](https://github.com/vercel-labs/knowledge-agent-template))
 - Stars: 0
 - Language: Unknown
 - Description: - **Template Overview**: Open-source TypeScript-based template for building AI agents with file-system and knowledge base integration, enabling real-time updates and contextual awareness.
 
-### 37. [topoteretes/awesome-ai-memory](../ai/rag/topoteretes-awesome-ai-memory.md) ([GitHub](https://github.com/topoteretes/awesome-ai-memory))
-- Stars: 0
-- Language: Unknown
-- Description: * Curated collection of open-source frameworks, libraries, and research papers focused on external memory management and state persistence for AI agents.
-
-### 38. [activepieces/activepieces](../ai/rag/activepieces-activepieces.md) ([GitHub](https://github.com/activepieces/activepieces))
+### 33. [activepieces/activepieces](../ai/rag/activepieces-activepieces.md) ([GitHub](https://github.com/activepieces/activepieces))
 - Stars: 0
 - Language: Unknown
 - Description: * Provides an open-source AI workflow automation framework and no-code alternative built in TypeScript, supporting autonomous AI agents and complex orchestration pipelines.
 
-### 39. [stackitcloud/rag-template](../ai/rag/stackitcloud-rag-template.md) ([GitHub](https://github.com/stackitcloud/rag-template))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a Retrieval-Augmented Generation (RAG) architecture combining vector search capabilities with large language models for AI chatbots and document management.
-
-### 40. [elizaOS/eliza](../ai/rag/elizaos-eliza.md) ([GitHub](https://github.com/elizaos/eliza))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements an open-source, TypeScript-based agentic operating system designed for autonomous multi-agent swarms and intelligent chatbots.
-
-### 41. [apecloud/ApeRAG](../ai/rag/apecloud-aperag.md) ([GitHub](https://github.com/apecloud/aperag))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements production-ready GraphRAG featuring multi-modal document indexing and hybrid search capabilities for enterprise knowledge bases.
-
-### 42. [devloperdevesh/EnterpriseRAG-AI](../ai/rag/devloperdevesh-enterpriserag-ai.md) ([GitHub](https://github.com/devloperdevesh/enterpriserag-ai))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a Linux-native security and governance mesh specifically engineered for AI agent and Retrieval-Augmented Generation (RAG) workloads.
-
-### 43. [google-gemini/gemini-fullstack-langgraph-quickstart](../ai/rag/google-gemini-gemini-fullstack-langgraph-quickstart.md) ([GitHub](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements full-stack AI agent architectures leveraging Gemini 2.5 and LangGraph for orchestrating complex, stateful multi-step workflows.
-
-### 44. [mayooear/ai-pdf-chatbot-langchain](../ai/rag/mayooear-ai-pdf-chatbot-langchain.md) ([GitHub](https://github.com/mayooear/ai-pdf-chatbot-langchain))
+### 34. [mayooear/ai-pdf-chatbot-langchain](../ai/rag/mayooear-ai-pdf-chatbot-langchain.md) ([GitHub](https://github.com/mayooear/ai-pdf-chatbot-langchain))
 - Stars: 0
 - Language: Unknown
 - Description: * Implements a full-stack AI PDF chatbot leveraging LangChain and LangGraph for advanced agentic workflow orchestration in TypeScript.
 
-### 45. [ajac-zero/example-rag-app](../ai/rag/ajac-zero-example-rag-app.md) ([GitHub](https://github.com/ajac-zero/example-rag-app))
+### 35. [google-gemini/gemini-fullstack-langgraph-quickstart](../ai/rag/google-gemini-gemini-fullstack-langgraph-quickstart.md) ([GitHub](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements a full-stack Retrieval-Augmented Generation (RAG) architecture in TypeScript featuring 100% test coverage and strict type-checking.
+- Description: * Implements full-stack AI agent architectures leveraging Gemini 2.5 and LangGraph for orchestrating complex, stateful multi-step workflows.
 
-### 46. [eosphoros-ai/DB-GPT](../ai/rag/eosphoros-ai-db-gpt.md) ([GitHub](https://github.com/eosphoros-ai/db-gpt))
+### 36. [ConardLi/garden-skills](../ai/rag/conardli-garden-skills.md) ([GitHub](https://github.com/conardli/garden-skills))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements an open-source framework for building controlled data agents and private Retrieval-Augmented Generation (RAG) pipelines leveraging large language models.
+- Description: * Implements a modular skills framework designed for AI agents like Claude and GPT models, supporting extensible capabilities.
 
-### 47. [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](../ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md) ([GitHub](https://github.com/tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials))
+### 37. [eosphoros-ai/DB-GPT](../ai/rag/eosphoros-ai-db-gpt.md) ([GitHub](https://github.com/eosphoros-ai/db-gpt))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides cross-platform, hands-on AI tutorials with automated evaluation designed to execute in environments including Google Colab, Kaggle, Binder, and local Jupyter notebooks.
+- Description: * Implements an open-source framework for building controlled data agents and private Large Language Model (LLM) applications with multi-model support and Retrieval-Augmented Generation (RAG).
 
-### 48. [HKUDS/DeepTutor](../ai/rag/hkuds-deeptutor.md) ([GitHub](https://github.com/hkuds/deeptutor))
+### 38. [ajac-zero/example-rag-app](../ai/rag/ajac-zero-example-rag-app.md) ([GitHub](https://github.com/ajac-zero/example-rag-app))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements a lifelong personalized tutoring architecture leveraging advanced multi-agent systems and interactive learning paradigms.
+- Description: * Implements an open-source Retrieval-Augmented Generation (RAG) architecture in TypeScript featuring comprehensive type-checking and 100% test coverage.
 
-### 49. [jamwithai/production-agentic-rag-course](../ai/rag/jamwithai-production-agentic-rag-course.md) ([GitHub](https://github.com/jamwithai/production-agentic-rag-course))
+### 39. [devloperdevesh/EnterpriseRAG-AI](../ai/rag/devloperdevesh-enterpriserag-ai.md) ([GitHub](https://github.com/devloperdevesh/enterpriserag-ai))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements production-grade agentic Retrieval-Augmented Generation (RAG) pipelines leveraging advanced orchestration patterns in Python.
+- Description: * Implements a Linux-native security and governance mesh utilizing eBPF for monitoring and securing AI agent workloads at the kernel level.
 
-### 50. [pwnedlabs/ai-security-labs](../ai/rag/pwnedlabs-ai-security-labs.md) ([GitHub](https://github.com/pwnedlabs/ai-security-labs))
+### 40. [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](../ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md) ([GitHub](https://github.com/tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides hands-on security labs, courses, and tools specifically focused on Large Language Model (LLM), Retrieval-Augmented Generation (RAG), and autonomous agent vulnerabilities.
+- Description: * Provides free, autograded, hands-on AI and machine learning notebooks executable across multiple environments including Google Colab, Kaggle, Binder, and local Jupyter instances.
+
+### 41. [pguso/rag-from-scratch](../ai/rag/pguso-rag-from-scratch.md) ([GitHub](https://github.com/pguso/rag-from-scratch))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements a complete Retrieval-Augmented Generation (RAG) pipeline natively in Node.js from scratch, avoiding high-level abstractions and black-box frameworks.
+
+### 42. [XiaomingX/awesome-ai-memory](../ai/rag/xiaomingx-awesome-ai-memory.md) ([GitHub](https://github.com/xiaomingx/awesome-ai-memory))
+- Stars: 0
+- Language: Unknown
+- Description: * Curates a comprehensive repository of open-source and commercial projects focused on long-term memory architectures for AI agents and large language models.
+
+### 43. [TatarinBlack/ai-runtime-security-sandbox](../ai/rag/tatarinblack-ai-runtime-security-sandbox.md) ([GitHub](https://github.com/tatarinblack/ai-runtime-security-sandbox))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements a live RAG chatbot security sandbox to demonstrate vulnerabilities including prompt injection, tool abuse, and excessive agency.
+
+### 44. [The-Swarm-Corporation/Multi-Agent-Template-App](../ai/agents/the-swarm-corporation-multi-agent-template-app.md) ([GitHub](https://github.com/the-swarm-corporation/multi-agent-template-app))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides a standardized, high-performance boilerplate architecture for rapidly deploying multi-agent LLM applications using frameworks like AutoGen, CrewAI, and LangChain.
+
+### 45. [rohitg00/agentmemory](../ai/rag/rohitg00-agentmemory.md) ([GitHub](https://github.com/rohitg00/agentmemory))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements persistent, benchmark-driven memory architectures specifically optimized for AI coding agents and LLM orchestration tools.
+
+### 46. [microsoft/ai-agents-for-beginners](../ai/rag/microsoft-ai-agents-for-beginners.md) ([GitHub](https://github.com/microsoft/ai-agents-for-beginners))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides an 18-lesson curriculum utilizing Jupyter Notebooks to teach the fundamentals of building and orchestrating AI agents.
+
+### 47. [NirDiamant/GenAI_Agents](../ai/rag/nirdiamant-genai-agents.md) ([GitHub](https://github.com/nirdiamant/genai_agents))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides 50+ programmatic implementations and tutorials using Python, LangChain, and LangGraph, spanning architectures from basic conversational loops to advanced multi-agent systems.
+
+### 48. [crewAIInc/awesome-crewai](../ai/rag/crewaiinc-awesome-crewai.md) ([GitHub](https://github.com/crewaiinc/awesome-crewai))
+- Stars: 0
+- Language: Unknown
+- Description: * Curated directory of community-driven, open-source projects leveraging the CrewAI multi-agent framework.
+
+### 49. [deepset-ai/haystack-cookbook](../ai/rag/deepset-ai-haystack-cookbook.md) ([GitHub](https://github.com/deepset-ai/haystack-cookbook))
+- Stars: 0
+- Language: Unknown
+- Description: - **Purpose**: Repository of Jupyter Notebooks demonstrating practical applications of [Haystack](https://haystack.deepset.ai/) (a Python framework for building LLM-powered search and RAG pipelines).
+
+### 50. [ritik-prog/n8n-automation-templates-5000](../ai/rag/ritik-prog-n8n-automation-templates-5000.md) ([GitHub](https://github.com/ritik-prog/n8n-automation-templates-5000))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides over 5,000 production-ready n8n workflow templates spanning AI, CRM, finance, e-commerce, and marketing domains.
 <!-- GENERATED:BEST_REPOS_END -->
 
 ## Project Ideas
@@ -300,4 +300,4 @@ Useful for roles such as: AI Engineer, ML Engineer, NLP Architect, RAG Pipeline 
 
 ## Last Updated
 
-Auto-updated by Local AI + Web Harvester on 2026-12-18T02:30:14.552570+05:30.293465+05:30.040508+05:30.671100+05:30.703257+05:30.213582+05:30.385134+05:30.418319+05:30.018132+05:30.239721+05:30.057589+05:30.924417+05:30.097159+05:30.169762+05:30.767362+05:30.947514+05:30.752780+05:30.262903+05:30.540492+05:30.178587+05:30.952801+05:30.081338+05:30.602853+05:30.410109+05:30.346344+05:30.451260+05:30.155075+05:30.980734+05:30.582335+05:30.703118+05:30.275875+05:30.567829+05:30.021178+05:30.524449+05:30.235263+05:30.064494+05:30.636260+05:30.385759+05:30.406840+05:30.607014+05:30.020151+05:30.824286+05:30.717244+05:30.554617+05:30.658269+05:30.354850+05:30.144869+05:30.912407+05:30.304272+05:30.145896+05:30.353321+05:30.876441+05:30.479572+05:30.287065+05:30.416270+05:30.206600+05:30.483887+05:30.703920+05:30.117117+05:30.436360+05:30.498137+05:30.502846+05:30.697562+05:30.284280+05:30.197978+05:30.400247+05:30.996465+05:30.821408+05:30.078692+05:30.593795+05:30.168140+05:30.721702+05:30.341946+05:30.986986+05:30.428921+05:30.785445+05:30.573082+05:30.322485+05:30.426886+05:30.094885+05:30.285134+05:30.972705+05:30.024063+05:30.921585+05:30.513226+05:30.949544+05:30.510050+05:30.248959+05:30.600129+05:30.090875+05:30.827916+05:30.051387+05:30.302173+05:30.080390+05:30.366331+05:30.961046+05:30.155407+05:30.925857+05:30.162945+05:30.417349+05:30.950980+05:30.369554+05:30.647302+05:30.296571+05:30.120727+05:30.748419+05:30.561401+05:30.767610+05:30.691013+05:30.088499+05:30.182277+05:30.782411+05:30.039324+05:30.118545+05:30.542074+05:30.962460+05:30.665814+05:30.051796+05:30.984535+05:30.172237+05:30.064721+05:30.703383+05:30.438133+05:30.168292+05:30.308995+05:30.913558+05:30.638480+05:30.472672+05:30.130378+05:30.199425+05:30.435851+05:30.685362+05:30.670754+05:30.101474+05:30.862046+05:30.446143+05:30.623891+05:30.884137+05:30.302943+05:30.931456+05:30.542944+05:30.998719+05:30.767502+05:30.212114+05:30.542137+05:30.882160+05:30.732456+05:30.737374+05:30.722030+05:30.359288+05:30.549043+05:30.124901+05:30.076292+05:30.336216+05:30.525134+05:30.401081+05:30.360362+05:30.894302+05:30.768597+05:30.456989+05:30.150463+05:30.686701+05:30.842020+05:30.420398+05:30.512281+05:30.807382+05:30.249866+05:30.873830+05:30.406026+05:30.595036+05:30.263771+05:30.496457+05:30.145644+05:30.829184+05:30.805450+05:30.036401+05:30.470683+05:30.174453+05:30.879907+05:30.315340+05:30.424631+05:30.011009+05:30.949960+05:30.657213+05:30.787139+05:30.134787+05:30.832303+05:30.266758+05:30.327248+05:30.181673+05:30.435392+05:30.702188+05:30.250425+05:30.237547+05:30.934549+05:30.835994+05:30.403166+05:30.248253+05:30.844445+05:30.869345+05:30.856596+05:30.233865+05:30.712796+05:30.940488+05:30.564304+05:30.413230+05:30.008020+05:30.032305+05:30.286283+05:30.923953+05:30.065938+05:30.200046+05:30.024952+05:30.921249+05:30.917804+05:30.086301+05:30.571015+05:30.843032+05:30.335245+05:30.134402+05:30.962374+05:30.410091+05:30.242226+05:30.039945+05:30.324780+05:30.973157+05:30.197708+05:30.114036+05:30.029541+05:30.438568+05:30.677587+05:30.612603+05:30.238746+05:30.285237+05:30.303219+05:30.720169+05:30.815765+05:30.052793+05:30.610533+05:30.450708+05:30.474430+05:30.884787+05:30.241294+05:30.290048+05:30.902350+05:30.526152+05:30.612511+05:30.915595+05:30.558669+05:30.638822+05:30.327690+05:30.517133+05:30.600050+05:30.961022+05:30.279256+05:30.225505+05:30.204493+05:30.363407+05:30.696198+05:30.545924+05:30.262721+05:30.034979+05:30.461679+05:30.812916+05:30.213285+05:30.348904+05:30.171885+05:30.800029+05:30.307334+05:30.266839+05:30.884153+05:30.162327+05:30.886734+05:30.605424+05:30.490067+05:30.518126+05:30.792415+05:30.566167+05:30.641313+05:30.849774+05:30.682511+05:30.990665+05:30.892229+05:30.614019+05:30.186030+05:30.892350+05:30.562440+05:30.644597+05:30.194871+05:30.904791+05:30.600131+05:30.942165+05:30.066054+05:30.409911+05:30.172871+05:30.754928+05:30.973608+05:30.784026+05:30.416136+05:30.802148+05:30.429749+05:30.355267+05:30.633246+05:30.157305+05:30.899623+05:30.723541+05:30.353509+05:30.516007+05:30.116672+05:30.921253+05:30.912120+05:30.753323+05:30.249066+05:30.599790+05:30.579001+05:30.194719+05:30.156360+05:30.651718+05:30.960904+05:30.684374+05:30.196000+05:30.713356+05:30.816207+05:30.522680+05:30.120788+05:30.312844+05:30.751707+05:30.298131+05:30.407451+05:30.582678+05:30.040628+05:30.700520+05:30.925216+05:30.451686+05:30.649865+05:30.085129+05:30.882936+05:30.637874+05:30.585759+05:30.294846+05:30.512060+05:30.980941+05:30.350935+05:30.782652+05:30.167251+05:30.711080+05:30.726559+05:30.712379+05:30.548310+05:30.253267+05:30.887686+05:30.557760+05:30.162837+05:30.780105+05:30.584822+05:30.173134+05:30.448027+05:30.619657+05:30.804424+05:30.172568+05:30.967430+05:30.226846+05:30.946242+05:30.242800+05:30.295406+05:30.399006+05:30.262436+05:30.345872+05:30.724120+05:30.225088+05:30.932011+05:30.633129+05:30.273607+05:30.016898+05:30.427141+05:30.292786+05:30.876041+05:30.511222+05:30.755089+05:30.877643+05:30.472838+05:30.972940+05:30.282143+05:30.860860+05:30.216710+05:30.584907+05:30.392591+05:30.969338+05:30.662348+05:30.121675+05:30.463001+05:30.038752+05:30.335975+05:30.527311+05:30.647580+05:30.176538+05:30.675949+05:30.814766+05:30.467674+05:30.542727+05:30.832679+05:30.608457+05:30.896878+05:30.214818+05:30.517652+05:30.327589+05:30.679164+05:30.381444+05:30.661615+05:30.420661+05:30.251957+05:30.897232+05:30.501325+05:30.889453+05:30.221282+05:30.064320+05:30.968806+05:30.075846+05:30.202740+05:30.957536+05:30.717627+05:30.438561+05:30.570207+05:30.326507+05:30.683467+05:30.188797+05:30.954788+05:30.182883+05:30.421995+05:30.113794+05:30.043842+05:30.767521+05:30.817824+05:30.908117+05:30.960387+05:30.033628+05:30.072141+05:30.920067+05:30.192285+05:30.722116+05:30.103486+05:30.613969+05:30.656238+05:30.445623+05:30.066026+05:30.504262+05:30.164390+05:30.488502+05:30.672434+05:30.012498+05:30.619441+05:30.514324+05:30.619861+05:30.307998+05:30.912206+05:30.688289+05:30.889456+05:30.740709+05:30.481915+05:30.413274+05:30.345936+05:30.150979+05:30.362309+05:30.718004+05:30.785223+05:30.342397+05:30.993544+05:30.450703+05:30.661819+05:30.709053+05:30.975521+05:30.024826+05:30.183216+05:30.908212+05:30.384735+05:30.471316+05:30.038884+05:30.671787+05:30.986586+05:30.198718+05:30.698894+05:30.013870+05:30.299237+05:30.398183+05:30.962039+05:30.161182+05:30.714843+05:30.740598+05:30.724199+05:30.080369+05:30.832024+05:30.473051+05:30.062451+05:30.530687+05:30.859564+05:30.759842+05:30.427153+05:30.750850+05:30.203704+05:30.369973+05:30.847757+05:30.326684+05:30.974464+05:30.506640+05:30.055680+05:30.193657+05:30.488131+05:30.273766+05:30.188970+05:30.865834+05:30.330302+05:30.654625+05:30.136975+05:30.226915+05:30.813995+05:30.920803+05:30.530935+05:30.678308+05:30.205298+05:30.909448+05:30.831038+05:30.674648+05:30.896853+05:30.443897+05:30.655870+05:30.335246+05:30.568236+05:30.373790+05:30.948485+05:30.089418+05:30.171361+05:30.986541+05:30.557631+05:30.775969+05:30.938757+05:30.938246+05:30.513065+05:30.660160+05:30.572503+05:30.039137+05:30.789149+05:30.019152+05:30.347958+05:30.741001+05:30.239547+05:30.747176+05:30.414057+05:30.904400+05:30.323405+05:30.107706+05:30.170669+05:30.068585+05:30.280129+05:30.162593+05:30.940263+05:30.995068+05:30.573544+05:30.482556+05:30.643800+05:30.871812+05:30.299298+05:30.157873+05:30.563683+05:30.715782+05:30.770701+05:30.621226+05:30.511112+05:30.573098+05:30.345637+05:30.505232+05:30.175469+05:30.305821+05:30.680986+05:30.021592+05:30.018335+05:30.331226+05:30.315116+05:30.824967+05:30.766293+05:30.903732+05:30.380272+05:30.392506+05:30.462736+05:30.808132+05:30.328060+05:30.633954+05:30.456034+05:30.807694+05:30.009886+05:30.700572+05:30.962828+05:30.444093+05:30.493168+05:30.
+Auto-updated by Local AI + Web Harvester on 2026-12-18T11:24:00.087072+05:30.552570+05:30.293465+05:30.040508+05:30.671100+05:30.703257+05:30.213582+05:30.385134+05:30.418319+05:30.018132+05:30.239721+05:30.057589+05:30.924417+05:30.097159+05:30.169762+05:30.767362+05:30.947514+05:30.752780+05:30.262903+05:30.540492+05:30.178587+05:30.952801+05:30.081338+05:30.602853+05:30.410109+05:30.346344+05:30.451260+05:30.155075+05:30.980734+05:30.582335+05:30.703118+05:30.275875+05:30.567829+05:30.021178+05:30.524449+05:30.235263+05:30.064494+05:30.636260+05:30.385759+05:30.406840+05:30.607014+05:30.020151+05:30.824286+05:30.717244+05:30.554617+05:30.658269+05:30.354850+05:30.144869+05:30.912407+05:30.304272+05:30.145896+05:30.353321+05:30.876441+05:30.479572+05:30.287065+05:30.416270+05:30.206600+05:30.483887+05:30.703920+05:30.117117+05:30.436360+05:30.498137+05:30.502846+05:30.697562+05:30.284280+05:30.197978+05:30.400247+05:30.996465+05:30.821408+05:30.078692+05:30.593795+05:30.168140+05:30.721702+05:30.341946+05:30.986986+05:30.428921+05:30.785445+05:30.573082+05:30.322485+05:30.426886+05:30.094885+05:30.285134+05:30.972705+05:30.024063+05:30.921585+05:30.513226+05:30.949544+05:30.510050+05:30.248959+05:30.600129+05:30.090875+05:30.827916+05:30.051387+05:30.302173+05:30.080390+05:30.366331+05:30.961046+05:30.155407+05:30.925857+05:30.162945+05:30.417349+05:30.950980+05:30.369554+05:30.647302+05:30.296571+05:30.120727+05:30.748419+05:30.561401+05:30.767610+05:30.691013+05:30.088499+05:30.182277+05:30.782411+05:30.039324+05:30.118545+05:30.542074+05:30.962460+05:30.665814+05:30.051796+05:30.984535+05:30.172237+05:30.064721+05:30.703383+05:30.438133+05:30.168292+05:30.308995+05:30.913558+05:30.638480+05:30.472672+05:30.130378+05:30.199425+05:30.435851+05:30.685362+05:30.670754+05:30.101474+05:30.862046+05:30.446143+05:30.623891+05:30.884137+05:30.302943+05:30.931456+05:30.542944+05:30.998719+05:30.767502+05:30.212114+05:30.542137+05:30.882160+05:30.732456+05:30.737374+05:30.722030+05:30.359288+05:30.549043+05:30.124901+05:30.076292+05:30.336216+05:30.525134+05:30.401081+05:30.360362+05:30.894302+05:30.768597+05:30.456989+05:30.150463+05:30.686701+05:30.842020+05:30.420398+05:30.512281+05:30.807382+05:30.249866+05:30.873830+05:30.406026+05:30.595036+05:30.263771+05:30.496457+05:30.145644+05:30.829184+05:30.805450+05:30.036401+05:30.470683+05:30.174453+05:30.879907+05:30.315340+05:30.424631+05:30.011009+05:30.949960+05:30.657213+05:30.787139+05:30.134787+05:30.832303+05:30.266758+05:30.327248+05:30.181673+05:30.435392+05:30.702188+05:30.250425+05:30.237547+05:30.934549+05:30.835994+05:30.403166+05:30.248253+05:30.844445+05:30.869345+05:30.856596+05:30.233865+05:30.712796+05:30.940488+05:30.564304+05:30.413230+05:30.008020+05:30.032305+05:30.286283+05:30.923953+05:30.065938+05:30.200046+05:30.024952+05:30.921249+05:30.917804+05:30.086301+05:30.571015+05:30.843032+05:30.335245+05:30.134402+05:30.962374+05:30.410091+05:30.242226+05:30.039945+05:30.324780+05:30.973157+05:30.197708+05:30.114036+05:30.029541+05:30.438568+05:30.677587+05:30.612603+05:30.238746+05:30.285237+05:30.303219+05:30.720169+05:30.815765+05:30.052793+05:30.610533+05:30.450708+05:30.474430+05:30.884787+05:30.241294+05:30.290048+05:30.902350+05:30.526152+05:30.612511+05:30.915595+05:30.558669+05:30.638822+05:30.327690+05:30.517133+05:30.600050+05:30.961022+05:30.279256+05:30.225505+05:30.204493+05:30.363407+05:30.696198+05:30.545924+05:30.262721+05:30.034979+05:30.461679+05:30.812916+05:30.213285+05:30.348904+05:30.171885+05:30.800029+05:30.307334+05:30.266839+05:30.884153+05:30.162327+05:30.886734+05:30.605424+05:30.490067+05:30.518126+05:30.792415+05:30.566167+05:30.641313+05:30.849774+05:30.682511+05:30.990665+05:30.892229+05:30.614019+05:30.186030+05:30.892350+05:30.562440+05:30.644597+05:30.194871+05:30.904791+05:30.600131+05:30.942165+05:30.066054+05:30.409911+05:30.172871+05:30.754928+05:30.973608+05:30.784026+05:30.416136+05:30.802148+05:30.429749+05:30.355267+05:30.633246+05:30.157305+05:30.899623+05:30.723541+05:30.353509+05:30.516007+05:30.116672+05:30.921253+05:30.912120+05:30.753323+05:30.249066+05:30.599790+05:30.579001+05:30.194719+05:30.156360+05:30.651718+05:30.960904+05:30.684374+05:30.196000+05:30.713356+05:30.816207+05:30.522680+05:30.120788+05:30.312844+05:30.751707+05:30.298131+05:30.407451+05:30.582678+05:30.040628+05:30.700520+05:30.925216+05:30.451686+05:30.649865+05:30.085129+05:30.882936+05:30.637874+05:30.585759+05:30.294846+05:30.512060+05:30.980941+05:30.350935+05:30.782652+05:30.167251+05:30.711080+05:30.726559+05:30.712379+05:30.548310+05:30.253267+05:30.887686+05:30.557760+05:30.162837+05:30.780105+05:30.584822+05:30.173134+05:30.448027+05:30.619657+05:30.804424+05:30.172568+05:30.967430+05:30.226846+05:30.946242+05:30.242800+05:30.295406+05:30.399006+05:30.262436+05:30.345872+05:30.724120+05:30.225088+05:30.932011+05:30.633129+05:30.273607+05:30.016898+05:30.427141+05:30.292786+05:30.876041+05:30.511222+05:30.755089+05:30.877643+05:30.472838+05:30.972940+05:30.282143+05:30.860860+05:30.216710+05:30.584907+05:30.392591+05:30.969338+05:30.662348+05:30.121675+05:30.463001+05:30.038752+05:30.335975+05:30.527311+05:30.647580+05:30.176538+05:30.675949+05:30.814766+05:30.467674+05:30.542727+05:30.832679+05:30.608457+05:30.896878+05:30.214818+05:30.517652+05:30.327589+05:30.679164+05:30.381444+05:30.661615+05:30.420661+05:30.251957+05:30.897232+05:30.501325+05:30.889453+05:30.221282+05:30.064320+05:30.968806+05:30.075846+05:30.202740+05:30.957536+05:30.717627+05:30.438561+05:30.570207+05:30.326507+05:30.683467+05:30.188797+05:30.954788+05:30.182883+05:30.421995+05:30.113794+05:30.043842+05:30.767521+05:30.817824+05:30.908117+05:30.960387+05:30.033628+05:30.072141+05:30.920067+05:30.192285+05:30.722116+05:30.103486+05:30.613969+05:30.656238+05:30.445623+05:30.066026+05:30.504262+05:30.164390+05:30.488502+05:30.672434+05:30.012498+05:30.619441+05:30.514324+05:30.619861+05:30.307998+05:30.912206+05:30.688289+05:30.889456+05:30.740709+05:30.481915+05:30.413274+05:30.345936+05:30.150979+05:30.362309+05:30.718004+05:30.785223+05:30.342397+05:30.993544+05:30.450703+05:30.661819+05:30.709053+05:30.975521+05:30.024826+05:30.183216+05:30.908212+05:30.384735+05:30.471316+05:30.038884+05:30.671787+05:30.986586+05:30.198718+05:30.698894+05:30.013870+05:30.299237+05:30.398183+05:30.962039+05:30.161182+05:30.714843+05:30.740598+05:30.724199+05:30.080369+05:30.832024+05:30.473051+05:30.062451+05:30.530687+05:30.859564+05:30.759842+05:30.427153+05:30.750850+05:30.203704+05:30.369973+05:30.847757+05:30.326684+05:30.974464+05:30.506640+05:30.055680+05:30.193657+05:30.488131+05:30.273766+05:30.188970+05:30.865834+05:30.330302+05:30.654625+05:30.136975+05:30.226915+05:30.813995+05:30.920803+05:30.530935+05:30.678308+05:30.205298+05:30.909448+05:30.831038+05:30.674648+05:30.896853+05:30.443897+05:30.655870+05:30.335246+05:30.568236+05:30.373790+05:30.948485+05:30.089418+05:30.171361+05:30.986541+05:30.557631+05:30.775969+05:30.938757+05:30.938246+05:30.513065+05:30.660160+05:30.572503+05:30.039137+05:30.789149+05:30.019152+05:30.347958+05:30.741001+05:30.239547+05:30.747176+05:30.414057+05:30.904400+05:30.323405+05:30.107706+05:30.170669+05:30.068585+05:30.280129+05:30.162593+05:30.940263+05:30.995068+05:30.573544+05:30.482556+05:30.643800+05:30.871812+05:30.299298+05:30.157873+05:30.563683+05:30.715782+05:30.770701+05:30.621226+05:30.511112+05:30.573098+05:30.345637+05:30.505232+05:30.175469+05:30.305821+05:30.680986+05:30.021592+05:30.018335+05:30.331226+05:30.315116+05:30.824967+05:30.766293+05:30.903732+05:30.380272+05:30.392506+05:30.462736+05:30.808132+05:30.328060+05:30.633954+05:30.456034+05:30.807694+05:30.009886+05:30.700572+05:30.962828+05:30.444093+05:30.493168+05:30.

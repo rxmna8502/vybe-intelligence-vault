@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/llm-universe
-collected_at: '2026-12-18T02:14:54.379660+05:30'
+collected_at: '2026-12-18T11:08:43.284621+05:30'
 published_at: '2026-12-17T08:33:47Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2023-10-29T16:01:22Z'
 pushed_at: '2026-11-25T02:03:27Z'
 resource_id: github:datawhalechina/llm-universe
-first_seen: '2026-12-18T02:14:54.379660+05:30'
-last_seen: '2026-12-18T02:14:54.379660+05:30'
-last_checked: '2026-12-18T02:14:54.379660+05:30'
+first_seen: '2026-12-18T11:08:43.284621+05:30'
+last_seen: '2026-12-18T11:08:43.284621+05:30'
+last_checked: '2026-12-18T11:08:43.284621+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,7 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive, code-driven tutorial focused on Large Language Model (LLM) application development using Jupyter Notebooks.
-* Implements core Retrieval-Augmented Generation (RAG) architectures and orchestration pipelines leveraging the LangChain framework.
-* Designed as a practical developer resource for building, integrating, and deploying custom LLM-powered services.
+* Provides a
 
 ## Why It Matters
 

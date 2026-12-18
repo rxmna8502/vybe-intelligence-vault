@@ -10,11 +10,11 @@ MCP client-server architecture, JSON-RPC, tools, resources, prompts.
 Claude Desktop, MCP Python SDK, MCP TypeScript SDK.
 
 ## Recommended Resources from the Vault
-*   [Jpisnice/shadcn-ui-mcp-server](https://github.com/jpisnice/shadcn-ui-mcp-server)
-*   [udecode/plate](https://github.com/udecode/plate)
-*   [Prompts - Model Context Protocol](https://modelcontextprotocol.io/specification/latest/server/prompts)
-*   [FuzzingLabs/mcp-security-hub](https://github.com/FuzzingLabs/mcp-security-hub)
-*   [jlbadano/ig-mcp](https://github.com/jlbadano/ig-mcp)
+*   [Adding MCP Tools to Reachy Mini](https://huggingface.co/blog/adding-mcp-tools-to-reachy-mini)
+*   [Generate Images with Claude and Hugging Face](https://huggingface.co/blog/claude-and-mcp)
+*   [MCP for Research: How to Connect AI to Research Tools](https://huggingface.co/blog/mcp-for-research)
+*   [Upskill your LLMs With Gradio MCP Servers](https://huggingface.co/blog/gradio-mcp-servers)
+*   [Implementing MCP Servers in Python: An AI Shopping Assistant with Gradio](https://huggingface.co/blog/gradio-vton-mcp)
 
 ## Project Ideas
 *   Create an MCP server that retrieves database schemas and writes SQL queries.

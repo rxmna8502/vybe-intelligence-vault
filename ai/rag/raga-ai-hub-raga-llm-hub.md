@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/raga-ai-hub/raga-llm-hub
-collected_at: '2026-12-18T02:16:14.517715+05:30'
+collected_at: '2026-12-18T11:10:03.382060+05:30'
 published_at: '2026-11-18T09:49:55Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-03-02T18:32:13Z'
 pushed_at: '2024-09-09T10:53:31Z'
 resource_id: github:raga-ai-hub/raga-llm-hub
-first_seen: '2026-12-18T02:16:14.517715+05:30'
-last_seen: '2026-12-18T02:16:14.517715+05:30'
-last_checked: '2026-12-18T02:16:14.517715+05:30'
+first_seen: '2026-12-18T11:10:03.382060+05:30'
+last_seen: '2026-12-18T11:10:03.382060+05:30'
+last_checked: '2026-12-18T11:10:03.382060+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Integrates comprehensive LLM evaluation frameworks to benchmark model accuracy, hallucination rates, and performance metrics.
-* Implements real-time guardrails to filter toxic content, prevent prompt injection, and mitigate data leakage vulnerabilities.
-* Provides end-to-end LLMOps security pipelines for auditing and monitoring production Large Language Model deployments.
+* Provides an evaluation framework for assessing Large Language Model performance, accuracy, and output quality.
+* Implements runtime guardrails and security mechanisms to prevent prompt injections, jailbreaks, and toxic generations.
+* Integrates into LLMOps pipelines to monitor, test, and secure LLM deployments in production environments.
 
 ## Why It Matters
 

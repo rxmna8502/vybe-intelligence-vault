@@ -4,13 +4,12 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/strnad/CrewAI-Studio
-collected_at: '2026-12-18T02:19:04.577116+05:30'
+collected_at: '2026-12-18T11:12:53.428600+05:30'
 published_at: '2026-12-17T18:45:16Z'
 tags:
 - agents
 - github-repo
 - python
-- scripts
 - workflows
 stars: 1379
 language: Python
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-05-30T08:15:40Z'
 pushed_at: '2026-08-03T11:44:15Z'
 resource_id: github:strnad/crewai-studio
-first_seen: '2026-12-18T02:19:04.577116+05:30'
-last_seen: '2026-12-18T02:19:04.577116+05:30'
-last_checked: '2026-12-18T02:19:04.577116+05:30'
+first_seen: '2026-12-18T11:12:53.428600+05:30'
+last_seen: '2026-12-18T11:12:53.428600+05:30'
+last_checked: '2026-12-18T11:12:53.428600+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a no-code, multi-platform graphical user interface built with Streamlit for managing and executing CrewAI agents and tasks.
-* Supports isolated execution environments, including integration with Conda and native Python virtual environments.
-* Facilitates orchestration of multi-agent workflows entirely through a desktop-accessible GUI without requiring direct Python script manipulation.
+* Provides a cross-platform, no-code graphical user interface built with Streamlit for orchestrating, managing, and executing CrewAI multi-agent workflows.
+* Features native runtime environment management supporting both Conda and standard Python virtual environments.
+* Designed to abstract the programmatic configuration of CrewAI agents and tasks into an accessible desktop application layer.
 
 ## Why It Matters
 

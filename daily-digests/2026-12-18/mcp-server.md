@@ -1,19 +1,29 @@
 ---
-title: "roicai/mcp-server"
-content_type: "repo"
-engine: "v2"
-category: "Tooling"
-tech_stack: ["JavaScript", "Node.js", "Model Context Protocol (MCP)", "REST API", "npm"]
+title: roicai/mcp-server
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-18
+tech_stack:
+- JavaScript
+- Node.js
+- Model Context Protocol (MCP)
+- REST API
+- npm
 quality_score: 9
 rag_relevance: 10
-deployment_complexity: "Low"
-tags: ["financial data", "MCP server", "stock market", "real-time data", "AI assistants"]
-source: "https://github.com/roicai/mcp-server"
+deployment_complexity: Low
+tags:
+- financial data
+- MCP server
+- stock market
+- real-time data
+- AI assistants
+source: https://github.com/roicai/mcp-server
 stars: 2
-language: "JavaScript"
-last_updated: "2026-08-07T10:02:59Z"
-discovered_at: "2026-08-07T10:03:51Z"
-evaluated_by: "mistral-small-latest"
+language: JavaScript
+last_updated: '2026-08-07T10:02:59Z'
+discovered_at: '2026-08-07T10:03:51Z'
+evaluated_by: mistral-small-latest
 ---
 
 ## Summary

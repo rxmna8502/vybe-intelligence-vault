@@ -4,20 +4,20 @@ Curated highlights from the current week's collection, representing high-quality
 
 ## Top Highlights
 
-*   [Install Tailwind CSS with Astro - Tailwind CSS](https://tailwindcss.com/docs/installation/framework-guides/astro) (Score: 70) - Category: `ai-coding-agents/`
-*   [pmndrs/triplex](https://github.com/pmndrs/triplex) (Score: 70) - Category: `ai-coding-agents/`
-*   [Curriculum-Adapted Robust Reinforcement Learning for UAV Deconfliction in Adversarial Environments](https://arxiv.org/abs/2506.21129) (Score: 70) - Category: `ai-coding-agents/`
-*   [Autonomous Droplet Navigation via Model-Based Reinforcement Learning: Zero-Shot Transfer and Emergent Dynamics](https://arxiv.org/abs/2610.08852) (Score: 70) - Category: `ai-coding-agents/`
-*   [Is it agentic enough? Benchmarking open models on your own tooling](https://huggingface.co/blog/is-it-agentic-enough) (Score: 70) - Category: `ai-coding-agents/`
-*   [Can LLMs Imagine Moral Alternatives Beyond Binary Dilemmas?](https://arxiv.org/abs/2606.31213) (Score: 70) - Category: `ai-coding-agents/`
-*   [Audit the Scaffold, Not the Checkpoint: A Stationarity Dichotomy for Recursive Self-Improvement in Agentic Coding](https://arxiv.org/abs/2609.34924) (Score: 70) - Category: `ai-coding-agents/`
-*   [The Language of Bargaining: Linguistic Effects in LLM Negotiations](https://arxiv.org/abs/2601.04387) (Score: 70) - Category: `ai-coding-agents/`
-*   [Sensory Precision Inference for Multimodal Arbitration under Uncertainty](https://arxiv.org/abs/2609.15065) (Score: 70) - Category: `ai-coding-agents/`
-*   [Automating Combinatorial Optimization Knowledge Transfer with LLMs](https://arxiv.org/abs/2612.21047) (Score: 70) - Category: `ai-coding-agents/`
-*   [Evaluating Agentic Code Repair Capabilities in Distributed Systems](https://arxiv.org/abs/2608.14863) (Score: 70) - Category: `ai-coding-agents/`
-*   [Governing the Edge: Automating Commercial Property and Casualty Insurance Underwriting via a Hybrid Local-Cloud Multi-Agent Framework](https://arxiv.org/abs/2609.37454) (Score: 70) - Category: `ai-coding-agents/`
-*   [Object-Centric World Models for Causality-Aware Reinforcement Learning](https://arxiv.org/abs/2511.14262) (Score: 70) - Category: `ai-coding-agents/`
-*   [Fundamental limits of distributed multiclass classification from simple binary decisions](https://arxiv.org/abs/2607.19334) (Score: 70) - Category: `ai-coding-agents/`
-*   [iris-eval/mcp-server](https://github.com/iris-eval/mcp-server) (Score: 70) - Category: `ai-coding-agents/`
+*   [Codex is Open Sourcing AI models](https://huggingface.co/blog/hf-skills-training-codex) (Score: 70) - Category: `ai-coding-agents/`
+*   [Custom Kernels for All from Codex and Claude](https://huggingface.co/blog/custom-cuda-kernels-agent-skills) (Score: 70) - Category: `ai-coding-agents/`
+*   [ORCA-bench: How Ready Are Language Model Agents for Oncall?](https://arxiv.org/abs/2607.28545) (Score: 70) - Category: `ai-coding-agents/`
+*   [AeroCast: Probabilistic 3D Trajectory Prediction for Non-Cooperative Aerial Obstacles via Transformer-MDN Architecture](https://arxiv.org/abs/2606.25122) (Score: 70) - Category: `ai-coding-agents/`
+*   [MCPEvol-Bench: Benchmarking LLM Agent Performance Across Dynamic Evolutions of MCP Servers](https://arxiv.org/abs/2607.14642) (Score: 70) - Category: `ai-coding-agents/`
+*   ["Do Not Mention This to the User": Detecting and Understanding Malicious Agent Skills in the Wild](https://arxiv.org/abs/2602.06547) (Score: 70) - Category: `ai-coding-agents/`
+*   [OGX: An Open-Source, Vendor-Neutral Generative AI Application Server](https://arxiv.org/abs/2608.14580) (Score: 70) - Category: `ai-coding-agents/`
+*   [Learning Monitorable Specifications for Early Failure Detection via Robustness-Guided Memetic Search](https://arxiv.org/abs/2612.18518) (Score: 70) - Category: `ai-coding-agents/`
+*   [How Reliable Are Large Language Models for Soil Organic Carbon Assessment? An Australian Benchmark](https://arxiv.org/abs/2610.18201) (Score: 70) - Category: `ai-coding-agents/`
+*   [Explainable Graph-theoretical Machine Learning with Application to Alzheimer's Disease Prediction](https://arxiv.org/abs/2503.16286) (Score: 70) - Category: `ai-coding-agents/`
+*   [PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning](https://arxiv.org/abs/2607.20064) (Score: 70) - Category: `ai-coding-agents/`
+*   [Gym-Anything: Turn Any Software into an Agent Environment](https://arxiv.org/abs/2604.06126) (Score: 70) - Category: `ai-coding-agents/`
+*   [Backtrader-Bench: Benchmarking LLM Agents on Algorithmic Trading with Self-Generated MCQs](https://arxiv.org/abs/2608.11232) (Score: 70) - Category: `ai-coding-agents/`
+*   [Beyond Supra-Competitive Outcomes: Collusive Behaviour in Deep Reinforcement Learning for Optimal Execution Games](https://arxiv.org/abs/2610.00619) (Score: 70) - Category: `ai-coding-agents/`
+*   [Loading history and window geometry bound compact-state slip ranking during granular shear startup](https://arxiv.org/abs/2610.00124) (Score: 70) - Category: `ai-coding-agents/`
 
 More resources will appear as the harvester collects them.

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/felladrin/awesome-ai-web-search
-collected_at: '2026-12-17T11:43:42.587890+05:30'
+collected_at: '2026-12-18T11:09:48.315484+05:30'
 published_at: '2026-12-17T04:33:10Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-11-09T19:13:37Z'
 pushed_at: '2026-12-16T00:51:04Z'
 resource_id: github:felladrin/awesome-ai-web-search
-first_seen: '2026-12-17T11:43:42.587890+05:30'
-last_seen: '2026-12-17T11:43:42.587890+05:30'
-last_checked: '2026-12-17T11:43:42.587890+05:30'
+first_seen: '2026-12-18T11:09:48.315484+05:30'
+last_seen: '2026-12-18T11:09:48.315484+05:30'
+last_checked: '2026-12-18T11:09:48.315484+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated compendium of open-source and proprietary software integrating Large Language Models (LLMs) with web search and Retrieval-Augmented Generation (RAG).
-* Focuses on AI-driven information retrieval, question-answering engines, and LLM-powered metasearch tools.
-* Maintained as a community resource for tracking developments in generative AI web navigation and search infrastructure.
+* Curated repository cataloging software and tools that integrate artificial intelligence with web search capabilities.
+* Focuses on implementations utilizing Retrieval-Augmented Generation (RAG), Large Language Model (LLM) inference, and neural information retrieval.
+* Provides a centralized resource for developers building generative AI search engines, metasearch systems, and intelligent question-answering platforms.
 
 ## Why It Matters
 
@@ -40,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: felladrin
 - Stars: 1550
-- Forks: 170
+- Forks: 172
 - Language: HTML
 - Topics: ai, ai-search-engine, artificial-intelligence, artificial-intelligence-projects, awesome, awesome-list, generative-ai, generative-ai-projects, generative-ai-tools, information-retrieval, llm-inference, metasearch, question-answering, rag, retrieval-augmented-generation, web-search
 - Last Updated: 2026-12-17T04:33:10Z

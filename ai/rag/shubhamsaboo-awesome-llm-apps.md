@@ -4,25 +4,26 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Shubhamsaboo/awesome-llm-apps
-collected_at: '2026-12-18T02:15:19.355697+05:30'
-published_at: '2026-12-17T19:52:08Z'
+collected_at: '2026-12-18T11:09:08.247928+05:30'
+published_at: '2026-12-18T05:31:35Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - python
 - rag
 - workflows
-stars: 148357
+stars: 148394
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2024-04-29T05:30:25Z'
-pushed_at: '2026-12-11T20:29:35Z'
+pushed_at: '2026-12-18T03:11:39Z'
 resource_id: github:shubhamsaboo/awesome-llm-apps
-first_seen: '2026-12-18T02:15:19.355697+05:30'
-last_seen: '2026-12-18T02:15:19.355697+05:30'
-last_checked: '2026-12-18T02:15:19.355697+05:30'
+first_seen: '2026-12-18T11:09:08.247928+05:30'
+last_seen: '2026-12-18T11:09:08.247928+05:30'
+last_checked: '2026-12-18T11:09:08.247928+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides over 100 open-source Python implementations of advanced LLM applications, autonomous AI agents, agent skills, and Retrieval-Augmented Generation (RAG) pipelines.
-* Serves as a comprehensive, community-driven repository designed for developers to build, scale, and integrate complex generative AI architectures.
-* Features widespread adoption with nearly 150k GitHub stars, reflecting its status as a primary ecosystem resource for state-of-the-art LLM workflows.
+* Curated repository containing over 100 open-source Python applications focusing on Large Language Model (LLM) agents, autonomous agent skills, and Retrieval-Augmented Generation (RAG) pipelines.
+* Serves as a comprehensive technical resource for developers implementing advanced generative AI architectures, automated reasoning workflows, and custom vector search integrations.
+* Features widespread community adoption with nearly 150,000 stars, indicating a high-standard reference collection for scalable LLM-driven software engineering.
 
 ## Why It Matters
 
@@ -41,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Shubhamsaboo
-- Stars: 148357
-- Forks: 21907
+- Stars: 148394
+- Forks: 21911
 - Language: Python
 - Topics: agents, llms, python, rag
-- Last Updated: 2026-12-17T19:52:08Z
+- Last Updated: 2026-12-18T05:31:35Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-04-29T05:30:25Z
-- Pushed At: 2026-12-11T20:29:35Z
+- Pushed At: 2026-12-18T03:11:39Z
 
 ## Possible Use Cases
 

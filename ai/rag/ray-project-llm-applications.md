@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ray-project/llm-applications
-collected_at: '2026-12-18T02:16:24.442414+05:30'
+collected_at: '2026-12-18T11:10:13.346819+05:30'
 published_at: '2026-12-16T08:49:52Z'
 tags:
 - github-repo
@@ -13,6 +13,7 @@ tags:
 - models
 - openai
 - rag
+- workflows
 stars: 1871
 language: Jupyter Notebook
 status: active
@@ -21,9 +22,9 @@ archived: false
 created_at: '2023-08-16T04:41:26Z'
 pushed_at: '2026-08-15T00:14:04Z'
 resource_id: github:ray-project/llm-applications
-first_seen: '2026-12-18T02:16:24.442414+05:30'
-last_seen: '2026-12-18T02:16:24.442414+05:30'
-last_checked: '2026-12-18T02:16:24.442414+05:30'
+first_seen: '2026-12-18T11:10:13.346819+05:30'
+last_seen: '2026-12-18T11:10:13.346819+05:30'
+last_checked: '2026-12-18T11:10:13.346819+05:30'
 health_score: 100
 ---
 
@@ -31,7 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-grade architectures
+* Provides a comprehensive guide and architectural patterns for scaling Retrieval-Augmented Generation (RAG) and LLM applications in production using Ray.
+* Integrates distributed machine learning workflows, including model fine-tuning and inference serving, tailored for open-source models like Llama 2 and commercial APIs like OpenAI.
+* Implements scalable orchestration using Jupyter Notebooks to handle data processing, vector embeddings, and multi-node GPU workload distribution via Anyscale and Ray.
 
 ## Why It Matters
 

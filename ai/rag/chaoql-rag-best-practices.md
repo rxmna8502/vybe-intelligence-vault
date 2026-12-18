@@ -4,10 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/chaoql/rag-best-practices
-collected_at: '2026-12-18T02:15:44.372713+05:30'
+collected_at: '2026-12-18T11:09:33.291696+05:30'
 published_at: '2026-11-25T08:47:36Z'
 tags:
 - github-repo
+- hackernews
 - python
 - rag
 stars: 98
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-07-23T09:37:21Z'
 pushed_at: '2024-09-04T09:54:21Z'
 resource_id: github:chaoql/rag-best-practices
-first_seen: '2026-12-18T02:15:44.372713+05:30'
-last_seen: '2026-12-18T02:15:44.372713+05:30'
-last_checked: '2026-12-18T02:15:44.372713+05:30'
+first_seen: '2026-12-18T11:09:33.291696+05:30'
+last_seen: '2026-12-18T11:09:33.291696+05:30'
+last_checked: '2026-12-18T11:09:33.291696+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Synthesizes production-ready best practices and design patterns for Large Language Model (LLM) Retrieval-Augmented Generation (RAG) pipelines.
-* Provides modular Python implementations and optimization strategies for retrieval mechanisms, data ingestion, and context compression.
-* Focuses on architectural patterns to mitigate hallucinations, reduce latency, and improve overall generation fidelity in enterprise RAG systems.
+* Compiles production-grade methodologies and architectural patterns for Retrieval-Augmented Generation (RAG) systems using Large Language Models.
+* Implements optimization strategies for vector retrieval, data ingestion pipelines, and contextual relevance scoring in Python.
+* Focuses on mitigating hallucination and improving factual accuracy through advanced prompt engineering and context reranking techniques.
 
 ## Why It Matters
 

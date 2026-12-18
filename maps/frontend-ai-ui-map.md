@@ -10,11 +10,11 @@ Streaming JSON rendering, message bubble styles, typing animations, layout state
 React, TailwindCSS, shadcn/ui, Vercel AI SDK.
 
 ## Recommended Resources from the Vault
-*   [GitHub - tailwindlabs/tailwindcss-typography: Beautiful typographic defaults for HTML you don't control. · GitHub](https://tailwindcss.com/docs/typography-plugin)
-*   [kartikk-k/dashboard-ui](https://github.com/kartikk-k/dashboard-ui)
-*   [braydoncoyer/braydoncoyer.dev](https://github.com/braydoncoyer/braydoncoyer.dev)
-*   [pmndrs/react-three-next](https://github.com/pmndrs/react-three-next)
-*   [Chrome Extensions | Chrome for Developers](https://developer.chrome.com/docs/extensions)
+*   [LMS Software for Learning Businesses | LearnWorlds](https://www.learnworlds.com/?utm_source=lwsites&utm_medium=hean tech&utm_content=lwfooter&utm_campaign=lwsites)
+*   [Troubleshoot video removals - YouTube Help](https://support.google.com/youtube/answer/6395024)
+*   [Getting started | CHI@Edge](https://chameleoncloud.gitbook.io/chi-edge/getting-started)
+*   [Privacy Practices & Protections - Google Safety Center](https://safety.google/principles)
+*   [Home | Cornell Research Services](https://researchservices.cornell.edu/)
 
 ## Project Ideas
 *   AI chat assistant with smooth message bubbles and streaming text rendering.

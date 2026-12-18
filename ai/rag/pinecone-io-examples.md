@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pinecone-io/examples
-collected_at: '2026-12-18T02:15:34.391792+05:30'
+collected_at: '2026-12-18T11:09:23.315305+05:30'
 published_at: '2026-12-16T23:28:18Z'
 tags:
 - github-repo
@@ -17,11 +17,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2021-03-09T19:42:10Z'
-pushed_at: '2026-10-23T00:01:31Z'
+pushed_at: '2026-12-18T03:27:57Z'
 resource_id: github:pinecone-io/examples
-first_seen: '2026-12-18T02:15:34.391792+05:30'
-last_seen: '2026-12-18T02:15:34.391792+05:30'
-last_checked: '2026-12-18T02:15:34.391792+05:30'
+first_seen: '2026-12-18T11:09:23.315305+05:30'
+last_seen: '2026-12-18T11:09:23.315305+05:30'
+last_checked: '2026-12-18T11:09:23.315305+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides executable Jupyter Notebook implementations for hands-on integration with the Pinecone vector database using Python.
-* Demonstrates core AI and machine learning workflows, specifically focusing on Retrieval-Augmented Generation (RAG) and semantic search architectures.
-* Illustrates end-to-end pipeline creation for LLM-based applications utilizing vector search and embedding indexing strategies.
+* Provides hands-on Jupyter Notebook implementations for integrating and querying vector embeddings within Pinecone vector databases.
+* Demonstrates end-to-end architectures for Retrieval-Augmented Generation (RAG) and semantic search pipelines utilizing Large Language Models (LLMs).
+* Implements scalable Python workflows leveraging Pinecone's vector search primitives and APIs for high-performance similarity matching.
 
 ## Why It Matters
 
@@ -48,7 +48,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: MIT
 - Archived: No
 - Created At: 2021-03-09T19:42:10Z
-- Pushed At: 2026-10-23T00:01:31Z
+- Pushed At: 2026-12-18T03:27:57Z
 
 ## Possible Use Cases
 

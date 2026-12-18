@@ -4,12 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/zhengxuJosh/Awesome-RAG-Vision
-collected_at: '2026-12-18T02:15:59.383589+05:30'
+collected_at: '2026-12-18T11:09:48.294360+05:30'
 published_at: '2026-12-01T16:25:49Z'
 tags:
 - github-repo
-- hackernews
-- paper
 - rag
 - tex
 stars: 339
@@ -19,9 +17,9 @@ archived: false
 created_at: '2024-11-21T07:35:07Z'
 pushed_at: '2026-11-16T02:25:14Z'
 resource_id: github:zhengxujosh/awesome-rag-vision
-first_seen: '2026-12-18T02:15:59.383589+05:30'
-last_seen: '2026-12-18T02:15:59.383589+05:30'
-last_checked: '2026-12-18T02:15:59.383589+05:30'
+first_seen: '2026-12-18T11:09:48.294360+05:30'
+last_seen: '2026-12-18T11:09:48.294360+05:30'
+last_checked: '2026-12-18T11:09:48.294360+05:30'
 health_score: 100
 ---
 
@@ -30,8 +28,8 @@ health_score: 100
 ## Summary
 
 * Curated repository dedicated to advanced Retrieval-Augmented Generation (RAG) methodologies applied to Computer Vision tasks.
-* Provides structured resources, research papers, and architectural implementations integrating visual data into retrieval pipelines.
-* Covers multimodal retrieval mechanisms, visual indexing strategies, and cross-modal embedding techniques.
+* Aggregates state-of-the-art research, architectures, and resources combining visual data retrieval with generative vision-language models.
+* Focuses on multimodal embedding spaces, cross-modal retrieval mechanisms, and vision-centric context augmentation strategies.
 
 ## Why It Matters
 

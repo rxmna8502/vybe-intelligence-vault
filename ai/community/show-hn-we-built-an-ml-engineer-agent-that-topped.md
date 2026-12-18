@@ -15,13 +15,14 @@ tags:
 - ai
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: hackernews:show-hn-we-built-an-ml-engineer-agent-that-topped
 first_seen: '2026-12-18T02:14:02.885508+05:30'
 last_seen: '2026-12-18T02:14:02.885508+05:30'
 last_checked: '2026-12-18T02:14:02.885508+05:30'
 health_score: 100
 ---
+
 
 # Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench
 

@@ -23,8 +23,8 @@ This week had strong activity around frontend tools.
 |---|---:|
 | ai/models | 878 |
 | ai/research | 819 |
-| ai/rag | 674 |
-| ai/agents | 579 |
+| ai/rag | 675 |
+| ai/agents | 578 |
 | web-development/nextjs | 79 |
 | web-development | 25 |
 | ai/companies/anthropic | 10 |
@@ -32,1918 +32,1919 @@ This week had strong activity around frontend tools.
 | ai/companies | 10 |
 | ai/companies/openai | 6 |
 | ai/companies/deepmind | 5 |
-| ai/community | 3 |
+| ai/community | 4 |
 
 ## Most Common Tags
 
 | Tag | Count |
 |---|---:|
-| benchmark | 882 |
-| agents | 791 |
+| benchmark | 879 |
+| agents | 789 |
 | rag | 673 |
-| models | 506 |
+| models | 505 |
 | dataset | 352 |
 | github-repo | 240 |
-| workflows | 226 |
-| paper | 189 |
+| workflows | 219 |
+| paper | 188 |
 | frontend_ui | 162 |
-| hackernews | 153 |
+| hackernews | 159 |
 | youtube | 148 |
 | python | 122 |
 | anthropic | 93 |
 | meta-ai | 79 |
-| openai | 68 |
+| openai | 67 |
 
 ## Weekly Community Updates
 
-1. [Ask HN: Google disabled my company's billing mail out of the blue](../../ai/community/gmail-is-still-locking-accounts-out-of-the-blue.md) ([Source](https://news.ycombinator.com/item?id=50936177)) (HN Score: 520) - `ai/community`
-2. [1Password autofill leaked name, email and partial card numbers](../../ai/community/1password-autofill-leaked-name-email-and-partial-c.md) ([Source](https://terra.security/blog/1leak-1password-autofill-leak)) (HN Score: 148) - `ai/community`
-3. [Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench](../../ai/community/show-hn-we-built-an-ml-engineer-agent-that-topped.md) ([Source](https://impulselabs.ai)) (HN Score: 12) - `ai/community`
-4. [sentence-transformers/all-MiniLM-L6-v2](../../ai/rag/huggingface-sentence-transformers-all-minilm-l6-v2.md) ([Source](https://huggingface.co/sentence-transformers/all-minilm-l6-v2)) - `ai/rag`
-5. [autogluon/chronos-2](../../ai/models/huggingface-autogluon-chronos-2.md) ([Source](https://huggingface.co/autogluon/chronos-2)) - `ai/models`
-6. [argmaxinc/whisperkit-coreml](../../ai/models/huggingface-argmaxinc-whisperkit-coreml.md) ([Source](https://huggingface.co/argmaxinc/whisperkit-coreml)) - `ai/models`
-7. [cross-encoder/ms-marco-MiniLM-L6-v2](../../ai/rag/huggingface-cross-encoder-ms-marco-minilm-l6-v2.md) ([Source](https://huggingface.co/cross-encoder/ms-marco-minilm-l6-v2)) - `ai/rag`
-8. [BAAI/bge-small-en-v1.5](../../ai/rag/huggingface-baai-bge-small-en-v1-5.md) ([Source](https://huggingface.co/baai/bge-small-en-v1.5)) - `ai/rag`
-9. [Comfy-Org/MiniMax-H3](../../ai/models/huggingface-comfy-org-minimax-h3.md) ([Source](https://huggingface.co/comfy-org/minimax-h3)) - `ai/models`
-10. [unsloth/Qwen4-35B-A3B-GGUF](../../ai/models/huggingface-unsloth-qwen4-35b-a3b-gguf.md) ([Source](https://huggingface.co/unsloth/qwen4-35b-a3b-gguf)) - `ai/models`
-11. [BAAI/bge-m3](../../ai/rag/huggingface-baai-bge-m3.md) ([Source](https://huggingface.co/baai/bge-m3)) - `ai/rag`
-12. [openai-community/gpt2](../../ai/models/huggingface-openai-community-gpt2.md) ([Source](https://huggingface.co/openai-community/gpt2)) - `ai/models`
-13. [google-bert/bert-base-uncased](../../ai/models/huggingface-google-bert-bert-base-uncased.md) ([Source](https://huggingface.co/google-bert/bert-base-uncased)) - `ai/models`
-14. [agibot-world/AgiBotWorld2026](../../ai/models/huggingface-datasets-agibot-world.md) ([Source](https://huggingface.co/datasets/agibot-world)) - `ai/models`
-15. [hf-doc-build/doc-build-dev](../../ai/models/huggingface-datasets-hf-doc-build.md) ([Source](https://huggingface.co/datasets/hf-doc-build)) - `ai/models`
-16. [m-a-p/FineFineWeb](../../ai/models/huggingface-datasets-m-a-p.md) ([Source](https://huggingface.co/datasets/m-a-p)) - `ai/models`
-17. [IaLoverSpaghetti/LocaIAinHTML](../../ai/models/huggingface-datasets-ialoverspaghetti.md) ([Source](https://huggingface.co/datasets/ialoverspaghetti)) - `ai/models`
-18. [Salesforce/wikitext](../../ai/models/huggingface-datasets-salesforce.md) ([Source](https://huggingface.co/datasets/salesforce)) - `ai/models`
-19. [pjpjq/blofin-oi-data](../../ai/models/huggingface-datasets-pjpjq.md) ([Source](https://huggingface.co/datasets/pjpjq)) - `ai/models`
-20. [linxy/USDT-M_Perpetual_Futures](../../ai/models/huggingface-datasets-linxy.md) ([Source](https://huggingface.co/datasets/linxy)) - `ai/models`
-21. [huggingface/documentation-images](../../ai/models/huggingface-datasets-huggingface.md) ([Source](https://huggingface.co/datasets/huggingface)) - `ai/models`
-22. [Benjy/typed_digital_signatures](../../ai/models/huggingface-datasets-benjy.md) ([Source](https://huggingface.co/datasets/benjy)) - `ai/models`
-23. [wegrthj/l36l5h-qi9l-data](../../ai/models/huggingface-datasets-wegrthj.md) ([Source](https://huggingface.co/datasets/wegrthj)) - `ai/models`
-24. [enzostvs/deepsite](../../ai/models/huggingface-spaces-enzostvs.md) ([Source](https://huggingface.co/spaces/enzostvs)) - `ai/models`
-25. [open-llm-leaderboard/open_llm_leaderboard](../../ai/models/huggingface-spaces-open-llm-leaderboard.md) ([Source](https://huggingface.co/spaces/open-llm-leaderboard)) - `ai/models`
-26. [jbilcke-hf/ai-comic-factory](../../ai/models/huggingface-spaces-jbilcke-hf.md) ([Source](https://huggingface.co/spaces/jbilcke-hf)) - `ai/models`
-27. [Kwai-Kolors/Kolors-Virtual-Try-On](../../ai/models/huggingface-spaces-kwai-kolors.md) ([Source](https://huggingface.co/spaces/kwai-kolors)) - `ai/models`
-28. [black-forest-labs/FLUX.1-dev](../../ai/models/huggingface-spaces-black-forest-labs.md) ([Source](https://huggingface.co/spaces/black-forest-labs)) - `ai/models`
-29. [mteb/leaderboard](../../ai/models/huggingface-spaces-mteb.md) ([Source](https://huggingface.co/spaces/mteb)) - `ai/models`
-30. [dalle-mini/dalle-mini](../../ai/models/huggingface-spaces-dalle-mini.md) ([Source](https://huggingface.co/spaces/dalle-mini)) - `ai/models`
-31. [AP123/IllusionDiffusion](../../ai/models/huggingface-spaces-ap123.md) ([Source](https://huggingface.co/spaces/ap123)) - `ai/models`
-32. [facebook/MusicGen](../../ai/models/huggingface-spaces-facebook.md) ([Source](https://huggingface.co/spaces/facebook)) - `ai/models`
-33. [React 19.3](../../ai/rag/react-19-3.md) ([Source](https://react.dev/blog/2026/09/09/react-19-3)) - `ai/rag`
-34. [The React Foundation: A New Home for React Hosted by the Linux Foundation](../../web-development/the-react-foundation-a-new-home-for-react-hosted-b.md) ([Source](https://react.dev/blog/2026/02/24/the-react-foundation)) - `web-development`
-35. [Denial of Service and Source Code Exposure in React Server Components](../../web-development/denial-of-service-and-source-code-exposure-in-reac.md) ([Source](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)) - `web-development`
-36. [Critical Security Vulnerability in React Server Components](../../web-development/critical-security-vulnerability-in-react-server-co.md) ([Source](https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components)) - `web-development`
-37. [React Conf 2025 Recap](../../web-development/react-conf-2025-recap.md) ([Source](https://react.dev/blog/2025/10/16/react-conf-2025-recap)) - `web-development`
-38. [React Compiler v1.0](../../web-development/react-compiler-v1-0.md) ([Source](https://react.dev/blog/2025/10/07/react-compiler-1)) - `web-development`
-39. [Introducing the React Foundation](../../web-development/introducing-the-react-foundation.md) ([Source](https://react.dev/blog/2025/10/07/introducing-the-react-foundation)) - `web-development`
-40. [React 19.2](../../web-development/react-19-2.md) ([Source](https://react.dev/blog/2025/10/01/react-19-2)) - `web-development`
-41. [React Labs: View Transitions, Activity, and more](../../web-development/react-labs-view-transitions-activity-and-more.md) ([Source](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)) - `web-development`
-42. [Sunsetting Create React App](../../ai/rag/sunsetting-create-react-app.md) ([Source](https://react.dev/blog/2025/02/14/sunsetting-create-react-app)) - `ai/rag`
-43. [React v19](../../web-development/react-v19.md) ([Source](https://react.dev/blog/2024/12/05/react-19)) - `web-development`
-44. [React Compiler Beta Release](../../web-development/react-compiler-beta-release.md) ([Source](https://react.dev/blog/2024/10/21/react-compiler-beta-release)) - `web-development`
-45. [React Conf 2024 Recap](../../web-development/react-conf-2024-recap.md) ([Source](https://react.dev/blog/2024/05/22/react-conf-2024-recap)) - `web-development`
-46. [React 19 Upgrade Guide](../../web-development/react-19-upgrade-guide.md) ([Source](https://react.dev/blog/2024/04/25/react-19-upgrade-guide)) - `web-development`
-47. [React Labs: What We've Been Working On – February 2024](../../web-development/react-labs-what-we-ve-been-working-on-february-202.md) ([Source](https://react.dev/blog/2024/02/15/react-labs-what-we-have-been-working-on-february-2024)) - `web-development`
-48. [React Canaries: Enabling Incremental Feature Rollout Outside Meta](../../web-development/react-canaries-enabling-incremental-feature-rollou.md) ([Source](https://react.dev/blog/2023/05/03/react-canaries)) - `web-development`
-49. [React Labs: What We've Been Working On – March 2023](../../web-development/react-labs-what-we-ve-been-working-on-march-2023.md) ([Source](https://react.dev/blog/2023/03/22/react-labs-what-we-have-been-working-on-march-2023)) - `web-development`
-50. [Introducing react.dev](../../web-development/introducing-react-dev.md) ([Source](https://react.dev/blog/2023/03/16/introducing-react-dev)) - `web-development`
-51. [React Labs: What We've Been Working On – June 2022](../../web-development/react-labs-what-we-ve-been-working-on-june-2022.md) ([Source](https://react.dev/blog/2022/06/15/react-labs-what-we-have-been-working-on-june-2022)) - `web-development`
-52. [React v18.0](../../web-development/react-v18-0.md) ([Source](https://react.dev/blog/2022/03/29/react-v18)) - `web-development`
-53. [How to Upgrade to React 18](../../web-development/how-to-upgrade-to-react-18.md) ([Source](https://react.dev/blog/2022/03/08/react-18-upgrade-guide)) - `web-development`
-54. [React Conf 2021 Recap](../../web-development/react-conf-2021-recap.md) ([Source](https://react.dev/blog/2021/12/17/react-conf-2021-recap)) - `web-development`
-55. [The Plan for React 18](../../web-development/the-plan-for-react-18.md) ([Source](https://react.dev/blog/2021/06/08/the-plan-for-react-18)) - `web-development`
-56. [Introducing Zero-Bundle-Size React Server Components](../../web-development/introducing-zero-bundle-size-react-server-componen.md) ([Source](https://react.dev/blog/2020/12/21/data-fetching-with-react-server-components)) - `web-development`
-57. [Deprecating webpack support as Next.js moves to Turbopack](../../web-development/nextjs/deprecating-webpack-support-as-next-js-moves-to-tu.md) ([Source](https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack)) - `web-development/nextjs`
-58. [December 2026 Security Release](../../web-development/nextjs/december-2026-security-release.md) ([Source](https://nextjs.org/blog/december-2026-security-release)) - `web-development/nextjs`
-59. [How Next.js makes your apps safer, faster, and better with every release](../../ai/agents/how-next-js-makes-your-apps-safer-faster-and-bette.md) ([Source](https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release)) - `ai/agents`
-60. [Native Languages in Next.js](../../web-development/nextjs/native-languages-in-next-js.md) ([Source](https://nextjs.org/blog/native-languages-in-nextjs)) - `web-development/nextjs`
-61. [Next.js 16.5](../../web-development/nextjs/next-js-16-5.md) ([Source](https://nextjs.org/blog/next-16-5)) - `web-development/nextjs`
-62. [Upcoming Next.js December Security Release](../../web-development/nextjs/upcoming-next-js-december-security-release.md) ([Source](https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026)) - `web-development/nextjs`
-63. [How we're using AI to make Next.js more secure](../../web-development/nextjs/how-we-re-using-ai-to-make-next-js-more-secure.md) ([Source](https://nextjs.org/blog/how-were-using-ai-to-make-nextjs-more-secure)) - `web-development/nextjs`
-64. [November 2026 Security Release](../../web-development/nextjs/november-2026-security-release.md) ([Source](https://nextjs.org/blog/november-2026-security-release)) - `web-development/nextjs`
-65. [Ship less JavaScript in Next.js with your AI agent](../../ai/agents/ship-less-javascript-in-next-js-with-your-ai-agent.md) ([Source](https://nextjs.org/blog/ship-less-javascript-with-ai)) - `ai/agents`
-66. [Upcoming Next.js November Security Release](../../web-development/nextjs/upcoming-next-js-november-security-release.md) ([Source](https://nextjs.org/blog/upcoming-nextjs-security-release-november-2026)) - `web-development/nextjs`
-67. [Improving navigation experience in v0 with Next.js 16.4](../../ai/agents/improving-navigation-experience-in-v0-with-next-js.md) ([Source](https://nextjs.org/blog/improving-navigation-experience-in-v0-with-nextjs-16-4)) - `ai/agents`
-68. [Next.js Security Update for Upstream Vulnerabilities](../../web-development/nextjs/next-js-security-update-for-upstream-vulnerabiliti.md) ([Source](https://nextjs.org/blog/nextjs-security-update-october-14-2026)) - `web-development/nextjs`
-69. [Next.js 16.4](../../web-development/nextjs/next-js-16-4.md) ([Source](https://nextjs.org/blog/next-16-4)) - `web-development/nextjs`
-70. [September 2026 Security Release](../../web-development/nextjs/september-2026-security-release.md) ([Source](https://nextjs.org/blog/september-2026-security-release)) - `web-development/nextjs`
-71. [Upcoming Next.js September Security Release](../../web-development/nextjs/upcoming-next-js-september-security-release.md) ([Source](https://nextjs.org/blog/upcoming-nextjs-security-release-september-2026)) - `web-development/nextjs`
-72. [Next.js Security Update for a Critical Upstream Issue](../../web-development/nextjs/next-js-security-update-for-a-critical-upstream-is.md) ([Source](https://nextjs.org/blog/nextjs-security-update-september-22-2026)) - `web-development/nextjs`
-73. [How we closed 1,500 GitHub issues in one month](../../ai/agents/how-we-closed-1500-github-issues-in-one-month.md) ([Source](https://nextjs.org/blog/how-we-closed-1500-github-issues)) - `ai/agents`
-74. [How Turbopack chunks your JavaScript](../../ai/rag/how-turbopack-chunks-your-javascript.md) ([Source](https://nextjs.org/blog/turbopack-chunking)) - `ai/rag`
-75. [August 2026 Security Release](../../web-development/nextjs/august-2026-security-release.md) ([Source](https://nextjs.org/blog/august-2026-security-release)) - `web-development/nextjs`
-76. [Update: August Next.js Security Release](../../web-development/nextjs/update-august-next-js-security-release.md) ([Source](https://nextjs.org/blog/nextjs-security-release-august-2026-update)) - `web-development/nextjs`
-77. [Upcoming Next.js August Security Release](../../web-development/nextjs/upcoming-next-js-august-security-release.md) ([Source](https://nextjs.org/blog/upcoming-nextjs-security-release-august-2026)) - `web-development/nextjs`
-78. [Building App-like Experiences with Next.js 16.3](../../web-development/nextjs/building-app-like-experiences-with-next-js-16-3.md) ([Source](https://nextjs.org/blog/building-app-like-experiences-with-nextjs-16-3)) - `web-development/nextjs`
-79. [Making Navigations Instant in v0](../../ai/agents/making-navigations-instant-in-v0.md) ([Source](https://nextjs.org/blog/making-v0-navigations-instant)) - `ai/agents`
-80. [Next.js 16.3](../../ai/agents/next-js-16-3.md) ([Source](https://nextjs.org/blog/next-16-3)) - `ai/agents`
-81. [July 2026 Security Release](../../web-development/nextjs/july-2026-security-release.md) ([Source](https://nextjs.org/blog/july-2026-security-release)) - `web-development/nextjs`
-82. [Next.js Security Release and Our Next Patch Release](../../web-development/nextjs/next-js-security-release-and-our-next-patch-releas.md) ([Source](https://nextjs.org/blog/next-security-release-program)) - `web-development/nextjs`
-83. [Turbopack: What's New in Next.js 16.3](../../web-development/nextjs/turbopack-what-s-new-in-next-js-16-3.md) ([Source](https://nextjs.org/blog/next-16-3-turbopack)) - `web-development/nextjs`
-84. [Next.js 16.3: AI Improvements](../../ai/agents/next-js-16-3-ai-improvements.md) ([Source](https://nextjs.org/blog/next-16-3-ai-improvements)) - `ai/agents`
-85. [Next.js 16.3: Instant Navigations](../../web-development/nextjs/next-js-16-3-instant-navigations.md) ([Source](https://nextjs.org/blog/next-16-3-instant-navigations)) - `web-development/nextjs`
-86. [Next.js Across Platforms: Adapters, OpenNext, and Our Commitments](../../web-development/nextjs/next-js-across-platforms-adapters-opennext-and-our.md) ([Source](https://nextjs.org/blog/nextjs-across-platforms)) - `web-development/nextjs`
-87. [Next.js 16.2: AI Improvements](../../ai/agents/next-js-16-2-ai-improvements.md) ([Source](https://nextjs.org/blog/next-16-2-ai)) - `ai/agents`
-88. [Turbopack: What's New in Next.js 16.2](../../web-development/nextjs/turbopack-what-s-new-in-next-js-16-2.md) ([Source](https://nextjs.org/blog/next-16-2-turbopack)) - `web-development/nextjs`
-89. [Next.js 16.2](../../web-development/nextjs/next-js-16-2.md) ([Source](https://nextjs.org/blog/next-16-2)) - `web-development/nextjs`
-90. [Building Next.js for an agentic future](../../ai/agents/building-next-js-for-an-agentic-future.md) ([Source](https://nextjs.org/blog/agentic-future)) - `ai/agents`
-91. [Inside Turbopack: Building Faster by Building Less](../../web-development/nextjs/inside-turbopack-building-faster-by-building-less.md) ([Source](https://nextjs.org/blog/turbopack-incremental-computation)) - `web-development/nextjs`
-92. [Next.js 16.1](../../web-development/nextjs/next-js-16-1.md) ([Source](https://nextjs.org/blog/next-16-1)) - `web-development/nextjs`
-93. [Next.js Security Update: December 11, 2025](../../web-development/nextjs/next-js-security-update-december-11-2025.md) ([Source](https://nextjs.org/blog/security-update-2025-12-11)) - `web-development/nextjs`
-94. [Security Advisory: CVE-2025-66478](../../web-development/security-advisory-cve-2025-66478.md) ([Source](https://nextjs.org/blog/cve-2025-66478)) - `web-development`
-95. [Next.js 16](../../web-development/nextjs/next-js-16.md) ([Source](https://nextjs.org/blog/next-16)) - `web-development/nextjs`
-96. [Next.js 16 (beta)](../../web-development/nextjs/next-js-16-beta.md) ([Source](https://nextjs.org/blog/next-16-beta)) - `web-development/nextjs`
-97. [Next.js 15.5](../../web-development/nextjs/next-js-15-5.md) ([Source](https://nextjs.org/blog/next-15-5)) - `web-development/nextjs`
-98. [Next.js 15.4](../../web-development/nextjs/next-js-15-4.md) ([Source](https://nextjs.org/blog/next-15-4)) - `web-development/nextjs`
-99. [Next.js 15.3](../../web-development/nextjs/next-js-15-3.md) ([Source](https://nextjs.org/blog/next-15-3)) - `web-development/nextjs`
-100. [Building APIs with Next.js](../../web-development/nextjs/building-apis-with-next-js.md) ([Source](https://nextjs.org/blog/building-apis-with-nextjs)) - `web-development/nextjs`
-101. [Next.js 15.2](../../web-development/nextjs/next-js-15-2.md) ([Source](https://nextjs.org/blog/next-15-2)) - `web-development/nextjs`
-102. [Composable Caching with Next.js](../../web-development/nextjs/composable-caching-with-next-js.md) ([Source](https://nextjs.org/blog/composable-caching)) - `web-development/nextjs`
-103. [Next.js 15.1](../../web-development/nextjs/next-js-15-1.md) ([Source](https://nextjs.org/blog/next-15-1)) - `web-development/nextjs`
-104. [Our Journey with Caching](../../web-development/nextjs/our-journey-with-caching.md) ([Source](https://nextjs.org/blog/our-journey-with-caching)) - `web-development/nextjs`
-105. [Next.js 15](../../web-development/nextjs/next-js-15.md) ([Source](https://nextjs.org/blog/next-15)) - `web-development/nextjs`
-106. [Turbopack Dev is Now Stable](../../web-development/turbopack-dev-is-now-stable.md) ([Source](https://nextjs.org/blog/turbopack-for-development-stable)) - `web-development`
-107. [Next.js 15 RC 2](../../web-development/nextjs/next-js-15-rc-2.md) ([Source](https://nextjs.org/blog/next-15-rc2)) - `web-development/nextjs`
-108. [Next.js 15 RC](../../web-development/nextjs/next-js-15-rc.md) ([Source](https://nextjs.org/blog/next-15-rc)) - `web-development/nextjs`
-109. [Next.js 14.2](../../web-development/nextjs/next-js-14-2.md) ([Source](https://nextjs.org/blog/next-14-2)) - `web-development/nextjs`
-110. [Next.js 14.1](../../web-development/nextjs/next-js-14-1.md) ([Source](https://nextjs.org/blog/next-14-1)) - `web-development/nextjs`
-111. [Next.js 14](../../web-development/nextjs/next-js-14.md) ([Source](https://nextjs.org/blog/next-14)) - `web-development/nextjs`
-112. [How to Think About Security in Next.js](../../web-development/nextjs/how-to-think-about-security-in-next-js.md) ([Source](https://nextjs.org/blog/security-nextjs-server-components-actions)) - `web-development/nextjs`
-113. [Next.js 13.5](../../web-development/nextjs/next-js-13-5.md) ([Source](https://nextjs.org/blog/next-13-5)) - `web-development/nextjs`
-114. [Next.js App Router Update](../../web-development/nextjs/next-js-app-router-update.md) ([Source](https://nextjs.org/blog/june-2023-update)) - `web-development/nextjs`
-115. [Next.js 13.4](../../web-development/nextjs/next-js-13-4.md) ([Source](https://nextjs.org/blog/next-13-4)) - `web-development/nextjs`
-116. [Next.js 13.3](../../web-development/nextjs/next-js-13-3.md) ([Source](https://nextjs.org/blog/next-13-3)) - `web-development/nextjs`
-117. [Next.js 13.2](../../web-development/nextjs/next-js-13-2.md) ([Source](https://nextjs.org/blog/next-13-2)) - `web-development/nextjs`
-118. [Next.js 13.1](../../web-development/nextjs/next-js-13-1.md) ([Source](https://nextjs.org/blog/next-13-1)) - `web-development/nextjs`
-119. [Next.js 13](../../web-development/nextjs/next-js-13.md) ([Source](https://nextjs.org/blog/next-13)) - `web-development/nextjs`
-120. [Next.js 12.3](../../web-development/nextjs/next-js-12-3.md) ([Source](https://nextjs.org/blog/next-12-3)) - `web-development/nextjs`
-121. [Next.js 12.2](../../web-development/nextjs/next-js-12-2.md) ([Source](https://nextjs.org/blog/next-12-2)) - `web-development/nextjs`
-122. [Layouts RFC](../../web-development/layouts-rfc.md) ([Source](https://nextjs.org/blog/layouts-rfc)) - `web-development`
-123. [Next.js 12.1](../../web-development/nextjs/next-js-12-1.md) ([Source](https://nextjs.org/blog/next-12-1)) - `web-development/nextjs`
-124. [Next.js 12](../../web-development/nextjs/next-js-12.md) ([Source](https://nextjs.org/blog/next-12)) - `web-development/nextjs`
-125. [Next.js 11.1](../../web-development/nextjs/next-js-11-1.md) ([Source](https://nextjs.org/blog/next-11-1)) - `web-development/nextjs`
-126. [Next.js 11](../../web-development/nextjs/next-js-11.md) ([Source](https://nextjs.org/blog/next-11)) - `web-development/nextjs`
-127. [Next.js 10.2](../../web-development/nextjs/next-js-10-2.md) ([Source](https://nextjs.org/blog/next-10-2)) - `web-development/nextjs`
-128. [Next.js 10.1](../../web-development/nextjs/next-js-10-1.md) ([Source](https://nextjs.org/blog/next-10-1)) - `web-development/nextjs`
-129. [Incrementally Adopting Next.js](../../web-development/nextjs/incrementally-adopting-next-js.md) ([Source](https://nextjs.org/blog/incremental-adoption)) - `web-development/nextjs`
-130. [Next.js 10](../../web-development/nextjs/next-js-10.md) ([Source](https://nextjs.org/blog/next-10)) - `web-development/nextjs`
-131. [Next.js 9.5](../../web-development/nextjs/next-js-9-5.md) ([Source](https://nextjs.org/blog/next-9-5)) - `web-development/nextjs`
-132. [Next.js 9.4](../../web-development/nextjs/next-js-9-4.md) ([Source](https://nextjs.org/blog/next-9-4)) - `web-development/nextjs`
-133. [Next.js 9.3](../../web-development/nextjs/next-js-9-3.md) ([Source](https://nextjs.org/blog/next-9-3)) - `web-development/nextjs`
-134. [Next.js 9.2](../../web-development/nextjs/next-js-9-2.md) ([Source](https://nextjs.org/blog/next-9-2)) - `web-development/nextjs`
-135. [Next.js 9.1.7](../../web-development/nextjs/next-js-9-1-7.md) ([Source](https://nextjs.org/blog/next-9-1-7)) - `web-development/nextjs`
-136. [Introducing Create Next App](../../web-development/nextjs/introducing-create-next-app.md) ([Source](https://nextjs.org/blog/create-next-app)) - `web-development/nextjs`
-137. [Next.js 9.1](../../ai/rag/next-js-9-1.md) ([Source](https://nextjs.org/blog/next-9-1)) - `ai/rag`
-138. [Next.js 9.0.7](../../web-development/nextjs/next-js-9-0-7.md) ([Source](https://nextjs.org/blog/next-9-0-7)) - `web-development/nextjs`
-139. [Next.js 9](../../web-development/nextjs/next-js-9.md) ([Source](https://nextjs.org/blog/next-9)) - `web-development/nextjs`
-140. [Next.js 8.1](../../web-development/nextjs/next-js-8-1.md) ([Source](https://nextjs.org/blog/next-8-1)) - `web-development/nextjs`
-141. [Next.js 8.0.4](../../web-development/nextjs/next-js-8-0-4.md) ([Source](https://nextjs.org/blog/next-8-0-4)) - `web-development/nextjs`
-142. [Styling Next.js with Styled JSX](../../web-development/nextjs/styling-next-js-with-styled-jsx.md) ([Source](https://nextjs.org/blog/styling-next-with-styled-jsx)) - `web-development/nextjs`
-143. [Next.js 8 Webpack Memory Improvements](../../web-development/nextjs/next-js-8-webpack-memory-improvements.md) ([Source](https://nextjs.org/blog/webpack-memory)) - `web-development/nextjs`
-144. [Next.js 8](../../web-development/nextjs/next-js-8.md) ([Source](https://nextjs.org/blog/next-8)) - `web-development/nextjs`
-145. [Next.js 7](../../web-development/nextjs/next-js-7.md) ([Source](https://nextjs.org/blog/next-7)) - `web-development/nextjs`
-146. [Next.js 6.1](../../web-development/nextjs/next-js-6-1.md) ([Source](https://nextjs.org/blog/next-6-1)) - `web-development/nextjs`
-147. [Next.js 6 and Nextjs.org](../../web-development/nextjs/next-js-6-and-nextjs-org.md) ([Source](https://nextjs.org/blog/next-6)) - `web-development/nextjs`
-148. [Next.js 5.1: Faster Page Resolution, Environment Config & More](../../web-development/nextjs/next-js-5-1-faster-page-resolution-environment-con.md) ([Source](https://nextjs.org/blog/next-5-1)) - `web-development/nextjs`
-149. [Next.js 5: Universal Webpack, CSS Imports, Plugins and Zones](../../web-development/nextjs/next-js-5-universal-webpack-css-imports-plugins-an.md) ([Source](https://nextjs.org/blog/next-5)) - `web-development/nextjs`
+1. [Ask HN: Google disabled my company's billing mail out of the blue](../../ai/community/gmail-is-still-locking-accounts-out-of-the-blue.md) ([Source](https://news.ycombinator.com/item?id=50936177)) (HN Score: 666) - `ai/community`
+2. [1Password autofill leaked name, email and partial card numbers](../../ai/community/1password-autofill-leaked-name-email-and-partial-c.md) ([Source](https://terra.security/blog/1leak-1password-autofill-leak)) (HN Score: 398) - `ai/community`
+3. [Gmail "Send as" for third-party accounts is staying](../../ai/community/gmail-send-as-for-third-party-accounts-is-staying.md) ([Source](https://support.google.com/mail/answer/17101213?hl=en)) (HN Score: 174) - `ai/community`
+4. [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](../../ai/community/relic-y2k-is-a-new-model-trained-with-a-knowledge.md) ([Source](https://gr.inc/releases/relic)) (HN Score: 6) - `ai/community`
+5. [sentence-transformers/all-MiniLM-L6-v2](../../ai/rag/huggingface-sentence-transformers-all-minilm-l6-v2.md) ([Source](https://huggingface.co/sentence-transformers/all-minilm-l6-v2)) - `ai/rag`
+6. [autogluon/chronos-2](../../ai/models/huggingface-autogluon-chronos-2.md) ([Source](https://huggingface.co/autogluon/chronos-2)) - `ai/models`
+7. [argmaxinc/whisperkit-coreml](../../ai/models/huggingface-argmaxinc-whisperkit-coreml.md) ([Source](https://huggingface.co/argmaxinc/whisperkit-coreml)) - `ai/models`
+8. [cross-encoder/ms-marco-MiniLM-L6-v2](../../ai/rag/huggingface-cross-encoder-ms-marco-minilm-l6-v2.md) ([Source](https://huggingface.co/cross-encoder/ms-marco-minilm-l6-v2)) - `ai/rag`
+9. [BAAI/bge-small-en-v1.5](../../ai/rag/huggingface-baai-bge-small-en-v1-5.md) ([Source](https://huggingface.co/baai/bge-small-en-v1.5)) - `ai/rag`
+10. [Comfy-Org/MiniMax-H3](../../ai/models/huggingface-comfy-org-minimax-h3.md) ([Source](https://huggingface.co/comfy-org/minimax-h3)) - `ai/models`
+11. [unsloth/Qwen4-35B-A3B-GGUF](../../ai/models/huggingface-unsloth-qwen4-35b-a3b-gguf.md) ([Source](https://huggingface.co/unsloth/qwen4-35b-a3b-gguf)) - `ai/models`
+12. [BAAI/bge-m3](../../ai/rag/huggingface-baai-bge-m3.md) ([Source](https://huggingface.co/baai/bge-m3)) - `ai/rag`
+13. [openai-community/gpt2](../../ai/models/huggingface-openai-community-gpt2.md) ([Source](https://huggingface.co/openai-community/gpt2)) - `ai/models`
+14. [google-bert/bert-base-uncased](../../ai/models/huggingface-google-bert-bert-base-uncased.md) ([Source](https://huggingface.co/google-bert/bert-base-uncased)) - `ai/models`
+15. [agibot-world/AgiBotWorld2026](../../ai/models/huggingface-datasets-agibot-world.md) ([Source](https://huggingface.co/datasets/agibot-world)) - `ai/models`
+16. [hf-doc-build/doc-build-dev](../../ai/models/huggingface-datasets-hf-doc-build.md) ([Source](https://huggingface.co/datasets/hf-doc-build)) - `ai/models`
+17. [m-a-p/FineFineWeb](../../ai/models/huggingface-datasets-m-a-p.md) ([Source](https://huggingface.co/datasets/m-a-p)) - `ai/models`
+18. [IaLoverSpaghetti/LocaIAinHTML](../../ai/models/huggingface-datasets-ialoverspaghetti.md) ([Source](https://huggingface.co/datasets/ialoverspaghetti)) - `ai/models`
+19. [Salesforce/wikitext](../../ai/models/huggingface-datasets-salesforce.md) ([Source](https://huggingface.co/datasets/salesforce)) - `ai/models`
+20. [pjpjq/blofin-oi-data](../../ai/models/huggingface-datasets-pjpjq.md) ([Source](https://huggingface.co/datasets/pjpjq)) - `ai/models`
+21. [linxy/USDT-M_Perpetual_Futures](../../ai/models/huggingface-datasets-linxy.md) ([Source](https://huggingface.co/datasets/linxy)) - `ai/models`
+22. [huggingface/documentation-images](../../ai/models/huggingface-datasets-huggingface.md) ([Source](https://huggingface.co/datasets/huggingface)) - `ai/models`
+23. [Benjy/typed_digital_signatures](../../ai/models/huggingface-datasets-benjy.md) ([Source](https://huggingface.co/datasets/benjy)) - `ai/models`
+24. [wegrthj/l36l5h-qi9l-data](../../ai/models/huggingface-datasets-wegrthj.md) ([Source](https://huggingface.co/datasets/wegrthj)) - `ai/models`
+25. [enzostvs/deepsite](../../ai/models/huggingface-spaces-enzostvs.md) ([Source](https://huggingface.co/spaces/enzostvs)) - `ai/models`
+26. [open-llm-leaderboard/open_llm_leaderboard](../../ai/models/huggingface-spaces-open-llm-leaderboard.md) ([Source](https://huggingface.co/spaces/open-llm-leaderboard)) - `ai/models`
+27. [jbilcke-hf/ai-comic-factory](../../ai/models/huggingface-spaces-jbilcke-hf.md) ([Source](https://huggingface.co/spaces/jbilcke-hf)) - `ai/models`
+28. [Kwai-Kolors/Kolors-Virtual-Try-On](../../ai/models/huggingface-spaces-kwai-kolors.md) ([Source](https://huggingface.co/spaces/kwai-kolors)) - `ai/models`
+29. [black-forest-labs/FLUX.1-dev](../../ai/models/huggingface-spaces-black-forest-labs.md) ([Source](https://huggingface.co/spaces/black-forest-labs)) - `ai/models`
+30. [mteb/leaderboard](../../ai/models/huggingface-spaces-mteb.md) ([Source](https://huggingface.co/spaces/mteb)) - `ai/models`
+31. [dalle-mini/dalle-mini](../../ai/models/huggingface-spaces-dalle-mini.md) ([Source](https://huggingface.co/spaces/dalle-mini)) - `ai/models`
+32. [AP123/IllusionDiffusion](../../ai/models/huggingface-spaces-ap123.md) ([Source](https://huggingface.co/spaces/ap123)) - `ai/models`
+33. [facebook/MusicGen](../../ai/models/huggingface-spaces-facebook.md) ([Source](https://huggingface.co/spaces/facebook)) - `ai/models`
+34. [Deprecating webpack support as Next.js moves to Turbopack](../../web-development/nextjs/deprecating-webpack-support-as-next-js-moves-to-tu.md) ([Source](https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack)) - `web-development/nextjs`
+35. [December 2026 Security Release](../../web-development/nextjs/december-2026-security-release.md) ([Source](https://nextjs.org/blog/december-2026-security-release)) - `web-development/nextjs`
+36. [How Next.js makes your apps safer, faster, and better with every release](../../ai/agents/how-next-js-makes-your-apps-safer-faster-and-bette.md) ([Source](https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release)) - `ai/agents`
+37. [Native Languages in Next.js](../../web-development/nextjs/native-languages-in-next-js.md) ([Source](https://nextjs.org/blog/native-languages-in-nextjs)) - `web-development/nextjs`
+38. [Next.js 16.5](../../web-development/nextjs/next-js-16-5.md) ([Source](https://nextjs.org/blog/next-16-5)) - `web-development/nextjs`
+39. [Upcoming Next.js December Security Release](../../web-development/nextjs/upcoming-next-js-december-security-release.md) ([Source](https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026)) - `web-development/nextjs`
+40. [How we're using AI to make Next.js more secure](../../web-development/nextjs/how-we-re-using-ai-to-make-next-js-more-secure.md) ([Source](https://nextjs.org/blog/how-were-using-ai-to-make-nextjs-more-secure)) - `web-development/nextjs`
+41. [November 2026 Security Release](../../web-development/nextjs/november-2026-security-release.md) ([Source](https://nextjs.org/blog/november-2026-security-release)) - `web-development/nextjs`
+42. [Ship less JavaScript in Next.js with your AI agent](../../ai/agents/ship-less-javascript-in-next-js-with-your-ai-agent.md) ([Source](https://nextjs.org/blog/ship-less-javascript-with-ai)) - `ai/agents`
+43. [Upcoming Next.js November Security Release](../../web-development/nextjs/upcoming-next-js-november-security-release.md) ([Source](https://nextjs.org/blog/upcoming-nextjs-security-release-november-2026)) - `web-development/nextjs`
+44. [Improving navigation experience in v0 with Next.js 16.4](../../ai/agents/improving-navigation-experience-in-v0-with-next-js.md) ([Source](https://nextjs.org/blog/improving-navigation-experience-in-v0-with-nextjs-16-4)) - `ai/agents`
+45. [Next.js Security Update for Upstream Vulnerabilities](../../web-development/nextjs/next-js-security-update-for-upstream-vulnerabiliti.md) ([Source](https://nextjs.org/blog/nextjs-security-update-october-14-2026)) - `web-development/nextjs`
+46. [Next.js 16.4](../../web-development/nextjs/next-js-16-4.md) ([Source](https://nextjs.org/blog/next-16-4)) - `web-development/nextjs`
+47. [September 2026 Security Release](../../web-development/nextjs/september-2026-security-release.md) ([Source](https://nextjs.org/blog/september-2026-security-release)) - `web-development/nextjs`
+48. [Upcoming Next.js September Security Release](../../web-development/nextjs/upcoming-next-js-september-security-release.md) ([Source](https://nextjs.org/blog/upcoming-nextjs-security-release-september-2026)) - `web-development/nextjs`
+49. [Next.js Security Update for a Critical Upstream Issue](../../web-development/nextjs/next-js-security-update-for-a-critical-upstream-is.md) ([Source](https://nextjs.org/blog/nextjs-security-update-september-22-2026)) - `web-development/nextjs`
+50. [How we closed 1,500 GitHub issues in one month](../../ai/agents/how-we-closed-1500-github-issues-in-one-month.md) ([Source](https://nextjs.org/blog/how-we-closed-1500-github-issues)) - `ai/agents`
+51. [How Turbopack chunks your JavaScript](../../ai/rag/how-turbopack-chunks-your-javascript.md) ([Source](https://nextjs.org/blog/turbopack-chunking)) - `ai/rag`
+52. [August 2026 Security Release](../../web-development/nextjs/august-2026-security-release.md) ([Source](https://nextjs.org/blog/august-2026-security-release)) - `web-development/nextjs`
+53. [Update: August Next.js Security Release](../../web-development/nextjs/update-august-next-js-security-release.md) ([Source](https://nextjs.org/blog/nextjs-security-release-august-2026-update)) - `web-development/nextjs`
+54. [Upcoming Next.js August Security Release](../../web-development/nextjs/upcoming-next-js-august-security-release.md) ([Source](https://nextjs.org/blog/upcoming-nextjs-security-release-august-2026)) - `web-development/nextjs`
+55. [Building App-like Experiences with Next.js 16.3](../../web-development/nextjs/building-app-like-experiences-with-next-js-16-3.md) ([Source](https://nextjs.org/blog/building-app-like-experiences-with-nextjs-16-3)) - `web-development/nextjs`
+56. [Making Navigations Instant in v0](../../ai/agents/making-navigations-instant-in-v0.md) ([Source](https://nextjs.org/blog/making-v0-navigations-instant)) - `ai/agents`
+57. [Next.js 16.3](../../ai/agents/next-js-16-3.md) ([Source](https://nextjs.org/blog/next-16-3)) - `ai/agents`
+58. [July 2026 Security Release](../../web-development/nextjs/july-2026-security-release.md) ([Source](https://nextjs.org/blog/july-2026-security-release)) - `web-development/nextjs`
+59. [Next.js Security Release and Our Next Patch Release](../../web-development/nextjs/next-js-security-release-and-our-next-patch-releas.md) ([Source](https://nextjs.org/blog/next-security-release-program)) - `web-development/nextjs`
+60. [Turbopack: What's New in Next.js 16.3](../../web-development/nextjs/turbopack-what-s-new-in-next-js-16-3.md) ([Source](https://nextjs.org/blog/next-16-3-turbopack)) - `web-development/nextjs`
+61. [Next.js 16.3: AI Improvements](../../ai/agents/next-js-16-3-ai-improvements.md) ([Source](https://nextjs.org/blog/next-16-3-ai-improvements)) - `ai/agents`
+62. [Next.js 16.3: Instant Navigations](../../web-development/nextjs/next-js-16-3-instant-navigations.md) ([Source](https://nextjs.org/blog/next-16-3-instant-navigations)) - `web-development/nextjs`
+63. [Next.js Across Platforms: Adapters, OpenNext, and Our Commitments](../../web-development/nextjs/next-js-across-platforms-adapters-opennext-and-our.md) ([Source](https://nextjs.org/blog/nextjs-across-platforms)) - `web-development/nextjs`
+64. [Next.js 16.2: AI Improvements](../../ai/agents/next-js-16-2-ai-improvements.md) ([Source](https://nextjs.org/blog/next-16-2-ai)) - `ai/agents`
+65. [Turbopack: What's New in Next.js 16.2](../../web-development/nextjs/turbopack-what-s-new-in-next-js-16-2.md) ([Source](https://nextjs.org/blog/next-16-2-turbopack)) - `web-development/nextjs`
+66. [Next.js 16.2](../../web-development/nextjs/next-js-16-2.md) ([Source](https://nextjs.org/blog/next-16-2)) - `web-development/nextjs`
+67. [Building Next.js for an agentic future](../../ai/agents/building-next-js-for-an-agentic-future.md) ([Source](https://nextjs.org/blog/agentic-future)) - `ai/agents`
+68. [Inside Turbopack: Building Faster by Building Less](../../web-development/nextjs/inside-turbopack-building-faster-by-building-less.md) ([Source](https://nextjs.org/blog/turbopack-incremental-computation)) - `web-development/nextjs`
+69. [Next.js 16.1](../../web-development/nextjs/next-js-16-1.md) ([Source](https://nextjs.org/blog/next-16-1)) - `web-development/nextjs`
+70. [Next.js Security Update: December 11, 2025](../../web-development/nextjs/next-js-security-update-december-11-2025.md) ([Source](https://nextjs.org/blog/security-update-2025-12-11)) - `web-development/nextjs`
+71. [Security Advisory: CVE-2025-66478](../../web-development/security-advisory-cve-2025-66478.md) ([Source](https://nextjs.org/blog/cve-2025-66478)) - `web-development`
+72. [Next.js 16](../../web-development/nextjs/next-js-16.md) ([Source](https://nextjs.org/blog/next-16)) - `web-development/nextjs`
+73. [Next.js 16 (beta)](../../web-development/nextjs/next-js-16-beta.md) ([Source](https://nextjs.org/blog/next-16-beta)) - `web-development/nextjs`
+74. [Next.js 15.5](../../web-development/nextjs/next-js-15-5.md) ([Source](https://nextjs.org/blog/next-15-5)) - `web-development/nextjs`
+75. [Next.js 15.4](../../web-development/nextjs/next-js-15-4.md) ([Source](https://nextjs.org/blog/next-15-4)) - `web-development/nextjs`
+76. [Next.js 15.3](../../web-development/nextjs/next-js-15-3.md) ([Source](https://nextjs.org/blog/next-15-3)) - `web-development/nextjs`
+77. [Building APIs with Next.js](../../web-development/nextjs/building-apis-with-next-js.md) ([Source](https://nextjs.org/blog/building-apis-with-nextjs)) - `web-development/nextjs`
+78. [Next.js 15.2](../../web-development/nextjs/next-js-15-2.md) ([Source](https://nextjs.org/blog/next-15-2)) - `web-development/nextjs`
+79. [Composable Caching with Next.js](../../web-development/nextjs/composable-caching-with-next-js.md) ([Source](https://nextjs.org/blog/composable-caching)) - `web-development/nextjs`
+80. [Next.js 15.1](../../web-development/nextjs/next-js-15-1.md) ([Source](https://nextjs.org/blog/next-15-1)) - `web-development/nextjs`
+81. [Our Journey with Caching](../../web-development/nextjs/our-journey-with-caching.md) ([Source](https://nextjs.org/blog/our-journey-with-caching)) - `web-development/nextjs`
+82. [Next.js 15](../../web-development/nextjs/next-js-15.md) ([Source](https://nextjs.org/blog/next-15)) - `web-development/nextjs`
+83. [Turbopack Dev is Now Stable](../../web-development/turbopack-dev-is-now-stable.md) ([Source](https://nextjs.org/blog/turbopack-for-development-stable)) - `web-development`
+84. [Next.js 15 RC 2](../../web-development/nextjs/next-js-15-rc-2.md) ([Source](https://nextjs.org/blog/next-15-rc2)) - `web-development/nextjs`
+85. [Next.js 15 RC](../../web-development/nextjs/next-js-15-rc.md) ([Source](https://nextjs.org/blog/next-15-rc)) - `web-development/nextjs`
+86. [Next.js 14.2](../../web-development/nextjs/next-js-14-2.md) ([Source](https://nextjs.org/blog/next-14-2)) - `web-development/nextjs`
+87. [Next.js 14.1](../../web-development/nextjs/next-js-14-1.md) ([Source](https://nextjs.org/blog/next-14-1)) - `web-development/nextjs`
+88. [Next.js 14](../../web-development/nextjs/next-js-14.md) ([Source](https://nextjs.org/blog/next-14)) - `web-development/nextjs`
+89. [How to Think About Security in Next.js](../../web-development/nextjs/how-to-think-about-security-in-next-js.md) ([Source](https://nextjs.org/blog/security-nextjs-server-components-actions)) - `web-development/nextjs`
+90. [Next.js 13.5](../../web-development/nextjs/next-js-13-5.md) ([Source](https://nextjs.org/blog/next-13-5)) - `web-development/nextjs`
+91. [Next.js App Router Update](../../web-development/nextjs/next-js-app-router-update.md) ([Source](https://nextjs.org/blog/june-2023-update)) - `web-development/nextjs`
+92. [Next.js 13.4](../../web-development/nextjs/next-js-13-4.md) ([Source](https://nextjs.org/blog/next-13-4)) - `web-development/nextjs`
+93. [Next.js 13.3](../../web-development/nextjs/next-js-13-3.md) ([Source](https://nextjs.org/blog/next-13-3)) - `web-development/nextjs`
+94. [Next.js 13.2](../../web-development/nextjs/next-js-13-2.md) ([Source](https://nextjs.org/blog/next-13-2)) - `web-development/nextjs`
+95. [Next.js 13.1](../../web-development/nextjs/next-js-13-1.md) ([Source](https://nextjs.org/blog/next-13-1)) - `web-development/nextjs`
+96. [Next.js 13](../../web-development/nextjs/next-js-13.md) ([Source](https://nextjs.org/blog/next-13)) - `web-development/nextjs`
+97. [Next.js 12.3](../../web-development/nextjs/next-js-12-3.md) ([Source](https://nextjs.org/blog/next-12-3)) - `web-development/nextjs`
+98. [Next.js 12.2](../../web-development/nextjs/next-js-12-2.md) ([Source](https://nextjs.org/blog/next-12-2)) - `web-development/nextjs`
+99. [Layouts RFC](../../web-development/layouts-rfc.md) ([Source](https://nextjs.org/blog/layouts-rfc)) - `web-development`
+100. [Next.js 12.1](../../web-development/nextjs/next-js-12-1.md) ([Source](https://nextjs.org/blog/next-12-1)) - `web-development/nextjs`
+101. [Next.js 12](../../web-development/nextjs/next-js-12.md) ([Source](https://nextjs.org/blog/next-12)) - `web-development/nextjs`
+102. [Next.js 11.1](../../web-development/nextjs/next-js-11-1.md) ([Source](https://nextjs.org/blog/next-11-1)) - `web-development/nextjs`
+103. [Next.js 11](../../web-development/nextjs/next-js-11.md) ([Source](https://nextjs.org/blog/next-11)) - `web-development/nextjs`
+104. [Next.js 10.2](../../web-development/nextjs/next-js-10-2.md) ([Source](https://nextjs.org/blog/next-10-2)) - `web-development/nextjs`
+105. [Next.js 10.1](../../web-development/nextjs/next-js-10-1.md) ([Source](https://nextjs.org/blog/next-10-1)) - `web-development/nextjs`
+106. [Incrementally Adopting Next.js](../../web-development/nextjs/incrementally-adopting-next-js.md) ([Source](https://nextjs.org/blog/incremental-adoption)) - `web-development/nextjs`
+107. [Next.js 10](../../web-development/nextjs/next-js-10.md) ([Source](https://nextjs.org/blog/next-10)) - `web-development/nextjs`
+108. [Next.js 9.5](../../web-development/nextjs/next-js-9-5.md) ([Source](https://nextjs.org/blog/next-9-5)) - `web-development/nextjs`
+109. [Next.js 9.4](../../web-development/nextjs/next-js-9-4.md) ([Source](https://nextjs.org/blog/next-9-4)) - `web-development/nextjs`
+110. [Next.js 9.3](../../web-development/nextjs/next-js-9-3.md) ([Source](https://nextjs.org/blog/next-9-3)) - `web-development/nextjs`
+111. [Next.js 9.2](../../web-development/nextjs/next-js-9-2.md) ([Source](https://nextjs.org/blog/next-9-2)) - `web-development/nextjs`
+112. [Next.js 9.1.7](../../web-development/nextjs/next-js-9-1-7.md) ([Source](https://nextjs.org/blog/next-9-1-7)) - `web-development/nextjs`
+113. [Introducing Create Next App](../../web-development/nextjs/introducing-create-next-app.md) ([Source](https://nextjs.org/blog/create-next-app)) - `web-development/nextjs`
+114. [Next.js 9.1](../../ai/rag/next-js-9-1.md) ([Source](https://nextjs.org/blog/next-9-1)) - `ai/rag`
+115. [Next.js 9.0.7](../../web-development/nextjs/next-js-9-0-7.md) ([Source](https://nextjs.org/blog/next-9-0-7)) - `web-development/nextjs`
+116. [Next.js 9](../../web-development/nextjs/next-js-9.md) ([Source](https://nextjs.org/blog/next-9)) - `web-development/nextjs`
+117. [Next.js 8.1](../../web-development/nextjs/next-js-8-1.md) ([Source](https://nextjs.org/blog/next-8-1)) - `web-development/nextjs`
+118. [Next.js 8.0.4](../../web-development/nextjs/next-js-8-0-4.md) ([Source](https://nextjs.org/blog/next-8-0-4)) - `web-development/nextjs`
+119. [Styling Next.js with Styled JSX](../../web-development/nextjs/styling-next-js-with-styled-jsx.md) ([Source](https://nextjs.org/blog/styling-next-with-styled-jsx)) - `web-development/nextjs`
+120. [Next.js 8 Webpack Memory Improvements](../../web-development/nextjs/next-js-8-webpack-memory-improvements.md) ([Source](https://nextjs.org/blog/webpack-memory)) - `web-development/nextjs`
+121. [Next.js 8](../../web-development/nextjs/next-js-8.md) ([Source](https://nextjs.org/blog/next-8)) - `web-development/nextjs`
+122. [Next.js 7](../../web-development/nextjs/next-js-7.md) ([Source](https://nextjs.org/blog/next-7)) - `web-development/nextjs`
+123. [Next.js 6.1](../../web-development/nextjs/next-js-6-1.md) ([Source](https://nextjs.org/blog/next-6-1)) - `web-development/nextjs`
+124. [Next.js 6 and Nextjs.org](../../web-development/nextjs/next-js-6-and-nextjs-org.md) ([Source](https://nextjs.org/blog/next-6)) - `web-development/nextjs`
+125. [Next.js 5.1: Faster Page Resolution, Environment Config & More](../../web-development/nextjs/next-js-5-1-faster-page-resolution-environment-con.md) ([Source](https://nextjs.org/blog/next-5-1)) - `web-development/nextjs`
+126. [Next.js 5: Universal Webpack, CSS Imports, Plugins and Zones](../../web-development/nextjs/next-js-5-universal-webpack-css-imports-plugins-an.md) ([Source](https://nextjs.org/blog/next-5)) - `web-development/nextjs`
+127. [React 19.3](../../ai/rag/react-19-3.md) ([Source](https://react.dev/blog/2026/09/09/react-19-3)) - `ai/rag`
+128. [The React Foundation: A New Home for React Hosted by the Linux Foundation](../../web-development/the-react-foundation-a-new-home-for-react-hosted-b.md) ([Source](https://react.dev/blog/2026/02/24/the-react-foundation)) - `web-development`
+129. [Denial of Service and Source Code Exposure in React Server Components](../../web-development/denial-of-service-and-source-code-exposure-in-reac.md) ([Source](https://react.dev/blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components)) - `web-development`
+130. [Critical Security Vulnerability in React Server Components](../../web-development/critical-security-vulnerability-in-react-server-co.md) ([Source](https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components)) - `web-development`
+131. [React Conf 2025 Recap](../../web-development/react-conf-2025-recap.md) ([Source](https://react.dev/blog/2025/10/16/react-conf-2025-recap)) - `web-development`
+132. [React Compiler v1.0](../../web-development/react-compiler-v1-0.md) ([Source](https://react.dev/blog/2025/10/07/react-compiler-1)) - `web-development`
+133. [Introducing the React Foundation](../../web-development/introducing-the-react-foundation.md) ([Source](https://react.dev/blog/2025/10/07/introducing-the-react-foundation)) - `web-development`
+134. [React 19.2](../../web-development/react-19-2.md) ([Source](https://react.dev/blog/2025/10/01/react-19-2)) - `web-development`
+135. [React Labs: View Transitions, Activity, and more](../../web-development/react-labs-view-transitions-activity-and-more.md) ([Source](https://react.dev/blog/2025/04/23/react-labs-view-transitions-activity-and-more)) - `web-development`
+136. [Sunsetting Create React App](../../ai/rag/sunsetting-create-react-app.md) ([Source](https://react.dev/blog/2025/02/14/sunsetting-create-react-app)) - `ai/rag`
+137. [React v19](../../web-development/react-v19.md) ([Source](https://react.dev/blog/2024/12/05/react-19)) - `web-development`
+138. [React Compiler Beta Release](../../web-development/react-compiler-beta-release.md) ([Source](https://react.dev/blog/2024/10/21/react-compiler-beta-release)) - `web-development`
+139. [React Conf 2024 Recap](../../web-development/react-conf-2024-recap.md) ([Source](https://react.dev/blog/2024/05/22/react-conf-2024-recap)) - `web-development`
+140. [React 19 Upgrade Guide](../../web-development/react-19-upgrade-guide.md) ([Source](https://react.dev/blog/2024/04/25/react-19-upgrade-guide)) - `web-development`
+141. [React Labs: What We've Been Working On – February 2024](../../web-development/react-labs-what-we-ve-been-working-on-february-202.md) ([Source](https://react.dev/blog/2024/02/15/react-labs-what-we-have-been-working-on-february-2024)) - `web-development`
+142. [React Canaries: Enabling Incremental Feature Rollout Outside Meta](../../web-development/react-canaries-enabling-incremental-feature-rollou.md) ([Source](https://react.dev/blog/2023/05/03/react-canaries)) - `web-development`
+143. [React Labs: What We've Been Working On – March 2023](../../web-development/react-labs-what-we-ve-been-working-on-march-2023.md) ([Source](https://react.dev/blog/2023/03/22/react-labs-what-we-have-been-working-on-march-2023)) - `web-development`
+144. [Introducing react.dev](../../web-development/introducing-react-dev.md) ([Source](https://react.dev/blog/2023/03/16/introducing-react-dev)) - `web-development`
+145. [React Labs: What We've Been Working On – June 2022](../../web-development/react-labs-what-we-ve-been-working-on-june-2022.md) ([Source](https://react.dev/blog/2022/06/15/react-labs-what-we-have-been-working-on-june-2022)) - `web-development`
+146. [React v18.0](../../web-development/react-v18-0.md) ([Source](https://react.dev/blog/2022/03/29/react-v18)) - `web-development`
+147. [How to Upgrade to React 18](../../web-development/how-to-upgrade-to-react-18.md) ([Source](https://react.dev/blog/2022/03/08/react-18-upgrade-guide)) - `web-development`
+148. [React Conf 2021 Recap](../../web-development/react-conf-2021-recap.md) ([Source](https://react.dev/blog/2021/12/17/react-conf-2021-recap)) - `web-development`
+149. [The Plan for React 18](../../web-development/the-plan-for-react-18.md) ([Source](https://react.dev/blog/2021/06/08/the-plan-for-react-18)) - `web-development`
+150. [Introducing Zero-Bundle-Size React Server Components](../../web-development/introducing-zero-bundle-size-react-server-componen.md) ([Source](https://react.dev/blog/2020/12/21/data-fetching-with-react-server-components)) - `web-development`
 
 ## Weekly Research Insights
 
-1. [Automating Combinatorial Optimization Knowledge Transfer with LLMs](../../ai/agents/arxiv-2612-21047.md) ([Source](https://arxiv.org/abs/2612.21047)) - `ai/agents`
-2. [QuantaAlpha: An Evolutionary Framework for LLM-Driven Alpha Mining](../../ai/agents/arxiv-2602-07085.md) ([Source](https://arxiv.org/abs/2602.07085)) - `ai/agents`
-3. [LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction](../../ai/agents/arxiv-2612-21429.md) ([Source](https://arxiv.org/abs/2612.21429)) - `ai/agents`
-4. [Adaptive Scheduling Pipeline for Multi-Instance Asynchronous Reinforcement Learning](../../ai/agents/arxiv-2611-08864.md) ([Source](https://arxiv.org/abs/2611.08864)) - `ai/agents`
-5. [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](../../ai/agents/arxiv-2612-17952.md) ([Source](https://arxiv.org/abs/2612.17952)) - `ai/agents`
-6. [Bayesian Learning of Graph-Based Interaction Potentials with Applications to Studying Animal Behavior](../../ai/agents/arxiv-2612-18719.md) ([Source](https://arxiv.org/abs/2612.18719)) - `ai/agents`
-7. [The Autonomous Research Compiler for Physics-Verified Device Design](../../ai/agents/arxiv-2612-08604.md) ([Source](https://arxiv.org/abs/2612.08604)) - `ai/agents`
-8. [Can Coding Agents Verify Their Own Diagnoses?](../../ai/agents/arxiv-2612-09483.md) ([Source](https://arxiv.org/abs/2612.09483)) - `ai/agents`
-9. [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](../../ai/agents/arxiv-2612-19034.md) ([Source](https://arxiv.org/abs/2612.19034)) - `ai/agents`
-10. [Moved by Reasons: An Adaptive Method to Measure Normative Competence](../../ai/agents/arxiv-2612-08465.md) ([Source](https://arxiv.org/abs/2612.08465)) - `ai/agents`
-11. [Vero: Can AI Agents Build Formally Verified Software Repositories?](../../ai/agents/arxiv-2608-13522.md) ([Source](https://arxiv.org/abs/2608.13522)) - `ai/agents`
-12. [Chinese NGCC Algorithms: The First Week of AI Cryptanalysis](../../ai/agents/arxiv-2612-20473.md) ([Source](https://arxiv.org/abs/2612.20473)) - `ai/agents`
-13. [SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps](../../ai/agents/arxiv-2612-20489.md) ([Source](https://arxiv.org/abs/2612.20489)) - `ai/agents`
-14. [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](../../ai/agents/arxiv-2612-04826.md) ([Source](https://arxiv.org/abs/2612.04826)) - `ai/agents`
-15. [QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation](../../ai/agents/arxiv-2612-18369.md) ([Source](https://arxiv.org/abs/2612.18369)) - `ai/agents`
-16. [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](../../ai/agents/arxiv-2612-22634.md) ([Source](https://arxiv.org/abs/2612.22634)) - `ai/agents`
-17. [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](../../ai/agents/arxiv-2612-17570.md) ([Source](https://arxiv.org/abs/2612.17570)) - `ai/agents`
-18. [Agentic Artificial Intelligence for Distributed Large Multimodal Models](../../ai/agents/arxiv-2612-18534.md) ([Source](https://arxiv.org/abs/2612.18534)) - `ai/agents`
-19. [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](../../ai/agents/arxiv-2612-05815.md) ([Source](https://arxiv.org/abs/2612.05815)) - `ai/agents`
-20. [HintTrees: Counterfactual Credit Assignment for Self-Guided Agent Reinforcement Learning](../../ai/agents/arxiv-2612-21469.md) ([Source](https://arxiv.org/abs/2612.21469)) - `ai/agents`
-21. [PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs](../../ai/agents/arxiv-2612-22794.md) ([Source](https://arxiv.org/abs/2612.22794)) - `ai/agents`
-22. [ConstructionBench: How Does Collaborative Visual Construction Scale?](../../ai/agents/arxiv-2612-22831.md) ([Source](https://arxiv.org/abs/2612.22831)) - `ai/agents`
-23. [Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling](../../ai/agents/arxiv-2612-22000.md) ([Source](https://arxiv.org/abs/2612.22000)) - `ai/agents`
-24. [Failure-Transparent Agents: Benchmarking Post-Failure Reporting in Tool-Using Language Models](../../ai/agents/arxiv-2609-35732.md) ([Source](https://arxiv.org/abs/2609.35732)) - `ai/agents`
-25. [RACER: Role-Aligned Construction for Exploration Rules in LLM Agents](../../ai/agents/arxiv-2612-21493.md) ([Source](https://arxiv.org/abs/2612.21493)) - `ai/agents`
-26. [EmbodiChain: Generative Simulation and Model Learning for Physical AI](../../ai/agents/arxiv-2612-18550.md) ([Source](https://arxiv.org/abs/2612.18550)) - `ai/agents`
-27. [WorkMem: Evolving Workspace Memory for Long-Horizon Agents](../../ai/agents/arxiv-2612-20547.md) ([Source](https://arxiv.org/abs/2612.20547)) - `ai/agents`
-28. [Trustworthy Evaluation of Deployed LLM Agents: Closing the Loop from Measurement to Release](../../ai/agents/arxiv-2611-07051.md) ([Source](https://arxiv.org/abs/2611.07051)) - `ai/agents`
-29. [Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain](../../ai/agents/arxiv-2612-19473.md) ([Source](https://arxiv.org/abs/2612.19473)) - `ai/agents`
-30. [RELIC: Revealed Principles for Learning Interpretable Composable Skills in Multi-Agent Planning](../../ai/agents/arxiv-2607-16745.md) ([Source](https://arxiv.org/abs/2607.16745)) - `ai/agents`
-31. [VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers](../../ai/agents/arxiv-2612-21640.md) ([Source](https://arxiv.org/abs/2612.21640)) - `ai/agents`
-32. [El Agente Creativo: The Many Ways an Idea Begins](../../ai/agents/arxiv-2612-21016.md) ([Source](https://arxiv.org/abs/2612.21016)) - `ai/agents`
-33. [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](../../ai/agents/arxiv-2612-22959.md) ([Source](https://arxiv.org/abs/2612.22959)) - `ai/agents`
-34. [Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding](../../ai/agents/arxiv-2612-20811.md) ([Source](https://arxiv.org/abs/2612.20811)) - `ai/agents`
-35. [SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling](../../ai/agents/arxiv-2607-08565.md) ([Source](https://arxiv.org/abs/2607.08565)) - `ai/agents`
-36. [LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems](../../ai/agents/arxiv-2612-21308.md) ([Source](https://arxiv.org/abs/2612.21308)) - `ai/agents`
-37. [ITDRBench: An Agent in a China Shop](../../ai/agents/arxiv-2612-18871.md) ([Source](https://arxiv.org/abs/2612.18871)) - `ai/agents`
-38. [Seeing or Guessing? An Empirical Study of Biases in Spatial Reasoning for Vision-Language Models via Counterfactuals](../../ai/agents/arxiv-2611-38120.md) ([Source](https://arxiv.org/abs/2611.38120)) - `ai/agents`
-39. [What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination](../../ai/agents/arxiv-2612-21786.md) ([Source](https://arxiv.org/abs/2612.21786)) - `ai/agents`
-40. [Simulating Non-Linear Epidemic Dynamics: An Agent-Based Evaluation of Intervention Strategies and Metapopulation Interactions](../../ai/agents/arxiv-2612-19328.md) ([Source](https://arxiv.org/abs/2612.19328)) - `ai/agents`
-41. [On Action-Component Subset Ratios in PPO for Factored Action Spaces](../../ai/agents/arxiv-2612-17781.md) ([Source](https://arxiv.org/abs/2612.17781)) - `ai/agents`
-42. [Evaluating Scaffolding-Oriented Multi-Agent Large Language Model System for Clinical Interview Training](../../ai/agents/arxiv-2609-10939.md) ([Source](https://arxiv.org/abs/2609.10939)) - `ai/agents`
-43. [WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them](../../ai/agents/arxiv-2612-21440.md) ([Source](https://arxiv.org/abs/2612.21440)) - `ai/agents`
-44. [Agentic Continual Pre-training for Data Science Agents](../../ai/agents/arxiv-2612-20062.md) ([Source](https://arxiv.org/abs/2612.20062)) - `ai/agents`
-45. [An Epistemic First-Order Modal Logic for Actual Causality](../../ai/agents/arxiv-2612-18425.md) ([Source](https://arxiv.org/abs/2612.18425)) - `ai/agents`
-46. [Concentrated Liquidity Provision via Reinforcement Learning](../../ai/agents/arxiv-2608-19389.md) ([Source](https://arxiv.org/abs/2608.19389)) - `ai/agents`
-47. [Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem](../../ai/agents/arxiv-2612-17398.md) ([Source](https://arxiv.org/abs/2612.17398)) - `ai/agents`
-48. [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](../../ai/agents/arxiv-2612-20526.md) ([Source](https://arxiv.org/abs/2612.20526)) - `ai/agents`
-49. [What Is a Skill Worth? Structure-Aware Shapley Valuation of Agent Skills](../../ai/agents/arxiv-2608-04562.md) ([Source](https://arxiv.org/abs/2608.04562)) - `ai/agents`
-50. [RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents](../../ai/agents/arxiv-2612-18054.md) ([Source](https://arxiv.org/abs/2612.18054)) - `ai/agents`
-51. [Implicit Neural Representations of Individual Behavior](../../ai/agents/arxiv-2606-12200.md) ([Source](https://arxiv.org/abs/2606.12200)) - `ai/agents`
-52. [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](../../ai/agents/arxiv-2611-35062.md) ([Source](https://arxiv.org/abs/2611.35062)) - `ai/agents`
-53. [HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control](../../ai/agents/arxiv-2612-12582.md) ([Source](https://arxiv.org/abs/2612.12582)) - `ai/agents`
-54. [SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](../../ai/agents/arxiv-2612-21946.md) ([Source](https://arxiv.org/abs/2612.21946)) - `ai/agents`
-55. [BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](../../ai/agents/arxiv-2611-09218.md) ([Source](https://arxiv.org/abs/2611.09218)) - `ai/agents`
-56. [RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](../../ai/agents/arxiv-2612-22670.md) ([Source](https://arxiv.org/abs/2612.22670)) - `ai/agents`
-57. [Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading](../../ai/agents/arxiv-2612-19943.md) ([Source](https://arxiv.org/abs/2612.19943)) - `ai/agents`
-58. [Beyond the AI-Written Paper: Lessons for Responsible Research from an AI-Only Conference Track](../../ai/agents/arxiv-2612-20152.md) ([Source](https://arxiv.org/abs/2612.20152)) - `ai/agents`
-59. [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](../../ai/agents/arxiv-2612-19031.md) ([Source](https://arxiv.org/abs/2612.19031)) - `ai/agents`
-60. [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](../../ai/agents/arxiv-2611-39728.md) ([Source](https://arxiv.org/abs/2611.39728)) - `ai/agents`
-61. [Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction](../../ai/agents/arxiv-2612-19868.md) ([Source](https://arxiv.org/abs/2612.19868)) - `ai/agents`
-62. [Reinforcement Learning with Decision Models](../../ai/agents/arxiv-2611-27068.md) ([Source](https://arxiv.org/abs/2611.27068)) - `ai/agents`
-63. [Core-Halo Decomposition: Decentralizing Large-Scale Fixed-Point Problems](../../ai/agents/arxiv-2605-08681.md) ([Source](https://arxiv.org/abs/2605.08681)) - `ai/agents`
-64. [Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet](../../ai/agents/arxiv-2612-19986.md) ([Source](https://arxiv.org/abs/2612.19986)) - `ai/agents`
-65. [Canonifier: Byzantine Fault-Tolerant, Deterministic LLM Inference Across Heterogeneous GPUs](../../ai/agents/arxiv-2612-08359.md) ([Source](https://arxiv.org/abs/2612.08359)) - `ai/agents`
-66. [A Workforce Agent for Labor Market Question and Answering](../../ai/agents/arxiv-2612-19497.md) ([Source](https://arxiv.org/abs/2612.19497)) - `ai/agents`
-67. [CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](../../ai/agents/arxiv-2612-16912.md) ([Source](https://arxiv.org/abs/2612.16912)) - `ai/agents`
-68. [Intelligent Dialog Agent Modeling in Human-Centered Artificial Intelligence Applications](../../ai/agents/arxiv-2612-20172.md) ([Source](https://arxiv.org/abs/2612.20172)) - `ai/agents`
-69. [Learning Controllable Trade-offs in Language Models](../../ai/agents/arxiv-2612-17821.md) ([Source](https://arxiv.org/abs/2612.17821)) - `ai/agents`
-70. [Cinematic Source Separation with Dialogue-Driven Sidechain Ducking](../../ai/agents/arxiv-2612-22588.md) ([Source](https://arxiv.org/abs/2612.22588)) - `ai/agents`
-71. [Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles](../../ai/agents/arxiv-2612-17689.md) ([Source](https://arxiv.org/abs/2612.17689)) - `ai/agents`
-72. [Fish Audio Realtime1-Mini Technical Report](../../ai/agents/arxiv-2612-21664.md) ([Source](https://arxiv.org/abs/2612.21664)) - `ai/agents`
-73. [Evaluating Recursive Self-Improvement for Agent Token Efficiency](../../ai/agents/arxiv-2612-22689.md) ([Source](https://arxiv.org/abs/2612.22689)) - `ai/agents`
-74. [Detokenization Leaks: Reconstructing Local LLM Outputs From Cache Traces](../../ai/agents/arxiv-2609-06674.md) ([Source](https://arxiv.org/abs/2609.06674)) - `ai/agents`
-75. [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](../../ai/agents/arxiv-2612-18769.md) ([Source](https://arxiv.org/abs/2612.18769)) - `ai/agents`
-76. [DriveCache: Action-Aware Cache for Efficient Driving World Model Inference](../../ai/agents/arxiv-2608-16354.md) ([Source](https://arxiv.org/abs/2608.16354)) - `ai/agents`
-77. [RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding](../../ai/agents/arxiv-2612-21618.md) ([Source](https://arxiv.org/abs/2612.21618)) - `ai/agents`
-78. [CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](../../ai/agents/arxiv-2612-19067.md) ([Source](https://arxiv.org/abs/2612.19067)) - `ai/agents`
-79. [Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents](../../ai/agents/arxiv-2612-22025.md) ([Source](https://arxiv.org/abs/2612.22025)) - `ai/agents`
-80. [Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop](../../ai/agents/arxiv-2612-19276.md) ([Source](https://arxiv.org/abs/2612.19276)) - `ai/agents`
-81. [Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision](../../ai/agents/arxiv-2612-18060.md) ([Source](https://arxiv.org/abs/2612.18060)) - `ai/agents`
-82. [PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents](../../ai/agents/arxiv-2612-20095.md) ([Source](https://arxiv.org/abs/2612.20095)) - `ai/agents`
-83. [Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs](../../ai/agents/arxiv-2612-11046.md) ([Source](https://arxiv.org/abs/2612.11046)) - `ai/agents`
-84. [When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal](../../ai/agents/arxiv-2612-20191.md) ([Source](https://arxiv.org/abs/2612.20191)) - `ai/agents`
-85. [Specular: Push-Button Model Checking of Real-World Systems](../../ai/agents/arxiv-2607-25333.md) ([Source](https://arxiv.org/abs/2607.25333)) - `ai/agents`
-86. [REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces](../../ai/agents/arxiv-2612-18589.md) ([Source](https://arxiv.org/abs/2612.18589)) - `ai/agents`
-87. [Micro-Level Inductive Bias Enables Macro-Level Learning of Neural Agent-Based Models](../../ai/agents/arxiv-2612-18257.md) ([Source](https://arxiv.org/abs/2612.18257)) - `ai/agents`
-88. [SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation](../../ai/agents/arxiv-2612-21630.md) ([Source](https://arxiv.org/abs/2612.21630)) - `ai/agents`
-89. [HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget](../../ai/agents/arxiv-2612-18471.md) ([Source](https://arxiv.org/abs/2612.18471)) - `ai/agents`
-90. [Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model](../../ai/agents/arxiv-2612-19988.md) ([Source](https://arxiv.org/abs/2612.19988)) - `ai/agents`
-91. [RudderBench: A Benchmark for Assessing the Risk of Loss of Control in Autonomous Task Execution by LLM Agents](../../ai/agents/arxiv-2612-09477.md) ([Source](https://arxiv.org/abs/2612.09477)) - `ai/agents`
-92. [COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models](../../ai/agents/arxiv-2612-22157.md) ([Source](https://arxiv.org/abs/2612.22157)) - `ai/agents`
-93. [Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness](../../ai/agents/arxiv-2612-19499.md) ([Source](https://arxiv.org/abs/2612.19499)) - `ai/agents`
-94. [QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics](../../ai/agents/arxiv-2612-20375.md) ([Source](https://arxiv.org/abs/2612.20375)) - `ai/agents`
-95. [Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification](../../ai/agents/arxiv-2612-19209.md) ([Source](https://arxiv.org/abs/2612.19209)) - `ai/agents`
-96. [The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks](../../ai/agents/arxiv-2611-07461.md) ([Source](https://arxiv.org/abs/2611.07461)) - `ai/agents`
-97. [EconSecBench: Benchmarking the Economic Security of LLM Agents](../../ai/agents/arxiv-2612-12320.md) ([Source](https://arxiv.org/abs/2612.12320)) - `ai/agents`
-98. [No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement](../../ai/agents/arxiv-2612-19713.md) ([Source](https://arxiv.org/abs/2612.19713)) - `ai/agents`
-99. [PCBWorld: A Benchmark Environment for Engine-Grounded PCB Routing Automation](../../ai/agents/arxiv-2607-05915.md) ([Source](https://arxiv.org/abs/2607.05915)) - `ai/agents`
-100. [Agentic Reinforcement Learning with Observation-Calibrated Self-Distillation](../../ai/agents/arxiv-2608-04788.md) ([Source](https://arxiv.org/abs/2608.04788)) - `ai/agents`
-101. [When Should Agents Build Reusable Tools?](../../ai/agents/arxiv-2612-17463.md) ([Source](https://arxiv.org/abs/2612.17463)) - `ai/agents`
-102. [Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind](../../ai/agents/arxiv-2612-18066.md) ([Source](https://arxiv.org/abs/2612.18066)) - `ai/agents`
-103. [FastCWM: Streaming Code World Models That Learn from Their Own Renders](../../ai/agents/arxiv-2612-01144.md) ([Source](https://arxiv.org/abs/2612.01144)) - `ai/agents`
-104. [SLA-Aware Task Offloading in the IoT Edge-Cloud Continuum: Class-Weighted Deep Reinforcement Learning Against an Exact Optimum](../../ai/agents/arxiv-2611-10638.md) ([Source](https://arxiv.org/abs/2611.10638)) - `ai/agents`
-105. [Look Then Write: How Attention Heads Turn Temporal Evidence into Decisions in Vision-Language Models](../../ai/agents/arxiv-2612-20531.md) ([Source](https://arxiv.org/abs/2612.20531)) - `ai/agents`
-106. [Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents](../../ai/agents/arxiv-2605-30159.md) ([Source](https://arxiv.org/abs/2605.30159)) - `ai/agents`
-107. [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](../../ai/agents/arxiv-2612-16433.md) ([Source](https://arxiv.org/abs/2612.16433)) - `ai/agents`
-108. [PPAGE: A Predator-Prey Gridworld as an Undergraduate On-Ramp to Multi-Agent Reinforcement Learning](../../ai/agents/arxiv-2612-17371.md) ([Source](https://arxiv.org/abs/2612.17371)) - `ai/agents`
-109. [Before the Next Rollout: Diagnosing Skill Utility Shifts from Policy Updates](../../ai/agents/arxiv-2610-39358.md) ([Source](https://arxiv.org/abs/2610.39358)) - `ai/agents`
-110. [Subspace-Guided Semantic and Topological Invariant Registration for Annotation-Free Ultrasound Plane Quality Control](../../ai/agents/arxiv-2605-25396.md) ([Source](https://arxiv.org/abs/2605.25396)) - `ai/agents`
-111. [RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?](../../ai/agents/arxiv-2612-21771.md) ([Source](https://arxiv.org/abs/2612.21771)) - `ai/agents`
-112. [When All Rollouts Fail: Policy-Compatible Joint Decoding for Hard-Problem Reasoning](../../ai/agents/arxiv-2610-36849.md) ([Source](https://arxiv.org/abs/2610.36849)) - `ai/agents`
-113. [Behavioral Assurance for Socially Deployed AI Agents](../../ai/agents/arxiv-2611-19564.md) ([Source](https://arxiv.org/abs/2611.19564)) - `ai/agents`
-114. [When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction](../../ai/agents/arxiv-2612-19424.md) ([Source](https://arxiv.org/abs/2612.19424)) - `ai/agents`
-115. [SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems](../../ai/agents/arxiv-2612-20681.md) ([Source](https://arxiv.org/abs/2612.20681)) - `ai/agents`
-116. [MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation](../../ai/agents/arxiv-2612-18167.md) ([Source](https://arxiv.org/abs/2612.18167)) - `ai/agents`
-117. [Accelerating Robotic Reinforcement Learning with Agent Guidance](../../ai/agents/arxiv-2602-11978.md) ([Source](https://arxiv.org/abs/2602.11978)) - `ai/agents`
-118. [Language Reshapes Experiential Learning in Humans and Machines](../../ai/agents/arxiv-2612-17475.md) ([Source](https://arxiv.org/abs/2612.17475)) - `ai/agents`
-119. [Self-Shot In-Context Learning for Robot-Use Agents](../../ai/agents/arxiv-2612-20074.md) ([Source](https://arxiv.org/abs/2612.20074)) - `ai/agents`
-120. [Code-Native Visual Intelligence](../../ai/agents/arxiv-2612-14575.md) ([Source](https://arxiv.org/abs/2612.14575)) - `ai/agents`
-121. [Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges](../../ai/agents/arxiv-2612-18915.md) ([Source](https://arxiv.org/abs/2612.18915)) - `ai/agents`
-122. [Operator Language Model: a world model of PDEs with the precision of numerical solvers](../../ai/agents/arxiv-2612-22806.md) ([Source](https://arxiv.org/abs/2612.22806)) - `ai/agents`
-123. [Domain as a service in self-evolving ocean acoustic agents: Application and practice](../../ai/agents/arxiv-2612-19114.md) ([Source](https://arxiv.org/abs/2612.19114)) - `ai/agents`
-124. [Harness-MU: A Safe, Governed, and Effective Harness for Multi-User LLM Agents](../../ai/agents/arxiv-2606-21856.md) ([Source](https://arxiv.org/abs/2606.21856)) - `ai/agents`
-125. [Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions](../../ai/agents/arxiv-2612-19624.md) ([Source](https://arxiv.org/abs/2612.19624)) - `ai/agents`
-126. [The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why](../../ai/agents/arxiv-2612-19445.md) ([Source](https://arxiv.org/abs/2612.19445)) - `ai/agents`
-127. [CardKS: Residual Key-Structure Modeling for Long-Horizon Decisions](../../ai/agents/arxiv-2612-18124.md) ([Source](https://arxiv.org/abs/2612.18124)) - `ai/agents`
-128. [A Second Opinion for Memory: Label-Free Error Stratification and Selective Repair for Long-Term Conversational Agents](../../ai/agents/arxiv-2612-21999.md) ([Source](https://arxiv.org/abs/2612.21999)) - `ai/agents`
-129. [SCALE Catalysis: A Community Framework for Evolving Knowledge](../../ai/agents/arxiv-2612-21094.md) ([Source](https://arxiv.org/abs/2612.21094)) - `ai/agents`
-130. [ViRAN: Coordinating Task-Aware Video Delivery and RAN Capacity Control](../../ai/agents/arxiv-2612-18067.md) ([Source](https://arxiv.org/abs/2612.18067)) - `ai/agents`
-131. [A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate](../../ai/agents/arxiv-2612-22166.md) ([Source](https://arxiv.org/abs/2612.22166)) - `ai/agents`
-132. [A$\tau$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](../../ai/agents/arxiv-2612-19026.md) ([Source](https://arxiv.org/abs/2612.19026)) - `ai/agents`
-133. [VISTA: An Attention-Based Multi-Agent Reinforcement Learning Architecture for Space Situational Awareness Sensor Tasking](../../ai/agents/arxiv-2609-23875.md) ([Source](https://arxiv.org/abs/2609.23875)) - `ai/agents`
-134. [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](../../ai/agents/arxiv-2612-18501.md) ([Source](https://arxiv.org/abs/2612.18501)) - `ai/agents`
-135. [KCert: A Verified Optimizing Compiler for GPU Kernels](../../ai/agents/arxiv-2612-18795.md) ([Source](https://arxiv.org/abs/2612.18795)) - `ai/agents`
-136. [Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations](../../ai/agents/arxiv-2612-22353.md) ([Source](https://arxiv.org/abs/2612.22353)) - `ai/agents`
-137. [Agentic Controller Design from Quantitative and Natural-Language Feedback](../../ai/agents/arxiv-2612-22550.md) ([Source](https://arxiv.org/abs/2612.22550)) - `ai/agents`
-138. [A World-modelling Account of Long-term Theory of Mind in Humans and Machines](../../ai/agents/arxiv-2612-22006.md) ([Source](https://arxiv.org/abs/2612.22006)) - `ai/agents`
-139. [StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents](../../ai/agents/arxiv-2612-22335.md) ([Source](https://arxiv.org/abs/2612.22335)) - `ai/agents`
-140. [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](../../ai/agents/arxiv-2612-20485.md) ([Source](https://arxiv.org/abs/2612.20485)) - `ai/agents`
-141. [Mind the Gap Between Spatial Reasoning and Acting! Step-by-Step Evaluation of Agents With Spatial-Gym](../../ai/agents/arxiv-2604-09338.md) ([Source](https://arxiv.org/abs/2604.09338)) - `ai/agents`
-142. [The Effect of Security-Focused Prompts on Reported Findings: A Controlled Experiment on 400 AI-Generated Web Applications](../../ai/agents/arxiv-2611-28408.md) ([Source](https://arxiv.org/abs/2611.28408)) - `ai/agents`
-143. [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](../../ai/agents/arxiv-2612-22951.md) ([Source](https://arxiv.org/abs/2612.22951)) - `ai/agents`
-144. [COOP$^2$: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems](../../ai/agents/arxiv-2603-00349.md) ([Source](https://arxiv.org/abs/2603.00349)) - `ai/agents`
-145. [The Right Solver at the Right Time: Amortised Nash Equilibrium Computation](../../ai/agents/arxiv-2611-38333.md) ([Source](https://arxiv.org/abs/2611.38333)) - `ai/agents`
-146. [CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](../../ai/agents/arxiv-2612-18102.md) ([Source](https://arxiv.org/abs/2612.18102)) - `ai/agents`
-147. [World Model-Enabled Causal Digital Twins for Semantic Communications in Physical AI Systems](../../ai/agents/arxiv-2605-16547.md) ([Source](https://arxiv.org/abs/2605.16547)) - `ai/agents`
-148. [A Neuro-Symbolic Approach to Strategy Synthesis for Strategic Logics](../../ai/agents/arxiv-2606-17962.md) ([Source](https://arxiv.org/abs/2606.17962)) - `ai/agents`
-149. [LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces](../../ai/agents/arxiv-2612-17584.md) ([Source](https://arxiv.org/abs/2612.17584)) - `ai/agents`
-150. [Co-Harness: Co-Evolving Harnesses and Model Weights for LLM Agents](../../ai/agents/arxiv-2607-22688.md) ([Source](https://arxiv.org/abs/2607.22688)) - `ai/agents`
-151. [Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pok\'emon VGC](../../ai/agents/arxiv-2612-20094.md) ([Source](https://arxiv.org/abs/2612.20094)) - `ai/agents`
-152. [A Hyper-Metaheuristic for Vehicle Routing Problem with Drones](../../ai/agents/arxiv-2612-19939.md) ([Source](https://arxiv.org/abs/2612.19939)) - `ai/agents`
-153. [ToolRoute: QoS-Aware Context Routing for Agent-as-a-Service Runtimes](../../ai/agents/arxiv-2612-19969.md) ([Source](https://arxiv.org/abs/2612.19969)) - `ai/agents`
-154. [Coarse complexity hides long-lived memory in confined non-commutative random walks](../../ai/agents/arxiv-2612-09719.md) ([Source](https://arxiv.org/abs/2612.09719)) - `ai/agents`
-155. [Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents](../../ai/agents/arxiv-2612-20339.md) ([Source](https://arxiv.org/abs/2612.20339)) - `ai/agents`
-156. [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](../../ai/agents/arxiv-2612-18668.md) ([Source](https://arxiv.org/abs/2612.18668)) - `ai/agents`
-157. [Swarms as Hot Molecules: A Thermodynamics of Agentic Communication](../../ai/agents/arxiv-2612-21331.md) ([Source](https://arxiv.org/abs/2612.21331)) - `ai/agents`
-158. [IterSim: Rethinking Training Simulation in the Agent Era](../../ai/agents/arxiv-2612-21875.md) ([Source](https://arxiv.org/abs/2612.21875)) - `ai/agents`
-159. [Plan commitment: Replanning versus plan repair](../../ai/agents/arxiv-2612-20759.md) ([Source](https://arxiv.org/abs/2612.20759)) - `ai/agents`
-160. [flavorSU(3): AI agent for flavor SU(3) analysis of heavy hadron weak decays](../../ai/agents/arxiv-2612-00923.md) ([Source](https://arxiv.org/abs/2612.00923)) - `ai/agents`
-161. [CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](../../ai/agents/arxiv-2612-18082.md) ([Source](https://arxiv.org/abs/2612.18082)) - `ai/agents`
-162. [Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents](../../ai/agents/arxiv-2612-21325.md) ([Source](https://arxiv.org/abs/2612.21325)) - `ai/agents`
-163. [Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems](../../ai/agents/arxiv-2612-17946.md) ([Source](https://arxiv.org/abs/2612.17946)) - `ai/agents`
-164. [Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework](../../ai/agents/arxiv-2612-22279.md) ([Source](https://arxiv.org/abs/2612.22279)) - `ai/agents`
-165. [DiPO: Disentangled Perplexity Policy Optimization for Fine-grained Exploration-Exploitation Trade-Off](../../ai/agents/arxiv-2604-13902.md) ([Source](https://arxiv.org/abs/2604.13902)) - `ai/agents`
-166. [Slurmtainer: Safer Agentic Supercomputer Use in Userland](../../ai/agents/arxiv-2612-21776.md) ([Source](https://arxiv.org/abs/2612.21776)) - `ai/agents`
-167. [OneDayAgent: Towards a Long-Horizon Harness for Autonomous Agents](../../ai/agents/arxiv-2608-05013.md) ([Source](https://arxiv.org/abs/2608.05013)) - `ai/agents`
-168. [A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data](../../ai/agents/arxiv-2612-22685.md) ([Source](https://arxiv.org/abs/2612.22685)) - `ai/agents`
-169. [Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models](../../ai/agents/arxiv-2612-18866.md) ([Source](https://arxiv.org/abs/2612.18866)) - `ai/agents`
-170. [Minara Agent: A Finance-Native Runtime with Outcome-Gated Self-Improvement](../../ai/agents/arxiv-2612-19065.md) ([Source](https://arxiv.org/abs/2612.19065)) - `ai/agents`
-171. [When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary](../../ai/agents/arxiv-2608-01679.md) ([Source](https://arxiv.org/abs/2608.01679)) - `ai/agents`
-172. [Weight-Space Programming Needs a Standard Library](../../ai/agents/arxiv-2612-22773.md) ([Source](https://arxiv.org/abs/2612.22773)) - `ai/agents`
-173. [GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](../../ai/agents/arxiv-2612-07307.md) ([Source](https://arxiv.org/abs/2612.07307)) - `ai/agents`
-174. [Online Fair Division with Budget Constraints](../../ai/agents/arxiv-2607-23310.md) ([Source](https://arxiv.org/abs/2607.23310)) - `ai/agents`
-175. [MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation](../../ai/agents/arxiv-2611-36894.md) ([Source](https://arxiv.org/abs/2611.36894)) - `ai/agents`
-176. [Locate, Then Orient: Factorized Supervision for Situated Pose Retrieval in 3D Scenes](../../ai/agents/arxiv-2612-17775.md) ([Source](https://arxiv.org/abs/2612.17775)) - `ai/agents`
-177. [Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?](../../ai/agents/arxiv-2612-20577.md) ([Source](https://arxiv.org/abs/2612.20577)) - `ai/agents`
-178. [PreMortem: Predicting the Payoff of Agentic Code Changes](../../ai/agents/arxiv-2612-21234.md) ([Source](https://arxiv.org/abs/2612.21234)) - `ai/agents`
-179. [Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows](../../ai/agents/arxiv-2610-11482.md) ([Source](https://arxiv.org/abs/2610.11482)) - `ai/agents`
-180. [Open Vocabulary Domain Unlearning](../../ai/agents/arxiv-2609-31356.md) ([Source](https://arxiv.org/abs/2609.31356)) - `ai/agents`
-181. [Agentic AI uncovers conserved cross-tissue protein co-abundance programs inaccessible to single-dataset analysis](../../ai/agents/arxiv-2608-28990.md) ([Source](https://arxiv.org/abs/2608.28990)) - `ai/agents`
-182. [ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents](../../ai/agents/arxiv-2612-18158.md) ([Source](https://arxiv.org/abs/2612.18158)) - `ai/agents`
-183. [Trust Is Not Enough: Influence Calibration for On-Policy Self-Distillation in Agentic RL](../../ai/agents/arxiv-2608-14945.md) ([Source](https://arxiv.org/abs/2608.14945)) - `ai/agents`
-184. [VQQA: An Agentic Approach for Video Evaluation and Quality Improvement](../../ai/agents/arxiv-2603-12310.md) ([Source](https://arxiv.org/abs/2603.12310)) - `ai/agents`
-185. [ExperienceCompiler: Grounding Agent Experience in Verified Instances](../../ai/agents/arxiv-2612-22033.md) ([Source](https://arxiv.org/abs/2612.22033)) - `ai/agents`
-186. [COMPASS: Cross-OS Modeling of Plan-Aware State-Action Geometry for Computer-Use Agents](../../ai/agents/arxiv-2604-05157.md) ([Source](https://arxiv.org/abs/2604.05157)) - `ai/agents`
-187. [Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL](../../ai/agents/arxiv-2612-18291.md) ([Source](https://arxiv.org/abs/2612.18291)) - `ai/agents`
-188. [Lingjing: A Simulation Testbed for Multi-Agent Embodied Tasks in Open-Ended Cities](../../ai/agents/arxiv-2608-08045.md) ([Source](https://arxiv.org/abs/2608.08045)) - `ai/agents`
-189. [Evidence-Gated Lifecycle Decision Framework for LoRA Adapter Ecosystems](../../ai/agents/arxiv-2612-19570.md) ([Source](https://arxiv.org/abs/2612.19570)) - `ai/agents`
-190. [PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature](../../ai/agents/arxiv-2510-10909.md) ([Source](https://arxiv.org/abs/2510.10909)) - `ai/agents`
-191. [A Deep Reinforcement Learning Framework for Closed-loop Guidance of Fish Schools via Virtual Agents](../../ai/agents/arxiv-2603-28200.md) ([Source](https://arxiv.org/abs/2603.28200)) - `ai/agents`
-192. [From Pixels to Structure: Compact State-Space Memory for Video World Models](../../ai/agents/arxiv-2612-21326.md) ([Source](https://arxiv.org/abs/2612.21326)) - `ai/agents`
-193. [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](../../ai/agents/arxiv-2612-19200.md) ([Source](https://arxiv.org/abs/2612.19200)) - `ai/agents`
-194. [KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference](../../ai/agents/arxiv-2612-05286.md) ([Source](https://arxiv.org/abs/2612.05286)) - `ai/agents`
-195. [CARTA: Composing and Preserving Relational Structure for Deep-Search Training](../../ai/agents/arxiv-2612-20124.md) ([Source](https://arxiv.org/abs/2612.20124)) - `ai/agents`
-196. [AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science](../../ai/agents/arxiv-2612-19557.md) ([Source](https://arxiv.org/abs/2612.19557)) - `ai/agents`
-197. [CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent](../../ai/agents/arxiv-2612-20859.md) ([Source](https://arxiv.org/abs/2612.20859)) - `ai/agents`
-198. [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](../../ai/agents/arxiv-2612-19414.md) ([Source](https://arxiv.org/abs/2612.19414)) - `ai/agents`
-199. [The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks](../../ai/agents/arxiv-2612-19734.md) ([Source](https://arxiv.org/abs/2612.19734)) - `ai/agents`
-200. [Baikal: Structured Search for Deep Research over Data Lakes](../../ai/agents/arxiv-2607-27726.md) ([Source](https://arxiv.org/abs/2607.27726)) - `ai/agents`
-201. [Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers](../../ai/agents/arxiv-2612-21080.md) ([Source](https://arxiv.org/abs/2612.21080)) - `ai/agents`
-202. [A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](../../ai/agents/arxiv-2612-19555.md) ([Source](https://arxiv.org/abs/2612.19555)) - `ai/agents`
-203. [PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](../../ai/agents/arxiv-2612-19022.md) ([Source](https://arxiv.org/abs/2612.19022)) - `ai/agents`
-204. [A Sequence Modelling Approach for Efficient Uncertainty Quantification for Large Language Models](../../ai/agents/arxiv-2612-21091.md) ([Source](https://arxiv.org/abs/2612.21091)) - `ai/agents`
-205. [Predict, Reconcile, Direct: Three Skills for Digital-Twin Enabled Agentic 6G Base Stations](../../ai/agents/arxiv-2612-22426.md) ([Source](https://arxiv.org/abs/2612.22426)) - `ai/agents`
-206. [Automating Auditing Games of Sandbagging](../../ai/agents/arxiv-2612-19345.md) ([Source](https://arxiv.org/abs/2612.19345)) - `ai/agents`
-207. [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](../../ai/agents/arxiv-2612-17965.md) ([Source](https://arxiv.org/abs/2612.17965)) - `ai/agents`
-208. [ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution](../../ai/agents/arxiv-2612-18323.md) ([Source](https://arxiv.org/abs/2612.18323)) - `ai/agents`
-209. [From Tasks to Projects: Long-Horizon Software Engineering Agents](../../ai/agents/arxiv-2612-21569.md) ([Source](https://arxiv.org/abs/2612.21569)) - `ai/agents`
-210. [Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence](../../ai/agents/arxiv-2612-20695.md) ([Source](https://arxiv.org/abs/2612.20695)) - `ai/agents`
-211. [Physical residual diagnostics for reliable agent-driven optical experiments](../../ai/agents/arxiv-2608-05990.md) ([Source](https://arxiv.org/abs/2608.05990)) - `ai/agents`
-212. [Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents](../../ai/agents/arxiv-2612-22483.md) ([Source](https://arxiv.org/abs/2612.22483)) - `ai/agents`
-213. [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution](../../ai/agents/arxiv-2611-33757.md) ([Source](https://arxiv.org/abs/2611.33757)) - `ai/agents`
-214. [Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy](../../ai/agents/arxiv-2612-19234.md) ([Source](https://arxiv.org/abs/2612.19234)) - `ai/agents`
-215. [Robustifying Neural Policies for Planetary Landing through Population-Based Adversarial Reinforcement Learning](../../ai/agents/arxiv-2612-22440.md) ([Source](https://arxiv.org/abs/2612.22440)) - `ai/agents`
-216. [Evidence-Driven Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](../../ai/agents/arxiv-2612-16358.md) ([Source](https://arxiv.org/abs/2612.16358)) - `ai/agents`
-217. [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](../../ai/agents/arxiv-2612-18215.md) ([Source](https://arxiv.org/abs/2612.18215)) - `ai/agents`
-218. [Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation](../../ai/agents/arxiv-2612-18837.md) ([Source](https://arxiv.org/abs/2612.18837)) - `ai/agents`
-219. [A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability](../../ai/agents/arxiv-2612-18644.md) ([Source](https://arxiv.org/abs/2612.18644)) - `ai/agents`
-220. [BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents](../../ai/agents/arxiv-2602-13214.md) ([Source](https://arxiv.org/abs/2602.13214)) - `ai/agents`
-221. [DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](../../ai/agents/arxiv-2612-17071.md) ([Source](https://arxiv.org/abs/2612.17071)) - `ai/agents`
-222. [SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation](../../ai/agents/arxiv-2612-19718.md) ([Source](https://arxiv.org/abs/2612.19718)) - `ai/agents`
-223. [PicoVMs: Deterministic, Branchable Agent Environments via Kernel-VMM Co-Design](../../ai/agents/arxiv-2612-16603.md) ([Source](https://arxiv.org/abs/2612.16603)) - `ai/agents`
-224. [PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing](../../ai/agents/arxiv-2604-05018.md) ([Source](https://arxiv.org/abs/2604.05018)) - `ai/agents`
-225. [Selective Tool-Context Calibration for MCP Agents](../../ai/agents/arxiv-2612-17474.md) ([Source](https://arxiv.org/abs/2612.17474)) - `ai/agents`
-226. [ASIRF: An Agentic Framework for Context-Dependent Sensitive Information Redaction](../../ai/agents/arxiv-2609-29191.md) ([Source](https://arxiv.org/abs/2609.29191)) - `ai/agents`
-227. [KC-Kit: Refining Knowledge Components with Testable Natural-Language Rules](../../ai/agents/arxiv-2612-21287.md) ([Source](https://arxiv.org/abs/2612.21287)) - `ai/agents`
-228. [Flag or Proceed -- Investigating When AI Agents Reach Out to Humans](../../ai/agents/arxiv-2612-18640.md) ([Source](https://arxiv.org/abs/2612.18640)) - `ai/agents`
-229. [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](../../ai/agents/arxiv-2612-22551.md) ([Source](https://arxiv.org/abs/2612.22551)) - `ai/agents`
-230. [FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems](../../ai/agents/arxiv-2612-17924.md) ([Source](https://arxiv.org/abs/2612.17924)) - `ai/agents`
-231. [ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes](../../ai/agents/arxiv-2612-18211.md) ([Source](https://arxiv.org/abs/2612.18211)) - `ai/agents`
-232. [GenByCode: Can Coding Agents Do the Job of Image Generation Models?](../../ai/agents/arxiv-2612-18142.md) ([Source](https://arxiv.org/abs/2612.18142)) - `ai/agents`
-233. [ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer](../../ai/agents/arxiv-2612-19419.md) ([Source](https://arxiv.org/abs/2612.19419)) - `ai/agents`
-234. [Policy Placement and Evidence Access in Multi-Agent EHR Workflows](../../ai/agents/arxiv-2612-17996.md) ([Source](https://arxiv.org/abs/2612.17996)) - `ai/agents`
-235. [Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules](../../ai/agents/arxiv-2612-17412.md) ([Source](https://arxiv.org/abs/2612.17412)) - `ai/agents`
-236. [How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents](../../ai/agents/arxiv-2612-18321.md) ([Source](https://arxiv.org/abs/2612.18321)) - `ai/agents`
-237. [APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution](../../ai/agents/arxiv-2612-20788.md) ([Source](https://arxiv.org/abs/2612.20788)) - `ai/agents`
-238. [Eidolon: Accelerating OS Agent Serving with Speculative Action Execution](../../ai/agents/arxiv-2612-21689.md) ([Source](https://arxiv.org/abs/2612.21689)) - `ai/agents`
-239. [SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](../../ai/agents/arxiv-2612-14607.md) ([Source](https://arxiv.org/abs/2612.14607)) - `ai/agents`
-240. [Treating Reasoning as a Cost in Open-World Agentic Planning](../../ai/agents/arxiv-2612-20708.md) ([Source](https://arxiv.org/abs/2612.20708)) - `ai/agents`
-241. [Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents](../../ai/agents/arxiv-2612-22220.md) ([Source](https://arxiv.org/abs/2612.22220)) - `ai/agents`
-242. [Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges](../../ai/agents/arxiv-2612-18928.md) ([Source](https://arxiv.org/abs/2612.18928)) - `ai/agents`
-243. [Engagement Process: Modeling Agents and Environments Evolving in Time](../../ai/agents/arxiv-2605-11484.md) ([Source](https://arxiv.org/abs/2605.11484)) - `ai/agents`
-244. [PLANET: A Collection of Benchmarks for Evaluating LLMs' Planning Capabilities](../../ai/agents/arxiv-2504-14773.md) ([Source](https://arxiv.org/abs/2504.14773)) - `ai/agents`
-245. [Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments](../../ai/agents/arxiv-2612-19732.md) ([Source](https://arxiv.org/abs/2612.19732)) - `ai/agents`
-246. [When Feedback Misleads the Teacher:Behavioral Credit Assignment for Recursive Self-Distillation](../../ai/agents/arxiv-2610-08514.md) ([Source](https://arxiv.org/abs/2610.08514)) - `ai/agents`
-247. [Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing](../../ai/agents/arxiv-2612-19633.md) ([Source](https://arxiv.org/abs/2612.19633)) - `ai/agents`
-248. [K\=om\=e: 3D Self-Supervision at City Scale](../../ai/agents/arxiv-2608-29426.md) ([Source](https://arxiv.org/abs/2608.29426)) - `ai/agents`
-249. [Builder, Defender, Breaker: Measurable Independence and Bounded Autonomy When Generative Models Build, Defend and Test Software](../../ai/agents/arxiv-2607-03215.md) ([Source](https://arxiv.org/abs/2607.03215)) - `ai/agents`
-250. [Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration](../../ai/agents/arxiv-2611-22275.md) ([Source](https://arxiv.org/abs/2611.22275)) - `ai/agents`
-251. [ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents](../../ai/agents/arxiv-2612-17637.md) ([Source](https://arxiv.org/abs/2612.17637)) - `ai/agents`
-252. [SheetCompass: Hierarchical Relation Graphs for Agentic Spreadsheet Reasoning](../../ai/agents/arxiv-2608-14452.md) ([Source](https://arxiv.org/abs/2608.14452)) - `ai/agents`
-253. [Worldviews in Large Language Models](../../ai/agents/arxiv-2611-22670.md) ([Source](https://arxiv.org/abs/2611.22670)) - `ai/agents`
-254. [Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance](../../ai/agents/arxiv-2612-19310.md) ([Source](https://arxiv.org/abs/2612.19310)) - `ai/agents`
-255. [Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean](../../ai/agents/arxiv-2610-35595.md) ([Source](https://arxiv.org/abs/2610.35595)) - `ai/agents`
-256. [Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?](../../ai/agents/arxiv-2612-14010.md) ([Source](https://arxiv.org/abs/2612.14010)) - `ai/agents`
-257. [Scientist World: Grow a Research World for AI-Scientists](../../ai/agents/arxiv-2611-08478.md) ([Source](https://arxiv.org/abs/2611.08478)) - `ai/agents`
-258. [Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention](../../ai/agents/arxiv-2612-21785.md) ([Source](https://arxiv.org/abs/2612.21785)) - `ai/agents`
-259. [PaperPush: A Toolkit and AI Companion for Scientific Publishing](../../ai/agents/arxiv-2612-19299.md) ([Source](https://arxiv.org/abs/2612.19299)) - `ai/agents`
-260. [Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark](../../ai/agents/arxiv-2612-18423.md) ([Source](https://arxiv.org/abs/2612.18423)) - `ai/agents`
-261. [Steganalysis of Adaptive Covert Collusion in Tool-Using Agent Populations: A Black-Box, Cross-Principal Approach](../../ai/agents/arxiv-2608-02698.md) ([Source](https://arxiv.org/abs/2608.02698)) - `ai/agents`
-262. [A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute](../../ai/agents/arxiv-2612-18784.md) ([Source](https://arxiv.org/abs/2612.18784)) - `ai/agents`
-263. [CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering](../../ai/agents/arxiv-2612-21750.md) ([Source](https://arxiv.org/abs/2612.21750)) - `ai/agents`
-264. [Dynamic Edge Weight Refinement for Decentralized Optimization over Directed Graphs](../../ai/agents/arxiv-2612-18280.md) ([Source](https://arxiv.org/abs/2612.18280)) - `ai/agents`
-265. [QoSkill: Unifying Skill Selection and Execution for QoS-Aware LLM Agents](../../ai/agents/arxiv-2612-19887.md) ([Source](https://arxiv.org/abs/2612.19887)) - `ai/agents`
-266. [Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models](../../ai/agents/arxiv-2612-19303.md) ([Source](https://arxiv.org/abs/2612.19303)) - `ai/agents`
-267. [Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?](../../ai/agents/arxiv-2612-17605.md) ([Source](https://arxiv.org/abs/2612.17605)) - `ai/agents`
-268. [Reusing Historical Action Comparisons after Policy Updates](../../ai/agents/arxiv-2609-29007.md) ([Source](https://arxiv.org/abs/2609.29007)) - `ai/agents`
-269. [From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory](../../ai/agents/arxiv-2612-17673.md) ([Source](https://arxiv.org/abs/2612.17673)) - `ai/agents`
-270. [Autonomous Self-Optimization of a Variable-Loop Transformer](../../ai/agents/arxiv-2612-19950.md) ([Source](https://arxiv.org/abs/2612.19950)) - `ai/agents`
-271. [CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](../../ai/agents/arxiv-2612-16587.md) ([Source](https://arxiv.org/abs/2612.16587)) - `ai/agents`
-272. [Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](../../ai/agents/arxiv-2612-18043.md) ([Source](https://arxiv.org/abs/2612.18043)) - `ai/agents`
-273. [Theorem-Proving Agent over Abstract Syntax Tree](../../ai/agents/arxiv-2607-16372.md) ([Source](https://arxiv.org/abs/2607.16372)) - `ai/agents`
-274. [Agentic AI for Automated Foundation Model Analysis in HEP](../../ai/agents/arxiv-2612-19233.md) ([Source](https://arxiv.org/abs/2612.19233)) - `ai/agents`
-275. [BubbleTune: Moving Agent Experience into Weights with Spare Serving Capacity](../../ai/agents/arxiv-2612-21547.md) ([Source](https://arxiv.org/abs/2612.21547)) - `ai/agents`
-276. [LoMASA: A Local Multi-Agent Sales Assistant with Confidence-Gated Delegation for B2B Quoting](../../ai/agents/arxiv-2611-11234.md) ([Source](https://arxiv.org/abs/2611.11234)) - `ai/agents`
-277. [Space Track: How Multimodal Agents Perceive, Update, and Act in Changing 3D Worlds](../../ai/agents/arxiv-2610-38405.md) ([Source](https://arxiv.org/abs/2610.38405)) - `ai/agents`
-278. [PhysMind: From Video to Executable Worlds for Training-Free Physical Reasoning](../../ai/agents/arxiv-2608-04575.md) ([Source](https://arxiv.org/abs/2608.04575)) - `ai/agents`
-279. [Coordinating RL Agents through Scalable Inference-Time Search](../../ai/agents/arxiv-2612-18577.md) ([Source](https://arxiv.org/abs/2612.18577)) - `ai/agents`
-280. [How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs](../../ai/agents/arxiv-2612-21585.md) ([Source](https://arxiv.org/abs/2612.21585)) - `ai/agents`
-281. [When to Remember: Working-Set Scheduling for Agentic RL Rollouts](../../ai/agents/arxiv-2612-22039.md) ([Source](https://arxiv.org/abs/2612.22039)) - `ai/agents`
-282. [Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection at Repository Scale](../../ai/agents/arxiv-2606-22263.md) ([Source](https://arxiv.org/abs/2606.22263)) - `ai/agents`
-283. [Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack](../../ai/agents/arxiv-2612-19864.md) ([Source](https://arxiv.org/abs/2612.19864)) - `ai/agents`
-284. [ResearchWorld: Evaluating and Improving AI Research Agents](../../ai/agents/arxiv-2612-09905.md) ([Source](https://arxiv.org/abs/2612.09905)) - `ai/agents`
-285. [Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit](../../ai/agents/arxiv-2612-20052.md) ([Source](https://arxiv.org/abs/2612.20052)) - `ai/agents`
-286. [A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase](../../ai/agents/arxiv-2612-22059.md) ([Source](https://arxiv.org/abs/2612.22059)) - `ai/agents`
-287. [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](../../ai/agents/arxiv-2612-20951.md) ([Source](https://arxiv.org/abs/2612.20951)) - `ai/agents`
-288. [ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care](../../ai/agents/arxiv-2612-19399.md) ([Source](https://arxiv.org/abs/2612.19399)) - `ai/agents`
-289. [PACT: Pre-Action Conditioned with Team Attention for Open Ad Hoc Teamwork](../../ai/agents/arxiv-2612-20584.md) ([Source](https://arxiv.org/abs/2612.20584)) - `ai/agents`
-290. [Dual-Mode Low-Rank Learner with Bridge-Prototype Ensemble for Vision-Language Class-Incremental Learning](../../ai/rag/arxiv-2609-36759.md) ([Source](https://arxiv.org/abs/2609.36759)) - `ai/rag`
-291. [Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses](../../ai/rag/arxiv-2612-18491.md) ([Source](https://arxiv.org/abs/2612.18491)) - `ai/rag`
-292. [HoloRec: Holistic Encoding and Interleaved Reasoning for Generative Recommendation](../../ai/rag/arxiv-2606-15331.md) ([Source](https://arxiv.org/abs/2606.15331)) - `ai/rag`
-293. [VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents](../../ai/rag/arxiv-2612-18128.md) ([Source](https://arxiv.org/abs/2612.18128)) - `ai/rag`
-294. [Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs](../../ai/rag/arxiv-2612-21216.md) ([Source](https://arxiv.org/abs/2612.21216)) - `ai/rag`
-295. [Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](../../ai/rag/arxiv-2612-19228.md) ([Source](https://arxiv.org/abs/2612.19228)) - `ai/rag`
-296. [Budget-Distribution Reinforcement Learning (BDRL)](../../ai/rag/arxiv-2612-18022.md) ([Source](https://arxiv.org/abs/2612.18022)) - `ai/rag`
-297. [Divide-and-Conquer Causal Structure Learning in the Possible Presence of Latent Variables](../../ai/rag/arxiv-2605-10651.md) ([Source](https://arxiv.org/abs/2605.10651)) - `ai/rag`
-298. [CoCo-SAM3: Harnessing Concept Conflict in Open-Vocabulary Semantic Segmentation](../../ai/rag/arxiv-2604-19648.md) ([Source](https://arxiv.org/abs/2604.19648)) - `ai/rag`
-299. [The Strong Lottery Ticket Hypothesis for Multi-Head Attention Mechanisms](../../ai/rag/arxiv-2511-04217.md) ([Source](https://arxiv.org/abs/2511.04217)) - `ai/rag`
-300. [QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems](../../ai/rag/arxiv-2612-21296.md) ([Source](https://arxiv.org/abs/2612.21296)) - `ai/rag`
-301. [How Much Do LLM-as-a-Judge Design Choices Matter? A Systematic Comparison of Prompt Designs, Rating Scales, and Models](../../ai/rag/arxiv-2610-05094.md) ([Source](https://arxiv.org/abs/2610.05094)) - `ai/rag`
-302. [Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising](../../ai/rag/arxiv-2612-19625.md) ([Source](https://arxiv.org/abs/2612.19625)) - `ai/rag`
-303. [Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery](../../ai/rag/arxiv-2612-06661.md) ([Source](https://arxiv.org/abs/2612.06661)) - `ai/rag`
-304. [When Does Data Mixing Superscale?](../../ai/rag/arxiv-2612-21025.md) ([Source](https://arxiv.org/abs/2612.21025)) - `ai/rag`
-305. [Machine individuality: Separating genuine idiosyncrasy from response bias in large language models](../../ai/rag/arxiv-2604-16755.md) ([Source](https://arxiv.org/abs/2604.16755)) - `ai/rag`
-306. [ProtoAct: Turning Wet-Lab Protocols into Embodied Robotic Actions](../../ai/rag/arxiv-2608-01690.md) ([Source](https://arxiv.org/abs/2608.01690)) - `ai/rag`
-307. [Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](../../ai/rag/arxiv-2612-21499.md) ([Source](https://arxiv.org/abs/2612.21499)) - `ai/rag`
-308. [Learning Reusable Partial-Order Skills from Agent Traces](../../ai/rag/arxiv-2612-17451.md) ([Source](https://arxiv.org/abs/2612.17451)) - `ai/rag`
-309. [Who Gets the Better Model? Opportunity-Aware LLM Routing Under a Shared Premium Budget](../../ai/rag/arxiv-2612-18560.md) ([Source](https://arxiv.org/abs/2612.18560)) - `ai/rag`
-310. [L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse](../../ai/rag/arxiv-2612-18998.md) ([Source](https://arxiv.org/abs/2612.18998)) - `ai/rag`
-311. [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](../../ai/rag/arxiv-2612-22714.md) ([Source](https://arxiv.org/abs/2612.22714)) - `ai/rag`
-312. [Decision-Aligned Reinforcement Learning for Time-Series Foundation Models](../../ai/rag/arxiv-2612-03928.md) ([Source](https://arxiv.org/abs/2612.03928)) - `ai/rag`
-313. [Containing Rogue AI Swarms with Defender Agents](../../ai/rag/arxiv-2612-18956.md) ([Source](https://arxiv.org/abs/2612.18956)) - `ai/rag`
-314. [Active Quantum Kernel Acquisition for Gaussian Process Regression](../../ai/rag/arxiv-2606-28833.md) ([Source](https://arxiv.org/abs/2606.28833)) - `ai/rag`
-315. [Edge-Authored, Cloud-Advised: Sparse Candidate Guidance for Collaborative LLM Decoding](../../ai/rag/arxiv-2612-18531.md) ([Source](https://arxiv.org/abs/2612.18531)) - `ai/rag`
-316. [ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces](../../ai/rag/arxiv-2612-22649.md) ([Source](https://arxiv.org/abs/2612.22649)) - `ai/rag`
-317. [PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting](../../ai/rag/arxiv-2612-18148.md) ([Source](https://arxiv.org/abs/2612.18148)) - `ai/rag`
-318. [Capacity-Aware Residential Incentive-Based Demand Response through Appliance-Level Load Coordination](../../ai/rag/arxiv-2612-17430.md) ([Source](https://arxiv.org/abs/2612.17430)) - `ai/rag`
-319. [Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](../../ai/rag/arxiv-2612-19029.md) ([Source](https://arxiv.org/abs/2612.19029)) - `ai/rag`
-320. [DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection](../../ai/rag/arxiv-2612-18168.md) ([Source](https://arxiv.org/abs/2612.18168)) - `ai/rag`
-321. [From Pretext Tasks to Clinical Scores: Investigating Self-Supervised Representation Transfer for Fazekas Score Prediction](../../ai/rag/arxiv-2612-17881.md) ([Source](https://arxiv.org/abs/2612.17881)) - `ai/rag`
-322. [ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents](../../ai/rag/arxiv-2606-18037.md) ([Source](https://arxiv.org/abs/2606.18037)) - `ai/rag`
-323. [Beyond Task Success: Benchmarking and Improving Manipulation Safety in Cluttered Scenes](../../ai/rag/arxiv-2612-20880.md) ([Source](https://arxiv.org/abs/2612.20880)) - `ai/rag`
-324. [GenMarketBench: A Leakage-Safe Benchmark for Evaluating Generative Market Models under Unseen Crises](../../ai/rag/arxiv-2612-21195.md) ([Source](https://arxiv.org/abs/2612.21195)) - `ai/rag`
-325. [When Model Merging Rivals Joint Multi-Task Reinforcement Learning: A Task-Vector Geometry Analysis](../../ai/rag/arxiv-2607-16062.md) ([Source](https://arxiv.org/abs/2607.16062)) - `ai/rag`
-326. [SHD-MEIS: When to Limit and When to Debunk an Online Rumor](../../ai/rag/arxiv-2612-16489.md) ([Source](https://arxiv.org/abs/2612.16489)) - `ai/rag`
-327. [360{\deg}-JEPA: Latent Prediction Is All You Need](../../ai/rag/arxiv-2612-22573.md) ([Source](https://arxiv.org/abs/2612.22573)) - `ai/rag`
-328. [ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](../../ai/rag/arxiv-2612-17848.md) ([Source](https://arxiv.org/abs/2612.17848)) - `ai/rag`
-329. [Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates](../../ai/rag/arxiv-2612-17949.md) ([Source](https://arxiv.org/abs/2612.17949)) - `ai/rag`
-330. [Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners](../../ai/rag/arxiv-2612-17541.md) ([Source](https://arxiv.org/abs/2612.17541)) - `ai/rag`
-331. [musicspace: Interactive Visualization of Music Recommendation Embedding Spaces](../../ai/rag/arxiv-2612-18630.md) ([Source](https://arxiv.org/abs/2612.18630)) - `ai/rag`
-332. [How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists](../../ai/rag/arxiv-2612-17801.md) ([Source](https://arxiv.org/abs/2612.17801)) - `ai/rag`
-333. [Beyond Task Success in Language-Conditioned Robotics](../../ai/rag/arxiv-2612-18169.md) ([Source](https://arxiv.org/abs/2612.18169)) - `ai/rag`
-334. [Evaluating LLM-Based Test Generation Under Atomic Code Changes](../../ai/rag/arxiv-2603-23443.md) ([Source](https://arxiv.org/abs/2603.23443)) - `ai/rag`
-335. [OWE-Bench: A long-horizon benchmark for measuring real-world engineering](../../ai/rag/arxiv-2611-30017.md) ([Source](https://arxiv.org/abs/2611.30017)) - `ai/rag`
-336. [ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant](../../ai/rag/arxiv-2612-20534.md) ([Source](https://arxiv.org/abs/2612.20534)) - `ai/rag`
-337. [Can Agent Memory Systems Track Evolving State?](../../ai/rag/arxiv-2608-19652.md) ([Source](https://arxiv.org/abs/2608.19652)) - `ai/rag`
-338. [Correcting Errors, Correctly: Certified Robustness for Error-Correcting Output Codes](../../ai/rag/arxiv-2612-21457.md) ([Source](https://arxiv.org/abs/2612.21457)) - `ai/rag`
-339. [Ontology-Driven Agents for Industrial Asset Operations](../../ai/rag/arxiv-2612-18004.md) ([Source](https://arxiv.org/abs/2612.18004)) - `ai/rag`
-340. [Modelling Systemic Effects of Detecting and Reclassifying Under-Triaged Patients in a Pediatric Emergency Department](../../ai/rag/arxiv-2612-17400.md) ([Source](https://arxiv.org/abs/2612.17400)) - `ai/rag`
-341. [SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection](../../ai/rag/arxiv-2612-18543.md) ([Source](https://arxiv.org/abs/2612.18543)) - `ai/rag`
-342. [FHT: Federated Hoeffding Trees for Distributed Stream Mining](../../ai/rag/arxiv-2612-18877.md) ([Source](https://arxiv.org/abs/2612.18877)) - `ai/rag`
-343. [Spectral Test-Time Adaptation for Multivariate Time Series Forecasting](../../ai/rag/arxiv-2612-18035.md) ([Source](https://arxiv.org/abs/2612.18035)) - `ai/rag`
-344. [ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning](../../ai/rag/arxiv-2612-17732.md) ([Source](https://arxiv.org/abs/2612.17732)) - `ai/rag`
-345. [FragBART: fragment-masked denoising for molecular generation with SAFE](../../ai/rag/arxiv-2612-17958.md) ([Source](https://arxiv.org/abs/2612.17958)) - `ai/rag`
-346. [Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving](../../ai/rag/arxiv-2612-19178.md) ([Source](https://arxiv.org/abs/2612.19178)) - `ai/rag`
-347. [DIET-PATE: PATE without Public In-Distribution Data for Centralized and Distributed Private Learning](../../ai/rag/arxiv-2612-17707.md) ([Source](https://arxiv.org/abs/2612.17707)) - `ai/rag`
-348. [Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](../../ai/rag/arxiv-2612-19690.md) ([Source](https://arxiv.org/abs/2612.19690)) - `ai/rag`
-349. [Rethinking XAI Evaluation: A Human-Centered Audit of Shapley Benchmarks in Tabular Risk Settings](../../ai/rag/arxiv-2604-22662.md) ([Source](https://arxiv.org/abs/2604.22662)) - `ai/rag`
-350. [PACE: Progressive Arbitration of Clicks with Evidence for Training-Free GUI Grounding](../../ai/rag/arxiv-2612-17984.md) ([Source](https://arxiv.org/abs/2612.17984)) - `ai/rag`
-351. [TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation](../../ai/rag/arxiv-2612-20941.md) ([Source](https://arxiv.org/abs/2612.20941)) - `ai/rag`
-352. [RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation](../../ai/rag/arxiv-2612-12668.md) ([Source](https://arxiv.org/abs/2612.12668)) - `ai/rag`
-353. [PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution](../../ai/rag/arxiv-2612-06903.md) ([Source](https://arxiv.org/abs/2612.06903)) - `ai/rag`
-354. [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](../../ai/rag/arxiv-2612-22462.md) ([Source](https://arxiv.org/abs/2612.22462)) - `ai/rag`
-355. [DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness](../../ai/rag/arxiv-2603-07904.md) ([Source](https://arxiv.org/abs/2603.07904)) - `ai/rag`
-356. [User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study](../../ai/rag/arxiv-2612-18750.md) ([Source](https://arxiv.org/abs/2612.18750)) - `ai/rag`
-357. [IIT Patna at "ICMI 2026 Grand Challenge on Cross-Cultural Misogynistic Meme Detection (CC-MMD)"](../../ai/rag/arxiv-2612-17797.md) ([Source](https://arxiv.org/abs/2612.17797)) - `ai/rag`
-358. [Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience](../../ai/rag/arxiv-2606-27475.md) ([Source](https://arxiv.org/abs/2606.27475)) - `ai/rag`
-359. [Survival Is Not Enough: Trigger-Specific Federated Watermarking under Robust Aggregation](../../ai/rag/arxiv-2612-22252.md) ([Source](https://arxiv.org/abs/2612.22252)) - `ai/rag`
-360. [SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems](../../ai/rag/arxiv-2612-22716.md) ([Source](https://arxiv.org/abs/2612.22716)) - `ai/rag`
-361. [A Small-Model Approach to Zero-Shot Perturbation Response Prediction](../../ai/rag/arxiv-2612-12026.md) ([Source](https://arxiv.org/abs/2612.12026)) - `ai/rag`
-362. [Geometric origin of adversarial vulnerability in deep learning](../../ai/rag/arxiv-2509-01235.md) ([Source](https://arxiv.org/abs/2509.01235)) - `ai/rag`
-363. [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](../../ai/rag/arxiv-2612-15599.md) ([Source](https://arxiv.org/abs/2612.15599)) - `ai/rag`
-364. [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets](../../ai/rag/arxiv-2612-22023.md) ([Source](https://arxiv.org/abs/2612.22023)) - `ai/rag`
-365. [Lightfoot: Graph Retrieval-Augmented Generation with Exact, Model-Free Document Deletion](../../ai/rag/arxiv-2611-11010.md) ([Source](https://arxiv.org/abs/2611.11010)) - `ai/rag`
-366. [Multiscale Graph-Spectral Kernel Learning for Small-Sample Multimodal Alzheimer's Disease Classification](../../ai/rag/arxiv-2612-18662.md) ([Source](https://arxiv.org/abs/2612.18662)) - `ai/rag`
-367. [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](../../ai/rag/arxiv-2612-06141.md) ([Source](https://arxiv.org/abs/2612.06141)) - `ai/rag`
-368. [Multi-Agent Differentiable Simulators](../../ai/rag/arxiv-2612-22657.md) ([Source](https://arxiv.org/abs/2612.22657)) - `ai/rag`
-369. [Reconstructing Corporate Climate Disclosure Scores from Public Rules and Coarse Labels](../../ai/rag/arxiv-2612-22546.md) ([Source](https://arxiv.org/abs/2612.22546)) - `ai/rag`
-370. [PPReg: Prior-Guided Photometric Registration of 3D Gaussian Splats in Low-Overlap Scenes](../../ai/rag/arxiv-2410-05044.md) ([Source](https://arxiv.org/abs/2410.05044)) - `ai/rag`
-371. [Luxical 2.0: Upgraded Lexical-Dense Embeddings](../../ai/rag/arxiv-2612-17639.md) ([Source](https://arxiv.org/abs/2612.17639)) - `ai/rag`
-372. [MaTwin: A Digital Twin with Physics-Structured Discrepancy Learning and Mat\'ern SPDE Uncertainty for Truncated CT Perfusion in Ischemic Stroke](../../ai/rag/arxiv-2612-20013.md) ([Source](https://arxiv.org/abs/2612.20013)) - `ai/rag`
-373. [ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval](../../ai/rag/arxiv-2612-17656.md) ([Source](https://arxiv.org/abs/2612.17656)) - `ai/rag`
-374. [Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal](../../ai/rag/arxiv-2612-19432.md) ([Source](https://arxiv.org/abs/2612.19432)) - `ai/rag`
-375. [Similarity Is Not Recurrence: Occupancy Routing for Continual Offline Navigation](../../ai/rag/arxiv-2612-05201.md) ([Source](https://arxiv.org/abs/2612.05201)) - `ai/rag`
-376. [Probe-Guided Reinforcement Learning for Vision-Language Models](../../ai/rag/arxiv-2612-20130.md) ([Source](https://arxiv.org/abs/2612.20130)) - `ai/rag`
-377. [EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video](../../ai/rag/arxiv-2612-20864.md) ([Source](https://arxiv.org/abs/2612.20864)) - `ai/rag`
-378. [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](../../ai/rag/arxiv-2612-19715.md) ([Source](https://arxiv.org/abs/2612.19715)) - `ai/rag`
-379. [CryoProt: A Protein Pretraining Framework with Cross-Box Interactions on Cryo-EM Density Maps](../../ai/rag/arxiv-2606-00955.md) ([Source](https://arxiv.org/abs/2606.00955)) - `ai/rag`
-380. [FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection](../../ai/rag/arxiv-2612-18093.md) ([Source](https://arxiv.org/abs/2612.18093)) - `ai/rag`
-381. [PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning](../../ai/rag/arxiv-2612-14455.md) ([Source](https://arxiv.org/abs/2612.14455)) - `ai/rag`
-382. [SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models](../../ai/rag/arxiv-2612-21571.md) ([Source](https://arxiv.org/abs/2612.21571)) - `ai/rag`
-383. [HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents](../../ai/rag/arxiv-2612-17878.md) ([Source](https://arxiv.org/abs/2612.17878)) - `ai/rag`
-384. [Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations](../../ai/rag/arxiv-2612-18704.md) ([Source](https://arxiv.org/abs/2612.18704)) - `ai/rag`
-385. [AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset](../../ai/rag/arxiv-2612-18880.md) ([Source](https://arxiv.org/abs/2612.18880)) - `ai/rag`
-386. [Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving](../../ai/rag/arxiv-2603-18897.md) ([Source](https://arxiv.org/abs/2603.18897)) - `ai/rag`
-387. [CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming](../../ai/rag/arxiv-2612-19702.md) ([Source](https://arxiv.org/abs/2612.19702)) - `ai/rag`
-388. [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](../../ai/rag/arxiv-2612-19621.md) ([Source](https://arxiv.org/abs/2612.19621)) - `ai/rag`
-389. [MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning](../../ai/rag/arxiv-2610-11727.md) ([Source](https://arxiv.org/abs/2610.11727)) - `ai/rag`
-390. [Source inversion: finding sources through internal language-model representations](../../ai/rag/arxiv-2612-19088.md) ([Source](https://arxiv.org/abs/2612.19088)) - `ai/rag`
-391. [SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding](../../ai/rag/arxiv-2612-20754.md) ([Source](https://arxiv.org/abs/2612.20754)) - `ai/rag`
-392. [REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Teaming](../../ai/rag/arxiv-2610-15513.md) ([Source](https://arxiv.org/abs/2610.15513)) - `ai/rag`
-393. [Improving X-Ray Baggage Instance Segmentation with Shared Point-Based Mask Refinement](../../ai/rag/arxiv-2611-20476.md) ([Source](https://arxiv.org/abs/2611.20476)) - `ai/rag`
-394. [Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision](../../ai/rag/arxiv-2612-19729.md) ([Source](https://arxiv.org/abs/2612.19729)) - `ai/rag`
-395. [CoVer: Collaborative Verification with Structured Editing for Aspect Sentiment Triplet Extraction](../../ai/rag/arxiv-2612-20008.md) ([Source](https://arxiv.org/abs/2612.20008)) - `ai/rag`
-396. [Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior](../../ai/rag/arxiv-2612-20160.md) ([Source](https://arxiv.org/abs/2612.20160)) - `ai/rag`
-397. [Quantitative Competency Referential Alignment for Curriculum-Labor Market Analysis](../../ai/rag/arxiv-2612-18201.md) ([Source](https://arxiv.org/abs/2612.18201)) - `ai/rag`
-398. [Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs](../../ai/rag/arxiv-2612-22527.md) ([Source](https://arxiv.org/abs/2612.22527)) - `ai/rag`
-399. [Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints](../../ai/rag/arxiv-2612-21183.md) ([Source](https://arxiv.org/abs/2612.21183)) - `ai/rag`
-400. [SuiChat-CN: A Chinese Dataset for Suicide Risk Assessment in Public Telegram Group Chats](../../ai/rag/arxiv-2612-20388.md) ([Source](https://arxiv.org/abs/2612.20388)) - `ai/rag`
-401. [Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](../../ai/rag/arxiv-2612-18876.md) ([Source](https://arxiv.org/abs/2612.18876)) - `ai/rag`
-402. [Adapting LLMs to Time Series Forecasting via Temporal Heterogeneity Modeling and Representation Alignment](../../ai/rag/arxiv-2508-07195.md) ([Source](https://arxiv.org/abs/2508.07195)) - `ai/rag`
-403. [Prediction, Symmetry, and Causal Interventions in a Tic-Tac-Toe Transformer](../../ai/rag/arxiv-2612-20090.md) ([Source](https://arxiv.org/abs/2612.20090)) - `ai/rag`
-404. [Benchmarking noisy label detection methods](../../ai/rag/arxiv-2510-16211.md) ([Source](https://arxiv.org/abs/2510.16211)) - `ai/rag`
-405. [Montage: LLM-driven Expert-in-loop Schema-Ontology Mapper](../../ai/rag/arxiv-2612-17369.md) ([Source](https://arxiv.org/abs/2612.17369)) - `ai/rag`
-406. [AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models](../../ai/rag/arxiv-2612-18411.md) ([Source](https://arxiv.org/abs/2612.18411)) - `ai/rag`
-407. [PuriDefense: Randomized Local Implicit Adversarial Purification for Defending Black-box Query-based Attacks](../../ai/rag/arxiv-2401-10586.md) ([Source](https://arxiv.org/abs/2401.10586)) - `ai/rag`
-408. [Same Beliefs, Different Policies: Learning Reusable Representations for Early Stopping in LLM Reasoning](../../ai/rag/arxiv-2610-30450.md) ([Source](https://arxiv.org/abs/2610.30450)) - `ai/rag`
-409. [Stability and Robustness of Continual Learning in Biomedical Language Models](../../ai/rag/arxiv-2603-16738.md) ([Source](https://arxiv.org/abs/2603.16738)) - `ai/rag`
-410. [LightSpec: Resilient Speculative Decoding for Scalable LLM Serving via Dynamic Scheduling](../../ai/rag/arxiv-2612-17465.md) ([Source](https://arxiv.org/abs/2612.17465)) - `ai/rag`
-411. [Audio-Maestro: Enhancing Large Audio-Language Models with Tool-Augmented Reasoning](../../ai/rag/arxiv-2510-11454.md) ([Source](https://arxiv.org/abs/2510.11454)) - `ai/rag`
-412. [Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings](../../ai/rag/arxiv-2612-17833.md) ([Source](https://arxiv.org/abs/2612.17833)) - `ai/rag`
-413. [Population Gradient Equilibrium under Distribution Drift](../../ai/rag/arxiv-2612-17612.md) ([Source](https://arxiv.org/abs/2612.17612)) - `ai/rag`
-414. [DiagChain: A Diagnostic Benchmark for Evaluating LLM Agents on Evidence-Grounded Attack Chain Reconstruction](../../ai/rag/arxiv-2608-03591.md) ([Source](https://arxiv.org/abs/2608.03591)) - `ai/rag`
-415. [CLAMPS: Trans-Dimensional Uncertainty Calibration for Contact-Rich Tasks](../../ai/rag/arxiv-2612-17805.md) ([Source](https://arxiv.org/abs/2612.17805)) - `ai/rag`
-416. [Efficient Vision-Language-Action Management and Serving for Robot Factories](../../ai/rag/arxiv-2609-12075.md) ([Source](https://arxiv.org/abs/2609.12075)) - `ai/rag`
-417. [When Stable Explanations Disagree: Disentangling Within-Model an Cross-Model Shap Feature Ranking Stability in Tabular Classification](../../ai/rag/arxiv-2612-21520.md) ([Source](https://arxiv.org/abs/2612.21520)) - `ai/rag`
-418. [How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding](../../ai/rag/arxiv-2612-18604.md) ([Source](https://arxiv.org/abs/2612.18604)) - `ai/rag`
-419. [Matilda: Engine-Agnostic Search with Human Policy Guidance](../../ai/rag/arxiv-2606-25176.md) ([Source](https://arxiv.org/abs/2606.25176)) - `ai/rag`
-420. [FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels](../../ai/rag/arxiv-2612-18687.md) ([Source](https://arxiv.org/abs/2612.18687)) - `ai/rag`
-421. [HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling](../../ai/rag/arxiv-2612-17931.md) ([Source](https://arxiv.org/abs/2612.17931)) - `ai/rag`
-422. [BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction](../../ai/rag/arxiv-2612-20542.md) ([Source](https://arxiv.org/abs/2612.20542)) - `ai/rag`
-423. [CaliDoc: Calibrated Field-Level Risk and Annotation Auditing for Document Information Extraction](../../ai/rag/arxiv-2612-17853.md) ([Source](https://arxiv.org/abs/2612.17853)) - `ai/rag`
-424. [AST: Adaptive, Seamless, and Training-Free Precise Speech Editing](../../ai/rag/arxiv-2604-16056.md) ([Source](https://arxiv.org/abs/2604.16056)) - `ai/rag`
-425. [Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments](../../ai/rag/arxiv-2612-06559.md) ([Source](https://arxiv.org/abs/2612.06559)) - `ai/rag`
-426. [CaSPECT: Causal Graph-Informed Subgroup Discovery via Directed Spectral Clustering](../../ai/rag/arxiv-2607-03364.md) ([Source](https://arxiv.org/abs/2607.03364)) - `ai/rag`
-427. [DAGent: Evaluate-then-Grow Planning for Deep Research Agents](../../ai/rag/arxiv-2609-39154.md) ([Source](https://arxiv.org/abs/2609.39154)) - `ai/rag`
-428. [dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows](../../ai/rag/arxiv-2612-22002.md) ([Source](https://arxiv.org/abs/2612.22002)) - `ai/rag`
-429. [PyroSTEF: Spatiotemporal Fusion of Multispectral Satellite Observations and Environmental Context for Wildfire Progression Forecasting](../../ai/rag/arxiv-2612-21543.md) ([Source](https://arxiv.org/abs/2612.21543)) - `ai/rag`
-430. [AI Agent Governance with Formal Verification](../../ai/rag/arxiv-2612-19882.md) ([Source](https://arxiv.org/abs/2612.19882)) - `ai/rag`
-431. [Second Opinion or Confidence Score? A Budget-Matched Test of Multi-Vendor LLM Panels for Auditing Medical Benchmark Labels](../../ai/rag/arxiv-2612-20284.md) ([Source](https://arxiv.org/abs/2612.20284)) - `ai/rag`
-432. [Blade: A Derivative-free Bayesian Inversion Method using Diffusion Priors](../../ai/rag/arxiv-2510-10968.md) ([Source](https://arxiv.org/abs/2510.10968)) - `ai/rag`
-433. [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](../../ai/rag/arxiv-2612-18401.md) ([Source](https://arxiv.org/abs/2612.18401)) - `ai/rag`
-434. [Identifiability Limits and Native Signal Preservation inPhysics-Based Pre-Contrast MRI Synthesis](../../ai/rag/arxiv-2612-18309.md) ([Source](https://arxiv.org/abs/2612.18309)) - `ai/rag`
-435. [One, Two, Too Many: Evaluating Spatial Object Counts in Recent Text-to-Image Diffusion Models](../../ai/rag/arxiv-2612-21854.md) ([Source](https://arxiv.org/abs/2612.21854)) - `ai/rag`
-436. [A Negative-Control Protocol for Clinical EEG Foundation-Model Benchmarks: Dataset Identity and External-Cohort Stress Testing](../../ai/rag/arxiv-2607-24519.md) ([Source](https://arxiv.org/abs/2607.24519)) - `ai/rag`
-437. [Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents](../../ai/rag/arxiv-2612-20734.md) ([Source](https://arxiv.org/abs/2612.20734)) - `ai/rag`
-438. [Multi-agent Scaling Across Disjunctive and Compensatory Tasks](../../ai/rag/arxiv-2609-31563.md) ([Source](https://arxiv.org/abs/2609.31563)) - `ai/rag`
-439. [Codec-Gauge: Learning Compression-Friendly Gauges for Transformer KV Caches](../../ai/rag/arxiv-2607-20538.md) ([Source](https://arxiv.org/abs/2607.20538)) - `ai/rag`
-440. [StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting](../../ai/rag/arxiv-2612-05243.md) ([Source](https://arxiv.org/abs/2612.05243)) - `ai/rag`
-441. [A Machine Learning Post-processor to Mitigate Displacement Errors in Ensemble Quantitative Precipitation Forecasts](../../ai/rag/arxiv-2612-17418.md) ([Source](https://arxiv.org/abs/2612.17418)) - `ai/rag`
-442. [Rectified Looped Transformer](../../ai/rag/arxiv-2611-16265.md) ([Source](https://arxiv.org/abs/2611.16265)) - `ai/rag`
-443. [QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification](../../ai/rag/arxiv-2611-36857.md) ([Source](https://arxiv.org/abs/2611.36857)) - `ai/rag`
-444. [Differentially Private Preference Data Synthesis for Large Language Model Alignment](../../ai/rag/arxiv-2605-30808.md) ([Source](https://arxiv.org/abs/2605.30808)) - `ai/rag`
-445. [Dynamic Bottleneck for Robust Self-Supervised Exploration](../../ai/rag/arxiv-2110-10735.md) ([Source](https://arxiv.org/abs/2110.10735)) - `ai/rag`
-446. [SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](../../ai/rag/arxiv-2612-21562.md) ([Source](https://arxiv.org/abs/2612.21562)) - `ai/rag`
-447. [False-Green-Aware AI Triage for Pedestrian Head-Protection CAE in Early Vehicle Design](../../ai/rag/arxiv-2612-13080.md) ([Source](https://arxiv.org/abs/2612.13080)) - `ai/rag`
-448. [The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation](../../ai/rag/arxiv-2612-17438.md) ([Source](https://arxiv.org/abs/2612.17438)) - `ai/rag`
-449. [One Detector Can Catch Them All: Unified On-device AI Audio Detection](../../ai/rag/arxiv-2612-19189.md) ([Source](https://arxiv.org/abs/2612.19189)) - `ai/rag`
-450. [Spectral Mixture Bayesian Optimization for Heterogeneous Mixed-Variable Experimental Design](../../ai/rag/arxiv-2505-17393.md) ([Source](https://arxiv.org/abs/2505.17393)) - `ai/rag`
-451. [R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution](../../ai/rag/arxiv-2612-18709.md) ([Source](https://arxiv.org/abs/2612.18709)) - `ai/rag`
-452. [From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing](../../ai/rag/arxiv-2612-21797.md) ([Source](https://arxiv.org/abs/2612.21797)) - `ai/rag`
-453. [Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets](../../ai/rag/arxiv-2606-18698.md) ([Source](https://arxiv.org/abs/2606.18698)) - `ai/rag`
-454. [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](../../ai/rag/arxiv-2612-18163.md) ([Source](https://arxiv.org/abs/2612.18163)) - `ai/rag`
-455. [Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance](../../ai/rag/arxiv-2612-09200.md) ([Source](https://arxiv.org/abs/2612.09200)) - `ai/rag`
-456. [Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference](../../ai/rag/arxiv-2612-18185.md) ([Source](https://arxiv.org/abs/2612.18185)) - `ai/rag`
-457. [IHBench: Evaluating Post-Interruption Recovery in Voice Agents with Structured Workflows](../../ai/rag/arxiv-2606-19595.md) ([Source](https://arxiv.org/abs/2606.19595)) - `ai/rag`
-458. [Thanks for Failing: Better Test-Time Search from Wrong Attempts](../../ai/rag/arxiv-2612-21487.md) ([Source](https://arxiv.org/abs/2612.21487)) - `ai/rag`
-459. [Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](../../ai/rag/arxiv-2612-21492.md) ([Source](https://arxiv.org/abs/2612.21492)) - `ai/rag`
-460. [MetaEnv: Scaling World Complexity in Tool Environment Synthesis](../../ai/rag/arxiv-2612-17495.md) ([Source](https://arxiv.org/abs/2612.17495)) - `ai/rag`
-461. [SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes](../../ai/rag/arxiv-2612-16913.md) ([Source](https://arxiv.org/abs/2612.16913)) - `ai/rag`
-462. [SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions](../../ai/rag/arxiv-2612-17741.md) ([Source](https://arxiv.org/abs/2612.17741)) - `ai/rag`
-463. [Count what repeats, spell what is rare: memories filled by counting mostly recall seen text](../../ai/rag/arxiv-2612-08392.md) ([Source](https://arxiv.org/abs/2612.08392)) - `ai/rag`
-464. [Interpretable Machine Learning in Physics: A Review](../../ai/rag/arxiv-2503-23616.md) ([Source](https://arxiv.org/abs/2503.23616)) - `ai/rag`
-465. [Cross-Regional Grapevine Cold Hardiness Prediction via Learned Multimodal Latent Representations](../../ai/rag/arxiv-2608-31097.md) ([Source](https://arxiv.org/abs/2608.31097)) - `ai/rag`
-466. [Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces](../../ai/rag/arxiv-2612-21597.md) ([Source](https://arxiv.org/abs/2612.21597)) - `ai/rag`
-467. [Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](../../ai/rag/arxiv-2607-24354.md) ([Source](https://arxiv.org/abs/2607.24354)) - `ai/rag`
-468. [Fast Fourier Transform-Based Denoising and Unsupervised Geological Interpretation of Well Logs: Stratigraphic and Facies Characterisation in Well C, Offshore Keta Basin](../../ai/rag/arxiv-2612-19302.md) ([Source](https://arxiv.org/abs/2612.19302)) - `ai/rag`
-469. [When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization](../../ai/rag/arxiv-2612-19334.md) ([Source](https://arxiv.org/abs/2612.19334)) - `ai/rag`
-470. [MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning](../../ai/rag/arxiv-2602-03164.md) ([Source](https://arxiv.org/abs/2602.03164)) - `ai/rag`
-471. [Corrector-Based Diffusion Posterior Sampling](../../ai/rag/arxiv-2612-18747.md) ([Source](https://arxiv.org/abs/2612.18747)) - `ai/rag`
-472. [ImIBR: Inter-modal Information Bottleneck Reconstruction Framework for Robust Multimodal Learning with Incomplete Modalities](../../ai/rag/arxiv-2612-18843.md) ([Source](https://arxiv.org/abs/2612.18843)) - `ai/rag`
-473. [Towards 360$^\circ$ Embodied UAV Tracking Without Turning](../../ai/rag/arxiv-2611-33934.md) ([Source](https://arxiv.org/abs/2611.33934)) - `ai/rag`
-474. [Gradient-Guided Smoothing for LLM Safety Defense](../../ai/rag/arxiv-2612-22423.md) ([Source](https://arxiv.org/abs/2612.22423)) - `ai/rag`
-475. [PhaseFormer+: A Unified Phase-Aligned View of Periodicity and Trend for Efficient Time-Series Forecasting](../../ai/rag/arxiv-2612-21699.md) ([Source](https://arxiv.org/abs/2612.21699)) - `ai/rag`
-476. [The Promises and Perils of Numerical Readouts for Language Model Forecasters](../../ai/rag/arxiv-2612-19335.md) ([Source](https://arxiv.org/abs/2612.19335)) - `ai/rag`
-477. [Last-Iterate Central Limit Theorems for Stochastic Extragradient with Variable Stepsize Scaling in Bilinear Saddle-Point Optimization](../../ai/rag/arxiv-2612-18494.md) ([Source](https://arxiv.org/abs/2612.18494)) - `ai/rag`
-478. [Penumbra: Physics-Constrained Retrieval of XCO2 from OCO-2 Spectra Beyond the Cloud Screen](../../ai/rag/arxiv-2611-40546.md) ([Source](https://arxiv.org/abs/2611.40546)) - `ai/rag`
-479. [Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp](../../ai/rag/arxiv-2612-21445.md) ([Source](https://arxiv.org/abs/2612.21445)) - `ai/rag`
-480. [Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards](../../ai/rag/arxiv-2612-18356.md) ([Source](https://arxiv.org/abs/2612.18356)) - `ai/rag`
-481. [Localized Uncertainty in LLM-Generated Code: Hidden-State Signals for Hallucination Detection](../../ai/rag/arxiv-2612-17685.md) ([Source](https://arxiv.org/abs/2612.17685)) - `ai/rag`
-482. [AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems](../../ai/rag/arxiv-2612-22073.md) ([Source](https://arxiv.org/abs/2612.22073)) - `ai/rag`
-483. [Subtext: Condensing and Serving Knowledge for Data Agents at Tencent WeData](../../ai/rag/arxiv-2612-21432.md) ([Source](https://arxiv.org/abs/2612.21432)) - `ai/rag`
-484. [Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization](../../ai/rag/arxiv-2612-22803.md) ([Source](https://arxiv.org/abs/2612.22803)) - `ai/rag`
-485. [The Scar of RL: Membership Inference Attack for Reasoning Models](../../ai/rag/arxiv-2612-18954.md) ([Source](https://arxiv.org/abs/2612.18954)) - `ai/rag`
-486. [When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials](../../ai/rag/arxiv-2612-22219.md) ([Source](https://arxiv.org/abs/2612.22219)) - `ai/rag`
-487. [Alternating Abduction and Planning over Temporal Dynamic Knowledge Graphs](../../ai/rag/arxiv-2607-27287.md) ([Source](https://arxiv.org/abs/2607.27287)) - `ai/rag`
-488. [Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift](../../ai/rag/arxiv-2612-18771.md) ([Source](https://arxiv.org/abs/2612.18771)) - `ai/rag`
-489. [Policy-Governed Progressive Autonomy for Vision Agents](../../ai/rag/arxiv-2612-17843.md) ([Source](https://arxiv.org/abs/2612.17843)) - `ai/rag`
-490. [AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63](../../ai/rag/arxiv-2612-18456.md) ([Source](https://arxiv.org/abs/2612.18456)) - `ai/rag`
-491. [GraRe: Grasp Candidate Re-Ranking for Frozen 6-DoF Grasp Detectors](../../ai/rag/arxiv-2608-00946.md) ([Source](https://arxiv.org/abs/2608.00946)) - `ai/rag`
-492. [InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?](../../ai/rag/arxiv-2612-20437.md) ([Source](https://arxiv.org/abs/2612.20437)) - `ai/rag`
-493. [LoRA Rank Allocation from a Searched Mixture of Three Layer Signals Gives No Gain over Uniform Rank: A Controlled Study](../../ai/rag/arxiv-2612-18087.md) ([Source](https://arxiv.org/abs/2612.18087)) - `ai/rag`
-494. [Personalized Visual Representation Alignment for Generative Multimodal Recommendation](../../ai/rag/arxiv-2612-21787.md) ([Source](https://arxiv.org/abs/2612.21787)) - `ai/rag`
-495. [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](../../ai/rag/arxiv-2612-21282.md) ([Source](https://arxiv.org/abs/2612.21282)) - `ai/rag`
-496. [How Ground Truth Shapes Retrieval Scores: Evidence-Aware Evaluation of a Retrieval-Augmented Generation System for Breast Lesions](../../ai/rag/arxiv-2610-31606.md) ([Source](https://arxiv.org/abs/2610.31606)) - `ai/rag`
-497. [Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls](../../ai/rag/arxiv-2612-22175.md) ([Source](https://arxiv.org/abs/2612.22175)) - `ai/rag`
-498. [Premix: Towards Optimal Caching for Hybrid LLM Serving](../../ai/rag/arxiv-2612-17776.md) ([Source](https://arxiv.org/abs/2612.17776)) - `ai/rag`
-499. [Candidate Retention for Abductive Learning](../../ai/rag/arxiv-2609-39561.md) ([Source](https://arxiv.org/abs/2609.39561)) - `ai/rag`
-500. [DOG-DPO:Dynamic Optimization in Geometry for Safety Alignment](../../ai/rag/arxiv-2606-07678.md) ([Source](https://arxiv.org/abs/2606.07678)) - `ai/rag`
-501. [How Much Do Structural Tools Help Small Coding Agents? A Placebo-Controlled Scale Study of Code Localization](../../ai/rag/arxiv-2610-33958.md) ([Source](https://arxiv.org/abs/2610.33958)) - `ai/rag`
-502. [Whadro: Weather-Uncertainty-Aware, Hotel-Anchored Dynamic Route Optimization for One-Day Tourist Itineraries](../../ai/rag/arxiv-2612-21082.md) ([Source](https://arxiv.org/abs/2612.21082)) - `ai/rag`
-503. [Automated Off-Policy Estimator Selection via Supervised Learning](../../ai/rag/arxiv-2406-18022.md) ([Source](https://arxiv.org/abs/2406.18022)) - `ai/rag`
-504. [Identity Lives in the Task Outputs: Measuring Re-identification Risk in Multitask Face and Body Embeddings](../../ai/rag/arxiv-2612-19637.md) ([Source](https://arxiv.org/abs/2612.19637)) - `ai/rag`
-505. [TrustJev: Separating Policy Authority from Untrusted Evidence in LLM-Based Decisions](../../ai/rag/arxiv-2610-34826.md) ([Source](https://arxiv.org/abs/2610.34826)) - `ai/rag`
-506. [Accelerating Neural Network Training with Augmented Koopman Dynamics](../../ai/rag/arxiv-2612-18399.md) ([Source](https://arxiv.org/abs/2612.18399)) - `ai/rag`
-507. [No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference](../../ai/rag/arxiv-2612-18018.md) ([Source](https://arxiv.org/abs/2612.18018)) - `ai/rag`
-508. [Drought-Responsive Gene Regulation Prediction in Multi-Variety Rice Using Promoter Motif Counts and Biological Context Embeddings](../../ai/rag/arxiv-2612-18528.md) ([Source](https://arxiv.org/abs/2612.18528)) - `ai/rag`
-509. [TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection](../../ai/rag/arxiv-2612-18922.md) ([Source](https://arxiv.org/abs/2612.18922)) - `ai/rag`
-510. [Sharp Nucleus Probability Bounds: Algorithms, Hardness, and Certified LLM Sampling](../../ai/rag/arxiv-2612-18824.md) ([Source](https://arxiv.org/abs/2612.18824)) - `ai/rag`
-511. [Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control](../../ai/rag/arxiv-2612-20225.md) ([Source](https://arxiv.org/abs/2612.20225)) - `ai/rag`
-512. [An End-to-End "Perception-Decision" UAV Penetration Strategy Network Based on a Depth Camera](../../ai/rag/arxiv-2612-17379.md) ([Source](https://arxiv.org/abs/2612.17379)) - `ai/rag`
-513. [UFST: Uncertainty-Guided View Fusion via Evidential Routing for Spatial Domain Identification](../../ai/rag/arxiv-2612-18600.md) ([Source](https://arxiv.org/abs/2612.18600)) - `ai/rag`
-514. [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architecture](../../ai/rag/arxiv-2611-37751.md) ([Source](https://arxiv.org/abs/2611.37751)) - `ai/rag`
-515. [TEXAS: Task-Expert-Aware Supervision for Downstream Mixture-of-Experts LLM Adaptation](../../ai/rag/arxiv-2608-06396.md) ([Source](https://arxiv.org/abs/2608.06396)) - `ai/rag`
-516. [RuleReveal: Deployment-Aware Diagnostic Benchmarks for Decision Agents](../../ai/rag/arxiv-2612-22586.md) ([Source](https://arxiv.org/abs/2612.22586)) - `ai/rag`
-517. [From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems](../../ai/rag/arxiv-2612-17804.md) ([Source](https://arxiv.org/abs/2612.17804)) - `ai/rag`
-518. [Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery](../../ai/rag/arxiv-2612-19223.md) ([Source](https://arxiv.org/abs/2612.19223)) - `ai/rag`
-519. [PMD: Plan Memory Diffuser for Preference Offline Planning](../../ai/rag/arxiv-2612-22278.md) ([Source](https://arxiv.org/abs/2612.22278)) - `ai/rag`
-520. [The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](../../ai/rag/arxiv-2612-17722.md) ([Source](https://arxiv.org/abs/2612.17722)) - `ai/rag`
-521. [Beyond Arithmetic Averaging: Comparator-Aware Evaluation of Adaptive Routing for Wearable Heart-Rate Estimation](../../ai/rag/arxiv-2612-18566.md) ([Source](https://arxiv.org/abs/2612.18566)) - `ai/rag`
-522. [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](../../ai/rag/arxiv-2612-22935.md) ([Source](https://arxiv.org/abs/2612.22935)) - `ai/rag`
-523. [Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR](../../ai/rag/arxiv-2612-22677.md) ([Source](https://arxiv.org/abs/2612.22677)) - `ai/rag`
-524. [A BIT-TOKEN Theory of Artificial Intelligence](../../ai/rag/arxiv-2612-19100.md) ([Source](https://arxiv.org/abs/2612.19100)) - `ai/rag`
-525. [AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation](../../ai/rag/arxiv-2612-18712.md) ([Source](https://arxiv.org/abs/2612.18712)) - `ai/rag`
-526. [GLSense: Continual WiFi Sensing under Activity and Domain Changes](../../ai/rag/arxiv-2612-17504.md) ([Source](https://arxiv.org/abs/2612.17504)) - `ai/rag`
-527. [A Galois-Inspired Box Geometry for Ordered Semantic Relation](../../ai/rag/arxiv-2612-18548.md) ([Source](https://arxiv.org/abs/2612.18548)) - `ai/rag`
-528. [Beyond Uniform Rewards: Shaping Margins at Decision Boundaries for Group Relative Policy Optimization](../../ai/rag/arxiv-2612-20757.md) ([Source](https://arxiv.org/abs/2612.20757)) - `ai/rag`
-529. [JoLI: Boosting Driving World Models with LiDAR Supervision](../../ai/rag/arxiv-2612-17126.md) ([Source](https://arxiv.org/abs/2612.17126)) - `ai/rag`
-530. [Medical vision-language models keep reporting lesions that have been erased from the image](../../ai/rag/arxiv-2611-13006.md) ([Source](https://arxiv.org/abs/2611.13006)) - `ai/rag`
-531. [P$^3$GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs](../../ai/rag/arxiv-2612-20711.md) ([Source](https://arxiv.org/abs/2612.20711)) - `ai/rag`
-532. [RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation](../../ai/rag/arxiv-2612-22478.md) ([Source](https://arxiv.org/abs/2612.22478)) - `ai/rag`
-533. [Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting](../../ai/rag/arxiv-2612-18347.md) ([Source](https://arxiv.org/abs/2612.18347)) - `ai/rag`
-534. [CLIP-PING: Lightweight CLIP Models with Proximus Intrinsic Neighbors Guidance for Resource-Constrained Vision-Language Systems](../../ai/rag/arxiv-2412-03871.md) ([Source](https://arxiv.org/abs/2412.03871)) - `ai/rag`
-535. [Not All Tokens Are Created Equal: Query-Efficient Jailbreak Fuzzing for LLMs](../../ai/rag/arxiv-2603-23269.md) ([Source](https://arxiv.org/abs/2603.23269)) - `ai/rag`
-536. [MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data](../../ai/rag/arxiv-2612-21660.md) ([Source](https://arxiv.org/abs/2612.21660)) - `ai/rag`
-537. [Neural Network Acceleration on MPSoC board: Integrating SLAC's SNL and Auto-SNL](../../ai/rag/arxiv-2508-21739.md) ([Source](https://arxiv.org/abs/2508.21739)) - `ai/rag`
-538. [Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark](../../ai/rag/arxiv-2505-17512.md) ([Source](https://arxiv.org/abs/2505.17512)) - `ai/rag`
-539. [Kernel Dispersing Diffusion Sampling](../../ai/rag/arxiv-2612-18414.md) ([Source](https://arxiv.org/abs/2612.18414)) - `ai/rag`
-540. [Abstract What Varies, Reuse Longer Patterns: Efficient Offline Chain-of-Thought Compression](../../ai/rag/arxiv-2611-27710.md) ([Source](https://arxiv.org/abs/2611.27710)) - `ai/rag`
-541. [Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning](../../ai/rag/arxiv-2612-19048.md) ([Source](https://arxiv.org/abs/2612.19048)) - `ai/rag`
-542. [MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Sparsity](../../ai/rag/arxiv-2607-00760.md) ([Source](https://arxiv.org/abs/2607.00760)) - `ai/rag`
-543. [Benchmarking Multilingual Document Understanding in Vision-Language Models](../../ai/rag/arxiv-2611-14758.md) ([Source](https://arxiv.org/abs/2611.14758)) - `ai/rag`
-544. [Trajectory-Level Physics-Informed Uncertainty Quantification](../../ai/rag/arxiv-2612-18045.md) ([Source](https://arxiv.org/abs/2612.18045)) - `ai/rag`
-545. [PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection](../../ai/rag/arxiv-2612-18552.md) ([Source](https://arxiv.org/abs/2612.18552)) - `ai/rag`
-546. [The Fabric of Opinion: How Interdependent Attitudes Constrain Worldviews, Predict Behavior, and Evolve Over Time](../../ai/rag/arxiv-2612-17401.md) ([Source](https://arxiv.org/abs/2612.17401)) - `ai/rag`
-547. [LAST: Leveraging Tools as Hints to Enhance Spatial Reasoning for Multimodal Large Language Models](../../ai/rag/arxiv-2604-09712.md) ([Source](https://arxiv.org/abs/2604.09712)) - `ai/rag`
-548. [Reasoning and learning about injected concepts in language models](../../ai/rag/arxiv-2612-17471.md) ([Source](https://arxiv.org/abs/2612.17471)) - `ai/rag`
-549. [Understanding Persuasive Interactions between Generative Social Agents and Humans: The Knowledge-based Persuasion Model (KPM)](../../ai/rag/arxiv-2602-11483.md) ([Source](https://arxiv.org/abs/2602.11483)) - `ai/rag`
-550. [Learning Monitorable Specifications for Early Failure Detection via Robustness-Guided Memetic Search](../../ai/rag/arxiv-2612-18518.md) ([Source](https://arxiv.org/abs/2612.18518)) - `ai/rag`
-551. [Recovering Affective Signals in Baroque Opera: A Comparative Evaluation of Human and LLM Annotation](../../ai/rag/arxiv-2612-17787.md) ([Source](https://arxiv.org/abs/2612.17787)) - `ai/rag`
-552. [When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection](../../ai/rag/arxiv-2612-17477.md) ([Source](https://arxiv.org/abs/2612.17477)) - `ai/rag`
-553. [GREAT-EER: Graph Edge Attention Network for Emergency Evacuation Responses](../../ai/rag/arxiv-2602-14676.md) ([Source](https://arxiv.org/abs/2602.14676)) - `ai/rag`
-554. [A Generalizable Cell Segmentation Foundation Model Enables Cell-resolved Profiling across Microscopy Modalities](../../ai/rag/arxiv-2612-19181.md) ([Source](https://arxiv.org/abs/2612.19181)) - `ai/rag`
-555. [TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators](../../ai/rag/arxiv-2612-18973.md) ([Source](https://arxiv.org/abs/2612.18973)) - `ai/rag`
-556. [Conceptualizing the Conditions for Generative AI to Learn Implicit Knowledge -- Using the Example of Vibe Coding and Debugging](../../ai/rag/arxiv-2612-19055.md) ([Source](https://arxiv.org/abs/2612.19055)) - `ai/rag`
-557. [Personalising language embeddings reveals structured individual differences in how humans represent meaning](../../ai/rag/arxiv-2612-18258.md) ([Source](https://arxiv.org/abs/2612.18258)) - `ai/rag`
-558. [Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks](../../ai/rag/arxiv-2612-19277.md) ([Source](https://arxiv.org/abs/2612.19277)) - `ai/rag`
-559. [Standards-Guided Agentic AI for Work-Zone Inspection Using Connected Vehicle Data](../../ai/rag/arxiv-2612-20481.md) ([Source](https://arxiv.org/abs/2612.20481)) - `ai/rag`
-560. [PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems](../../ai/rag/arxiv-2612-17799.md) ([Source](https://arxiv.org/abs/2612.17799)) - `ai/rag`
-561. [Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression](../../ai/rag/arxiv-2612-18227.md) ([Source](https://arxiv.org/abs/2612.18227)) - `ai/rag`
-562. [DevPilot: Operation Recommendation for IoT Devices in a Smart Home Platform](../../ai/rag/arxiv-2511-14227.md) ([Source](https://arxiv.org/abs/2511.14227)) - `ai/rag`
-563. [MemoryPSI: Rethinking Capacity in Lightweight 3D Medical Image Segmentation](../../ai/rag/arxiv-2612-14732.md) ([Source](https://arxiv.org/abs/2612.14732)) - `ai/rag`
-564. [A Generalized Tikhonov Layer for Interpretable-by-design Graph Neural Networks](../../ai/rag/arxiv-2605-28578.md) ([Source](https://arxiv.org/abs/2605.28578)) - `ai/rag`
-565. [Do "True" and "False" Add Up to One? Complement Consistency in LLM-Agent Opinion Simulations](../../ai/rag/arxiv-2610-32874.md) ([Source](https://arxiv.org/abs/2610.32874)) - `ai/rag`
-566. [TranSMT: Joint Semantic Reasoning for String Transformation Constraints](../../ai/rag/arxiv-2612-09621.md) ([Source](https://arxiv.org/abs/2612.09621)) - `ai/rag`
-567. [Feature Space Decoupling and Calibration Re-weighting for Cold-Start Exemplar-Free Class-Incremental Learning](../../ai/rag/arxiv-2612-21668.md) ([Source](https://arxiv.org/abs/2612.21668)) - `ai/rag`
-568. [Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models](../../ai/rag/arxiv-2612-12373.md) ([Source](https://arxiv.org/abs/2612.12373)) - `ai/rag`
-569. [EO-DINO: Self-Distillation with No Labels for Earth Observation](../../ai/rag/arxiv-2612-18500.md) ([Source](https://arxiv.org/abs/2612.18500)) - `ai/rag`
-570. [Config2Weights: Generating LLM Initializations from Architecture Configurations](../../ai/rag/arxiv-2612-18451.md) ([Source](https://arxiv.org/abs/2612.18451)) - `ai/rag`
-571. [Real-Time VLAs with World Model Foresight](../../ai/rag/arxiv-2612-17132.md) ([Source](https://arxiv.org/abs/2612.17132)) - `ai/rag`
-572. [Pista: Path-Preserving Steering of Spreadsheet Agents](../../ai/rag/arxiv-2604-20070.md) ([Source](https://arxiv.org/abs/2604.20070)) - `ai/rag`
-573. [Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting](../../ai/rag/arxiv-2612-18959.md) ([Source](https://arxiv.org/abs/2612.18959)) - `ai/rag`
-574. [Demographic-Preserving Face Obfuscation via Constrained Latent Editing](../../ai/rag/arxiv-2612-17895.md) ([Source](https://arxiv.org/abs/2612.17895)) - `ai/rag`
-575. [MANTA: Multi-Agent Network Topology Adaptation for Self-Evolving Multi-Agent Systems](../../ai/rag/arxiv-2607-28527.md) ([Source](https://arxiv.org/abs/2607.28527)) - `ai/rag`
-576. [READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models](../../ai/rag/arxiv-2612-17785.md) ([Source](https://arxiv.org/abs/2612.17785)) - `ai/rag`
-577. [Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards](../../ai/rag/arxiv-2612-17422.md) ([Source](https://arxiv.org/abs/2612.17422)) - `ai/rag`
-578. [Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding](../../ai/rag/arxiv-2612-21852.md) ([Source](https://arxiv.org/abs/2612.21852)) - `ai/rag`
-579. [OFM: A Foundation Model for Black-Box Optimization](../../ai/rag/arxiv-2612-21514.md) ([Source](https://arxiv.org/abs/2612.21514)) - `ai/rag`
-580. [Beware of GeeksBearing Gifts: Building True EU Frontier AI Sovereignty](../../ai/rag/arxiv-2606-07536.md) ([Source](https://arxiv.org/abs/2606.07536)) - `ai/rag`
-581. [Benchmarking Agentic Protein Design across Model Development and Candidate Screening](../../ai/rag/arxiv-2612-18048.md) ([Source](https://arxiv.org/abs/2612.18048)) - `ai/rag`
-582. [BioLT: Streaming Biosignal Modeling](../../ai/rag/arxiv-2612-19056.md) ([Source](https://arxiv.org/abs/2612.19056)) - `ai/rag`
-583. [When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode](../../ai/rag/arxiv-2612-19407.md) ([Source](https://arxiv.org/abs/2612.19407)) - `ai/rag`
-584. [Toward Distributionally Robust Decision-Focused Learning](../../ai/rag/arxiv-2612-18873.md) ([Source](https://arxiv.org/abs/2612.18873)) - `ai/rag`
-585. [What Can Machine Learning Learn About Bitcoin's Next-Day Direction?](../../ai/rag/arxiv-2612-18797.md) ([Source](https://arxiv.org/abs/2612.18797)) - `ai/rag`
-586. [Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents](../../ai/rag/arxiv-2612-18117.md) ([Source](https://arxiv.org/abs/2612.18117)) - `ai/rag`
-587. [Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space](../../ai/rag/arxiv-2612-07173.md) ([Source](https://arxiv.org/abs/2612.07173)) - `ai/rag`
-588. [Consist-Retinex: One-Step Noise-Emphasized Consistency Training Accelerates High-Quality Retinex Enhancement](../../ai/rag/arxiv-2512-08982.md) ([Source](https://arxiv.org/abs/2512.08982)) - `ai/rag`
-589. [Your VLM Knows the Objects It Won't Mention: Recovering Omission in a Single Pass while Reducing Hallucination](../../ai/rag/arxiv-2608-21819.md) ([Source](https://arxiv.org/abs/2608.21819)) - `ai/rag`
-590. [DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks](../../ai/rag/arxiv-2612-17467.md) ([Source](https://arxiv.org/abs/2612.17467)) - `ai/rag`
-591. [IIT Patna at "ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures"](../../ai/rag/arxiv-2612-17751.md) ([Source](https://arxiv.org/abs/2612.17751)) - `ai/rag`
-592. [NDGCNet: A Unified Deep Framework for Cross-Type ncRNA-Drug Resistance Association Prediction](../../ai/rag/arxiv-2612-20389.md) ([Source](https://arxiv.org/abs/2612.20389)) - `ai/rag`
-593. [Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models](../../ai/rag/arxiv-2612-18001.md) ([Source](https://arxiv.org/abs/2612.18001)) - `ai/rag`
-594. [Operational HPC lessons learnt training the Tessera geospatial foundation model series](../../ai/rag/arxiv-2612-17421.md) ([Source](https://arxiv.org/abs/2612.17421)) - `ai/rag`
-595. [The Sim-to-Real Gap in MRS Quantification: Phantom Validation of Simulation-Trained Networks for GABA](../../ai/rag/arxiv-2602-20289.md) ([Source](https://arxiv.org/abs/2602.20289)) - `ai/rag`
-596. [When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation](../../ai/rag/arxiv-2612-19153.md) ([Source](https://arxiv.org/abs/2612.19153)) - `ai/rag`
-597. [LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture](../../ai/rag/arxiv-2609-16730.md) ([Source](https://arxiv.org/abs/2609.16730)) - `ai/rag`
-598. [Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code](../../ai/rag/arxiv-2612-19722.md) ([Source](https://arxiv.org/abs/2612.19722)) - `ai/rag`
-599. [EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models](../../ai/rag/arxiv-2510-03760.md) ([Source](https://arxiv.org/abs/2510.03760)) - `ai/rag`
-600. [Learning Inference Clocks for Finite-Step Generative ODEs](../../ai/rag/arxiv-2612-18839.md) ([Source](https://arxiv.org/abs/2612.18839)) - `ai/rag`
-601. [EEG-VID: Task-Guided Latent Predictive Pretraining for EEG Decoding and Assistive Target Selection](../../ai/rag/arxiv-2609-00566.md) ([Source](https://arxiv.org/abs/2609.00566)) - `ai/rag`
-602. [Consolidating Specialized Drafters for Multi-Domain Speculative Decoding](../../ai/rag/arxiv-2612-19412.md) ([Source](https://arxiv.org/abs/2612.19412)) - `ai/rag`
-603. [DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models](../../ai/rag/arxiv-2612-18252.md) ([Source](https://arxiv.org/abs/2612.18252)) - `ai/rag`
-604. [SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models](../../ai/rag/arxiv-2612-18674.md) ([Source](https://arxiv.org/abs/2612.18674)) - `ai/rag`
-605. [SCOPE: Prompt Evolution for Enhancing Agent Effectiveness](../../ai/rag/arxiv-2512-15374.md) ([Source](https://arxiv.org/abs/2512.15374)) - `ai/rag`
-606. [Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative](../../ai/rag/arxiv-2612-22913.md) ([Source](https://arxiv.org/abs/2612.22913)) - `ai/rag`
-607. [Beyond Concatenation: Cross-Modal Attention with Gated Fusion and Transformer Encoders for Urdu Multimodal Hate Speech Detection](../../ai/rag/arxiv-2612-21877.md) ([Source](https://arxiv.org/abs/2612.21877)) - `ai/rag`
-608. [Diagnosing and Mitigating Uneven Response-Space Recovery in Yeast Gene-Deletion Phenotype Prediction](../../ai/rag/arxiv-2612-17759.md) ([Source](https://arxiv.org/abs/2612.17759)) - `ai/rag`
-609. [Diagnose, Recover, Certify: Task Readiness under Hidden Dynamics Changes](../../ai/rag/arxiv-2609-20304.md) ([Source](https://arxiv.org/abs/2609.20304)) - `ai/rag`
-610. [Packora: Systematic Design for Generative Molecular Crystal Structure Prediction](../../ai/rag/arxiv-2608-26962.md) ([Source](https://arxiv.org/abs/2608.26962)) - `ai/rag`
-611. [The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs](../../ai/rag/arxiv-2612-19047.md) ([Source](https://arxiv.org/abs/2612.19047)) - `ai/rag`
-612. [InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?](../../ai/rag/arxiv-2610-36589.md) ([Source](https://arxiv.org/abs/2610.36589)) - `ai/rag`
-613. [Progress- and Reliability-Oriented Group Policy Optimization for Agentic Reinforcement Learning](../../ai/rag/arxiv-2607-04242.md) ([Source](https://arxiv.org/abs/2607.04242)) - `ai/rag`
-614. [Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions](../../ai/rag/arxiv-2610-37624.md) ([Source](https://arxiv.org/abs/2610.37624)) - `ai/rag`
-615. [Pipette: An Embodied Simulation Platform, Benchmark, and Data-Efficient Augmentation Framework for Wet-Lab Robotics](../../ai/rag/arxiv-2606-12936.md) ([Source](https://arxiv.org/abs/2606.12936)) - `ai/rag`
-616. [Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs](../../ai/rag/arxiv-2611-28349.md) ([Source](https://arxiv.org/abs/2611.28349)) - `ai/rag`
-617. [Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference](../../ai/rag/arxiv-2612-21497.md) ([Source](https://arxiv.org/abs/2612.21497)) - `ai/rag`
-618. [Sand-shale Lithofacies Characterization with Machine Learning Using Well-logs and Seismic Post-Stack Attributes: Application to an underground thermal energy system in Utrecht](../../ai/rag/arxiv-2612-19362.md) ([Source](https://arxiv.org/abs/2612.19362)) - `ai/rag`
-619. [Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy](../../ai/rag/arxiv-2612-17505.md) ([Source](https://arxiv.org/abs/2612.17505)) - `ai/rag`
-620. [TRACS: Combining LLM-Generated Plan Trajectories with Classical Search for Numeric Planning](../../ai/rag/arxiv-2612-21833.md) ([Source](https://arxiv.org/abs/2612.21833)) - `ai/rag`
-621. [OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants](../../ai/rag/arxiv-2612-17453.md) ([Source](https://arxiv.org/abs/2612.17453)) - `ai/rag`
-622. [MaxSail: Navigating the Sea of Web Information with Agentic Search](../../ai/rag/arxiv-2612-12367.md) ([Source](https://arxiv.org/abs/2612.12367)) - `ai/rag`
-623. [Collaborative Management for Chronic Diseases and Depression: Relational Modeling of Double Heterogeneity in Multi-Task Learning](../../ai/rag/arxiv-2511-16398.md) ([Source](https://arxiv.org/abs/2511.16398)) - `ai/rag`
-624. [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](../../ai/rag/arxiv-2612-22933.md) ([Source](https://arxiv.org/abs/2612.22933)) - `ai/rag`
-625. [An Irreducible Quantum Advantage in Aligning World Models with Reality](../../ai/rag/arxiv-2608-19779.md) ([Source](https://arxiv.org/abs/2608.19779)) - `ai/rag`
-626. [Understanding and Exploiting Initialization Anchoring Weakness in Feedback-Based Agent Planning](../../ai/rag/arxiv-2609-29697.md) ([Source](https://arxiv.org/abs/2609.29697)) - `ai/rag`
-627. [Group-wise Geometric Guidance for RFdiffusion](../../ai/rag/arxiv-2612-17854.md) ([Source](https://arxiv.org/abs/2612.17854)) - `ai/rag`
-628. [M-EAX: Matrix-Based Edge Assembly Crossover for Hierarchical Replenishment Routing](../../ai/rag/arxiv-2612-16852.md) ([Source](https://arxiv.org/abs/2612.16852)) - `ai/rag`
-629. [Synthesizing Public Opinions with LLMs: Role Creation, Impacts, and the Future to eDemocracy](../../ai/rag/arxiv-2504-00241.md) ([Source](https://arxiv.org/abs/2504.00241)) - `ai/rag`
-630. [SABET-QA: Slot-Aware Bidirectional Multi-Hop Reasoning for Temporal Knowledge Graph Question Answering](../../ai/rag/arxiv-2608-20083.md) ([Source](https://arxiv.org/abs/2608.20083)) - `ai/rag`
-631. [RAGNMP: Leveraging Elimination Tree to Accelerate RAG with Near-Memory Processing](../../ai/rag/arxiv-2612-17376.md) ([Source](https://arxiv.org/abs/2612.17376)) - `ai/rag`
-632. [Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding](../../ai/rag/arxiv-2612-18861.md) ([Source](https://arxiv.org/abs/2612.18861)) - `ai/rag`
-633. [$\alpha$-Smith: Workflow-Level Fuzzing for Agent Frameworks](../../ai/rag/arxiv-2612-20320.md) ([Source](https://arxiv.org/abs/2612.20320)) - `ai/rag`
-634. [Reliability of Copula-Based Missing-Modality Inference under Dependence Shift](../../ai/rag/arxiv-2612-18316.md) ([Source](https://arxiv.org/abs/2612.18316)) - `ai/rag`
-635. [CoMask: Collaborative Masking in Cluster-based Decentralized Learning](../../ai/rag/arxiv-2612-17610.md) ([Source](https://arxiv.org/abs/2612.17610)) - `ai/rag`
-636. [Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review](../../ai/rag/arxiv-2612-17494.md) ([Source](https://arxiv.org/abs/2612.17494)) - `ai/rag`
-637. [PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish](../../ai/rag/arxiv-2612-19069.md) ([Source](https://arxiv.org/abs/2612.19069)) - `ai/rag`
-638. [Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents](../../ai/rag/arxiv-2612-21511.md) ([Source](https://arxiv.org/abs/2612.21511)) - `ai/rag`
-639. [LLMs as Automated Trading Strategy Generators](../../ai/rag/arxiv-2612-17405.md) ([Source](https://arxiv.org/abs/2612.17405)) - `ai/rag`
-640. [Probe-Free Structure-Preserving Secure Aggregation with Dual-Sided Error Feedback for Heterogeneous Federated LoRA](../../ai/rag/arxiv-2612-17976.md) ([Source](https://arxiv.org/abs/2612.17976)) - `ai/rag`
-641. [Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution](../../ai/rag/arxiv-2612-17469.md) ([Source](https://arxiv.org/abs/2612.17469)) - `ai/rag`
-642. [Leveraging Joint Subject-Preheader-Sender Encoding for Transformer based Email Open Rate Prediction](../../ai/rag/arxiv-2612-19434.md) ([Source](https://arxiv.org/abs/2612.19434)) - `ai/rag`
-643. [SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge](../../ai/rag/arxiv-2612-18198.md) ([Source](https://arxiv.org/abs/2612.18198)) - `ai/rag`
-644. [Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs](../../ai/rag/arxiv-2612-18405.md) ([Source](https://arxiv.org/abs/2612.18405)) - `ai/rag`
-645. [HyEvo: Self-Evolving Hybrid Agentic Workflows for Efficient Reasoning](../../ai/rag/arxiv-2603-19639.md) ([Source](https://arxiv.org/abs/2603.19639)) - `ai/rag`
-646. [Adaptive Supervision of Coding Agents for Test Generation](../../ai/rag/arxiv-2607-08983.md) ([Source](https://arxiv.org/abs/2607.08983)) - `ai/rag`
-647. [Listen, Not Just Answer: A Sharper Lens for Vision-Language Alignment](../../ai/rag/arxiv-2606-23763.md) ([Source](https://arxiv.org/abs/2606.23763)) - `ai/rag`
-648. [ScopeGuard: Defending Vision-Language Models against Video Jailbreaks via Temporal Scoping](../../ai/rag/arxiv-2612-19143.md) ([Source](https://arxiv.org/abs/2612.19143)) - `ai/rag`
-649. [Sharper Regret Bounds for Time-Varying Gaussian Process Bandits with Constant Exploration](../../ai/rag/arxiv-2608-18863.md) ([Source](https://arxiv.org/abs/2608.18863)) - `ai/rag`
-650. [Design Patent Prior-Art Retrieval Grounded in Examiner Citations](../../ai/rag/arxiv-2612-18571.md) ([Source](https://arxiv.org/abs/2612.18571)) - `ai/rag`
-651. [Beyond the Final Surface: Recovering Construction Elements from Point Clouds](../../ai/rag/arxiv-2612-19221.md) ([Source](https://arxiv.org/abs/2612.19221)) - `ai/rag`
-652. [CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation](../../ai/rag/arxiv-2612-17860.md) ([Source](https://arxiv.org/abs/2612.17860)) - `ai/rag`
-653. [SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements](../../ai/rag/arxiv-2612-20907.md) ([Source](https://arxiv.org/abs/2612.20907)) - `ai/rag`
-654. [Energy-Efficient Inference of Multi-Model Workloads on Mixed-Precision Accelerator Systems](../../ai/rag/arxiv-2612-18162.md) ([Source](https://arxiv.org/abs/2612.18162)) - `ai/rag`
-655. [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](../../ai/rag/arxiv-2612-21580.md) ([Source](https://arxiv.org/abs/2612.21580)) - `ai/rag`
-656. [MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature](../../ai/rag/arxiv-2612-16907.md) ([Source](https://arxiv.org/abs/2612.16907)) - `ai/rag`
-657. [Measurement-Triggered Channel Memories for Irregularly Sampled Clinical and Wearable Time Series](../../ai/rag/arxiv-2611-36001.md) ([Source](https://arxiv.org/abs/2611.36001)) - `ai/rag`
-658. [LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing](../../ai/rag/arxiv-2612-18432.md) ([Source](https://arxiv.org/abs/2612.18432)) - `ai/rag`
-659. [Management-Driven AI Agent Teams for Accelerating Computational Engineering Research](../../ai/rag/arxiv-2612-18238.md) ([Source](https://arxiv.org/abs/2612.18238)) - `ai/rag`
-660. [FORGE: Towards Adaptive Symbolic Learning for Multimodal Neuro-Symbolic System with Hierarchical Action](../../ai/rag/arxiv-2612-22230.md) ([Source](https://arxiv.org/abs/2612.22230)) - `ai/rag`
-661. [Causal Fairness under Distribution Shifts: Invariance Classes](../../ai/rag/arxiv-2612-18836.md) ([Source](https://arxiv.org/abs/2612.18836)) - `ai/rag`
-662. [DiffGHOST: Diffusion based Generative Hedged Oblivious Synthetic Trajectories](../../ai/rag/arxiv-2605-10647.md) ([Source](https://arxiv.org/abs/2605.10647)) - `ai/rag`
-663. [Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data](../../ai/rag/arxiv-2606-00831.md) ([Source](https://arxiv.org/abs/2606.00831)) - `ai/rag`
-664. [PERLE : A Rule-Based Interpretable Approach for Detecting Peer Effects](../../ai/rag/arxiv-2612-18335.md) ([Source](https://arxiv.org/abs/2612.18335)) - `ai/rag`
-665. [ContactFlow: A video action conditioning that transfers across embodiments](../../ai/rag/arxiv-2607-26579.md) ([Source](https://arxiv.org/abs/2607.26579)) - `ai/rag`
-666. [CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks](../../ai/rag/arxiv-2612-18192.md) ([Source](https://arxiv.org/abs/2612.18192)) - `ai/rag`
-667. [Privacy and Release Size in Synthetic Data: Optimal Disclosure Power](../../ai/rag/arxiv-2612-18601.md) ([Source](https://arxiv.org/abs/2612.18601)) - `ai/rag`
-668. [Beyond Marginal Calibration in Gaussian Inverse Problems for Slice-Wise Reconstruction](../../ai/rag/arxiv-2612-21616.md) ([Source](https://arxiv.org/abs/2612.21616)) - `ai/rag`
-669. [Poisoning Preference Learning through Indirect Behavioral Comparisons](../../ai/rag/arxiv-2612-17720.md) ([Source](https://arxiv.org/abs/2612.17720)) - `ai/rag`
-670. [SID: Multi-LLM Debate Driven by Self Signals](../../ai/rag/arxiv-2510-06843.md) ([Source](https://arxiv.org/abs/2510.06843)) - `ai/rag`
-671. [GRACE: A Dynamic Coreset Selection Framework for Large Language Model Training Optimization](../../ai/rag/arxiv-2604-11810.md) ([Source](https://arxiv.org/abs/2604.11810)) - `ai/rag`
-672. [Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System](../../ai/rag/arxiv-2612-20439.md) ([Source](https://arxiv.org/abs/2612.20439)) - `ai/rag`
-673. [When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs](../../ai/rag/arxiv-2612-21914.md) ([Source](https://arxiv.org/abs/2612.21914)) - `ai/rag`
-674. [Assessment in Team Problem-Solving Exercises in Computing Education](../../ai/rag/arxiv-2607-19209.md) ([Source](https://arxiv.org/abs/2607.19209)) - `ai/rag`
-675. [ELDA: Repair-Free Autoregressive Generation of Gate-Level Circuit Graphs via Endpoint-Level Demand Assignment](../../ai/rag/arxiv-2612-18592.md) ([Source](https://arxiv.org/abs/2612.18592)) - `ai/rag`
-676. [One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models](../../ai/rag/arxiv-2612-21623.md) ([Source](https://arxiv.org/abs/2612.21623)) - `ai/rag`
-677. [FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices](../../ai/rag/arxiv-2612-22655.md) ([Source](https://arxiv.org/abs/2612.22655)) - `ai/rag`
-678. [When Conditions Change: Measuring Target-Set Robustness in Visual Grounding](../../ai/rag/arxiv-2612-19959.md) ([Source](https://arxiv.org/abs/2612.19959)) - `ai/rag`
-679. [QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance](../../ai/rag/arxiv-2612-22469.md) ([Source](https://arxiv.org/abs/2612.22469)) - `ai/rag`
-680. [Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers](../../ai/rag/arxiv-2612-17823.md) ([Source](https://arxiv.org/abs/2612.17823)) - `ai/rag`
-681. [Beyond Detection: How Reliable Are LLMs in Android Malware Analysis?](../../ai/rag/arxiv-2612-17683.md) ([Source](https://arxiv.org/abs/2612.17683)) - `ai/rag`
-682. [Constrained Online Feature Refreshing for Distributed Inference with Stale Inputs](../../ai/rag/arxiv-2612-18345.md) ([Source](https://arxiv.org/abs/2612.18345)) - `ai/rag`
-683. [ExFold: Unified Expert Folding for Training-Free MoE Prefill-Decode Acceleration](../../ai/rag/arxiv-2608-24938.md) ([Source](https://arxiv.org/abs/2608.24938)) - `ai/rag`
-684. [Latent Bridge Purification for Breaking Perturbation-Based Voice Defenses](../../ai/rag/arxiv-2601-02444.md) ([Source](https://arxiv.org/abs/2601.02444)) - `ai/rag`
-685. [ChemVerse: Benchmarking Scientific Discovery within Random Worlds](../../ai/rag/arxiv-2612-19752.md) ([Source](https://arxiv.org/abs/2612.19752)) - `ai/rag`
-686. [DAFEX: Direction-Aware Behavioral Filtering and Statistical Fingerprinting in Android System Call Analysis](../../ai/rag/arxiv-2612-17498.md) ([Source](https://arxiv.org/abs/2612.17498)) - `ai/rag`
-687. [GALA: Generation-Aware Cross-Modal Alignment for Text-to-Time-Series Synthesis](../../ai/rag/arxiv-2608-13741.md) ([Source](https://arxiv.org/abs/2608.13741)) - `ai/rag`
-688. [DenoiseRL: Bootstrapping Reasoning Models to Recover from Noisy Prefixes](../../ai/rag/arxiv-2605-28421.md) ([Source](https://arxiv.org/abs/2605.28421)) - `ai/rag`
-689. [GeomHerd: A Forward-looking Herding Quantification via Ricci Flow Geometry on Agent Interactive Simulations](../../ai/rag/arxiv-2605-11645.md) ([Source](https://arxiv.org/abs/2605.11645)) - `ai/rag`
-690. [Efficient Bayes-Adaptive Reinforcement Learning with Temporal Logic Specifications](../../ai/rag/arxiv-2609-20954.md) ([Source](https://arxiv.org/abs/2609.20954)) - `ai/rag`
-691. [What Repeats Is Heritable: Finding Latent Phenotypes in Image Embeddings of Replicated Field Trials](../../ai/rag/arxiv-2612-21888.md) ([Source](https://arxiv.org/abs/2612.21888)) - `ai/rag`
-692. [DramaGrow: A Regime-Aware Benchmark for Auditing LLM Judges of Multi-Episode Drama](../../ai/research/arxiv-2611-09938.md) ([Source](https://arxiv.org/abs/2611.09938)) - `ai/research`
-693. [When Do Typed Decision Models Work in Transportation? Evidence from Travel Choice and Traffic Signal Control](../../ai/research/arxiv-2611-22926.md) ([Source](https://arxiv.org/abs/2611.22926)) - `ai/research`
-694. [Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models](../../ai/research/arxiv-2612-18958.md) ([Source](https://arxiv.org/abs/2612.18958)) - `ai/research`
-695. [Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models](../../ai/research/arxiv-2607-14552.md) ([Source](https://arxiv.org/abs/2607.14552)) - `ai/research`
-696. [Critical slowing down in training diffusion models](../../ai/research/arxiv-2605-12597.md) ([Source](https://arxiv.org/abs/2605.12597)) - `ai/research`
-697. [SYNERGY: Post-Hoc LLM-Generated Text Detection via Syntactic Embedding and Relational Geometry](../../ai/research/arxiv-2612-19586.md) ([Source](https://arxiv.org/abs/2612.19586)) - `ai/research`
-698. [Multi-Objective Bayesian Optimization for Model Merging](../../ai/research/arxiv-2608-14264.md) ([Source](https://arxiv.org/abs/2608.14264)) - `ai/research`
-699. [Project Ariadne: A Neuro-Symbolic Causal Audit of Reasoning-Trace Faithfulness in LLMs](../../ai/research/arxiv-2601-02314.md) ([Source](https://arxiv.org/abs/2601.02314)) - `ai/research`
-700. [Asymmetric Perturbation for Long-Tailed Out-of-Distribution Detection](../../ai/research/arxiv-2612-21365.md) ([Source](https://arxiv.org/abs/2612.21365)) - `ai/research`
-701. [Fair Top-List Aggregation via Algebraic Methods](../../ai/research/arxiv-2612-18103.md) ([Source](https://arxiv.org/abs/2612.18103)) - `ai/research`
-702. [Bidirectional Centered Score Matching for Discrete Diffusion Distillation](../../ai/research/arxiv-2611-04279.md) ([Source](https://arxiv.org/abs/2611.04279)) - `ai/research`
-703. [EigenMark : Robust and Undetectable Image Watermarking](../../ai/research/arxiv-2612-19030.md) ([Source](https://arxiv.org/abs/2612.19030)) - `ai/research`
-704. [Most LLM Conformity Needs No Speaker: Measuring the Speaker-Free Floor in Peer-Pressure Benchmarks](../../ai/research/arxiv-2607-05545.md) ([Source](https://arxiv.org/abs/2607.05545)) - `ai/research`
-705. [Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days](../../ai/research/arxiv-2612-21344.md) ([Source](https://arxiv.org/abs/2612.21344)) - `ai/research`
-706. [LoL-WM: A Latent-over-Latent World Model for Long-Horizon Planning](../../ai/research/arxiv-2609-37644.md) ([Source](https://arxiv.org/abs/2609.37644)) - `ai/research`
-707. [TinyML: Applications, Algorithms, Co-design and Implementations](../../ai/research/arxiv-2612-17399.md) ([Source](https://arxiv.org/abs/2612.17399)) - `ai/research`
-708. [Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries](../../ai/research/arxiv-2612-22549.md) ([Source](https://arxiv.org/abs/2612.22549)) - `ai/research`
-709. [Scaling Exact Lifted Inference with Boundary Profile Decompositions](../../ai/research/arxiv-2612-16720.md) ([Source](https://arxiv.org/abs/2612.16720)) - `ai/research`
-710. [Discovering Hidden Dynamics and Reconstructing Continuous-time Evolution of Black-box Systems from Endpoint-only Observations](../../ai/research/arxiv-2612-18727.md) ([Source](https://arxiv.org/abs/2612.18727)) - `ai/research`
-711. [MF-EDA: Joining Membership Functions to Adapt the Number of Distributions in Gaussian EDAs](../../ai/research/arxiv-2611-30436.md) ([Source](https://arxiv.org/abs/2611.30436)) - `ai/research`
-712. [Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry](../../ai/research/arxiv-2612-17606.md) ([Source](https://arxiv.org/abs/2612.17606)) - `ai/research`
-713. [SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation](../../ai/research/arxiv-2612-17476.md) ([Source](https://arxiv.org/abs/2612.17476)) - `ai/research`
-714. [Graph Dimensionality Reduction for Contextual Bandits: Structure-Specific Regret Bounds under Approximate Smoothness and Noisy Eigenspaces](../../ai/research/arxiv-2606-27917.md) ([Source](https://arxiv.org/abs/2606.27917)) - `ai/research`
-715. [Active Preference Learning Under Deployment Shift and Ties](../../ai/research/arxiv-2612-18466.md) ([Source](https://arxiv.org/abs/2612.18466)) - `ai/research`
-716. [HalluProbe: Exploiting VLM Hallucinations for Backdoor Detection](../../ai/research/arxiv-2611-19868.md) ([Source](https://arxiv.org/abs/2611.19868)) - `ai/research`
-717. [MDO: A File Format for Teaching LLMs to Define a Design Space](../../ai/research/arxiv-2612-18582.md) ([Source](https://arxiv.org/abs/2612.18582)) - `ai/research`
-718. [Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation](../../ai/research/arxiv-2612-19667.md) ([Source](https://arxiv.org/abs/2612.19667)) - `ai/research`
-719. [Possibilities and Challenges for Artificial Intelligence in Military Applications](../../ai/research/arxiv-2612-21976.md) ([Source](https://arxiv.org/abs/2612.21976)) - `ai/research`
-720. [Adaptive Target-Charging with Privacy Filters and Individual Accounting](../../ai/research/arxiv-2612-17559.md) ([Source](https://arxiv.org/abs/2612.17559)) - `ai/research`
-721. [Smoothness-Based Derandomization of PAC-Bayes Bounds](../../ai/research/arxiv-2606-19105.md) ([Source](https://arxiv.org/abs/2606.19105)) - `ai/research`
-722. [Confidence-Guided Candidate Elimination and Cross-Stage Dense Routing for Convolutional Differentiable Logic Networks](../../ai/research/arxiv-2612-20729.md) ([Source](https://arxiv.org/abs/2612.20729)) - `ai/research`
-723. [Inverse Student Simulation for Validating Structured Student-State Representations](../../ai/research/arxiv-2612-17374.md) ([Source](https://arxiv.org/abs/2612.17374)) - `ai/research`
-724. [Predicting the Multidimensional Impact of Generative AI in Education: Integrating Computational, Educational and Viability Benchmarks](../../ai/research/arxiv-2612-21076.md) ([Source](https://arxiv.org/abs/2612.21076)) - `ai/research`
-725. [SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation](../../ai/research/arxiv-2612-17647.md) ([Source](https://arxiv.org/abs/2612.17647)) - `ai/research`
-726. [Haemorrhagic Transformation Segmentation Under Multicentre Heterogeneity in the ESCAPE-NA1 Trial](../../ai/research/arxiv-2612-19203.md) ([Source](https://arxiv.org/abs/2612.19203)) - `ai/research`
-727. [Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models](../../ai/research/arxiv-2612-19105.md) ([Source](https://arxiv.org/abs/2612.19105)) - `ai/research`
-728. [Multi-Modal Generative Fuzzy System: Fuzzy Inference Guided Large Model Interactive Question Answering Framework](../../ai/research/arxiv-2608-14584.md) ([Source](https://arxiv.org/abs/2608.14584)) - `ai/research`
-729. [Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions](../../ai/research/arxiv-2612-18852.md) ([Source](https://arxiv.org/abs/2612.18852)) - `ai/research`
-730. [Higher-order Graph Neural Networks for Maximum Constraint Satisfaction](../../ai/research/arxiv-2612-20570.md) ([Source](https://arxiv.org/abs/2612.20570)) - `ai/research`
-731. [When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement](../../ai/research/arxiv-2612-18949.md) ([Source](https://arxiv.org/abs/2612.18949)) - `ai/research`
-732. [TNI-Seg: Textual Non-Interference for Medical Vision-Language Segmentation under Prompt Interventions (Extended Version)](../../ai/research/arxiv-2612-18370.md) ([Source](https://arxiv.org/abs/2612.18370)) - `ai/research`
-733. [Adaptive Continuum-Armed Bandits under H\"older Gap Drift](../../ai/research/arxiv-2612-11488.md) ([Source](https://arxiv.org/abs/2612.11488)) - `ai/research`
-734. [Fault-tolerant foundation models](../../ai/research/arxiv-2610-10311.md) ([Source](https://arxiv.org/abs/2610.10311)) - `ai/research`
-735. [Trident: Compiling Specialization-Cache Dispatch to Eliminate Per-Call Overhead in PyTorch](../../ai/research/arxiv-2609-37241.md) ([Source](https://arxiv.org/abs/2609.37241)) - `ai/research`
-736. [Within Budget: Embedded mmWave Human Pose Estimation](../../ai/research/arxiv-2612-19145.md) ([Source](https://arxiv.org/abs/2612.19145)) - `ai/research`
-737. [The Space of Fitting Queries for Temporal Data Examples](../../ai/research/arxiv-2612-18254.md) ([Source](https://arxiv.org/abs/2612.18254)) - `ai/research`
-738. [Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs](../../ai/research/arxiv-2612-21007.md) ([Source](https://arxiv.org/abs/2612.21007)) - `ai/research`
-739. [Is it "the student" or "the misconception"? Scaling feedback with large language models and examining when it helps](../../ai/research/arxiv-2612-21169.md) ([Source](https://arxiv.org/abs/2612.21169)) - `ai/research`
-740. [Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams](../../ai/research/arxiv-2612-17509.md) ([Source](https://arxiv.org/abs/2612.17509)) - `ai/research`
-741. [The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs](../../ai/research/arxiv-2509-03730.md) ([Source](https://arxiv.org/abs/2509.03730)) - `ai/research`
-742. [Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains](../../ai/research/arxiv-2612-21441.md) ([Source](https://arxiv.org/abs/2612.21441)) - `ai/research`
-743. [Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated](../../ai/research/arxiv-2612-22758.md) ([Source](https://arxiv.org/abs/2612.22758)) - `ai/research`
-744. [BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation](../../ai/research/arxiv-2612-17733.md) ([Source](https://arxiv.org/abs/2612.17733)) - `ai/research`
-745. [SituFit: Reasoning about Relative Object Suitability under Task, State, and Relation Changes](../../ai/research/arxiv-2612-18333.md) ([Source](https://arxiv.org/abs/2612.18333)) - `ai/research`
-746. [Beyond Accuracy: A Geometric Stability Analysis of Large Language Models in Chess Evaluation](../../ai/research/arxiv-2512-15033.md) ([Source](https://arxiv.org/abs/2512.15033)) - `ai/research`
-747. [Semantic Representations Across Imagery Conditions in EEG Decoding](../../ai/research/arxiv-2612-21583.md) ([Source](https://arxiv.org/abs/2612.21583)) - `ai/research`
-748. [Learning When to Trust Medical Knowledge: Regression-Safe Routing for Clinical Reasoning](../../ai/research/arxiv-2610-19663.md) ([Source](https://arxiv.org/abs/2610.19663)) - `ai/research`
-749. [Acquisition-Consistent Evidence Assessment for Local Findings in Sparse-View Computed Tomography](../../ai/research/arxiv-2612-19146.md) ([Source](https://arxiv.org/abs/2612.19146)) - `ai/research`
-750. [SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks](../../ai/research/arxiv-2612-19015.md) ([Source](https://arxiv.org/abs/2612.19015)) - `ai/research`
-751. [GAMBIT: Co-evolutionary Multi-turn Red Teaming of Large Language Models against a Utility-Gated Adaptive Defender](../../ai/research/arxiv-2612-19199.md) ([Source](https://arxiv.org/abs/2612.19199)) - `ai/research`
-752. [Dual-Mind World Models: A General Framework for Learning in Dynamic Wireless Networks](../../ai/research/arxiv-2510-24546.md) ([Source](https://arxiv.org/abs/2510.24546)) - `ai/research`
-753. [WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding](../../ai/research/arxiv-2612-21876.md) ([Source](https://arxiv.org/abs/2612.21876)) - `ai/research`
-754. [The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve](../../ai/research/arxiv-2612-04951.md) ([Source](https://arxiv.org/abs/2612.04951)) - `ai/research`
-755. [Decoding JEPAs in Ultrasound Imaging](../../ai/research/arxiv-2612-18609.md) ([Source](https://arxiv.org/abs/2612.18609)) - `ai/research`
-756. [WorldString: Differentiable Neural Objects from Geometry to Action](../../ai/research/arxiv-2605-18743.md) ([Source](https://arxiv.org/abs/2605.18743)) - `ai/research`
-757. [Online Task Adaptation through Learned Local Plasticity](../../ai/research/arxiv-2609-29281.md) ([Source](https://arxiv.org/abs/2609.29281)) - `ai/research`
-758. [Right Genes, Wrong Experiment: How Much Do LLM Gene Rankings Depend on the Assay?](../../ai/research/arxiv-2612-18285.md) ([Source](https://arxiv.org/abs/2612.18285)) - `ai/research`
-759. [DCDformer: All-in-One Weather Restoration with Cross-Scale Linear Log-Normal Attention](../../ai/research/arxiv-2612-19152.md) ([Source](https://arxiv.org/abs/2612.19152)) - `ai/research`
-760. [Beyond performance: selecting fit-for-purpose large language models for materials research](../../ai/research/arxiv-2612-17370.md) ([Source](https://arxiv.org/abs/2612.17370)) - `ai/research`
-761. [Retrieval Grounding Latent Reasoning for Dense Retrieval](../../ai/research/arxiv-2608-14107.md) ([Source](https://arxiv.org/abs/2608.14107)) - `ai/research`
-762. [DeepPCB: Can AI Models Function as Practical PCB Co-Designers?](../../ai/research/arxiv-2612-22897.md) ([Source](https://arxiv.org/abs/2612.22897)) - `ai/research`
-763. [Factor Rank: A Canonical Algebraic Generalization of Tree Decision Diagrams](../../ai/research/arxiv-2611-10842.md) ([Source](https://arxiv.org/abs/2611.10842)) - `ai/research`
-764. [Model Predictive Path Integral PID Control for Learning-Based Path Following](../../ai/research/arxiv-2603-29499.md) ([Source](https://arxiv.org/abs/2603.29499)) - `ai/research`
-765. [GDGFE: Joint Spatial Channel Feature Enhancement for Point Clouds via Geometry Guided Cross Group Interaction](../../ai/research/arxiv-2612-22416.md) ([Source](https://arxiv.org/abs/2612.22416)) - `ai/research`
-766. [The Last Mile of Model Safety: Targeted Model Repair](../../ai/research/arxiv-2612-19057.md) ([Source](https://arxiv.org/abs/2612.19057)) - `ai/research`
-767. [MaLaCo: Masked Latent Completion for Efficient Generative Recommendation](../../ai/research/arxiv-2612-17464.md) ([Source](https://arxiv.org/abs/2612.17464)) - `ai/research`
-768. [ConceptAttack: Concept-Wise Optimization for Black-Box Adversarial Attacks on Large Vision-Language Models](../../ai/research/arxiv-2612-21740.md) ([Source](https://arxiv.org/abs/2612.21740)) - `ai/research`
-769. [From Non-Reasoning to Reasoning: Task-Aware Self-Replay for Continual Learning of LLMs](../../ai/research/arxiv-2612-21572.md) ([Source](https://arxiv.org/abs/2612.21572)) - `ai/research`
-770. [CliGen: Layer-Contrastive Intervention for Grammar-Constrained Generation of Large Language Models](../../ai/research/arxiv-2612-20920.md) ([Source](https://arxiv.org/abs/2612.20920)) - `ai/research`
-771. [Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design](../../ai/research/arxiv-2612-18909.md) ([Source](https://arxiv.org/abs/2612.18909)) - `ai/research`
-772. [Label-Free Corrections for Embedding Routers and Decision Models](../../ai/research/arxiv-2612-17661.md) ([Source](https://arxiv.org/abs/2612.17661)) - `ai/research`
-773. [Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies](../../ai/research/arxiv-2612-19798.md) ([Source](https://arxiv.org/abs/2612.19798)) - `ai/research`
-774. [RhetoriFact: Dissociating Truth Discrimination from Equivalence Recognition in Evidence-Grounded LLM Judges](../../ai/research/arxiv-2612-20370.md) ([Source](https://arxiv.org/abs/2612.20370)) - `ai/research`
-775. [QuantFlow: A Compact Time-Series Foundation Model with Bidirectional Mamba and Federated Learning](../../ai/research/arxiv-2607-02632.md) ([Source](https://arxiv.org/abs/2607.02632)) - `ai/research`
-776. [Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification](../../ai/research/arxiv-2612-18826.md) ([Source](https://arxiv.org/abs/2612.18826)) - `ai/research`
-777. [Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures](../../ai/research/arxiv-2612-17576.md) ([Source](https://arxiv.org/abs/2612.17576)) - `ai/research`
-778. [Where Is the Bird? A Benchmark for Camouflaged Bird Detection in Ecological Conservation](../../ai/research/arxiv-2612-09283.md) ([Source](https://arxiv.org/abs/2612.09283)) - `ai/research`
-779. [QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference](../../ai/research/arxiv-2611-33806.md) ([Source](https://arxiv.org/abs/2611.33806)) - `ai/research`
-780. [Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles](../../ai/research/arxiv-2612-21927.md) ([Source](https://arxiv.org/abs/2612.21927)) - `ai/research`
-781. [Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models](../../ai/research/arxiv-2612-21260.md) ([Source](https://arxiv.org/abs/2612.21260)) - `ai/research`
-782. [MVHOI: Bridge Multi-view Condition to Complex Human-Object Interaction Video Reenactment via 3D Foundation Model](../../ai/research/arxiv-2603-14686.md) ([Source](https://arxiv.org/abs/2603.14686)) - `ai/research`
-783. [Mapping the Succinctness of Non-Monotone Probabilistic Circuits](../../ai/research/arxiv-2612-18359.md) ([Source](https://arxiv.org/abs/2612.18359)) - `ai/research`
-784. [Trajectory-Regularized Stochastic Optimal Control via KL Divergence](../../ai/research/arxiv-2607-22201.md) ([Source](https://arxiv.org/abs/2607.22201)) - `ai/research`
-785. [Neural Certificate Distillation](../../ai/research/arxiv-2612-21096.md) ([Source](https://arxiv.org/abs/2612.21096)) - `ai/research`
-786. [From real to synthetic: PSG-GAN learns sleep apnea signal dynamics for AI training](../../ai/research/arxiv-2611-24436.md) ([Source](https://arxiv.org/abs/2611.24436)) - `ai/research`
-787. [Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation](../../ai/research/arxiv-2612-17688.md) ([Source](https://arxiv.org/abs/2612.17688)) - `ai/research`
-788. [EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning](../../ai/research/arxiv-2612-04849.md) ([Source](https://arxiv.org/abs/2612.04849)) - `ai/research`
-789. [Rethinking Neural Nonlinearity as Gating](../../ai/research/arxiv-2607-03148.md) ([Source](https://arxiv.org/abs/2607.03148)) - `ai/research`
-790. [A Game-Theoretic Approach to Team Production with Automation in the AI Era](../../ai/research/arxiv-2508-20213.md) ([Source](https://arxiv.org/abs/2508.20213)) - `ai/research`
-791. [Is It PTSD or the Production? Auditing Shortcut Learning in Video-Based PTSD Detection](../../ai/research/arxiv-2611-38070.md) ([Source](https://arxiv.org/abs/2611.38070)) - `ai/research`
-792. [DLAMP: Dual-Length Transformer-VAE and Latent Diffusion for Multi-Objective Antimicrobial Peptide Design](../../ai/research/arxiv-2612-19115.md) ([Source](https://arxiv.org/abs/2612.19115)) - `ai/research`
-793. [Multi-Stream Residuals Carry Their Own Bias](../../ai/research/arxiv-2612-18878.md) ([Source](https://arxiv.org/abs/2612.18878)) - `ai/research`
-794. [Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching](../../ai/research/arxiv-2612-17207.md) ([Source](https://arxiv.org/abs/2612.17207)) - `ai/research`
-795. [Receptiveness, Not Sycophancy: Distinguishing Engagement from Deference in Language Models](../../ai/research/arxiv-2609-26579.md) ([Source](https://arxiv.org/abs/2609.26579)) - `ai/research`
-796. [Walking the Hypercube: Unbiased Quantum Partition Functions Without the Matrix](../../ai/research/arxiv-2612-17359.md) ([Source](https://arxiv.org/abs/2612.17359)) - `ai/research`
-797. [M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models](../../ai/research/arxiv-2612-21671.md) ([Source](https://arxiv.org/abs/2612.21671)) - `ai/research`
-798. [From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions](../../ai/research/arxiv-2612-17675.md) ([Source](https://arxiv.org/abs/2612.17675)) - `ai/research`
-799. [Navigating the Tropics with a Certificate: Sustainable-Rate Shields for Max-Plus Reinforcement Learning](../../ai/research/arxiv-2612-19992.md) ([Source](https://arxiv.org/abs/2612.19992)) - `ai/research`
-800. [CardioClock: Phase-equivalent native-time modeling of asynchronous cardiac signals](../../ai/research/arxiv-2612-17429.md) ([Source](https://arxiv.org/abs/2612.17429)) - `ai/research`
-801. [Graph-based flood-wave tracking from multi-station water-level time series: a case study on the Tisza River, Central Europe](../../ai/research/arxiv-2612-18574.md) ([Source](https://arxiv.org/abs/2612.18574)) - `ai/research`
-802. [Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models](../../ai/research/arxiv-2612-18699.md) ([Source](https://arxiv.org/abs/2612.18699)) - `ai/research`
-803. [ReCoIL: Recognition-Control Inertia in Looped Language Models](../../ai/research/arxiv-2612-20316.md) ([Source](https://arxiv.org/abs/2612.20316)) - `ai/research`
-804. [DraftCAD-Bench: Every DrawingCounts inParametricCADGeneration](../../ai/research/arxiv-2612-18046.md) ([Source](https://arxiv.org/abs/2612.18046)) - `ai/research`
-805. [GIRL-DETR: Gradient-Isolated Reinforcement Learning for Video Moment Retrieval](../../ai/research/arxiv-2606-00775.md) ([Source](https://arxiv.org/abs/2606.00775)) - `ai/research`
-806. [SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification](../../ai/research/arxiv-2612-17756.md) ([Source](https://arxiv.org/abs/2612.17756)) - `ai/research`
-807. [Turning Actions Against Policies: Adversarial 3D Objects for Vision-Language-Action Models](../../ai/research/arxiv-2612-21649.md) ([Source](https://arxiv.org/abs/2612.21649)) - `ai/research`
-808. [HARLEY: Measuring single-turn misalignment under user pressure with matched controls](../../ai/research/arxiv-2612-10623.md) ([Source](https://arxiv.org/abs/2612.10623)) - `ai/research`
-809. [A Self-Calibrating Framework for Analog Circuit Sizing Using LLM-Derived Analytical Equations](../../ai/research/arxiv-2604-07387.md) ([Source](https://arxiv.org/abs/2604.07387)) - `ai/research`
-810. [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](../../ai/research/arxiv-2612-18209.md) ([Source](https://arxiv.org/abs/2612.18209)) - `ai/research`
-811. [Beyond Behavioral Similarity: DecisionCentered Evaluation of Student Simulation](../../ai/research/arxiv-2612-17355.md) ([Source](https://arxiv.org/abs/2612.17355)) - `ai/research`
-812. [From Black-Box to Clinical Insight: A Multi-Stage Explainable Framework for Speech-Based Cognitive Impairment Detection](../../ai/research/arxiv-2606-27973.md) ([Source](https://arxiv.org/abs/2606.27973)) - `ai/research`
-813. [MedUPS: Towards Diagnostic Assistance in Uncommon Medical Cases with Large Language Models](../../ai/research/arxiv-2608-01012.md) ([Source](https://arxiv.org/abs/2608.01012)) - `ai/research`
-814. [CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs](../../ai/research/arxiv-2612-18838.md) ([Source](https://arxiv.org/abs/2612.18838)) - `ai/research`
-815. [Learning ECG Image Representations via Dual Physiology-Aware Alignments](../../ai/research/arxiv-2604-01526.md) ([Source](https://arxiv.org/abs/2604.01526)) - `ai/research`
-816. [Reasoning as Pattern Matching: Shared Mechanisms in Human and LLM Everyday Reasoning](../../ai/research/arxiv-2606-13607.md) ([Source](https://arxiv.org/abs/2606.13607)) - `ai/research`
-817. [A Practical Investigation of Training-free Relaxed Speculative Decoding](../../ai/research/arxiv-2607-08690.md) ([Source](https://arxiv.org/abs/2607.08690)) - `ai/research`
-818. [CogFaith: Counterfactual Auditing of LLM Rationales for Cognitive Screening from Language](../../ai/research/arxiv-2612-20329.md) ([Source](https://arxiv.org/abs/2612.20329)) - `ai/research`
-819. [Can Slow-thinking LLMs Reason Over Time? Empirical Studies in Time Series Forecasting](../../ai/research/arxiv-2505-24511.md) ([Source](https://arxiv.org/abs/2505.24511)) - `ai/research`
-820. [Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs](../../ai/research/arxiv-2612-18616.md) ([Source](https://arxiv.org/abs/2612.18616)) - `ai/research`
-821. [Hide It All, Prove It Anyway: OPAL, a Function-Hiding, Anytime-Valid Zero-Knowledge Proof of Model Ownership](../../ai/research/arxiv-2612-20280.md) ([Source](https://arxiv.org/abs/2612.20280)) - `ai/research`
-822. [When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models](../../ai/research/arxiv-2612-17897.md) ([Source](https://arxiv.org/abs/2612.17897)) - `ai/research`
-823. [TriViewBench: Diagnosing Cross-View Object Binding Failures in Multi-View Structural Reasoning](../../ai/research/arxiv-2606-26029.md) ([Source](https://arxiv.org/abs/2606.26029)) - `ai/research`
-824. [LesionParse: Learning 3D Lesion Segmentation from Masks and Routine Radiology Reports through Visual Understanding](../../ai/research/arxiv-2612-19815.md) ([Source](https://arxiv.org/abs/2612.19815)) - `ai/research`
-825. [PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints](../../ai/research/arxiv-2612-18951.md) ([Source](https://arxiv.org/abs/2612.18951)) - `ai/research`
-826. [FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference](../../ai/research/arxiv-2612-17470.md) ([Source](https://arxiv.org/abs/2612.17470)) - `ai/research`
-827. [A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support](../../ai/research/arxiv-2612-02967.md) ([Source](https://arxiv.org/abs/2612.02967)) - `ai/research`
-828. [Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models](../../ai/research/arxiv-2612-19017.md) ([Source](https://arxiv.org/abs/2612.19017)) - `ai/research`
-829. [Certified Semi-Infinite Peak-Constrained Least-Squares Design via Mahalanobis Band Screening](../../ai/research/arxiv-2612-17456.md) ([Source](https://arxiv.org/abs/2612.17456)) - `ai/research`
-830. [Decodable Semantics, Divergent Decisions: Plural Homogeneity in Language Models](../../ai/research/arxiv-2612-19300.md) ([Source](https://arxiv.org/abs/2612.19300)) - `ai/research`
-831. [Automated Knowledge Graph Construction for Job Recommendation](../../ai/research/arxiv-2612-22270.md) ([Source](https://arxiv.org/abs/2612.22270)) - `ai/research`
-832. [From OWL to Wikibase: Remodelling, Migration and Rule-Based Validation of a Knowledge Graph for Mathematical Models](../../ai/research/arxiv-2612-21995.md) ([Source](https://arxiv.org/abs/2612.21995)) - `ai/research`
-833. [DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning](../../ai/research/arxiv-2612-18829.md) ([Source](https://arxiv.org/abs/2612.18829)) - `ai/research`
-834. [Inferring continuous cognitive traits from limited neuroimaging data using pairwise convolutional neural networks](../../ai/research/arxiv-2610-27668.md) ([Source](https://arxiv.org/abs/2610.27668)) - `ai/research`
-835. [The Persona Paradox: Medical Personas as Behavioral Priors in Clinical Language Models](../../ai/research/arxiv-2601-05376.md) ([Source](https://arxiv.org/abs/2601.05376)) - `ai/research`
-836. [Examining Variation in How Guided AI Tutors Resolve Student Impasses](../../ai/research/arxiv-2609-38346.md) ([Source](https://arxiv.org/abs/2609.38346)) - `ai/research`
-837. [Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits](../../ai/research/arxiv-2612-17774.md) ([Source](https://arxiv.org/abs/2612.17774)) - `ai/research`
-838. [Mitigating LLM sycophancy with RL-based fine-tuning: Bayesian Truth Serum approach](../../ai/research/arxiv-2608-25267.md) ([Source](https://arxiv.org/abs/2608.25267)) - `ai/research`
-839. [Artificial Intelligence for Decision Support in Command and Control Systems](../../ai/research/arxiv-2612-18688.md) ([Source](https://arxiv.org/abs/2612.18688)) - `ai/research`
-840. [SPIFFY-MCMC: Speed-Partitioned InFerence with Fidelity laYers for MCMC](../../ai/research/arxiv-2612-17898.md) ([Source](https://arxiv.org/abs/2612.17898)) - `ai/research`
-841. [From Critique to Credit: Grounding VLM Feedback for Image Editing](../../ai/research/arxiv-2612-18134.md) ([Source](https://arxiv.org/abs/2612.18134)) - `ai/research`
-842. [Optuna GPSampler: Fast yet High-Performing Gaussian Process-Based Bayesian Optimization](../../ai/research/arxiv-2612-21793.md) ([Source](https://arxiv.org/abs/2612.21793)) - `ai/research`
-843. [Creating Intelligence: A Computational Foundation for AGI](../../ai/research/arxiv-2606-31819.md) ([Source](https://arxiv.org/abs/2606.31819)) - `ai/research`
-844. [Deterring Machines: A Preregistered Experiment on Sanction Threats and the Generality of Rule-Breaking in 44 AI Models](../../ai/research/arxiv-2612-20037.md) ([Source](https://arxiv.org/abs/2612.20037)) - `ai/research`
-845. [SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding](../../ai/research/arxiv-2612-20127.md) ([Source](https://arxiv.org/abs/2612.20127)) - `ai/research`
-846. [Volatility-Aware Extreme Event Detection in High-Frequency Cryptocurrency Markets: A Leakage-Free Evaluation](../../ai/research/arxiv-2607-17555.md) ([Source](https://arxiv.org/abs/2607.17555)) - `ai/research`
-847. [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](../../ai/research/arxiv-2611-41578.md) ([Source](https://arxiv.org/abs/2611.41578)) - `ai/research`
-848. [Learning Gaussian mixtures with deep networks: a near optimal classification accuracy](../../ai/research/arxiv-2612-17802.md) ([Source](https://arxiv.org/abs/2612.17802)) - `ai/research`
-849. [MeTeoR++: Parallel Materialisation of DatalogMTL Programs](../../ai/research/arxiv-2612-18357.md) ([Source](https://arxiv.org/abs/2612.18357)) - `ai/research`
-850. [FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution](../../ai/research/arxiv-2612-17825.md) ([Source](https://arxiv.org/abs/2612.17825)) - `ai/research`
-851. [Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution](../../ai/research/arxiv-2612-22019.md) ([Source](https://arxiv.org/abs/2612.22019)) - `ai/research`
-852. [Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models](../../ai/research/arxiv-2612-18807.md) ([Source](https://arxiv.org/abs/2612.18807)) - `ai/research`
-853. [Dual-Query Graph Memory Learning (Technical Report)](../../ai/research/arxiv-2612-20080.md) ([Source](https://arxiv.org/abs/2612.20080)) - `ai/research`
-854. [The Origins of Stochasticity: Comprehensive Investigations on Uncertainty Quantification for Large Language Models](../../ai/research/arxiv-2606-22792.md) ([Source](https://arxiv.org/abs/2606.22792)) - `ai/research`
-855. [CrashDefNet: Autoregressive Crash Prediction on Finite Element Meshes with Contact and Material State in the Loop](../../ai/research/arxiv-2612-18233.md) ([Source](https://arxiv.org/abs/2612.18233)) - `ai/research`
-856. [Physics-Informed Inference of Ideological Distribution Dynamics in U.S. Legislatures](../../ai/research/arxiv-2612-17459.md) ([Source](https://arxiv.org/abs/2612.17459)) - `ai/research`
-857. [Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients](../../ai/research/arxiv-2612-17669.md) ([Source](https://arxiv.org/abs/2612.17669)) - `ai/research`
-858. [Benchmarking Neural Architectures and Conditioning Strategies for Virtual Analog Modeling of Guitar Overdrive Pedals](../../ai/research/arxiv-2612-17671.md) ([Source](https://arxiv.org/abs/2612.17671)) - `ai/research`
-859. [DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding](../../ai/research/arxiv-2612-19987.md) ([Source](https://arxiv.org/abs/2612.19987)) - `ai/research`
-860. [PersistentMem: Continual 3D Memory for Long-Horizon Video World Models](../../ai/research/arxiv-2612-16990.md) ([Source](https://arxiv.org/abs/2612.16990)) - `ai/research`
-861. [Efficient Online Decision Trees with Rademacher Bounds](../../ai/research/arxiv-2612-18695.md) ([Source](https://arxiv.org/abs/2612.18695)) - `ai/research`
-862. [When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri](../../ai/research/arxiv-2612-22789.md) ([Source](https://arxiv.org/abs/2612.22789)) - `ai/research`
-863. [Causal Bayesian Optimization with Mechanism-Adaptive Kernel Ensembles](../../ai/research/arxiv-2612-21483.md) ([Source](https://arxiv.org/abs/2612.21483)) - `ai/research`
-864. [SEMix3D: Statistical-Energy Multiscale Mixing for Efficient 3D Medical Image Segmentation](../../ai/research/arxiv-2612-19456.md) ([Source](https://arxiv.org/abs/2612.19456)) - `ai/research`
-865. [Discrete Weight Updates for Extreme Low-Bit Training without Master Weights](../../ai/research/arxiv-2612-18371.md) ([Source](https://arxiv.org/abs/2612.18371)) - `ai/research`
-866. [PostScore: Measuring Incident Postmortem Quality and Its Relationship to Future Incident Rates](../../ai/research/arxiv-2612-21360.md) ([Source](https://arxiv.org/abs/2612.21360)) - `ai/research`
-867. [A Meta Framework for Passive Learning](../../ai/research/arxiv-2612-18617.md) ([Source](https://arxiv.org/abs/2612.18617)) - `ai/research`
-868. [Domain-Specific Robustness Evaluation of Vision-Language Models](../../ai/research/arxiv-2612-20727.md) ([Source](https://arxiv.org/abs/2612.20727)) - `ai/research`
-869. [IPD: Iterative-Prompt Distillation for Online Domain Adaptation](../../ai/research/arxiv-2612-10844.md) ([Source](https://arxiv.org/abs/2612.10844)) - `ai/research`
-870. [Benchmarking Language Models on Registered Clinical Trial Analyses](../../ai/research/arxiv-2612-18692.md) ([Source](https://arxiv.org/abs/2612.18692)) - `ai/research`
-871. [Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations](../../ai/research/arxiv-2612-19215.md) ([Source](https://arxiv.org/abs/2612.19215)) - `ai/research`
-872. [Beyond Cryptographic Vulnerability: The Economic Limits of Quantum Attacks on Bitcoin](../../ai/research/arxiv-2612-17500.md) ([Source](https://arxiv.org/abs/2612.17500)) - `ai/research`
-873. [Marlin: Adaptive Sampling for Systems Optimization](../../ai/research/arxiv-2612-20049.md) ([Source](https://arxiv.org/abs/2612.20049)) - `ai/research`
-874. [FAU CAAI at FathomNetCLEF 2026: Multi-Architecture Ensembling with Distribution-Aware Test-Time Augmentation](../../ai/research/arxiv-2612-17893.md) ([Source](https://arxiv.org/abs/2612.17893)) - `ai/research`
-875. [Proof-carrying hypothesis testing: certified statistical inference by AI](../../ai/research/arxiv-2612-17446.md) ([Source](https://arxiv.org/abs/2612.17446)) - `ai/research`
-876. [Understanding and Quantifying Reasoning Uncertainty of Large Language Models via Graph Complexity](../../ai/research/arxiv-2609-05284.md) ([Source](https://arxiv.org/abs/2609.05284)) - `ai/research`
-877. [Structured Category-wise Selective On-Policy Distillation](../../ai/research/arxiv-2612-21381.md) ([Source](https://arxiv.org/abs/2612.21381)) - `ai/research`
-878. [A Unified Benchmark for Detecting, Recovering and Detoxifying Obfuscated Korean Toxicity](../../ai/research/arxiv-2510-10961.md) ([Source](https://arxiv.org/abs/2510.10961)) - `ai/research`
-879. [Factorizing Sequences for Generative Recommendation](../../ai/research/arxiv-2612-17611.md) ([Source](https://arxiv.org/abs/2612.17611)) - `ai/research`
-880. [Revealed Preferences of Language-Model Bidders](../../ai/research/arxiv-2612-20659.md) ([Source](https://arxiv.org/abs/2612.20659)) - `ai/research`
-881. [Failure of Correlation Filters in Selecting Contributing Features](../../ai/research/arxiv-2612-18768.md) ([Source](https://arxiv.org/abs/2612.18768)) - `ai/research`
-882. [I-HWM: Identifiable Phase Space for Hamiltonian World Models](../../ai/research/arxiv-2612-22529.md) ([Source](https://arxiv.org/abs/2612.22529)) - `ai/research`
-883. [Is Multi-View Always Better? PRISM-ECG:Evaluating Representations for ECG Classification](../../ai/research/arxiv-2612-17627.md) ([Source](https://arxiv.org/abs/2612.17627)) - `ai/research`
-884. [NEST: A Large-Scale Benchmark for Predicting fMRI in Native Anatomy from EEG and Structural MRI](../../ai/research/arxiv-2612-18127.md) ([Source](https://arxiv.org/abs/2612.18127)) - `ai/research`
-885. [TOLA: Text-Aware One-Step Latent Adaptation for Diffusion-Based Text Image Super-Resolution](../../ai/research/arxiv-2609-29240.md) ([Source](https://arxiv.org/abs/2609.29240)) - `ai/research`
-886. [Metaphors are a Source of Cross-Domain Misalignment of Large Reasoning Models](../../ai/research/arxiv-2601-03388.md) ([Source](https://arxiv.org/abs/2601.03388)) - `ai/research`
-887. [Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study](../../ai/research/arxiv-2612-19190.md) ([Source](https://arxiv.org/abs/2612.19190)) - `ai/research`
-888. [An Undecidability Proof for the Plan Existence Problem](../../ai/research/arxiv-2604-22736.md) ([Source](https://arxiv.org/abs/2604.22736)) - `ai/research`
-889. [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](../../ai/research/arxiv-2612-19037.md) ([Source](https://arxiv.org/abs/2612.19037)) - `ai/research`
-890. [FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization](../../ai/research/arxiv-2612-22775.md) ([Source](https://arxiv.org/abs/2612.22775)) - `ai/research`
-891. [MotifRole-Diff: Risk-Optimal Role-Aware Corruption for Masked Molecular Graph Diffusion](../../ai/research/arxiv-2607-21634.md) ([Source](https://arxiv.org/abs/2607.21634)) - `ai/research`
-892. [SEAL: Searching Expandable Architectures for Incremental Learning](../../ai/research/arxiv-2505-10457.md) ([Source](https://arxiv.org/abs/2505.10457)) - `ai/research`
-893. [Towards Efficient Reasoning in LLM-Based Recommender Systems via Model Merging](../../ai/research/arxiv-2608-10447.md) ([Source](https://arxiv.org/abs/2608.10447)) - `ai/research`
-894. [Algorithmic Scaling Laws: Why Algorithmic Complexity, Not Smoothness, Controls Neural Network Size](../../ai/research/arxiv-2606-26705.md) ([Source](https://arxiv.org/abs/2606.26705)) - `ai/research`
-895. [Benchmarking hosted and local System One models on regulated and sensitive text](../../ai/research/arxiv-2612-22646.md) ([Source](https://arxiv.org/abs/2612.22646)) - `ai/research`
-896. [ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization](../../ai/research/arxiv-2612-19368.md) ([Source](https://arxiv.org/abs/2612.19368)) - `ai/research`
-897. [When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective](../../ai/research/arxiv-2612-17944.md) ([Source](https://arxiv.org/abs/2612.17944)) - `ai/research`
-898. [MedPixel: A Unified Pixel-Language Model for Medical Reasoning and Segmentation](../../ai/research/arxiv-2608-09818.md) ([Source](https://arxiv.org/abs/2608.09818)) - `ai/research`
-899. [Entropy-Regularized Static-Dynamic Routing of Multi-Atlas Riemannian Connectomes for Multisite RS-FMRI Classification](../../ai/research/arxiv-2612-18648.md) ([Source](https://arxiv.org/abs/2612.18648)) - `ai/research`
-900. [Diagnosis of ITSC Faults in Stator Windings of Controlled PMSM: Entropy-Based Feature Extraction and MLP Classifier](../../ai/research/arxiv-2612-17387.md) ([Source](https://arxiv.org/abs/2612.17387)) - `ai/research`
-901. [Unraveling Neural Networks via Dynamic Extremum Mapping: An Analytical Perspective on Generalization and Optimization](../../ai/research/arxiv-2507-03885.md) ([Source](https://arxiv.org/abs/2507.03885)) - `ai/research`
-902. [GC-MoE K3: Scheduling the Full MoE Sublayer for the Kimi K3 Family](../../ai/research/arxiv-2611-30542.md) ([Source](https://arxiv.org/abs/2611.30542)) - `ai/research`
-903. [SplitFT: Device-Server Pipeline Parallelism for Heterogeneity-Aware Split Federated Fine-Tuning](../../ai/research/arxiv-2612-17989.md) ([Source](https://arxiv.org/abs/2612.17989)) - `ai/research`
-904. [Fast-varying Natural Frequencies and Damping Ratio Identification for Linear Time-Varying System](../../ai/research/arxiv-2609-20138.md) ([Source](https://arxiv.org/abs/2609.20138)) - `ai/research`
-905. [To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for Online Scheduling with Rejections](../../ai/research/arxiv-2612-18804.md) ([Source](https://arxiv.org/abs/2612.18804)) - `ai/research`
-906. [Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces](../../ai/research/arxiv-2612-17808.md) ([Source](https://arxiv.org/abs/2612.17808)) - `ai/research`
-907. [Interpretable Bangla Fake News Classification Using BERT and Traditional Machine Learning Approaches](../../ai/research/arxiv-2612-17852.md) ([Source](https://arxiv.org/abs/2612.17852)) - `ai/research`
-908. [Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR](../../ai/research/arxiv-2610-20461.md) ([Source](https://arxiv.org/abs/2610.20461)) - `ai/research`
-909. [Heterodyne Is All You Need: Optimal and Robust Single-Copy Non-Adaptive Gaussian State Learning](../../ai/research/arxiv-2612-18669.md) ([Source](https://arxiv.org/abs/2612.18669)) - `ai/research`
-910. [ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics](../../ai/research/arxiv-2612-18259.md) ([Source](https://arxiv.org/abs/2612.18259)) - `ai/research`
-911. [Active Listening: Learning to Move for Embodied Target Speech Extraction](../../ai/research/arxiv-2612-18140.md) ([Source](https://arxiv.org/abs/2612.18140)) - `ai/research`
-912. [TAILOR: Tailoring Tree Ensembles with LLM-Elicited Tail Priors](../../ai/research/arxiv-2612-18315.md) ([Source](https://arxiv.org/abs/2612.18315)) - `ai/research`
-913. [OpenSanctions Pairs: A Large-Scale Dataset for Pairwise Entity Matching](../../ai/research/arxiv-2603-11051.md) ([Source](https://arxiv.org/abs/2603.11051)) - `ai/research`
-914. [BCA: Bidirectional Causal Attention](../../ai/research/arxiv-2612-22625.md) ([Source](https://arxiv.org/abs/2612.22625)) - `ai/research`
-915. [What Transfers to an Unseen Benchmark? Lessons in Predicting AI Correctness at PAIEC 2026](../../ai/research/arxiv-2612-21422.md) ([Source](https://arxiv.org/abs/2612.21422)) - `ai/research`
-916. [CyPRESS: Efficient and Robust Anomaly Detection for Industrial Control Systems with Structurally Sparse Representations](../../ai/research/arxiv-2612-18867.md) ([Source](https://arxiv.org/abs/2612.18867)) - `ai/research`
-917. [Deriving Probabilistic Argumentation: Semantics as Equilibria of One Canonical Game](../../ai/research/arxiv-2612-22535.md) ([Source](https://arxiv.org/abs/2612.22535)) - `ai/research`
-918. [Conditional Classification of Structured Light Propagating in Turbulent Media](../../ai/research/arxiv-2612-17837.md) ([Source](https://arxiv.org/abs/2612.17837)) - `ai/research`
-919. [SolarFilNet-V4: An Efficient Multi-Scale Transformer with Curvilinear Strip Convolutions for Full-Disk Solar Filament Segmentation](../../ai/research/arxiv-2611-32193.md) ([Source](https://arxiv.org/abs/2611.32193)) - `ai/research`
-920. [Recovering Variable-Level Sensitivities in Controlled Koopman Models](../../ai/research/arxiv-2612-17788.md) ([Source](https://arxiv.org/abs/2612.17788)) - `ai/research`
-921. [A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning](../../ai/research/arxiv-2612-19580.md) ([Source](https://arxiv.org/abs/2612.19580)) - `ai/research`
-922. [Do Reasoning Models Learn When to Revise, or Only How Often?](../../ai/research/arxiv-2612-21468.md) ([Source](https://arxiv.org/abs/2612.21468)) - `ai/research`
-923. [A diffusion model based on quantum-channel corruption: Application to oral cancer images](../../ai/research/arxiv-2612-18757.md) ([Source](https://arxiv.org/abs/2612.18757)) - `ai/research`
-924. [You're Not a Doctor! Understanding VLM Refusal Invariance across Demographic and Interface Framings of Unanswerable Clinical Queries](../../ai/research/arxiv-2612-17386.md) ([Source](https://arxiv.org/abs/2612.17386)) - `ai/research`
-925. [Enhancing Zero-Shot Intention Decoding by Focusing on the Speech Planning Phase](../../ai/research/arxiv-2612-21563.md) ([Source](https://arxiv.org/abs/2612.21563)) - `ai/research`
-926. [Breaking Chains with Trees: Model-Parallel Deep Learning with $\mathcal{O}(\log N)$ Time Complexity](../../ai/research/arxiv-2606-21497.md) ([Source](https://arxiv.org/abs/2606.21497)) - `ai/research`
-927. [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](../../ai/research/arxiv-2612-17862.md) ([Source](https://arxiv.org/abs/2612.17862)) - `ai/research`
-928. [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](../../ai/research/arxiv-2612-18850.md) ([Source](https://arxiv.org/abs/2612.18850)) - `ai/research`
-929. [One Model, Two Failure Modes: Near-Orthogonal Hallucination Directions in Large Vision-Language Models](../../ai/research/arxiv-2612-20803.md) ([Source](https://arxiv.org/abs/2612.20803)) - `ai/research`
-930. [EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning](../../ai/research/arxiv-2612-18196.md) ([Source](https://arxiv.org/abs/2612.18196)) - `ai/research`
-931. [ChiVI: Plug-and-Play Chirality Injection via Signed-Volume Features for Molecular Foundation Models](../../ai/research/arxiv-2612-19982.md) ([Source](https://arxiv.org/abs/2612.19982)) - `ai/research`
-932. [Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset](../../ai/research/arxiv-2612-18964.md) ([Source](https://arxiv.org/abs/2612.18964)) - `ai/research`
-933. [Scaling Closed-Loop Feature Channel Configuration with LLMs](../../ai/research/arxiv-2607-20516.md) ([Source](https://arxiv.org/abs/2607.20516)) - `ai/research`
-934. [RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning](../../ai/research/arxiv-2612-17986.md) ([Source](https://arxiv.org/abs/2612.17986)) - `ai/research`
-935. [Self-Awareness in Frontier Language Models](../../ai/research/arxiv-2612-18003.md) ([Source](https://arxiv.org/abs/2612.18003)) - `ai/research`
-936. [Modaliff: A Unified Token Diffusion Model for Any-to-Any Generation](../../ai/research/arxiv-2610-25533.md) ([Source](https://arxiv.org/abs/2610.25533)) - `ai/research`
-937. [What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video](../../ai/research/arxiv-2612-14144.md) ([Source](https://arxiv.org/abs/2612.14144)) - `ai/research`
-938. [No Words Needed: Automated Semantic Prompt Injection via Text-Free Images](../../ai/research/arxiv-2612-18611.md) ([Source](https://arxiv.org/abs/2612.18611)) - `ai/research`
-939. [LAP: Learning-Augmented Partitioning for Accelerating Global Optimization of Nonconvex QCQPs](../../ai/research/arxiv-2612-20131.md) ([Source](https://arxiv.org/abs/2612.20131)) - `ai/research`
-940. [SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models](../../ai/research/arxiv-2612-18160.md) ([Source](https://arxiv.org/abs/2612.18160)) - `ai/research`
-941. [VITA-QinYu: Expressive Spoken Language Model for Role-Playing and Singing](../../ai/research/arxiv-2605-06765.md) ([Source](https://arxiv.org/abs/2605.06765)) - `ai/research`
-942. [Learning to Unlearn: Machine Unlearning via Learning the Unlearning Behaviors](../../ai/research/arxiv-2608-16700.md) ([Source](https://arxiv.org/abs/2608.16700)) - `ai/research`
-943. [A Paired RGB-Thermal Benchmark and the MaxSPD-YOLO Detector for Small Road-User Detection](../../ai/research/arxiv-2611-38072.md) ([Source](https://arxiv.org/abs/2611.38072)) - `ai/research`
-944. [Beyond Multiple Proxies: Bivariate Latent Causal Discovery from Mixed Data](../../ai/research/arxiv-2612-18746.md) ([Source](https://arxiv.org/abs/2612.18746)) - `ai/research`
-945. [Documented False Conductors as Negative Labels for Copper Prospect Ranking in Massive Sulfide Exploration](../../ai/research/arxiv-2612-19646.md) ([Source](https://arxiv.org/abs/2612.19646)) - `ai/research`
-946. [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](../../ai/research/arxiv-2612-22658.md) ([Source](https://arxiv.org/abs/2612.22658)) - `ai/research`
-947. [HiPA: History-Aware Policy Adaptation for the NeurIPS 2026 RoboSynChallenge](../../ai/research/arxiv-2612-17883.md) ([Source](https://arxiv.org/abs/2612.17883)) - `ai/research`
-948. [CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set](../../ai/research/arxiv-2612-20402.md) ([Source](https://arxiv.org/abs/2612.20402)) - `ai/research`
-949. [DashWorld: Benchmarking Visual World Modeling on Dashboards](../../ai/research/arxiv-2612-17885.md) ([Source](https://arxiv.org/abs/2612.17885)) - `ai/research`
-950. [Classifying and Explaining Treatment Access for Children with Visual Disability in India: A Machine Learning and Fairness Auditing Study](../../ai/research/arxiv-2612-17455.md) ([Source](https://arxiv.org/abs/2612.17455)) - `ai/research`
-951. [Bias in Quantized MLLMs: Abstention Shifts and Output Instability](../../ai/research/arxiv-2612-18591.md) ([Source](https://arxiv.org/abs/2612.18591)) - `ai/research`
-952. [Generation in the Limit as a Criterion of Scientific Success](../../ai/research/arxiv-2612-20321.md) ([Source](https://arxiv.org/abs/2612.20321)) - `ai/research`
-953. [From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials](../../ai/research/arxiv-2612-20010.md) ([Source](https://arxiv.org/abs/2612.20010)) - `ai/research`
-954. [Hypersonic Boundary Layer Generation via Spectral Binning and Subdomain-wise Conditional Diffusion](../../ai/research/arxiv-2606-15023.md) ([Source](https://arxiv.org/abs/2606.15023)) - `ai/research`
-955. [APCD: Adaptive Path-Contrastive Decoding for Reliable Large Language Model Generation](../../ai/research/arxiv-2605-09492.md) ([Source](https://arxiv.org/abs/2605.09492)) - `ai/research`
-956. [Light the Corners: Slot-Memories Control Information Highways over Loops](../../ai/research/arxiv-2612-19736.md) ([Source](https://arxiv.org/abs/2612.19736)) - `ai/research`
-957. [Automatic Rule Generation for Network Intent Assurance Using Decision Trees](../../ai/research/arxiv-2612-17432.md) ([Source](https://arxiv.org/abs/2612.17432)) - `ai/research`
-958. [Scalable and Interpretable Representation Alignment with Ordinal Similarity](../../ai/research/arxiv-2606-16379.md) ([Source](https://arxiv.org/abs/2606.16379)) - `ai/research`
-959. [Fast and Accurate Triangle Counting in Graph Streams Using Predictions](../../ai/research/arxiv-2409-15205.md) ([Source](https://arxiv.org/abs/2409.15205)) - `ai/research`
-960. [Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models](../../ai/research/arxiv-2612-17909.md) ([Source](https://arxiv.org/abs/2612.17909)) - `ai/research`
-961. [Full Rank and Stable Sampling of $\tanh$ Networks](../../ai/research/arxiv-2611-25867.md) ([Source](https://arxiv.org/abs/2611.25867)) - `ai/research`
-962. [LaPrune: Controllable Differentiable Sparsity at Million Scale](../../ai/research/arxiv-2608-04057.md) ([Source](https://arxiv.org/abs/2608.04057)) - `ai/research`
-963. [Budget-Constrained Pruning through a Bilevel Continuous Relaxation](../../ai/research/arxiv-2612-18138.md) ([Source](https://arxiv.org/abs/2612.18138)) - `ai/research`
-964. [Distributional Sobolev Training for Singular Fields](../../ai/research/arxiv-2612-19870.md) ([Source](https://arxiv.org/abs/2612.19870)) - `ai/research`
-965. [Learning Libraries of Scheduling Heuristics with Verifiable Rewards](../../ai/research/arxiv-2612-20271.md) ([Source](https://arxiv.org/abs/2612.20271)) - `ai/research`
-966. [Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits](../../ai/research/arxiv-2612-19725.md) ([Source](https://arxiv.org/abs/2612.19725)) - `ai/research`
-967. [EMMA: Energy Matching on Manifolds through Ambient Perturbations](../../ai/research/arxiv-2612-17680.md) ([Source](https://arxiv.org/abs/2612.17680)) - `ai/research`
-968. [Using Mechanistic Interpretability to Attack the Multilingual Gap in Safety Alignment](../../ai/research/arxiv-2607-01859.md) ([Source](https://arxiv.org/abs/2607.01859)) - `ai/research`
-969. [When LLM Decompilers Recompile More and Preserve Less](../../ai/research/arxiv-2609-05370.md) ([Source](https://arxiv.org/abs/2609.05370)) - `ai/research`
-970. [Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models](../../ai/research/arxiv-2612-19218.md) ([Source](https://arxiv.org/abs/2612.19218)) - `ai/research`
-971. [COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation](../../ai/research/arxiv-2608-04336.md) ([Source](https://arxiv.org/abs/2608.04336)) - `ai/research`
-972. [GUTooth: 3D Teeth Segmentation via Geometric Unwrapping](../../ai/research/arxiv-2612-18635.md) ([Source](https://arxiv.org/abs/2612.18635)) - `ai/research`
-973. [Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training](../../ai/research/arxiv-2612-20208.md) ([Source](https://arxiv.org/abs/2612.20208)) - `ai/research`
-974. [Safety Verification of Additive Tree Ensemble Policies via Symbolic Search](../../ai/research/arxiv-2612-20649.md) ([Source](https://arxiv.org/abs/2612.20649)) - `ai/research`
-975. [LaboroAI at LLMs4OL 2026 Tasks Flagship and Reuse: Less is More for LLM-based Ontology Learning](../../ai/research/arxiv-2612-21402.md) ([Source](https://arxiv.org/abs/2612.21402)) - `ai/research`
-976. [Eliciting Risk Aversion with Interactive Questioning](../../ai/research/arxiv-2308-08427.md) ([Source](https://arxiv.org/abs/2308.08427)) - `ai/research`
-977. [VibroML: an automated toolkit for high-throughput vibrational analysis and dynamic instability remediation of crystalline materials using machine-learned potentials](../../ai/research/arxiv-2604-27685.md) ([Source](https://arxiv.org/abs/2604.27685)) - `ai/research`
-978. [Explainable Federated Model for Carbon Emission Monitoring and Policy Support](../../ai/research/arxiv-2612-22748.md) ([Source](https://arxiv.org/abs/2612.22748)) - `ai/research`
-979. [Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](../../ai/research/arxiv-2612-20965.md) ([Source](https://arxiv.org/abs/2612.20965)) - `ai/research`
-980. [Variational Consensus Monte Carlo for Bayesian Mixture](../../ai/research/arxiv-2606-19643.md) ([Source](https://arxiv.org/abs/2606.19643)) - `ai/research`
-981. [Context-Guided Churn Prediction: Explainable Farmer Engagement in Agricultural Chatbots](../../ai/research/arxiv-2612-18038.md) ([Source](https://arxiv.org/abs/2612.18038)) - `ai/research`
-982. [Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search](../../ai/research/arxiv-2612-17692.md) ([Source](https://arxiv.org/abs/2612.17692)) - `ai/research`
-983. [SVI-Bench: Evaluating Human-Perceived Interaction Trajectories in Streaming Video Systems](../../ai/research/arxiv-2612-20777.md) ([Source](https://arxiv.org/abs/2612.20777)) - `ai/research`
-984. [Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening](../../ai/research/arxiv-2612-15285.md) ([Source](https://arxiv.org/abs/2612.15285)) - `ai/research`
-985. [CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials](../../ai/research/arxiv-2612-20583.md) ([Source](https://arxiv.org/abs/2612.20583)) - `ai/research`
-986. [Thermodynamic Approach and Saddle-Dominated Capacity of the LSE Dense Associative Memory](../../ai/research/arxiv-2612-18354.md) ([Source](https://arxiv.org/abs/2612.18354)) - `ai/research`
-987. [FedIBS: Federated Vision-Language Adaptation via Intrinsic Bias Selection](../../ai/research/arxiv-2612-18557.md) ([Source](https://arxiv.org/abs/2612.18557)) - `ai/research`
-988. [cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction](../../ai/research/arxiv-2612-18908.md) ([Source](https://arxiv.org/abs/2612.18908)) - `ai/research`
-989. [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](../../ai/research/arxiv-2612-10663.md) ([Source](https://arxiv.org/abs/2612.10663)) - `ai/research`
-990. [Exponential random graph models with soft clique constraints](../../ai/research/arxiv-2608-30869.md) ([Source](https://arxiv.org/abs/2608.30869)) - `ai/research`
-991. [GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models](../../ai/research/arxiv-2612-22627.md) ([Source](https://arxiv.org/abs/2612.22627)) - `ai/research`
-992. [Is One Direction Enough? Visual Embedding Rankability for Image Quality Assessment](../../ai/research/arxiv-2612-19151.md) ([Source](https://arxiv.org/abs/2612.19151)) - `ai/research`
-993. [Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning](../../ai/research/arxiv-2612-17569.md) ([Source](https://arxiv.org/abs/2612.17569)) - `ai/research`
-994. [ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models](../../ai/research/arxiv-2608-10004.md) ([Source](https://arxiv.org/abs/2608.10004)) - `ai/research`
-995. [CaLM: A Couinaud-aware Liver Model via Global-Regional Factorization and Multi-Landmark Perihepatic Control](../../ai/research/arxiv-2612-17501.md) ([Source](https://arxiv.org/abs/2612.17501)) - `ai/research`
-996. [When Do Unlabeled States Improve Markov Prediction?](../../ai/research/arxiv-2612-18822.md) ([Source](https://arxiv.org/abs/2612.18822)) - `ai/research`
-997. [FuseCorrect: Beyond Pointwise Recovery for Layer-Pruned LLMs via Causal Token-Graph Unrolling](../../ai/research/arxiv-2612-19916.md) ([Source](https://arxiv.org/abs/2612.19916)) - `ai/research`
-998. [Beyond Behavioral Accuracy: Evaluating Individual-Level Fidelity in LLM Investor Simulation](../../ai/research/arxiv-2610-26524.md) ([Source](https://arxiv.org/abs/2610.26524)) - `ai/research`
-999. [Certified Frame Pruning for CTC-Based Speech and Text Recognition](../../ai/research/arxiv-2612-18572.md) ([Source](https://arxiv.org/abs/2612.18572)) - `ai/research`
-1000. [Beyond Magnitude and Shape: A Direction-Aware Loss for Time Series Forecasting](../../ai/research/arxiv-2608-01857.md) ([Source](https://arxiv.org/abs/2608.01857)) - `ai/research`
-1001. [Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](../../ai/research/arxiv-2611-26420.md) ([Source](https://arxiv.org/abs/2611.26420)) - `ai/research`
-1002. [A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting](../../ai/research/arxiv-2612-17974.md) ([Source](https://arxiv.org/abs/2612.17974)) - `ai/research`
-1003. [LightWeave: A Unified Physics-to-Workload Infrastructure for Photonics-Empowered AI Systems at Scale](../../ai/research/arxiv-2612-19758.md) ([Source](https://arxiv.org/abs/2612.19758)) - `ai/research`
-1004. [DASC-SQL: Difficulty-aware and Structure-controllable Approach for Efficient Text-to-SQL Data Synthesis](../../ai/research/arxiv-2612-17377.md) ([Source](https://arxiv.org/abs/2612.17377)) - `ai/research`
-1005. [Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation](../../ai/research/arxiv-2612-19876.md) ([Source](https://arxiv.org/abs/2612.19876)) - `ai/research`
-1006. [Political Bias in Large Language Models Is a Curve, Not a Point](../../ai/research/arxiv-2612-15539.md) ([Source](https://arxiv.org/abs/2612.15539)) - `ai/research`
-1007. [VeriChain-FL: Decentralized federated learning via verifiable computation and consensus](../../ai/research/arxiv-2612-19644.md) ([Source](https://arxiv.org/abs/2612.19644)) - `ai/research`
-1008. [MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations](../../ai/research/arxiv-2612-18013.md) ([Source](https://arxiv.org/abs/2612.18013)) - `ai/research`
-1009. [pdfQA: Diverse, Challenging, and Realistic Question Answering over PDFs](../../ai/research/arxiv-2601-02285.md) ([Source](https://arxiv.org/abs/2601.02285)) - `ai/research`
-1010. [GeoReact: Learning and Evaluating Geometry-Conditioned Physical Video Continuation](../../ai/research/arxiv-2612-20925.md) ([Source](https://arxiv.org/abs/2612.20925)) - `ai/research`
-1011. [HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?](../../ai/research/arxiv-2612-20086.md) ([Source](https://arxiv.org/abs/2612.20086)) - `ai/research`
-1012. [Towards Understanding Adversarial Examples Systematically: Exploring Data Size, Task and Model Factors](../../ai/research/arxiv-1902-11019.md) ([Source](https://arxiv.org/abs/1902.11019)) - `ai/research`
-1013. [Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models](../../ai/research/arxiv-2612-18672.md) ([Source](https://arxiv.org/abs/2612.18672)) - `ai/research`
-1014. [Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding](../../ai/research/arxiv-2612-18853.md) ([Source](https://arxiv.org/abs/2612.18853)) - `ai/research`
-1015. [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](../../ai/research/arxiv-2612-18756.md) ([Source](https://arxiv.org/abs/2612.18756)) - `ai/research`
-1016. [Planning with Horn Inclusions under Coherence Update Semantics in DL-Lite (Extended Version)](../../ai/research/arxiv-2612-17000.md) ([Source](https://arxiv.org/abs/2612.17000)) - `ai/research`
-1017. [Disentanglement from Nonlinear Task Sparsity](../../ai/research/arxiv-2612-17731.md) ([Source](https://arxiv.org/abs/2612.17731)) - `ai/research`
-1018. [Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design](../../ai/research/arxiv-2612-19545.md) ([Source](https://arxiv.org/abs/2612.19545)) - `ai/research`
-1019. [SN-EDA: Skew-Normal Estimation of Distribution Algorithms](../../ai/research/arxiv-2611-26938.md) ([Source](https://arxiv.org/abs/2611.26938)) - `ai/research`
-1020. [CALM: Construct Alignment in Language Models](../../ai/research/arxiv-2612-17769.md) ([Source](https://arxiv.org/abs/2612.17769)) - `ai/research`
-1021. [Training-Free Hidden-State Refinement for Flow-Matching Image Generators](../../ai/research/arxiv-2608-29160.md) ([Source](https://arxiv.org/abs/2608.29160)) - `ai/research`
-1022. [ScaleShift: Base-Two Wire Lower Bounds for Threshold Circuits](../../ai/research/arxiv-2612-00239.md) ([Source](https://arxiv.org/abs/2612.00239)) - `ai/research`
-1023. [Meeting Learners Where They Are: Competency-Aware LLM Tutoring for Digital Newcomers](../../ai/research/arxiv-2612-18821.md) ([Source](https://arxiv.org/abs/2612.18821)) - `ai/research`
-1024. [EvoVerilog: Large Language Model Assisted Evolution of Verilog Code](../../ai/research/arxiv-2508-13156.md) ([Source](https://arxiv.org/abs/2508.13156)) - `ai/research`
-1025. [Colombo: A Frontier-to-Frontier Autoresearch System for Oracle-Based Optimization](../../ai/research/arxiv-2611-23080.md) ([Source](https://arxiv.org/abs/2611.23080)) - `ai/research`
-1026. [Economic Impact of Load Forecast Errors on MPC-Based Industrial Energy Management under Peak-Demand Tariffs](../../ai/research/arxiv-2612-17354.md) ([Source](https://arxiv.org/abs/2612.17354)) - `ai/research`
-1027. [Deterministic Policy Gradient for Reinforcement Learning with Continuous Time and Space](../../ai/research/arxiv-2509-23711.md) ([Source](https://arxiv.org/abs/2509.23711)) - `ai/research`
-1028. [Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence](../../ai/research/arxiv-2611-01677.md) ([Source](https://arxiv.org/abs/2611.01677)) - `ai/research`
-1029. [Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities](../../ai/research/arxiv-2612-17814.md) ([Source](https://arxiv.org/abs/2612.17814)) - `ai/research`
-1030. [Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](../../ai/research/arxiv-2612-19294.md) ([Source](https://arxiv.org/abs/2612.19294)) - `ai/research`
-1031. [A Sociolinguistic Analysis of Automatic Speech Recognition Bias in Newcastle English](../../ai/research/arxiv-2603-24549.md) ([Source](https://arxiv.org/abs/2603.24549)) - `ai/research`
-1032. [Learning from Modular Bits with an Application to Post-Quantum Encryption](../../ai/research/arxiv-2612-17488.md) ([Source](https://arxiv.org/abs/2612.17488)) - `ai/research`
-1033. [STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams](../../ai/research/arxiv-2612-22203.md) ([Source](https://arxiv.org/abs/2612.22203)) - `ai/research`
-1034. [Higher-arity PAC learning, VC dimension and packing lemma](../../ai/research/arxiv-2510-02420.md) ([Source](https://arxiv.org/abs/2510.02420)) - `ai/research`
-1035. [Mamba-3D as Masked Autoencoders for Accurate and Data-Efficient Analysis of Medical Ultrasound Videos](../../ai/research/arxiv-2503-20258.md) ([Source](https://arxiv.org/abs/2503.20258)) - `ai/research`
-1036. [End-to-End Analysis of Charge Stability Diagrams with Transformers](../../ai/research/arxiv-2508-15710.md) ([Source](https://arxiv.org/abs/2508.15710)) - `ai/research`
-1037. [A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis](../../ai/research/arxiv-2612-18241.md) ([Source](https://arxiv.org/abs/2612.18241)) - `ai/research`
-1038. [Revision-Ready Memory: What a Note Must Keep So That a Changed Premise Can Be Recomputed](../../ai/research/arxiv-2612-16362.md) ([Source](https://arxiv.org/abs/2612.16362)) - `ai/research`
-1039. [Verified Automation of Input/Output Logics with Constraints and Norm Preferences](../../ai/research/arxiv-2612-14040.md) ([Source](https://arxiv.org/abs/2612.14040)) - `ai/research`
-1040. [ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training](../../ai/research/arxiv-2612-17844.md) ([Source](https://arxiv.org/abs/2612.17844)) - `ai/research`
-1041. [CEDAR: CUDA-Enabled Decision-Tree Algorithm for Regression](../../ai/research/arxiv-2612-21706.md) ([Source](https://arxiv.org/abs/2612.21706)) - `ai/research`
-1042. [Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving](../../ai/research/arxiv-2612-22271.md) ([Source](https://arxiv.org/abs/2612.22271)) - `ai/research`
-1043. [Recovering Intention from Distorted Speech in Patients Using EEG](../../ai/research/arxiv-2612-21568.md) ([Source](https://arxiv.org/abs/2612.21568)) - `ai/research`
-1044. [ResGate: A Category Firewall for Selectively Serving Abliterated Language Models](../../ai/research/arxiv-2612-18498.md) ([Source](https://arxiv.org/abs/2612.18498)) - `ai/research`
-1045. [Human-like Color Discrimination in Vision-Language Models: Hue-Chroma Asymmetries, Color-Space Dependence, and Scaling](../../ai/research/arxiv-2612-18387.md) ([Source](https://arxiv.org/abs/2612.18387)) - `ai/research`
-1046. [Multi-Candidate Verbalization as a Reactive Measurement Instrument: Taxonomy, Reconciliation, and Bounds under Homogenization and Knowledge Collapse](../../ai/research/arxiv-2612-18153.md) ([Source](https://arxiv.org/abs/2612.18153)) - `ai/research`
-1047. [TFM as Policy: Learning to Act in Context with Tabular Foundation Models](../../ai/research/arxiv-2612-21758.md) ([Source](https://arxiv.org/abs/2612.21758)) - `ai/research`
-1048. [CuBAS: Curvature-Based Adaptive Sampling](../../ai/research/arxiv-2607-03145.md) ([Source](https://arxiv.org/abs/2607.03145)) - `ai/research`
-1049. [Shallow Reservoir-Triggered Seismicity Masks Deep Tectonic Locking in a Mature Seismic Gap](../../ai/research/arxiv-2607-19606.md) ([Source](https://arxiv.org/abs/2607.19606)) - `ai/research`
-1050. [Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants](../../ai/research/arxiv-2612-20317.md) ([Source](https://arxiv.org/abs/2612.20317)) - `ai/research`
-1051. [Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models](../../ai/research/arxiv-2612-19921.md) ([Source](https://arxiv.org/abs/2612.19921)) - `ai/research`
-1052. [Reading the Chat Room: Classifying Intents within an Irish Casual Football Community for Use in Automated Admin](../../ai/research/arxiv-2612-18583.md) ([Source](https://arxiv.org/abs/2612.18583)) - `ai/research`
-1053. [Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation](../../ai/research/arxiv-2612-22753.md) ([Source](https://arxiv.org/abs/2612.22753)) - `ai/research`
-1054. [CurveRL: Principled Distribution-Aware Context Reweighting for LLM Reasoning](../../ai/research/arxiv-2605-24331.md) ([Source](https://arxiv.org/abs/2605.24331)) - `ai/research`
-1055. [MONA: Model-Oriented iNstruction Data Curation via Latent Capability Analysis](../../ai/research/arxiv-2510-00040.md) ([Source](https://arxiv.org/abs/2510.00040)) - `ai/research`
-1056. [Beyond Block Boundaries: Multi-Block Editing for Diffusion Large Language Models](../../ai/research/arxiv-2607-22663.md) ([Source](https://arxiv.org/abs/2607.22663)) - `ai/research`
-1057. [Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study](../../ai/research/arxiv-2612-17564.md) ([Source](https://arxiv.org/abs/2612.17564)) - `ai/research`
-1058. [Novelty and Correctness: Task-Aligned Uncertainty Estimation in Vision-Language Models](../../ai/research/arxiv-2612-22008.md) ([Source](https://arxiv.org/abs/2612.22008)) - `ai/research`
-1059. [Diagnosing Outer Step Computation in Tiny Recursive Models](../../ai/research/arxiv-2612-19236.md) ([Source](https://arxiv.org/abs/2612.19236)) - `ai/research`
-1060. [One-Layer Transformers Provably Learn In-Context K-Nearest Neighbor Prediction with Chain-of-Thought](../../ai/research/arxiv-2610-16798.md) ([Source](https://arxiv.org/abs/2610.16798)) - `ai/research`
-1061. [Characterizing Native-Language Variation in Learner English Representations](../../ai/research/arxiv-2612-18590.md) ([Source](https://arxiv.org/abs/2612.18590)) - `ai/research`
-1062. [QCeNN-Laya: Towards Quantum-Native Decision Intelligence](../../ai/research/arxiv-2612-17792.md) ([Source](https://arxiv.org/abs/2612.17792)) - `ai/research`
-1063. [On a joint simultaneous learning of relevant feature subsets and subspaces in regression-like problems](../../ai/research/arxiv-2607-28080.md) ([Source](https://arxiv.org/abs/2607.28080)) - `ai/research`
-1064. [Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals](../../ai/research/arxiv-2612-18514.md) ([Source](https://arxiv.org/abs/2612.18514)) - `ai/research`
-1065. [A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization](../../ai/research/arxiv-2612-17666.md) ([Source](https://arxiv.org/abs/2612.17666)) - `ai/research`
-1066. [Accelerating RL Post-Training Rollouts via System-Integrated Speculative Decoding](../../ai/research/arxiv-2604-26779.md) ([Source](https://arxiv.org/abs/2604.26779)) - `ai/research`
-1067. [Geometry-Agnostic Atom Segmentation with Blob-Net](../../ai/research/arxiv-2612-17515.md) ([Source](https://arxiv.org/abs/2612.17515)) - `ai/research`
-1068. [Planning Task Shielding: Detecting and Repairing Flaws in Planning Tasks through Turning them Unsolvable](../../ai/research/arxiv-2604-07042.md) ([Source](https://arxiv.org/abs/2604.07042)) - `ai/research`
-1069. [HeadWiseKV: Budgeted Per-KV-Head Residency for Hybrid Long-Context LLMs](../../ai/research/arxiv-2609-02029.md) ([Source](https://arxiv.org/abs/2609.02029)) - `ai/research`
-1070. [P4Ms: Privacy Measurements for Multistage and Multimodal Models](../../ai/research/arxiv-2612-17696.md) ([Source](https://arxiv.org/abs/2612.17696)) - `ai/research`
-1071. [Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits](../../ai/research/arxiv-2612-17940.md) ([Source](https://arxiv.org/abs/2612.17940)) - `ai/research`
-1072. [CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs](../../ai/research/arxiv-2612-22468.md) ([Source](https://arxiv.org/abs/2612.22468)) - `ai/research`
-1073. [Detecting Visual Prompt Injection in Vision Language Models with a Recall Guarantee](../../ai/research/arxiv-2612-19168.md) ([Source](https://arxiv.org/abs/2612.19168)) - `ai/research`
-1074. [WorldTriage: Typed Evidence Repair for Multimodal World Models](../../ai/research/arxiv-2612-18338.md) ([Source](https://arxiv.org/abs/2612.18338)) - `ai/research`
-1075. [Context Bounded Plans for Hierarchical Task Networks](../../ai/research/arxiv-2612-19684.md) ([Source](https://arxiv.org/abs/2612.19684)) - `ai/research`
-1076. [Can Token Backbones Read Fixed Affective Features?](../../ai/research/arxiv-2612-20841.md) ([Source](https://arxiv.org/abs/2612.20841)) - `ai/research`
-1077. [GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via Disjoint Execution Partitions](../../ai/research/arxiv-2611-04222.md) ([Source](https://arxiv.org/abs/2611.04222)) - `ai/research`
-1078. [Generalized Multimodal Industrial Anomaly Detection](../../ai/research/arxiv-2612-19150.md) ([Source](https://arxiv.org/abs/2612.19150)) - `ai/research`
-1079. [Logits Don't Lie: Simple Supervision Rapidly Calibrates Reasoning Models](../../ai/research/arxiv-2612-18000.md) ([Source](https://arxiv.org/abs/2612.18000)) - `ai/research`
-1080. [Automated discovery of quantum-enhanced telescopes](../../ai/research/arxiv-2612-22914.md) ([Source](https://arxiv.org/abs/2612.22914)) - `ai/research`
-1081. [Language Models Reject Claims Made in Their Own Explanations](../../ai/research/arxiv-2612-22117.md) ([Source](https://arxiv.org/abs/2612.22117)) - `ai/research`
-1082. [Physics-Based Machine Learning: Lecture Notes](../../ai/research/arxiv-2612-17513.md) ([Source](https://arxiv.org/abs/2612.17513)) - `ai/research`
-1083. [When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE](../../ai/research/arxiv-2612-19754.md) ([Source](https://arxiv.org/abs/2612.19754)) - `ai/research`
-1084. [Geometry-Aware MCTS for Extremal Problems in Combinatorial Geometry](../../ai/research/arxiv-2606-26399.md) ([Source](https://arxiv.org/abs/2606.26399)) - `ai/research`
-1085. [From Probabilistic Argumentation to Three-Valued Weighted Gradual Semantics](../../ai/research/arxiv-2612-22509.md) ([Source](https://arxiv.org/abs/2612.22509)) - `ai/research`
-1086. [Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model](../../ai/research/arxiv-2612-19656.md) ([Source](https://arxiv.org/abs/2612.19656)) - `ai/research`
-1087. [What Does Key-Value Steering Change in Recursive Self-Distillation?](../../ai/research/arxiv-2610-07237.md) ([Source](https://arxiv.org/abs/2610.07237)) - `ai/research`
-1088. [Automatic Differentiation with Constraints in Forward and Inverse Problems](../../ai/research/arxiv-2610-27888.md) ([Source](https://arxiv.org/abs/2610.27888)) - `ai/research`
-1089. [A Posteriori Error Analysis for Decoupled Neural Approximations of Fully Coupled FBSDEs with Control Mismatch](../../ai/research/arxiv-2606-29474.md) ([Source](https://arxiv.org/abs/2606.29474)) - `ai/research`
-1090. [GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification](../../ai/research/arxiv-2612-18044.md) ([Source](https://arxiv.org/abs/2612.18044)) - `ai/research`
-1091. [The VC-dimension of vertex-bounded polytopes](../../ai/research/arxiv-2612-18511.md) ([Source](https://arxiv.org/abs/2612.18511)) - `ai/research`
-1092. [RTP: Recall Then Prune for the Recall-Interference Paradox in High-Resolution MLLMs](../../ai/research/arxiv-2612-21645.md) ([Source](https://arxiv.org/abs/2612.21645)) - `ai/research`
-1093. [On the Computational Complexity of Explaining Graph Neural Networks](../../ai/research/arxiv-2612-18457.md) ([Source](https://arxiv.org/abs/2612.18457)) - `ai/research`
-1094. [Quantitative causal inference in terms of information flow through significance test](../../ai/research/arxiv-2612-21991.md) ([Source](https://arxiv.org/abs/2612.21991)) - `ai/research`
-1095. [Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations](../../ai/research/arxiv-2612-18506.md) ([Source](https://arxiv.org/abs/2612.18506)) - `ai/research`
-1096. [U-tagging: Estimating & Communicating Claim-Level Uncertainty in Language Models via Markup](../../ai/research/arxiv-2612-20219.md) ([Source](https://arxiv.org/abs/2612.20219)) - `ai/research`
-1097. [Routine colonoscopy images reveal a mucosal ageing phenotype associated with subsequent colorectal risk](../../ai/research/arxiv-2612-21782.md) ([Source](https://arxiv.org/abs/2612.21782)) - `ai/research`
-1098. [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](../../ai/research/arxiv-2612-11173.md) ([Source](https://arxiv.org/abs/2612.11173)) - `ai/research`
-1099. [Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies](../../ai/research/arxiv-2612-19947.md) ([Source](https://arxiv.org/abs/2612.19947)) - `ai/research`
-1100. [Heterogeneous Dose-Response Surface Estimation via Blockwise Decomposition under Limited Overlap](../../ai/research/arxiv-2612-15032.md) ([Source](https://arxiv.org/abs/2612.15032)) - `ai/research`
-1101. [Language as a First-Class Citizen in Multimodal Representation Learning](../../ai/research/arxiv-2612-02712.md) ([Source](https://arxiv.org/abs/2612.02712)) - `ai/research`
-1102. [TREK: Benchmarking Reaction-Level Transition-State Ensemble Recovery](../../ai/research/arxiv-2612-18647.md) ([Source](https://arxiv.org/abs/2612.18647)) - `ai/research`
-1103. [RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition](../../ai/research/arxiv-2612-17634.md) ([Source](https://arxiv.org/abs/2612.17634)) - `ai/research`
-1104. [ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation](../../ai/research/arxiv-2612-18421.md) ([Source](https://arxiv.org/abs/2612.18421)) - `ai/research`
-1105. [KALEIDO: Input-Space Adaptation of a Vision Model for Time-Series Forecasting Through Gated Fold Geometries](../../ai/research/arxiv-2610-04786.md) ([Source](https://arxiv.org/abs/2610.04786)) - `ai/research`
-1106. [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](../../ai/research/arxiv-2612-17933.md) ([Source](https://arxiv.org/abs/2612.17933)) - `ai/research`
-1107. [Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts](../../ai/research/arxiv-2611-25191.md) ([Source](https://arxiv.org/abs/2611.25191)) - `ai/research`
-1108. [RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning](../../ai/research/arxiv-2612-21481.md) ([Source](https://arxiv.org/abs/2612.21481)) - `ai/research`
-1109. [An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems](../../ai/research/arxiv-2612-22815.md) ([Source](https://arxiv.org/abs/2612.22815)) - `ai/research`
+1. [Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy](../../ai/rag/arxiv-2612-17505.md) ([Source](https://arxiv.org/abs/2612.17505)) - `ai/rag`
+2. [CryoProt: A Protein Pretraining Framework with Cross-Box Interactions on Cryo-EM Density Maps](../../ai/rag/arxiv-2606-00955.md) ([Source](https://arxiv.org/abs/2606.00955)) - `ai/rag`
+3. [Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning](../../ai/rag/arxiv-2612-27115.md) ([Source](https://arxiv.org/abs/2612.27115)) - `ai/rag`
+4. [Learning Monitorable Specifications for Early Failure Detection via Robustness-Guided Memetic Search](../../ai/rag/arxiv-2612-18518.md) ([Source](https://arxiv.org/abs/2612.18518)) - `ai/rag`
+5. [An End-to-End "Perception-Decision" UAV Penetration Strategy Network Based on a Depth Camera](../../ai/rag/arxiv-2612-17379.md) ([Source](https://arxiv.org/abs/2612.17379)) - `ai/rag`
+6. [PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish](../../ai/rag/arxiv-2612-19069.md) ([Source](https://arxiv.org/abs/2612.19069)) - `ai/rag`
+7. [AdapTools: Adaptive Tool-based Indirect Prompt Injection Attacks on Agentic LLMs](../../ai/rag/arxiv-2602-20720.md) ([Source](https://arxiv.org/abs/2602.20720)) - `ai/rag`
+8. [QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification](../../ai/rag/arxiv-2611-36857.md) ([Source](https://arxiv.org/abs/2611.36857)) - `ai/rag`
+9. [Ontology-Driven Agents for Industrial Asset Operations](../../ai/rag/arxiv-2612-18004.md) ([Source](https://arxiv.org/abs/2612.18004)) - `ai/rag`
+10. [Beyond Task Success in Language-Conditioned Robotics](../../ai/rag/arxiv-2612-18169.md) ([Source](https://arxiv.org/abs/2612.18169)) - `ai/rag`
+11. [SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models](../../ai/rag/arxiv-2612-18674.md) ([Source](https://arxiv.org/abs/2612.18674)) - `ai/rag`
+12. [Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation](../../ai/rag/arxiv-2612-25263.md) ([Source](https://arxiv.org/abs/2612.25263)) - `ai/rag`
+13. [Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters](../../ai/rag/arxiv-2612-25781.md) ([Source](https://arxiv.org/abs/2612.25781)) - `ai/rag`
+14. [IIT Patna at "ICMI 2026 Grand Challenge on Cross-Cultural Misogynistic Meme Detection (CC-MMD)"](../../ai/rag/arxiv-2612-17797.md) ([Source](https://arxiv.org/abs/2612.17797)) - `ai/rag`
+15. [Resolvent-Preconditioned Conformal Prediction for DeepONet Surrogates of Stochastic Partial Differential Equations under Distribution Shift](../../ai/rag/arxiv-2612-18771.md) ([Source](https://arxiv.org/abs/2612.18771)) - `ai/rag`
+16. [User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study](../../ai/rag/arxiv-2612-18750.md) ([Source](https://arxiv.org/abs/2612.18750)) - `ai/rag`
+17. [Asymmetric benefits of human-AI collaboration with Concept Bottleneck Models](../../ai/rag/arxiv-2608-25581.md) ([Source](https://arxiv.org/abs/2608.25581)) - `ai/rag`
+18. [Privacy and Release Size in Synthetic Data: Optimal Disclosure Power](../../ai/rag/arxiv-2612-18601.md) ([Source](https://arxiv.org/abs/2612.18601)) - `ai/rag`
+19. [Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards](../../ai/rag/arxiv-2612-17422.md) ([Source](https://arxiv.org/abs/2612.17422)) - `ai/rag`
+20. [Rectified Looped Transformer](../../ai/rag/arxiv-2611-16265.md) ([Source](https://arxiv.org/abs/2611.16265)) - `ai/rag`
+21. [The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs](../../ai/rag/arxiv-2612-19047.md) ([Source](https://arxiv.org/abs/2612.19047)) - `ai/rag`
+22. [Quantum HiPPO State-Space Memory via Schr\"odingerization, LCHS, and QSVT: Exact Block-Encodings, Interaction-Picture Fast-Forwarding, and Honest Resource Limits](../../ai/rag/arxiv-2612-26402.md) ([Source](https://arxiv.org/abs/2612.26402)) - `ai/rag`
+23. [How Much Do Structural Tools Help Small Coding Agents? A Placebo-Controlled Scale Study of Code Localization](../../ai/rag/arxiv-2610-33958.md) ([Source](https://arxiv.org/abs/2610.33958)) - `ai/rag`
+24. [SAEVoting: Auditable Feature-Level Cross-Lingual Safety Alignment via Sparse Autoencoders](../../ai/rag/arxiv-2612-21562.md) ([Source](https://arxiv.org/abs/2612.21562)) - `ai/rag`
+25. [Synthesizing Public Opinions with LLMs: Role Creation, Impacts, and the Future to eDemocracy](../../ai/rag/arxiv-2504-00241.md) ([Source](https://arxiv.org/abs/2504.00241)) - `ai/rag`
+26. [AuscultSafe: Learning When Not to Answer in Medical Audio-Language Models](../../ai/rag/arxiv-2612-18411.md) ([Source](https://arxiv.org/abs/2612.18411)) - `ai/rag`
+27. [Design of Hybrid Wind Turbine with Embedded Mechanical Storage providing Dispatch Capability](../../ai/rag/arxiv-2612-25236.md) ([Source](https://arxiv.org/abs/2612.25236)) - `ai/rag`
+28. [SHD-MEIS: When to Limit and When to Debunk an Online Rumor](../../ai/rag/arxiv-2612-16489.md) ([Source](https://arxiv.org/abs/2612.16489)) - `ai/rag`
+29. [AuraWorld: An Agent Harness for Self-Evolving Code to World](../../ai/rag/arxiv-2612-26709.md) ([Source](https://arxiv.org/abs/2612.26709)) - `ai/rag`
+30. [ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents](../../ai/rag/arxiv-2606-18037.md) ([Source](https://arxiv.org/abs/2606.18037)) - `ai/rag`
+31. [LLMs as Automated Trading Strategy Generators](../../ai/rag/arxiv-2612-17405.md) ([Source](https://arxiv.org/abs/2612.17405)) - `ai/rag`
+32. [SAVE-CoT: Stepwise Actionable Verification for Evidence-Grounded Chain-of-Thought](../../ai/rag/arxiv-2612-01797.md) ([Source](https://arxiv.org/abs/2612.01797)) - `ai/rag`
+33. [Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision](../../ai/rag/arxiv-2612-19729.md) ([Source](https://arxiv.org/abs/2612.19729)) - `ai/rag`
+34. [Sharper Regret Bounds for Time-Varying Gaussian Process Bandits with Constant Exploration](../../ai/rag/arxiv-2608-18863.md) ([Source](https://arxiv.org/abs/2608.18863)) - `ai/rag`
+35. [Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](../../ai/rag/arxiv-2607-24354.md) ([Source](https://arxiv.org/abs/2607.24354)) - `ai/rag`
+36. [RW-Post: Auditable Evidence-Grounded Multimodal Fact-Checking in the Wild](../../ai/rag/arxiv-2512-22933.md) ([Source](https://arxiv.org/abs/2512.22933)) - `ai/rag`
+37. [Multi-agent Scaling Across Disjunctive and Compensatory Tasks](../../ai/rag/arxiv-2609-31563.md) ([Source](https://arxiv.org/abs/2609.31563)) - `ai/rag`
+38. [Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control](../../ai/rag/arxiv-2612-23741.md) ([Source](https://arxiv.org/abs/2612.23741)) - `ai/rag`
+39. [SCOPE: Prompt Evolution for Enhancing Agent Effectiveness](../../ai/rag/arxiv-2512-15374.md) ([Source](https://arxiv.org/abs/2512.15374)) - `ai/rag`
+40. [Automated Off-Policy Estimator Selection via Supervised Learning](../../ai/rag/arxiv-2406-18022.md) ([Source](https://arxiv.org/abs/2406.18022)) - `ai/rag`
+41. [When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression](../../ai/rag/arxiv-2612-26129.md) ([Source](https://arxiv.org/abs/2612.26129)) - `ai/rag`
+42. [EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity](../../ai/rag/arxiv-2612-19715.md) ([Source](https://arxiv.org/abs/2612.19715)) - `ai/rag`
+43. [From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems](../../ai/rag/arxiv-2612-17804.md) ([Source](https://arxiv.org/abs/2612.17804)) - `ai/rag`
+44. [TRACS: Combining LLM-Generated Plan Trajectories with Classical Search for Numeric Planning](../../ai/rag/arxiv-2612-21833.md) ([Source](https://arxiv.org/abs/2612.21833)) - `ai/rag`
+45. [Semantics over structure - on the importance of Grounding Concept Embeddings](../../ai/rag/arxiv-2612-26993.md) ([Source](https://arxiv.org/abs/2612.26993)) - `ai/rag`
+46. [A Generalized Tikhonov Layer for Interpretable-by-design Graph Neural Networks](../../ai/rag/arxiv-2605-28578.md) ([Source](https://arxiv.org/abs/2605.28578)) - `ai/rag`
+47. [CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration](../../ai/rag/arxiv-2608-19536.md) ([Source](https://arxiv.org/abs/2608.19536)) - `ai/rag`
+48. [PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems](../../ai/rag/arxiv-2612-17799.md) ([Source](https://arxiv.org/abs/2612.17799)) - `ai/rag`
+49. [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architecture](../../ai/rag/arxiv-2611-37751.md) ([Source](https://arxiv.org/abs/2611.37751)) - `ai/rag`
+50. [Wenbo: Scaling Agent Reasoning via Dynamic DAG Scheduling](../../ai/rag/arxiv-2612-25224.md) ([Source](https://arxiv.org/abs/2612.25224)) - `ai/rag`
+51. [Diagnose, Recover, Certify: Task Readiness under Hidden Dynamics Changes](../../ai/rag/arxiv-2609-20304.md) ([Source](https://arxiv.org/abs/2609.20304)) - `ai/rag`
+52. [RAG-Stack: Co-Optimizing RAG Serving Performance and Quality](../../ai/rag/arxiv-2608-03487.md) ([Source](https://arxiv.org/abs/2608.03487)) - `ai/rag`
+53. [$\alpha$-Smith: Workflow-Level Fuzzing for Agent Frameworks](../../ai/rag/arxiv-2612-20320.md) ([Source](https://arxiv.org/abs/2612.20320)) - `ai/rag`
+54. [AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63](../../ai/rag/arxiv-2612-18456.md) ([Source](https://arxiv.org/abs/2612.18456)) - `ai/rag`
+55. [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](../../ai/rag/arxiv-2612-22933.md) ([Source](https://arxiv.org/abs/2612.22933)) - `ai/rag`
+56. [PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting](../../ai/rag/arxiv-2612-18148.md) ([Source](https://arxiv.org/abs/2612.18148)) - `ai/rag`
+57. [Beyond Uniform Rewards: Shaping Margins at Decision Boundaries for Group Relative Policy Optimization](../../ai/rag/arxiv-2612-20757.md) ([Source](https://arxiv.org/abs/2612.20757)) - `ai/rag`
+58. [What Can Machine Learning Learn About Bitcoin's Next-Day Direction?](../../ai/rag/arxiv-2612-18797.md) ([Source](https://arxiv.org/abs/2612.18797)) - `ai/rag`
+59. [Luxical 2.0: Upgraded Lexical-Dense Embeddings](../../ai/rag/arxiv-2612-17639.md) ([Source](https://arxiv.org/abs/2612.17639)) - `ai/rag`
+60. [When Conditions Change: Measuring Target-Set Robustness in Visual Grounding](../../ai/rag/arxiv-2612-19959.md) ([Source](https://arxiv.org/abs/2612.19959)) - `ai/rag`
+61. [FragBART: fragment-masked denoising for molecular generation with SAFE](../../ai/rag/arxiv-2612-17958.md) ([Source](https://arxiv.org/abs/2612.17958)) - `ai/rag`
+62. [Medical vision-language models keep reporting lesions that have been erased from the image](../../ai/rag/arxiv-2611-13006.md) ([Source](https://arxiv.org/abs/2611.13006)) - `ai/rag`
+63. [Neural Network Acceleration on MPSoC board: Integrating SLAC's SNL and Auto-SNL](../../ai/rag/arxiv-2508-21739.md) ([Source](https://arxiv.org/abs/2508.21739)) - `ai/rag`
+64. [MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows](../../ai/rag/arxiv-2609-37053.md) ([Source](https://arxiv.org/abs/2609.37053)) - `ai/rag`
+65. [Thanks for Failing: Better Test-Time Search from Wrong Attempts](../../ai/rag/arxiv-2612-21487.md) ([Source](https://arxiv.org/abs/2612.21487)) - `ai/rag`
+66. [Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints](../../ai/rag/arxiv-2612-21183.md) ([Source](https://arxiv.org/abs/2612.21183)) - `ai/rag`
+67. [MaxSail: Navigating the Sea of Web Information with Agentic Search](../../ai/rag/arxiv-2612-12367.md) ([Source](https://arxiv.org/abs/2612.12367)) - `ai/rag`
+68. [Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents](../../ai/rag/arxiv-2612-20734.md) ([Source](https://arxiv.org/abs/2612.20734)) - `ai/rag`
+69. [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](../../ai/rag/arxiv-2612-25837.md) ([Source](https://arxiv.org/abs/2612.25837)) - `ai/rag`
+70. [AST: Adaptive, Seamless, and Training-Free Precise Speech Editing](../../ai/rag/arxiv-2604-16056.md) ([Source](https://arxiv.org/abs/2604.16056)) - `ai/rag`
+71. [DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness](../../ai/rag/arxiv-2603-07904.md) ([Source](https://arxiv.org/abs/2603.07904)) - `ai/rag`
+72. [Group-wise Geometric Guidance for RFdiffusion](../../ai/rag/arxiv-2612-17854.md) ([Source](https://arxiv.org/abs/2612.17854)) - `ai/rag`
+73. [EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video](../../ai/rag/arxiv-2612-20864.md) ([Source](https://arxiv.org/abs/2612.20864)) - `ai/rag`
+74. [Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](../../ai/rag/arxiv-2612-18876.md) ([Source](https://arxiv.org/abs/2612.18876)) - `ai/rag`
+75. [DevPilot: Operation Recommendation for IoT Devices in a Smart Home Platform](../../ai/rag/arxiv-2511-14227.md) ([Source](https://arxiv.org/abs/2511.14227)) - `ai/rag`
+76. [When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials](../../ai/rag/arxiv-2612-22219.md) ([Source](https://arxiv.org/abs/2612.22219)) - `ai/rag`
+77. [Corrector-Based Diffusion Posterior Sampling](../../ai/rag/arxiv-2612-18747.md) ([Source](https://arxiv.org/abs/2612.18747)) - `ai/rag`
+78. [JoLI: Boosting Driving World Models with LiDAR Supervision](../../ai/rag/arxiv-2612-17126.md) ([Source](https://arxiv.org/abs/2612.17126)) - `ai/rag`
+79. [RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation](../../ai/rag/arxiv-2612-22478.md) ([Source](https://arxiv.org/abs/2612.22478)) - `ai/rag`
+80. [IIT Patna at "ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures"](../../ai/rag/arxiv-2612-17751.md) ([Source](https://arxiv.org/abs/2612.17751)) - `ai/rag`
+81. [Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications](../../ai/rag/arxiv-2612-26414.md) ([Source](https://arxiv.org/abs/2612.26414)) - `ai/rag`
+82. [XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](../../ai/rag/arxiv-2612-26417.md) ([Source](https://arxiv.org/abs/2612.26417)) - `ai/rag`
+83. [VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents](../../ai/rag/arxiv-2612-18128.md) ([Source](https://arxiv.org/abs/2612.18128)) - `ai/rag`
+84. [DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models](../../ai/rag/arxiv-2612-18252.md) ([Source](https://arxiv.org/abs/2612.18252)) - `ai/rag`
+85. [When Seeing Overrides Hearing: Mitigating Visual Dominance and Cross-Modal Hallucination in Audio-Visual LLMs](../../ai/rag/arxiv-2612-21914.md) ([Source](https://arxiv.org/abs/2612.21914)) - `ai/rag`
+86. [Divide-and-Conquer Causal Structure Learning in the Possible Presence of Latent Variables](../../ai/rag/arxiv-2605-10651.md) ([Source](https://arxiv.org/abs/2605.10651)) - `ai/rag`
+87. [When Does Data Mixing Superscale?](../../ai/rag/arxiv-2612-21025.md) ([Source](https://arxiv.org/abs/2612.21025)) - `ai/rag`
+88. [Beware of GeeksBearing Gifts: Building True EU Frontier AI Sovereignty](../../ai/rag/arxiv-2606-07536.md) ([Source](https://arxiv.org/abs/2606.07536)) - `ai/rag`
+89. [Interpretable Machine Learning in Physics: A Review](../../ai/rag/arxiv-2503-23616.md) ([Source](https://arxiv.org/abs/2503.23616)) - `ai/rag`
+90. [Active Quantum Kernel Acquisition for Gaussian Process Regression](../../ai/rag/arxiv-2606-28833.md) ([Source](https://arxiv.org/abs/2606.28833)) - `ai/rag`
+91. [When Model Merging Rivals Joint Multi-Task Reinforcement Learning: A Task-Vector Geometry Analysis](../../ai/rag/arxiv-2607-16062.md) ([Source](https://arxiv.org/abs/2607.16062)) - `ai/rag`
+92. [ResLorB: Residual Connections with Nonlinear Low-rank Branches](../../ai/rag/arxiv-2612-25762.md) ([Source](https://arxiv.org/abs/2612.25762)) - `ai/rag`
+93. [Agent-written tapeless adjoints: a rule-constrained writer-reviewer procedure for hand-style reverse-mode automatic differentiation in C++ and CUDA](../../ai/rag/arxiv-2612-26419.md) ([Source](https://arxiv.org/abs/2612.26419)) - `ai/rag`
+94. [Same Beliefs, Different Policies: Learning Reusable Representations for Early Stopping in LLM Reasoning](../../ai/rag/arxiv-2610-30450.md) ([Source](https://arxiv.org/abs/2610.30450)) - `ai/rag`
+95. [Alternating Abduction and Planning over Temporal Dynamic Knowledge Graphs](../../ai/rag/arxiv-2607-27287.md) ([Source](https://arxiv.org/abs/2607.27287)) - `ai/rag`
+96. [GREAT-EER: Graph Edge Attention Network for Emergency Evacuation Responses](../../ai/rag/arxiv-2602-14676.md) ([Source](https://arxiv.org/abs/2602.14676)) - `ai/rag`
+97. [ContactFlow: A video action conditioning that transfers across embodiments](../../ai/rag/arxiv-2607-26579.md) ([Source](https://arxiv.org/abs/2607.26579)) - `ai/rag`
+98. [PhiMixer: Forecast-Origin Phase Conditioning for Long-Term Time-Series Forecasting](../../ai/rag/arxiv-2612-26191.md) ([Source](https://arxiv.org/abs/2612.26191)) - `ai/rag`
+99. [Sand-shale Lithofacies Characterization with Machine Learning Using Well-logs and Seismic Post-Stack Attributes: Application to an underground thermal energy system in Utrecht](../../ai/rag/arxiv-2612-19362.md) ([Source](https://arxiv.org/abs/2612.19362)) - `ai/rag`
+100. [DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks](../../ai/rag/arxiv-2612-17467.md) ([Source](https://arxiv.org/abs/2612.17467)) - `ai/rag`
+101. [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](../../ai/rag/arxiv-2612-25872.md) ([Source](https://arxiv.org/abs/2612.25872)) - `ai/rag`
+102. [Real-Time VLAs with World Model Foresight](../../ai/rag/arxiv-2612-17132.md) ([Source](https://arxiv.org/abs/2612.17132)) - `ai/rag`
+103. [Diagnosing and Mitigating Uneven Response-Space Recovery in Yeast Gene-Deletion Phenotype Prediction](../../ai/rag/arxiv-2612-17759.md) ([Source](https://arxiv.org/abs/2612.17759)) - `ai/rag`
+104. [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](../../ai/rag/arxiv-2612-22714.md) ([Source](https://arxiv.org/abs/2612.22714)) - `ai/rag`
+105. [Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates](../../ai/rag/arxiv-2612-17949.md) ([Source](https://arxiv.org/abs/2612.17949)) - `ai/rag`
+106. [Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery](../../ai/rag/arxiv-2612-06661.md) ([Source](https://arxiv.org/abs/2612.06661)) - `ai/rag`
+107. [PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images](../../ai/rag/arxiv-2612-25765.md) ([Source](https://arxiv.org/abs/2612.25765)) - `ai/rag`
+108. [TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG](../../ai/rag/arxiv-2612-25259.md) ([Source](https://arxiv.org/abs/2612.25259)) - `ai/rag`
+109. [Learning Inference Clocks for Finite-Step Generative ODEs](../../ai/rag/arxiv-2612-18839.md) ([Source](https://arxiv.org/abs/2612.18839)) - `ai/rag`
+110. [Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards](../../ai/rag/arxiv-2612-18356.md) ([Source](https://arxiv.org/abs/2612.18356)) - `ai/rag`
+111. [FATES: Training-Free Multi-Scale Evidence Aggregation for Time-Series Anomaly Detection](../../ai/rag/arxiv-2612-18093.md) ([Source](https://arxiv.org/abs/2612.18093)) - `ai/rag`
+112. [Kernel Dispersing Diffusion Sampling](../../ai/rag/arxiv-2612-18414.md) ([Source](https://arxiv.org/abs/2612.18414)) - `ai/rag`
+113. [Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private](../../ai/rag/arxiv-2511-07637.md) ([Source](https://arxiv.org/abs/2511.07637)) - `ai/rag`
+114. [ELDA: Repair-Free Autoregressive Generation of Gate-Level Circuit Graphs via Endpoint-Level Demand Assignment](../../ai/rag/arxiv-2612-18592.md) ([Source](https://arxiv.org/abs/2612.18592)) - `ai/rag`
+115. [Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers](../../ai/rag/arxiv-2612-25899.md) ([Source](https://arxiv.org/abs/2612.25899)) - `ai/rag`
+116. [Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models](../../ai/rag/arxiv-2612-18001.md) ([Source](https://arxiv.org/abs/2612.18001)) - `ai/rag`
+117. [Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces](../../ai/rag/arxiv-2612-21597.md) ([Source](https://arxiv.org/abs/2612.21597)) - `ai/rag`
+118. [TAP-CT: 3D Task-Agnostic Pretraining of Computed Tomography Foundation Models](../../ai/rag/arxiv-2512-00872.md) ([Source](https://arxiv.org/abs/2512.00872)) - `ai/rag`
+119. [AI in Science: Early Insights](../../ai/rag/arxiv-2609-28504.md) ([Source](https://arxiv.org/abs/2609.28504)) - `ai/rag`
+120. [DenoiseRL: Bootstrapping Reasoning Models to Recover from Noisy Prefixes](../../ai/rag/arxiv-2605-28421.md) ([Source](https://arxiv.org/abs/2605.28421)) - `ai/rag`
+121. [Differentially Private Preference Data Synthesis for Large Language Model Alignment](../../ai/rag/arxiv-2605-30808.md) ([Source](https://arxiv.org/abs/2605.30808)) - `ai/rag`
+122. [Leveraging Joint Subject-Preheader-Sender Encoding for Transformer based Email Open Rate Prediction](../../ai/rag/arxiv-2612-19434.md) ([Source](https://arxiv.org/abs/2612.19434)) - `ai/rag`
+123. [PPReg: Prior-Guided Photometric Registration of 3D Gaussian Splats in Low-Overlap Scenes](../../ai/rag/arxiv-2410-05044.md) ([Source](https://arxiv.org/abs/2410.05044)) - `ai/rag`
+124. [Beyond Task Success: Benchmarking and Improving Manipulation Safety in Cluttered Scenes](../../ai/rag/arxiv-2612-20880.md) ([Source](https://arxiv.org/abs/2612.20880)) - `ai/rag`
+125. [GeomHerd: A Forward-looking Herding Quantification via Ricci Flow Geometry on Agent Interactive Simulations](../../ai/rag/arxiv-2605-11645.md) ([Source](https://arxiv.org/abs/2605.11645)) - `ai/rag`
+126. [Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative](../../ai/rag/arxiv-2612-22913.md) ([Source](https://arxiv.org/abs/2612.22913)) - `ai/rag`
+127. [The pretraining domain outweighs the training objective in setting the privacy-utility trade-off of differentially private medical image analysis](../../ai/rag/arxiv-2601-19618.md) ([Source](https://arxiv.org/abs/2601.19618)) - `ai/rag`
+128. [Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery](../../ai/rag/arxiv-2606-02011.md) ([Source](https://arxiv.org/abs/2606.02011)) - `ai/rag`
+129. [QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems](../../ai/rag/arxiv-2612-21296.md) ([Source](https://arxiv.org/abs/2612.21296)) - `ai/rag`
+130. [Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity](../../ai/rag/arxiv-2612-26220.md) ([Source](https://arxiv.org/abs/2612.26220)) - `ai/rag`
+131. [Quantitative Competency Referential Alignment for Curriculum-Labor Market Analysis](../../ai/rag/arxiv-2612-18201.md) ([Source](https://arxiv.org/abs/2612.18201)) - `ai/rag`
+132. [How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists](../../ai/rag/arxiv-2612-17801.md) ([Source](https://arxiv.org/abs/2612.17801)) - `ai/rag`
+133. [Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments](../../ai/rag/arxiv-2612-06559.md) ([Source](https://arxiv.org/abs/2612.06559)) - `ai/rag`
+134. [Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs](../../ai/rag/arxiv-2612-21216.md) ([Source](https://arxiv.org/abs/2612.21216)) - `ai/rag`
+135. [Evaluating LLM-Based Test Generation Under Atomic Code Changes](../../ai/rag/arxiv-2603-23443.md) ([Source](https://arxiv.org/abs/2603.23443)) - `ai/rag`
+136. [Recovering Affective Signals in Baroque Opera: A Comparative Evaluation of Human and LLM Annotation](../../ai/rag/arxiv-2612-17787.md) ([Source](https://arxiv.org/abs/2612.17787)) - `ai/rag`
+137. [A BIT-TOKEN Theory of Artificial Intelligence](../../ai/rag/arxiv-2612-19100.md) ([Source](https://arxiv.org/abs/2612.19100)) - `ai/rag`
+138. [INSURE: Inference-Time Defense Framework for Securing Agents against Hijacking](../../ai/rag/arxiv-2602-20708.md) ([Source](https://arxiv.org/abs/2602.20708)) - `ai/rag`
+139. [A Small-Model Approach to Zero-Shot Perturbation Response Prediction](../../ai/rag/arxiv-2612-12026.md) ([Source](https://arxiv.org/abs/2612.12026)) - `ai/rag`
+140. [Geometric origin of adversarial vulnerability in deep learning](../../ai/rag/arxiv-2509-01235.md) ([Source](https://arxiv.org/abs/2509.01235)) - `ai/rag`
+141. [MAGA: Multi-Platform Self-Fusion of GUI Agents via Structured Action Distillation](../../ai/rag/arxiv-2607-29320.md) ([Source](https://arxiv.org/abs/2607.29320)) - `ai/rag`
+142. [OWE-Bench: A long-horizon benchmark for measuring real-world engineering](../../ai/rag/arxiv-2611-30017.md) ([Source](https://arxiv.org/abs/2611.30017)) - `ai/rag`
+143. [CaSPECT: Causal Graph-Informed Subgroup Discovery via Directed Spectral Clustering](../../ai/rag/arxiv-2607-03364.md) ([Source](https://arxiv.org/abs/2607.03364)) - `ai/rag`
+144. [RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation](../../ai/rag/arxiv-2612-25836.md) ([Source](https://arxiv.org/abs/2612.25836)) - `ai/rag`
+145. [Penumbra: Physics-Constrained Retrieval of XCO2 from OCO-2 Spectra Beyond the Cloud Screen](../../ai/rag/arxiv-2611-40546.md) ([Source](https://arxiv.org/abs/2611.40546)) - `ai/rag`
+146. [Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs](../../ai/rag/arxiv-2611-28349.md) ([Source](https://arxiv.org/abs/2611.28349)) - `ai/rag`
+147. [The Strong Lottery Ticket Hypothesis for Multi-Head Attention Mechanisms](../../ai/rag/arxiv-2511-04217.md) ([Source](https://arxiv.org/abs/2511.04217)) - `ai/rag`
+148. [Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning](../../ai/rag/arxiv-2612-19048.md) ([Source](https://arxiv.org/abs/2612.19048)) - `ai/rag`
+149. [Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework](../../ai/rag/arxiv-2612-25199.md) ([Source](https://arxiv.org/abs/2612.25199)) - `ai/rag`
+150. [REPRO: Reflective Evolutionary Prompt Optimizer for Automated LLM Red-Teaming](../../ai/rag/arxiv-2610-15513.md) ([Source](https://arxiv.org/abs/2610.15513)) - `ai/rag`
+151. [Model Specializer: An Agentic System to Democratize LLM Fine-Tuning](../../ai/rag/arxiv-2612-25603.md) ([Source](https://arxiv.org/abs/2612.25603)) - `ai/rag`
+152. [SuiChat-CN: A Chinese Dataset for Suicide Risk Assessment in Public Telegram Group Chats](../../ai/rag/arxiv-2612-20388.md) ([Source](https://arxiv.org/abs/2612.20388)) - `ai/rag`
+153. [How Ground Truth Shapes Retrieval Scores: Evidence-Aware Evaluation of a Retrieval-Augmented Generation System for Breast Lesions](../../ai/rag/arxiv-2610-31606.md) ([Source](https://arxiv.org/abs/2610.31606)) - `ai/rag`
+154. [Listen, Not Just Answer: A Sharper Lens for Vision-Language Alignment](../../ai/rag/arxiv-2606-23763.md) ([Source](https://arxiv.org/abs/2606.23763)) - `ai/rag`
+155. [Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR](../../ai/rag/arxiv-2612-22677.md) ([Source](https://arxiv.org/abs/2612.22677)) - `ai/rag`
+156. [Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views](../../ai/rag/arxiv-2612-25357.md) ([Source](https://arxiv.org/abs/2612.25357)) - `ai/rag`
+157. [Beyond Arithmetic Averaging: Comparator-Aware Evaluation of Adaptive Routing for Wearable Heart-Rate Estimation](../../ai/rag/arxiv-2612-18566.md) ([Source](https://arxiv.org/abs/2612.18566)) - `ai/rag`
+158. [ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation](../../ai/rag/arxiv-2506-21931.md) ([Source](https://arxiv.org/abs/2506.21931)) - `ai/rag`
+159. [Benchmarking Agentic Protein Design across Model Development and Candidate Screening](../../ai/rag/arxiv-2612-18048.md) ([Source](https://arxiv.org/abs/2612.18048)) - `ai/rag`
+160. [Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts](../../ai/rag/arxiv-2612-26341.md) ([Source](https://arxiv.org/abs/2612.26341)) - `ai/rag`
+161. [Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior](../../ai/rag/arxiv-2612-20160.md) ([Source](https://arxiv.org/abs/2612.20160)) - `ai/rag`
+162. [Beyond Concatenation: Cross-Modal Attention with Gated Fusion and Transformer Encoders for Urdu Multimodal Hate Speech Detection](../../ai/rag/arxiv-2612-21877.md) ([Source](https://arxiv.org/abs/2612.21877)) - `ai/rag`
+163. [BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings](../../ai/rag/arxiv-2612-26617.md) ([Source](https://arxiv.org/abs/2612.26617)) - `ai/rag`
+164. [PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning](../../ai/rag/arxiv-2612-14455.md) ([Source](https://arxiv.org/abs/2612.14455)) - `ai/rag`
+165. [MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature](../../ai/rag/arxiv-2612-16907.md) ([Source](https://arxiv.org/abs/2612.16907)) - `ai/rag`
+166. [Intra-Architecture Source Attribution for Stable Diffusion: A New Task with Benchmark Dataset and Baseline](../../ai/rag/arxiv-2611-06000.md) ([Source](https://arxiv.org/abs/2611.06000)) - `ai/rag`
+167. [Capacity-Aware Residential Incentive-Based Demand Response through Appliance-Level Load Coordination](../../ai/rag/arxiv-2612-17430.md) ([Source](https://arxiv.org/abs/2612.17430)) - `ai/rag`
+168. [dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows](../../ai/rag/arxiv-2612-22002.md) ([Source](https://arxiv.org/abs/2612.22002)) - `ai/rag`
+169. [ReCaP: Resumable Code as Policy with On-Demand LLM Recovery](../../ai/rag/arxiv-2612-17848.md) ([Source](https://arxiv.org/abs/2612.17848)) - `ai/rag`
+170. [360{\deg}-JEPA: Latent Prediction Is All You Need](../../ai/rag/arxiv-2612-22573.md) ([Source](https://arxiv.org/abs/2612.22573)) - `ai/rag`
+171. [musicspace: Interactive Visualization of Music Recommendation Embedding Spaces](../../ai/rag/arxiv-2612-18630.md) ([Source](https://arxiv.org/abs/2612.18630)) - `ai/rag`
+172. [Lightfoot: Graph Retrieval-Augmented Generation with Exact, Model-Free Document Deletion](../../ai/rag/arxiv-2611-11010.md) ([Source](https://arxiv.org/abs/2611.11010)) - `ai/rag`
+173. [PuriDefense: Randomized Local Implicit Adversarial Purification for Defending Black-box Query-based Attacks](../../ai/rag/arxiv-2401-10586.md) ([Source](https://arxiv.org/abs/2401.10586)) - `ai/rag`
+174. [How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?](../../ai/rag/arxiv-2612-18401.md) ([Source](https://arxiv.org/abs/2612.18401)) - `ai/rag`
+175. [Artificial Intelligence for Mathematical Reasoning: An Integrated Survey of Language Models, Neuro-symbolic Systems, and Verified Discovery](../../ai/rag/arxiv-2606-08728.md) ([Source](https://arxiv.org/abs/2606.08728)) - `ai/rag`
+176. [CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory](../../ai/rag/arxiv-2612-25402.md) ([Source](https://arxiv.org/abs/2612.25402)) - `ai/rag`
+177. [Poisoning Preference Learning through Indirect Behavioral Comparisons](../../ai/rag/arxiv-2612-17720.md) ([Source](https://arxiv.org/abs/2612.17720)) - `ai/rag`
+178. [Identifiability Limits and Native Signal Preservation inPhysics-Based Pre-Contrast MRI Synthesis](../../ai/rag/arxiv-2612-18309.md) ([Source](https://arxiv.org/abs/2612.18309)) - `ai/rag`
+179. [ProtoAct: Turning Wet-Lab Protocols into Embodied Robotic Actions](../../ai/rag/arxiv-2608-01690.md) ([Source](https://arxiv.org/abs/2608.01690)) - `ai/rag`
+180. [Packora: Systematic Design for Generative Molecular Crystal Structure Prediction](../../ai/rag/arxiv-2608-26962.md) ([Source](https://arxiv.org/abs/2608.26962)) - `ai/rag`
+181. [Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems](../../ai/rag/arxiv-2612-25242.md) ([Source](https://arxiv.org/abs/2612.25242)) - `ai/rag`
+182. [Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents](../../ai/rag/arxiv-2612-18117.md) ([Source](https://arxiv.org/abs/2612.18117)) - `ai/rag`
+183. [OFM: A Foundation Model for Black-Box Optimization](../../ai/rag/arxiv-2612-21514.md) ([Source](https://arxiv.org/abs/2612.21514)) - `ai/rag`
+184. [Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal](../../ai/rag/arxiv-2612-19432.md) ([Source](https://arxiv.org/abs/2612.19432)) - `ai/rag`
+185. [SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems](../../ai/rag/arxiv-2612-22716.md) ([Source](https://arxiv.org/abs/2612.22716)) - `ai/rag`
+186. [MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale](../../ai/rag/arxiv-2612-19621.md) ([Source](https://arxiv.org/abs/2612.19621)) - `ai/rag`
+187. [UFST: Uncertainty-Guided View Fusion via Evidential Routing for Spatial Domain Identification](../../ai/rag/arxiv-2612-18600.md) ([Source](https://arxiv.org/abs/2612.18600)) - `ai/rag`
+188. [FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory](../../ai/rag/arxiv-2612-25641.md) ([Source](https://arxiv.org/abs/2612.25641)) - `ai/rag`
+189. [An evidence-traceable knowledge graph of dengue research cases](../../ai/rag/arxiv-2612-25748.md) ([Source](https://arxiv.org/abs/2612.25748)) - `ai/rag`
+190. [Sharp Nucleus Probability Bounds: Algorithms, Hardness, and Certified LLM Sampling](../../ai/rag/arxiv-2612-18824.md) ([Source](https://arxiv.org/abs/2612.18824)) - `ai/rag`
+191. [Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review](../../ai/rag/arxiv-2612-17494.md) ([Source](https://arxiv.org/abs/2612.17494)) - `ai/rag`
+192. [Demographic-Preserving Face Obfuscation via Constrained Latent Editing](../../ai/rag/arxiv-2612-17895.md) ([Source](https://arxiv.org/abs/2612.17895)) - `ai/rag`
+193. [Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners](../../ai/rag/arxiv-2612-17541.md) ([Source](https://arxiv.org/abs/2612.17541)) - `ai/rag`
+194. [When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode](../../ai/rag/arxiv-2612-19407.md) ([Source](https://arxiv.org/abs/2612.19407)) - `ai/rag`
+195. [Do "True" and "False" Add Up to One? Complement Consistency in LLM-Agent Opinion Simulations](../../ai/rag/arxiv-2610-32874.md) ([Source](https://arxiv.org/abs/2610.32874)) - `ai/rag`
+196. [IHBench: Evaluating Post-Interruption Recovery in Voice Agents with Structured Workflows](../../ai/rag/arxiv-2606-19595.md) ([Source](https://arxiv.org/abs/2606.19595)) - `ai/rag`
+197. [An Irreducible Quantum Advantage in Aligning World Models with Reality](../../ai/rag/arxiv-2608-19779.md) ([Source](https://arxiv.org/abs/2608.19779)) - `ai/rag`
+198. [Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](../../ai/rag/arxiv-2612-21492.md) ([Source](https://arxiv.org/abs/2612.21492)) - `ai/rag`
+199. [Price of Anarchy in First-Price Agentic Markets under Distributional Ambiguity](../../ai/rag/arxiv-2612-26081.md) ([Source](https://arxiv.org/abs/2612.26081)) - `ai/rag`
+200. [RedRSI-Serve: A Trustworthy, High-Efficiency, and Self-Evolving Multi-Agent RSI System for Production LLM Serving](../../ai/rag/arxiv-2612-18163.md) ([Source](https://arxiv.org/abs/2612.18163)) - `ai/rag`
+201. [MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data](../../ai/rag/arxiv-2612-21660.md) ([Source](https://arxiv.org/abs/2612.21660)) - `ai/rag`
+202. [Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference](../../ai/rag/arxiv-2612-18185.md) ([Source](https://arxiv.org/abs/2612.18185)) - `ai/rag`
+203. [PACE: Progressive Arbitration of Clicks with Evidence for Training-Free GUI Grounding](../../ai/rag/arxiv-2612-17984.md) ([Source](https://arxiv.org/abs/2612.17984)) - `ai/rag`
+204. [CLIP-PING: Lightweight CLIP Models with Proximus Intrinsic Neighbors Guidance for Resource-Constrained Vision-Language Systems](../../ai/rag/arxiv-2412-03871.md) ([Source](https://arxiv.org/abs/2412.03871)) - `ai/rag`
+205. [Config2Weights: Generating LLM Initializations from Architecture Configurations](../../ai/rag/arxiv-2612-18451.md) ([Source](https://arxiv.org/abs/2612.18451)) - `ai/rag`
+206. [Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer](../../ai/rag/arxiv-2612-21282.md) ([Source](https://arxiv.org/abs/2612.21282)) - `ai/rag`
+207. [HyEvo: Self-Evolving Hybrid Agentic Workflows for Efficient Reasoning](../../ai/rag/arxiv-2603-19639.md) ([Source](https://arxiv.org/abs/2603.19639)) - `ai/rag`
+208. [Population Gradient Equilibrium under Distribution Drift](../../ai/rag/arxiv-2612-17612.md) ([Source](https://arxiv.org/abs/2612.17612)) - `ai/rag`
+209. [Similarity Is Not Recurrence: Occupancy Routing for Continual Offline Navigation](../../ai/rag/arxiv-2612-05201.md) ([Source](https://arxiv.org/abs/2612.05201)) - `ai/rag`
+210. [Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](../../ai/rag/arxiv-2612-19690.md) ([Source](https://arxiv.org/abs/2612.19690)) - `ai/rag`
+211. [Operational HPC lessons learnt training the Tessera geospatial foundation model series](../../ai/rag/arxiv-2612-17421.md) ([Source](https://arxiv.org/abs/2612.17421)) - `ai/rag`
+212. [HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents](../../ai/rag/arxiv-2612-17878.md) ([Source](https://arxiv.org/abs/2612.17878)) - `ai/rag`
+213. [Premix: Towards Optimal Caching for Hybrid LLM Serving](../../ai/rag/arxiv-2612-17776.md) ([Source](https://arxiv.org/abs/2612.17776)) - `ai/rag`
+214. [Edge-Authored, Cloud-Advised: Sparse Candidate Guidance for Collaborative LLM Decoding](../../ai/rag/arxiv-2612-18531.md) ([Source](https://arxiv.org/abs/2612.18531)) - `ai/rag`
+215. [Personalising language embeddings reveals structured individual differences in how humans represent meaning](../../ai/rag/arxiv-2612-18258.md) ([Source](https://arxiv.org/abs/2612.18258)) - `ai/rag`
+216. [R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution](../../ai/rag/arxiv-2612-18709.md) ([Source](https://arxiv.org/abs/2612.18709)) - `ai/rag`
+217. [The Promises and Perils of Numerical Readouts for Language Model Forecasters](../../ai/rag/arxiv-2612-19335.md) ([Source](https://arxiv.org/abs/2612.19335)) - `ai/rag`
+218. [DOG-DPO:Dynamic Optimization in Geometry for Safety Alignment](../../ai/rag/arxiv-2606-07678.md) ([Source](https://arxiv.org/abs/2606.07678)) - `ai/rag`
+219. [SID: Multi-LLM Debate Driven by Self Signals](../../ai/rag/arxiv-2510-06843.md) ([Source](https://arxiv.org/abs/2510.06843)) - `ai/rag`
+220. [Adaptive Supervision of Coding Agents for Test Generation](../../ai/rag/arxiv-2607-08983.md) ([Source](https://arxiv.org/abs/2607.08983)) - `ai/rag`
+221. [Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding](../../ai/rag/arxiv-2612-25971.md) ([Source](https://arxiv.org/abs/2612.25971)) - `ai/rag`
+222. [SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models](../../ai/rag/arxiv-2612-21571.md) ([Source](https://arxiv.org/abs/2612.21571)) - `ai/rag`
+223. [CoCo-SAM3: Harnessing Concept Conflict in Open-Vocabulary Semantic Segmentation](../../ai/rag/arxiv-2604-19648.md) ([Source](https://arxiv.org/abs/2604.19648)) - `ai/rag`
+224. [CLAMPS: Trans-Dimensional Uncertainty Calibration for Contact-Rich Tasks](../../ai/rag/arxiv-2612-17805.md) ([Source](https://arxiv.org/abs/2612.17805)) - `ai/rag`
+225. [Containing Rogue AI Swarms with Defender Agents](../../ai/rag/arxiv-2612-18956.md) ([Source](https://arxiv.org/abs/2612.18956)) - `ai/rag`
+226. [StableTrack: Stabilizing Multi-Object Tracking on Low-Frequency Detections](../../ai/rag/arxiv-2511-20418.md) ([Source](https://arxiv.org/abs/2511.20418)) - `ai/rag`
+227. [Exploring Natural Language Interfaces for Storage Systems](../../ai/rag/arxiv-2612-27088.md) ([Source](https://arxiv.org/abs/2612.27088)) - `ai/rag`
+228. [The Fabric of Opinion: How Interdependent Attitudes Constrain Worldviews, Predict Behavior, and Evolve Over Time](../../ai/rag/arxiv-2612-17401.md) ([Source](https://arxiv.org/abs/2612.17401)) - `ai/rag`
+229. [Benchmarking Multilingual Document Understanding in Vision-Language Models](../../ai/rag/arxiv-2611-14758.md) ([Source](https://arxiv.org/abs/2611.14758)) - `ai/rag`
+230. [Conceptualizing the Conditions for Generative AI to Learn Implicit Knowledge -- Using the Example of Vibe Coding and Debugging](../../ai/rag/arxiv-2612-19055.md) ([Source](https://arxiv.org/abs/2612.19055)) - `ai/rag`
+231. [OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants](../../ai/rag/arxiv-2612-17453.md) ([Source](https://arxiv.org/abs/2612.17453)) - `ai/rag`
+232. [Scheduler-Aware Evaluation of Job Duration Prediction in HPC Scheduling](../../ai/rag/arxiv-2612-27045.md) ([Source](https://arxiv.org/abs/2612.27045)) - `ai/rag`
+233. [Modelling Systemic Effects of Detecting and Reclassifying Under-Triaged Patients in a Pediatric Emergency Department](../../ai/rag/arxiv-2612-17400.md) ([Source](https://arxiv.org/abs/2612.17400)) - `ai/rag`
+234. [READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models](../../ai/rag/arxiv-2612-17785.md) ([Source](https://arxiv.org/abs/2612.17785)) - `ai/rag`
+235. [The Agreement Trap in Human-AI Decision-Making](../../ai/rag/arxiv-2612-17588.md) ([Source](https://arxiv.org/abs/2612.17588)) - `ai/rag`
+236. [MAP4CS: A Multi-dimensional Data Pruning Framework for Efficient Code Retriever Fine-tuning](../../ai/rag/arxiv-2610-11727.md) ([Source](https://arxiv.org/abs/2610.11727)) - `ai/rag`
+237. [PyroSTEF: Spatiotemporal Fusion of Multispectral Satellite Observations and Environmental Context for Wildfire Progression Forecasting](../../ai/rag/arxiv-2612-21543.md) ([Source](https://arxiv.org/abs/2612.21543)) - `ai/rag`
+238. [Spectral Test-Time Adaptation for Multivariate Time Series Forecasting](../../ai/rag/arxiv-2612-18035.md) ([Source](https://arxiv.org/abs/2612.18035)) - `ai/rag`
+239. [Multi-Agent Differentiable Simulators](../../ai/rag/arxiv-2612-22657.md) ([Source](https://arxiv.org/abs/2612.22657)) - `ai/rag`
+240. [DRPAD: A Dynamic-Aware and Robust Paradigm for Time Series Anomaly Detection](../../ai/rag/arxiv-2612-18168.md) ([Source](https://arxiv.org/abs/2612.18168)) - `ai/rag`
+241. [BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction](../../ai/rag/arxiv-2612-20542.md) ([Source](https://arxiv.org/abs/2612.20542)) - `ai/rag`
+242. [Can LLMs Plan Without PDDL Post-Training?](../../ai/rag/arxiv-2612-25471.md) ([Source](https://arxiv.org/abs/2612.25471)) - `ai/rag`
+243. [The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](../../ai/rag/arxiv-2612-17722.md) ([Source](https://arxiv.org/abs/2612.17722)) - `ai/rag`
+244. [CoVer: Collaborative Verification with Structured Editing for Aspect Sentiment Triplet Extraction](../../ai/rag/arxiv-2612-20008.md) ([Source](https://arxiv.org/abs/2612.20008)) - `ai/rag`
+245. [A Negative-Control Protocol for Clinical EEG Foundation-Model Benchmarks: Dataset Identity and External-Cohort Stress Testing](../../ai/rag/arxiv-2607-24519.md) ([Source](https://arxiv.org/abs/2607.24519)) - `ai/rag`
+246. [FluxLoRA: Flux-Limited Dynamical Low-Rank Adaptation under Noisy Pseudo-Labels](../../ai/rag/arxiv-2612-18687.md) ([Source](https://arxiv.org/abs/2612.18687)) - `ai/rag`
+247. [LSREP: A Longitudinal State-Replay Protocol for Evaluating Conversational Memory, with ICE v2 as an Audited Local-First Architecture](../../ai/rag/arxiv-2609-16730.md) ([Source](https://arxiv.org/abs/2609.16730)) - `ai/rag`
+248. [How Much Do LLM-as-a-Judge Design Choices Matter? A Systematic Comparison of Prompt Designs, Rating Scales, and Models](../../ai/rag/arxiv-2610-05094.md) ([Source](https://arxiv.org/abs/2610.05094)) - `ai/rag`
+249. [Measurement-Triggered Channel Memories for Irregularly Sampled Clinical and Wearable Time Series](../../ai/rag/arxiv-2611-36001.md) ([Source](https://arxiv.org/abs/2611.36001)) - `ai/rag`
+250. [Assessment in Team Problem-Solving Exercises in Computing Education](../../ai/rag/arxiv-2607-19209.md) ([Source](https://arxiv.org/abs/2607.19209)) - `ai/rag`
+251. [NDGCNet: A Unified Deep Framework for Cross-Type ncRNA-Drug Resistance Association Prediction](../../ai/rag/arxiv-2612-20389.md) ([Source](https://arxiv.org/abs/2612.20389)) - `ai/rag`
+252. [AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?](../../ai/rag/arxiv-2612-25206.md) ([Source](https://arxiv.org/abs/2612.25206)) - `ai/rag`
+253. [MaTwin: A Digital Twin with Physics-Structured Discrepancy Learning and Mat\'ern SPDE Uncertainty for Truncated CT Perfusion in Ischemic Stroke](../../ai/rag/arxiv-2612-20013.md) ([Source](https://arxiv.org/abs/2612.20013)) - `ai/rag`
+254. [HyperEyes: Dual-Grained Efficiency-Aware Reinforcement Learning for Parallel Multimodal Search Agents](../../ai/rag/arxiv-2605-07177.md) ([Source](https://arxiv.org/abs/2605.07177)) - `ai/rag`
+255. [Beyond Detection: How Reliable Are LLMs in Android Malware Analysis?](../../ai/rag/arxiv-2612-17683.md) ([Source](https://arxiv.org/abs/2612.17683)) - `ai/rag`
+256. [P$^3$GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs](../../ai/rag/arxiv-2612-20711.md) ([Source](https://arxiv.org/abs/2612.20711)) - `ai/rag`
+257. [Dual-Mode Low-Rank Learner with Bridge-Prototype Ensemble for Vision-Language Class-Incremental Learning](../../ai/rag/arxiv-2609-36759.md) ([Source](https://arxiv.org/abs/2609.36759)) - `ai/rag`
+258. [Your VLM Knows the Objects It Won't Mention: Recovering Omission in a Single Pass while Reducing Hallucination](../../ai/rag/arxiv-2608-21819.md) ([Source](https://arxiv.org/abs/2608.21819)) - `ai/rag`
+259. [SABET-QA: Slot-Aware Bidirectional Multi-Hop Reasoning for Temporal Knowledge Graph Question Answering](../../ai/rag/arxiv-2608-20083.md) ([Source](https://arxiv.org/abs/2608.20083)) - `ai/rag`
+260. [Agent-Driven Optimization for Semantic Query Plans](../../ai/rag/arxiv-2612-26961.md) ([Source](https://arxiv.org/abs/2612.26961)) - `ai/rag`
+261. [ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval](../../ai/rag/arxiv-2612-17656.md) ([Source](https://arxiv.org/abs/2612.17656)) - `ai/rag`
+262. [Structural Limits of Parallel Search in Continuous Chain-of-Thought](../../ai/rag/arxiv-2612-26327.md) ([Source](https://arxiv.org/abs/2612.26327)) - `ai/rag`
+263. [Pipette: An Embodied Simulation Platform, Benchmark, and Data-Efficient Augmentation Framework for Wet-Lab Robotics](../../ai/rag/arxiv-2606-12936.md) ([Source](https://arxiv.org/abs/2606.12936)) - `ai/rag`
+264. [Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code](../../ai/rag/arxiv-2612-19722.md) ([Source](https://arxiv.org/abs/2612.19722)) - `ai/rag`
+265. [A Generalizable Cell Segmentation Foundation Model Enables Cell-resolved Profiling across Microscopy Modalities](../../ai/rag/arxiv-2612-19181.md) ([Source](https://arxiv.org/abs/2612.19181)) - `ai/rag`
+266. [MemoryPSI: Rethinking Capacity in Lightweight 3D Medical Image Segmentation](../../ai/rag/arxiv-2612-14732.md) ([Source](https://arxiv.org/abs/2612.14732)) - `ai/rag`
+267. [Survival Is Not Enough: Trigger-Specific Federated Watermarking under Robust Aggregation](../../ai/rag/arxiv-2612-22252.md) ([Source](https://arxiv.org/abs/2612.22252)) - `ai/rag`
+268. [SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes](../../ai/rag/arxiv-2612-16913.md) ([Source](https://arxiv.org/abs/2612.16913)) - `ai/rag`
+269. [EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models](../../ai/rag/arxiv-2510-03760.md) ([Source](https://arxiv.org/abs/2510.03760)) - `ai/rag`
+270. [GRACE: A Dynamic Coreset Selection Framework for Large Language Model Training Optimization](../../ai/rag/arxiv-2604-11810.md) ([Source](https://arxiv.org/abs/2604.11810)) - `ai/rag`
+271. [FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices](../../ai/rag/arxiv-2612-22655.md) ([Source](https://arxiv.org/abs/2612.22655)) - `ai/rag`
+272. [RuleReveal: Deployment-Aware Diagnostic Benchmarks for Decision Agents](../../ai/rag/arxiv-2612-22586.md) ([Source](https://arxiv.org/abs/2612.22586)) - `ai/rag`
+273. [Improving X-Ray Baggage Instance Segmentation with Shared Point-Based Mask Refinement](../../ai/rag/arxiv-2611-20476.md) ([Source](https://arxiv.org/abs/2611.20476)) - `ai/rag`
+274. [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](../../ai/rag/arxiv-2612-06141.md) ([Source](https://arxiv.org/abs/2612.06141)) - `ai/rag`
+275. [LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models](../../ai/rag/arxiv-2612-26357.md) ([Source](https://arxiv.org/abs/2612.26357)) - `ai/rag`
+276. [Spectral Mixture Bayesian Optimization for Heterogeneous Mixed-Variable Experimental Design](../../ai/rag/arxiv-2505-17393.md) ([Source](https://arxiv.org/abs/2505.17393)) - `ai/rag`
+277. [Montage: LLM-driven Expert-in-loop Schema-Ontology Mapper](../../ai/rag/arxiv-2612-17369.md) ([Source](https://arxiv.org/abs/2612.17369)) - `ai/rag`
+278. [The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation](../../ai/rag/arxiv-2612-17438.md) ([Source](https://arxiv.org/abs/2612.17438)) - `ai/rag`
+279. [Localized Uncertainty in LLM-Generated Code: Hidden-State Signals for Hallucination Detection](../../ai/rag/arxiv-2612-17685.md) ([Source](https://arxiv.org/abs/2612.17685)) - `ai/rag`
+280. [Second Opinion or Confidence Score? A Budget-Matched Test of Multi-Vendor LLM Panels for Auditing Medical Benchmark Labels](../../ai/rag/arxiv-2612-20284.md) ([Source](https://arxiv.org/abs/2612.20284)) - `ai/rag`
+281. [Efficient Bayes-Adaptive Reinforcement Learning with Temporal Logic Specifications](../../ai/rag/arxiv-2609-20954.md) ([Source](https://arxiv.org/abs/2609.20954)) - `ai/rag`
+282. [Reliability of Copula-Based Missing-Modality Inference under Dependence Shift](../../ai/rag/arxiv-2612-18316.md) ([Source](https://arxiv.org/abs/2612.18316)) - `ai/rag`
+283. [AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation](../../ai/rag/arxiv-2612-18712.md) ([Source](https://arxiv.org/abs/2612.18712)) - `ai/rag`
+284. [Numeral Base Determines the Fourier Features of Language Models](../../ai/rag/arxiv-2612-25743.md) ([Source](https://arxiv.org/abs/2612.25743)) - `ai/rag`
+285. [Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs](../../ai/rag/arxiv-2612-25499.md) ([Source](https://arxiv.org/abs/2612.25499)) - `ai/rag`
+286. [Candidate Retention for Abductive Learning](../../ai/rag/arxiv-2609-39561.md) ([Source](https://arxiv.org/abs/2609.39561)) - `ai/rag`
+287. [From Retrieval to Prompt Construction: Diagnosing Information Loss in Single-Pass Bug Fixing](../../ai/rag/arxiv-2612-21797.md) ([Source](https://arxiv.org/abs/2612.21797)) - `ai/rag`
+288. [When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation](../../ai/rag/arxiv-2612-19153.md) ([Source](https://arxiv.org/abs/2612.19153)) - `ai/rag`
+289. [Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding](../../ai/rag/arxiv-2612-21852.md) ([Source](https://arxiv.org/abs/2612.21852)) - `ai/rag`
+290. [Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment](../../ai/rag/arxiv-2612-26688.md) ([Source](https://arxiv.org/abs/2612.26688)) - `ai/rag`
+291. [RAGNMP: Leveraging Elimination Tree to Accelerate RAG with Near-Memory Processing](../../ai/rag/arxiv-2612-17376.md) ([Source](https://arxiv.org/abs/2612.17376)) - `ai/rag`
+292. [M-EAX: Matrix-Based Edge Assembly Crossover for Hierarchical Replenishment Routing](../../ai/rag/arxiv-2612-16852.md) ([Source](https://arxiv.org/abs/2612.16852)) - `ai/rag`
+293. [Hierarchical Sim-GraphRAG for LLM-Assisted Conceptual Design of a Dual-Arm Space Robot Capturing Tumbling Targets](../../ai/rag/arxiv-2612-22023.md) ([Source](https://arxiv.org/abs/2612.22023)) - `ai/rag`
+294. [EO-DINO: Self-Distillation with No Labels for Earth Observation](../../ai/rag/arxiv-2612-18500.md) ([Source](https://arxiv.org/abs/2612.18500)) - `ai/rag`
+295. [Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?](../../ai/rag/arxiv-2612-26079.md) ([Source](https://arxiv.org/abs/2612.26079)) - `ai/rag`
+296. [Fast and Reliable TCAD Surrogate Modeling for Design-Technology Co-Optimization with Uncertainty-Guided Recovery](../../ai/rag/arxiv-2612-19223.md) ([Source](https://arxiv.org/abs/2612.19223)) - `ai/rag`
+297. [Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs](../../ai/rag/arxiv-2612-22527.md) ([Source](https://arxiv.org/abs/2612.22527)) - `ai/rag`
+298. [ALiCE: Asymmetric Encoders for Composed Image Retrieval in Locked Spaces](../../ai/rag/arxiv-2612-22649.md) ([Source](https://arxiv.org/abs/2612.22649)) - `ai/rag`
+299. [Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs](../../ai/rag/arxiv-2612-18405.md) ([Source](https://arxiv.org/abs/2612.18405)) - `ai/rag`
+300. [Channel-Partitioned Neural Models for Irregular Multivariate Time Series Prediction](../../ai/rag/arxiv-2612-26980.md) ([Source](https://arxiv.org/abs/2612.26980)) - `ai/rag`
+301. [SORCERER: A Systematic Methodology For Deriving Contextual Legal Requirements](../../ai/rag/arxiv-2612-20907.md) ([Source](https://arxiv.org/abs/2612.20907)) - `ai/rag`
+302. [Tractable Probabilistic Datalog Using Low-Rank Tensor Factorizations](../../ai/rag/arxiv-2612-18704.md) ([Source](https://arxiv.org/abs/2612.18704)) - `ai/rag`
+303. [Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction](../../ai/rag/arxiv-2612-26457.md) ([Source](https://arxiv.org/abs/2612.26457)) - `ai/rag`
+304. [Closing the Loop: Training-Aware Active Preference Querying for Offline Preference-Based RL](../../ai/rag/arxiv-2612-26113.md) ([Source](https://arxiv.org/abs/2612.26113)) - `ai/rag`
+305. [Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings](../../ai/rag/arxiv-2612-17833.md) ([Source](https://arxiv.org/abs/2612.17833)) - `ai/rag`
+306. [Who Gets the Better Model? Opportunity-Aware LLM Routing Under a Shared Premium Budget](../../ai/rag/arxiv-2612-18560.md) ([Source](https://arxiv.org/abs/2612.18560)) - `ai/rag`
+307. [How Far Can Draft Trees Go? Establishing and Approaching the Throughput Oracle in Speculative Decoding](../../ai/rag/arxiv-2612-18604.md) ([Source](https://arxiv.org/abs/2612.18604)) - `ai/rag`
+308. [Source inversion: finding sources through internal language-model representations](../../ai/rag/arxiv-2612-19088.md) ([Source](https://arxiv.org/abs/2612.19088)) - `ai/rag`
+309. [ChemVerse: Benchmarking Scientific Discovery within Random Worlds](../../ai/rag/arxiv-2612-19752.md) ([Source](https://arxiv.org/abs/2612.19752)) - `ai/rag`
+310. [Before Explicit Patch-Level Correspondence: A Controlled Audit of Aggregation in Cross-View Assembly-State Matching](../../ai/rag/arxiv-2612-26035.md) ([Source](https://arxiv.org/abs/2612.26035)) - `ai/rag`
+311. [When Stable Explanations Disagree: Disentangling Within-Model an Cross-Model Shap Feature Ranking Stability in Tabular Classification](../../ai/rag/arxiv-2612-21520.md) ([Source](https://arxiv.org/abs/2612.21520)) - `ai/rag`
+312. [No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference](../../ai/rag/arxiv-2612-18018.md) ([Source](https://arxiv.org/abs/2612.18018)) - `ai/rag`
+313. [Audio-Maestro: Enhancing Large Audio-Language Models with Tool-Augmented Reasoning](../../ai/rag/arxiv-2510-11454.md) ([Source](https://arxiv.org/abs/2510.11454)) - `ai/rag`
+314. [Rethinking XAI Evaluation: A Human-Centered Audit of Shapley Benchmarks in Tabular Risk Settings](../../ai/rag/arxiv-2604-22662.md) ([Source](https://arxiv.org/abs/2604.22662)) - `ai/rag`
+315. [Rare, Relevant, and Still Wrong: How Memory Fails LLM Group Decisions](../../ai/rag/arxiv-2610-37624.md) ([Source](https://arxiv.org/abs/2610.37624)) - `ai/rag`
+316. [Reasoning and learning about injected concepts in language models](../../ai/rag/arxiv-2612-17471.md) ([Source](https://arxiv.org/abs/2612.17471)) - `ai/rag`
+317. [A Galois-Inspired Box Geometry for Ordered Semantic Relation](../../ai/rag/arxiv-2612-18548.md) ([Source](https://arxiv.org/abs/2612.18548)) - `ai/rag`
+318. [Understanding and Exploiting Initialization Anchoring Weakness in Feedback-Based Agent Planning](../../ai/rag/arxiv-2609-29697.md) ([Source](https://arxiv.org/abs/2609.29697)) - `ai/rag`
+319. [L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse](../../ai/rag/arxiv-2612-18998.md) ([Source](https://arxiv.org/abs/2612.18998)) - `ai/rag`
+320. [CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming](../../ai/rag/arxiv-2612-19702.md) ([Source](https://arxiv.org/abs/2612.19702)) - `ai/rag`
+321. [LoRA Rank Allocation from a Searched Mixture of Three Layer Signals Gives No Gain over Uniform Rank: A Controlled Study](../../ai/rag/arxiv-2612-18087.md) ([Source](https://arxiv.org/abs/2612.18087)) - `ai/rag`
+322. [TEXAS: Task-Expert-Aware Supervision for Downstream Mixture-of-Experts LLM Adaptation](../../ai/rag/arxiv-2608-06396.md) ([Source](https://arxiv.org/abs/2608.06396)) - `ai/rag`
+323. [The Sim-to-Real Gap in MRS Quantification: Phantom Validation of Simulation-Trained Networks for GABA](../../ai/rag/arxiv-2602-20289.md) ([Source](https://arxiv.org/abs/2602.20289)) - `ai/rag`
+324. [Benchmarking noisy label detection methods](../../ai/rag/arxiv-2510-16211.md) ([Source](https://arxiv.org/abs/2510.16211)) - `ai/rag`
+325. [GenMarketBench: A Leakage-Safe Benchmark for Evaluating Generative Market Models under Unseen Crises](../../ai/rag/arxiv-2612-21195.md) ([Source](https://arxiv.org/abs/2612.21195)) - `ai/rag`
+326. [TranSMT: Joint Semantic Reasoning for String Transformation Constraints](../../ai/rag/arxiv-2612-09621.md) ([Source](https://arxiv.org/abs/2612.09621)) - `ai/rag`
+327. [Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation](../../ai/rag/arxiv-2612-20946.md) ([Source](https://arxiv.org/abs/2612.20946)) - `ai/rag`
+328. [Preserving Human Understanding by Compressing for the Reader: A Case Study on the Lean Proof of the Riemann Hypothesis](../../ai/rag/arxiv-2612-13303.md) ([Source](https://arxiv.org/abs/2612.13303)) - `ai/rag`
+329. [Prediction, Symmetry, and Causal Interventions in a Tic-Tac-Toe Transformer](../../ai/rag/arxiv-2612-20090.md) ([Source](https://arxiv.org/abs/2612.20090)) - `ai/rag`
+330. [Adaptive Fusion of Fuzzy and Crisp Regimes for Renewable-Energy Forecasting: A Neutrosophic Random Forest Framework](../../ai/rag/arxiv-2612-16700.md) ([Source](https://arxiv.org/abs/2612.16700)) - `ai/rag`
+331. [Reconstructing Corporate Climate Disclosure Scores from Public Rules and Coarse Labels](../../ai/rag/arxiv-2612-22546.md) ([Source](https://arxiv.org/abs/2612.22546)) - `ai/rag`
+332. [From Context-Aware to Conflict-Aware: Generalizing Contrastive Decoding for Knowledge Conflict in LLMs](../../ai/rag/arxiv-2606-10298.md) ([Source](https://arxiv.org/abs/2606.10298)) - `ai/rag`
+333. [Energy-Efficient Inference of Multi-Model Workloads on Mixed-Precision Accelerator Systems](../../ai/rag/arxiv-2612-18162.md) ([Source](https://arxiv.org/abs/2612.18162)) - `ai/rag`
+334. [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](../../ai/rag/arxiv-2612-26032.md) ([Source](https://arxiv.org/abs/2612.26032)) - `ai/rag`
+335. [DAGent: Evaluate-then-Grow Planning for Deep Research Agents](../../ai/rag/arxiv-2609-39154.md) ([Source](https://arxiv.org/abs/2609.39154)) - `ai/rag`
+336. [Multiscale Graph-Spectral Kernel Learning for Small-Sample Multimodal Alzheimer's Disease Classification](../../ai/rag/arxiv-2612-18662.md) ([Source](https://arxiv.org/abs/2612.18662)) - `ai/rag`
+337. [What Repeats Is Heritable: Finding Latent Phenotypes in Image Embeddings of Replicated Field Trials](../../ai/rag/arxiv-2612-21888.md) ([Source](https://arxiv.org/abs/2612.21888)) - `ai/rag`
+338. [False-Green-Aware AI Triage for Pedestrian Head-Protection CAE in Early Vehicle Design](../../ai/rag/arxiv-2612-13080.md) ([Source](https://arxiv.org/abs/2612.13080)) - `ai/rag`
+339. [STAIR: Semantic-Temporal Automaton for Interpretable Reasoning in Temporal Question Answering](../../ai/rag/arxiv-2608-16224.md) ([Source](https://arxiv.org/abs/2608.16224)) - `ai/rag`
+340. [Pista: Path-Preserving Steering of Spreadsheet Agents](../../ai/rag/arxiv-2604-20070.md) ([Source](https://arxiv.org/abs/2604.20070)) - `ai/rag`
+341. [Stability and Robustness of Continual Learning in Biomedical Language Models](../../ai/rag/arxiv-2603-16738.md) ([Source](https://arxiv.org/abs/2603.16738)) - `ai/rag`
+342. [Separating Weight-Derived and Activation-Dependent Components of Adjacent-Layer KV Dependencies for KV Cache Compression](../../ai/rag/arxiv-2612-18227.md) ([Source](https://arxiv.org/abs/2612.18227)) - `ai/rag`
+343. [Context as Action: Composable Language Interventions for Time-Series World Models](../../ai/rag/arxiv-2612-26681.md) ([Source](https://arxiv.org/abs/2612.26681)) - `ai/rag`
+344. [MetaEnv: Scaling World Complexity in Tool Environment Synthesis](../../ai/rag/arxiv-2612-17495.md) ([Source](https://arxiv.org/abs/2612.17495)) - `ai/rag`
+345. [Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers](../../ai/rag/arxiv-2612-17823.md) ([Source](https://arxiv.org/abs/2612.17823)) - `ai/rag`
+346. [ScopeGuard: Defending Vision-Language Models against Video Jailbreaks via Temporal Scoping](../../ai/rag/arxiv-2612-19143.md) ([Source](https://arxiv.org/abs/2612.19143)) - `ai/rag`
+347. [CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks](../../ai/rag/arxiv-2612-18192.md) ([Source](https://arxiv.org/abs/2612.18192)) - `ai/rag`
+348. [Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents](../../ai/rag/arxiv-2612-21511.md) ([Source](https://arxiv.org/abs/2612.21511)) - `ai/rag`
+349. [A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](../../ai/rag/arxiv-2612-25198.md) ([Source](https://arxiv.org/abs/2612.25198)) - `ai/rag`
+350. [A Machine Learning Post-processor to Mitigate Displacement Errors in Ensemble Quantitative Precipitation Forecasts](../../ai/rag/arxiv-2612-17418.md) ([Source](https://arxiv.org/abs/2612.17418)) - `ai/rag`
+351. [DiagChain: A Diagnostic Benchmark for Evaluating LLM Agents on Evidence-Grounded Attack Chain Reconstruction](../../ai/rag/arxiv-2608-03591.md) ([Source](https://arxiv.org/abs/2608.03591)) - `ai/rag`
+352. [Conformal Prediction Under Calibration Data Leakage in Language Models](../../ai/rag/arxiv-2612-27189.md) ([Source](https://arxiv.org/abs/2612.27189)) - `ai/rag`
+353. [MemCast: Memory-Driven Time Series Forecasting with Experience-Conditioned Reasoning](../../ai/rag/arxiv-2602-03164.md) ([Source](https://arxiv.org/abs/2602.03164)) - `ai/rag`
+354. [QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance](../../ai/rag/arxiv-2612-22469.md) ([Source](https://arxiv.org/abs/2612.22469)) - `ai/rag`
+355. [One Rollout Is Enough: Offline On-Policy Distillation for Vision-Language Models](../../ai/rag/arxiv-2612-21623.md) ([Source](https://arxiv.org/abs/2612.21623)) - `ai/rag`
+356. [CaliDoc: Calibrated Field-Level Risk and Annotation Auditing for Document Information Extraction](../../ai/rag/arxiv-2612-17853.md) ([Source](https://arxiv.org/abs/2612.17853)) - `ai/rag`
+357. [Whadro: Weather-Uncertainty-Aware, Hotel-Anchored Dynamic Route Optimization for One-Day Tourist Itineraries](../../ai/rag/arxiv-2612-21082.md) ([Source](https://arxiv.org/abs/2612.21082)) - `ai/rag`
+358. [Probe-Free Structure-Preserving Secure Aggregation with Dual-Sided Error Feedback for Heterogeneous Federated LoRA](../../ai/rag/arxiv-2612-17976.md) ([Source](https://arxiv.org/abs/2612.17976)) - `ai/rag`
+359. [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](../../ai/rag/arxiv-2612-15599.md) ([Source](https://arxiv.org/abs/2612.15599)) - `ai/rag`
+360. [Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System](../../ai/rag/arxiv-2612-20439.md) ([Source](https://arxiv.org/abs/2612.20439)) - `ai/rag`
+361. [InfraMaint: Can Coding Agents Maintain Low-Resource AI Infrastructure?](../../ai/rag/arxiv-2612-20437.md) ([Source](https://arxiv.org/abs/2612.20437)) - `ai/rag`
+362. [Standards-Guided Agentic AI for Work-Zone Inspection Using Connected Vehicle Data](../../ai/rag/arxiv-2612-20481.md) ([Source](https://arxiv.org/abs/2612.20481)) - `ai/rag`
+363. [CoMask: Collaborative Masking in Cluster-based Decentralized Learning](../../ai/rag/arxiv-2612-17610.md) ([Source](https://arxiv.org/abs/2612.17610)) - `ai/rag`
+364. [Efficient Vision-Language-Action Management and Serving for Robot Factories](../../ai/rag/arxiv-2609-12075.md) ([Source](https://arxiv.org/abs/2609.12075)) - `ai/rag`
+365. [GALA: Generation-Aware Cross-Modal Alignment for Text-to-Time-Series Synthesis](../../ai/rag/arxiv-2608-13741.md) ([Source](https://arxiv.org/abs/2608.13741)) - `ai/rag`
+366. [Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control](../../ai/rag/arxiv-2612-20225.md) ([Source](https://arxiv.org/abs/2612.20225)) - `ai/rag`
+367. [TravelPlanner: Intelligent Multimodal Route Optimization and LLM-Driven Personalized Itinerary Generation](../../ai/rag/arxiv-2612-20941.md) ([Source](https://arxiv.org/abs/2612.20941)) - `ai/rag`
+368. [One Detector Can Catch Them All: Unified On-device AI Audio Detection](../../ai/rag/arxiv-2612-19189.md) ([Source](https://arxiv.org/abs/2612.19189)) - `ai/rag`
+369. [FORGE: Towards Adaptive Symbolic Learning for Multimodal Neuro-Symbolic System with Hierarchical Action](../../ai/rag/arxiv-2612-22230.md) ([Source](https://arxiv.org/abs/2612.22230)) - `ai/rag`
+370. [Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space](../../ai/rag/arxiv-2612-07173.md) ([Source](https://arxiv.org/abs/2612.07173)) - `ai/rag`
+371. [Beyond Marginal Calibration in Gaussian Inverse Problems for Slice-Wise Reconstruction](../../ai/rag/arxiv-2612-21616.md) ([Source](https://arxiv.org/abs/2612.21616)) - `ai/rag`
+372. [Fast Fourier Transform-Based Denoising and Unsupervised Geological Interpretation of Well Logs: Stratigraphic and Facies Characterisation in Well C, Offshore Keta Basin](../../ai/rag/arxiv-2612-19302.md) ([Source](https://arxiv.org/abs/2612.19302)) - `ai/rag`
+373. [Constrained Online Feature Refreshing for Distributed Inference with Stale Inputs](../../ai/rag/arxiv-2612-18345.md) ([Source](https://arxiv.org/abs/2612.18345)) - `ai/rag`
+374. [Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising](../../ai/rag/arxiv-2612-19625.md) ([Source](https://arxiv.org/abs/2612.19625)) - `ai/rag`
+375. [Learning Reusable Partial-Order Skills from Agent Traces](../../ai/rag/arxiv-2612-17451.md) ([Source](https://arxiv.org/abs/2612.17451)) - `ai/rag`
+376. [PMD: Plan Memory Diffuser for Preference Offline Planning](../../ai/rag/arxiv-2612-22278.md) ([Source](https://arxiv.org/abs/2612.22278)) - `ai/rag`
+377. [Codec-Gauge: Learning Compression-Friendly Gauges for Transformer KV Caches](../../ai/rag/arxiv-2607-20538.md) ([Source](https://arxiv.org/abs/2607.20538)) - `ai/rag`
+378. [Count what repeats, spell what is rare: memories filled by counting mostly recall seen text](../../ai/rag/arxiv-2612-08392.md) ([Source](https://arxiv.org/abs/2612.08392)) - `ai/rag`
+379. [Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization](../../ai/rag/arxiv-2612-22803.md) ([Source](https://arxiv.org/abs/2612.22803)) - `ai/rag`
+380. [When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization](../../ai/rag/arxiv-2612-19334.md) ([Source](https://arxiv.org/abs/2612.19334)) - `ai/rag`
+381. [Adapting LLMs to Time Series Forecasting via Temporal Heterogeneity Modeling and Representation Alignment](../../ai/rag/arxiv-2508-07195.md) ([Source](https://arxiv.org/abs/2508.07195)) - `ai/rag`
+382. [StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting](../../ai/rag/arxiv-2612-05243.md) ([Source](https://arxiv.org/abs/2612.05243)) - `ai/rag`
+383. [SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection](../../ai/rag/arxiv-2612-18543.md) ([Source](https://arxiv.org/abs/2612.18543)) - `ai/rag`
+384. [LightSpec: Resilient Speculative Decoding for Scalable LLM Serving via Dynamic Scheduling](../../ai/rag/arxiv-2612-17465.md) ([Source](https://arxiv.org/abs/2612.17465)) - `ai/rag`
+385. [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](../../ai/rag/arxiv-2612-25728.md) ([Source](https://arxiv.org/abs/2612.25728)) - `ai/rag`
+386. [ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events](../../ai/rag/arxiv-2612-26048.md) ([Source](https://arxiv.org/abs/2612.26048)) - `ai/rag`
+387. [Toward Distributionally Robust Decision-Focused Learning](../../ai/rag/arxiv-2612-18873.md) ([Source](https://arxiv.org/abs/2612.18873)) - `ai/rag`
+388. [Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale](../../ai/rag/arxiv-2612-19228.md) ([Source](https://arxiv.org/abs/2612.19228)) - `ai/rag`
+389. [Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets](../../ai/rag/arxiv-2606-18698.md) ([Source](https://arxiv.org/abs/2606.18698)) - `ai/rag`
+390. [SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions](../../ai/rag/arxiv-2612-17741.md) ([Source](https://arxiv.org/abs/2612.17741)) - `ai/rag`
+391. [Trajectory-Level Physics-Informed Uncertainty Quantification](../../ai/rag/arxiv-2612-18045.md) ([Source](https://arxiv.org/abs/2612.18045)) - `ai/rag`
+392. [SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning](../../ai/rag/arxiv-2606-13673.md) ([Source](https://arxiv.org/abs/2606.13673)) - `ai/rag`
+393. [Causal Fairness under Distribution Shifts: Invariance Classes](../../ai/rag/arxiv-2612-18836.md) ([Source](https://arxiv.org/abs/2612.18836)) - `ai/rag`
+394. [Bias-Aware Joint Optimization of Task Processing and Synchronization in Task-Driven Cognitive Digital Twins](../../ai/rag/arxiv-2612-25250.md) ([Source](https://arxiv.org/abs/2612.25250)) - `ai/rag`
+395. [ImIBR: Inter-modal Information Bottleneck Reconstruction Framework for Robust Multimodal Learning with Incomplete Modalities](../../ai/rag/arxiv-2612-18843.md) ([Source](https://arxiv.org/abs/2612.18843)) - `ai/rag`
+396. [Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models](../../ai/rag/arxiv-2612-26721.md) ([Source](https://arxiv.org/abs/2612.26721)) - `ai/rag`
+397. [ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant](../../ai/rag/arxiv-2612-20534.md) ([Source](https://arxiv.org/abs/2612.20534)) - `ai/rag`
+398. [APPA: Adaptive Preference Pluralistic Alignment for Fair Federated RLHF of LLMs](../../ai/rag/arxiv-2604-04261.md) ([Source](https://arxiv.org/abs/2604.04261)) - `ai/rag`
+399. [Identity Lives in the Task Outputs: Measuring Re-identification Risk in Multitask Face and Body Embeddings](../../ai/rag/arxiv-2612-19637.md) ([Source](https://arxiv.org/abs/2612.19637)) - `ai/rag`
+400. [Probe-Guided Reinforcement Learning for Vision-Language Models](../../ai/rag/arxiv-2612-20130.md) ([Source](https://arxiv.org/abs/2612.20130)) - `ai/rag`
+401. [HoloRec: Holistic Encoding and Interleaved Reasoning for Generative Recommendation](../../ai/rag/arxiv-2606-15331.md) ([Source](https://arxiv.org/abs/2606.15331)) - `ai/rag`
+402. [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](../../ai/rag/arxiv-2612-21580.md) ([Source](https://arxiv.org/abs/2612.21580)) - `ai/rag`
+403. [Towards 360$^\circ$ Embodied UAV Tracking Without Turning](../../ai/rag/arxiv-2611-33934.md) ([Source](https://arxiv.org/abs/2611.33934)) - `ai/rag`
+404. [Collaborative Management for Chronic Diseases and Depression: Relational Modeling of Double Heterogeneity in Multi-Task Learning](../../ai/rag/arxiv-2511-16398.md) ([Source](https://arxiv.org/abs/2511.16398)) - `ai/rag`
+405. [Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience](../../ai/rag/arxiv-2606-27475.md) ([Source](https://arxiv.org/abs/2606.27475)) - `ai/rag`
+406. [Is Your LLM Really Mastering the Concept? A Multi-Agent Benchmark](../../ai/rag/arxiv-2505-17512.md) ([Source](https://arxiv.org/abs/2505.17512)) - `ai/rag`
+407. [Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference](../../ai/rag/arxiv-2612-21497.md) ([Source](https://arxiv.org/abs/2612.21497)) - `ai/rag`
+408. [Cross-Regional Grapevine Cold Hardiness Prediction via Learned Multimodal Latent Representations](../../ai/rag/arxiv-2608-31097.md) ([Source](https://arxiv.org/abs/2608.31097)) - `ai/rag`
+409. [Generative pretraining and measurement calibration for recovery of electroencephalographic contrasts](../../ai/rag/arxiv-2612-25230.md) ([Source](https://arxiv.org/abs/2612.25230)) - `ai/rag`
+410. [Not All Tokens Are Created Equal: Query-Efficient Jailbreak Fuzzing for LLMs](../../ai/rag/arxiv-2603-23269.md) ([Source](https://arxiv.org/abs/2603.23269)) - `ai/rag`
+411. [Q-Learning for Reachability in MEC-Free MDPs](../../ai/rag/arxiv-2610-01781.md) ([Source](https://arxiv.org/abs/2610.01781)) - `ai/rag`
+412. [MOCC-R1: Multimodal Counseling Conversation Response Generation with Plan-Guided Reasoning](../../ai/rag/arxiv-2609-17180.md) ([Source](https://arxiv.org/abs/2609.17180)) - `ai/rag`
+413. [Can Agent Memory Systems Track Evolving State?](../../ai/rag/arxiv-2608-19652.md) ([Source](https://arxiv.org/abs/2608.19652)) - `ai/rag`
+414. [Subtext: Condensing and Serving Knowledge for Data Agents at Tencent WeData](../../ai/rag/arxiv-2612-21432.md) ([Source](https://arxiv.org/abs/2612.21432)) - `ai/rag`
+415. [Context-Aware Wireless Token Communication via Joint Token Masking and Detection](../../ai/rag/arxiv-2605-02123.md) ([Source](https://arxiv.org/abs/2605.02123)) - `ai/rag`
+416. [BioLT: Streaming Biosignal Modeling](../../ai/rag/arxiv-2612-19056.md) ([Source](https://arxiv.org/abs/2612.19056)) - `ai/rag`
+417. [Last-Iterate Central Limit Theorems for Stochastic Extragradient with Variable Stepsize Scaling in Bilinear Saddle-Point Optimization](../../ai/rag/arxiv-2612-18494.md) ([Source](https://arxiv.org/abs/2612.18494)) - `ai/rag`
+418. [Machine individuality: Separating genuine idiosyncrasy from response bias in large language models](../../ai/rag/arxiv-2604-16755.md) ([Source](https://arxiv.org/abs/2604.16755)) - `ai/rag`
+419. [Budget-Distribution Reinforcement Learning (BDRL)](../../ai/rag/arxiv-2612-18022.md) ([Source](https://arxiv.org/abs/2612.18022)) - `ai/rag`
+420. [Abstract What Varies, Reuse Longer Patterns: Efficient Offline Chain-of-Thought Compression](../../ai/rag/arxiv-2611-27710.md) ([Source](https://arxiv.org/abs/2611.27710)) - `ai/rag`
+421. [PhaseFormer+: A Unified Phase-Aligned View of Periodicity and Trend for Efficient Time-Series Forecasting](../../ai/rag/arxiv-2612-21699.md) ([Source](https://arxiv.org/abs/2612.21699)) - `ai/rag`
+422. [Lossless Compression of NVFP4 Expert Scales for Long-Context MoE Serving](../../ai/rag/arxiv-2612-19178.md) ([Source](https://arxiv.org/abs/2612.19178)) - `ai/rag`
+423. [Decision-Aligned Reinforcement Learning for Time-Series Foundation Models](../../ai/rag/arxiv-2612-03928.md) ([Source](https://arxiv.org/abs/2612.03928)) - `ai/rag`
+424. [LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing](../../ai/rag/arxiv-2612-18432.md) ([Source](https://arxiv.org/abs/2612.18432)) - `ai/rag`
+425. [Correcting Errors, Correctly: Certified Robustness for Error-Correcting Output Codes](../../ai/rag/arxiv-2612-21457.md) ([Source](https://arxiv.org/abs/2612.21457)) - `ai/rag`
+426. [Policy-Governed Progressive Autonomy for Vision Agents](../../ai/rag/arxiv-2612-17843.md) ([Source](https://arxiv.org/abs/2612.17843)) - `ai/rag`
+427. [Matilda: Engine-Agnostic Search with Human Policy Guidance](../../ai/rag/arxiv-2606-25176.md) ([Source](https://arxiv.org/abs/2606.25176)) - `ai/rag`
+428. [DAFEX: Direction-Aware Behavioral Filtering and Statistical Fingerprinting in Android System Call Analysis](../../ai/rag/arxiv-2612-17498.md) ([Source](https://arxiv.org/abs/2612.17498)) - `ai/rag`
+429. [Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance](../../ai/rag/arxiv-2612-09200.md) ([Source](https://arxiv.org/abs/2612.09200)) - `ai/rag`
+430. [Accelerating Neural Network Training with Augmented Koopman Dynamics](../../ai/rag/arxiv-2612-18399.md) ([Source](https://arxiv.org/abs/2612.18399)) - `ai/rag`
+431. [Management-Driven AI Agent Teams for Accelerating Computational Engineering Research](../../ai/rag/arxiv-2612-18238.md) ([Source](https://arxiv.org/abs/2612.18238)) - `ai/rag`
+432. [DIET-PATE: PATE without Public In-Distribution Data for Centralized and Distributed Private Learning](../../ai/rag/arxiv-2612-17707.md) ([Source](https://arxiv.org/abs/2612.17707)) - `ai/rag`
+433. [ExFold: Unified Expert Folding for Training-Free MoE Prefill-Decode Acceleration](../../ai/rag/arxiv-2608-24938.md) ([Source](https://arxiv.org/abs/2608.24938)) - `ai/rag`
+434. [PoSE: Complementary Predictive and Structural Energies for Time Series Anomaly Detection](../../ai/rag/arxiv-2612-18552.md) ([Source](https://arxiv.org/abs/2612.18552)) - `ai/rag`
+435. [Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery](../../ai/rag/arxiv-2612-21499.md) ([Source](https://arxiv.org/abs/2612.21499)) - `ai/rag`
+436. [Beyond Relevance: Utility-Centric Retrieval in the LLM Era](../../ai/rag/arxiv-2604-08920.md) ([Source](https://arxiv.org/abs/2604.08920)) - `ai/rag`
+437. [C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing](../../ai/rag/arxiv-2612-25888.md) ([Source](https://arxiv.org/abs/2612.25888)) - `ai/rag`
+438. [EEG-VID: Task-Guided Latent Predictive Pretraining for EEG Decoding and Assistive Target Selection](../../ai/rag/arxiv-2609-00566.md) ([Source](https://arxiv.org/abs/2609.00566)) - `ai/rag`
+439. [InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?](../../ai/rag/arxiv-2610-36589.md) ([Source](https://arxiv.org/abs/2610.36589)) - `ai/rag`
+440. [GRACE: Controlled Evidence Interventions for Diagnosing and Improving Knowledge Integration in GraphRAG](../../ai/rag/arxiv-2611-27350.md) ([Source](https://arxiv.org/abs/2611.27350)) - `ai/rag`
+441. [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](../../ai/rag/arxiv-2612-22935.md) ([Source](https://arxiv.org/abs/2612.22935)) - `ai/rag`
+442. [TrustJev: Separating Policy Authority from Untrusted Evidence in LLM-Based Decisions](../../ai/rag/arxiv-2610-34826.md) ([Source](https://arxiv.org/abs/2610.34826)) - `ai/rag`
+443. [Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses](../../ai/rag/arxiv-2612-18491.md) ([Source](https://arxiv.org/abs/2612.18491)) - `ai/rag`
+444. [Optimal Boolean Rule Sets via Cover-Based Branch-and-Price](../../ai/rag/arxiv-2612-26409.md) ([Source](https://arxiv.org/abs/2612.26409)) - `ai/rag`
+445. [Gradient-Guided Smoothing for LLM Safety Defense](../../ai/rag/arxiv-2612-22423.md) ([Source](https://arxiv.org/abs/2612.22423)) - `ai/rag`
+446. [Drought-Responsive Gene Regulation Prediction in Multi-Variety Rice Using Promoter Motif Counts and Biological Context Embeddings](../../ai/rag/arxiv-2612-18528.md) ([Source](https://arxiv.org/abs/2612.18528)) - `ai/rag`
+447. [Variational Wrapper for Predictive Resampling](../../ai/rag/arxiv-2612-26240.md) ([Source](https://arxiv.org/abs/2612.26240)) - `ai/rag`
+448. [Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting](../../ai/rag/arxiv-2612-18959.md) ([Source](https://arxiv.org/abs/2612.18959)) - `ai/rag`
+449. [GLSense: Continual WiFi Sensing under Activity and Domain Changes](../../ai/rag/arxiv-2612-17504.md) ([Source](https://arxiv.org/abs/2612.17504)) - `ai/rag`
+450. [When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection](../../ai/rag/arxiv-2612-17477.md) ([Source](https://arxiv.org/abs/2612.17477)) - `ai/rag`
+451. [AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset](../../ai/rag/arxiv-2612-18880.md) ([Source](https://arxiv.org/abs/2612.18880)) - `ai/rag`
+452. [Consolidating Specialized Drafters for Multi-Domain Speculative Decoding](../../ai/rag/arxiv-2612-19412.md) ([Source](https://arxiv.org/abs/2612.19412)) - `ai/rag`
+453. [One, Two, Too Many: Evaluating Spatial Object Counts in Recent Text-to-Image Diffusion Models](../../ai/rag/arxiv-2612-21854.md) ([Source](https://arxiv.org/abs/2612.21854)) - `ai/rag`
+454. [FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](../../ai/rag/arxiv-2612-15379.md) ([Source](https://arxiv.org/abs/2612.15379)) - `ai/rag`
+455. [Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp](../../ai/rag/arxiv-2612-21445.md) ([Source](https://arxiv.org/abs/2612.21445)) - `ai/rag`
+456. [Beyond the Final Surface: Recovering Construction Elements from Point Clouds](../../ai/rag/arxiv-2612-19221.md) ([Source](https://arxiv.org/abs/2612.19221)) - `ai/rag`
+457. [SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge](../../ai/rag/arxiv-2612-18198.md) ([Source](https://arxiv.org/abs/2612.18198)) - `ai/rag`
+458. [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](../../ai/rag/arxiv-2612-25282.md) ([Source](https://arxiv.org/abs/2612.25282)) - `ai/rag`
+459. [MANTA: Multi-Agent Network Topology Adaptation for Self-Evolving Multi-Agent Systems](../../ai/rag/arxiv-2607-28527.md) ([Source](https://arxiv.org/abs/2607.28527)) - `ai/rag`
+460. [Calibrating Agentic LLMs for Clinical Prediction](../../ai/rag/arxiv-2612-25160.md) ([Source](https://arxiv.org/abs/2612.25160)) - `ai/rag`
+461. [Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding](../../ai/rag/arxiv-2612-18861.md) ([Source](https://arxiv.org/abs/2612.18861)) - `ai/rag`
+462. [Progress- and Reliability-Oriented Group Policy Optimization for Agentic Reinforcement Learning](../../ai/rag/arxiv-2607-04242.md) ([Source](https://arxiv.org/abs/2607.04242)) - `ai/rag`
+463. [Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](../../ai/rag/arxiv-2612-19029.md) ([Source](https://arxiv.org/abs/2612.19029)) - `ai/rag`
+464. [Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks](../../ai/rag/arxiv-2612-19277.md) ([Source](https://arxiv.org/abs/2612.19277)) - `ai/rag`
+465. [Feature Space Decoupling and Calibration Re-weighting for Cold-Start Exemplar-Free Class-Incremental Learning](../../ai/rag/arxiv-2612-21668.md) ([Source](https://arxiv.org/abs/2612.21668)) - `ai/rag`
+466. [FHT: Federated Hoeffding Trees for Distributed Stream Mining](../../ai/rag/arxiv-2612-18877.md) ([Source](https://arxiv.org/abs/2612.18877)) - `ai/rag`
+467. [MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Sparsity](../../ai/rag/arxiv-2607-00760.md) ([Source](https://arxiv.org/abs/2607.00760)) - `ai/rag`
+468. [Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls](../../ai/rag/arxiv-2612-22175.md) ([Source](https://arxiv.org/abs/2612.22175)) - `ai/rag`
+469. [Spatial Operators Converge, Temporal Operators Diverge: A Factorial Study of Representational Identity in Traffic Forecasting](../../ai/rag/arxiv-2612-18347.md) ([Source](https://arxiv.org/abs/2612.18347)) - `ai/rag`
+470. [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](../../ai/rag/arxiv-2612-22462.md) ([Source](https://arxiv.org/abs/2612.22462)) - `ai/rag`
+471. [CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation](../../ai/rag/arxiv-2612-17860.md) ([Source](https://arxiv.org/abs/2612.17860)) - `ai/rag`
+472. [Cost-aware selection of large language models: when can a calibration winner be trusted?](../../ai/rag/arxiv-2612-25933.md) ([Source](https://arxiv.org/abs/2612.25933)) - `ai/rag`
+473. [Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data](../../ai/rag/arxiv-2606-00831.md) ([Source](https://arxiv.org/abs/2606.00831)) - `ai/rag`
+474. [Personalized Visual Representation Alignment for Generative Multimodal Recommendation](../../ai/rag/arxiv-2612-21787.md) ([Source](https://arxiv.org/abs/2612.21787)) - `ai/rag`
+475. [Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution](../../ai/rag/arxiv-2612-17469.md) ([Source](https://arxiv.org/abs/2612.17469)) - `ai/rag`
+476. [From Pretext Tasks to Clinical Scores: Investigating Self-Supervised Representation Transfer for Fazekas Score Prediction](../../ai/rag/arxiv-2612-17881.md) ([Source](https://arxiv.org/abs/2612.17881)) - `ai/rag`
+477. [Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring](../../ai/rag/arxiv-2612-25928.md) ([Source](https://arxiv.org/abs/2612.25928)) - `ai/rag`
+478. [Interpretable but Fragile? Robustness of Concept Bottlenecks under Geometric-Semantic Perturbations](../../ai/rag/arxiv-2609-38625.md) ([Source](https://arxiv.org/abs/2609.38625)) - `ai/rag`
+479. [PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution](../../ai/rag/arxiv-2612-06903.md) ([Source](https://arxiv.org/abs/2612.06903)) - `ai/rag`
+480. [Correctable Means Corruptible: How the Reasoning Chain Moves the Actions of Vision-Language-Action Policies](../../ai/rag/arxiv-2607-17786.md) ([Source](https://arxiv.org/abs/2607.17786)) - `ai/rag`
+481. [Blade: A Derivative-free Bayesian Inversion Method using Diffusion Priors](../../ai/rag/arxiv-2510-10968.md) ([Source](https://arxiv.org/abs/2510.10968)) - `ai/rag`
+482. [TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators](../../ai/rag/arxiv-2612-18973.md) ([Source](https://arxiv.org/abs/2612.18973)) - `ai/rag`
+483. [LAST: Leveraging Tools as Hints to Enhance Spatial Reasoning for Multimodal Large Language Models](../../ai/rag/arxiv-2604-09712.md) ([Source](https://arxiv.org/abs/2604.09712)) - `ai/rag`
+484. [GraRe: Grasp Candidate Re-Ranking for Frozen 6-DoF Grasp Detectors](../../ai/rag/arxiv-2608-00946.md) ([Source](https://arxiv.org/abs/2608.00946)) - `ai/rag`
+485. [Dynamic Bottleneck for Robust Self-Supervised Exploration](../../ai/rag/arxiv-2110-10735.md) ([Source](https://arxiv.org/abs/2110.10735)) - `ai/rag`
+486. [Tabular Foundation Models Across Data Regimes: A Multi-Dimensional Comparison with Traditional Learners](../../ai/rag/arxiv-2612-25964.md) ([Source](https://arxiv.org/abs/2612.25964)) - `ai/rag`
+487. [AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems](../../ai/rag/arxiv-2612-22073.md) ([Source](https://arxiv.org/abs/2612.22073)) - `ai/rag`
+488. [TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection](../../ai/rag/arxiv-2612-18922.md) ([Source](https://arxiv.org/abs/2612.18922)) - `ai/rag`
+489. [HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling](../../ai/rag/arxiv-2612-17931.md) ([Source](https://arxiv.org/abs/2612.17931)) - `ai/rag`
+490. [PERLE : A Rule-Based Interpretable Approach for Detecting Peer Effects](../../ai/rag/arxiv-2612-18335.md) ([Source](https://arxiv.org/abs/2612.18335)) - `ai/rag`
+491. [Design Patent Prior-Art Retrieval Grounded in Examiner Citations](../../ai/rag/arxiv-2612-18571.md) ([Source](https://arxiv.org/abs/2612.18571)) - `ai/rag`
+492. [The Scar of RL: Membership Inference Attack for Reasoning Models](../../ai/rag/arxiv-2612-18954.md) ([Source](https://arxiv.org/abs/2612.18954)) - `ai/rag`
+493. [ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning](../../ai/rag/arxiv-2612-17732.md) ([Source](https://arxiv.org/abs/2612.17732)) - `ai/rag`
+494. [SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding](../../ai/rag/arxiv-2612-20754.md) ([Source](https://arxiv.org/abs/2612.20754)) - `ai/rag`
+495. [Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models](../../ai/rag/arxiv-2612-12373.md) ([Source](https://arxiv.org/abs/2612.12373)) - `ai/rag`
+496. [From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation](../../ai/rag/arxiv-2612-26893.md) ([Source](https://arxiv.org/abs/2612.26893)) - `ai/rag`
+497. [Latent Bridge Purification for Breaking Perturbation-Based Voice Defenses](../../ai/rag/arxiv-2601-02444.md) ([Source](https://arxiv.org/abs/2601.02444)) - `ai/rag`
+498. [RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation](../../ai/rag/arxiv-2612-12668.md) ([Source](https://arxiv.org/abs/2612.12668)) - `ai/rag`
+499. [Understanding Persuasive Interactions between Generative Social Agents and Humans: The Knowledge-based Persuasion Model (KPM)](../../ai/rag/arxiv-2602-11483.md) ([Source](https://arxiv.org/abs/2602.11483)) - `ai/rag`
+500. [AI Agent Governance with Formal Verification](../../ai/rag/arxiv-2612-19882.md) ([Source](https://arxiv.org/abs/2612.19882)) - `ai/rag`
+501. [More Genes, Faster Inference: Efficient Large-Panel Spatial Transcriptomics Prediction from Histology](../../ai/rag/arxiv-2611-17899.md) ([Source](https://arxiv.org/abs/2611.17899)) - `ai/rag`
+502. [Consist-Retinex: One-Step Noise-Emphasized Consistency Training Accelerates High-Quality Retinex Enhancement](../../ai/rag/arxiv-2512-08982.md) ([Source](https://arxiv.org/abs/2512.08982)) - `ai/rag`
+503. [Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving](../../ai/rag/arxiv-2603-18897.md) ([Source](https://arxiv.org/abs/2603.18897)) - `ai/rag`
+504. [DiffGHOST: Diffusion based Generative Hedged Oblivious Synthetic Trajectories](../../ai/rag/arxiv-2605-10647.md) ([Source](https://arxiv.org/abs/2605.10647)) - `ai/rag`
+505. [Confidence-Guided Candidate Elimination and Cross-Stage Dense Routing for Convolutional Differentiable Logic Networks](../../ai/research/arxiv-2612-20729.md) ([Source](https://arxiv.org/abs/2612.20729)) - `ai/research`
+506. [Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression](../../ai/research/arxiv-2612-26359.md) ([Source](https://arxiv.org/abs/2612.26359)) - `ai/research`
+507. [DIGEST: Personalized Counterfactual Diet Recommendation with a Gut-Brain Explainable Structural Twin](../../ai/research/arxiv-2612-19525.md) ([Source](https://arxiv.org/abs/2612.19525)) - `ai/research`
+508. [Full Rank and Stable Sampling of $\tanh$ Networks](../../ai/research/arxiv-2611-25867.md) ([Source](https://arxiv.org/abs/2611.25867)) - `ai/research`
+509. [CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design](../../ai/research/arxiv-2612-19180.md) ([Source](https://arxiv.org/abs/2612.19180)) - `ai/research`
+510. [AstralCache: Semantic Caching via Answer Selection and Trusted Reuse with Adaptive Learning](../../ai/research/arxiv-2612-26411.md) ([Source](https://arxiv.org/abs/2612.26411)) - `ai/research`
+511. [Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer](../../ai/research/arxiv-2612-19728.md) ([Source](https://arxiv.org/abs/2612.19728)) - `ai/research`
+512. [Beyond Teacher Preference: Adapting On-Policy Distillation to Student Capability](../../ai/research/arxiv-2612-21617.md) ([Source](https://arxiv.org/abs/2612.21617)) - `ai/research`
+513. [An Empirical Study of Intersectional Fairness and Bias Mitigation in Job Recommendation Systems](../../ai/research/arxiv-2612-17352.md) ([Source](https://arxiv.org/abs/2612.17352)) - `ai/research`
+514. [CageDroneRF: A Large-Scale RF Benchmark and Toolkit for Drone Perception](../../ai/research/arxiv-2601-03302.md) ([Source](https://arxiv.org/abs/2601.03302)) - `ai/research`
+515. [Inferring the Winner among Dependent Binomials](../../ai/research/arxiv-2612-20565.md) ([Source](https://arxiv.org/abs/2612.20565)) - `ai/research`
+516. [Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](../../ai/research/arxiv-2612-20965.md) ([Source](https://arxiv.org/abs/2612.20965)) - `ai/research`
+517. [MedPixel: A Unified Pixel-Language Model for Medical Reasoning and Segmentation](../../ai/research/arxiv-2608-09818.md) ([Source](https://arxiv.org/abs/2608.09818)) - `ai/research`
+518. [Towards Reversible Model Merging For Low-rank Weights](../../ai/research/arxiv-2510-14163.md) ([Source](https://arxiv.org/abs/2510.14163)) - `ai/research`
+519. [Language models use both proactive and retroactive mechanisms to make compositional inferences](../../ai/research/arxiv-2612-21907.md) ([Source](https://arxiv.org/abs/2612.21907)) - `ai/research`
+520. [Who Said What? Decomposing Modality Information in Multimodal Chain of Thought](../../ai/research/arxiv-2612-17452.md) ([Source](https://arxiv.org/abs/2612.17452)) - `ai/research`
+521. [Is your uncertainty map wrong, or is its target? Exact diagnostics for the Tweedie diagonal, and a gradient-free alternative](../../ai/research/arxiv-2609-33786.md) ([Source](https://arxiv.org/abs/2609.33786)) - `ai/research`
+522. [Is Multi-View Always Better? PRISM-ECG:Evaluating Representations for ECG Classification](../../ai/research/arxiv-2612-17627.md) ([Source](https://arxiv.org/abs/2612.17627)) - `ai/research`
+523. [Discrete Weight Updates for Extreme Low-Bit Training without Master Weights](../../ai/research/arxiv-2612-18371.md) ([Source](https://arxiv.org/abs/2612.18371)) - `ai/research`
+524. [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](../../ai/research/arxiv-2612-17862.md) ([Source](https://arxiv.org/abs/2612.17862)) - `ai/research`
+525. [CyPRESS: Efficient and Robust Anomaly Detection for Industrial Control Systems with Structurally Sparse Representations](../../ai/research/arxiv-2612-18867.md) ([Source](https://arxiv.org/abs/2612.18867)) - `ai/research`
+526. [Benchmarking Neural Architectures and Conditioning Strategies for Virtual Analog Modeling of Guitar Overdrive Pedals](../../ai/research/arxiv-2612-17671.md) ([Source](https://arxiv.org/abs/2612.17671)) - `ai/research`
+527. [A Unified Benchmark for Detecting, Recovering and Detoxifying Obfuscated Korean Toxicity](../../ai/research/arxiv-2510-10961.md) ([Source](https://arxiv.org/abs/2510.10961)) - `ai/research`
+528. [Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models](../../ai/research/arxiv-2612-19921.md) ([Source](https://arxiv.org/abs/2612.19921)) - `ai/research`
+529. [Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains](../../ai/research/arxiv-2612-21441.md) ([Source](https://arxiv.org/abs/2612.21441)) - `ai/research`
+530. [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](../../ai/research/arxiv-2612-25599.md) ([Source](https://arxiv.org/abs/2612.25599)) - `ai/research`
+531. [Domain-Specific Robustness Evaluation of Vision-Language Models](../../ai/research/arxiv-2612-20727.md) ([Source](https://arxiv.org/abs/2612.20727)) - `ai/research`
+532. [When Do Unlabeled States Improve Markov Prediction?](../../ai/research/arxiv-2612-18822.md) ([Source](https://arxiv.org/abs/2612.18822)) - `ai/research`
+533. [AI-Powered Prevention and Early Intervention for Stress, Depression, and Anxiety: A Randomized Clinical Trial](../../ai/research/arxiv-2612-25254.md) ([Source](https://arxiv.org/abs/2612.25254)) - `ai/research`
+534. [PersistentMem: Continual 3D Memory for Long-Horizon Video World Models](../../ai/research/arxiv-2612-16990.md) ([Source](https://arxiv.org/abs/2612.16990)) - `ai/research`
+535. [Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports](../../ai/research/arxiv-2612-17425.md) ([Source](https://arxiv.org/abs/2612.17425)) - `ai/research`
+536. [Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation](../../ai/research/arxiv-2608-20569.md) ([Source](https://arxiv.org/abs/2608.20569)) - `ai/research`
+537. [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](../../ai/research/arxiv-2611-41578.md) ([Source](https://arxiv.org/abs/2611.41578)) - `ai/research`
+538. [Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries](../../ai/research/arxiv-2612-22549.md) ([Source](https://arxiv.org/abs/2612.22549)) - `ai/research`
+539. [Toward Robust EEG-Based Speech Detection Using Vowel-Specific Temporal and Spectral Features](../../ai/research/arxiv-2612-21590.md) ([Source](https://arxiv.org/abs/2612.21590)) - `ai/research`
+540. [Towards Understanding Adversarial Examples Systematically: Exploring Data Size, Task and Model Factors](../../ai/research/arxiv-1902-11019.md) ([Source](https://arxiv.org/abs/1902.11019)) - `ai/research`
+541. [Conditional Classification of Structured Light Propagating in Turbulent Media](../../ai/research/arxiv-2612-17837.md) ([Source](https://arxiv.org/abs/2612.17837)) - `ai/research`
+542. [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](../../ai/research/arxiv-2612-21586.md) ([Source](https://arxiv.org/abs/2612.21586)) - `ai/research`
+543. [Proof-carrying hypothesis testing: certified statistical inference by AI](../../ai/research/arxiv-2612-17446.md) ([Source](https://arxiv.org/abs/2612.17446)) - `ai/research`
+544. [ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks](../../ai/research/arxiv-2612-18450.md) ([Source](https://arxiv.org/abs/2612.18450)) - `ai/research`
+545. [Can Video Generation Models Really Learn to Reason?](../../ai/research/arxiv-2612-19990.md) ([Source](https://arxiv.org/abs/2612.19990)) - `ai/research`
+546. [Classifying and Explaining Treatment Access for Children with Visual Disability in India: A Machine Learning and Fairness Auditing Study](../../ai/research/arxiv-2612-17455.md) ([Source](https://arxiv.org/abs/2612.17455)) - `ai/research`
+547. [Evaluation Framework of Mathematical Reasoning in Vision and Language Models](../../ai/research/arxiv-2612-20818.md) ([Source](https://arxiv.org/abs/2612.20818)) - `ai/research`
+548. [Economic Impact of Load Forecast Errors on MPC-Based Industrial Energy Management under Peak-Demand Tariffs](../../ai/research/arxiv-2612-17354.md) ([Source](https://arxiv.org/abs/2612.17354)) - `ai/research`
+549. [MedUPS: Towards Diagnostic Assistance in Uncommon Medical Cases with Large Language Models](../../ai/research/arxiv-2608-01012.md) ([Source](https://arxiv.org/abs/2608.01012)) - `ai/research`
+550. [RoAR: Robust Test-Time Refinement with Unknown Priors for Vision-Language Models](../../ai/research/arxiv-2612-21646.md) ([Source](https://arxiv.org/abs/2612.21646)) - `ai/research`
+551. [EigenMark : Robust and Undetectable Image Watermarking](../../ai/research/arxiv-2612-19030.md) ([Source](https://arxiv.org/abs/2612.19030)) - `ai/research`
+552. [The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve](../../ai/research/arxiv-2612-04951.md) ([Source](https://arxiv.org/abs/2612.04951)) - `ai/research`
+553. [CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs](../../ai/research/arxiv-2612-22468.md) ([Source](https://arxiv.org/abs/2612.22468)) - `ai/research`
+554. [Joint Hiddenness in Risk-Weighted Compute Permit Enforcement](../../ai/research/arxiv-2612-25838.md) ([Source](https://arxiv.org/abs/2612.25838)) - `ai/research`
+555. [FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization](../../ai/research/arxiv-2612-22775.md) ([Source](https://arxiv.org/abs/2612.22775)) - `ai/research`
+556. [Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection](../../ai/research/arxiv-2612-10663.md) ([Source](https://arxiv.org/abs/2612.10663)) - `ai/research`
+557. [ReCoIL: Recognition-Control Inertia in Looped Language Models](../../ai/research/arxiv-2612-20316.md) ([Source](https://arxiv.org/abs/2612.20316)) - `ai/research`
+558. [What Verified RL Cannot See](../../ai/research/arxiv-2612-11691.md) ([Source](https://arxiv.org/abs/2612.11691)) - `ai/research`
+559. [Latent-Space Data Assimilation and Bias Correction via a Conditional Denoising Diffusion Probabilistic Model](../../ai/research/arxiv-2612-19106.md) ([Source](https://arxiv.org/abs/2612.19106)) - `ai/research`
+560. [Stream-Based Active Learning with Cooperative Neural Networks for Data-Efficient Partial Inverse Design: An Automotive Glass Run Channel Case Study](../../ai/research/arxiv-2610-09848.md) ([Source](https://arxiv.org/abs/2610.09848)) - `ai/research`
+561. [Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements](../../ai/research/arxiv-2612-18116.md) ([Source](https://arxiv.org/abs/2612.18116)) - `ai/research`
+562. [Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated](../../ai/research/arxiv-2612-22758.md) ([Source](https://arxiv.org/abs/2612.22758)) - `ai/research`
+563. [Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients](../../ai/research/arxiv-2612-17669.md) ([Source](https://arxiv.org/abs/2612.17669)) - `ai/research`
+564. [Probing clinical decisions of large language models with adaptive triplet comparisons](../../ai/research/arxiv-2612-21334.md) ([Source](https://arxiv.org/abs/2612.21334)) - `ai/research`
+565. [ELOCK: Elite Locking in Maximum-Likelihood Gaussian Estimation-of-Distribution Algorithms](../../ai/research/arxiv-2612-16647.md) ([Source](https://arxiv.org/abs/2612.16647)) - `ai/research`
+566. [FuseCorrect: Beyond Pointwise Recovery for Layer-Pruned LLMs via Causal Token-Graph Unrolling](../../ai/research/arxiv-2612-19916.md) ([Source](https://arxiv.org/abs/2612.19916)) - `ai/research`
+567. [Multi-Objective Bayesian Optimization for Model Merging](../../ai/research/arxiv-2608-14264.md) ([Source](https://arxiv.org/abs/2608.14264)) - `ai/research`
+568. [LaboroAI at LLMs4OL 2026 Tasks Flagship and Reuse: Less is More for LLM-based Ontology Learning](../../ai/research/arxiv-2612-21402.md) ([Source](https://arxiv.org/abs/2612.21402)) - `ai/research`
+569. [Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs](../../ai/research/arxiv-2612-18616.md) ([Source](https://arxiv.org/abs/2612.18616)) - `ai/research`
+570. [Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training](../../ai/research/arxiv-2612-20208.md) ([Source](https://arxiv.org/abs/2612.20208)) - `ai/research`
+571. [Efficient Reward Manipulation Attacks against GRPO under RLVR](../../ai/research/arxiv-2612-21403.md) ([Source](https://arxiv.org/abs/2612.21403)) - `ai/research`
+572. [FedACT: Federated Adaptive Coordinate Trust Modulation for Robust Transformer Training under Data Heterogeneity](../../ai/research/arxiv-2607-03763.md) ([Source](https://arxiv.org/abs/2607.03763)) - `ai/research`
+573. [Raster or Random? Let the Data Decide](../../ai/research/arxiv-2612-26031.md) ([Source](https://arxiv.org/abs/2612.26031)) - `ai/research`
+574. [SourceBench: Can AI Answers Reference Quality Web Sources?](../../ai/research/arxiv-2602-16942.md) ([Source](https://arxiv.org/abs/2602.16942)) - `ai/research`
+575. [CEDAR: CUDA-Enabled Decision-Tree Algorithm for Regression](../../ai/research/arxiv-2612-21706.md) ([Source](https://arxiv.org/abs/2612.21706)) - `ai/research`
+576. [Multimodal Authority Routing for Inference-Time Jailbreak Defense](../../ai/research/arxiv-2612-23209.md) ([Source](https://arxiv.org/abs/2612.23209)) - `ai/research`
+577. [Scaling Closed-Loop Feature Channel Configuration with LLMs](../../ai/research/arxiv-2607-20516.md) ([Source](https://arxiv.org/abs/2607.20516)) - `ai/research`
+578. [Robust Lithology Identification Across Unseen Wells and Missing Log Curves via Missingness-Explicit Dual-View Fusion](../../ai/research/arxiv-2612-18221.md) ([Source](https://arxiv.org/abs/2612.18221)) - `ai/research`
+579. [Distinguishing Public and Private Routes in Latent Planning](../../ai/research/arxiv-2612-17960.md) ([Source](https://arxiv.org/abs/2612.17960)) - `ai/research`
+580. [Accelerated sampling using position-adaptive Langevin dynamics](../../ai/research/arxiv-2606-26881.md) ([Source](https://arxiv.org/abs/2606.26881)) - `ai/research`
+581. [On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant](../../ai/research/arxiv-2612-17480.md) ([Source](https://arxiv.org/abs/2612.17480)) - `ai/research`
+582. [Beyond Cryptographic Vulnerability: The Economic Limits of Quantum Attacks on Bitcoin](../../ai/research/arxiv-2612-17500.md) ([Source](https://arxiv.org/abs/2612.17500)) - `ai/research`
+583. [KALEIDO: Input-Space Adaptation of a Vision Model for Time-Series Forecasting Through Gated Fold Geometries](../../ai/research/arxiv-2610-04786.md) ([Source](https://arxiv.org/abs/2610.04786)) - `ai/research`
+584. [Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation](../../ai/research/arxiv-2612-25314.md) ([Source](https://arxiv.org/abs/2612.25314)) - `ai/research`
+585. [Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies](../../ai/research/arxiv-2612-19798.md) ([Source](https://arxiv.org/abs/2612.19798)) - `ai/research`
+586. [Volatility-Aware Extreme Event Detection in High-Frequency Cryptocurrency Markets: A Leakage-Free Evaluation](../../ai/research/arxiv-2607-17555.md) ([Source](https://arxiv.org/abs/2607.17555)) - `ai/research`
+587. [CaLM: A Couinaud-aware Liver Model via Global-Regional Factorization and Multi-Landmark Perihepatic Control](../../ai/research/arxiv-2612-17501.md) ([Source](https://arxiv.org/abs/2612.17501)) - `ai/research`
+588. [Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss](../../ai/research/arxiv-2612-17604.md) ([Source](https://arxiv.org/abs/2612.17604)) - `ai/research`
+589. [Receptiveness, Not Sycophancy: Distinguishing Engagement from Deference in Language Models](../../ai/research/arxiv-2609-26579.md) ([Source](https://arxiv.org/abs/2609.26579)) - `ai/research`
+590. [Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series](../../ai/research/arxiv-2612-26644.md) ([Source](https://arxiv.org/abs/2612.26644)) - `ai/research`
+591. ["Drunk Man" Saves Our Lives: Route Planning by a Biased Random Walk Mode](../../ai/research/arxiv-2010-03365.md) ([Source](https://arxiv.org/abs/2010.03365)) - `ai/research`
+592. [DASC-SQL: Difficulty-aware and Structure-controllable Approach for Efficient Text-to-SQL Data Synthesis](../../ai/research/arxiv-2612-17377.md) ([Source](https://arxiv.org/abs/2612.17377)) - `ai/research`
+593. [Probing Visual Idiosyncrasies in Text-to-Image Models](../../ai/research/arxiv-2611-34843.md) ([Source](https://arxiv.org/abs/2611.34843)) - `ai/research`
+594. [FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities](../../ai/research/arxiv-2612-26290.md) ([Source](https://arxiv.org/abs/2612.26290)) - `ai/research`
+595. [Benchmarking hosted and local System One models on regulated and sensitive text](../../ai/research/arxiv-2612-22646.md) ([Source](https://arxiv.org/abs/2612.22646)) - `ai/research`
+596. [Disentanglement from Nonlinear Task Sparsity](../../ai/research/arxiv-2612-17731.md) ([Source](https://arxiv.org/abs/2612.17731)) - `ai/research`
+597. [Beyond Behavioral Accuracy: Evaluating Individual-Level Fidelity in LLM Investor Simulation](../../ai/research/arxiv-2610-26524.md) ([Source](https://arxiv.org/abs/2610.26524)) - `ai/research`
+598. [Answer likelihood and person-specific recall after a training context change](../../ai/research/arxiv-2612-17816.md) ([Source](https://arxiv.org/abs/2612.17816)) - `ai/research`
+599. [Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering](../../ai/research/arxiv-2612-27085.md) ([Source](https://arxiv.org/abs/2612.27085)) - `ai/research`
+600. [Artificial Intelligence for Decision Support in Command and Control Systems](../../ai/research/arxiv-2612-18688.md) ([Source](https://arxiv.org/abs/2612.18688)) - `ai/research`
+601. [Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment](../../ai/research/arxiv-2612-17631.md) ([Source](https://arxiv.org/abs/2612.17631)) - `ai/research`
+602. [A Multimodal Dataset of Academic Writing Under Generative AI, Human-teacher and Rule-based Analytics Support](../../ai/research/arxiv-2612-02967.md) ([Source](https://arxiv.org/abs/2612.02967)) - `ai/research`
+603. [Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning](../../ai/research/arxiv-2612-18115.md) ([Source](https://arxiv.org/abs/2612.18115)) - `ai/research`
+604. [SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models](../../ai/research/arxiv-2605-10576.md) ([Source](https://arxiv.org/abs/2605.10576)) - `ai/research`
+605. [OpenSafeIntent: A Diagnostic Benchmark for Intent-Calibrated Safe Completion](../../ai/research/arxiv-2607-02047.md) ([Source](https://arxiv.org/abs/2607.02047)) - `ai/research`
+606. [Mapping the Succinctness of Non-Monotone Probabilistic Circuits](../../ai/research/arxiv-2612-18359.md) ([Source](https://arxiv.org/abs/2612.18359)) - `ai/research`
+607. [One Model, Two Failure Modes: Near-Orthogonal Hallucination Directions in Large Vision-Language Models](../../ai/research/arxiv-2612-20803.md) ([Source](https://arxiv.org/abs/2612.20803)) - `ai/research`
+608. [OpenSanctions Pairs: A Large-Scale Dataset for Pairwise Entity Matching](../../ai/research/arxiv-2603-11051.md) ([Source](https://arxiv.org/abs/2603.11051)) - `ai/research`
+609. [ACO-PSO Drone Swarm Formation under Silent Failures: What Should the Pheromone Remember?](../../ai/research/arxiv-2611-10454.md) ([Source](https://arxiv.org/abs/2611.10454)) - `ai/research`
+610. [Generalized Multimodal Industrial Anomaly Detection](../../ai/research/arxiv-2612-19150.md) ([Source](https://arxiv.org/abs/2612.19150)) - `ai/research`
+611. [Sample-Wise Optimisation Geometry for Discovering Domain Specialists Around Pretrained Models](../../ai/research/arxiv-2612-18021.md) ([Source](https://arxiv.org/abs/2612.18021)) - `ai/research`
+612. [From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering](../../ai/research/arxiv-2612-18459.md) ([Source](https://arxiv.org/abs/2612.18459)) - `ai/research`
+613. [Equal CER, Unequal Damage: Severity-Weighted Character Error Rate for OCR](../../ai/research/arxiv-2610-20461.md) ([Source](https://arxiv.org/abs/2610.20461)) - `ai/research`
+614. [NEST: A Large-Scale Benchmark for Predicting fMRI in Native Anatomy from EEG and Structural MRI](../../ai/research/arxiv-2612-18127.md) ([Source](https://arxiv.org/abs/2612.18127)) - `ai/research`
+615. [Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions](../../ai/research/arxiv-2612-18852.md) ([Source](https://arxiv.org/abs/2612.18852)) - `ai/research`
+616. [The Origins of Stochasticity: Comprehensive Investigations on Uncertainty Quantification for Large Language Models](../../ai/research/arxiv-2606-22792.md) ([Source](https://arxiv.org/abs/2606.22792)) - `ai/research`
+617. [Retrieval Grounding Latent Reasoning for Dense Retrieval](../../ai/research/arxiv-2608-14107.md) ([Source](https://arxiv.org/abs/2608.14107)) - `ai/research`
+618. [Bridging Generation and Ranking in Graph-Edit Retrosynthesis](../../ai/research/arxiv-2612-21760.md) ([Source](https://arxiv.org/abs/2612.21760)) - `ai/research`
+619. [Scaling Exact Lifted Inference with Boundary Profile Decompositions](../../ai/research/arxiv-2612-16720.md) ([Source](https://arxiv.org/abs/2612.16720)) - `ai/research`
+620. [Beyond Behavioral Similarity: DecisionCentered Evaluation of Student Simulation](../../ai/research/arxiv-2612-17355.md) ([Source](https://arxiv.org/abs/2612.17355)) - `ai/research`
+621. [Saturn: the frontier time-series foundation model for physical systems](../../ai/research/arxiv-2612-23735.md) ([Source](https://arxiv.org/abs/2612.23735)) - `ai/research`
+622. [Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems](../../ai/research/arxiv-2612-20728.md) ([Source](https://arxiv.org/abs/2612.20728)) - `ai/research`
+623. [GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via Disjoint Execution Partitions](../../ai/research/arxiv-2611-04222.md) ([Source](https://arxiv.org/abs/2611.04222)) - `ai/research`
+624. [Silent Completion: What Language Models Do with Unstated Physical Premises](../../ai/research/arxiv-2612-22952.md) ([Source](https://arxiv.org/abs/2612.22952)) - `ai/research`
+625. [ReCBM: Uncertainty-Gated Relational Reasoning for Concept Bottleneck Models](../../ai/research/arxiv-2608-10004.md) ([Source](https://arxiv.org/abs/2608.10004)) - `ai/research`
+626. [Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models](../../ai/research/arxiv-2612-18958.md) ([Source](https://arxiv.org/abs/2612.18958)) - `ai/research`
+627. [QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs](../../ai/research/arxiv-2612-17917.md) ([Source](https://arxiv.org/abs/2612.17917)) - `ai/research`
+628. [From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars](../../ai/research/arxiv-2612-18661.md) ([Source](https://arxiv.org/abs/2612.18661)) - `ai/research`
+629. [LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction](../../ai/research/arxiv-2612-16541.md) ([Source](https://arxiv.org/abs/2612.16541)) - `ai/research`
+630. [Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention](../../ai/research/arxiv-2612-20247.md) ([Source](https://arxiv.org/abs/2612.20247)) - `ai/research`
+631. [Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials](../../ai/research/arxiv-2612-18623.md) ([Source](https://arxiv.org/abs/2612.18623)) - `ai/research`
+632. [AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality](../../ai/research/arxiv-2612-18618.md) ([Source](https://arxiv.org/abs/2612.18618)) - `ai/research`
+633. [QuantFlow: A Compact Time-Series Foundation Model with Bidirectional Mamba and Federated Learning](../../ai/research/arxiv-2607-02632.md) ([Source](https://arxiv.org/abs/2607.02632)) - `ai/research`
+634. [LipSSM: Structurally Lipschitz-Bounded Cascaded State-Space Model via Metric Transfer between Consecutive SSM Layers](../../ai/research/arxiv-2609-30973.md) ([Source](https://arxiv.org/abs/2609.30973)) - `ai/research`
+635. [Heterodyne Is All You Need: Optimal and Robust Single-Copy Non-Adaptive Gaussian State Learning](../../ai/research/arxiv-2612-18669.md) ([Source](https://arxiv.org/abs/2612.18669)) - `ai/research`
+636. [Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study](../../ai/research/arxiv-2612-19190.md) ([Source](https://arxiv.org/abs/2612.19190)) - `ai/research`
+637. [Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division](../../ai/research/arxiv-2612-11315.md) ([Source](https://arxiv.org/abs/2612.11315)) - `ai/research`
+638. [Multi-Candidate Verbalization as a Reactive Measurement Instrument: Taxonomy, Reconciliation, and Bounds under Homogenization and Knowledge Collapse](../../ai/research/arxiv-2612-18153.md) ([Source](https://arxiv.org/abs/2612.18153)) - `ai/research`
+639. [DLAMP: Dual-Length Transformer-VAE and Latent Diffusion for Multi-Objective Antimicrobial Peptide Design](../../ai/research/arxiv-2612-19115.md) ([Source](https://arxiv.org/abs/2612.19115)) - `ai/research`
+640. [Autonomy Levels of AI in Business Operations](../../ai/research/arxiv-2612-25861.md) ([Source](https://arxiv.org/abs/2612.25861)) - `ai/research`
+641. [Modaliff: A Unified Token Diffusion Model for Any-to-Any Generation](../../ai/research/arxiv-2610-25533.md) ([Source](https://arxiv.org/abs/2610.25533)) - `ai/research`
+642. [Metacognition in LLMs: Foundations, Progress, and Opportunities](../../ai/research/arxiv-2607-11881.md) ([Source](https://arxiv.org/abs/2607.11881)) - `ai/research`
+643. [Beyond Meter: Benchmarking Formal Compliance, Lexical Diversity, and Aesthetic Quality in Persian Poetry Generation](../../ai/research/arxiv-2612-26638.md) ([Source](https://arxiv.org/abs/2612.26638)) - `ai/research`
+644. [On the Nonlinearity of Learning Rate Scaling for LLM Training](../../ai/research/arxiv-2606-29158.md) ([Source](https://arxiv.org/abs/2606.29158)) - `ai/research`
+645. [Automatic Differentiation with Constraints in Forward and Inverse Problems](../../ai/research/arxiv-2610-27888.md) ([Source](https://arxiv.org/abs/2610.27888)) - `ai/research`
+646. [TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion Models](../../ai/research/arxiv-2609-01277.md) ([Source](https://arxiv.org/abs/2609.01277)) - `ai/research`
+647. [Inference Headroom Ratio: A Proposed Framework for Inference Stability Under Constraint - An Exploratory Simulation Study](../../ai/research/arxiv-2604-19760.md) ([Source](https://arxiv.org/abs/2604.19760)) - `ai/research`
+648. [Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation](../../ai/research/arxiv-2612-26974.md) ([Source](https://arxiv.org/abs/2612.26974)) - `ai/research`
+649. [A Meta Framework for Passive Learning](../../ai/research/arxiv-2612-18617.md) ([Source](https://arxiv.org/abs/2612.18617)) - `ai/research`
+650. [On a joint simultaneous learning of relevant feature subsets and subspaces in regression-like problems](../../ai/research/arxiv-2607-28080.md) ([Source](https://arxiv.org/abs/2607.28080)) - `ai/research`
+651. [LightWeave: A Unified Physics-to-Workload Infrastructure for Photonics-Empowered AI Systems at Scale](../../ai/research/arxiv-2612-19758.md) ([Source](https://arxiv.org/abs/2612.19758)) - `ai/research`
+652. [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](../../ai/research/arxiv-2612-18701.md) ([Source](https://arxiv.org/abs/2612.18701)) - `ai/research`
+653. [DP-OPD: Differentially Private On-Policy Distillation for Language Models](../../ai/research/arxiv-2604-04461.md) ([Source](https://arxiv.org/abs/2604.04461)) - `ai/research`
+654. [Online Habit Compilation with Sublinear Epistemic Wakeups under Non-Stationary Dynamics](../../ai/research/arxiv-2612-20085.md) ([Source](https://arxiv.org/abs/2612.20085)) - `ai/research`
+655. [Eliciting Risk Aversion with Interactive Questioning](../../ai/research/arxiv-2308-08427.md) ([Source](https://arxiv.org/abs/2308.08427)) - `ai/research`
+656. [FirmSafeEval: A Framework for Inconsistency Reporting in Multilingual Safety Evaluations](../../ai/research/arxiv-2612-25178.md) ([Source](https://arxiv.org/abs/2612.25178)) - `ai/research`
+657. [TriViewBench: Diagnosing Cross-View Object Binding Failures in Multi-View Structural Reasoning](../../ai/research/arxiv-2606-26029.md) ([Source](https://arxiv.org/abs/2606.26029)) - `ai/research`
+658. [Critical phase-field fracture dynamics learnt by fine-tuning vision transformers with crack driving forces](../../ai/research/arxiv-2612-17808.md) ([Source](https://arxiv.org/abs/2612.17808)) - `ai/research`
+659. [Auditable vision language model consensus for citywide property condition monitoring](../../ai/research/arxiv-2612-19513.md) ([Source](https://arxiv.org/abs/2612.19513)) - `ai/research`
+660. [Logits Don't Lie: Simple Supervision Rapidly Calibrates Reasoning Models](../../ai/research/arxiv-2612-18000.md) ([Source](https://arxiv.org/abs/2612.18000)) - `ai/research`
+661. [Reading the Chat Room: Classifying Intents within an Irish Casual Football Community for Use in Automated Admin](../../ai/research/arxiv-2612-18583.md) ([Source](https://arxiv.org/abs/2612.18583)) - `ai/research`
+662. [Reasoning as Pattern Matching: Shared Mechanisms in Human and LLM Everyday Reasoning](../../ai/research/arxiv-2606-13607.md) ([Source](https://arxiv.org/abs/2606.13607)) - `ai/research`
+663. [AI in IR: Replicating International Relations Experiments on Large Language Models](../../ai/research/arxiv-2612-25204.md) ([Source](https://arxiv.org/abs/2612.25204)) - `ai/research`
+664. [Structured Category-wise Selective On-Policy Distillation](../../ai/research/arxiv-2612-21381.md) ([Source](https://arxiv.org/abs/2612.21381)) - `ai/research`
+665. [Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems](../../ai/research/arxiv-2612-18882.md) ([Source](https://arxiv.org/abs/2612.18882)) - `ai/research`
+666. [ReasonCast: Towards Explainable Time Series Forecasting with Reasoning](../../ai/research/arxiv-2608-01875.md) ([Source](https://arxiv.org/abs/2608.01875)) - `ai/research`
+667. [Preserving Scientific Validity and Peer Review in the Earth and Space Sciences in the Era of AI](../../ai/research/arxiv-2612-25251.md) ([Source](https://arxiv.org/abs/2612.25251)) - `ai/research`
+668. [Predictive-Generative Drift Decomposition for Speech Enhancement and Separation](../../ai/research/arxiv-2605-06189.md) ([Source](https://arxiv.org/abs/2605.06189)) - `ai/research`
+669. [When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI](../../ai/research/arxiv-2612-27093.md) ([Source](https://arxiv.org/abs/2612.27093)) - `ai/research`
+670. [You're Not a Doctor! Understanding VLM Refusal Invariance across Demographic and Interface Framings of Unanswerable Clinical Queries](../../ai/research/arxiv-2612-17386.md) ([Source](https://arxiv.org/abs/2612.17386)) - `ai/research`
+671. [Semantic Representations Across Imagery Conditions in EEG Decoding](../../ai/research/arxiv-2612-21583.md) ([Source](https://arxiv.org/abs/2612.21583)) - `ai/research`
+672. [Metaphors are a Source of Cross-Domain Misalignment of Large Reasoning Models](../../ai/research/arxiv-2601-03388.md) ([Source](https://arxiv.org/abs/2601.03388)) - `ai/research`
+673. [Hindsight Token Weighting for Reinforcement Learning with Verifiable Rewards](../../ai/research/arxiv-2610-20497.md) ([Source](https://arxiv.org/abs/2610.20497)) - `ai/research`
+674. [From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions](../../ai/research/arxiv-2612-17675.md) ([Source](https://arxiv.org/abs/2612.17675)) - `ai/research`
+675. [EventBound-Lit: What Do Narrative Transition Scores Measure?](../../ai/research/arxiv-2612-18339.md) ([Source](https://arxiv.org/abs/2612.18339)) - `ai/research`
+676. [Near-Optimal Regret for KL-Regularized Multi-Armed Bandits](../../ai/research/arxiv-2603-02155.md) ([Source](https://arxiv.org/abs/2603.02155)) - `ai/research`
+677. [DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation](../../ai/research/arxiv-2612-18615.md) ([Source](https://arxiv.org/abs/2612.18615)) - `ai/research`
+678. [Kerf: Paired Evaluation of Early Stopping and Trajectory-Specific Timing in Reasoning Models](../../ai/research/arxiv-2612-19764.md) ([Source](https://arxiv.org/abs/2612.19764)) - `ai/research`
+679. [Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models](../../ai/research/arxiv-2612-18710.md) ([Source](https://arxiv.org/abs/2612.18710)) - `ai/research`
+680. [Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities](../../ai/research/arxiv-2612-17814.md) ([Source](https://arxiv.org/abs/2612.17814)) - `ai/research`
+681. [Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design](../../ai/research/arxiv-2612-18909.md) ([Source](https://arxiv.org/abs/2612.18909)) - `ai/research`
+682. [Comparative Analysis of 3D Convolutional and 2.5D Slice-Conditioned U-Net Architectures for MRI Super-Resolution via Elucidated Diffusion Models](../../ai/research/arxiv-2603-14667.md) ([Source](https://arxiv.org/abs/2603.14667)) - `ai/research`
+683. [EpiCastBench: A Unified Benchmark for Multivariate Epidemic Forecasting](../../ai/research/arxiv-2605-11598.md) ([Source](https://arxiv.org/abs/2605.11598)) - `ai/research`
+684. [P4Ms: Privacy Measurements for Multistage and Multimodal Models](../../ai/research/arxiv-2612-17696.md) ([Source](https://arxiv.org/abs/2612.17696)) - `ai/research`
+685. [Equivariant Eikonal Neural Networks: Grid-Free, Scalable Travel-Time Prediction on Homogeneous Spaces](../../ai/research/arxiv-2505-16035.md) ([Source](https://arxiv.org/abs/2505.16035)) - `ai/research`
+686. [Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment](../../ai/research/arxiv-2612-25563.md) ([Source](https://arxiv.org/abs/2612.25563)) - `ai/research`
+687. [One-Layer Transformers Provably Learn In-Context K-Nearest Neighbor Prediction with Chain-of-Thought](../../ai/research/arxiv-2610-16798.md) ([Source](https://arxiv.org/abs/2610.16798)) - `ai/research`
+688. [SVI-Bench: Evaluating Human-Perceived Interaction Trajectories in Streaming Video Systems](../../ai/research/arxiv-2612-20777.md) ([Source](https://arxiv.org/abs/2612.20777)) - `ai/research`
+689. [MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders](../../ai/research/arxiv-2612-18756.md) ([Source](https://arxiv.org/abs/2612.18756)) - `ai/research`
+690. [Group-Relative and Pairwise Policy Optimization for Neural Combinatorial Optimization: A Training-Stability Study](../../ai/research/arxiv-2606-10321.md) ([Source](https://arxiv.org/abs/2606.10321)) - `ai/research`
+691. [Understanding Complementarity Among Process Reward Models](../../ai/research/arxiv-2612-19505.md) ([Source](https://arxiv.org/abs/2612.19505)) - `ai/research`
+692. [Bidirectional Centered Score Matching for Discrete Diffusion Distillation](../../ai/research/arxiv-2611-04279.md) ([Source](https://arxiv.org/abs/2611.04279)) - `ai/research`
+693. [Sufficient Explanations in Databases and their Connections to Database Repairs](../../ai/research/arxiv-2511-15623.md) ([Source](https://arxiv.org/abs/2511.15623)) - `ai/research`
+694. [LittleLearner: Language Models Under Pedagogically Controlled Knowledge Exposure](../../ai/research/arxiv-2608-13545.md) ([Source](https://arxiv.org/abs/2608.13545)) - `ai/research`
+695. [MergeASR: Efficient Automatic Speech Recognition with Lightweight Cache-Based Token Merging](../../ai/research/arxiv-2611-39333.md) ([Source](https://arxiv.org/abs/2611.39333)) - `ai/research`
+696. [Scalable, Transferable Meta-network for Data Selection Requires a Different Loss (and Why the Obvious Choice is Problematic)](../../ai/research/arxiv-2610-02092.md) ([Source](https://arxiv.org/abs/2610.02092)) - `ai/research`
+697. [Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models](../../ai/research/arxiv-2612-22051.md) ([Source](https://arxiv.org/abs/2612.22051)) - `ai/research`
+698. [Learning Nonlinear Dynamics with Unknown Spatially Heterogeneous Parameters from Sparse Trajectories](../../ai/research/arxiv-2612-18711.md) ([Source](https://arxiv.org/abs/2612.18711)) - `ai/research`
+699. [Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model](../../ai/research/arxiv-2612-21442.md) ([Source](https://arxiv.org/abs/2612.21442)) - `ai/research`
+700. [FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting](../../ai/research/arxiv-2612-22133.md) ([Source](https://arxiv.org/abs/2612.22133)) - `ai/research`
+701. [Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching](../../ai/research/arxiv-2612-17207.md) ([Source](https://arxiv.org/abs/2612.17207)) - `ai/research`
+702. [REED: Post-Training Representation Editing for Cross-Domain Linguistic Steganalysis](../../ai/research/arxiv-2605-28298.md) ([Source](https://arxiv.org/abs/2605.28298)) - `ai/research`
+703. [Revealed Preferences of Language-Model Bidders](../../ai/research/arxiv-2612-20659.md) ([Source](https://arxiv.org/abs/2612.20659)) - `ai/research`
+704. [Emergently Misaligned Language Models Show Behavioral Self-Awareness That Shifts With Subsequent Realignment](../../ai/research/arxiv-2602-14777.md) ([Source](https://arxiv.org/abs/2602.14777)) - `ai/research`
+705. [TAILOR: Tailoring Tree Ensembles with LLM-Elicited Tail Priors](../../ai/research/arxiv-2612-18315.md) ([Source](https://arxiv.org/abs/2612.18315)) - `ai/research`
+706. [Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation](../../ai/research/arxiv-2612-19876.md) ([Source](https://arxiv.org/abs/2612.19876)) - `ai/research`
+707. [Recurrent In-Context Learning for Tabular Foundation Models](../../ai/research/arxiv-2610-14998.md) ([Source](https://arxiv.org/abs/2610.14998)) - `ai/research`
+708. [Detecting Visual Prompt Injection in Vision Language Models with a Recall Guarantee](../../ai/research/arxiv-2612-19168.md) ([Source](https://arxiv.org/abs/2612.19168)) - `ai/research`
+709. [Examining Variation in How Guided AI Tutors Resolve Student Impasses](../../ai/research/arxiv-2609-38346.md) ([Source](https://arxiv.org/abs/2609.38346)) - `ai/research`
+710. [A mathematical framework to evaluate Artificial Intelligence in science](../../ai/research/arxiv-2612-23914.md) ([Source](https://arxiv.org/abs/2612.23914)) - `ai/research`
+711. [Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study](../../ai/research/arxiv-2612-17564.md) ([Source](https://arxiv.org/abs/2612.17564)) - `ai/research`
+712. [Meeting Learners Where They Are: Competency-Aware LLM Tutoring for Digital Newcomers](../../ai/research/arxiv-2612-18821.md) ([Source](https://arxiv.org/abs/2612.18821)) - `ai/research`
+713. [SP-LoRA: Functional Subspace Decomposition for Stable-Plastic LoRA-based Continual Learning](../../ai/research/arxiv-2612-26269.md) ([Source](https://arxiv.org/abs/2612.26269)) - `ai/research`
+714. [Planning Task Shielding: Detecting and Repairing Flaws in Planning Tasks through Turning them Unsolvable](../../ai/research/arxiv-2604-07042.md) ([Source](https://arxiv.org/abs/2604.07042)) - `ai/research`
+715. [SplitFT: Device-Server Pipeline Parallelism for Heterogeneity-Aware Split Federated Fine-Tuning](../../ai/research/arxiv-2612-17989.md) ([Source](https://arxiv.org/abs/2612.17989)) - `ai/research`
+716. [Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations](../../ai/research/arxiv-2612-19215.md) ([Source](https://arxiv.org/abs/2612.19215)) - `ai/research`
+717. [AQKA: Active Quantum Kernel Acquisition Under a Shot Budget](../../ai/research/arxiv-2605-14672.md) ([Source](https://arxiv.org/abs/2605.14672)) - `ai/research`
+718. [Accelerating RL Post-Training Rollouts via System-Integrated Speculative Decoding](../../ai/research/arxiv-2604-26779.md) ([Source](https://arxiv.org/abs/2604.26779)) - `ai/research`
+719. [A Neural Network-based Framework for Non-convex Multistage Stochastic Optimization](../../ai/research/arxiv-2612-17666.md) ([Source](https://arxiv.org/abs/2612.17666)) - `ai/research`
+720. [CliGen: Layer-Contrastive Intervention for Grammar-Constrained Generation of Large Language Models](../../ai/research/arxiv-2612-20920.md) ([Source](https://arxiv.org/abs/2612.20920)) - `ai/research`
+721. [Density Gradient-Guided Clustering (DGGC): Learning Reusable Neural Potentials for Mode Seeking in High Dimensions](../../ai/research/arxiv-2612-26906.md) ([Source](https://arxiv.org/abs/2612.26906)) - `ai/research`
+722. [Multi-Stream Residuals Carry Their Own Bias](../../ai/research/arxiv-2612-18878.md) ([Source](https://arxiv.org/abs/2612.18878)) - `ai/research`
+723. [OrganLens: Organ-Specific Representation Learning for CT Foundation Models](../../ai/research/arxiv-2607-25164.md) ([Source](https://arxiv.org/abs/2607.25164)) - `ai/research`
+724. [fMRI Emotion Recognition](../../ai/research/arxiv-2612-25214.md) ([Source](https://arxiv.org/abs/2612.25214)) - `ai/research`
+725. [Neural Certificate Distillation](../../ai/research/arxiv-2612-21096.md) ([Source](https://arxiv.org/abs/2612.21096)) - `ai/research`
+726. [TOLA: Text-Aware One-Step Latent Adaptation for Diffusion-Based Text Image Super-Resolution](../../ai/research/arxiv-2609-29240.md) ([Source](https://arxiv.org/abs/2609.29240)) - `ai/research`
+727. [CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set](../../ai/research/arxiv-2612-20402.md) ([Source](https://arxiv.org/abs/2612.20402)) - `ai/research`
+728. [Unraveling Neural Networks via Dynamic Extremum Mapping: An Analytical Perspective on Generalization and Optimization](../../ai/research/arxiv-2507-03885.md) ([Source](https://arxiv.org/abs/2507.03885)) - `ai/research`
+729. [Real-World Deployment and Evaluation of Roadside Infrastructure-Enabled C-V2X Hazard Warning and Speed Advisory System on Rural Roadways: A Case Study](../../ai/research/arxiv-2612-25487.md) ([Source](https://arxiv.org/abs/2612.25487)) - `ai/research`
+730. [Towards Pretraining and Scaling Pure Boolean Language Models](../../ai/research/arxiv-2612-25444.md) ([Source](https://arxiv.org/abs/2612.25444)) - `ai/research`
+731. [U-tagging: Estimating & Communicating Claim-Level Uncertainty in Language Models via Markup](../../ai/research/arxiv-2612-20219.md) ([Source](https://arxiv.org/abs/2612.20219)) - `ai/research`
+732. [Most LLM Conformity Needs No Speaker: Measuring the Speaker-Free Floor in Peer-Pressure Benchmarks](../../ai/research/arxiv-2607-05545.md) ([Source](https://arxiv.org/abs/2607.05545)) - `ai/research`
+733. [WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding](../../ai/research/arxiv-2612-21876.md) ([Source](https://arxiv.org/abs/2612.21876)) - `ai/research`
+734. [CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](../../ai/research/arxiv-2612-26488.md) ([Source](https://arxiv.org/abs/2612.26488)) - `ai/research`
+735. [BCA: Bidirectional Causal Attention](../../ai/research/arxiv-2612-22625.md) ([Source](https://arxiv.org/abs/2612.22625)) - `ai/research`
+736. [Fast Log-Domain Sinkhorn Optimal Transport with Warp-Level GPU Reductions](../../ai/research/arxiv-2605-00837.md) ([Source](https://arxiv.org/abs/2605.00837)) - `ai/research`
+737. [Too much of a good thing -- when knowledge distillation promotes overfitting, and how to avoid it](../../ai/research/arxiv-2608-23752.md) ([Source](https://arxiv.org/abs/2608.23752)) - `ai/research`
+738. [TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection](../../ai/research/arxiv-2612-18394.md) ([Source](https://arxiv.org/abs/2612.18394)) - `ai/research`
+739. [Geometry-Aware MCTS for Extremal Problems in Combinatorial Geometry](../../ai/research/arxiv-2606-26399.md) ([Source](https://arxiv.org/abs/2606.26399)) - `ai/research`
+740. [Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation](../../ai/research/arxiv-2612-17688.md) ([Source](https://arxiv.org/abs/2612.17688)) - `ai/research`
+741. [KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming](../../ai/research/arxiv-2612-17594.md) ([Source](https://arxiv.org/abs/2612.17594)) - `ai/research`
+742. [How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks](../../ai/research/arxiv-2612-18841.md) ([Source](https://arxiv.org/abs/2612.18841)) - `ai/research`
+743. [Higher-order Graph Neural Networks for Maximum Constraint Satisfaction](../../ai/research/arxiv-2612-20570.md) ([Source](https://arxiv.org/abs/2612.20570)) - `ai/research`
+744. [Trajectory-Regularized Stochastic Optimal Control via KL Divergence](../../ai/research/arxiv-2607-22201.md) ([Source](https://arxiv.org/abs/2607.22201)) - `ai/research`
+745. [Catch the Ghost: The Analysis Integrity Framework for Multi-Layer Verification of AI-Generated Threat Intelligence](../../ai/research/arxiv-2612-25989.md) ([Source](https://arxiv.org/abs/2612.25989)) - `ai/research`
+746. [Training-Free Hidden-State Refinement for Flow-Matching Image Generators](../../ai/research/arxiv-2608-29160.md) ([Source](https://arxiv.org/abs/2608.29160)) - `ai/research`
+747. [Political Bias in Large Language Models Is a Curve, Not a Point](../../ai/research/arxiv-2612-15539.md) ([Source](https://arxiv.org/abs/2612.15539)) - `ai/research`
+748. [Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry](../../ai/research/arxiv-2612-17606.md) ([Source](https://arxiv.org/abs/2612.17606)) - `ai/research`
+749. [Does Performance on Educational Tasks Depend on LLMs' Math Ability?](../../ai/research/arxiv-2612-25177.md) ([Source](https://arxiv.org/abs/2612.25177)) - `ai/research`
+750. [Approximation Regret for Combinatorial Bandits via Feasible Linearizations](../../ai/research/arxiv-2612-26992.md) ([Source](https://arxiv.org/abs/2612.26992)) - `ai/research`
+751. [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](../../ai/research/arxiv-2612-18850.md) ([Source](https://arxiv.org/abs/2612.18850)) - `ai/research`
+752. [Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective](../../ai/research/arxiv-2612-26658.md) ([Source](https://arxiv.org/abs/2612.26658)) - `ai/research`
+753. [Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures](../../ai/research/arxiv-2612-17771.md) ([Source](https://arxiv.org/abs/2612.17771)) - `ai/research`
+754. [Beyond Magnitude and Shape: A Direction-Aware Loss for Time Series Forecasting](../../ai/research/arxiv-2608-01857.md) ([Source](https://arxiv.org/abs/2608.01857)) - `ai/research`
+755. [LoL-WM: A Latent-over-Latent World Model for Long-Horizon Planning](../../ai/research/arxiv-2609-37644.md) ([Source](https://arxiv.org/abs/2609.37644)) - `ai/research`
+756. [Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations](../../ai/research/arxiv-2612-25373.md) ([Source](https://arxiv.org/abs/2612.25373)) - `ai/research`
+757. [Improving Counterfactual Action Faithfulness for Surgical World Models](../../ai/research/arxiv-2612-25474.md) ([Source](https://arxiv.org/abs/2612.25474)) - `ai/research`
+758. [Screen Time Is Not World Time: Two Clocks for Understanding Temporally Desynchronized Video](../../ai/research/arxiv-2612-26095.md) ([Source](https://arxiv.org/abs/2612.26095)) - `ai/research`
+759. [DROVER: Diffusion-Based Routing with Verbal Preferences](../../ai/research/arxiv-2612-18348.md) ([Source](https://arxiv.org/abs/2612.18348)) - `ai/research`
+760. [Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design](../../ai/research/arxiv-2612-19545.md) ([Source](https://arxiv.org/abs/2612.19545)) - `ai/research`
+761. [From Probabilistic Argumentation to Three-Valued Weighted Gradual Semantics](../../ai/research/arxiv-2612-22509.md) ([Source](https://arxiv.org/abs/2612.22509)) - `ai/research`
+762. [PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints](../../ai/research/arxiv-2612-18951.md) ([Source](https://arxiv.org/abs/2612.18951)) - `ai/research`
+763. [Multimodal Ophthalmic Diagnosis from Unimodal Foundation Priors with Limited Paired Data](../../ai/research/arxiv-2612-21419.md) ([Source](https://arxiv.org/abs/2612.21419)) - `ai/research`
+764. [Scalable and Interpretable Representation Alignment with Ordinal Similarity](../../ai/research/arxiv-2606-16379.md) ([Source](https://arxiv.org/abs/2606.16379)) - `ai/research`
+765. [LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence](../../ai/research/arxiv-2612-18693.md) ([Source](https://arxiv.org/abs/2612.18693)) - `ai/research`
+766. [Learning When to Trust Medical Knowledge: Regression-Safe Routing for Clinical Reasoning](../../ai/research/arxiv-2610-19663.md) ([Source](https://arxiv.org/abs/2610.19663)) - `ai/research`
+767. [The Space of Fitting Queries for Temporal Data Examples](../../ai/research/arxiv-2612-18254.md) ([Source](https://arxiv.org/abs/2612.18254)) - `ai/research`
+768. [SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation](../../ai/research/arxiv-2612-17476.md) ([Source](https://arxiv.org/abs/2612.17476)) - `ai/research`
+769. [Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days](../../ai/research/arxiv-2612-21344.md) ([Source](https://arxiv.org/abs/2612.21344)) - `ai/research`
+770. [PoFormer: Recurrent Pointer Addressing for Length Generalization](../../ai/research/arxiv-2612-19518.md) ([Source](https://arxiv.org/abs/2612.19518)) - `ai/research`
+771. [RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction](../../ai/research/arxiv-2612-25746.md) ([Source](https://arxiv.org/abs/2612.25746)) - `ai/research`
+772. [LAP: Learning-Augmented Partitioning for Accelerating Global Optimization of Nonconvex QCQPs](../../ai/research/arxiv-2612-20131.md) ([Source](https://arxiv.org/abs/2612.20131)) - `ai/research`
+773. [Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search](../../ai/research/arxiv-2612-12968.md) ([Source](https://arxiv.org/abs/2612.12968)) - `ai/research`
+774. [ChiVI: Plug-and-Play Chirality Injection via Signed-Volume Features for Molecular Foundation Models](../../ai/research/arxiv-2612-19982.md) ([Source](https://arxiv.org/abs/2612.19982)) - `ai/research`
+775. [GeoReact: Learning and Evaluating Geometry-Conditioned Physical Video Continuation](../../ai/research/arxiv-2612-20925.md) ([Source](https://arxiv.org/abs/2612.20925)) - `ai/research`
+776. [Learning to Unlearn: Machine Unlearning via Learning the Unlearning Behaviors](../../ai/research/arxiv-2608-16700.md) ([Source](https://arxiv.org/abs/2608.16700)) - `ai/research`
+777. [Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps](../../ai/research/arxiv-2612-26952.md) ([Source](https://arxiv.org/abs/2612.26952)) - `ai/research`
+778. [Pogobot: An Open-Source Robot Bridging Swarm Robotics and Programmable Active Matter](../../ai/research/arxiv-2504-08686.md) ([Source](https://arxiv.org/abs/2504.08686)) - `ai/research`
+779. [Is it "the student" or "the misconception"? Scaling feedback with large language models and examining when it helps](../../ai/research/arxiv-2612-21169.md) ([Source](https://arxiv.org/abs/2612.21169)) - `ai/research`
+780. [SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks](../../ai/research/arxiv-2612-19015.md) ([Source](https://arxiv.org/abs/2612.19015)) - `ai/research`
+781. [Coupling Domain Knowledge with Task Demands in Synthetic Supervision for Adapting Large Language Models](../../ai/research/arxiv-2603-09231.md) ([Source](https://arxiv.org/abs/2603.09231)) - `ai/research`
+782. [BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation](../../ai/research/arxiv-2612-17733.md) ([Source](https://arxiv.org/abs/2612.17733)) - `ai/research`
+783. [Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models](../../ai/research/arxiv-2612-18449.md) ([Source](https://arxiv.org/abs/2612.18449)) - `ai/research`
+784. [When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers](../../ai/research/arxiv-2612-18568.md) ([Source](https://arxiv.org/abs/2612.18568)) - `ai/research`
+785. [Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search](../../ai/research/arxiv-2612-17692.md) ([Source](https://arxiv.org/abs/2612.17692)) - `ai/research`
+786. [Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling](../../ai/research/arxiv-2612-20844.md) ([Source](https://arxiv.org/abs/2612.20844)) - `ai/research`
+787. [More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs](../../ai/research/arxiv-2612-20239.md) ([Source](https://arxiv.org/abs/2612.20239)) - `ai/research`
+788. [Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits](../../ai/research/arxiv-2612-17940.md) ([Source](https://arxiv.org/abs/2612.17940)) - `ai/research`
+789. [Inferring continuous cognitive traits from limited neuroimaging data using pairwise convolutional neural networks](../../ai/research/arxiv-2610-27668.md) ([Source](https://arxiv.org/abs/2610.27668)) - `ai/research`
+790. [Search-and-Learn Faster by Rerooting Levin Tree Search](../../ai/research/arxiv-2612-27053.md) ([Source](https://arxiv.org/abs/2612.27053)) - `ai/research`
+791. [Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification](../../ai/research/arxiv-2612-18826.md) ([Source](https://arxiv.org/abs/2612.18826)) - `ai/research`
+792. [Language Models Monitor but Avoid Epistemic Uncertainty Mediated by Instruction](../../ai/research/arxiv-2612-18362.md) ([Source](https://arxiv.org/abs/2612.18362)) - `ai/research`
+793. [Hypersonic Boundary Layer Generation via Spectral Binning and Subdomain-wise Conditional Diffusion](../../ai/research/arxiv-2606-15023.md) ([Source](https://arxiv.org/abs/2606.15023)) - `ai/research`
+794. [Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series](../../ai/research/arxiv-2612-26460.md) ([Source](https://arxiv.org/abs/2612.26460)) - `ai/research`
+795. [SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring](../../ai/research/arxiv-2612-16459.md) ([Source](https://arxiv.org/abs/2612.16459)) - `ai/research`
+796. [Multiobjective Optimization Approaches for Room Allocation in University Course Timetabling](../../ai/research/arxiv-2612-17350.md) ([Source](https://arxiv.org/abs/2612.17350)) - `ai/research`
+797. [Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence](../../ai/research/arxiv-2611-01677.md) ([Source](https://arxiv.org/abs/2611.01677)) - `ai/research`
+798. [pdfQA: Diverse, Challenging, and Realistic Question Answering over PDFs](../../ai/research/arxiv-2601-02285.md) ([Source](https://arxiv.org/abs/2601.02285)) - `ai/research`
+799. [Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations](../../ai/research/arxiv-2612-19275.md) ([Source](https://arxiv.org/abs/2612.19275)) - `ai/research`
+800. [From Interests to Semantic IDs: Retrieval-Grounded Credit Assignment for Generative Recommendation](../../ai/research/arxiv-2609-29983.md) ([Source](https://arxiv.org/abs/2609.29983)) - `ai/research`
+801. [ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics](../../ai/research/arxiv-2612-18259.md) ([Source](https://arxiv.org/abs/2612.18259)) - `ai/research`
+802. [CrashDefNet: Autoregressive Crash Prediction on Finite Element Meshes with Contact and Material State in the Loop](../../ai/research/arxiv-2612-18233.md) ([Source](https://arxiv.org/abs/2612.18233)) - `ai/research`
+803. [Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training](../../ai/research/arxiv-2612-19411.md) ([Source](https://arxiv.org/abs/2612.19411)) - `ai/research`
+804. [SYNERGY: Post-Hoc LLM-Generated Text Detection via Syntactic Embedding and Relational Geometry](../../ai/research/arxiv-2612-19586.md) ([Source](https://arxiv.org/abs/2612.19586)) - `ai/research`
+805. [The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?](../../ai/research/arxiv-2612-19471.md) ([Source](https://arxiv.org/abs/2612.19471)) - `ai/research`
+806. [CORTEX: Role and Context Aware Explanations for AI-Driven Security Operations Centers](../../ai/research/arxiv-2503-02065.md) ([Source](https://arxiv.org/abs/2503.02065)) - `ai/research`
+807. [WorldTriage: Typed Evidence Repair for Multimodal World Models](../../ai/research/arxiv-2612-18338.md) ([Source](https://arxiv.org/abs/2612.18338)) - `ai/research`
+808. [Spillover-Aware Multi-Value Steering for Pluralistic LLM Alignment](../../ai/research/arxiv-2609-05800.md) ([Source](https://arxiv.org/abs/2609.05800)) - `ai/research`
+809. [A Modular Framework for Disruption-Aware Infrastructure Maintenance Planning: Endogenous Project Formation, Counterfactual Service Loss, and Evidence from Copenhagen](../../ai/research/arxiv-2612-18619.md) ([Source](https://arxiv.org/abs/2612.18619)) - `ai/research`
+810. [MedRealMM: A Real-World Multimodal Benchmark for Chinese Online Medical Consultation](../../ai/research/arxiv-2607-09142.md) ([Source](https://arxiv.org/abs/2607.09142)) - `ai/research`
+811. [Assessing Distributional Neural Networks for Uncertainty-Aware Diffusion MRI Parameter Estimation](../../ai/research/arxiv-2612-22380.md) ([Source](https://arxiv.org/abs/2612.22380)) - `ai/research`
+812. [EtherWM: Large Video Models for Minute-Long Robot World Modeling](../../ai/research/arxiv-2612-26939.md) ([Source](https://arxiv.org/abs/2612.26939)) - `ai/research`
+813. [Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2](../../ai/research/arxiv-2612-18975.md) ([Source](https://arxiv.org/abs/2612.18975)) - `ai/research`
+814. [Certified Semi-Infinite Peak-Constrained Least-Squares Design via Mahalanobis Band Screening](../../ai/research/arxiv-2612-17456.md) ([Source](https://arxiv.org/abs/2612.17456)) - `ai/research`
+815. [Do Language Models Know Which Constraints Belong Together?](../../ai/research/arxiv-2611-05726.md) ([Source](https://arxiv.org/abs/2611.05726)) - `ai/research`
+816. [Divided Attention: Unsupervised Multi-Object Discovery with Contextually Separated Slots](../../ai/research/arxiv-2304-01430.md) ([Source](https://arxiv.org/abs/2304.01430)) - `ai/research`
+817. [Balancing Stability and Expressivity in Reservoir Computing](../../ai/research/arxiv-2612-18872.md) ([Source](https://arxiv.org/abs/2612.18872)) - `ai/research`
+818. [Using Mechanistic Interpretability to Attack the Multilingual Gap in Safety Alignment](../../ai/research/arxiv-2607-01859.md) ([Source](https://arxiv.org/abs/2607.01859)) - `ai/research`
+819. [Rethinking Multi-Condition DiTs: Eliminating Redundant Attention via Position-Alignment and Keyword-Scoping](../../ai/research/arxiv-2602-06850.md) ([Source](https://arxiv.org/abs/2602.06850)) - `ai/research`
+820. [GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms](../../ai/research/arxiv-2612-22140.md) ([Source](https://arxiv.org/abs/2612.22140)) - `ai/research`
+821. [Documented False Conductors as Negative Labels for Copper Prospect Ranking in Massive Sulfide Exploration](../../ai/research/arxiv-2612-19646.md) ([Source](https://arxiv.org/abs/2612.19646)) - `ai/research`
+822. [Exponential random graph models with soft clique constraints](../../ai/research/arxiv-2608-30869.md) ([Source](https://arxiv.org/abs/2608.30869)) - `ai/research`
+823. [When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement](../../ai/research/arxiv-2612-18949.md) ([Source](https://arxiv.org/abs/2612.18949)) - `ai/research`
+824. [FedIBS: Federated Vision-Language Adaptation via Intrinsic Bias Selection](../../ai/research/arxiv-2612-18557.md) ([Source](https://arxiv.org/abs/2612.18557)) - `ai/research`
+825. [PHISHREV+: Correcting False Alarms of Machine Learning Phishing Detectors through Post-Hoc Defeasible Reasoning](../../ai/research/arxiv-2611-09273.md) ([Source](https://arxiv.org/abs/2611.09273)) - `ai/research`
+826. [RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration](../../ai/research/arxiv-2612-17201.md) ([Source](https://arxiv.org/abs/2612.17201)) - `ai/research`
+827. [SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions](../../ai/research/arxiv-2607-27955.md) ([Source](https://arxiv.org/abs/2607.27955)) - `ai/research`
+828. [Algorithmic Scaling Laws: Why Algorithmic Complexity, Not Smoothness, Controls Neural Network Size](../../ai/research/arxiv-2606-26705.md) ([Source](https://arxiv.org/abs/2606.26705)) - `ai/research`
+829. [Safety Verification of Additive Tree Ensemble Policies via Symbolic Search](../../ai/research/arxiv-2612-20649.md) ([Source](https://arxiv.org/abs/2612.20649)) - `ai/research`
+830. [When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE](../../ai/research/arxiv-2612-19754.md) ([Source](https://arxiv.org/abs/2612.19754)) - `ai/research`
+831. [On the Computational Complexity of Explaining Graph Neural Networks](../../ai/research/arxiv-2612-18457.md) ([Source](https://arxiv.org/abs/2612.18457)) - `ai/research`
+832. [Asymmetric Perturbation for Long-Tailed Out-of-Distribution Detection](../../ai/research/arxiv-2612-21365.md) ([Source](https://arxiv.org/abs/2612.21365)) - `ai/research`
+833. [Many Accounts, One Malicious Goal: Catching Split-Up LLM Attacks Across Unlinked Accounts](../../ai/research/arxiv-2612-17753.md) ([Source](https://arxiv.org/abs/2612.17753)) - `ai/research`
+834. [Towards Efficient Reasoning in LLM-Based Recommender Systems via Model Merging](../../ai/research/arxiv-2608-10447.md) ([Source](https://arxiv.org/abs/2608.10447)) - `ai/research`
+835. [DraftCAD-Bench: Every DrawingCounts inParametricCADGeneration](../../ai/research/arxiv-2612-18046.md) ([Source](https://arxiv.org/abs/2612.18046)) - `ai/research`
+836. [Mind the Heads: Topological Representation Alignment for Multimodal LLMs](../../ai/research/arxiv-2606-23885.md) ([Source](https://arxiv.org/abs/2606.23885)) - `ai/research`
+837. [Dynamic-in-Few-Step: Unifying Dynamic Computation and Few-Step Distillation for Efficient Video Generation](../../ai/research/arxiv-2607-06631.md) ([Source](https://arxiv.org/abs/2607.06631)) - `ai/research`
+838. [Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence](../../ai/research/arxiv-2612-17861.md) ([Source](https://arxiv.org/abs/2612.17861)) - `ai/research`
+839. [HiPA: History-Aware Policy Adaptation for the NeurIPS 2026 RoboSynChallenge](../../ai/research/arxiv-2612-17883.md) ([Source](https://arxiv.org/abs/2612.17883)) - `ai/research`
+840. [Towards reliable label-free performance estimation under distribution shift](../../ai/research/arxiv-2612-18660.md) ([Source](https://arxiv.org/abs/2612.18660)) - `ai/research`
+841. [Unavoidable Error in Forecasting Distributions from Tracked, Unlabeled, and Resampled Particles](../../ai/research/arxiv-2606-07325.md) ([Source](https://arxiv.org/abs/2606.07325)) - `ai/research`
+842. [The Last Mile of Model Safety: Targeted Model Repair](../../ai/research/arxiv-2612-19057.md) ([Source](https://arxiv.org/abs/2612.19057)) - `ai/research`
+843. [Spectral Landmarks: Alignment of Landmark Kernel Translates with the Leading Eigenfunctions of a Kernel Operator](../../ai/research/arxiv-2611-20336.md) ([Source](https://arxiv.org/abs/2611.20336)) - `ai/research`
+844. [ET$^5$: Efficient Initialization for Linearizing Vision Transformers with Test-Time Training](../../ai/research/arxiv-2612-17844.md) ([Source](https://arxiv.org/abs/2612.17844)) - `ai/research`
+845. [Do Dead Units Stay Dead? A Unit-Level Study of Loss of Plasticity](../../ai/research/arxiv-2612-17786.md) ([Source](https://arxiv.org/abs/2612.17786)) - `ai/research`
+846. [Recovering Variable-Level Sensitivities in Controlled Koopman Models](../../ai/research/arxiv-2612-17788.md) ([Source](https://arxiv.org/abs/2612.17788)) - `ai/research`
+847. [Decoding JEPAs in Ultrasound Imaging](../../ai/research/arxiv-2612-18609.md) ([Source](https://arxiv.org/abs/2612.18609)) - `ai/research`
+848. [DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding](../../ai/research/arxiv-2612-19987.md) ([Source](https://arxiv.org/abs/2612.19987)) - `ai/research`
+849. [VP-PINNs: Variable-Projection Physics-Informed Neural Networks for Inverse Problems](../../ai/research/arxiv-2612-21223.md) ([Source](https://arxiv.org/abs/2612.21223)) - `ai/research`
+850. [Millrace: Efficient Pipelined Training for Speculative Decoding](../../ai/research/arxiv-2612-17468.md) ([Source](https://arxiv.org/abs/2612.17468)) - `ai/research`
+851. [Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses](../../ai/research/arxiv-2612-21769.md) ([Source](https://arxiv.org/abs/2612.21769)) - `ai/research`
+852. [Automatic Rule Generation for Network Intent Assurance Using Decision Trees](../../ai/research/arxiv-2612-17432.md) ([Source](https://arxiv.org/abs/2612.17432)) - `ai/research`
+853. [Language Models Reject Claims Made in Their Own Explanations](../../ai/research/arxiv-2612-22117.md) ([Source](https://arxiv.org/abs/2612.22117)) - `ai/research`
+854. [A Sociolinguistic Analysis of Automatic Speech Recognition Bias in Newcastle English](../../ai/research/arxiv-2603-24549.md) ([Source](https://arxiv.org/abs/2603.24549)) - `ai/research`
+855. [Video-HopChain: Multi-Hop Questions and Confidence-Gated Exploration for Video Reasoning Models](../../ai/research/arxiv-2609-25773.md) ([Source](https://arxiv.org/abs/2609.25773)) - `ai/research`
+856. [I-HWM: Identifiable Phase Space for Hamiltonian World Models](../../ai/research/arxiv-2612-22529.md) ([Source](https://arxiv.org/abs/2612.22529)) - `ai/research`
+857. [Trident: Compiling Specialization-Cache Dispatch to Eliminate Per-Call Overhead in PyTorch](../../ai/research/arxiv-2609-37241.md) ([Source](https://arxiv.org/abs/2609.37241)) - `ai/research`
+858. [From Black-Box to Clinical Insight: A Multi-Stage Explainable Framework for Speech-Based Cognitive Impairment Detection](../../ai/research/arxiv-2606-27973.md) ([Source](https://arxiv.org/abs/2606.27973)) - `ai/research`
+859. [Kafila: Serving Large Language Models on a Trusted Set of Heterogeneous Commodity Machines](../../ai/research/arxiv-2609-34045.md) ([Source](https://arxiv.org/abs/2609.34045)) - `ai/research`
+860. [SteerNavy: A Small Navigator That Learns When to Accept and How to Repair LLM Reasoning](../../ai/research/arxiv-2612-21529.md) ([Source](https://arxiv.org/abs/2612.21529)) - `ai/research`
+861. [Planeswalkers: Grassmannian Learning for Parameter-Efficient Fine-Tuning](../../ai/research/arxiv-2612-17813.md) ([Source](https://arxiv.org/abs/2612.17813)) - `ai/research`
+862. [Learning ECG Image Representations via Dual Physiology-Aware Alignments](../../ai/research/arxiv-2604-01526.md) ([Source](https://arxiv.org/abs/2604.01526)) - `ai/research`
+863. [Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins](../../ai/research/arxiv-2612-07252.md) ([Source](https://arxiv.org/abs/2612.07252)) - `ai/research`
+864. [Contrastive Representation Learning and Semantic State Substitution for Improved Out-of-Sample Performance and Explainability in Portfolio Reinforcement Learning](../../ai/research/arxiv-2612-21306.md) ([Source](https://arxiv.org/abs/2612.21306)) - `ai/research`
+865. [Can Slow-thinking LLMs Reason Over Time? Empirical Studies in Time Series Forecasting](../../ai/research/arxiv-2505-24511.md) ([Source](https://arxiv.org/abs/2505.24511)) - `ai/research`
+866. [SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](../../ai/research/arxiv-2612-19037.md) ([Source](https://arxiv.org/abs/2612.19037)) - `ai/research`
+867. [NVAlign: Direct-Gradient Optimization for Non-Verbal Control in Continuous Autoregressive Flow Matching Text-to-Speech](../../ai/research/arxiv-2609-31892.md) ([Source](https://arxiv.org/abs/2609.31892)) - `ai/research`
+868. [A Practical Investigation of Training-free Relaxed Speculative Decoding](../../ai/research/arxiv-2607-08690.md) ([Source](https://arxiv.org/abs/2607.08690)) - `ai/research`
+869. [MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation](../../ai/research/arxiv-2612-17933.md) ([Source](https://arxiv.org/abs/2612.17933)) - `ai/research`
+870. [Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry](../../ai/research/arxiv-2612-22030.md) ([Source](https://arxiv.org/abs/2612.22030)) - `ai/research`
+871. [A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting](../../ai/research/arxiv-2612-17974.md) ([Source](https://arxiv.org/abs/2612.17974)) - `ai/research`
+872. [Think Before You Locate: Clinical Chain-of-Though Supervision for Sequential Medical Image Grounding](../../ai/research/arxiv-2611-00041.md) ([Source](https://arxiv.org/abs/2611.00041)) - `ai/research`
+873. [From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials](../../ai/research/arxiv-2612-20010.md) ([Source](https://arxiv.org/abs/2612.20010)) - `ai/research`
+874. [Mitigating LLM sycophancy with RL-based fine-tuning: Bayesian Truth Serum approach](../../ai/research/arxiv-2608-25267.md) ([Source](https://arxiv.org/abs/2608.25267)) - `ai/research`
+875. [The Nature of Optimization in Deep Learning](../../ai/research/arxiv-2612-12284.md) ([Source](https://arxiv.org/abs/2612.12284)) - `ai/research`
+876. [RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning](../../ai/research/arxiv-2612-21481.md) ([Source](https://arxiv.org/abs/2612.21481)) - `ai/research`
+877. [HeadWiseKV: Budgeted Per-KV-Head Residency for Hybrid Long-Context LLMs](../../ai/research/arxiv-2609-02029.md) ([Source](https://arxiv.org/abs/2609.02029)) - `ai/research`
+878. [From Critique to Credit: Grounding VLM Feedback for Image Editing](../../ai/research/arxiv-2612-18134.md) ([Source](https://arxiv.org/abs/2612.18134)) - `ai/research`
+879. [Efficient Online Decision Trees with Rademacher Bounds](../../ai/research/arxiv-2612-18695.md) ([Source](https://arxiv.org/abs/2612.18695)) - `ai/research`
+880. [Attention-based Multi-Anchor Direct-Path Detection for Robust TDoA Localization](../../ai/research/arxiv-2612-17427.md) ([Source](https://arxiv.org/abs/2612.17427)) - `ai/research`
+881. [Diagnosing Outer Step Computation in Tiny Recursive Models](../../ai/research/arxiv-2612-19236.md) ([Source](https://arxiv.org/abs/2612.19236)) - `ai/research`
+882. [MONA: Model-Oriented iNstruction Data Curation via Latent Capability Analysis](../../ai/research/arxiv-2510-00040.md) ([Source](https://arxiv.org/abs/2510.00040)) - `ai/research`
+883. [SEAL: Searching Expandable Architectures for Incremental Learning](../../ai/research/arxiv-2505-10457.md) ([Source](https://arxiv.org/abs/2505.10457)) - `ai/research`
+884. [Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance](../../ai/research/arxiv-2612-10336.md) ([Source](https://arxiv.org/abs/2612.10336)) - `ai/research`
+885. [GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models](../../ai/research/arxiv-2612-22627.md) ([Source](https://arxiv.org/abs/2612.22627)) - `ai/research`
+886. [SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation](../../ai/research/arxiv-2612-17647.md) ([Source](https://arxiv.org/abs/2612.17647)) - `ai/research`
+887. [EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models](../../ai/research/arxiv-2612-20218.md) ([Source](https://arxiv.org/abs/2612.20218)) - `ai/research`
+888. [Discovering Hidden Dynamics and Reconstructing Continuous-time Evolution of Black-box Systems from Endpoint-only Observations](../../ai/research/arxiv-2612-18727.md) ([Source](https://arxiv.org/abs/2612.18727)) - `ai/research`
+889. [The Price of Asking Again: Optimal Clarification by AI Assistants When Unneeded Questions Accumulate Annoyance](../../ai/research/arxiv-2612-26901.md) ([Source](https://arxiv.org/abs/2612.26901)) - `ai/research`
+890. [Symbolic Augmentation Closes a Canonical-Equivalence Blind Spot in Neural Fact-Checkers](../../ai/research/arxiv-2607-16212.md) ([Source](https://arxiv.org/abs/2607.16212)) - `ai/research`
+891. [An Undecidability Proof for the Plan Existence Problem](../../ai/research/arxiv-2604-22736.md) ([Source](https://arxiv.org/abs/2604.22736)) - `ai/research`
+892. [From Bounded Priors to First-Hitting-Time SDEs: Aligning Survival Foundation Models to Real-World Cohorts](../../ai/research/arxiv-2612-20135.md) ([Source](https://arxiv.org/abs/2612.20135)) - `ai/research`
+893. [An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems](../../ai/research/arxiv-2612-22815.md) ([Source](https://arxiv.org/abs/2612.22815)) - `ai/research`
+894. [Physics-Based Machine Learning: Lecture Notes](../../ai/research/arxiv-2612-17513.md) ([Source](https://arxiv.org/abs/2612.17513)) - `ai/research`
+895. [Fair Top-List Aggregation via Algebraic Methods](../../ai/research/arxiv-2612-18103.md) ([Source](https://arxiv.org/abs/2612.18103)) - `ai/research`
+896. [DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning](../../ai/research/arxiv-2612-18829.md) ([Source](https://arxiv.org/abs/2612.18829)) - `ai/research`
+897. [Intelligent Feedback for Individualized Introductory Programming Exercises](../../ai/research/arxiv-2612-19867.md) ([Source](https://arxiv.org/abs/2612.19867)) - `ai/research`
+898. [The VC-dimension of vertex-bounded polytopes](../../ai/research/arxiv-2612-18511.md) ([Source](https://arxiv.org/abs/2612.18511)) - `ai/research`
+899. [Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing](../../ai/research/arxiv-2612-19552.md) ([Source](https://arxiv.org/abs/2612.19552)) - `ai/research`
+900. [Higher-arity PAC learning, VC dimension and packing lemma](../../ai/research/arxiv-2510-02420.md) ([Source](https://arxiv.org/abs/2510.02420)) - `ai/research`
+901. [When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules](../../ai/research/arxiv-2612-25463.md) ([Source](https://arxiv.org/abs/2612.25463)) - `ai/research`
+902. [Inference and estimation with unidentifiable latent treatment effects](../../ai/research/arxiv-2502-08776.md) ([Source](https://arxiv.org/abs/2502.08776)) - `ai/research`
+903. ["I Know My Method, but Not How to Show It": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring](../../ai/research/arxiv-2612-18193.md) ([Source](https://arxiv.org/abs/2612.18193)) - `ai/research`
+904. [Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?](../../ai/research/arxiv-2612-18274.md) ([Source](https://arxiv.org/abs/2612.18274)) - `ai/research`
+905. [VITA-QinYu: Expressive Spoken Language Model for Role-Playing and Singing](../../ai/research/arxiv-2605-06765.md) ([Source](https://arxiv.org/abs/2605.06765)) - `ai/research`
+906. [Enhancing the Robustness of Deep Neural Networks by Boundary Conditional GAN](../../ai/research/arxiv-1902-11029.md) ([Source](https://arxiv.org/abs/1902.11029)) - `ai/research`
+907. [The Persona Paradox: Medical Personas as Behavioral Priors in Clinical Language Models](../../ai/research/arxiv-2601-05376.md) ([Source](https://arxiv.org/abs/2601.05376)) - `ai/research`
+908. [Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models](../../ai/research/arxiv-2612-17521.md) ([Source](https://arxiv.org/abs/2612.17521)) - `ai/research`
+909. [Can Token Backbones Read Fixed Affective Features?](../../ai/research/arxiv-2612-20841.md) ([Source](https://arxiv.org/abs/2612.20841)) - `ai/research`
+910. [Marlin: Adaptive Sampling for Systems Optimization](../../ai/research/arxiv-2612-20049.md) ([Source](https://arxiv.org/abs/2612.20049)) - `ai/research`
+911. [Training AI Assistants to Clarify Underspecified User Intents](../../ai/research/arxiv-2610-04719.md) ([Source](https://arxiv.org/abs/2610.04719)) - `ai/research`
+912. [Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants](../../ai/research/arxiv-2612-20317.md) ([Source](https://arxiv.org/abs/2612.20317)) - `ai/research`
+913. [SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)](../../ai/research/arxiv-2612-19281.md) ([Source](https://arxiv.org/abs/2612.19281)) - `ai/research`
+914. [Automated Knowledge Graph Construction for Job Recommendation](../../ai/research/arxiv-2612-22270.md) ([Source](https://arxiv.org/abs/2612.22270)) - `ai/research`
+915. [TrialDesignBench: Benchmarking Language Models for Phase-I Trial Design Against Clinical Knowledge](../../ai/research/arxiv-2611-12640.md) ([Source](https://arxiv.org/abs/2611.12640)) - `ai/research`
+916. [When Do Typed Decision Models Work in Transportation? Evidence from Travel Choice and Traffic Signal Control](../../ai/research/arxiv-2611-22926.md) ([Source](https://arxiv.org/abs/2611.22926)) - `ai/research`
+917. [How Systems Treat Intent: A Faceted Taxonomy of Intent for Human-AI Co-Creation](../../ai/research/arxiv-2611-30793.md) ([Source](https://arxiv.org/abs/2611.30793)) - `ai/research`
+918. [Model-Dependent Input Perturbation for Softmax Regression: Per-Query Differential Privacy and Random In-Context Learning](../../ai/research/arxiv-2612-05277.md) ([Source](https://arxiv.org/abs/2612.05277)) - `ai/research`
+919. [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](../../ai/research/arxiv-2612-18209.md) ([Source](https://arxiv.org/abs/2612.18209)) - `ai/research`
+920. [Geometry-Agnostic Atom Segmentation with Blob-Net](../../ai/research/arxiv-2612-17515.md) ([Source](https://arxiv.org/abs/2612.17515)) - `ai/research`
+921. [Creating Intelligence: A Computational Foundation for AGI](../../ai/research/arxiv-2606-31819.md) ([Source](https://arxiv.org/abs/2606.31819)) - `ai/research`
+922. [LaPrune: Controllable Differentiable Sparsity at Million Scale](../../ai/research/arxiv-2608-04057.md) ([Source](https://arxiv.org/abs/2608.04057)) - `ai/research`
+923. [Right Genes, Wrong Experiment: How Much Do LLM Gene Rankings Depend on the Assay?](../../ai/research/arxiv-2612-18285.md) ([Source](https://arxiv.org/abs/2612.18285)) - `ai/research`
+924. [Optimal Private Learning and Prediction from Representations](../../ai/research/arxiv-2612-17990.md) ([Source](https://arxiv.org/abs/2612.17990)) - `ai/research`
+925. [Is It PTSD or the Production? Auditing Shortcut Learning in Video-Based PTSD Detection](../../ai/research/arxiv-2611-38070.md) ([Source](https://arxiv.org/abs/2611.38070)) - `ai/research`
+926. [Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work](../../ai/research/arxiv-2612-27012.md) ([Source](https://arxiv.org/abs/2612.27012)) - `ai/research`
+927. [The World is Not Mono: Enabling Spatial Understanding in Large Audio-Language Models](../../ai/research/arxiv-2601-02954.md) ([Source](https://arxiv.org/abs/2601.02954)) - `ai/research`
+928. [STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams](../../ai/research/arxiv-2612-22203.md) ([Source](https://arxiv.org/abs/2612.22203)) - `ai/research`
+929. [When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri](../../ai/research/arxiv-2612-22789.md) ([Source](https://arxiv.org/abs/2612.22789)) - `ai/research`
+930. [The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research](../../ai/research/arxiv-2612-19727.md) ([Source](https://arxiv.org/abs/2612.19727)) - `ai/research`
+931. [CogFaith: Counterfactual Auditing of LLM Rationales for Cognitive Screening from Language](../../ai/research/arxiv-2612-20329.md) ([Source](https://arxiv.org/abs/2612.20329)) - `ai/research`
+932. [MDO: A File Format for Teaching LLMs to Define a Design Space](../../ai/research/arxiv-2612-18582.md) ([Source](https://arxiv.org/abs/2612.18582)) - `ai/research`
+933. [Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples](../../ai/research/arxiv-2612-26309.md) ([Source](https://arxiv.org/abs/2612.26309)) - `ai/research`
+934. [Understanding and Quantifying Reasoning Uncertainty of Large Language Models via Graph Complexity](../../ai/research/arxiv-2609-05284.md) ([Source](https://arxiv.org/abs/2609.05284)) - `ai/research`
+935. [Learning from Modular Bits with an Application to Post-Quantum Encryption](../../ai/research/arxiv-2612-17488.md) ([Source](https://arxiv.org/abs/2612.17488)) - `ai/research`
+936. [The Power of Memory: Memory-Computation Tradeoffs in Semi-Amortized Parametric Optimization](../../ai/research/arxiv-2612-17997.md) ([Source](https://arxiv.org/abs/2612.17997)) - `ai/research`
+937. [A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning](../../ai/research/arxiv-2612-11873.md) ([Source](https://arxiv.org/abs/2612.11873)) - `ai/research`
+938. [Studying Mathematical Reasoning through the Gadget Game](../../ai/research/arxiv-2612-26859.md) ([Source](https://arxiv.org/abs/2612.26859)) - `ai/research`
+939. [A hybrid approach for expressive numeric and temporal planning with control parameters](../../ai/research/arxiv-2612-20700.md) ([Source](https://arxiv.org/abs/2612.20700)) - `ai/research`
+940. [Train the Model, Not the Reader: Decodability Supervision for Verifiable Activation Explanations](../../ai/research/arxiv-2607-20379.md) ([Source](https://arxiv.org/abs/2607.20379)) - `ai/research`
+941. [Project Ariadne: A Neuro-Symbolic Causal Audit of Reasoning-Trace Faithfulness in LLMs](../../ai/research/arxiv-2601-02314.md) ([Source](https://arxiv.org/abs/2601.02314)) - `ai/research`
+942. [Partially Observable Multi-action Restless Multi-Armed Bandits: A Heuristic Approach](../../ai/research/arxiv-2612-18420.md) ([Source](https://arxiv.org/abs/2612.18420)) - `ai/research`
+943. [Quantitative causal inference in terms of information flow through significance test](../../ai/research/arxiv-2612-21991.md) ([Source](https://arxiv.org/abs/2612.21991)) - `ai/research`
+944. [Recovering Intention from Distorted Speech in Patients Using EEG](../../ai/research/arxiv-2612-21568.md) ([Source](https://arxiv.org/abs/2612.21568)) - `ai/research`
+945. [VibroML: an automated toolkit for high-throughput vibrational analysis and dynamic instability remediation of crystalline materials using machine-learned potentials](../../ai/research/arxiv-2604-27685.md) ([Source](https://arxiv.org/abs/2604.27685)) - `ai/research`
+946. [ReefNet: A Large-Scale Dataset and Benchmark for Fine-Grained Coral Reef Recognition](../../ai/research/arxiv-2510-16822.md) ([Source](https://arxiv.org/abs/2510.16822)) - `ai/research`
+947. [A Qualitative Study of Ethical Practices in Production Machine Learning Systems](../../ai/research/arxiv-2612-17391.md) ([Source](https://arxiv.org/abs/2612.17391)) - `ai/research`
+948. [Sampling a Language Model by Perturbing Its Weights](../../ai/research/arxiv-2612-27227.md) ([Source](https://arxiv.org/abs/2612.27227)) - `ai/research`
+949. [DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models](../../ai/research/arxiv-2612-18366.md) ([Source](https://arxiv.org/abs/2612.18366)) - `ai/research`
+950. [CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](../../ai/research/arxiv-2612-25814.md) ([Source](https://arxiv.org/abs/2612.25814)) - `ai/research`
+951. [Vision-language models lag human performance on physical dynamics and intent reasoning](../../ai/research/arxiv-2601-01547.md) ([Source](https://arxiv.org/abs/2601.01547)) - `ai/research`
+952. [Budget-Constrained Pruning through a Bilevel Continuous Relaxation](../../ai/research/arxiv-2612-18138.md) ([Source](https://arxiv.org/abs/2612.18138)) - `ai/research`
+953. [When LLM Decompilers Recompile More and Preserve Less](../../ai/research/arxiv-2609-05370.md) ([Source](https://arxiv.org/abs/2609.05370)) - `ai/research`
+954. [A Differentiable Atari VCS: A Complex, Fully Known Mechanism for Explainable AI](../../ai/research/arxiv-2606-22447.md) ([Source](https://arxiv.org/abs/2606.22447)) - `ai/research`
+955. [CardioClock: Phase-equivalent native-time modeling of asynchronous cardiac signals](../../ai/research/arxiv-2612-17429.md) ([Source](https://arxiv.org/abs/2612.17429)) - `ai/research`
+956. [A Network Calculus Framework for Worst-Case Adversarial Defense Guarantees in Lightweight Network Intrusion Detection Systems](../../ai/research/arxiv-2612-26068.md) ([Source](https://arxiv.org/abs/2612.26068)) - `ai/research`
+957. [A Game-Theoretic Approach to Team Production with Automation in the AI Era](../../ai/research/arxiv-2508-20213.md) ([Source](https://arxiv.org/abs/2508.20213)) - `ai/research`
+958. [Active Preference Learning Under Deployment Shift and Ties](../../ai/research/arxiv-2612-18466.md) ([Source](https://arxiv.org/abs/2612.18466)) - `ai/research`
+959. [Dual-Mind World Models: A General Framework for Learning in Dynamic Wireless Networks](../../ai/research/arxiv-2510-24546.md) ([Source](https://arxiv.org/abs/2510.24546)) - `ai/research`
+960. [Colombo: A Frontier-to-Frontier Autoresearch System for Oracle-Based Optimization](../../ai/research/arxiv-2611-23080.md) ([Source](https://arxiv.org/abs/2611.23080)) - `ai/research`
+961. [Contact-Aware Neural Reduced Dynamics for Robot Policy Learning](../../ai/research/arxiv-2612-21354.md) ([Source](https://arxiv.org/abs/2612.21354)) - `ai/research`
+962. [Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations](../../ai/research/arxiv-2612-18506.md) ([Source](https://arxiv.org/abs/2612.18506)) - `ai/research`
+963. [Neural Parametric Connectome: An Anatomically Grounded Auto-Decoder for Diffusion MRI Signal](../../ai/research/arxiv-2612-06669.md) ([Source](https://arxiv.org/abs/2612.06669)) - `ai/research`
+964. [Optuna GPSampler: Fast yet High-Performing Gaussian Process-Based Bayesian Optimization](../../ai/research/arxiv-2612-21793.md) ([Source](https://arxiv.org/abs/2612.21793)) - `ai/research`
+965. [Auditing Acceptance-Curve Transfer for MTP Serving Under a Joint Latency Objective](../../ai/research/arxiv-2612-18125.md) ([Source](https://arxiv.org/abs/2612.18125)) - `ai/research`
+966. [The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs](../../ai/research/arxiv-2509-03730.md) ([Source](https://arxiv.org/abs/2509.03730)) - `ai/research`
+967. [VeriChain-FL: Decentralized federated learning via verifiable computation and consensus](../../ai/research/arxiv-2612-19644.md) ([Source](https://arxiv.org/abs/2612.19644)) - `ai/research`
+968. [ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving](../../ai/research/arxiv-2612-21567.md) ([Source](https://arxiv.org/abs/2612.21567)) - `ai/research`
+969. [Estimating the Breaking Depth of Exact State Tracking: Identifiability and Error Bounds](../../ai/research/arxiv-2605-23024.md) ([Source](https://arxiv.org/abs/2605.23024)) - `ai/research`
+970. [When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning](../../ai/research/arxiv-2612-26098.md) ([Source](https://arxiv.org/abs/2612.26098)) - `ai/research`
+971. [Possibilities and Challenges for Artificial Intelligence in Military Applications](../../ai/research/arxiv-2612-21976.md) ([Source](https://arxiv.org/abs/2612.21976)) - `ai/research`
+972. [Walking the Hypercube: Unbiased Quantum Partition Functions Without the Matrix](../../ai/research/arxiv-2612-17359.md) ([Source](https://arxiv.org/abs/2612.17359)) - `ai/research`
+973. [V-PVA: Task-Aligned Vascular Conditioning for Vessel-Specific Intracranial Aneurysm Segmentation](../../ai/research/arxiv-2612-26183.md) ([Source](https://arxiv.org/abs/2612.26183)) - `ai/research`
+974. [MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens](../../ai/research/arxiv-2606-20705.md) ([Source](https://arxiv.org/abs/2606.20705)) - `ai/research`
+975. [Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals](../../ai/research/arxiv-2612-18514.md) ([Source](https://arxiv.org/abs/2612.18514)) - `ai/research`
+976. [Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacking](../../ai/research/arxiv-2609-06649.md) ([Source](https://arxiv.org/abs/2609.06649)) - `ai/research`
+977. [SurvGL: Dynamic Distributional Forecasting of Remaining Generation Length in Large Language Models](../../ai/research/arxiv-2612-18160.md) ([Source](https://arxiv.org/abs/2612.18160)) - `ai/research`
+978. [Context-Guided Churn Prediction: Explainable Farmer Engagement in Agricultural Chatbots](../../ai/research/arxiv-2612-18038.md) ([Source](https://arxiv.org/abs/2612.18038)) - `ai/research`
+979. [Geometry-induced Regularization in Deep ReLU Neural Networks](../../ai/research/arxiv-2402-08269.md) ([Source](https://arxiv.org/abs/2402.08269)) - `ai/research`
+980. [No Words Needed: Automated Semantic Prompt Injection via Text-Free Images](../../ai/research/arxiv-2612-18611.md) ([Source](https://arxiv.org/abs/2612.18611)) - `ai/research`
+981. [A Differentiable Ising Module for Hybrid Quantum-Classical Neural Networks](../../ai/research/arxiv-2612-17457.md) ([Source](https://arxiv.org/abs/2612.17457)) - `ai/research`
+982. [Bias in Quantized MLLMs: Abstention Shifts and Output Instability](../../ai/research/arxiv-2612-18591.md) ([Source](https://arxiv.org/abs/2612.18591)) - `ai/research`
+983. [The Confidence Manifold: The Geometry of Correctness in LLM Representations](../../ai/research/arxiv-2602-08159.md) ([Source](https://arxiv.org/abs/2602.08159)) - `ai/research`
+984. [Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models](../../ai/research/arxiv-2612-21260.md) ([Source](https://arxiv.org/abs/2612.21260)) - `ai/research`
+985. [Learning Better Reasoning for Generative Recommendation with Semantic IDs](../../ai/research/arxiv-2609-29973.md) ([Source](https://arxiv.org/abs/2609.29973)) - `ai/research`
+986. [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](../../ai/research/arxiv-2612-10470.md) ([Source](https://arxiv.org/abs/2612.10470)) - `ai/research`
+987. [A Hybrid Approach for Mining Causal Dependencies within the ATTICA Cohort Study](../../ai/research/arxiv-2612-21967.md) ([Source](https://arxiv.org/abs/2612.21967)) - `ai/research`
+988. [Supersonic fracture proved from the interatomic potential](../../ai/research/arxiv-2612-19381.md) ([Source](https://arxiv.org/abs/2612.19381)) - `ai/research`
+989. [Critical slowing down in training diffusion models](../../ai/research/arxiv-2605-12597.md) ([Source](https://arxiv.org/abs/2605.12597)) - `ai/research`
+990. [Neural Networks for the Representation of Physical Systems: What Do They Learn?](../../ai/research/arxiv-2612-17617.md) ([Source](https://arxiv.org/abs/2612.17617)) - `ai/research`
+991. [DashWorld: Benchmarking Visual World Modeling on Dashboards](../../ai/research/arxiv-2612-17885.md) ([Source](https://arxiv.org/abs/2612.17885)) - `ai/research`
+992. [DCDformer: All-in-One Weather Restoration with Cross-Scale Linear Log-Normal Attention](../../ai/research/arxiv-2612-19152.md) ([Source](https://arxiv.org/abs/2612.19152)) - `ai/research`
+993. [ECS: Error-Clustered Steering for Post-Training Correction of Language Models](../../ai/research/arxiv-2612-17915.md) ([Source](https://arxiv.org/abs/2612.17915)) - `ai/research`
+994. [RetroGraft: Verifier-Guided Multi-Scale Repair for LLM-Based Retrosynthesis Planning](../../ai/research/arxiv-2612-17986.md) ([Source](https://arxiv.org/abs/2612.17986)) - `ai/research`
+995. [Photometric Stereo Prior Boosted Sparse Multi-View Stereo](../../ai/research/arxiv-2612-18683.md) ([Source](https://arxiv.org/abs/2612.18683)) - `ai/research`
+996. [Confound-Aware Phishing-Domain Detection on Certificate-Transparency Streams](../../ai/research/arxiv-2612-17509.md) ([Source](https://arxiv.org/abs/2612.17509)) - `ai/research`
+997. [A Unified Reduction for Delayed Online Maximization of Structured Non-Concave Functions](../../ai/research/arxiv-2612-18030.md) ([Source](https://arxiv.org/abs/2612.18030)) - `ai/research`
+998. [Overcoming Data Scarcity in Generative Language Modelling for Low-Resource Languages: A Systematic Review](../../ai/research/arxiv-2505-04531.md) ([Source](https://arxiv.org/abs/2505.04531)) - `ai/research`
+999. [CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning](../../ai/research/arxiv-2612-27114.md) ([Source](https://arxiv.org/abs/2612.27114)) - `ai/research`
+1000. [Auditing Answer Containment under Cross-Model Activation Replacement: A Pythia Case Study](../../ai/research/arxiv-2606-03280.md) ([Source](https://arxiv.org/abs/2606.03280)) - `ai/research`
+1001. [Factor Rank: A Canonical Algebraic Generalization of Tree Decision Diagrams](../../ai/research/arxiv-2611-10842.md) ([Source](https://arxiv.org/abs/2611.10842)) - `ai/research`
+1002. [GUTooth: 3D Teeth Segmentation via Geometric Unwrapping](../../ai/research/arxiv-2612-18635.md) ([Source](https://arxiv.org/abs/2612.18635)) - `ai/research`
+1003. [Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs](../../ai/research/arxiv-2612-21007.md) ([Source](https://arxiv.org/abs/2612.21007)) - `ai/research`
+1004. [Predicting a National Survey Without Its Data](../../ai/research/arxiv-2612-26238.md) ([Source](https://arxiv.org/abs/2612.26238)) - `ai/research`
+1005. [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](../../ai/research/arxiv-2612-22939.md) ([Source](https://arxiv.org/abs/2612.22939)) - `ai/research`
+1006. [Entropy-Regularized Static-Dynamic Routing of Multi-Atlas Riemannian Connectomes for Multisite RS-FMRI Classification](../../ai/research/arxiv-2612-18648.md) ([Source](https://arxiv.org/abs/2612.18648)) - `ai/research`
+1007. [RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality](../../ai/research/arxiv-2612-17794.md) ([Source](https://arxiv.org/abs/2612.17794)) - `ai/research`
+1008. [Are we aligned yet?](../../ai/research/arxiv-2612-27075.md) ([Source](https://arxiv.org/abs/2612.27075)) - `ai/research`
+1009. [FedVLMBench: Benchmarking Federated Fine-Tuning of Vision-Language Models](../../ai/research/arxiv-2506-09638.md) ([Source](https://arxiv.org/abs/2506.09638)) - `ai/research`
+1010. [Human brain maps shape psychological response profiles in LLMs](../../ai/research/arxiv-2612-26929.md) ([Source](https://arxiv.org/abs/2612.26929)) - `ai/research`
+1011. [Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset](../../ai/research/arxiv-2612-18964.md) ([Source](https://arxiv.org/abs/2612.18964)) - `ai/research`
+1012. [What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour](../../ai/research/arxiv-2612-25787.md) ([Source](https://arxiv.org/abs/2612.25787)) - `ai/research`
+1013. [A Paired RGB-Thermal Benchmark and the MaxSPD-YOLO Detector for Small Road-User Detection](../../ai/research/arxiv-2611-38072.md) ([Source](https://arxiv.org/abs/2611.38072)) - `ai/research`
+1014. [HARLEY: Measuring single-turn misalignment under user pressure with matched controls](../../ai/research/arxiv-2612-10623.md) ([Source](https://arxiv.org/abs/2612.10623)) - `ai/research`
+1015. [A Self-Calibrating Framework for Analog Circuit Sizing Using LLM-Derived Analytical Equations](../../ai/research/arxiv-2604-07387.md) ([Source](https://arxiv.org/abs/2604.07387)) - `ai/research`
+1016. [Solving PDEs on Spaces of Probability Measures: Applications to HJB and Mean Field Game Master Equations](../../ai/research/arxiv-2612-18287.md) ([Source](https://arxiv.org/abs/2612.18287)) - `ai/research`
+1017. [An Event-Driven Neuromorphic Engine With Timing-Encoded Power-of-Two Supervised Learning](../../ai/research/arxiv-2606-06159.md) ([Source](https://arxiv.org/abs/2606.06159)) - `ai/research`
+1018. [To Schedule or Not to Schedule: A Simple Learning-Augmented Algorithm for Online Scheduling with Rejections](../../ai/research/arxiv-2612-18804.md) ([Source](https://arxiv.org/abs/2612.18804)) - `ai/research`
+1019. [Automated discovery of quantum-enhanced telescopes](../../ai/research/arxiv-2612-22914.md) ([Source](https://arxiv.org/abs/2612.22914)) - `ai/research`
+1020. [Factorizing Sequences for Generative Recommendation](../../ai/research/arxiv-2612-17611.md) ([Source](https://arxiv.org/abs/2612.17611)) - `ai/research`
+1021. [Superposition and Adversarial Robustness Under Controlled Scale](../../ai/research/arxiv-2612-00222.md) ([Source](https://arxiv.org/abs/2612.00222)) - `ai/research`
+1022. [Zero-Shot Logical Reasoning for Arbitrarily Structured Queries on Knowledge Graphs](../../ai/research/arxiv-2612-22311.md) ([Source](https://arxiv.org/abs/2612.22311)) - `ai/research`
+1023. [Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models](../../ai/research/arxiv-2612-19017.md) ([Source](https://arxiv.org/abs/2612.19017)) - `ai/research`
+1024. [Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool](../../ai/research/arxiv-2612-18092.md) ([Source](https://arxiv.org/abs/2612.18092)) - `ai/research`
+1025. [Shallow Reservoir-Triggered Seismicity Masks Deep Tectonic Locking in a Mature Seismic Gap](../../ai/research/arxiv-2607-19606.md) ([Source](https://arxiv.org/abs/2607.19606)) - `ai/research`
+1026. [Interpretability (Propositional and Mechanistic) Needs Behavior](../../ai/research/arxiv-2612-22864.md) ([Source](https://arxiv.org/abs/2612.22864)) - `ai/research`
+1027. [EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation](../../ai/research/arxiv-2612-26038.md) ([Source](https://arxiv.org/abs/2612.26038)) - `ai/research`
+1028. [Graph Dimensionality Reduction for Contextual Bandits: Structure-Specific Regret Bounds under Approximate Smoothness and Noisy Eigenspaces](../../ai/research/arxiv-2606-27917.md) ([Source](https://arxiv.org/abs/2606.27917)) - `ai/research`
+1029. [M$^2$-Merge: Modality-Compatible Expert Merging for Multimodal Mixture-of-Experts Models](../../ai/research/arxiv-2612-21671.md) ([Source](https://arxiv.org/abs/2612.21671)) - `ai/research`
+1030. [Distributional Reinforcement Learning via Bellman-Closed Statistics](../../ai/research/arxiv-2612-18265.md) ([Source](https://arxiv.org/abs/2612.18265)) - `ai/research`
+1031. [Zero Entropy Speculative Decoding](../../ai/research/arxiv-2612-25280.md) ([Source](https://arxiv.org/abs/2612.25280)) - `ai/research`
+1032. [AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding](../../ai/research/arxiv-2612-16158.md) ([Source](https://arxiv.org/abs/2612.16158)) - `ai/research`
+1033. [ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure](../../ai/research/arxiv-2612-19157.md) ([Source](https://arxiv.org/abs/2612.19157)) - `ai/research`
+1034. [Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning](../../ai/research/arxiv-2612-17569.md) ([Source](https://arxiv.org/abs/2612.17569)) - `ai/research`
+1035. [Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists](../../ai/research/arxiv-2607-11079.md) ([Source](https://arxiv.org/abs/2607.11079)) - `ai/research`
+1036. [COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation](../../ai/research/arxiv-2608-04336.md) ([Source](https://arxiv.org/abs/2608.04336)) - `ai/research`
+1037. [Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution](../../ai/research/arxiv-2612-22019.md) ([Source](https://arxiv.org/abs/2612.22019)) - `ai/research`
+1038. [Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation](../../ai/research/arxiv-2612-22753.md) ([Source](https://arxiv.org/abs/2612.22753)) - `ai/research`
+1039. [Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models](../../ai/research/arxiv-2612-18699.md) ([Source](https://arxiv.org/abs/2612.18699)) - `ai/research`
+1040. [Symmetrization of Loss Functions for Robust Training of Neural Networks in the Presence of Noisy Labels](../../ai/research/arxiv-2605-20347.md) ([Source](https://arxiv.org/abs/2605.20347)) - `ai/research`
+1041. [ATLAS: Scaffold-Free Algorithm Synthesis by LLMs via Embedding-Guided Quality-Diversity Search](../../ai/research/arxiv-2608-15546.md) ([Source](https://arxiv.org/abs/2608.15546)) - `ai/research`
+1042. [From real to synthetic: PSG-GAN learns sleep apnea signal dynamics for AI training](../../ai/research/arxiv-2611-24436.md) ([Source](https://arxiv.org/abs/2611.24436)) - `ai/research`
+1043. [Loop-PNN: Recurrent Depth for Physics-Based Oscillator Networks](../../ai/research/arxiv-2612-26501.md) ([Source](https://arxiv.org/abs/2612.26501)) - `ai/research`
+1044. [Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models](../../ai/research/arxiv-2612-19105.md) ([Source](https://arxiv.org/abs/2612.19105)) - `ai/research`
+1045. [General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models](../../ai/research/arxiv-2612-26839.md) ([Source](https://arxiv.org/abs/2612.26839)) - `ai/research`
+1046. [IPD: Iterative-Prompt Distillation for Online Domain Adaptation](../../ai/research/arxiv-2612-10844.md) ([Source](https://arxiv.org/abs/2612.10844)) - `ai/research`
+1047. [Hide It All, Prove It Anyway: OPAL, a Function-Hiding, Anytime-Valid Zero-Knowledge Proof of Model Ownership](../../ai/research/arxiv-2612-20280.md) ([Source](https://arxiv.org/abs/2612.20280)) - `ai/research`
+1048. [Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs](../../ai/research/arxiv-2612-02370.md) ([Source](https://arxiv.org/abs/2612.02370)) - `ai/research`
+1049. [Fast and Accurate Triangle Counting in Graph Streams Using Predictions](../../ai/research/arxiv-2409-15205.md) ([Source](https://arxiv.org/abs/2409.15205)) - `ai/research`
+1050. [Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits](../../ai/research/arxiv-2612-19725.md) ([Source](https://arxiv.org/abs/2612.19725)) - `ai/research`
+1051. [Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study](../../ai/research/arxiv-2612-19294.md) ([Source](https://arxiv.org/abs/2612.19294)) - `ai/research`
+1052. [Causal Effect Identifiability in Linear Structural Causal Models with Cycles](../../ai/research/arxiv-2612-18781.md) ([Source](https://arxiv.org/abs/2612.18781)) - `ai/research`
+1053. [SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification](../../ai/research/arxiv-2612-17756.md) ([Source](https://arxiv.org/abs/2612.17756)) - `ai/research`
+1054. [REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation](../../ai/research/arxiv-2612-19192.md) ([Source](https://arxiv.org/abs/2612.19192)) - `ai/research`
+1055. [Looped Transformers with Layer Normalization Provably Learn the Power Method](../../ai/research/arxiv-2606-00605.md) ([Source](https://arxiv.org/abs/2606.00605)) - `ai/research`
+1056. [Remembered as Brief: Stored Preferences Silently Remove Decision-Critical Information](../../ai/research/arxiv-2611-22697.md) ([Source](https://arxiv.org/abs/2611.22697)) - `ai/research`
+1057. [QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference](../../ai/research/arxiv-2611-33806.md) ([Source](https://arxiv.org/abs/2611.33806)) - `ai/research`
+1058. [MeTeoR++: Parallel Materialisation of DatalogMTL Programs](../../ai/research/arxiv-2612-18357.md) ([Source](https://arxiv.org/abs/2612.18357)) - `ai/research`
+1059. [When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models](../../ai/research/arxiv-2612-17897.md) ([Source](https://arxiv.org/abs/2612.17897)) - `ai/research`
+1060. [Euclidean Embedding of Data Using Local Distances](../../ai/research/arxiv-2605-19243.md) ([Source](https://arxiv.org/abs/2605.19243)) - `ai/research`
+1061. [A Cycle-Consistent Generative Meta Learning Model Using Limited Data for Intelligent Fault Diagnosis](../../ai/research/arxiv-2612-18241.md) ([Source](https://arxiv.org/abs/2612.18241)) - `ai/research`
+1062. [When the Reviewer Goes Silent, Who Answers the Rebuttal?](../../ai/research/arxiv-2612-19583.md) ([Source](https://arxiv.org/abs/2612.19583)) - `ai/research`
+1063. [Memorization Diagnostics for Code LLMs Should Be Architecture and Scale Aware](../../ai/research/arxiv-2612-26569.md) ([Source](https://arxiv.org/abs/2612.26569)) - `ai/research`
+1064. [When Does Surrounding Traffic Help Vehicle Re-Identification?](../../ai/research/arxiv-2612-25573.md) ([Source](https://arxiv.org/abs/2612.25573)) - `ai/research`
+1065. [From Non-Reasoning to Reasoning: Task-Aware Self-Replay for Continual Learning of LLMs](../../ai/research/arxiv-2612-21572.md) ([Source](https://arxiv.org/abs/2612.21572)) - `ai/research`
+1066. [CurveRL: Principled Distribution-Aware Context Reweighting for LLM Reasoning](../../ai/research/arxiv-2605-24331.md) ([Source](https://arxiv.org/abs/2605.24331)) - `ai/research`
+1067. [Heterogeneous Dose-Response Surface Estimation via Blockwise Decomposition under Limited Overlap](../../ai/research/arxiv-2612-15032.md) ([Source](https://arxiv.org/abs/2612.15032)) - `ai/research`
+1068. [Routine colonoscopy images reveal a mucosal ageing phenotype associated with subsequent colorectal risk](../../ai/research/arxiv-2612-21782.md) ([Source](https://arxiv.org/abs/2612.21782)) - `ai/research`
+1069. [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](../../ai/research/arxiv-2612-15683.md) ([Source](https://arxiv.org/abs/2612.15683)) - `ai/research`
+1070. [Learning Libraries of Scheduling Heuristics with Verifiable Rewards](../../ai/research/arxiv-2612-20271.md) ([Source](https://arxiv.org/abs/2612.20271)) - `ai/research`
+1071. [Adaptive Continuum-Armed Bandits under H\"older Gap Drift](../../ai/research/arxiv-2612-11488.md) ([Source](https://arxiv.org/abs/2612.11488)) - `ai/research`
+1072. [Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](../../ai/research/arxiv-2611-26420.md) ([Source](https://arxiv.org/abs/2611.26420)) - `ai/research`
+1073. [What does it cost an AI reviewer to find a bug?](../../ai/research/arxiv-2612-25690.md) ([Source](https://arxiv.org/abs/2612.25690)) - `ai/research`
+1074. [Human-like Color Discrimination in Vision-Language Models: Hue-Chroma Asymmetries, Color-Space Dependence, and Scaling](../../ai/research/arxiv-2612-18387.md) ([Source](https://arxiv.org/abs/2612.18387)) - `ai/research`
+1075. [Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics](../../ai/research/arxiv-2611-38669.md) ([Source](https://arxiv.org/abs/2611.38669)) - `ai/research`
+1076. [MCMC for Bayesian estimation of Differential Privacy from Membership Inference Attacks](../../ai/research/arxiv-2504-16683.md) ([Source](https://arxiv.org/abs/2504.16683)) - `ai/research`
+1077. [Novelty and Correctness: Task-Aligned Uncertainty Estimation in Vision-Language Models](../../ai/research/arxiv-2612-22008.md) ([Source](https://arxiv.org/abs/2612.22008)) - `ai/research`
+1078. [Predicting the Multidimensional Impact of Generative AI in Education: Integrating Computational, Educational and Viability Benchmarks](../../ai/research/arxiv-2612-21076.md) ([Source](https://arxiv.org/abs/2612.21076)) - `ai/research`
+1079. [ProtoQPM: General, Backbone-Aligned Prototypes for Globally Interpretable Image Classification](../../ai/research/arxiv-2612-18322.md) ([Source](https://arxiv.org/abs/2612.18322)) - `ai/research`
+1080. [A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning](../../ai/research/arxiv-2612-19580.md) ([Source](https://arxiv.org/abs/2612.19580)) - `ai/research`
+1081. [Learning Programs as Neural Networks for Generalization and Reuse](../../ai/research/arxiv-2611-39825.md) ([Source](https://arxiv.org/abs/2611.39825)) - `ai/research`
+1082. [When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective](../../ai/research/arxiv-2612-17944.md) ([Source](https://arxiv.org/abs/2612.17944)) - `ai/research`
+1083. [YUBI: Yielding Universal Bidigital Interface for Bimanual Dexterous Manipulation at Scale](../../ai/research/arxiv-2606-10244.md) ([Source](https://arxiv.org/abs/2606.10244)) - `ai/research`
+1084. [PostScore: Measuring Incident Postmortem Quality and Its Relationship to Future Incident Rates](../../ai/research/arxiv-2612-21360.md) ([Source](https://arxiv.org/abs/2612.21360)) - `ai/research`
+1085. [Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models](../../ai/research/arxiv-2612-19224.md) ([Source](https://arxiv.org/abs/2612.19224)) - `ai/research`
+1086. [DramaGrow: A Regime-Aware Benchmark for Auditing LLM Judges of Multi-Episode Drama](../../ai/research/arxiv-2611-09938.md) ([Source](https://arxiv.org/abs/2611.09938)) - `ai/research`
+1087. [Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving](../../ai/research/arxiv-2612-22271.md) ([Source](https://arxiv.org/abs/2612.22271)) - `ai/research`
+1088. [NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome](../../ai/research/arxiv-2612-26301.md) ([Source](https://arxiv.org/abs/2612.26301)) - `ai/research`
+1089. [Evaluation of Multilingual Competence in Multi-Turn Instruction Following for Low-Resource Languages](../../ai/research/arxiv-2612-22364.md) ([Source](https://arxiv.org/abs/2612.22364)) - `ai/research`
+1090. [Learning Gaussian mixtures with deep networks: a near optimal classification accuracy](../../ai/research/arxiv-2612-17802.md) ([Source](https://arxiv.org/abs/2612.17802)) - `ai/research`
+1091. [MyoFMBench: Benchmarking Surface Electromyography Foundation Models](../../ai/research/arxiv-2611-08199.md) ([Source](https://arxiv.org/abs/2611.08199)) - `ai/research`
+1092. [Semantic Apertures: Recognizing Structure Under Competing Visual Content](../../ai/research/arxiv-2611-39184.md) ([Source](https://arxiv.org/abs/2611.39184)) - `ai/research`
+1093. [WorldString: Differentiable Neural Objects from Geometry to Action](../../ai/research/arxiv-2605-18743.md) ([Source](https://arxiv.org/abs/2605.18743)) - `ai/research`
+1094. [EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning](../../ai/research/arxiv-2612-18196.md) ([Source](https://arxiv.org/abs/2612.18196)) - `ai/research`
+1095. [Deterministic Policy Gradient for Reinforcement Learning with Continuous Time and Space](../../ai/research/arxiv-2509-23711.md) ([Source](https://arxiv.org/abs/2509.23711)) - `ai/research`
+1096. [Deriving Probabilistic Argumentation: Semantics as Equilibria of One Canonical Game](../../ai/research/arxiv-2612-22535.md) ([Source](https://arxiv.org/abs/2612.22535)) - `ai/research`
+1097. [Multi-primitive in-memory computing for Monte Carlo tree search](../../ai/research/arxiv-2607-22869.md) ([Source](https://arxiv.org/abs/2607.22869)) - `ai/research`
+1098. [Distilling Tabular Outlier Foundation Models into Efficient Logic Circuits](../../ai/research/arxiv-2612-17774.md) ([Source](https://arxiv.org/abs/2612.17774)) - `ai/research`
+1099. [TRACE: A Three-block Reproducible Assessment Protocol for LLM-Conditioned Event Generators](../../ai/research/arxiv-2612-25491.md) ([Source](https://arxiv.org/abs/2612.25491)) - `ai/research`
+1100. [MultiZenoTravel: a Tunable Benchmark for Multi-Objective Planning with Known Pareto Front](../../ai/research/arxiv-2304-14659.md) ([Source](https://arxiv.org/abs/2304.14659)) - `ai/research`
+1101. [Smoothness-Based Derandomization of PAC-Bayes Bounds](../../ai/research/arxiv-2606-19105.md) ([Source](https://arxiv.org/abs/2606.19105)) - `ai/research`
+1102. [CALM: Construct Alignment in Language Models](../../ai/research/arxiv-2612-17769.md) ([Source](https://arxiv.org/abs/2612.17769)) - `ai/research`
+1103. [Do Reasoning Models Learn When to Revise, or Only How Often?](../../ai/research/arxiv-2612-21468.md) ([Source](https://arxiv.org/abs/2612.21468)) - `ai/research`
+1104. [Distributional Sobolev Training for Singular Fields](../../ai/research/arxiv-2612-19870.md) ([Source](https://arxiv.org/abs/2612.19870)) - `ai/research`
+1105. [Semantic Decision Models Fused with Crystal Graphs for Materials Property Prediction](../../ai/research/arxiv-2612-11173.md) ([Source](https://arxiv.org/abs/2612.11173)) - `ai/research`
+1106. [Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models](../../ai/research/arxiv-2612-26432.md) ([Source](https://arxiv.org/abs/2612.26432)) - `ai/research`
+1107. [Fast Weight External Memory](../../ai/research/arxiv-2612-27029.md) ([Source](https://arxiv.org/abs/2612.27029)) - `ai/research`
+1108. [Multi-Modal Generative Fuzzy System: Fuzzy Inference Guided Large Model Interactive Question Answering Framework](../../ai/research/arxiv-2608-14584.md) ([Source](https://arxiv.org/abs/2608.14584)) - `ai/research`
+1109. [Interpretable Bangla Fake News Classification Using BERT and Traditional Machine Learning Approaches](../../ai/research/arxiv-2612-17852.md) ([Source](https://arxiv.org/abs/2612.17852)) - `ai/research`
 1110. [Robustness and adaptation in rotation-based subspace tracking](../../ai/research/arxiv-2612-18374.md) ([Source](https://arxiv.org/abs/2612.18374)) - `ai/research`
-1111. [ASTA: Answer and Step-Trajectory Alignment for Multimodal Reasoning Data Curation](../../ai/research/arxiv-2605-13130.md) ([Source](https://arxiv.org/abs/2605.13130)) - `ai/research`
-1112. [Language Models Demand New Computer Science](../../ai/research/arxiv-2612-17472.md) ([Source](https://arxiv.org/abs/2612.17472)) - `ai/research`
-1113. [Can Video Generation Models Really Learn to Reason?](../../ai/research/arxiv-2612-19990.md) ([Source](https://arxiv.org/abs/2612.19990)) - `ai/research`
-1114. [Kerf: Paired Evaluation of Early Stopping and Trajectory-Specific Timing in Reasoning Models](../../ai/research/arxiv-2612-19764.md) ([Source](https://arxiv.org/abs/2612.19764)) - `ai/research`
-1115. [How Editable Is OOD Generalization? Exploring Beyond Trained Weights](../../ai/research/arxiv-2612-18094.md) ([Source](https://arxiv.org/abs/2612.18094)) - `ai/research`
-1116. [Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry](../../ai/research/arxiv-2612-22030.md) ([Source](https://arxiv.org/abs/2612.22030)) - `ai/research`
-1117. [MCMC for Bayesian estimation of Differential Privacy from Membership Inference Attacks](../../ai/research/arxiv-2504-16683.md) ([Source](https://arxiv.org/abs/2504.16683)) - `ai/research`
-1118. [Divided Attention: Unsupervised Multi-Object Discovery with Contextually Separated Slots](../../ai/research/arxiv-2304-01430.md) ([Source](https://arxiv.org/abs/2304.01430)) - `ai/research`
-1119. [Silent Completion: What Language Models Do with Unstated Physical Premises](../../ai/research/arxiv-2612-22952.md) ([Source](https://arxiv.org/abs/2612.22952)) - `ai/research`
-1120. [LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence](../../ai/research/arxiv-2612-18693.md) ([Source](https://arxiv.org/abs/2612.18693)) - `ai/research`
-1121. [Intelligent Feedback for Individualized Introductory Programming Exercises](../../ai/research/arxiv-2612-19867.md) ([Source](https://arxiv.org/abs/2612.19867)) - `ai/research`
-1122. [Do Language Models Know Which Constraints Belong Together?](../../ai/research/arxiv-2611-05726.md) ([Source](https://arxiv.org/abs/2611.05726)) - `ai/research`
-1123. [Supersonic fracture proved from the interatomic potential](../../ai/research/arxiv-2612-19381.md) ([Source](https://arxiv.org/abs/2612.19381)) - `ai/research`
-1124. [Machine-learned molecular dynamics on a photonic processor](../../ai/research/arxiv-2612-18783.md) ([Source](https://arxiv.org/abs/2612.18783)) - `ai/research`
-1125. [Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models](../../ai/research/arxiv-2612-19224.md) ([Source](https://arxiv.org/abs/2612.19224)) - `ai/research`
-1126. [Train the Model, Not the Reader: Decodability Supervision for Verifiable Activation Explanations](../../ai/research/arxiv-2607-20379.md) ([Source](https://arxiv.org/abs/2607.20379)) - `ai/research`
-1127. [Overcoming Data Scarcity in Generative Language Modelling for Low-Resource Languages: A Systematic Review](../../ai/research/arxiv-2505-04531.md) ([Source](https://arxiv.org/abs/2505.04531)) - `ai/research`
-1128. [Understanding Complementarity Among Process Reward Models](../../ai/research/arxiv-2612-19505.md) ([Source](https://arxiv.org/abs/2612.19505)) - `ai/research`
-1129. [Distance-Selective Auditory Augmentation on Wireless Hearables](../../ai/research/arxiv-2612-22680.md) ([Source](https://arxiv.org/abs/2612.22680)) - `ai/research`
-1130. [Fast Log-Domain Sinkhorn Optimal Transport with Warp-Level GPU Reductions](../../ai/research/arxiv-2605-00837.md) ([Source](https://arxiv.org/abs/2605.00837)) - `ai/research`
-1131. [CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP](../../ai/research/arxiv-2612-18101.md) ([Source](https://arxiv.org/abs/2612.18101)) - `ai/research`
-1132. [Hardware-Efficient Recurrent Neural Decoders for Surface Codes: Toward Real-Time FPGA Deployment](../../ai/research/arxiv-2612-17631.md) ([Source](https://arxiv.org/abs/2612.17631)) - `ai/research`
-1133. [Risk-Sensitive Bayesian Optimization with Unknown Random Covariates](../../ai/research/arxiv-2612-19606.md) ([Source](https://arxiv.org/abs/2612.19606)) - `ai/research`
-1134. [Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization](../../ai/research/arxiv-2612-21533.md) ([Source](https://arxiv.org/abs/2612.21533)) - `ai/research`
-1135. [A Differentiable Atari VCS: A Complex, Fully Known Mechanism for Explainable AI](../../ai/research/arxiv-2606-22447.md) ([Source](https://arxiv.org/abs/2606.22447)) - `ai/research`
-1136. [Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition](../../ai/research/arxiv-2612-17841.md) ([Source](https://arxiv.org/abs/2612.17841)) - `ai/research`
-1137. [Balancing Stability and Expressivity in Reservoir Computing](../../ai/research/arxiv-2612-18872.md) ([Source](https://arxiv.org/abs/2612.18872)) - `ai/research`
-1138. [Calibrating the weight of normal and abnormal findings in radiology report evaluation](../../ai/research/arxiv-2612-18376.md) ([Source](https://arxiv.org/abs/2612.18376)) - `ai/research`
-1139. [Token-Level Evidential Support Is Linearly Decodable from the Residual Stream](../../ai/research/arxiv-2612-18702.md) ([Source](https://arxiv.org/abs/2612.18702)) - `ai/research`
-1140. [Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition](../../ai/research/arxiv-2612-18253.md) ([Source](https://arxiv.org/abs/2612.18253)) - `ai/research`
-1141. [Recurrent In-Context Learning for Tabular Foundation Models](../../ai/research/arxiv-2610-14998.md) ([Source](https://arxiv.org/abs/2610.14998)) - `ai/research`
-1142. [Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems](../../ai/research/arxiv-2612-20728.md) ([Source](https://arxiv.org/abs/2612.20728)) - `ai/research`
-1143. [Bridging Generation and Ranking in Graph-Edit Retrosynthesis](../../ai/research/arxiv-2612-21760.md) ([Source](https://arxiv.org/abs/2612.21760)) - `ai/research`
-1144. [Online Habit Compilation with Sublinear Epistemic Wakeups under Non-Stationary Dynamics](../../ai/research/arxiv-2612-20085.md) ([Source](https://arxiv.org/abs/2612.20085)) - `ai/research`
-1145. [Probing Visual Idiosyncrasies in Text-to-Image Models](../../ai/research/arxiv-2611-34843.md) ([Source](https://arxiv.org/abs/2611.34843)) - `ai/research`
-1146. [A Qualitative Study of Ethical Practices in Production Machine Learning Systems](../../ai/research/arxiv-2612-17391.md) ([Source](https://arxiv.org/abs/2612.17391)) - `ai/research`
-1147. [Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment](../../ai/research/arxiv-2611-18372.md) ([Source](https://arxiv.org/abs/2611.18372)) - `ai/research`
-1148. [Towards Reversible Model Merging For Low-rank Weights](../../ai/research/arxiv-2510-14163.md) ([Source](https://arxiv.org/abs/2510.14163)) - `ai/research`
-1149. [Neural Parametric Connectome: An Anatomically Grounded Auto-Decoder for Diffusion MRI Signal](../../ai/research/arxiv-2612-06669.md) ([Source](https://arxiv.org/abs/2612.06669)) - `ai/research`
-1150. [Learning Programs as Neural Networks for Generalization and Reuse](../../ai/research/arxiv-2611-39825.md) ([Source](https://arxiv.org/abs/2611.39825)) - `ai/research`
-1151. [Spillover-Aware Multi-Value Steering for Pluralistic LLM Alignment](../../ai/research/arxiv-2609-05800.md) ([Source](https://arxiv.org/abs/2609.05800)) - `ai/research`
-1152. [CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction](../../ai/research/arxiv-2609-33342.md) ([Source](https://arxiv.org/abs/2609.33342)) - `ai/research`
-1153. [Domain Adaptation and Uncertainty-Aware Damage Localization and Severity Estimation of Structures](../../ai/research/arxiv-2612-18381.md) ([Source](https://arxiv.org/abs/2612.18381)) - `ai/research`
-1154. [SteerNavy: A Small Navigator That Learns When to Accept and How to Repair LLM Reasoning](../../ai/research/arxiv-2612-21529.md) ([Source](https://arxiv.org/abs/2612.21529)) - `ai/research`
-1155. [Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss](../../ai/research/arxiv-2612-17604.md) ([Source](https://arxiv.org/abs/2612.17604)) - `ai/research`
-1156. [Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance](../../ai/research/arxiv-2612-10336.md) ([Source](https://arxiv.org/abs/2612.10336)) - `ai/research`
-1157. [Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems](../../ai/research/arxiv-2612-18882.md) ([Source](https://arxiv.org/abs/2612.18882)) - `ai/research`
-1158. [Diagnosing and Mitigating Context-Induced Failures in Personal Object Recognition with Vision-Language Models](../../ai/research/arxiv-2612-21065.md) ([Source](https://arxiv.org/abs/2612.21065)) - `ai/research`
-1159. [Can we make AI laugh? Comparing funniness ratings given by humans and machines](../../ai/research/arxiv-2612-21158.md) ([Source](https://arxiv.org/abs/2612.21158)) - `ai/research`
-1160. [A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning](../../ai/research/arxiv-2612-11873.md) ([Source](https://arxiv.org/abs/2612.11873)) - `ai/research`
-1161. [RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation](../../ai/research/arxiv-2612-10470.md) ([Source](https://arxiv.org/abs/2612.10470)) - `ai/research`
-1162. [NeuroQA: A Shortcut-Audited Benchmark for 3D Brain MRI Visual Question Answering](../../ai/research/arxiv-2605-20525.md) ([Source](https://arxiv.org/abs/2605.20525)) - `ai/research`
-1163. [QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs](../../ai/research/arxiv-2612-17917.md) ([Source](https://arxiv.org/abs/2612.17917)) - `ai/research`
-1164. [Do Deep Networks Forget Initialization? A Forgetting-Time View of Practical Inductive Bias](../../ai/research/arxiv-2605-29152.md) ([Source](https://arxiv.org/abs/2605.29152)) - `ai/research`
-1165. [ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation](../../ai/research/arxiv-2612-17877.md) ([Source](https://arxiv.org/abs/2612.17877)) - `ai/research`
-1166. [SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)](../../ai/research/arxiv-2612-19281.md) ([Source](https://arxiv.org/abs/2612.19281)) - `ai/research`
-1167. [Tanawpamana: Benchmarking Vision-Language Models on Philippine Cultural Heritage Sites](../../ai/research/arxiv-2610-17596.md) ([Source](https://arxiv.org/abs/2610.17596)) - `ai/research`
-1168. [ACO-PSO Drone Swarm Formation under Silent Failures: What Should the Pheromone Remember?](../../ai/research/arxiv-2611-10454.md) ([Source](https://arxiv.org/abs/2611.10454)) - `ai/research`
-1169. [The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?](../../ai/research/arxiv-2612-19471.md) ([Source](https://arxiv.org/abs/2612.19471)) - `ai/research`
-1170. [When the Reviewer Goes Silent, Who Answers the Rebuttal?](../../ai/research/arxiv-2612-19583.md) ([Source](https://arxiv.org/abs/2612.19583)) - `ai/research`
-1171. [Contrastive Representation Learning and Semantic State Substitution for Improved Out-of-Sample Performance and Explainability in Portfolio Reinforcement Learning](../../ai/research/arxiv-2612-21306.md) ([Source](https://arxiv.org/abs/2612.21306)) - `ai/research`
-1172. [ReefNet: A Large-Scale Dataset and Benchmark for Fine-Grained Coral Reef Recognition](../../ai/research/arxiv-2510-16822.md) ([Source](https://arxiv.org/abs/2510.16822)) - `ai/research`
-1173. [Bayesian Hamiltonian Neural Networks for Scalable Probabilistic Dynamics Learning](../../ai/research/arxiv-2612-18115.md) ([Source](https://arxiv.org/abs/2612.18115)) - `ai/research`
-1174. ["Drunk Man" Saves Our Lives: Route Planning by a Biased Random Walk Mode](../../ai/research/arxiv-2010-03365.md) ([Source](https://arxiv.org/abs/2010.03365)) - `ai/research`
-1175. [Robust Lithology Identification Across Unseen Wells and Missing Log Curves via Missingness-Explicit Dual-View Fusion](../../ai/research/arxiv-2612-18221.md) ([Source](https://arxiv.org/abs/2612.18221)) - `ai/research`
-1176. [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](../../ai/research/arxiv-2612-22939.md) ([Source](https://arxiv.org/abs/2612.22939)) - `ai/research`
-1177. [CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design](../../ai/research/arxiv-2612-19180.md) ([Source](https://arxiv.org/abs/2612.19180)) - `ai/research`
-1178. [ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns](../../ai/research/arxiv-2612-16323.md) ([Source](https://arxiv.org/abs/2612.16323)) - `ai/research`
-1179. [Many Accounts, One Malicious Goal: Catching Split-Up LLM Attacks Across Unlinked Accounts](../../ai/research/arxiv-2612-17753.md) ([Source](https://arxiv.org/abs/2612.17753)) - `ai/research`
-1180. [Buffer of Program: Reusing Executable Examples for LLM Reasoning](../../ai/research/arxiv-2612-21565.md) ([Source](https://arxiv.org/abs/2612.21565)) - `ai/research`
-1181. [Hindsight Token Weighting for Reinforcement Learning with Verifiable Rewards](../../ai/research/arxiv-2610-20497.md) ([Source](https://arxiv.org/abs/2610.20497)) - `ai/research`
-1182. [A Differentiable Ising Module for Hybrid Quantum-Classical Neural Networks](../../ai/research/arxiv-2612-17457.md) ([Source](https://arxiv.org/abs/2612.17457)) - `ai/research`
-1183. [More Than Meets the Eye: When Text Overrides Correct Visual Answers in Multimodal LLMs](../../ai/research/arxiv-2612-20239.md) ([Source](https://arxiv.org/abs/2612.20239)) - `ai/research`
-1184. [Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2](../../ai/research/arxiv-2612-18975.md) ([Source](https://arxiv.org/abs/2612.18975)) - `ai/research`
-1185. [Multiobjective Optimization Approaches for Room Allocation in University Course Timetabling](../../ai/research/arxiv-2612-17350.md) ([Source](https://arxiv.org/abs/2612.17350)) - `ai/research`
-1186. [Distributional Reinforcement Learning via Bellman-Closed Statistics](../../ai/research/arxiv-2612-18265.md) ([Source](https://arxiv.org/abs/2612.18265)) - `ai/research`
-1187. [Symmetrization of Loss Functions for Robust Training of Neural Networks in the Presence of Noisy Labels](../../ai/research/arxiv-2605-20347.md) ([Source](https://arxiv.org/abs/2605.20347)) - `ai/research`
-1188. [SmartIterator: Visual Analytics Workflows for Supervising Unsupervised Data Grouping](../../ai/research/arxiv-2605-28219.md) ([Source](https://arxiv.org/abs/2605.28219)) - `ai/research`
-1189. [Assessing Distributional Neural Networks for Uncertainty-Aware Diffusion MRI Parameter Estimation](../../ai/research/arxiv-2612-22380.md) ([Source](https://arxiv.org/abs/2612.22380)) - `ai/research`
-1190. [EventBound-Lit: What Do Narrative Transition Scores Measure?](../../ai/research/arxiv-2612-18339.md) ([Source](https://arxiv.org/abs/2612.18339)) - `ai/research`
-1191. [MyoFMBench: Benchmarking Surface Electromyography Foundation Models](../../ai/research/arxiv-2611-08199.md) ([Source](https://arxiv.org/abs/2611.08199)) - `ai/research`
-1192. [Planeswalkers: Grassmannian Learning for Parameter-Efficient Fine-Tuning](../../ai/research/arxiv-2612-17813.md) ([Source](https://arxiv.org/abs/2612.17813)) - `ai/research`
-1193. [How Systems Treat Intent: A Faceted Taxonomy of Intent for Human-AI Co-Creation](../../ai/research/arxiv-2611-30793.md) ([Source](https://arxiv.org/abs/2611.30793)) - `ai/research`
-1194. [SourceBench: Can AI Answers Reference Quality Web Sources?](../../ai/research/arxiv-2602-16942.md) ([Source](https://arxiv.org/abs/2602.16942)) - `ai/research`
-1195. [DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation](../../ai/research/arxiv-2612-18615.md) ([Source](https://arxiv.org/abs/2612.18615)) - `ai/research`
-1196. [Training AI Assistants to Clarify Underspecified User Intents](../../ai/research/arxiv-2610-04719.md) ([Source](https://arxiv.org/abs/2610.04719)) - `ai/research`
-1197. [RoAR: Robust Test-Time Refinement with Unknown Priors for Vision-Language Models](../../ai/research/arxiv-2612-21646.md) ([Source](https://arxiv.org/abs/2612.21646)) - `ai/research`
-1198. [RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration](../../ai/research/arxiv-2612-17201.md) ([Source](https://arxiv.org/abs/2612.17201)) - `ai/research`
-1199. [Distinguishing Public and Private Routes in Latent Planning](../../ai/research/arxiv-2612-17960.md) ([Source](https://arxiv.org/abs/2612.17960)) - `ai/research`
-1200. [Multimodal Ophthalmic Diagnosis from Unimodal Foundation Priors with Limited Paired Data](../../ai/research/arxiv-2612-21419.md) ([Source](https://arxiv.org/abs/2612.21419)) - `ai/research`
-1201. [Zero-Shot Logical Reasoning for Arbitrarily Structured Queries on Knowledge Graphs](../../ai/research/arxiv-2612-22311.md) ([Source](https://arxiv.org/abs/2612.22311)) - `ai/research`
-1202. [DP-OPD: Differentially Private On-Policy Distillation for Language Models](../../ai/research/arxiv-2604-04461.md) ([Source](https://arxiv.org/abs/2604.04461)) - `ai/research`
-1203. [EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models](../../ai/research/arxiv-2612-20218.md) ([Source](https://arxiv.org/abs/2612.20218)) - `ai/research`
-1204. [Who Said What? Decomposing Modality Information in Multimodal Chain of Thought](../../ai/research/arxiv-2612-17452.md) ([Source](https://arxiv.org/abs/2612.17452)) - `ai/research`
-1205. [Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool](../../ai/research/arxiv-2612-18092.md) ([Source](https://arxiv.org/abs/2612.18092)) - `ai/research`
-1206. [Neural Networks for the Representation of Physical Systems: What Do They Learn?](../../ai/research/arxiv-2612-17617.md) ([Source](https://arxiv.org/abs/2612.17617)) - `ai/research`
-1207. [Symbolic Augmentation Closes a Canonical-Equivalence Blind Spot in Neural Fact-Checkers](../../ai/research/arxiv-2607-16212.md) ([Source](https://arxiv.org/abs/2607.16212)) - `ai/research`
-1208. [Anchoring VAE Fine-Tuning to Its Latent Diffusion Prior](../../ai/research/arxiv-2611-31651.md) ([Source](https://arxiv.org/abs/2611.31651)) - `ai/research`
-1209. [From Bounded Priors to First-Hitting-Time SDEs: Aligning Survival Foundation Models to Real-World Cohorts](../../ai/research/arxiv-2612-20135.md) ([Source](https://arxiv.org/abs/2612.20135)) - `ai/research`
-1210. [DIGEST: Personalized Counterfactual Diet Recommendation with a Gut-Brain Explainable Structural Twin](../../ai/research/arxiv-2612-19525.md) ([Source](https://arxiv.org/abs/2612.19525)) - `ai/research`
-1211. [AI-Augmented Human Collaboration: A Field Experiment in Meeting Intentionality](../../ai/research/arxiv-2612-18618.md) ([Source](https://arxiv.org/abs/2612.18618)) - `ai/research`
-1212. [Spectral Landmarks: Alignment of Landmark Kernel Translates with the Leading Eigenfunctions of a Kernel Operator](../../ai/research/arxiv-2611-20336.md) ([Source](https://arxiv.org/abs/2611.20336)) - `ai/research`
-1213. [Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations](../../ai/research/arxiv-2612-19275.md) ([Source](https://arxiv.org/abs/2612.19275)) - `ai/research`
-1214. [Multi-primitive in-memory computing for Monte Carlo tree search](../../ai/research/arxiv-2607-22869.md) ([Source](https://arxiv.org/abs/2607.22869)) - `ai/research`
-1215. [DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models](../../ai/research/arxiv-2612-18366.md) ([Source](https://arxiv.org/abs/2612.18366)) - `ai/research`
-1216. [SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions](../../ai/research/arxiv-2607-27955.md) ([Source](https://arxiv.org/abs/2607.27955)) - `ai/research`
-1217. [Optimal Private Learning and Prediction from Representations](../../ai/research/arxiv-2612-17990.md) ([Source](https://arxiv.org/abs/2612.17990)) - `ai/research`
-1218. [Remembered as Brief: Stored Preferences Silently Remove Decision-Critical Information](../../ai/research/arxiv-2611-22697.md) ([Source](https://arxiv.org/abs/2611.22697)) - `ai/research`
-1219. [Multimodal Continual Learning with MLLMs from Multi-scenario Perspectives](../../ai/research/arxiv-2511-18507.md) ([Source](https://arxiv.org/abs/2511.18507)) - `ai/research`
-1220. [MergeASR: Efficient Automatic Speech Recognition with Lightweight Cache-Based Token Merging](../../ai/research/arxiv-2611-39333.md) ([Source](https://arxiv.org/abs/2611.39333)) - `ai/research`
-1221. [Predictive-Generative Drift Decomposition for Speech Enhancement and Separation](../../ai/research/arxiv-2605-06189.md) ([Source](https://arxiv.org/abs/2605.06189)) - `ai/research`
-1222. [TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection](../../ai/research/arxiv-2612-18394.md) ([Source](https://arxiv.org/abs/2612.18394)) - `ai/research`
-1223. [Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins](../../ai/research/arxiv-2612-07252.md) ([Source](https://arxiv.org/abs/2612.07252)) - `ai/research`
-1224. [FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting](../../ai/research/arxiv-2612-22133.md) ([Source](https://arxiv.org/abs/2612.22133)) - `ai/research`
-1225. [Auditing Answer Containment under Cross-Model Activation Replacement: A Pythia Case Study](../../ai/research/arxiv-2606-03280.md) ([Source](https://arxiv.org/abs/2606.03280)) - `ai/research`
-1226. [ECS: Error-Clustered Steering for Post-Training Correction of Language Models](../../ai/research/arxiv-2612-17915.md) ([Source](https://arxiv.org/abs/2612.17915)) - `ai/research`
-1227. [Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses](../../ai/research/arxiv-2612-21769.md) ([Source](https://arxiv.org/abs/2612.21769)) - `ai/research`
-1228. [Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy](../../ai/research/arxiv-2612-18742.md) ([Source](https://arxiv.org/abs/2612.18742)) - `ai/research`
-1229. [A Multi-Axis Out-of-Distribution Benchmark for Protein Understanding Tasks](../../ai/research/arxiv-2612-17382.md) ([Source](https://arxiv.org/abs/2612.17382)) - `ai/research`
-1230. [Probing the Preferences of a Language Model: Integrating Verbal and Behavioral Tests of AI Welfare](../../ai/research/arxiv-2509-07961.md) ([Source](https://arxiv.org/abs/2509.07961)) - `ai/research`
-1231. [Language models use both proactive and retroactive mechanisms to make compositional inferences](../../ai/research/arxiv-2612-21907.md) ([Source](https://arxiv.org/abs/2612.21907)) - `ai/research`
-1232. [Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning](../../ai/research/arxiv-2612-17704.md) ([Source](https://arxiv.org/abs/2612.17704)) - `ai/research`
-1233. [Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences](../../ai/research/arxiv-2612-19448.md) ([Source](https://arxiv.org/abs/2612.19448)) - `ai/research`
-1234. [Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling](../../ai/research/arxiv-2612-20844.md) ([Source](https://arxiv.org/abs/2612.20844)) - `ai/research`
-1235. [Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease](../../ai/research/arxiv-2612-18360.md) ([Source](https://arxiv.org/abs/2612.18360)) - `ai/research`
-1236. [Shield-Jev 1.0: A Calibrated Enterprise Risk Decision Model](../../ai/research/arxiv-2612-21442.md) ([Source](https://arxiv.org/abs/2612.21442)) - `ai/research`
-1237. [Large Distant Gradients Need Not Be Reliable: reliability-weighted credit assignment for long-horizon autoregressive forecasting](../../ai/research/arxiv-2609-12890.md) ([Source](https://arxiv.org/abs/2609.12890)) - `ai/research`
-1238. [Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models](../../ai/research/arxiv-2612-17521.md) ([Source](https://arxiv.org/abs/2612.17521)) - `ai/research`
-1239. [LittleLearner: Language Models Under Pedagogically Controlled Knowledge Exposure](../../ai/research/arxiv-2608-13545.md) ([Source](https://arxiv.org/abs/2608.13545)) - `ai/research`
-1240. [Extreme Omnimodal Video Token Reduction via State-Space Scanning](../../ai/research/arxiv-2612-19130.md) ([Source](https://arxiv.org/abs/2612.19130)) - `ai/research`
-1241. [The Power of Memory: Memory-Computation Tradeoffs in Semi-Amortized Parametric Optimization](../../ai/research/arxiv-2612-17997.md) ([Source](https://arxiv.org/abs/2612.17997)) - `ai/research`
-1242. [VP-PINNs: Variable-Projection Physics-Informed Neural Networks for Inverse Problems](../../ai/research/arxiv-2612-21223.md) ([Source](https://arxiv.org/abs/2612.21223)) - `ai/research`
-1243. [Evaluation Framework of Mathematical Reasoning in Vision and Language Models](../../ai/research/arxiv-2612-20818.md) ([Source](https://arxiv.org/abs/2612.20818)) - `ai/research`
-1244. [Deep Learning and Causal Inference in Preclinical Drug Discovery: From Prediction to Causal Evidence](../../ai/research/arxiv-2612-17861.md) ([Source](https://arxiv.org/abs/2612.17861)) - `ai/research`
-1245. [Sample-Wise Optimisation Geometry for Discovering Domain Specialists Around Pretrained Models](../../ai/research/arxiv-2612-18021.md) ([Source](https://arxiv.org/abs/2612.18021)) - `ai/research`
-1246. [Latent-Space Data Assimilation and Bias Correction via a Conditional Denoising Diffusion Probabilistic Model](../../ai/research/arxiv-2612-19106.md) ([Source](https://arxiv.org/abs/2612.19106)) - `ai/research`
-1247. [LipSSM: Structurally Lipschitz-Bounded Cascaded State-Space Model via Metric Transfer between Consecutive SSM Layers](../../ai/research/arxiv-2609-30973.md) ([Source](https://arxiv.org/abs/2609.30973)) - `ai/research`
-1248. [MedRealMM: A Real-World Multimodal Benchmark for Chinese Online Medical Consultation](../../ai/research/arxiv-2607-09142.md) ([Source](https://arxiv.org/abs/2607.09142)) - `ai/research`
-1249. [Do Dead Units Stay Dead? A Unit-Level Study of Loss of Plasticity](../../ai/research/arxiv-2612-17786.md) ([Source](https://arxiv.org/abs/2612.17786)) - `ai/research`
-1250. [Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps](../../ai/research/arxiv-2612-18631.md) ([Source](https://arxiv.org/abs/2612.18631)) - `ai/research`
-1251. [Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer](../../ai/research/arxiv-2612-19728.md) ([Source](https://arxiv.org/abs/2612.19728)) - `ai/research`
-1252. [RobotDLSS: Sim-to-Real Rendering from Reference Images](../../ai/research/arxiv-2612-14021.md) ([Source](https://arxiv.org/abs/2612.14021)) - `ai/research`
-1253. [The Nature of Optimization in Deep Learning](../../ai/research/arxiv-2612-12284.md) ([Source](https://arxiv.org/abs/2612.12284)) - `ai/research`
-1254. [Looped Transformers with Layer Normalization Provably Learn the Power Method](../../ai/research/arxiv-2606-00605.md) ([Source](https://arxiv.org/abs/2606.00605)) - `ai/research`
-1255. [KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming](../../ai/research/arxiv-2612-17594.md) ([Source](https://arxiv.org/abs/2612.17594)) - `ai/research`
-1256. [Premise Recovery in Software Design: What Does This Decision Rest On?](../../ai/research/arxiv-2611-21367.md) ([Source](https://arxiv.org/abs/2611.21367)) - `ai/research`
-1257. [Detection Is Not Enough: Targeted Retries Break Correct Answers](../../ai/research/arxiv-2610-30200.md) ([Source](https://arxiv.org/abs/2610.30200)) - `ai/research`
-1258. [PoFormer: Recurrent Pointer Addressing for Length Generalization](../../ai/research/arxiv-2612-19518.md) ([Source](https://arxiv.org/abs/2612.19518)) - `ai/research`
-1259. [How Much Perceptual Information Does a Question Need? A Cumulative Textual-Information Audit of Multimodal Benchmarks](../../ai/research/arxiv-2612-18841.md) ([Source](https://arxiv.org/abs/2612.18841)) - `ai/research`
-1260. [When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers](../../ai/research/arxiv-2612-18568.md) ([Source](https://arxiv.org/abs/2612.18568)) - `ai/research`
-1261. [From AI Advice to Audit Priority: Evaluating Whether Human Dissent Improves Model-Risk Queues](../../ai/research/arxiv-2612-12663.md) ([Source](https://arxiv.org/abs/2612.12663)) - `ai/research`
-1262. [ELOCK: Elite Locking in Maximum-Likelihood Gaussian Estimation-of-Distribution Algorithms](../../ai/research/arxiv-2612-16647.md) ([Source](https://arxiv.org/abs/2612.16647)) - `ai/research`
-1263. [Learning What to Remember: Generative Memory Alignment via Downstream Verifiable Rewards](../../ai/research/arxiv-2612-21862.md) ([Source](https://arxiv.org/abs/2612.21862)) - `ai/research`
-1264. [Coupling Domain Knowledge with Task Demands in Synthetic Supervision for Adapting Large Language Models](../../ai/research/arxiv-2603-09231.md) ([Source](https://arxiv.org/abs/2603.09231)) - `ai/research`
-1265. [Towards reliable label-free performance estimation under distribution shift](../../ai/research/arxiv-2612-18660.md) ([Source](https://arxiv.org/abs/2612.18660)) - `ai/research`
-1266. [Interpretability (Propositional and Mechanistic) Needs Behavior](../../ai/research/arxiv-2612-22864.md) ([Source](https://arxiv.org/abs/2612.22864)) - `ai/research`
-1267. [Metacognition in LLMs: Foundations, Progress, and Opportunities](../../ai/research/arxiv-2607-11881.md) ([Source](https://arxiv.org/abs/2607.11881)) - `ai/research`
-1268. [Estimating the Breaking Depth of Exact State Tracking: Identifiability and Error Bounds](../../ai/research/arxiv-2605-23024.md) ([Source](https://arxiv.org/abs/2605.23024)) - `ai/research`
-1269. [From Quantum Graph Computing to Quantum Graph Learning: A Survey](../../ai/research/arxiv-2202-09506.md) ([Source](https://arxiv.org/abs/2202.09506)) - `ai/research`
-1270. [Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline](../../ai/research/arxiv-2612-17389.md) ([Source](https://arxiv.org/abs/2612.17389)) - `ai/research`
-1271. [Detecting memorization in jet generative models with neural scaling laws](../../ai/research/arxiv-2612-17524.md) ([Source](https://arxiv.org/abs/2612.17524)) - `ai/research`
-1272. [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](../../ai/research/arxiv-2612-18701.md) ([Source](https://arxiv.org/abs/2612.18701)) - `ai/research`
-1273. [Runtime Analysis for the NSGA-II: Proving, Quantifying, and Explaining the Inefficiency For Many Objectives](../../ai/research/arxiv-2211-13084.md) ([Source](https://arxiv.org/abs/2211.13084)) - `ai/research`
-1274. [YUBI: Yielding Universal Bidigital Interface for Bimanual Dexterous Manipulation at Scale](../../ai/research/arxiv-2606-10244.md) ([Source](https://arxiv.org/abs/2606.10244)) - `ai/research`
-1275. [FedACT: Federated Adaptive Coordinate Trust Modulation for Robust Transformer Training under Data Heterogeneity](../../ai/research/arxiv-2607-03763.md) ([Source](https://arxiv.org/abs/2607.03763)) - `ai/research`
-1276. [LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback](../../ai/research/arxiv-2612-22787.md) ([Source](https://arxiv.org/abs/2612.22787)) - `ai/research`
-1277. [Causal Effect Identifiability in Linear Structural Causal Models with Cycles](../../ai/research/arxiv-2612-18781.md) ([Source](https://arxiv.org/abs/2612.18781)) - `ai/research`
-1278. [Kafila: Serving Large Language Models on a Trusted Set of Heterogeneous Commodity Machines](../../ai/research/arxiv-2609-34045.md) ([Source](https://arxiv.org/abs/2609.34045)) - `ai/research`
-1279. [A Hybrid Approach for Mining Causal Dependencies within the ATTICA Cohort Study](../../ai/research/arxiv-2612-21967.md) ([Source](https://arxiv.org/abs/2612.21967)) - `ai/research`
-1280. [Physics-Informed Learning for Quadrotor Dynamics](../../ai/research/arxiv-2612-19549.md) ([Source](https://arxiv.org/abs/2612.19549)) - `ai/research`
-1281. [DROVER: Diffusion-Based Routing with Verbal Preferences](../../ai/research/arxiv-2612-18348.md) ([Source](https://arxiv.org/abs/2612.18348)) - `ai/research`
-1282. [Best Arm Identification with Biased Contexts](../../ai/research/arxiv-2612-18944.md) ([Source](https://arxiv.org/abs/2612.18944)) - `ai/research`
-1283. [Auditing Acceptance-Curve Transfer for MTP Serving Under a Joint Latency Objective](../../ai/research/arxiv-2612-18125.md) ([Source](https://arxiv.org/abs/2612.18125)) - `ai/research`
-1284. [OrganLens: Organ-Specific Representation Learning for CT Foundation Models](../../ai/research/arxiv-2607-25164.md) ([Source](https://arxiv.org/abs/2607.25164)) - `ai/research`
-1285. [Few-Shot Cross-Subject Intracortical Speech Decoding Using the Shared Response Model](../../ai/research/arxiv-2612-21595.md) ([Source](https://arxiv.org/abs/2612.21595)) - `ai/research`
-1286. [Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention](../../ai/research/arxiv-2612-20247.md) ([Source](https://arxiv.org/abs/2612.20247)) - `ai/research`
-1287. [An Empirical Study of Intersectional Fairness and Bias Mitigation in Job Recommendation Systems](../../ai/research/arxiv-2612-17352.md) ([Source](https://arxiv.org/abs/2612.17352)) - `ai/research`
-1288. [Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials](../../ai/research/arxiv-2612-18623.md) ([Source](https://arxiv.org/abs/2612.18623)) - `ai/research`
-1289. [ProtoQPM: General, Backbone-Aligned Prototypes for Globally Interpretable Image Classification](../../ai/research/arxiv-2612-18322.md) ([Source](https://arxiv.org/abs/2612.18322)) - `ai/research`
-1290. [Open-Weight Masked Introspection: Measuring What Language Models Can Report About Their Own Computation](../../ai/research/arxiv-2608-20569.md) ([Source](https://arxiv.org/abs/2608.20569)) - `ai/research`
-1291. [A Modular Framework for Disruption-Aware Infrastructure Maintenance Planning: Endogenous Project Formation, Counterfactual Service Loss, and Evidence from Copenhagen](../../ai/research/arxiv-2612-18619.md) ([Source](https://arxiv.org/abs/2612.18619)) - `ai/research`
-1292. [From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars](../../ai/research/arxiv-2612-18661.md) ([Source](https://arxiv.org/abs/2612.18661)) - `ai/research`
-1293. [ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks](../../ai/research/arxiv-2612-18450.md) ([Source](https://arxiv.org/abs/2612.18450)) - `ai/research`
-1294. [Dynamic-in-Few-Step: Unifying Dynamic Computation and Few-Step Distillation for Efficient Video Generation](../../ai/research/arxiv-2607-06631.md) ([Source](https://arxiv.org/abs/2607.06631)) - `ai/research`
-1295. [GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms](../../ai/research/arxiv-2612-22140.md) ([Source](https://arxiv.org/abs/2612.22140)) - `ai/research`
-1296. [Solving PDEs on Spaces of Probability Measures: Applications to HJB and Mean Field Game Master Equations](../../ai/research/arxiv-2612-18287.md) ([Source](https://arxiv.org/abs/2612.18287)) - `ai/research`
-1297. [Inferring the Winner among Dependent Binomials](../../ai/research/arxiv-2612-20565.md) ([Source](https://arxiv.org/abs/2612.20565)) - `ai/research`
-1298. [Adaptive Supervision Helps Tiny Recursive Models Learn Better](../../ai/research/arxiv-2612-19383.md) ([Source](https://arxiv.org/abs/2612.19383)) - `ai/research`
-1299. [Reachability Across the NL/PL Boundary: A Taxonomy-Driven Dataflow Model for LLM-Integrated Applications](../../ai/research/arxiv-2603-28345.md) ([Source](https://arxiv.org/abs/2603.28345)) - `ai/research`
-1300. [Two-Stage Manifold Condensation and Re-Expansion: A Geometric Account of Emergence in Pre-Training](../../ai/research/arxiv-2612-17911.md) ([Source](https://arxiv.org/abs/2612.17911)) - `ai/research`
-1301. [ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure](../../ai/research/arxiv-2612-19157.md) ([Source](https://arxiv.org/abs/2612.19157)) - `ai/research`
-1302. [Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale](../../ai/research/arxiv-2612-22238.md) ([Source](https://arxiv.org/abs/2612.22238)) - `ai/research`
-1303. [On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant](../../ai/research/arxiv-2612-17480.md) ([Source](https://arxiv.org/abs/2612.17480)) - `ai/research`
-1304. [Mind the Heads: Topological Representation Alignment for Multimodal LLMs](../../ai/research/arxiv-2606-23885.md) ([Source](https://arxiv.org/abs/2606.23885)) - `ai/research`
-1305. [Enhancing the Robustness of Deep Neural Networks by Boundary Conditional GAN](../../ai/research/arxiv-1902-11029.md) ([Source](https://arxiv.org/abs/1902.11029)) - `ai/research`
-1306. [Pin Once, Swap Light: Subspace-Aligned Centroid-Residual Training for Efficient Ultra-LoRA Serving](../../ai/research/arxiv-2608-03579.md) ([Source](https://arxiv.org/abs/2608.03579)) - `ai/research`
-1307. [Partially Observable Multi-action Restless Multi-Armed Bandits: A Heuristic Approach](../../ai/research/arxiv-2612-18420.md) ([Source](https://arxiv.org/abs/2612.18420)) - `ai/research`
-1308. [SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring](../../ai/research/arxiv-2612-16459.md) ([Source](https://arxiv.org/abs/2612.16459)) - `ai/research`
-1309. [What Verified RL Cannot See](../../ai/research/arxiv-2612-11691.md) ([Source](https://arxiv.org/abs/2612.11691)) - `ai/research`
-1310. [Toward Robust EEG-Based Speech Detection Using Vowel-Specific Temporal and Spectral Features](../../ai/research/arxiv-2612-21590.md) ([Source](https://arxiv.org/abs/2612.21590)) - `ai/research`
-1311. [Inference and estimation with unidentifiable latent treatment effects](../../ai/research/arxiv-2502-08776.md) ([Source](https://arxiv.org/abs/2502.08776)) - `ai/research`
-1312. [Answer likelihood and person-specific recall after a training context change](../../ai/research/arxiv-2612-17816.md) ([Source](https://arxiv.org/abs/2612.17816)) - `ai/research`
-1313. [$\Sigma$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](../../ai/research/arxiv-2612-18396.md) ([Source](https://arxiv.org/abs/2612.18396)) - `ai/research`
-1314. [Learning Nonlinear Dynamics with Unknown Spatially Heterogeneous Parameters from Sparse Trajectories](../../ai/research/arxiv-2612-18711.md) ([Source](https://arxiv.org/abs/2612.18711)) - `ai/research`
-1315. [Probing clinical decisions of large language models with adaptive triplet comparisons](../../ai/research/arxiv-2612-21334.md) ([Source](https://arxiv.org/abs/2612.21334)) - `ai/research`
-1316. [Beyond Teacher Preference: Adapting On-Policy Distillation to Student Capability](../../ai/research/arxiv-2612-21617.md) ([Source](https://arxiv.org/abs/2612.21617)) - `ai/research`
-1317. [Towards Empathetic AI: MITI-Guided Evaluation of Large Language Models for Motivational Interviewing](../../ai/research/arxiv-2612-19552.md) ([Source](https://arxiv.org/abs/2612.19552)) - `ai/research`
-1318. [Language Models Monitor but Avoid Epistemic Uncertainty Mediated by Instruction](../../ai/research/arxiv-2612-18362.md) ([Source](https://arxiv.org/abs/2612.18362)) - `ai/research`
-1319. [DPRM: A Plug-in Doob h transform-induced Token-Ordering Module for Discrete Diffusion Models](../../ai/research/arxiv-2604-24357.md) ([Source](https://arxiv.org/abs/2604.24357)) - `ai/research`
-1320. [The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research](../../ai/research/arxiv-2612-19727.md) ([Source](https://arxiv.org/abs/2612.19727)) - `ai/research`
-1321. [Photometric Stereo Prior Boosted Sparse Multi-View Stereo](../../ai/research/arxiv-2612-18683.md) ([Source](https://arxiv.org/abs/2612.18683)) - `ai/research`
-1322. [Poisoned Keys or Erased Weights? Gradient-Free Auditing of LLM Unlearning](../../ai/research/arxiv-2612-18595.md) ([Source](https://arxiv.org/abs/2612.18595)) - `ai/research`
-1323. [ReasonCast: Towards Explainable Time Series Forecasting with Reasoning](../../ai/research/arxiv-2608-01875.md) ([Source](https://arxiv.org/abs/2608.01875)) - `ai/research`
-1324. [IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection](../../ai/research/arxiv-2611-37092.md) ([Source](https://arxiv.org/abs/2611.37092)) - `ai/research`
-1325. [NVAlign: Direct-Gradient Optimization for Non-Verbal Control in Continuous Autoregressive Flow Matching Text-to-Speech](../../ai/research/arxiv-2609-31892.md) ([Source](https://arxiv.org/abs/2609.31892)) - `ai/research`
-1326. [EpiCastBench: A Unified Benchmark for Multivariate Epidemic Forecasting](../../ai/research/arxiv-2605-11598.md) ([Source](https://arxiv.org/abs/2605.11598)) - `ai/research`
-1327. [ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving](../../ai/research/arxiv-2612-21567.md) ([Source](https://arxiv.org/abs/2612.21567)) - `ai/research`
-1328. [From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering](../../ai/research/arxiv-2612-18459.md) ([Source](https://arxiv.org/abs/2612.18459)) - `ai/research`
-1329. [Ready, Fire, Aim: Understanding Dependency-Aligned Generation in Diffusion Language Models](../../ai/research/arxiv-2601-22035.md) ([Source](https://arxiv.org/abs/2601.22035)) - `ai/research`
-1330. [TrialDesignBench: Benchmarking Language Models for Phase-I Trial Design Against Clinical Knowledge](../../ai/research/arxiv-2611-12640.md) ([Source](https://arxiv.org/abs/2611.12640)) - `ai/research`
-1331. [Think Before You Locate: Clinical Chain-of-Though Supervision for Sequential Medical Image Grounding](../../ai/research/arxiv-2611-00041.md) ([Source](https://arxiv.org/abs/2611.00041)) - `ai/research`
-1332. [A Unified Reduction for Delayed Online Maximization of Structured Non-Concave Functions](../../ai/research/arxiv-2612-18030.md) ([Source](https://arxiv.org/abs/2612.18030)) - `ai/research`
-1333. [A hybrid approach for expressive numeric and temporal planning with control parameters](../../ai/research/arxiv-2612-20700.md) ([Source](https://arxiv.org/abs/2612.20700)) - `ai/research`
-1334. [The Round Complexity of Exact Sampling with Interval Weights](../../ai/research/arxiv-2612-22215.md) ([Source](https://arxiv.org/abs/2612.22215)) - `ai/research`
-1335. [Unavoidable Error in Forecasting Distributions from Tracked, Unlabeled, and Resampled Particles](../../ai/research/arxiv-2606-07325.md) ([Source](https://arxiv.org/abs/2606.07325)) - `ai/research`
-1336. [From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training](../../ai/research/arxiv-2612-10975.md) ([Source](https://arxiv.org/abs/2612.10975)) - `ai/research`
-1337. [Advanced AI Service Provisioning in O-RAN through LLM Engine Integration](../../ai/research/arxiv-2605-23809.md) ([Source](https://arxiv.org/abs/2605.23809)) - `ai/research`
-1338. [Importance is not influence: separating what matters from what is favourable in explainable AI](../../ai/research/arxiv-2612-21883.md) ([Source](https://arxiv.org/abs/2612.21883)) - `ai/research`
-1339. [Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models](../../ai/research/arxiv-2612-18710.md) ([Source](https://arxiv.org/abs/2612.18710)) - `ai/research`
-1340. ["I Know My Method, but Not How to Show It": Human-AI Collaborative Progressive Intent Specification for Methodology Figure Authoring](../../ai/research/arxiv-2612-18193.md) ([Source](https://arxiv.org/abs/2612.18193)) - `ai/research`
-1341. [REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation](../../ai/research/arxiv-2612-19192.md) ([Source](https://arxiv.org/abs/2612.19192)) - `ai/research`
-1342. [Attention-based Multi-Anchor Direct-Path Detection for Robust TDoA Localization](../../ai/research/arxiv-2612-17427.md) ([Source](https://arxiv.org/abs/2612.17427)) - `ai/research`
-1343. [AQKA: Active Quantum Kernel Acquisition Under a Shot Budget](../../ai/research/arxiv-2605-14672.md) ([Source](https://arxiv.org/abs/2605.14672)) - `ai/research`
-1344. [FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions](../../ai/research/arxiv-2612-15683.md) ([Source](https://arxiv.org/abs/2612.15683)) - `ai/research`
-1345. [Millrace: Efficient Pipelined Training for Speculative Decoding](../../ai/research/arxiv-2612-17468.md) ([Source](https://arxiv.org/abs/2612.17468)) - `ai/research`
-1346. [FedVLMBench: Benchmarking Federated Fine-Tuning of Vision-Language Models](../../ai/research/arxiv-2506-09638.md) ([Source](https://arxiv.org/abs/2506.09638)) - `ai/research`
-1347. [Contact-Aware Neural Reduced Dynamics for Robot Policy Learning](../../ai/research/arxiv-2612-21354.md) ([Source](https://arxiv.org/abs/2612.21354)) - `ai/research`
-1348. [BIAS-LL: Understanding Bias in Legal Natural Language Processing](../../ai/research/arxiv-2612-17473.md) ([Source](https://arxiv.org/abs/2612.17473)) - `ai/research`
-1349. [Comparative Analysis of 3D Convolutional and 2.5D Slice-Conditioned U-Net Architectures for MRI Super-Resolution via Elucidated Diffusion Models](../../ai/research/arxiv-2603-14667.md) ([Source](https://arxiv.org/abs/2603.14667)) - `ai/research`
-1350. [Revisiting Quantum Autoencoders: How Close Do Trained Circuits Get to the Compression Limit?](../../ai/research/arxiv-2612-18274.md) ([Source](https://arxiv.org/abs/2612.18274)) - `ai/research`
-1351. [Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics](../../ai/research/arxiv-2611-38669.md) ([Source](https://arxiv.org/abs/2611.38669)) - `ai/research`
-1352. [PHISHREV+: Correcting False Alarms of Machine Learning Phishing Detectors through Post-Hoc Defeasible Reasoning](../../ai/research/arxiv-2611-09273.md) ([Source](https://arxiv.org/abs/2611.09273)) - `ai/research`
-1353. [First Try Matters: Revisiting the Role of Reflection in Reasoning Models](../../ai/research/arxiv-2510-08308.md) ([Source](https://arxiv.org/abs/2510.08308)) - `ai/research`
-1354. [Accelerated sampling using position-adaptive Langevin dynamics](../../ai/research/arxiv-2606-26881.md) ([Source](https://arxiv.org/abs/2606.26881)) - `ai/research`
-1355. [Efficient Reward Manipulation Attacks against GRPO under RLVR](../../ai/research/arxiv-2612-21403.md) ([Source](https://arxiv.org/abs/2612.21403)) - `ai/research`
-1356. [MultiZenoTravel: a Tunable Benchmark for Multi-Objective Planning with Known Pareto Front](../../ai/research/arxiv-2304-14659.md) ([Source](https://arxiv.org/abs/2304.14659)) - `ai/research`
-1357. [Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models](../../ai/research/arxiv-2612-18449.md) ([Source](https://arxiv.org/abs/2612.18449)) - `ai/research`
-1358. [One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](../../ai/research/arxiv-2607-18724.md) ([Source](https://arxiv.org/abs/2607.18724)) - `ai/research`
-1359. [Auditable vision language model consensus for citywide property condition monitoring](../../ai/research/arxiv-2612-19513.md) ([Source](https://arxiv.org/abs/2612.19513)) - `ai/research`
-1360. [Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports](../../ai/research/arxiv-2612-17425.md) ([Source](https://arxiv.org/abs/2612.17425)) - `ai/research`
-1361. [Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization](../../ai/research/arxiv-2612-18971.md) ([Source](https://arxiv.org/abs/2612.18971)) - `ai/research`
-1362. [Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures](../../ai/research/arxiv-2612-17771.md) ([Source](https://arxiv.org/abs/2612.17771)) - `ai/research`
-1363. [Emergently Misaligned Language Models Show Behavioral Self-Awareness That Shifts With Subsequent Realignment](../../ai/research/arxiv-2602-14777.md) ([Source](https://arxiv.org/abs/2602.14777)) - `ai/research`
-1364. [AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding](../../ai/research/arxiv-2612-16158.md) ([Source](https://arxiv.org/abs/2612.16158)) - `ai/research`
-1365. [LLM-SoccerArena: Benchmarking LLMs on Real-World Predictions in Sports](../../ai/research/arxiv-2607-24573.md) ([Source](https://arxiv.org/abs/2607.24573)) - `ai/research`
-1366. [RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality](../../ai/research/arxiv-2612-17794.md) ([Source](https://arxiv.org/abs/2612.17794)) - `ai/research`
-1367. [Same-Meaning Marker Redraws and Image Transformations in Mammography Classifiers: An Exploratory Paired Audit on CBIS-DDSM](../../ai/research/arxiv-2612-21220.md) ([Source](https://arxiv.org/abs/2612.21220)) - `ai/research`
-1368. [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](../../ai/agents/arxiv-2612-25152.md) ([Source](https://arxiv.org/abs/2612.25152)) - `ai/agents`
-1369. [Calibrating Agentic LLMs for Clinical Prediction](../../ai/rag/arxiv-2612-25160.md) ([Source](https://arxiv.org/abs/2612.25160)) - `ai/rag`
-1370. [Does Performance on Educational Tasks Depend on LLMs' Math Ability?](../../ai/research/arxiv-2612-25177.md) ([Source](https://arxiv.org/abs/2612.25177)) - `ai/research`
-1371. [A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](../../ai/rag/arxiv-2612-25198.md) ([Source](https://arxiv.org/abs/2612.25198)) - `ai/rag`
-1372. [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](../../ai/agents/arxiv-2612-25217.md) ([Source](https://arxiv.org/abs/2612.25217)) - `ai/agents`
-1373. [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](../../ai/agents/arxiv-2612-25247.md) ([Source](https://arxiv.org/abs/2612.25247)) - `ai/agents`
-1374. [RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams](../../ai/rag/arxiv-2612-25282.md) ([Source](https://arxiv.org/abs/2612.25282)) - `ai/rag`
-1375. [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](../../ai/agents/arxiv-2612-25352.md) ([Source](https://arxiv.org/abs/2612.25352)) - `ai/agents`
-1376. [Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views](../../ai/rag/arxiv-2612-25357.md) ([Source](https://arxiv.org/abs/2612.25357)) - `ai/rag`
-1377. [Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations](../../ai/research/arxiv-2612-25373.md) ([Source](https://arxiv.org/abs/2612.25373)) - `ai/research`
-1378. [Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research](../../ai/agents/arxiv-2612-25399.md) ([Source](https://arxiv.org/abs/2612.25399)) - `ai/agents`
-1379. [CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory](../../ai/rag/arxiv-2612-25402.md) ([Source](https://arxiv.org/abs/2612.25402)) - `ai/rag`
-1380. [Towards Pretraining and Scaling Pure Boolean Language Models](../../ai/research/arxiv-2612-25444.md) ([Source](https://arxiv.org/abs/2612.25444)) - `ai/research`
-1381. [Learning Latent Specifications from Structural Peers](../../ai/agents/arxiv-2612-25449.md) ([Source](https://arxiv.org/abs/2612.25449)) - `ai/agents`
-1382. [When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules](../../ai/research/arxiv-2612-25463.md) ([Source](https://arxiv.org/abs/2612.25463)) - `ai/research`
-1383. [Can LLMs Plan Without PDDL Post-Training?](../../ai/rag/arxiv-2612-25471.md) ([Source](https://arxiv.org/abs/2612.25471)) - `ai/rag`
-1384. [Model Specializer: An Agentic System to Democratize LLM Fine-Tuning](../../ai/rag/arxiv-2612-25603.md) ([Source](https://arxiv.org/abs/2612.25603)) - `ai/rag`
-1385. [Aligning scientific language-model agents at methodological decision points](../../ai/agents/arxiv-2612-25625.md) ([Source](https://arxiv.org/abs/2612.25625)) - `ai/agents`
-1386. [FEAL: The First Exam for Agentic Laboratories](../../ai/agents/arxiv-2612-25628.md) ([Source](https://arxiv.org/abs/2612.25628)) - `ai/agents`
-1387. [AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models](../../ai/agents/arxiv-2612-25630.md) ([Source](https://arxiv.org/abs/2612.25630)) - `ai/agents`
-1388. [Apriel Agent Preview: Efficient Post-Training for Enterprise Agents](../../ai/agents/arxiv-2612-25636.md) ([Source](https://arxiv.org/abs/2612.25636)) - `ai/agents`
-1389. [FormalTraffic: Formalizing the Fundamentals of Traffic Flow Theory](../../ai/rag/arxiv-2612-25641.md) ([Source](https://arxiv.org/abs/2612.25641)) - `ai/rag`
-1390. [NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](../../ai/agents/arxiv-2612-25663.md) ([Source](https://arxiv.org/abs/2612.25663)) - `ai/agents`
-1391. [An evidence-traceable knowledge graph of dengue research cases](../../ai/rag/arxiv-2612-25748.md) ([Source](https://arxiv.org/abs/2612.25748)) - `ai/rag`
-1392. [What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour](../../ai/research/arxiv-2612-25787.md) ([Source](https://arxiv.org/abs/2612.25787)) - `ai/research`
-1393. [CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](../../ai/research/arxiv-2612-25814.md) ([Source](https://arxiv.org/abs/2612.25814)) - `ai/research`
-1394. [Recovering Tool Caches from Mutable Contexts via Projection Steering](../../ai/agents/arxiv-2612-25827.md) ([Source](https://arxiv.org/abs/2612.25827)) - `ai/agents`
-1395. [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](../../ai/rag/arxiv-2612-25837.md) ([Source](https://arxiv.org/abs/2612.25837)) - `ai/rag`
-1396. [Autonomy Levels of AI in Business Operations](../../ai/research/arxiv-2612-25861.md) ([Source](https://arxiv.org/abs/2612.25861)) - `ai/research`
-1397. [C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing](../../ai/rag/arxiv-2612-25888.md) ([Source](https://arxiv.org/abs/2612.25888)) - `ai/rag`
-1398. [Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring](../../ai/rag/arxiv-2612-25928.md) ([Source](https://arxiv.org/abs/2612.25928)) - `ai/rag`
-1399. [The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI](../../ai/agents/arxiv-2612-26007.md) ([Source](https://arxiv.org/abs/2612.26007)) - `ai/agents`
-1400. [LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation](../../ai/agents/arxiv-2612-26010.md) ([Source](https://arxiv.org/abs/2612.26010)) - `ai/agents`
-1401. [ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems](../../ai/agents/arxiv-2612-26013.md) ([Source](https://arxiv.org/abs/2612.26013)) - `ai/agents`
+1111. [$\Sigma$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration](../../ai/research/arxiv-2612-18396.md) ([Source](https://arxiv.org/abs/2612.18396)) - `ai/research`
+1112. [FAU CAAI at FathomNetCLEF 2026: Multi-Architecture Ensembling with Distribution-Aware Test-Time Augmentation](../../ai/research/arxiv-2612-17893.md) ([Source](https://arxiv.org/abs/2612.17893)) - `ai/research`
+1113. [GIRL-DETR: Gradient-Isolated Reinforcement Learning for Video Moment Retrieval](../../ai/research/arxiv-2606-00775.md) ([Source](https://arxiv.org/abs/2606.00775)) - `ai/research`
+1114. [GC-MoE K3: Scheduling the Full MoE Sublayer for the Kimi K3 Family](../../ai/research/arxiv-2611-30542.md) ([Source](https://arxiv.org/abs/2611.30542)) - `ai/research`
+1115. [Decodable Semantics, Divergent Decisions: Plural Homogeneity in Language Models](../../ai/research/arxiv-2612-19300.md) ([Source](https://arxiv.org/abs/2612.19300)) - `ai/research`
+1116. [SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding](../../ai/research/arxiv-2612-20127.md) ([Source](https://arxiv.org/abs/2612.20127)) - `ai/research`
+1117. [CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs](../../ai/research/arxiv-2612-18838.md) ([Source](https://arxiv.org/abs/2612.18838)) - `ai/research`
+1118. [Breaking Chains with Trees: Model-Parallel Deep Learning with $\mathcal{O}(\log N)$ Time Complexity](../../ai/research/arxiv-2606-21497.md) ([Source](https://arxiv.org/abs/2606.21497)) - `ai/research`
+1119. [CuBAS: Curvature-Based Adaptive Sampling](../../ai/research/arxiv-2607-03145.md) ([Source](https://arxiv.org/abs/2607.03145)) - `ai/research`
+1120. [TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models](../../ai/research/arxiv-2612-26137.md) ([Source](https://arxiv.org/abs/2612.26137)) - `ai/research`
+1121. [Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding](../../ai/research/arxiv-2612-18853.md) ([Source](https://arxiv.org/abs/2612.18853)) - `ai/research`
+1122. [Anchoring VAE Fine-Tuning to Its Latent Diffusion Prior](../../ai/research/arxiv-2611-31651.md) ([Source](https://arxiv.org/abs/2611.31651)) - `ai/research`
+1123. [Online Task Adaptation through Learned Local Plasticity](../../ai/research/arxiv-2609-29281.md) ([Source](https://arxiv.org/abs/2609.29281)) - `ai/research`
+1124. [Model Predictive Path Integral PID Control for Learning-Based Path Following](../../ai/research/arxiv-2603-29499.md) ([Source](https://arxiv.org/abs/2603.29499)) - `ai/research`
+1125. [GOAT: Learning Geometry-Guided Mapping via Optimal Transport for Fast Adsorption Configuration Identification](../../ai/research/arxiv-2612-18044.md) ([Source](https://arxiv.org/abs/2612.18044)) - `ai/research`
+1126. [When Replay Misranks Vulnerability Patching Rules: A Game-Theoretic Analysis of Attacker Response](../../ai/research/arxiv-2508-00478.md) ([Source](https://arxiv.org/abs/2508.00478)) - `ai/research`
+1127. [A Posteriori Error Analysis for Decoupled Neural Approximations of Fully Coupled FBSDEs with Control Mismatch](../../ai/research/arxiv-2606-29474.md) ([Source](https://arxiv.org/abs/2606.29474)) - `ai/research`
+1128. [Language Models Demand New Computer Science](../../ai/research/arxiv-2612-17472.md) ([Source](https://arxiv.org/abs/2612.17472)) - `ai/research`
+1129. [Planning with Horn Inclusions under Coherence Update Semantics in DL-Lite (Extended Version)](../../ai/research/arxiv-2612-17000.md) ([Source](https://arxiv.org/abs/2612.17000)) - `ai/research`
+1130. [Thermodynamic Approach and Saddle-Dominated Capacity of the LSE Dense Associative Memory](../../ai/research/arxiv-2612-18354.md) ([Source](https://arxiv.org/abs/2612.18354)) - `ai/research`
+1131. [Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps](../../ai/research/arxiv-2612-18631.md) ([Source](https://arxiv.org/abs/2612.18631)) - `ai/research`
+1132. [Detection Is Not Enough: Targeted Retries Break Correct Answers](../../ai/research/arxiv-2610-30200.md) ([Source](https://arxiv.org/abs/2610.30200)) - `ai/research`
+1133. [Variational Consensus Monte Carlo for Bayesian Mixture](../../ai/research/arxiv-2606-19643.md) ([Source](https://arxiv.org/abs/2606.19643)) - `ai/research`
+1134. [cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction](../../ai/research/arxiv-2612-18908.md) ([Source](https://arxiv.org/abs/2612.18908)) - `ai/research`
+1135. [DiffuSchEd: Encoder-only Diffusion for Job Shop Scheduling in Latent Solution Space](../../ai/research/arxiv-2612-26156.md) ([Source](https://arxiv.org/abs/2612.26156)) - `ai/research`
+1136. [DiffScore: Text Evaluation Beyond Autoregressive Likelihood](../../ai/research/arxiv-2605-11601.md) ([Source](https://arxiv.org/abs/2605.11601)) - `ai/research`
+1137. [Physics-Informed Learning for Quadrotor Dynamics](../../ai/research/arxiv-2612-19549.md) ([Source](https://arxiv.org/abs/2612.19549)) - `ai/research`
+1138. [DeepPCB: Can AI Models Function as Practical PCB Co-Designers?](../../ai/research/arxiv-2612-22897.md) ([Source](https://arxiv.org/abs/2612.22897)) - `ai/research`
+1139. [Beyond Multiple Proxies: Bivariate Latent Causal Discovery from Mixed Data](../../ai/research/arxiv-2612-18746.md) ([Source](https://arxiv.org/abs/2612.18746)) - `ai/research`
+1140. [We Told It Not to Trust Itself, and It Did Anyway: Models Follow What Is Served Over What Is Written](../../ai/research/arxiv-2612-25252.md) ([Source](https://arxiv.org/abs/2612.25252)) - `ai/research`
+1141. [QCeNN-Laya: Towards Quantum-Native Decision Intelligence](../../ai/research/arxiv-2612-17792.md) ([Source](https://arxiv.org/abs/2612.17792)) - `ai/research`
+1142. [Reachability Across the NL/PL Boundary: A Taxonomy-Driven Dataflow Model for LLM-Integrated Applications](../../ai/research/arxiv-2603-28345.md) ([Source](https://arxiv.org/abs/2603.28345)) - `ai/research`
+1143. [GAMBIT: Co-evolutionary Multi-turn Red Teaming of Large Language Models against a Utility-Gated Adaptive Defender](../../ai/research/arxiv-2612-19199.md) ([Source](https://arxiv.org/abs/2612.19199)) - `ai/research`
+1144. [Haemorrhagic Transformation Segmentation Under Multicentre Heterogeneity in the ESCAPE-NA1 Trial](../../ai/research/arxiv-2612-19203.md) ([Source](https://arxiv.org/abs/2612.19203)) - `ai/research`
+1145. [SPIFFY-MCMC: Speed-Partitioned InFerence with Fidelity laYers for MCMC](../../ai/research/arxiv-2612-17898.md) ([Source](https://arxiv.org/abs/2612.17898)) - `ai/research`
+1146. [First Try Matters: Revisiting the Role of Reflection in Reasoning Models](../../ai/research/arxiv-2510-08308.md) ([Source](https://arxiv.org/abs/2510.08308)) - `ai/research`
+1147. [Revision-Ready Memory: What a Note Must Keep So That a Changed Premise Can Be Recomputed](../../ai/research/arxiv-2612-16362.md) ([Source](https://arxiv.org/abs/2612.16362)) - `ai/research`
+1148. [Physics-Informed Inference of Ideological Distribution Dynamics in U.S. Legislatures](../../ai/research/arxiv-2612-17459.md) ([Source](https://arxiv.org/abs/2612.17459)) - `ai/research`
+1149. [Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation](../../ai/research/arxiv-2612-19667.md) ([Source](https://arxiv.org/abs/2612.19667)) - `ai/research`
+1150. [ScaleMore: Scaling Object Motion Representations for Robotic Manipulation](../../ai/research/arxiv-2612-22658.md) ([Source](https://arxiv.org/abs/2612.22658)) - `ai/research`
+1151. [From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training](../../ai/research/arxiv-2612-10975.md) ([Source](https://arxiv.org/abs/2612.10975)) - `ai/research`
+1152. [Best Arm Identification with Biased Contexts](../../ai/research/arxiv-2612-18944.md) ([Source](https://arxiv.org/abs/2612.18944)) - `ai/research`
+1153. [Poisoned Keys or Erased Weights? Gradient-Free Auditing of LLM Unlearning](../../ai/research/arxiv-2612-18595.md) ([Source](https://arxiv.org/abs/2612.18595)) - `ai/research`
+1154. [Enhancing Zero-Shot Intention Decoding by Focusing on the Speech Planning Phase](../../ai/research/arxiv-2612-21563.md) ([Source](https://arxiv.org/abs/2612.21563)) - `ai/research`
+1155. [RhetoriFact: Dissociating Truth Discrimination from Equivalence Recognition in Evidence-Grounded LLM Judges](../../ai/research/arxiv-2612-20370.md) ([Source](https://arxiv.org/abs/2612.20370)) - `ai/research`
+1156. [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](../../ai/research/arxiv-2612-27231.md) ([Source](https://arxiv.org/abs/2612.27231)) - `ai/research`
+1157. [Fault-tolerant foundation models](../../ai/research/arxiv-2610-10311.md) ([Source](https://arxiv.org/abs/2610.10311)) - `ai/research`
+1158. [MaLaCo: Masked Latent Completion for Efficient Generative Recommendation](../../ai/research/arxiv-2612-17464.md) ([Source](https://arxiv.org/abs/2612.17464)) - `ai/research`
+1159. [Generative Artificial Intelligence](../../ai/research/arxiv-2612-26960.md) ([Source](https://arxiv.org/abs/2612.26960)) - `ai/research`
+1160. [B-PAC: Training Ten Million Logic Gates Without Real Numbers](../../ai/research/arxiv-2612-23184.md) ([Source](https://arxiv.org/abs/2612.23184)) - `ai/research`
+1161. [LLM-SoccerArena: Benchmarking LLMs on Real-World Predictions in Sports](../../ai/research/arxiv-2607-24573.md) ([Source](https://arxiv.org/abs/2607.24573)) - `ai/research`
+1162. [SolarFilNet-V4: An Efficient Multi-Scale Transformer with Curvilinear Strip Convolutions for Full-Disk Solar Filament Segmentation](../../ai/research/arxiv-2611-32193.md) ([Source](https://arxiv.org/abs/2611.32193)) - `ai/research`
+1163. [Pin Once, Swap Light: Subspace-Aligned Centroid-Residual Training for Efficient Ultra-LoRA Serving](../../ai/research/arxiv-2608-03579.md) ([Source](https://arxiv.org/abs/2608.03579)) - `ai/research`
+1164. [Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability](../../ai/research/arxiv-2612-26537.md) ([Source](https://arxiv.org/abs/2612.26537)) - `ai/research`
+1165. [MF-EDA: Joining Membership Functions to Adapt the Number of Distributions in Gaussian EDAs](../../ai/research/arxiv-2611-30436.md) ([Source](https://arxiv.org/abs/2611.30436)) - `ai/research`
+1166. [From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review](../../ai/research/arxiv-2612-25241.md) ([Source](https://arxiv.org/abs/2612.25241)) - `ai/research`
+1167. [Two-Stage Manifold Condensation and Re-Expansion: A Geometric Account of Emergence in Pre-Training](../../ai/research/arxiv-2612-17911.md) ([Source](https://arxiv.org/abs/2612.17911)) - `ai/research`
+1168. [SmartHomeSecure: Automated Detection and Repair of Smart Home Configuration Errors Using Large Language Models](../../ai/research/arxiv-2607-06748.md) ([Source](https://arxiv.org/abs/2607.06748)) - `ai/research`
+1169. [SN-EDA: Skew-Normal Estimation of Distribution Algorithms](../../ai/research/arxiv-2611-26938.md) ([Source](https://arxiv.org/abs/2611.26938)) - `ai/research`
+1170. [FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference](../../ai/research/arxiv-2612-17470.md) ([Source](https://arxiv.org/abs/2612.17470)) - `ai/research`
+1171. [Beyond performance: selecting fit-for-purpose large language models for materials research](../../ai/research/arxiv-2612-17370.md) ([Source](https://arxiv.org/abs/2612.17370)) - `ai/research`
+1172. [MVHOI: Bridge Multi-view Condition to Complex Human-Object Interaction Video Reenactment via 3D Foundation Model](../../ai/research/arxiv-2603-14686.md) ([Source](https://arxiv.org/abs/2603.14686)) - `ai/research`
+1173. [Active Listening: Learning to Move for Embodied Target Speech Extraction](../../ai/research/arxiv-2612-18140.md) ([Source](https://arxiv.org/abs/2612.18140)) - `ai/research`
+1174. [Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies](../../ai/research/arxiv-2612-19947.md) ([Source](https://arxiv.org/abs/2612.19947)) - `ai/research`
+1175. [Diagnosing and Mitigating Context-Induced Failures in Personal Object Recognition with Vision-Language Models](../../ai/research/arxiv-2612-21065.md) ([Source](https://arxiv.org/abs/2612.21065)) - `ai/research`
+1176. [Large Distant Gradients Need Not Be Reliable: reliability-weighted credit assignment for long-horizon autoregressive forecasting](../../ai/research/arxiv-2609-12890.md) ([Source](https://arxiv.org/abs/2609.12890)) - `ai/research`
+1177. [SPEA2$^+$: Improved Density Estimation in SPEA2 with Provable Runtime Guarantees](../../ai/research/arxiv-2606-12382.md) ([Source](https://arxiv.org/abs/2606.12382)) - `ai/research`
+1178. [Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy](../../ai/research/arxiv-2612-18742.md) ([Source](https://arxiv.org/abs/2612.18742)) - `ai/research`
+1179. [Causal Bayesian Optimization with Mechanism-Adaptive Kernel Ensembles](../../ai/research/arxiv-2612-21483.md) ([Source](https://arxiv.org/abs/2612.21483)) - `ai/research`
+1180. [Acquisition-Consistent Evidence Assessment for Local Findings in Sparse-View Computed Tomography](../../ai/research/arxiv-2612-19146.md) ([Source](https://arxiv.org/abs/2612.19146)) - `ai/research`
+1181. [Characterizing Native-Language Variation in Learner English Representations](../../ai/research/arxiv-2612-18590.md) ([Source](https://arxiv.org/abs/2612.18590)) - `ai/research`
+1182. [Advanced AI Service Provisioning in O-RAN through LLM Engine Integration](../../ai/research/arxiv-2605-23809.md) ([Source](https://arxiv.org/abs/2605.23809)) - `ai/research`
+1183. [Light the Corners: Slot-Memories Control Information Highways over Loops](../../ai/research/arxiv-2612-19736.md) ([Source](https://arxiv.org/abs/2612.19736)) - `ai/research`
+1184. [Synthetic Physics as Supervision: Learning Real-World Physical Reasoning in Vision-Language Models](../../ai/research/arxiv-2612-19218.md) ([Source](https://arxiv.org/abs/2612.19218)) - `ai/research`
+1185. [Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations](../../ai/research/arxiv-2612-27099.md) ([Source](https://arxiv.org/abs/2612.27099)) - `ai/research`
+1186. [Tanawpamana: Benchmarking Vision-Language Models on Philippine Cultural Heritage Sites](../../ai/research/arxiv-2610-17596.md) ([Source](https://arxiv.org/abs/2610.17596)) - `ai/research`
+1187. [Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization](../../ai/research/arxiv-2612-21533.md) ([Source](https://arxiv.org/abs/2612.21533)) - `ai/research`
+1188. [Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures](../../ai/research/arxiv-2612-17576.md) ([Source](https://arxiv.org/abs/2612.17576)) - `ai/research`
+1189. [Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease](../../ai/research/arxiv-2612-18360.md) ([Source](https://arxiv.org/abs/2612.18360)) - `ai/research`
+1190. [Calibrating the weight of normal and abnormal findings in radiology report evaluation](../../ai/research/arxiv-2612-18376.md) ([Source](https://arxiv.org/abs/2612.18376)) - `ai/research`
+1191. [LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback](../../ai/research/arxiv-2612-22787.md) ([Source](https://arxiv.org/abs/2612.22787)) - `ai/research`
+1192. [Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening](../../ai/research/arxiv-2612-15285.md) ([Source](https://arxiv.org/abs/2612.15285)) - `ai/research`
+1193. [Chain-of-Thought Reliance does not Guarantee Monitorability](../../ai/research/arxiv-2612-22997.md) ([Source](https://arxiv.org/abs/2612.22997)) - `ai/research`
+1194. [Turning Actions Against Policies: Adversarial 3D Objects for Vision-Language-Action Models](../../ai/research/arxiv-2612-21649.md) ([Source](https://arxiv.org/abs/2612.21649)) - `ai/research`
+1195. [Navigating the Tropics with a Certificate: Sustainable-Rate Shields for Max-Plus Reinforcement Learning](../../ai/research/arxiv-2612-19992.md) ([Source](https://arxiv.org/abs/2612.19992)) - `ai/research`
+1196. [MERGE: Learning Multidimensional Generative Rewards for Emotional Support Conversations](../../ai/research/arxiv-2612-18013.md) ([Source](https://arxiv.org/abs/2612.18013)) - `ai/research`
+1197. [Domain Adaptation and Uncertainty-Aware Damage Localization and Severity Estimation of Structures](../../ai/research/arxiv-2612-18381.md) ([Source](https://arxiv.org/abs/2612.18381)) - `ai/research`
+1198. [Few-Shot Cross-Subject Intracortical Speech Decoding Using the Shared Response Model](../../ai/research/arxiv-2612-21595.md) ([Source](https://arxiv.org/abs/2612.21595)) - `ai/research`
+1199. [Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models](../../ai/research/arxiv-2612-17909.md) ([Source](https://arxiv.org/abs/2612.17909)) - `ai/research`
+1200. [Risk-Sensitive Bayesian Optimization with Unknown Random Covariates](../../ai/research/arxiv-2612-19606.md) ([Source](https://arxiv.org/abs/2612.19606)) - `ai/research`
+1201. [End-to-End Analysis of Charge Stability Diagrams with Transformers](../../ai/research/arxiv-2508-15710.md) ([Source](https://arxiv.org/abs/2508.15710)) - `ai/research`
+1202. [Runtime Analysis for the NSGA-II: Proving, Quantifying, and Explaining the Inefficiency For Many Objectives](../../ai/research/arxiv-2211-13084.md) ([Source](https://arxiv.org/abs/2211.13084)) - `ai/research`
+1203. [Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models](../../ai/research/arxiv-2607-14552.md) ([Source](https://arxiv.org/abs/2607.14552)) - `ai/research`
+1204. [Beyond Accuracy: A Geometric Stability Analysis of Large Language Models in Chess Evaluation](../../ai/research/arxiv-2512-15033.md) ([Source](https://arxiv.org/abs/2512.15033)) - `ai/research`
+1205. [ASTA: Answer and Step-Trajectory Alignment for Multimodal Reasoning Data Curation](../../ai/research/arxiv-2605-13130.md) ([Source](https://arxiv.org/abs/2605.13130)) - `ai/research`
+1206. [Context Bounded Plans for Hierarchical Task Networks](../../ai/research/arxiv-2612-19684.md) ([Source](https://arxiv.org/abs/2612.19684)) - `ai/research`
+1207. [CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP](../../ai/research/arxiv-2612-18101.md) ([Source](https://arxiv.org/abs/2612.18101)) - `ai/research`
+1208. [CatalytOne: A Graph-Language Multimodal Model for Catalytic Materials](../../ai/research/arxiv-2612-20583.md) ([Source](https://arxiv.org/abs/2612.20583)) - `ai/research`
+1209. [Inverse Student Simulation for Validating Structured Student-State Representations](../../ai/research/arxiv-2612-17374.md) ([Source](https://arxiv.org/abs/2612.17374)) - `ai/research`
+1210. [Self-Awareness in Frontier Language Models](../../ai/research/arxiv-2612-18003.md) ([Source](https://arxiv.org/abs/2612.18003)) - `ai/research`
+1211. [Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models](../../ai/research/arxiv-2612-18807.md) ([Source](https://arxiv.org/abs/2612.18807)) - `ai/research`
+1212. [Adaptive Supervision Helps Tiny Recursive Models Learn Better](../../ai/research/arxiv-2612-19383.md) ([Source](https://arxiv.org/abs/2612.19383)) - `ai/research`
+1213. [ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization](../../ai/research/arxiv-2612-19368.md) ([Source](https://arxiv.org/abs/2612.19368)) - `ai/research`
+1214. [Act to See: Evolving Articulated Memory for Vision-Language Manipulation](../../ai/research/arxiv-2612-27082.md) ([Source](https://arxiv.org/abs/2612.27082)) - `ai/research`
+1215. [RobotDLSS: Sim-to-Real Rendering from Reference Images](../../ai/research/arxiv-2612-14021.md) ([Source](https://arxiv.org/abs/2612.14021)) - `ai/research`
+1216. [Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible](../../ai/research/arxiv-2612-25166.md) ([Source](https://arxiv.org/abs/2612.25166)) - `ai/research`
+1217. [BIAS-LL: Understanding Bias in Legal Natural Language Processing](../../ai/research/arxiv-2612-17473.md) ([Source](https://arxiv.org/abs/2612.17473)) - `ai/research`
+1218. [Mamba-3D as Masked Autoencoders for Accurate and Data-Efficient Analysis of Medical Ultrasound Videos](../../ai/research/arxiv-2503-20258.md) ([Source](https://arxiv.org/abs/2503.20258)) - `ai/research`
+1219. [Extreme Omnimodal Video Token Reduction via State-Space Scanning](../../ai/research/arxiv-2612-19130.md) ([Source](https://arxiv.org/abs/2612.19130)) - `ai/research`
+1220. [The Round Complexity of Exact Sampling with Interval Weights](../../ai/research/arxiv-2612-22215.md) ([Source](https://arxiv.org/abs/2612.22215)) - `ai/research`
+1221. [How Do Novice Describers Edit AI Drafts in Audio Description Authoring? Editing Patterns, Effort, and Challenges](../../ai/research/arxiv-2605-05348.md) ([Source](https://arxiv.org/abs/2605.05348)) - `ai/research`
+1222. [TFM as Policy: Learning to Act in Context with Tabular Foundation Models](../../ai/research/arxiv-2612-21758.md) ([Source](https://arxiv.org/abs/2612.21758)) - `ai/research`
+1223. [Where Is the Bird? A Benchmark for Camouflaged Bird Detection in Ecological Conservation](../../ai/research/arxiv-2612-09283.md) ([Source](https://arxiv.org/abs/2612.09283)) - `ai/research`
+1224. [ConceptAttack: Concept-Wise Optimization for Black-Box Adversarial Attacks on Large Vision-Language Models](../../ai/research/arxiv-2612-21740.md) ([Source](https://arxiv.org/abs/2612.21740)) - `ai/research`
+1225. [In search of a definition of importance: Do attributions capture it?](../../ai/research/arxiv-2612-25620.md) ([Source](https://arxiv.org/abs/2612.25620)) - `ai/research`
+1226. [HalluProbe: Exploiting VLM Hallucinations for Backdoor Detection](../../ai/research/arxiv-2611-19868.md) ([Source](https://arxiv.org/abs/2611.19868)) - `ai/research`
+1227. [Explainability-Guided Diversity for Unsupervised Anomaly Detection Ensembles](../../ai/research/arxiv-2612-21927.md) ([Source](https://arxiv.org/abs/2612.21927)) - `ai/research`
+1228. [Language as a First-Class Citizen in Multimodal Representation Learning](../../ai/research/arxiv-2612-02712.md) ([Source](https://arxiv.org/abs/2612.02712)) - `ai/research`
+1229. [Beyond Block Boundaries: Multi-Block Editing for Diffusion Large Language Models](../../ai/research/arxiv-2607-22663.md) ([Source](https://arxiv.org/abs/2607.22663)) - `ai/research`
+1230. [LesionParse: Learning 3D Lesion Segmentation from Masks and Routine Radiology Reports through Visual Understanding](../../ai/research/arxiv-2612-19815.md) ([Source](https://arxiv.org/abs/2612.19815)) - `ai/research`
+1231. [Joint Language Modeling for In-the-Wild Speech-Scene Generation with Distinct Token Representations](../../ai/research/arxiv-2611-25503.md) ([Source](https://arxiv.org/abs/2611.25503)) - `ai/research`
+1232. [TNI-Seg: Textual Non-Interference for Medical Vision-Language Segmentation under Prompt Interventions (Extended Version)](../../ai/research/arxiv-2612-18370.md) ([Source](https://arxiv.org/abs/2612.18370)) - `ai/research`
+1233. [How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos](../../ai/research/arxiv-2612-25202.md) ([Source](https://arxiv.org/abs/2612.25202)) - `ai/research`
+1234. [SmartIterator: Visual Analytics Workflows for Supervising Unsupervised Data Grouping](../../ai/research/arxiv-2605-28219.md) ([Source](https://arxiv.org/abs/2605.28219)) - `ai/research`
+1235. [Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure](../../ai/research/arxiv-2612-25201.md) ([Source](https://arxiv.org/abs/2612.25201)) - `ai/research`
+1236. [Premise Recovery in Software Design: What Does This Decision Rest On?](../../ai/research/arxiv-2611-21367.md) ([Source](https://arxiv.org/abs/2611.21367)) - `ai/research`
+1237. [DPRM: A Plug-in Doob h transform-induced Token-Ordering Module for Discrete Diffusion Models](../../ai/research/arxiv-2604-24357.md) ([Source](https://arxiv.org/abs/2604.24357)) - `ai/research`
+1238. [HighSchoolBench: Is Your Multimodal LLM Smarter Than a High Schooler?](../../ai/research/arxiv-2612-20086.md) ([Source](https://arxiv.org/abs/2612.20086)) - `ai/research`
+1239. [Generation in the Limit as a Criterion of Scientific Success](../../ai/research/arxiv-2612-20321.md) ([Source](https://arxiv.org/abs/2612.20321)) - `ai/research`
+1240. [CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction](../../ai/research/arxiv-2609-33342.md) ([Source](https://arxiv.org/abs/2609.33342)) - `ai/research`
+1241. [Rethinking Neural Nonlinearity as Gating](../../ai/research/arxiv-2607-03148.md) ([Source](https://arxiv.org/abs/2607.03148)) - `ai/research`
+1242. [AlphaFlowTSE: One-Step Generative Target Speaker Extraction via Conditional AlphaFlow](../../ai/research/arxiv-2603-10701.md) ([Source](https://arxiv.org/abs/2603.10701)) - `ai/research`
+1243. [How Editable Is OOD Generalization? Exploring Beyond Trained Weights](../../ai/research/arxiv-2612-18094.md) ([Source](https://arxiv.org/abs/2612.18094)) - `ai/research`
+1244. [Within Budget: Embedded mmWave Human Pose Estimation](../../ai/research/arxiv-2612-19145.md) ([Source](https://arxiv.org/abs/2612.19145)) - `ai/research`
+1245. [Failure of Correlation Filters in Selecting Contributing Features](../../ai/research/arxiv-2612-18768.md) ([Source](https://arxiv.org/abs/2612.18768)) - `ai/research`
+1246. [Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale](../../ai/research/arxiv-2612-22238.md) ([Source](https://arxiv.org/abs/2612.22238)) - `ai/research`
+1247. [Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment](../../ai/research/arxiv-2611-18372.md) ([Source](https://arxiv.org/abs/2611.18372)) - `ai/research`
+1248. [SituFit: Reasoning about Relative Object Suitability under Task, State, and Relation Changes](../../ai/research/arxiv-2612-18333.md) ([Source](https://arxiv.org/abs/2612.18333)) - `ai/research`
+1249. [CulTURLU: Learning Turkish Culture, Keeping General Skills](../../ai/research/arxiv-2612-25428.md) ([Source](https://arxiv.org/abs/2612.25428)) - `ai/research`
+1250. [Dual-Query Graph Memory Learning (Technical Report)](../../ai/research/arxiv-2612-20080.md) ([Source](https://arxiv.org/abs/2612.20080)) - `ai/research`
+1251. [A Table Is Worth 64 Tokens: Pixel-level Compression for Multi-Table Document Question Answering](../../ai/research/arxiv-2608-26949.md) ([Source](https://arxiv.org/abs/2608.26949)) - `ai/research`
+1252. [Adaptive Target-Charging with Privacy Filters and Individual Accounting](../../ai/research/arxiv-2612-17559.md) ([Source](https://arxiv.org/abs/2612.17559)) - `ai/research`
+1253. [Benchmarking Language Models on Registered Clinical Trial Analyses](../../ai/research/arxiv-2612-18692.md) ([Source](https://arxiv.org/abs/2612.18692)) - `ai/research`
+1254. [HomePeace: A Family-Conflict AI Helper Built on an 8B Model Trained with RL](../../ai/research/arxiv-2612-02335.md) ([Source](https://arxiv.org/abs/2612.02335)) - `ai/research`
+1255. [Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition](../../ai/research/arxiv-2612-18253.md) ([Source](https://arxiv.org/abs/2612.18253)) - `ai/research`
+1256. [SEMix3D: Statistical-Energy Multiscale Mixing for Efficient 3D Medical Image Segmentation](../../ai/research/arxiv-2612-19456.md) ([Source](https://arxiv.org/abs/2612.19456)) - `ai/research`
+1257. [Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation](../../ai/research/arxiv-2609-16937.md) ([Source](https://arxiv.org/abs/2609.16937)) - `ai/research`
+1258. [Forget the Flames: Machine Unlearning for Fire Detection](../../ai/research/arxiv-2612-26524.md) ([Source](https://arxiv.org/abs/2612.26524)) - `ai/research`
+1259. [Verified Automation of Input/Output Logics with Constraints and Norm Preferences](../../ai/research/arxiv-2612-14040.md) ([Source](https://arxiv.org/abs/2612.14040)) - `ai/research`
+1260. [Finding Needles in the Haystack: Long-Tail Data Valuation in Real-Synthetic Mixtures](../../ai/research/arxiv-2511-13640.md) ([Source](https://arxiv.org/abs/2511.13640)) - `ai/research`
+1261. [TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale](../../ai/research/arxiv-2612-25483.md) ([Source](https://arxiv.org/abs/2612.25483)) - `ai/research`
+1262. [From AI Advice to Audit Priority: Evaluating Whether Human Dissent Improves Model-Risk Queues](../../ai/research/arxiv-2612-12663.md) ([Source](https://arxiv.org/abs/2612.12663)) - `ai/research`
+1263. [ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation](../../ai/research/arxiv-2612-18421.md) ([Source](https://arxiv.org/abs/2612.18421)) - `ai/research`
+1264. [Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging](../../ai/research/arxiv-2612-26938.md) ([Source](https://arxiv.org/abs/2612.26938)) - `ai/research`
+1265. [From OWL to Wikibase: Remodelling, Migration and Rule-Based Validation of a Knowledge Graph for Mathematical Models](../../ai/research/arxiv-2612-21995.md) ([Source](https://arxiv.org/abs/2612.21995)) - `ai/research`
+1266. [ForceEdit: Scaling Multi-Turn Image Editing to 1,000 Turns](../../ai/research/arxiv-2612-16323.md) ([Source](https://arxiv.org/abs/2612.16323)) - `ai/research`
+1267. [Label-Free Corrections for Embedding Routers and Decision Models](../../ai/research/arxiv-2612-17661.md) ([Source](https://arxiv.org/abs/2612.17661)) - `ai/research`
+1268. [RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition](../../ai/research/arxiv-2612-17634.md) ([Source](https://arxiv.org/abs/2612.17634)) - `ai/research`
+1269. [RTP: Recall Then Prune for the Recall-Interference Paradox in High-Resolution MLLMs](../../ai/research/arxiv-2612-21645.md) ([Source](https://arxiv.org/abs/2612.21645)) - `ai/research`
+1270. [SpiderNets: Using Vision Models to Predict Human Fear From Aversive Images](../../ai/research/arxiv-2509-04889.md) ([Source](https://arxiv.org/abs/2509.04889)) - `ai/research`
+1271. [Token-Level Evidential Support Is Linearly Decodable from the Residual Stream](../../ai/research/arxiv-2612-18702.md) ([Source](https://arxiv.org/abs/2612.18702)) - `ai/research`
+1272. [What Transfers to an Unseen Benchmark? Lessons in Predicting AI Correctness at PAIEC 2026](../../ai/research/arxiv-2612-21422.md) ([Source](https://arxiv.org/abs/2612.21422)) - `ai/research`
+1273. [ScaleShift: Base-Two Wire Lower Bounds for Threshold Circuits](../../ai/research/arxiv-2612-00239.md) ([Source](https://arxiv.org/abs/2612.00239)) - `ai/research`
+1274. [A Multi-Axis Out-of-Distribution Benchmark for Protein Understanding Tasks](../../ai/research/arxiv-2612-17382.md) ([Source](https://arxiv.org/abs/2612.17382)) - `ai/research`
+1275. [Information at the Boundary of Stochastic \texorpdfstring{$\alpha$}{alpha}-Cascades](../../ai/research/arxiv-2612-26413.md) ([Source](https://arxiv.org/abs/2612.26413)) - `ai/research`
+1276. [FourKoopNet: Learning Reusable Representations of Weather Dynamics with Koopman Evolution](../../ai/research/arxiv-2612-17825.md) ([Source](https://arxiv.org/abs/2612.17825)) - `ai/research`
+1277. [Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts](../../ai/research/arxiv-2611-25191.md) ([Source](https://arxiv.org/abs/2611.25191)) - `ai/research`
+1278. [Probing the Preferences of a Language Model: Integrating Verbal and Behavioral Tests of AI Welfare](../../ai/research/arxiv-2509-07961.md) ([Source](https://arxiv.org/abs/2509.07961)) - `ai/research`
+1279. [APCD: Adaptive Path-Contrastive Decoding for Reliable Large Language Model Generation](../../ai/research/arxiv-2605-09492.md) ([Source](https://arxiv.org/abs/2605.09492)) - `ai/research`
+1280. [Is One Direction Enough? Visual Embedding Rankability for Image Quality Assessment](../../ai/research/arxiv-2612-19151.md) ([Source](https://arxiv.org/abs/2612.19151)) - `ai/research`
+1281. [Multimodal Continual Learning with MLLMs from Multi-scenario Perspectives](../../ai/research/arxiv-2511-18507.md) ([Source](https://arxiv.org/abs/2511.18507)) - `ai/research`
+1282. [Disagreement in, Disagreement Out? Uneven Downstream Effects of Harm Classifier Differences](../../ai/research/arxiv-2612-19448.md) ([Source](https://arxiv.org/abs/2612.19448)) - `ai/research`
+1283. [Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning](../../ai/research/arxiv-2612-17704.md) ([Source](https://arxiv.org/abs/2612.17704)) - `ai/research`
+1284. [GDGFE: Joint Spatial Channel Feature Enhancement for Point Clouds via Geometry Guided Cross Group Interaction](../../ai/research/arxiv-2612-22416.md) ([Source](https://arxiv.org/abs/2612.22416)) - `ai/research`
+1285. [MACE: Memory-Augmented Crop-Disease Evaluation of Frozen Vision-Language Models](../../ai/research/arxiv-2611-28573.md) ([Source](https://arxiv.org/abs/2611.28573)) - `ai/research`
+1286. [EvoVerilog: Large Language Model Assisted Evolution of Verilog Code](../../ai/research/arxiv-2508-13156.md) ([Source](https://arxiv.org/abs/2508.13156)) - `ai/research`
+1287. [Fast-varying Natural Frequencies and Damping Ratio Identification for Linear Time-Varying System](../../ai/research/arxiv-2609-20138.md) ([Source](https://arxiv.org/abs/2609.20138)) - `ai/research`
+1288. [A diffusion model based on quantum-channel corruption: Application to oral cancer images](../../ai/research/arxiv-2612-18757.md) ([Source](https://arxiv.org/abs/2612.18757)) - `ai/research`
+1289. [Explainable Federated Model for Carbon Emission Monitoring and Policy Support](../../ai/research/arxiv-2612-22748.md) ([Source](https://arxiv.org/abs/2612.22748)) - `ai/research`
+1290. [Ready, Fire, Aim: Understanding Dependency-Aligned Generation in Diffusion Language Models](../../ai/research/arxiv-2601-22035.md) ([Source](https://arxiv.org/abs/2601.22035)) - `ai/research`
+1291. [Buffer of Program: Reusing Executable Examples for LLM Reasoning](../../ai/research/arxiv-2612-21565.md) ([Source](https://arxiv.org/abs/2612.21565)) - `ai/research`
+1292. [ResGate: A Category Firewall for Selectively Serving Abliterated Language Models](../../ai/research/arxiv-2612-18498.md) ([Source](https://arxiv.org/abs/2612.18498)) - `ai/research`
+1293. [One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](../../ai/research/arxiv-2607-18724.md) ([Source](https://arxiv.org/abs/2607.18724)) - `ai/research`
+1294. [TREK: Benchmarking Reaction-Level Transition-State Ensemble Recovery](../../ai/research/arxiv-2612-18647.md) ([Source](https://arxiv.org/abs/2612.18647)) - `ai/research`
+1295. [Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition](../../ai/research/arxiv-2612-17841.md) ([Source](https://arxiv.org/abs/2612.17841)) - `ai/research`
+1296. [Certified Frame Pruning for CTC-Based Speech and Text Recognition](../../ai/research/arxiv-2612-18572.md) ([Source](https://arxiv.org/abs/2612.18572)) - `ai/research`
+1297. [Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization](../../ai/research/arxiv-2612-18971.md) ([Source](https://arxiv.org/abs/2612.18971)) - `ai/research`
+1298. [Machine-learned molecular dynamics on a photonic processor](../../ai/research/arxiv-2612-18783.md) ([Source](https://arxiv.org/abs/2612.18783)) - `ai/research`
+1299. [Same-Meaning Marker Redraws and Image Transformations in Mammography Classifiers: An Exploratory Paired Audit on CBIS-DDSM](../../ai/research/arxiv-2612-21220.md) ([Source](https://arxiv.org/abs/2612.21220)) - `ai/research`
+1300. [NeuroQA: A Shortcut-Audited Benchmark for 3D Brain MRI Visual Question Answering](../../ai/research/arxiv-2605-20525.md) ([Source](https://arxiv.org/abs/2605.20525)) - `ai/research`
+1301. [TinyML: Applications, Algorithms, Co-design and Implementations](../../ai/research/arxiv-2612-17399.md) ([Source](https://arxiv.org/abs/2612.17399)) - `ai/research`
+1302. [Distance-Selective Auditory Augmentation on Wireless Hearables](../../ai/research/arxiv-2612-22680.md) ([Source](https://arxiv.org/abs/2612.22680)) - `ai/research`
+1303. [Do Deep Networks Forget Initialization? A Forgetting-Time View of Practical Inductive Bias](../../ai/research/arxiv-2605-29152.md) ([Source](https://arxiv.org/abs/2605.29152)) - `ai/research`
+1304. [Detecting memorization in jet generative models with neural scaling laws](../../ai/research/arxiv-2612-17524.md) ([Source](https://arxiv.org/abs/2612.17524)) - `ai/research`
+1305. [Deterring Machines: A Preregistered Experiment on Sanction Threats and the Generality of Rule-Breaking in 44 AI Models](../../ai/research/arxiv-2612-20037.md) ([Source](https://arxiv.org/abs/2612.20037)) - `ai/research`
+1306. [Beyond Confidence: Consequences Shift Decision Thresholds in Large Language Models](../../ai/research/arxiv-2612-26552.md) ([Source](https://arxiv.org/abs/2612.26552)) - `ai/research`
+1307. [Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline](../../ai/research/arxiv-2612-17389.md) ([Source](https://arxiv.org/abs/2612.17389)) - `ai/research`
+1308. [Simulating Patient Trajectories at Health-System Scale with a Generative EHR Foundation Model](../../ai/research/arxiv-2612-19656.md) ([Source](https://arxiv.org/abs/2612.19656)) - `ai/research`
+1309. [EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning](../../ai/research/arxiv-2612-04849.md) ([Source](https://arxiv.org/abs/2612.04849)) - `ai/research`
+1310. [From Quantum Graph Computing to Quantum Graph Learning: A Survey](../../ai/research/arxiv-2202-09506.md) ([Source](https://arxiv.org/abs/2202.09506)) - `ai/research`
+1311. [Can we make AI laugh? Comparing funniness ratings given by humans and machines](../../ai/research/arxiv-2612-21158.md) ([Source](https://arxiv.org/abs/2612.21158)) - `ai/research`
+1312. [DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk](../../ai/research/arxiv-2612-26174.md) ([Source](https://arxiv.org/abs/2612.26174)) - `ai/research`
+1313. [ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation](../../ai/research/arxiv-2612-17877.md) ([Source](https://arxiv.org/abs/2612.17877)) - `ai/research`
+1314. [IRadiDINO: Radiometric Variation-Aware Domain Generalization for Aerial Thermal Infrared Vehicle Detection](../../ai/research/arxiv-2611-37092.md) ([Source](https://arxiv.org/abs/2611.37092)) - `ai/research`
+1315. [Graph-based flood-wave tracking from multi-station water-level time series: a case study on the Tisza River, Central Europe](../../ai/research/arxiv-2612-18574.md) ([Source](https://arxiv.org/abs/2612.18574)) - `ai/research`
+1316. [What Does Key-Value Steering Change in Recursive Self-Distillation?](../../ai/research/arxiv-2610-07237.md) ([Source](https://arxiv.org/abs/2610.07237)) - `ai/research`
+1317. [Diagnosis of ITSC Faults in Stator Windings of Controlled PMSM: Entropy-Based Feature Extraction and MLP Classifier](../../ai/research/arxiv-2612-17387.md) ([Source](https://arxiv.org/abs/2612.17387)) - `ai/research`
+1318. [Importance is not influence: separating what matters from what is favourable in explainable AI](../../ai/research/arxiv-2612-21883.md) ([Source](https://arxiv.org/abs/2612.21883)) - `ai/research`
+1319. [Learning What to Remember: Generative Memory Alignment via Downstream Verifiable Rewards](../../ai/research/arxiv-2612-21862.md) ([Source](https://arxiv.org/abs/2612.21862)) - `ai/research`
+1320. [MotifRole-Diff: Risk-Optimal Role-Aware Corruption for Masked Molecular Graph Diffusion](../../ai/research/arxiv-2607-21634.md) ([Source](https://arxiv.org/abs/2607.21634)) - `ai/research`
+1321. [EMMA: Energy Matching on Manifolds through Ambient Perturbations](../../ai/research/arxiv-2612-17680.md) ([Source](https://arxiv.org/abs/2612.17680)) - `ai/research`
+1322. [Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models](../../ai/research/arxiv-2612-18672.md) ([Source](https://arxiv.org/abs/2612.18672)) - `ai/research`
+1323. [What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video](../../ai/research/arxiv-2612-14144.md) ([Source](https://arxiv.org/abs/2612.14144)) - `ai/research`
+1324. [CARE-Drive: Coupled Alternating Refinement for Ego-trajectories](../../ai/agents/arxiv-2611-15360.md) ([Source](https://arxiv.org/abs/2611.15360)) - `ai/agents`
+1325. [Trustworthy Evaluation of Deployed LLM Agents: Closing the Loop from Measurement to Release](../../ai/agents/arxiv-2611-07051.md) ([Source](https://arxiv.org/abs/2611.07051)) - `ai/agents`
+1326. [Steganalysis of Adaptive Covert Collusion in Tool-Using Agent Populations: A Black-Box, Cross-Principal Approach](../../ai/agents/arxiv-2608-02698.md) ([Source](https://arxiv.org/abs/2608.02698)) - `ai/agents`
+1327. [QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics](../../ai/agents/arxiv-2612-20375.md) ([Source](https://arxiv.org/abs/2612.20375)) - `ai/agents`
+1328. [Language Reshapes Experiential Learning in Humans and Machines](../../ai/agents/arxiv-2612-17475.md) ([Source](https://arxiv.org/abs/2612.17475)) - `ai/agents`
+1329. [PicoVMs: Deterministic, Branchable Agent Environments via Kernel-VMM Co-Design](../../ai/agents/arxiv-2612-16603.md) ([Source](https://arxiv.org/abs/2612.16603)) - `ai/agents`
+1330. [Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization](../../ai/agents/arxiv-2612-25247.md) ([Source](https://arxiv.org/abs/2612.25247)) - `ai/agents`
+1331. [KCert: A Verified Optimizing Compiler for GPU Kernels](../../ai/agents/arxiv-2612-18795.md) ([Source](https://arxiv.org/abs/2612.18795)) - `ai/agents`
+1332. [COMPASS: Cross-OS Modeling of Plan-Aware State-Action Geometry for Computer-Use Agents](../../ai/agents/arxiv-2604-05157.md) ([Source](https://arxiv.org/abs/2604.05157)) - `ai/agents`
+1333. [Builder, Defender, Breaker: Measurable Independence and Bounded Autonomy When Generative Models Build, Defend and Test Software](../../ai/agents/arxiv-2607-03215.md) ([Source](https://arxiv.org/abs/2607.03215)) - `ai/agents`
+1334. [Xatu: Robust One-Turn Search and Two-Scale Adaptation for Best-of-Three Pok\'emon VGC](../../ai/agents/arxiv-2612-20094.md) ([Source](https://arxiv.org/abs/2612.20094)) - `ai/agents`
+1335. [HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget](../../ai/agents/arxiv-2612-18471.md) ([Source](https://arxiv.org/abs/2612.18471)) - `ai/agents`
+1336. [Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure](../../ai/agents/arxiv-2612-26213.md) ([Source](https://arxiv.org/abs/2612.26213)) - `ai/agents`
+1337. [Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges](../../ai/agents/arxiv-2612-18915.md) ([Source](https://arxiv.org/abs/2612.18915)) - `ai/agents`
+1338. [Agentic Artificial Intelligence for Distributed Large Multimodal Models](../../ai/agents/arxiv-2612-18534.md) ([Source](https://arxiv.org/abs/2612.18534)) - `ai/agents`
+1339. [A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](../../ai/agents/arxiv-2612-19555.md) ([Source](https://arxiv.org/abs/2612.19555)) - `ai/agents`
+1340. [Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems](../../ai/agents/arxiv-2612-17946.md) ([Source](https://arxiv.org/abs/2612.17946)) - `ai/agents`
+1341. [DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design](../../ai/agents/arxiv-2612-25718.md) ([Source](https://arxiv.org/abs/2612.25718)) - `ai/agents`
+1342. [BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI](../../ai/agents/arxiv-2612-27086.md) ([Source](https://arxiv.org/abs/2612.27086)) - `ai/agents`
+1343. [BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents](../../ai/agents/arxiv-2602-13214.md) ([Source](https://arxiv.org/abs/2602.13214)) - `ai/agents`
+1344. [Senses Wide Shut: A Representation-Action Gap in Omnimodal LLMs](../../ai/agents/arxiv-2605-13737.md) ([Source](https://arxiv.org/abs/2605.13737)) - `ai/agents`
+1345. [ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems](../../ai/agents/arxiv-2612-26013.md) ([Source](https://arxiv.org/abs/2612.26013)) - `ai/agents`
+1346. [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](../../ai/agents/arxiv-2612-26234.md) ([Source](https://arxiv.org/abs/2612.26234)) - `ai/agents`
+1347. [Theorem-Proving Agent over Abstract Syntax Tree](../../ai/agents/arxiv-2607-16372.md) ([Source](https://arxiv.org/abs/2607.16372)) - `ai/agents`
+1348. [LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization](../../ai/agents/arxiv-2612-25975.md) ([Source](https://arxiv.org/abs/2612.25975)) - `ai/agents`
+1349. [WorkMem: Evolving Workspace Memory for Long-Horizon Agents](../../ai/agents/arxiv-2612-20547.md) ([Source](https://arxiv.org/abs/2612.20547)) - `ai/agents`
+1350. [Robustifying Neural Policies for Planetary Landing through Population-Based Adversarial Reinforcement Learning](../../ai/agents/arxiv-2612-22440.md) ([Source](https://arxiv.org/abs/2612.22440)) - `ai/agents`
+1351. [TransHarness: From Benchmark Overfitting to Transferable Harness Evolution](../../ai/agents/arxiv-2611-33757.md) ([Source](https://arxiv.org/abs/2611.33757)) - `ai/agents`
+1352. [Adaptive Scheduling Pipeline for Multi-Instance Asynchronous Reinforcement Learning](../../ai/agents/arxiv-2611-08864.md) ([Source](https://arxiv.org/abs/2611.08864)) - `ai/agents`
+1353. [Code-Native Visual Intelligence](../../ai/agents/arxiv-2612-14575.md) ([Source](https://arxiv.org/abs/2612.14575)) - `ai/agents`
+1354. [Chinese NGCC Algorithms: The First Week of AI Cryptanalysis](../../ai/agents/arxiv-2612-20473.md) ([Source](https://arxiv.org/abs/2612.20473)) - `ai/agents`
+1355. [From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory](../../ai/agents/arxiv-2612-17673.md) ([Source](https://arxiv.org/abs/2612.17673)) - `ai/agents`
+1356. [Reinforcement Learning with Decision Models](../../ai/agents/arxiv-2611-27068.md) ([Source](https://arxiv.org/abs/2611.27068)) - `ai/agents`
+1357. [flavorSU(3): AI agent for flavor SU(3) analysis of heavy hadron weak decays](../../ai/agents/arxiv-2612-00923.md) ([Source](https://arxiv.org/abs/2612.00923)) - `ai/agents`
+1358. [Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark](../../ai/agents/arxiv-2612-18423.md) ([Source](https://arxiv.org/abs/2612.18423)) - `ai/agents`
+1359. [Baikal: Structured Search for Deep Research over Data Lakes](../../ai/agents/arxiv-2607-27726.md) ([Source](https://arxiv.org/abs/2607.27726)) - `ai/agents`
+1360. [RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement](../../ai/agents/arxiv-2612-18769.md) ([Source](https://arxiv.org/abs/2612.18769)) - `ai/agents`
+1361. [Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound](../../ai/agents/arxiv-2612-19414.md) ([Source](https://arxiv.org/abs/2612.19414)) - `ai/agents`
+1362. [Dynamic Edge Weight Refinement for Decentralized Optimization over Directed Graphs](../../ai/agents/arxiv-2612-18280.md) ([Source](https://arxiv.org/abs/2612.18280)) - `ai/agents`
+1363. [3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?](../../ai/agents/arxiv-2612-25847.md) ([Source](https://arxiv.org/abs/2612.25847)) - `ai/agents`
+1364. [Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores](../../ai/agents/arxiv-2612-25480.md) ([Source](https://arxiv.org/abs/2612.25480)) - `ai/agents`
+1365. [PCBWorld: A Benchmark Environment for Engine-Grounded PCB Routing Automation](../../ai/agents/arxiv-2607-05915.md) ([Source](https://arxiv.org/abs/2607.05915)) - `ai/agents`
+1366. [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](../../ai/agents/arxiv-2612-05815.md) ([Source](https://arxiv.org/abs/2612.05815)) - `ai/agents`
+1367. [When All Rollouts Fail: Policy-Compatible Joint Decoding for Hard-Problem Reasoning](../../ai/agents/arxiv-2610-36849.md) ([Source](https://arxiv.org/abs/2610.36849)) - `ai/agents`
+1368. [OneDayAgent: Towards a Long-Horizon Harness for Autonomous Agents](../../ai/agents/arxiv-2608-05013.md) ([Source](https://arxiv.org/abs/2608.05013)) - `ai/agents`
+1369. [CardKS: Residual Key-Structure Modeling for Long-Horizon Decisions](../../ai/agents/arxiv-2612-18124.md) ([Source](https://arxiv.org/abs/2612.18124)) - `ai/agents`
+1370. [SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation](../../ai/agents/arxiv-2612-14607.md) ([Source](https://arxiv.org/abs/2612.14607)) - `ai/agents`
+1371. [The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks](../../ai/agents/arxiv-2612-19734.md) ([Source](https://arxiv.org/abs/2612.19734)) - `ai/agents`
+1372. [ASIRF: An Agentic Framework for Context-Dependent Sensitive Information Redaction](../../ai/agents/arxiv-2609-29191.md) ([Source](https://arxiv.org/abs/2609.29191)) - `ai/agents`
+1373. [Online Fair Division with Unreliable Predictions](../../ai/agents/arxiv-2612-26547.md) ([Source](https://arxiv.org/abs/2612.26547)) - `ai/agents`
+1374. [Uni-StereoX: Metric Point Clouds as Shared State for Robot-Use Agents](../../ai/agents/arxiv-2612-22483.md) ([Source](https://arxiv.org/abs/2612.22483)) - `ai/agents`
+1375. [Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard](../../ai/agents/arxiv-2612-26400.md) ([Source](https://arxiv.org/abs/2612.26400)) - `ai/agents`
+1376. [The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions](../../ai/agents/arxiv-2612-26458.md) ([Source](https://arxiv.org/abs/2612.26458)) - `ai/agents`
+1377. [WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them](../../ai/agents/arxiv-2612-21440.md) ([Source](https://arxiv.org/abs/2612.21440)) - `ai/agents`
+1378. [ToolHammer: Hijacking Agentic AI Tool-Calls via Rowhammer](../../ai/agents/arxiv-2612-19419.md) ([Source](https://arxiv.org/abs/2612.19419)) - `ai/agents`
+1379. [Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents](../../ai/agents/arxiv-2612-21325.md) ([Source](https://arxiv.org/abs/2612.21325)) - `ai/agents`
+1380. [Towards a medical world model: architecture, roadmap and endgame](../../ai/agents/arxiv-2612-26808.md) ([Source](https://arxiv.org/abs/2612.26808)) - `ai/agents`
+1381. [PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing](../../ai/agents/arxiv-2604-05018.md) ([Source](https://arxiv.org/abs/2604.05018)) - `ai/agents`
+1382. [Open Vocabulary Domain Unlearning](../../ai/agents/arxiv-2609-31356.md) ([Source](https://arxiv.org/abs/2609.31356)) - `ai/agents`
+1383. [SCALE Catalysis: A Community Framework for Evolving Knowledge](../../ai/agents/arxiv-2612-21094.md) ([Source](https://arxiv.org/abs/2612.21094)) - `ai/agents`
+1384. [BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](../../ai/agents/arxiv-2611-09218.md) ([Source](https://arxiv.org/abs/2611.09218)) - `ai/agents`
+1385. [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](../../ai/agents/arxiv-2612-19031.md) ([Source](https://arxiv.org/abs/2612.19031)) - `ai/agents`
+1386. [RACER: Role-Aligned Construction for Exploration Rules in LLM Agents](../../ai/agents/arxiv-2612-21493.md) ([Source](https://arxiv.org/abs/2612.21493)) - `ai/agents`
+1387. [The Right Solver at the Right Time: Amortised Nash Equilibrium Computation](../../ai/agents/arxiv-2611-38333.md) ([Source](https://arxiv.org/abs/2611.38333)) - `ai/agents`
+1388. [Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration](../../ai/agents/arxiv-2611-22275.md) ([Source](https://arxiv.org/abs/2611.22275)) - `ai/agents`
+1389. [Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges](../../ai/agents/arxiv-2612-18928.md) ([Source](https://arxiv.org/abs/2612.18928)) - `ai/agents`
+1390. [A Hyper-Metaheuristic for Vehicle Routing Problem with Drones](../../ai/agents/arxiv-2612-19939.md) ([Source](https://arxiv.org/abs/2612.19939)) - `ai/agents`
+1391. [ToolRoute: QoS-Aware Context Routing for Agent-as-a-Service Runtimes](../../ai/agents/arxiv-2612-19969.md) ([Source](https://arxiv.org/abs/2612.19969)) - `ai/agents`
+1392. [COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models](../../ai/agents/arxiv-2612-22157.md) ([Source](https://arxiv.org/abs/2612.22157)) - `ai/agents`
+1393. [Self-Shot In-Context Learning for Robot-Use Agents](../../ai/agents/arxiv-2612-20074.md) ([Source](https://arxiv.org/abs/2612.20074)) - `ai/agents`
+1394. [SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents](../../ai/agents/arxiv-2612-12436.md) ([Source](https://arxiv.org/abs/2612.12436)) - `ai/agents`
+1395. [CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery](../../ai/agents/arxiv-2612-18102.md) ([Source](https://arxiv.org/abs/2612.18102)) - `ai/agents`
+1396. [A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability](../../ai/agents/arxiv-2612-18644.md) ([Source](https://arxiv.org/abs/2612.18644)) - `ai/agents`
+1397. [HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control](../../ai/agents/arxiv-2612-12582.md) ([Source](https://arxiv.org/abs/2612.12582)) - `ai/agents`
+1398. [MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation](../../ai/agents/arxiv-2612-18167.md) ([Source](https://arxiv.org/abs/2612.18167)) - `ai/agents`
+1399. [ExperienceCompiler: Grounding Agent Experience in Verified Instances](../../ai/agents/arxiv-2612-22033.md) ([Source](https://arxiv.org/abs/2612.22033)) - `ai/agents`
+1400. [SkipStop: Self-Distilling Whether and How Long to Think without a Verifier](../../ai/agents/arxiv-2612-25461.md) ([Source](https://arxiv.org/abs/2612.25461)) - `ai/agents`
+1401. [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](../../ai/agents/arxiv-2612-25397.md) ([Source](https://arxiv.org/abs/2612.25397)) - `ai/agents`
 1402. [Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions](../../ai/agents/arxiv-2612-26017.md) ([Source](https://arxiv.org/abs/2612.26017)) - `ai/agents`
-1403. [BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents](../../ai/rag/arxiv-2612-26032.md) ([Source](https://arxiv.org/abs/2612.26032)) - `ai/rag`
-1404. [ExtremeOceanBench: Benchmarking Global Ocean Forecasting Models Under Extreme Events](../../ai/rag/arxiv-2612-26048.md) ([Source](https://arxiv.org/abs/2612.26048)) - `ai/rag`
-1405. [Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?](../../ai/rag/arxiv-2612-26079.md) ([Source](https://arxiv.org/abs/2612.26079)) - `ai/rag`
-1406. [When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning](../../ai/research/arxiv-2612-26098.md) ([Source](https://arxiv.org/abs/2612.26098)) - `ai/research`
-1407. [PhiMixer: Forecast-Origin Phase Conditioning for Long-Term Time-Series Forecasting](../../ai/rag/arxiv-2612-26191.md) ([Source](https://arxiv.org/abs/2612.26191)) - `ai/rag`
-1408. [Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure](../../ai/agents/arxiv-2612-26213.md) ([Source](https://arxiv.org/abs/2612.26213)) - `ai/agents`
-1409. [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](../../ai/agents/arxiv-2612-26283.md) ([Source](https://arxiv.org/abs/2612.26283)) - `ai/agents`
-1410. [Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts](../../ai/rag/arxiv-2612-26341.md) ([Source](https://arxiv.org/abs/2612.26341)) - `ai/rag`
-1411. [LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models](../../ai/rag/arxiv-2612-26357.md) ([Source](https://arxiv.org/abs/2612.26357)) - `ai/rag`
-1412. [Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies](../../ai/agents/arxiv-2612-26367.md) ([Source](https://arxiv.org/abs/2612.26367)) - `ai/agents`
-1413. [Optimal Boolean Rule Sets via Cover-Based Branch-and-Price](../../ai/rag/arxiv-2612-26409.md) ([Source](https://arxiv.org/abs/2612.26409)) - `ai/rag`
-1414. [AstralCache: Semantic Caching via Answer Selection and Trusted Reuse with Adaptive Learning](../../ai/research/arxiv-2612-26411.md) ([Source](https://arxiv.org/abs/2612.26411)) - `ai/research`
-1415. [Formally Verifying Signal's Security at the Machine-Code Level](../../ai/agents/arxiv-2612-26424.md) ([Source](https://arxiv.org/abs/2612.26424)) - `ai/agents`
-1416. [KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance](../../ai/agents/arxiv-2612-26456.md) ([Source](https://arxiv.org/abs/2612.26456)) - `ai/agents`
-1417. [Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction](../../ai/rag/arxiv-2612-26457.md) ([Source](https://arxiv.org/abs/2612.26457)) - `ai/rag`
-1418. [The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions](../../ai/agents/arxiv-2612-26458.md) ([Source](https://arxiv.org/abs/2612.26458)) - `ai/agents`
-1419. [Loop-PNN: Recurrent Depth for Physics-Based Oscillator Networks](../../ai/research/arxiv-2612-26501.md) ([Source](https://arxiv.org/abs/2612.26501)) - `ai/research`
-1420. [Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation](../../ai/agents/arxiv-2612-26529.md) ([Source](https://arxiv.org/abs/2612.26529)) - `ai/agents`
-1421. [ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?](../../ai/agents/arxiv-2612-26541.md) ([Source](https://arxiv.org/abs/2612.26541)) - `ai/agents`
-1422. [Beyond Confidence: Consequences Shift Decision Thresholds in Large Language Models](../../ai/research/arxiv-2612-26552.md) ([Source](https://arxiv.org/abs/2612.26552)) - `ai/research`
-1423. [BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings](../../ai/rag/arxiv-2612-26617.md) ([Source](https://arxiv.org/abs/2612.26617)) - `ai/rag`
-1424. [Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective](../../ai/research/arxiv-2612-26658.md) ([Source](https://arxiv.org/abs/2612.26658)) - `ai/research`
-1425. [An Email-Based Marine Data-Science Agent](../../ai/agents/arxiv-2612-26727.md) ([Source](https://arxiv.org/abs/2612.26727)) - `ai/agents`
-1426. [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](../../ai/agents/arxiv-2612-26760.md) ([Source](https://arxiv.org/abs/2612.26760)) - `ai/agents`
-1427. [Towards a medical world model: architecture, roadmap and endgame](../../ai/agents/arxiv-2612-26808.md) ([Source](https://arxiv.org/abs/2612.26808)) - `ai/agents`
-1428. [Studying Mathematical Reasoning through the Gadget Game](../../ai/research/arxiv-2612-26859.md) ([Source](https://arxiv.org/abs/2612.26859)) - `ai/research`
-1429. [The Price of Asking Again: Optimal Clarification by AI Assistants When Unneeded Questions Accumulate Annoyance](../../ai/research/arxiv-2612-26901.md) ([Source](https://arxiv.org/abs/2612.26901)) - `ai/research`
+1403. [Implicit Neural Representations of Individual Behavior](../../ai/agents/arxiv-2606-12200.md) ([Source](https://arxiv.org/abs/2606.12200)) - `ai/agents`
+1404. [Reusing Historical Action Comparisons after Policy Updates](../../ai/agents/arxiv-2609-29007.md) ([Source](https://arxiv.org/abs/2609.29007)) - `ai/agents`
+1405. [Rhylthyme: A Declarative Language and Agent-Native Runtime for Human-Executed, Resource-Constrained Schedules](../../ai/agents/arxiv-2612-17412.md) ([Source](https://arxiv.org/abs/2612.17412)) - `ai/agents`
+1406. [PaperPush: A Toolkit and AI Companion for Scientific Publishing](../../ai/agents/arxiv-2612-19299.md) ([Source](https://arxiv.org/abs/2612.19299)) - `ai/agents`
+1407. [PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](../../ai/agents/arxiv-2612-19022.md) ([Source](https://arxiv.org/abs/2612.19022)) - `ai/agents`
+1408. [Evaluating Local Language Model Agents for Data Engineering: An Empirical Software Engineering Study of Mobility Workflows](../../ai/agents/arxiv-2610-11482.md) ([Source](https://arxiv.org/abs/2610.11482)) - `ai/agents`
+1409. [A Specification-Driven Framework for AI-Assisted Legacy Software Modernization: Understand, Modernize, Validate](../../ai/agents/arxiv-2612-22166.md) ([Source](https://arxiv.org/abs/2612.22166)) - `ai/agents`
+1410. [COOP$^2$: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems](../../ai/agents/arxiv-2603-00349.md) ([Source](https://arxiv.org/abs/2603.00349)) - `ai/agents`
+1411. [DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](../../ai/agents/arxiv-2612-17071.md) ([Source](https://arxiv.org/abs/2612.17071)) - `ai/agents`
+1412. [Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations](../../ai/agents/arxiv-2612-22353.md) ([Source](https://arxiv.org/abs/2612.22353)) - `ai/agents`
+1413. [GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](../../ai/agents/arxiv-2612-07307.md) ([Source](https://arxiv.org/abs/2612.07307)) - `ai/agents`
+1414. [Space Track: How Multimodal Agents Perceive, Update, and Act in Changing 3D Worlds](../../ai/agents/arxiv-2610-38405.md) ([Source](https://arxiv.org/abs/2610.38405)) - `ai/agents`
+1415. [Agentic Controller Design from Quantitative and Natural-Language Feedback](../../ai/agents/arxiv-2612-22550.md) ([Source](https://arxiv.org/abs/2612.22550)) - `ai/agents`
+1416. [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](../../ai/agents/arxiv-2612-27068.md) ([Source](https://arxiv.org/abs/2612.27068)) - `ai/agents`
+1417. [When Feedback Misleads the Teacher:Behavioral Credit Assignment for Recursive Self-Distillation](../../ai/agents/arxiv-2610-08514.md) ([Source](https://arxiv.org/abs/2610.08514)) - `ai/agents`
+1418. [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](../../ai/agents/arxiv-2612-19034.md) ([Source](https://arxiv.org/abs/2612.19034)) - `ai/agents`
+1419. [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](../../ai/agents/arxiv-2612-27067.md) ([Source](https://arxiv.org/abs/2612.27067)) - `ai/agents`
+1420. [Zero: Programming Long-Horizon Mathematical Research Across Agents and Tools](../../ai/agents/arxiv-2612-25223.md) ([Source](https://arxiv.org/abs/2612.25223)) - `ai/agents`
+1421. [Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents](../../ai/agents/arxiv-2612-25240.md) ([Source](https://arxiv.org/abs/2612.25240)) - `ai/agents`
+1422. [ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning](../../ai/agents/arxiv-2612-26870.md) ([Source](https://arxiv.org/abs/2612.26870)) - `ai/agents`
+1423. [Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory](../../ai/agents/arxiv-2612-27063.md) ([Source](https://arxiv.org/abs/2612.27063)) - `ai/agents`
+1424. [PhysMind: From Video to Executable Worlds for Training-Free Physical Reasoning](../../ai/agents/arxiv-2608-04575.md) ([Source](https://arxiv.org/abs/2608.04575)) - `ai/agents`
+1425. [A Sequence Modelling Approach for Efficient Uncertainty Quantification for Large Language Models](../../ai/agents/arxiv-2612-21091.md) ([Source](https://arxiv.org/abs/2612.21091)) - `ai/agents`
+1426. [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](../../ai/agents/arxiv-2612-19200.md) ([Source](https://arxiv.org/abs/2612.19200)) - `ai/agents`
+1427. [Harness-MU: A Safe, Governed, and Effective Harness for Multi-User LLM Agents](../../ai/agents/arxiv-2606-21856.md) ([Source](https://arxiv.org/abs/2606.21856)) - `ai/agents`
+1428. [Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?](../../ai/agents/arxiv-2612-14010.md) ([Source](https://arxiv.org/abs/2612.14010)) - `ai/agents`
+1429. [CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents](../../ai/agents/arxiv-2612-27096.md) ([Source](https://arxiv.org/abs/2612.27096)) - `ai/agents`
 1430. [Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents](../../ai/agents/arxiv-2612-26947.md) ([Source](https://arxiv.org/abs/2612.26947)) - `ai/agents`
-1431. [StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents](../../ai/agents/arxiv-2612-26972.md) ([Source](https://arxiv.org/abs/2612.26972)) - `ai/agents`
-1432. [Semantics over structure - on the importance of Grounding Concept Embeddings](../../ai/rag/arxiv-2612-26993.md) ([Source](https://arxiv.org/abs/2612.26993)) - `ai/rag`
-1433. [Search-and-Learn Faster by Rerooting Levin Tree Search](../../ai/research/arxiv-2612-27053.md) ([Source](https://arxiv.org/abs/2612.27053)) - `ai/research`
-1434. [TrialCopilot: An agentic AI system for target trial emulation using real-world data](../../ai/agents/arxiv-2612-27064.md) ([Source](https://arxiv.org/abs/2612.27064)) - `ai/agents`
-1435. [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](../../ai/agents/arxiv-2612-27067.md) ([Source](https://arxiv.org/abs/2612.27067)) - `ai/agents`
-1436. [Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning](../../ai/agents/arxiv-2612-27068.md) ([Source](https://arxiv.org/abs/2612.27068)) - `ai/agents`
-1437. [Are we aligned yet?](../../ai/research/arxiv-2612-27075.md) ([Source](https://arxiv.org/abs/2612.27075)) - `ai/research`
-1438. [From Actions to Agents: Constructing canonical percept-action loops from causal models](../../ai/agents/arxiv-2612-27078.md) ([Source](https://arxiv.org/abs/2612.27078)) - `ai/agents`
-1439. [CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents](../../ai/agents/arxiv-2612-27096.md) ([Source](https://arxiv.org/abs/2612.27096)) - `ai/agents`
-1440. [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](../../ai/agents/arxiv-2612-27211.md) ([Source](https://arxiv.org/abs/2612.27211)) - `ai/agents`
-1441. [Sampling a Language Model by Perturbing Its Weights](../../ai/research/arxiv-2612-27227.md) ([Source](https://arxiv.org/abs/2612.27227)) - `ai/research`
-1442. [Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible](../../ai/research/arxiv-2612-25166.md) ([Source](https://arxiv.org/abs/2612.25166)) - `ai/research`
-1443. [FirmSafeEval: A Framework for Inconsistency Reporting in Multilingual Safety Evaluations](../../ai/research/arxiv-2612-25178.md) ([Source](https://arxiv.org/abs/2612.25178)) - `ai/research`
-1444. [SIRCL: Systematic Prompt Design for Single-Inference Root Cause Localization in Microservices](../../ai/agents/arxiv-2612-25183.md) ([Source](https://arxiv.org/abs/2612.25183)) - `ai/agents`
-1445. [Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework](../../ai/rag/arxiv-2612-25199.md) ([Source](https://arxiv.org/abs/2612.25199)) - `ai/rag`
-1446. [Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure](../../ai/research/arxiv-2612-25201.md) ([Source](https://arxiv.org/abs/2612.25201)) - `ai/research`
-1447. [How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos](../../ai/research/arxiv-2612-25202.md) ([Source](https://arxiv.org/abs/2612.25202)) - `ai/research`
-1448. [AI in IR: Replicating International Relations Experiments on Large Language Models](../../ai/research/arxiv-2612-25204.md) ([Source](https://arxiv.org/abs/2612.25204)) - `ai/research`
-1449. [AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?](../../ai/rag/arxiv-2612-25206.md) ([Source](https://arxiv.org/abs/2612.25206)) - `ai/rag`
-1450. [fMRI Emotion Recognition](../../ai/research/arxiv-2612-25214.md) ([Source](https://arxiv.org/abs/2612.25214)) - `ai/research`
-1451. [Zero: Programming Long-Horizon Mathematical Research Across Agents and Tools](../../ai/agents/arxiv-2612-25223.md) ([Source](https://arxiv.org/abs/2612.25223)) - `ai/agents`
-1452. [Wenbo: Scaling Agent Reasoning via Dynamic DAG Scheduling](../../ai/rag/arxiv-2612-25224.md) ([Source](https://arxiv.org/abs/2612.25224)) - `ai/rag`
-1453. [Generative pretraining and measurement calibration for recovery of electroencephalographic contrasts](../../ai/rag/arxiv-2612-25230.md) ([Source](https://arxiv.org/abs/2612.25230)) - `ai/rag`
-1454. [Design of Hybrid Wind Turbine with Embedded Mechanical Storage providing Dispatch Capability](../../ai/rag/arxiv-2612-25236.md) ([Source](https://arxiv.org/abs/2612.25236)) - `ai/rag`
-1455. [Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents](../../ai/agents/arxiv-2612-25240.md) ([Source](https://arxiv.org/abs/2612.25240)) - `ai/agents`
-1456. [From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review](../../ai/research/arxiv-2612-25241.md) ([Source](https://arxiv.org/abs/2612.25241)) - `ai/research`
-1457. [Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems](../../ai/rag/arxiv-2612-25242.md) ([Source](https://arxiv.org/abs/2612.25242)) - `ai/rag`
-1458. [Bias-Aware Joint Optimization of Task Processing and Synchronization in Task-Driven Cognitive Digital Twins](../../ai/rag/arxiv-2612-25250.md) ([Source](https://arxiv.org/abs/2612.25250)) - `ai/rag`
-1459. [Preserving Scientific Validity and Peer Review in the Earth and Space Sciences in the Era of AI](../../ai/research/arxiv-2612-25251.md) ([Source](https://arxiv.org/abs/2612.25251)) - `ai/research`
-1460. [We Told It Not to Trust Itself, and It Did Anyway: Models Follow What Is Served Over What Is Written](../../ai/research/arxiv-2612-25252.md) ([Source](https://arxiv.org/abs/2612.25252)) - `ai/research`
-1461. [AI-Powered Prevention and Early Intervention for Stress, Depression, and Anxiety: A Randomized Clinical Trial](../../ai/research/arxiv-2612-25254.md) ([Source](https://arxiv.org/abs/2612.25254)) - `ai/research`
-1462. [TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG](../../ai/rag/arxiv-2612-25259.md) ([Source](https://arxiv.org/abs/2612.25259)) - `ai/rag`
-1463. [Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation](../../ai/rag/arxiv-2612-25263.md) ([Source](https://arxiv.org/abs/2612.25263)) - `ai/rag`
-1464. [Zero Entropy Speculative Decoding](../../ai/research/arxiv-2612-25280.md) ([Source](https://arxiv.org/abs/2612.25280)) - `ai/research`
-1465. [Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation](../../ai/research/arxiv-2612-25314.md) ([Source](https://arxiv.org/abs/2612.25314)) - `ai/research`
-1466. [Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics](../../ai/agents/arxiv-2612-25370.md) ([Source](https://arxiv.org/abs/2612.25370)) - `ai/agents`
-1467. [The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol](../../ai/agents/arxiv-2612-25397.md) ([Source](https://arxiv.org/abs/2612.25397)) - `ai/agents`
-1468. [CulTURLU: Learning Turkish Culture, Keeping General Skills](../../ai/research/arxiv-2612-25428.md) ([Source](https://arxiv.org/abs/2612.25428)) - `ai/research`
-1469. [Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI](../../ai/agents/arxiv-2612-25435.md) ([Source](https://arxiv.org/abs/2612.25435)) - `ai/agents`
-1470. [ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security](../../ai/agents/arxiv-2612-25451.md) ([Source](https://arxiv.org/abs/2612.25451)) - `ai/agents`
-1471. [SkipStop: Self-Distilling Whether and How Long to Think without a Verifier](../../ai/agents/arxiv-2612-25461.md) ([Source](https://arxiv.org/abs/2612.25461)) - `ai/agents`
-1472. [Improving Counterfactual Action Faithfulness for Surgical World Models](../../ai/research/arxiv-2612-25474.md) ([Source](https://arxiv.org/abs/2612.25474)) - `ai/research`
-1473. [Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores](../../ai/agents/arxiv-2612-25480.md) ([Source](https://arxiv.org/abs/2612.25480)) - `ai/agents`
-1474. [TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale](../../ai/research/arxiv-2612-25483.md) ([Source](https://arxiv.org/abs/2612.25483)) - `ai/research`
-1475. [Real-World Deployment and Evaluation of Roadside Infrastructure-Enabled C-V2X Hazard Warning and Speed Advisory System on Rural Roadways: A Case Study](../../ai/research/arxiv-2612-25487.md) ([Source](https://arxiv.org/abs/2612.25487)) - `ai/research`
-1476. [TRACE: A Three-block Reproducible Assessment Protocol for LLM-Conditioned Event Generators](../../ai/research/arxiv-2612-25491.md) ([Source](https://arxiv.org/abs/2612.25491)) - `ai/research`
-1477. [Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs](../../ai/rag/arxiv-2612-25499.md) ([Source](https://arxiv.org/abs/2612.25499)) - `ai/rag`
-1478. [Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment](../../ai/research/arxiv-2612-25563.md) ([Source](https://arxiv.org/abs/2612.25563)) - `ai/research`
-1479. [When Does Surrounding Traffic Help Vehicle Re-Identification?](../../ai/research/arxiv-2612-25573.md) ([Source](https://arxiv.org/abs/2612.25573)) - `ai/research`
-1480. [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](../../ai/research/arxiv-2612-25599.md) ([Source](https://arxiv.org/abs/2612.25599)) - `ai/research`
-1481. [AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](../../ai/agents/arxiv-2612-25601.md) ([Source](https://arxiv.org/abs/2612.25601)) - `ai/agents`
-1482. [In search of a definition of importance: Do attributions capture it?](../../ai/research/arxiv-2612-25620.md) ([Source](https://arxiv.org/abs/2612.25620)) - `ai/research`
-1483. [Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion](../../ai/agents/arxiv-2612-25624.md) ([Source](https://arxiv.org/abs/2612.25624)) - `ai/agents`
-1484. [Automated Space Mission Design via Agentic Loops](../../ai/agents/arxiv-2612-25639.md) ([Source](https://arxiv.org/abs/2612.25639)) - `ai/agents`
-1485. [My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory](../../ai/agents/arxiv-2612-25673.md) ([Source](https://arxiv.org/abs/2612.25673)) - `ai/agents`
-1486. [Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers](../../ai/agents/arxiv-2612-25687.md) ([Source](https://arxiv.org/abs/2612.25687)) - `ai/agents`
-1487. [What does it cost an AI reviewer to find a bug?](../../ai/research/arxiv-2612-25690.md) ([Source](https://arxiv.org/abs/2612.25690)) - `ai/research`
-1488. [Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests](../../ai/agents/arxiv-2612-25697.md) ([Source](https://arxiv.org/abs/2612.25697)) - `ai/agents`
-1489. [RoboQuiz 1.0: Towards General Physical Agents](../../ai/agents/arxiv-2612-25717.md) ([Source](https://arxiv.org/abs/2612.25717)) - `ai/agents`
-1490. [DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design](../../ai/agents/arxiv-2612-25718.md) ([Source](https://arxiv.org/abs/2612.25718)) - `ai/agents`
-1491. [ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation](../../ai/rag/arxiv-2612-25728.md) ([Source](https://arxiv.org/abs/2612.25728)) - `ai/rag`
-1492. [Numeral Base Determines the Fourier Features of Language Models](../../ai/rag/arxiv-2612-25743.md) ([Source](https://arxiv.org/abs/2612.25743)) - `ai/rag`
-1493. [RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction](../../ai/research/arxiv-2612-25746.md) ([Source](https://arxiv.org/abs/2612.25746)) - `ai/research`
-1494. [Multi-objective molecular inverse design through weighted and autonomous preference optimization](../../ai/agents/arxiv-2612-25761.md) ([Source](https://arxiv.org/abs/2612.25761)) - `ai/agents`
-1495. [ResLorB: Residual Connections with Nonlinear Low-rank Branches](../../ai/rag/arxiv-2612-25762.md) ([Source](https://arxiv.org/abs/2612.25762)) - `ai/rag`
-1496. [PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images](../../ai/rag/arxiv-2612-25765.md) ([Source](https://arxiv.org/abs/2612.25765)) - `ai/rag`
-1497. [Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters](../../ai/rag/arxiv-2612-25781.md) ([Source](https://arxiv.org/abs/2612.25781)) - `ai/rag`
-1498. [RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation](../../ai/rag/arxiv-2612-25836.md) ([Source](https://arxiv.org/abs/2612.25836)) - `ai/rag`
-1499. [Joint Hiddenness in Risk-Weighted Compute Permit Enforcement](../../ai/research/arxiv-2612-25838.md) ([Source](https://arxiv.org/abs/2612.25838)) - `ai/research`
-1500. [3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?](../../ai/agents/arxiv-2612-25847.md) ([Source](https://arxiv.org/abs/2612.25847)) - `ai/agents`
-1501. [Can Weight-Space Programming Replace GRPO for LLM Post-Training?](../../ai/rag/arxiv-2612-25872.md) ([Source](https://arxiv.org/abs/2612.25872)) - `ai/rag`
-1502. [Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents](../../ai/agents/arxiv-2612-25873.md) ([Source](https://arxiv.org/abs/2612.25873)) - `ai/agents`
-1503. [Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers](../../ai/rag/arxiv-2612-25899.md) ([Source](https://arxiv.org/abs/2612.25899)) - `ai/rag`
-1504. [Cost-aware selection of large language models: when can a calibration winner be trusted?](../../ai/rag/arxiv-2612-25933.md) ([Source](https://arxiv.org/abs/2612.25933)) - `ai/rag`
-1505. [Tabular Foundation Models Across Data Regimes: A Multi-Dimensional Comparison with Traditional Learners](../../ai/rag/arxiv-2612-25964.md) ([Source](https://arxiv.org/abs/2612.25964)) - `ai/rag`
-1506. [Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding](../../ai/rag/arxiv-2612-25971.md) ([Source](https://arxiv.org/abs/2612.25971)) - `ai/rag`
-1507. [LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization](../../ai/agents/arxiv-2612-25975.md) ([Source](https://arxiv.org/abs/2612.25975)) - `ai/agents`
-1508. [SeamPrune: One Visual-Token Pruner for Any Driving VLA](../../ai/agents/arxiv-2612-25979.md) ([Source](https://arxiv.org/abs/2612.25979)) - `ai/agents`
-1509. [Catch the Ghost: The Analysis Integrity Framework for Multi-Layer Verification of AI-Generated Threat Intelligence](../../ai/research/arxiv-2612-25989.md) ([Source](https://arxiv.org/abs/2612.25989)) - `ai/research`
-1510. [Ask Me Anything: Towards Designing an Effective Code Chat Agent with Heterogeneous Information Sources](../../ai/agents/arxiv-2612-26015.md) ([Source](https://arxiv.org/abs/2612.26015)) - `ai/agents`
-1511. [Raster or Random? Let the Data Decide](../../ai/research/arxiv-2612-26031.md) ([Source](https://arxiv.org/abs/2612.26031)) - `ai/research`
-1512. [Before Explicit Patch-Level Correspondence: A Controlled Audit of Aggregation in Cross-View Assembly-State Matching](../../ai/rag/arxiv-2612-26035.md) ([Source](https://arxiv.org/abs/2612.26035)) - `ai/rag`
-1513. [SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design](../../ai/agents/arxiv-2612-26037.md) ([Source](https://arxiv.org/abs/2612.26037)) - `ai/agents`
-1514. [EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation](../../ai/research/arxiv-2612-26038.md) ([Source](https://arxiv.org/abs/2612.26038)) - `ai/research`
-1515. [Chain-of-World: Video Editing Where the World Follows the Laws of Physics](../../ai/agents/arxiv-2612-26047.md) ([Source](https://arxiv.org/abs/2612.26047)) - `ai/agents`
-1516. [A Network Calculus Framework for Worst-Case Adversarial Defense Guarantees in Lightweight Network Intrusion Detection Systems](../../ai/research/arxiv-2612-26068.md) ([Source](https://arxiv.org/abs/2612.26068)) - `ai/research`
-1517. [Price of Anarchy in First-Price Agentic Markets under Distributional Ambiguity](../../ai/rag/arxiv-2612-26081.md) ([Source](https://arxiv.org/abs/2612.26081)) - `ai/rag`
-1518. [Screen Time Is Not World Time: Two Clocks for Understanding Temporally Desynchronized Video](../../ai/research/arxiv-2612-26095.md) ([Source](https://arxiv.org/abs/2612.26095)) - `ai/research`
-1519. [Closing the Loop: Training-Aware Active Preference Querying for Offline Preference-Based RL](../../ai/rag/arxiv-2612-26113.md) ([Source](https://arxiv.org/abs/2612.26113)) - `ai/rag`
-1520. [When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression](../../ai/rag/arxiv-2612-26129.md) ([Source](https://arxiv.org/abs/2612.26129)) - `ai/rag`
-1521. [TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models](../../ai/research/arxiv-2612-26137.md) ([Source](https://arxiv.org/abs/2612.26137)) - `ai/research`
-1522. [DiffuSchEd: Encoder-only Diffusion for Job Shop Scheduling in Latent Solution Space](../../ai/research/arxiv-2612-26156.md) ([Source](https://arxiv.org/abs/2612.26156)) - `ai/research`
-1523. [DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk](../../ai/research/arxiv-2612-26174.md) ([Source](https://arxiv.org/abs/2612.26174)) - `ai/research`
-1524. [V-PVA: Task-Aligned Vascular Conditioning for Vessel-Specific Intracranial Aneurysm Segmentation](../../ai/research/arxiv-2612-26183.md) ([Source](https://arxiv.org/abs/2612.26183)) - `ai/research`
-1525. [VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation](../../ai/agents/arxiv-2612-26190.md) ([Source](https://arxiv.org/abs/2612.26190)) - `ai/agents`
-1526. [Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More](../../ai/agents/arxiv-2612-26198.md) ([Source](https://arxiv.org/abs/2612.26198)) - `ai/agents`
-1527. [Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity](../../ai/rag/arxiv-2612-26220.md) ([Source](https://arxiv.org/abs/2612.26220)) - `ai/rag`
-1528. [Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data](../../ai/agents/arxiv-2612-26234.md) ([Source](https://arxiv.org/abs/2612.26234)) - `ai/agents`
-1529. [Predicting a National Survey Without Its Data](../../ai/research/arxiv-2612-26238.md) ([Source](https://arxiv.org/abs/2612.26238)) - `ai/research`
-1530. [Variational Wrapper for Predictive Resampling](../../ai/rag/arxiv-2612-26240.md) ([Source](https://arxiv.org/abs/2612.26240)) - `ai/rag`
-1531. [SP-LoRA: Functional Subspace Decomposition for Stable-Plastic LoRA-based Continual Learning](../../ai/research/arxiv-2612-26269.md) ([Source](https://arxiv.org/abs/2612.26269)) - `ai/research`
-1532. [FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities](../../ai/research/arxiv-2612-26290.md) ([Source](https://arxiv.org/abs/2612.26290)) - `ai/research`
-1533. [NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome](../../ai/research/arxiv-2612-26301.md) ([Source](https://arxiv.org/abs/2612.26301)) - `ai/research`
-1534. [Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples](../../ai/research/arxiv-2612-26309.md) ([Source](https://arxiv.org/abs/2612.26309)) - `ai/research`
-1535. [Structural Limits of Parallel Search in Continuous Chain-of-Thought](../../ai/rag/arxiv-2612-26327.md) ([Source](https://arxiv.org/abs/2612.26327)) - `ai/rag`
-1536. [Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression](../../ai/research/arxiv-2612-26359.md) ([Source](https://arxiv.org/abs/2612.26359)) - `ai/research`
-1537. [Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models](../../ai/agents/arxiv-2612-26381.md) ([Source](https://arxiv.org/abs/2612.26381)) - `ai/agents`
-1538. [BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement](../../ai/agents/arxiv-2612-26389.md) ([Source](https://arxiv.org/abs/2612.26389)) - `ai/agents`
-1539. [Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard](../../ai/agents/arxiv-2612-26400.md) ([Source](https://arxiv.org/abs/2612.26400)) - `ai/agents`
-1540. [Quantum HiPPO State-Space Memory via Schr\"odingerization, LCHS, and QSVT: Exact Block-Encodings, Interaction-Picture Fast-Forwarding, and Honest Resource Limits](../../ai/rag/arxiv-2612-26402.md) ([Source](https://arxiv.org/abs/2612.26402)) - `ai/rag`
-1541. [Information at the Boundary of Stochastic \texorpdfstring{$\alpha$}{alpha}-Cascades](../../ai/research/arxiv-2612-26413.md) ([Source](https://arxiv.org/abs/2612.26413)) - `ai/research`
-1542. [Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications](../../ai/rag/arxiv-2612-26414.md) ([Source](https://arxiv.org/abs/2612.26414)) - `ai/rag`
-1543. [XR-Harness: Unified Embodiment Primitives for Physical Foundation Models](../../ai/rag/arxiv-2612-26417.md) ([Source](https://arxiv.org/abs/2612.26417)) - `ai/rag`
-1544. [Agent-written tapeless adjoints: a rule-constrained writer-reviewer procedure for hand-style reverse-mode automatic differentiation in C++ and CUDA](../../ai/rag/arxiv-2612-26419.md) ([Source](https://arxiv.org/abs/2612.26419)) - `ai/rag`
-1545. [Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models](../../ai/research/arxiv-2612-26432.md) ([Source](https://arxiv.org/abs/2612.26432)) - `ai/research`
-1546. [Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series](../../ai/research/arxiv-2612-26460.md) ([Source](https://arxiv.org/abs/2612.26460)) - `ai/research`
-1547. [CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](../../ai/research/arxiv-2612-26488.md) ([Source](https://arxiv.org/abs/2612.26488)) - `ai/research`
-1548. [Forget the Flames: Machine Unlearning for Fire Detection](../../ai/research/arxiv-2612-26524.md) ([Source](https://arxiv.org/abs/2612.26524)) - `ai/research`
-1549. [Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability](../../ai/research/arxiv-2612-26537.md) ([Source](https://arxiv.org/abs/2612.26537)) - `ai/research`
-1550. [Online Fair Division with Unreliable Predictions](../../ai/agents/arxiv-2612-26547.md) ([Source](https://arxiv.org/abs/2612.26547)) - `ai/agents`
-1551. [Memorization Diagnostics for Code LLMs Should Be Architecture and Scale Aware](../../ai/research/arxiv-2612-26569.md) ([Source](https://arxiv.org/abs/2612.26569)) - `ai/research`
-1552. [Multimodal Learning Analytics in Open-Ended Learning Environments](../../ai/agents/arxiv-2612-26618.md) ([Source](https://arxiv.org/abs/2612.26618)) - `ai/agents`
-1553. [Beyond Meter: Benchmarking Formal Compliance, Lexical Diversity, and Aesthetic Quality in Persian Poetry Generation](../../ai/research/arxiv-2612-26638.md) ([Source](https://arxiv.org/abs/2612.26638)) - `ai/research`
-1554. [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](../../ai/agents/arxiv-2612-26639.md) ([Source](https://arxiv.org/abs/2612.26639)) - `ai/agents`
-1555. [Time Is a Rotation: JEPA with Unitary Spectral Dynamics for Multivariate Time Series](../../ai/research/arxiv-2612-26644.md) ([Source](https://arxiv.org/abs/2612.26644)) - `ai/research`
-1556. [SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?](../../ai/agents/arxiv-2612-26678.md) ([Source](https://arxiv.org/abs/2612.26678)) - `ai/agents`
-1557. [Context as Action: Composable Language Interventions for Time-Series World Models](../../ai/rag/arxiv-2612-26681.md) ([Source](https://arxiv.org/abs/2612.26681)) - `ai/rag`
-1558. [Audio-Compass: Reference-free Component-wise Evaluator for Audio-Text Semantic Alignment](../../ai/rag/arxiv-2612-26688.md) ([Source](https://arxiv.org/abs/2612.26688)) - `ai/rag`
-1559. [AuraWorld: An Agent Harness for Self-Evolving Code to World](../../ai/rag/arxiv-2612-26709.md) ([Source](https://arxiv.org/abs/2612.26709)) - `ai/rag`
-1560. [Remask to Repair: Efficient Test-Gated Edit-First Code Repair for Diffusion and Autoregressive Models](../../ai/rag/arxiv-2612-26721.md) ([Source](https://arxiv.org/abs/2612.26721)) - `ai/rag`
-1561. [General-to-Specific Knowledge Transfer: Modality-Aware On-Policy Distillation for Compact RGB-T Vision-Language Models](../../ai/research/arxiv-2612-26839.md) ([Source](https://arxiv.org/abs/2612.26839)) - `ai/research`
-1562. [Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights](../../ai/agents/arxiv-2612-26840.md) ([Source](https://arxiv.org/abs/2612.26840)) - `ai/agents`
-1563. [ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning](../../ai/agents/arxiv-2612-26870.md) ([Source](https://arxiv.org/abs/2612.26870)) - `ai/agents`
-1564. [From Motion Space to Perception Space: Rendering-Domain Reinforcement Learning for Text-to-Motion Generation](../../ai/rag/arxiv-2612-26893.md) ([Source](https://arxiv.org/abs/2612.26893)) - `ai/rag`
-1565. [ACES: Specializing Query Engines with AI Agents under Assumption Contracts](../../ai/agents/arxiv-2612-26905.md) ([Source](https://arxiv.org/abs/2612.26905)) - `ai/agents`
-1566. [Density Gradient-Guided Clustering (DGGC): Learning Reusable Neural Potentials for Mode Seeking in High Dimensions](../../ai/research/arxiv-2612-26906.md) ([Source](https://arxiv.org/abs/2612.26906)) - `ai/research`
-1567. [Nobody Reads the Code Anymore. Time for Software Engineering!](../../ai/agents/arxiv-2612-26924.md) ([Source](https://arxiv.org/abs/2612.26924)) - `ai/agents`
-1568. [Human brain maps shape psychological response profiles in LLMs](../../ai/research/arxiv-2612-26929.md) ([Source](https://arxiv.org/abs/2612.26929)) - `ai/research`
-1569. [Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging](../../ai/research/arxiv-2612-26938.md) ([Source](https://arxiv.org/abs/2612.26938)) - `ai/research`
-1570. [EtherWM: Large Video Models for Minute-Long Robot World Modeling](../../ai/research/arxiv-2612-26939.md) ([Source](https://arxiv.org/abs/2612.26939)) - `ai/research`
-1571. [Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps](../../ai/research/arxiv-2612-26952.md) ([Source](https://arxiv.org/abs/2612.26952)) - `ai/research`
-1572. [Generative Artificial Intelligence](../../ai/research/arxiv-2612-26960.md) ([Source](https://arxiv.org/abs/2612.26960)) - `ai/research`
-1573. [Agent-Driven Optimization for Semantic Query Plans](../../ai/rag/arxiv-2612-26961.md) ([Source](https://arxiv.org/abs/2612.26961)) - `ai/rag`
-1574. [Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation](../../ai/research/arxiv-2612-26974.md) ([Source](https://arxiv.org/abs/2612.26974)) - `ai/research`
-1575. [Channel-Partitioned Neural Models for Irregular Multivariate Time Series Prediction](../../ai/rag/arxiv-2612-26980.md) ([Source](https://arxiv.org/abs/2612.26980)) - `ai/rag`
-1576. [Approximation Regret for Combinatorial Bandits via Feasible Linearizations](../../ai/research/arxiv-2612-26992.md) ([Source](https://arxiv.org/abs/2612.26992)) - `ai/research`
-1577. [Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work](../../ai/research/arxiv-2612-27012.md) ([Source](https://arxiv.org/abs/2612.27012)) - `ai/research`
-1578. [Fast Weight External Memory](../../ai/research/arxiv-2612-27029.md) ([Source](https://arxiv.org/abs/2612.27029)) - `ai/research`
-1579. [Scheduler-Aware Evaluation of Job Duration Prediction in HPC Scheduling](../../ai/rag/arxiv-2612-27045.md) ([Source](https://arxiv.org/abs/2612.27045)) - `ai/rag`
-1580. [Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems](../../ai/agents/arxiv-2612-27056.md) ([Source](https://arxiv.org/abs/2612.27056)) - `ai/agents`
-1581. [Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory](../../ai/agents/arxiv-2612-27063.md) ([Source](https://arxiv.org/abs/2612.27063)) - `ai/agents`
-1582. [Act to See: Evolving Articulated Memory for Vision-Language Manipulation](../../ai/research/arxiv-2612-27082.md) ([Source](https://arxiv.org/abs/2612.27082)) - `ai/research`
-1583. [Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering](../../ai/research/arxiv-2612-27085.md) ([Source](https://arxiv.org/abs/2612.27085)) - `ai/research`
-1584. [BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI](../../ai/agents/arxiv-2612-27086.md) ([Source](https://arxiv.org/abs/2612.27086)) - `ai/agents`
-1585. [Exploring Natural Language Interfaces for Storage Systems](../../ai/rag/arxiv-2612-27088.md) ([Source](https://arxiv.org/abs/2612.27088)) - `ai/rag`
-1586. [When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI](../../ai/research/arxiv-2612-27093.md) ([Source](https://arxiv.org/abs/2612.27093)) - `ai/research`
-1587. [Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations](../../ai/research/arxiv-2612-27099.md) ([Source](https://arxiv.org/abs/2612.27099)) - `ai/research`
-1588. [CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning](../../ai/research/arxiv-2612-27114.md) ([Source](https://arxiv.org/abs/2612.27114)) - `ai/research`
-1589. [Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning](../../ai/rag/arxiv-2612-27115.md) ([Source](https://arxiv.org/abs/2612.27115)) - `ai/rag`
-1590. [Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability](../../ai/agents/arxiv-2612-27143.md) ([Source](https://arxiv.org/abs/2612.27143)) - `ai/agents`
-1591. [Conformal Prediction Under Calibration Data Leakage in Language Models](../../ai/rag/arxiv-2612-27189.md) ([Source](https://arxiv.org/abs/2612.27189)) - `ai/rag`
-1592. [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](../../ai/agents/arxiv-2612-27214.md) ([Source](https://arxiv.org/abs/2612.27214)) - `ai/agents`
-1593. [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](../../ai/agents/arxiv-2612-27226.md) ([Source](https://arxiv.org/abs/2612.27226)) - `ai/agents`
-1594. [Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](../../ai/research/arxiv-2612-27231.md) ([Source](https://arxiv.org/abs/2612.27231)) - `ai/research`
-1595. [Geometry-induced Regularization in Deep ReLU Neural Networks](../../ai/research/arxiv-2402-08269.md) ([Source](https://arxiv.org/abs/2402.08269)) - `ai/research`
-1596. [RW-Post: Auditable Evidence-Grounded Multimodal Fact-Checking in the Wild](../../ai/rag/arxiv-2512-22933.md) ([Source](https://arxiv.org/abs/2512.22933)) - `ai/rag`
-1597. [INSURE: Inference-Time Defense Framework for Securing Agents against Hijacking](../../ai/rag/arxiv-2602-20708.md) ([Source](https://arxiv.org/abs/2602.20708)) - `ai/rag`
-1598. [Inference Headroom Ratio: A Proposed Framework for Inference Stability Under Constraint - An Exploratory Simulation Study](../../ai/research/arxiv-2604-19760.md) ([Source](https://arxiv.org/abs/2604.19760)) - `ai/research`
-1599. [Senses Wide Shut: A Representation-Action Gap in Omnimodal LLMs](../../ai/agents/arxiv-2605-13737.md) ([Source](https://arxiv.org/abs/2605.13737)) - `ai/agents`
-1600. [REED: Post-Training Representation Editing for Cross-Domain Linguistic Steganalysis](../../ai/research/arxiv-2605-28298.md) ([Source](https://arxiv.org/abs/2605.28298)) - `ai/research`
-1601. [Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery](../../ai/rag/arxiv-2606-02011.md) ([Source](https://arxiv.org/abs/2606.02011)) - `ai/rag`
-1602. [Artificial Intelligence for Mathematical Reasoning: An Integrated Survey of Language Models, Neuro-symbolic Systems, and Verified Discovery](../../ai/rag/arxiv-2606-08728.md) ([Source](https://arxiv.org/abs/2606.08728)) - `ai/research`
-1603. [From Context-Aware to Conflict-Aware: Generalizing Contrastive Decoding for Knowledge Conflict in LLMs](../../ai/rag/arxiv-2606-10298.md) ([Source](https://arxiv.org/abs/2606.10298)) - `ai/rag`
-1604. [Learning What to Remember: A Cognitively Grounded Multi-Factor Value Model for Agentic Memory](../../ai/agents/arxiv-2606-12945.md) ([Source](https://arxiv.org/abs/2606.12945)) - `ai/agents`
-1605. [Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists](../../ai/research/arxiv-2607-11079.md) ([Source](https://arxiv.org/abs/2607.11079)) - `ai/research`
-1606. [Self-Improvements in Modern Agentic Systems: A Survey](../../ai/agents/arxiv-2607-13104.md) ([Source](https://arxiv.org/abs/2607.13104)) - `ai/agents`
-1607. [Cardiologent: Multi-Agent Clinical Decision Support for Patient-Level Arrhythmia Assessment, Urgency, and Management](../../ai/agents/arxiv-2607-25340.md) ([Source](https://arxiv.org/abs/2607.25340)) - `ai/agents`
-1608. [COVENANT: Natural-Language Workflow Compilation for Aligned Agent Execution](../../ai/agents/arxiv-2607-25400.md) ([Source](https://arxiv.org/abs/2607.25400)) - `ai/agents`
-1609. [MAGA: Multi-Platform Self-Fusion of GUI Agents via Structured Action Distillation](../../ai/rag/arxiv-2607-29320.md) ([Source](https://arxiv.org/abs/2607.29320)) - `ai/rag`
-1610. [WebRider: Persona-Conditioned Intent Controllers for Live-Web Assistance](../../ai/agents/arxiv-2608-06704.md) ([Source](https://arxiv.org/abs/2608.06704)) - `ai/agents`
-1611. [ATLAS: Scaffold-Free Algorithm Synthesis by LLMs via Embedding-Guided Quality-Diversity Search](../../ai/research/arxiv-2608-15546.md) ([Source](https://arxiv.org/abs/2608.15546)) - `ai/research`
-1612. [A Table Is Worth 64 Tokens: Pixel-level Compression for Multi-Table Document Question Answering](../../ai/research/arxiv-2608-26949.md) ([Source](https://arxiv.org/abs/2608.26949)) - `ai/research`
-1613. [MOCC-R1: Multimodal Counseling Conversation Response Generation with Plan-Guided Reasoning](../../ai/rag/arxiv-2609-17180.md) ([Source](https://arxiv.org/abs/2609.17180)) - `ai/rag`
-1614. [Is your uncertainty map wrong, or is its target? Exact diagnostics for the Tweedie diagonal, and a gradient-free alternative](../../ai/research/arxiv-2609-33786.md) ([Source](https://arxiv.org/abs/2609.33786)) - `ai/research`
-1615. [MatToolBench: Benchmarking Multimodal Agents in Real-World Materials Science Workflows](../../ai/rag/arxiv-2609-37053.md) ([Source](https://arxiv.org/abs/2609.37053)) - `ai/rag`
-1616. [Q-Learning for Reachability in MEC-Free MDPs](../../ai/rag/arxiv-2610-01781.md) ([Source](https://arxiv.org/abs/2610.01781)) - `ai/rag`
-1617. [EMHO: EMbodied Agent Harness Optimization via Experience Traces](../../ai/agents/arxiv-2610-08432.md) ([Source](https://arxiv.org/abs/2610.08432)) - `ai/agents`
-1618. [Transparent Context Compaction Improves Commitment Adherence and Reduces Confident Errors in Coding Agents](../../ai/agents/arxiv-2610-20116.md) ([Source](https://arxiv.org/abs/2610.20116)) - `ai/agents`
-1619. [Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents](../../ai/agents/arxiv-2611-22245.md) ([Source](https://arxiv.org/abs/2611.22245)) - `ai/agents`
-1620. [GRACE: Controlled Evidence Interventions for Diagnosing and Improving Knowledge Integration in GraphRAG](../../ai/rag/arxiv-2611-27350.md) ([Source](https://arxiv.org/abs/2611.27350)) - `ai/rag`
-1621. [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](../../ai/agents/arxiv-2611-38800.md) ([Source](https://arxiv.org/abs/2611.38800)) - `ai/agents`
-1622. [SAVE-CoT: Stepwise Actionable Verification for Evidence-Grounded Chain-of-Thought](../../ai/rag/arxiv-2612-01797.md) ([Source](https://arxiv.org/abs/2612.01797)) - `ai/rag`
-1623. [HomePeace: A Family-Conflict AI Helper Built on an 8B Model Trained with RL](../../ai/research/arxiv-2612-02335.md) ([Source](https://arxiv.org/abs/2612.02335)) - `ai/research`
-1624. [DoctorGym: An Executable Benchmark for Clinical Agents under Changing Evidence](../../ai/agents/arxiv-2612-03266.md) ([Source](https://arxiv.org/abs/2612.03266)) - `ai/agents`
-1625. [Model-Dependent Input Perturbation for Softmax Regression: Per-Query Differential Privacy and Random In-Context Learning](../../ai/research/arxiv-2612-05277.md) ([Source](https://arxiv.org/abs/2612.05277)) - `ai/research`
-1626. [VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents](../../ai/agents/arxiv-2612-05497.md) ([Source](https://arxiv.org/abs/2612.05497)) - `ai/agents`
-1627. [RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science](../../ai/agents/arxiv-2612-10785.md) ([Source](https://arxiv.org/abs/2612.10785)) - `ai/agents`
-1628. [Preserving Human Understanding by Compressing for the Reader: A Case Study on the Lean Proof of the Riemann Hypothesis](../../ai/rag/arxiv-2612-13303.md) ([Source](https://arxiv.org/abs/2612.13303)) - `ai/rag`
-1629. [cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents](../../ai/agents/arxiv-2612-15388.md) ([Source](https://arxiv.org/abs/2612.15388)) - `ai/agents`
-1630. [Adaptive Fusion of Fuzzy and Crisp Regimes for Renewable-Energy Forecasting: A Neutrosophic Random Forest Framework](../../ai/rag/arxiv-2612-16700.md) ([Source](https://arxiv.org/abs/2612.16700)) - `ai/rag`
-1631. [The Agreement Trap in Human-AI Decision-Making](../../ai/rag/arxiv-2612-17588.md) ([Source](https://arxiv.org/abs/2612.17588)) - `ai/rag`
-1632. [Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training](../../ai/research/arxiv-2612-19411.md) ([Source](https://arxiv.org/abs/2612.19411)) - `ai/research`
-1633. [Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation](../../ai/rag/arxiv-2612-20946.md) ([Source](https://arxiv.org/abs/2612.20946)) - `ai/rag`
-1634. [Sequential Reasoning in Ophthalmology using Large Language Models](../../ai/agents/arxiv-2612-21321.md) ([Source](https://arxiv.org/abs/2612.21321)) - `ai/agents`
-1635. [AstraForge: Continual Learning Capability Evolution by Efficient Weight Space Programming](../../ai/research/arxiv-2612-21586.md) ([Source](https://arxiv.org/abs/2612.21586)) - `ai/research`
-1636. [CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle](../../ai/agents/arxiv-2612-22656.md) ([Source](https://arxiv.org/abs/2612.22656)) - `ai/agents`
-1637. [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](../../ai/agents/arxiv-2612-22981.md) ([Source](https://arxiv.org/abs/2612.22981)) - `ai/agents`
-1638. [Chain-of-Thought Reliance does not Guarantee Monitorability](../../ai/research/arxiv-2612-22997.md) ([Source](https://arxiv.org/abs/2612.22997)) - `ai/research`
-1639. [Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](../../ai/agents/arxiv-2612-23859.md) ([Source](https://arxiv.org/abs/2612.23859)) - `ai/agents`
-1640. [A mathematical framework to evaluate Artificial Intelligence in science](../../ai/research/arxiv-2612-23914.md) ([Source](https://arxiv.org/abs/2612.23914)) - `ai/research`
-1641. [Memory Enables Continual Improvement of Biomedical AI Agents](../../ai/agents/arxiv-2612-24873.md) ([Source](https://arxiv.org/abs/2612.24873)) - `ai/agents`
-1642. [CORTEX: Role and Context Aware Explanations for AI-Driven Security Operations Centers](../../ai/research/arxiv-2503-02065.md) ([Source](https://arxiv.org/abs/2503.02065)) - `ai/research`
-1643. [Pogobot: An Open-Source Robot Bridging Swarm Robotics and Programmable Active Matter](../../ai/research/arxiv-2504-08686.md) ([Source](https://arxiv.org/abs/2504.08686)) - `ai/research`
-1644. [Equivariant Eikonal Neural Networks: Grid-Free, Scalable Travel-Time Prediction on Homogeneous Spaces](../../ai/research/arxiv-2505-16035.md) ([Source](https://arxiv.org/abs/2505.16035)) - `ai/research`
-1645. [ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation](../../ai/rag/arxiv-2506-21931.md) ([Source](https://arxiv.org/abs/2506.21931)) - `ai/rag`
-1646. [When Replay Misranks Vulnerability Patching Rules: A Game-Theoretic Analysis of Attacker Response](../../ai/research/arxiv-2508-00478.md) ([Source](https://arxiv.org/abs/2508.00478)) - `ai/research`
-1647. [SpiderNets: Using Vision Models to Predict Human Fear From Aversive Images](../../ai/research/arxiv-2509-04889.md) ([Source](https://arxiv.org/abs/2509.04889)) - `ai/research`
-1648. [Private-RAG: Answering Multiple Queries with LLMs while Keeping Your Data Differentially Private](../../ai/rag/arxiv-2511-07637.md) ([Source](https://arxiv.org/abs/2511.07637)) - `ai/rag`
-1649. [Finding Needles in the Haystack: Long-Tail Data Valuation in Real-Synthetic Mixtures](../../ai/research/arxiv-2511-13640.md) ([Source](https://arxiv.org/abs/2511.13640)) - `ai/research`
-1650. [Sufficient Explanations in Databases and their Connections to Database Repairs](../../ai/research/arxiv-2511-15623.md) ([Source](https://arxiv.org/abs/2511.15623)) - `ai/research`
-1651. [StableTrack: Stabilizing Multi-Object Tracking on Low-Frequency Detections](../../ai/rag/arxiv-2511-20418.md) ([Source](https://arxiv.org/abs/2511.20418)) - `ai/rag`
-1652. [TAP-CT: 3D Task-Agnostic Pretraining of Computed Tomography Foundation Models](../../ai/rag/arxiv-2512-00872.md) ([Source](https://arxiv.org/abs/2512.00872)) - `ai/rag`
-1653. [Vision-language models lag human performance on physical dynamics and intent reasoning](../../ai/research/arxiv-2601-01547.md) ([Source](https://arxiv.org/abs/2601.01547)) - `ai/research`
-1654. [The World is Not Mono: Enabling Spatial Understanding in Large Audio-Language Models](../../ai/research/arxiv-2601-02954.md) ([Source](https://arxiv.org/abs/2601.02954)) - `ai/research`
-1655. [CageDroneRF: A Large-Scale RF Benchmark and Toolkit for Drone Perception](../../ai/research/arxiv-2601-03302.md) ([Source](https://arxiv.org/abs/2601.03302)) - `ai/research`
-1656. [The pretraining domain outweighs the training objective in setting the privacy-utility trade-off of differentially private medical image analysis](../../ai/rag/arxiv-2601-19618.md) ([Source](https://arxiv.org/abs/2601.19618)) - `ai/research`
-1657. [RE-TRAC: REcursive TRAjectory Compression for Deep Search Agents](../../ai/agents/arxiv-2602-02486.md) ([Source](https://arxiv.org/abs/2602.02486)) - `ai/agents`
-1658. [Rethinking Multi-Condition DiTs: Eliminating Redundant Attention via Position-Alignment and Keyword-Scoping](../../ai/research/arxiv-2602-06850.md) ([Source](https://arxiv.org/abs/2602.06850)) - `ai/research`
-1659. [The Confidence Manifold: The Geometry of Correctness in LLM Representations](../../ai/research/arxiv-2602-08159.md) ([Source](https://arxiv.org/abs/2602.08159)) - `ai/research`
-1660. [AdapTools: Adaptive Tool-based Indirect Prompt Injection Attacks on Agentic LLMs](../../ai/rag/arxiv-2602-20720.md) ([Source](https://arxiv.org/abs/2602.20720)) - `ai/rag`
-1661. [Atomicity for Agents: Exposing, Exploiting, and Mitigating TOCTOU Vulnerabilities in Browser-Use Agents](../../ai/agents/arxiv-2603-00476.md) ([Source](https://arxiv.org/abs/2603.00476)) - `ai/agents`
-1662. [Near-Optimal Regret for KL-Regularized Multi-Armed Bandits](../../ai/research/arxiv-2603-02155.md) ([Source](https://arxiv.org/abs/2603.02155)) - `ai/research`
-1663. [AlphaFlowTSE: One-Step Generative Target Speaker Extraction via Conditional AlphaFlow](../../ai/research/arxiv-2603-10701.md) ([Source](https://arxiv.org/abs/2603.10701)) - `ai/research`
-1664. [APPA: Adaptive Preference Pluralistic Alignment for Fair Federated RLHF of LLMs](../../ai/rag/arxiv-2604-04261.md) ([Source](https://arxiv.org/abs/2604.04261)) - `ai/rag`
-1665. [Beyond Relevance: Utility-Centric Retrieval in the LLM Era](../../ai/rag/arxiv-2604-08920.md) ([Source](https://arxiv.org/abs/2604.08920)) - `ai/rag`
-1666. [Context-Aware Wireless Token Communication via Joint Token Masking and Detection](../../ai/rag/arxiv-2605-02123.md) ([Source](https://arxiv.org/abs/2605.02123)) - `ai/rag`
-1667. [How Do Novice Describers Edit AI Drafts in Audio Description Authoring? Editing Patterns, Effort, and Challenges](../../ai/research/arxiv-2605-05348.md) ([Source](https://arxiv.org/abs/2605.05348)) - `ai/research`
-1668. [HyperEyes: Dual-Grained Efficiency-Aware Reinforcement Learning for Parallel Multimodal Search Agents](../../ai/rag/arxiv-2605-07177.md) ([Source](https://arxiv.org/abs/2605.07177)) - `ai/rag`
-1669. [SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models](../../ai/research/arxiv-2605-10576.md) ([Source](https://arxiv.org/abs/2605.10576)) - `ai/research`
-1670. [DiffScore: Text Evaluation Beyond Autoregressive Likelihood](../../ai/research/arxiv-2605-11601.md) ([Source](https://arxiv.org/abs/2605.11601)) - `ai/research`
-1671. [Euclidean Embedding of Data Using Local Distances](../../ai/research/arxiv-2605-19243.md) ([Source](https://arxiv.org/abs/2605.19243)) - `ai/research`
-1672. [Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information](../../ai/agents/arxiv-2605-31445.md) ([Source](https://arxiv.org/abs/2605.31445)) - `ai/agents`
-1673. [An Event-Driven Neuromorphic Engine With Timing-Encoded Power-of-Two Supervised Learning](../../ai/research/arxiv-2606-06159.md) ([Source](https://arxiv.org/abs/2606.06159)) - `ai/rag`
-1674. [Group-Relative and Pairwise Policy Optimization for Neural Combinatorial Optimization: A Training-Stability Study](../../ai/research/arxiv-2606-10321.md) ([Source](https://arxiv.org/abs/2606.10321)) - `ai/research`
-1675. [SPEA2$^+$: Improved Density Estimation in SPEA2 with Provable Runtime Guarantees](../../ai/research/arxiv-2606-12382.md) ([Source](https://arxiv.org/abs/2606.12382)) - `ai/research`
-1676. [SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning](../../ai/rag/arxiv-2606-13673.md) ([Source](https://arxiv.org/abs/2606.13673)) - `ai/rag`
-1677. [MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens](../../ai/research/arxiv-2606-20705.md) ([Source](https://arxiv.org/abs/2606.20705)) - `ai/research`
-1678. [On the Nonlinearity of Learning Rate Scaling for LLM Training](../../ai/research/arxiv-2606-29158.md) ([Source](https://arxiv.org/abs/2606.29158)) - `ai/research`
-1679. [OpenSafeIntent: A Diagnostic Benchmark for Intent-Calibrated Safe Completion](../../ai/research/arxiv-2607-02047.md) ([Source](https://arxiv.org/abs/2607.02047)) - `ai/research`
-1680. [SmartHomeSecure: Automated Detection and Repair of Smart Home Configuration Errors Using Large Language Models](../../ai/research/arxiv-2607-06748.md) ([Source](https://arxiv.org/abs/2607.06748)) - `ai/research`
-1681. [Correctable Means Corruptible: How the Reasoning Chain Moves the Actions of Vision-Language-Action Policies](../../ai/rag/arxiv-2607-17786.md) ([Source](https://arxiv.org/abs/2607.17786)) - `ai/research`
-1682. [TOUR: A Trajectory-Level Unlearning Benchmark for Offline Reinforcement Learning](../../ai/agents/arxiv-2607-21111.md) ([Source](https://arxiv.org/abs/2607.21111)) - `ai/agents`
-1683. [RAG-Stack: Co-Optimizing RAG Serving Performance and Quality](../../ai/rag/arxiv-2608-03487.md) ([Source](https://arxiv.org/abs/2608.03487)) - `ai/rag`
-1684. [STAIR: Semantic-Temporal Automaton for Interpretable Reasoning in Temporal Question Answering](../../ai/rag/arxiv-2608-16224.md) ([Source](https://arxiv.org/abs/2608.16224)) - `ai/rag`
-1685. [CVSD-Reg: Cross-Modal Visual Semantic Prior Distillation for Robust LiDAR Registration](../../ai/rag/arxiv-2608-19536.md) ([Source](https://arxiv.org/abs/2608.19536)) - `ai/rag`
-1686. [Too much of a good thing -- when knowledge distillation promotes overfitting, and how to avoid it](../../ai/research/arxiv-2608-23752.md) ([Source](https://arxiv.org/abs/2608.23752)) - `ai/research`
-1687. [Asymmetric benefits of human-AI collaboration with Concept Bottleneck Models](../../ai/rag/arxiv-2608-25581.md) ([Source](https://arxiv.org/abs/2608.25581)) - `ai/rag`
-1688. [TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion Models](../../ai/research/arxiv-2609-01277.md) ([Source](https://arxiv.org/abs/2609.01277)) - `ai/research`
-1689. [Emergent (Nudge-Conditional) Misalignment from On-Policy Reward Hacking](../../ai/research/arxiv-2609-06649.md) ([Source](https://arxiv.org/abs/2609.06649)) - `ai/rag`
-1690. [Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation](../../ai/research/arxiv-2609-16937.md) ([Source](https://arxiv.org/abs/2609.16937)) - `ai/research`
-1691. [Video-HopChain: Multi-Hop Questions and Confidence-Gated Exploration for Video Reasoning Models](../../ai/research/arxiv-2609-25773.md) ([Source](https://arxiv.org/abs/2609.25773)) - `ai/research`
-1692. [AI in Science: Early Insights](../../ai/rag/arxiv-2609-28504.md) ([Source](https://arxiv.org/abs/2609.28504)) - `ai/agents`
-1693. [Learning Better Reasoning for Generative Recommendation with Semantic IDs](../../ai/research/arxiv-2609-29973.md) ([Source](https://arxiv.org/abs/2609.29973)) - `ai/research`
-1694. [From Interests to Semantic IDs: Retrieval-Grounded Credit Assignment for Generative Recommendation](../../ai/research/arxiv-2609-29983.md) ([Source](https://arxiv.org/abs/2609.29983)) - `ai/research`
-1695. [Interpretable but Fragile? Robustness of Concept Bottlenecks under Geometric-Semantic Perturbations](../../ai/rag/arxiv-2609-38625.md) ([Source](https://arxiv.org/abs/2609.38625)) - `ai/rag`
-1696. [Scalable, Transferable Meta-network for Data Selection Requires a Different Loss (and Why the Obvious Choice is Problematic)](../../ai/research/arxiv-2610-02092.md) ([Source](https://arxiv.org/abs/2610.02092)) - `ai/research`
-1697. [Stream-Based Active Learning with Cooperative Neural Networks for Data-Efficient Partial Inverse Design: An Automotive Glass Run Channel Case Study](../../ai/research/arxiv-2610-09848.md) ([Source](https://arxiv.org/abs/2610.09848)) - `ai/research`
-1698. [MarkovSim: an LLM Agent Harness with Bounded Context for Long-Horizon Computational Simulation](../../ai/agents/arxiv-2610-35349.md) ([Source](https://arxiv.org/abs/2610.35349)) - `ai/agents`
-1699. [Intra-Architecture Source Attribution for Stable Diffusion: A New Task with Benchmark Dataset and Baseline](../../ai/rag/arxiv-2611-06000.md) ([Source](https://arxiv.org/abs/2611.06000)) - `ai/rag`
-1700. [CARE-Drive: Coupled Alternating Refinement for Ego-trajectories](../../ai/agents/arxiv-2611-15360.md) ([Source](https://arxiv.org/abs/2611.15360)) - `ai/agents`
-1701. [More Genes, Faster Inference: Efficient Large-Panel Spatial Transcriptomics Prediction from Histology](../../ai/rag/arxiv-2611-17899.md) ([Source](https://arxiv.org/abs/2611.17899)) - `ai/rag`
-1702. [CANDID: Candidate-Driven Intervention for Disciplined Execution in Local Computer-Use Agents](../../ai/agents/arxiv-2611-24977.md) ([Source](https://arxiv.org/abs/2611.24977)) - `ai/agents`
-1703. [Joint Language Modeling for In-the-Wild Speech-Scene Generation with Distinct Token Representations](../../ai/research/arxiv-2611-25503.md) ([Source](https://arxiv.org/abs/2611.25503)) - `ai/research`
-1704. [MACE: Memory-Augmented Crop-Disease Evaluation of Frozen Vision-Language Models](../../ai/research/arxiv-2611-28573.md) ([Source](https://arxiv.org/abs/2611.28573)) - `ai/research`
-1705. [Semantic Apertures: Recognizing Structure Under Competing Visual Content](../../ai/research/arxiv-2611-39184.md) ([Source](https://arxiv.org/abs/2611.39184)) - `ai/research`
-1706. [Superposition and Adversarial Robustness Under Controlled Scale](../../ai/research/arxiv-2612-00222.md) ([Source](https://arxiv.org/abs/2612.00222)) - `ai/research`
-1707. [Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs](../../ai/research/arxiv-2612-02370.md) ([Source](https://arxiv.org/abs/2612.02370)) - `ai/research`
-1708. [Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It](../../ai/agents/arxiv-2612-04613.md) ([Source](https://arxiv.org/abs/2612.04613)) - `ai/agents`
-1709. [Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems](../../ai/agents/arxiv-2612-10746.md) ([Source](https://arxiv.org/abs/2612.10746)) - `ai/agents`
-1710. [Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division](../../ai/research/arxiv-2612-11315.md) ([Source](https://arxiv.org/abs/2612.11315)) - `ai/research`
-1711. [SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents](../../ai/agents/arxiv-2612-12436.md) ([Source](https://arxiv.org/abs/2612.12436)) - `ai/agents`
-1712. [Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search](../../ai/research/arxiv-2612-12968.md) ([Source](https://arxiv.org/abs/2612.12968)) - `ai/research`
-1713. [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](../../ai/agents/arxiv-2612-14007.md) ([Source](https://arxiv.org/abs/2612.14007)) - `ai/agents`
-1714. [FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](../../ai/rag/arxiv-2612-15379.md) ([Source](https://arxiv.org/abs/2612.15379)) - `ai/rag`
-1715. [LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction](../../ai/research/arxiv-2612-16541.md) ([Source](https://arxiv.org/abs/2612.16541)) - `ai/research`
-1716. [Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements](../../ai/research/arxiv-2612-18116.md) ([Source](https://arxiv.org/abs/2612.18116)) - `ai/research`
-1717. [Feedback-Driven Reasoning for Execution-Free Code Evaluation](../../ai/agents/arxiv-2612-21269.md) ([Source](https://arxiv.org/abs/2612.21269)) - `ai/agents`
-1718. [AIRun: A Production Framework for Failure-Driven MCP Tool Evolution](../../ai/agents/arxiv-2612-21382.md) ([Source](https://arxiv.org/abs/2612.21382)) - `ai/agents`
-1719. [Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models](../../ai/research/arxiv-2612-22051.md) ([Source](https://arxiv.org/abs/2612.22051)) - `ai/rag`
-1720. [Evaluation of Multilingual Competence in Multi-Turn Instruction Following for Low-Resource Languages](../../ai/research/arxiv-2612-22364.md) ([Source](https://arxiv.org/abs/2612.22364)) - `ai/research`
-1721. [Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning](../../ai/agents/arxiv-2612-22921.md) ([Source](https://arxiv.org/abs/2612.22921)) - `ai/agents`
-1722. [B-PAC: Training Ten Million Logic Gates Without Real Numbers](../../ai/research/arxiv-2612-23184.md) ([Source](https://arxiv.org/abs/2612.23184)) - `ai/research`
-1723. [Multimodal Authority Routing for Inference-Time Jailbreak Defense](../../ai/research/arxiv-2612-23209.md) ([Source](https://arxiv.org/abs/2612.23209)) - `ai/research`
-1724. [Saturn: the frontier time-series foundation model for physical systems](../../ai/research/arxiv-2612-23735.md) ([Source](https://arxiv.org/abs/2612.23735)) - `ai/research`
-1725. [Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control](../../ai/rag/arxiv-2612-23741.md) ([Source](https://arxiv.org/abs/2612.23741)) - `ai/rag`
-1726. [Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One](../../ai/agents/arxiv-2612-24445.md) ([Source](https://arxiv.org/abs/2612.24445)) - `ai/agents`
+1431. [MarkovSim: an LLM Agent Harness with Bounded Context for Long-Horizon Computational Simulation](../../ai/agents/arxiv-2610-35349.md) ([Source](https://arxiv.org/abs/2610.35349)) - `ai/agents`
+1432. [Feedback-Driven Reasoning for Execution-Free Code Evaluation](../../ai/agents/arxiv-2612-21269.md) ([Source](https://arxiv.org/abs/2612.21269)) - `ai/agents`
+1433. [SIRCL: Systematic Prompt Design for Single-Inference Root Cause Localization in Microservices](../../ai/agents/arxiv-2612-25183.md) ([Source](https://arxiv.org/abs/2612.25183)) - `ai/agents`
+1434. [Agentic AI for Automated Foundation Model Analysis in HEP](../../ai/agents/arxiv-2612-19233.md) ([Source](https://arxiv.org/abs/2612.19233)) - `ai/agents`
+1435. [Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models](../../ai/agents/arxiv-2612-18866.md) ([Source](https://arxiv.org/abs/2612.18866)) - `ai/agents`
+1436. [A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems](../../ai/agents/arxiv-2612-14007.md) ([Source](https://arxiv.org/abs/2612.14007)) - `ai/agents`
+1437. [Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy](../../ai/agents/arxiv-2612-19234.md) ([Source](https://arxiv.org/abs/2612.19234)) - `ai/agents`
+1438. [Learning Controllable Trade-offs in Language Models](../../ai/agents/arxiv-2612-17821.md) ([Source](https://arxiv.org/abs/2612.17821)) - `ai/agents`
+1439. [CANDID: Candidate-Driven Intervention for Disciplined Execution in Local Computer-Use Agents](../../ai/agents/arxiv-2611-24977.md) ([Source](https://arxiv.org/abs/2611.24977)) - `ai/agents`
+1440. [Trust Is Not Enough: Influence Calibration for On-Policy Self-Distillation in Agentic RL](../../ai/agents/arxiv-2608-14945.md) ([Source](https://arxiv.org/abs/2608.14945)) - `ai/agents`
+1441. [Apriel Agent Preview: Efficient Post-Training for Enterprise Agents](../../ai/agents/arxiv-2612-25636.md) ([Source](https://arxiv.org/abs/2612.25636)) - `ai/agents`
+1442. [K\=om\=e: 3D Self-Supervision at City Scale](../../ai/agents/arxiv-2608-29426.md) ([Source](https://arxiv.org/abs/2608.29426)) - `ai/agents`
+1443. [EmbodiChain: Generative Simulation and Model Learning for Physical AI](../../ai/agents/arxiv-2612-18550.md) ([Source](https://arxiv.org/abs/2612.18550)) - `ai/agents`
+1444. [Rescuing Zero-Gradient Groups in Agent Reinforcement Learning through Execution-Certified Hindsight Relabeling](../../ai/agents/arxiv-2612-22000.md) ([Source](https://arxiv.org/abs/2612.22000)) - `ai/agents`
+1445. [Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models](../../ai/agents/arxiv-2612-26381.md) ([Source](https://arxiv.org/abs/2612.26381)) - `ai/agents`
+1446. [Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI](../../ai/agents/arxiv-2612-25435.md) ([Source](https://arxiv.org/abs/2612.25435)) - `ai/agents`
+1447. [Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading](../../ai/agents/arxiv-2612-19943.md) ([Source](https://arxiv.org/abs/2612.19943)) - `ai/agents`
+1448. [Subspace-Guided Semantic and Topological Invariant Registration for Annotation-Free Ultrasound Plane Quality Control](../../ai/agents/arxiv-2605-25396.md) ([Source](https://arxiv.org/abs/2605.25396)) - `ai/agents`
+1449. [AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models](../../ai/agents/arxiv-2612-25630.md) ([Source](https://arxiv.org/abs/2612.25630)) - `ai/agents`
+1450. [Beyond the AI-Written Paper: Lessons for Responsible Research from an AI-Only Conference Track](../../ai/agents/arxiv-2612-20152.md) ([Source](https://arxiv.org/abs/2612.20152)) - `ai/agents`
+1451. [Worldviews in Large Language Models](../../ai/agents/arxiv-2611-22670.md) ([Source](https://arxiv.org/abs/2611.22670)) - `ai/agents`
+1452. [Simulating Non-Linear Epidemic Dynamics: An Agent-Based Evaluation of Intervention Strategies and Metapopulation Interactions](../../ai/agents/arxiv-2612-19328.md) ([Source](https://arxiv.org/abs/2612.19328)) - `ai/agents`
+1453. [VQQA: An Agentic Approach for Video Evaluation and Quality Improvement](../../ai/agents/arxiv-2603-12310.md) ([Source](https://arxiv.org/abs/2603.12310)) - `ai/agents`
+1454. [Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act](../../ai/agents/arxiv-2612-22981.md) ([Source](https://arxiv.org/abs/2612.22981)) - `ai/agents`
+1455. [PPAGE: A Predator-Prey Gridworld as an Undergraduate On-Ramp to Multi-Agent Reinforcement Learning](../../ai/agents/arxiv-2612-17371.md) ([Source](https://arxiv.org/abs/2612.17371)) - `ai/agents`
+1456. [Sequential Reasoning in Ophthalmology using Large Language Models](../../ai/agents/arxiv-2612-21321.md) ([Source](https://arxiv.org/abs/2612.21321)) - `ai/agents`
+1457. [On Action-Component Subset Ratios in PPO for Factored Action Spaces](../../ai/agents/arxiv-2612-17781.md) ([Source](https://arxiv.org/abs/2612.17781)) - `ai/agents`
+1458. [RedRSI-RL: Recursive Self-Improvement of Post-Training Infrastructure via Memory-Driven Evolving Workflows and Runtime Co-Design](../../ai/agents/arxiv-2612-18215.md) ([Source](https://arxiv.org/abs/2612.18215)) - `ai/agents`
+1459. [Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion](../../ai/agents/arxiv-2612-25624.md) ([Source](https://arxiv.org/abs/2612.25624)) - `ai/agents`
+1460. [Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot](../../ai/agents/arxiv-2612-18668.md) ([Source](https://arxiv.org/abs/2612.18668)) - `ai/agents`
+1461. [Reward is All You Need for Adversarial Evaluation and Hardening of Agentic AI Systems](../../ai/agents/arxiv-2612-26283.md) ([Source](https://arxiv.org/abs/2612.26283)) - `ai/agents`
+1462. [Atomicity for Agents: Exposing, Exploiting, and Mitigating TOCTOU Vulnerabilities in Browser-Use Agents](../../ai/agents/arxiv-2603-00476.md) ([Source](https://arxiv.org/abs/2603.00476)) - `ai/agents`
+1463. [Onus: Guilty Until Proven Better - Self-Improving Tool-Using Agents Without Verifiers](../../ai/agents/arxiv-2612-21080.md) ([Source](https://arxiv.org/abs/2612.21080)) - `ai/agents`
+1464. [RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement](../../ai/agents/arxiv-2612-22670.md) ([Source](https://arxiv.org/abs/2612.22670)) - `ai/agents`
+1465. [Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention](../../ai/agents/arxiv-2612-21785.md) ([Source](https://arxiv.org/abs/2612.21785)) - `ai/agents`
+1466. [CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies](../../ai/agents/arxiv-2612-16912.md) ([Source](https://arxiv.org/abs/2612.16912)) - `ai/agents`
+1467. [Coarse complexity hides long-lived memory in confined non-commutative random walks](../../ai/agents/arxiv-2612-09719.md) ([Source](https://arxiv.org/abs/2612.09719)) - `ai/agents`
+1468. [Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet](../../ai/agents/arxiv-2612-19986.md) ([Source](https://arxiv.org/abs/2612.19986)) - `ai/agents`
+1469. [When Memory Becomes Authority: Benchmarking Authority Collapse at the Memory Consolidation Boundary](../../ai/agents/arxiv-2608-01679.md) ([Source](https://arxiv.org/abs/2608.01679)) - `ai/agents`
+1470. [Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification](../../ai/agents/arxiv-2612-19209.md) ([Source](https://arxiv.org/abs/2612.19209)) - `ai/agents`
+1471. [Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs](../../ai/agents/arxiv-2612-11046.md) ([Source](https://arxiv.org/abs/2612.11046)) - `ai/agents`
+1472. [El Agente Creativo: The Many Ways an Idea Begins](../../ai/agents/arxiv-2612-21016.md) ([Source](https://arxiv.org/abs/2612.21016)) - `ai/agents`
+1473. [Mind the Gap Between Spatial Reasoning and Acting! Step-by-Step Evaluation of Agents With Spatial-Gym](../../ai/agents/arxiv-2604-09338.md) ([Source](https://arxiv.org/abs/2604.09338)) - `ai/agents`
+1474. [An Epistemic First-Order Modal Logic for Actual Causality](../../ai/agents/arxiv-2612-18425.md) ([Source](https://arxiv.org/abs/2612.18425)) - `ai/agents`
+1475. [LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction](../../ai/agents/arxiv-2612-21429.md) ([Source](https://arxiv.org/abs/2612.21429)) - `ai/agents`
+1476. [ConstructionBench: How Does Collaborative Visual Construction Scale?](../../ai/agents/arxiv-2612-22831.md) ([Source](https://arxiv.org/abs/2612.22831)) - `ai/agents`
+1477. [Automating Combinatorial Optimization Knowledge Transfer with LLMs](../../ai/agents/arxiv-2612-21047.md) ([Source](https://arxiv.org/abs/2612.21047)) - `ai/agents`
+1478. [An Email-Based Marine Data-Science Agent](../../ai/agents/arxiv-2612-26727.md) ([Source](https://arxiv.org/abs/2612.26727)) - `ai/agents`
+1479. [The Autonomous Research Compiler for Physics-Verified Device Design](../../ai/agents/arxiv-2612-08604.md) ([Source](https://arxiv.org/abs/2612.08604)) - `ai/agents`
+1480. [Can't Be Done or Can't Do? Attributing Abstention in Decentralized Heterogeneous Multi-Agent Systems](../../ai/agents/arxiv-2612-10746.md) ([Source](https://arxiv.org/abs/2612.10746)) - `ai/agents`
+1481. [PACT: Pre-Action Conditioned with Team Attention for Open Ad Hoc Teamwork](../../ai/agents/arxiv-2612-20584.md) ([Source](https://arxiv.org/abs/2612.20584)) - `ai/agents`
+1482. [Physical residual diagnostics for reliable agent-driven optical experiments](../../ai/agents/arxiv-2608-05990.md) ([Source](https://arxiv.org/abs/2608.05990)) - `ai/agents`
+1483. [RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding](../../ai/agents/arxiv-2612-21618.md) ([Source](https://arxiv.org/abs/2612.21618)) - `ai/agents`
+1484. [EconSecBench: Benchmarking the Economic Security of LLM Agents](../../ai/agents/arxiv-2612-12320.md) ([Source](https://arxiv.org/abs/2612.12320)) - `ai/agents`
+1485. [PreMortem: Predicting the Payoff of Agentic Code Changes](../../ai/agents/arxiv-2612-21234.md) ([Source](https://arxiv.org/abs/2612.21234)) - `ai/agents`
+1486. [Coordinating RL Agents through Scalable Inference-Time Search](../../ai/agents/arxiv-2612-18577.md) ([Source](https://arxiv.org/abs/2612.18577)) - `ai/agents`
+1487. [Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](../../ai/agents/arxiv-2612-18043.md) ([Source](https://arxiv.org/abs/2612.18043)) - `ai/agents`
+1488. [StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents](../../ai/agents/arxiv-2612-22335.md) ([Source](https://arxiv.org/abs/2612.22335)) - `ai/agents`
+1489. [GenByCode: Can Coding Agents Do the Job of Image Generation Models?](../../ai/agents/arxiv-2612-18142.md) ([Source](https://arxiv.org/abs/2612.18142)) - `ai/agents`
+1490. [Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests](../../ai/agents/arxiv-2612-25697.md) ([Source](https://arxiv.org/abs/2612.25697)) - `ai/agents`
+1491. [Evidence-Gated Lifecycle Decision Framework for LoRA Adapter Ecosystems](../../ai/agents/arxiv-2612-19570.md) ([Source](https://arxiv.org/abs/2612.19570)) - `ai/agents`
+1492. [Evaluating Recursive Self-Improvement for Agent Token Efficiency](../../ai/agents/arxiv-2612-22689.md) ([Source](https://arxiv.org/abs/2612.22689)) - `ai/agents`
+1493. [Core-Halo Decomposition: Decentralizing Large-Scale Fixed-Point Problems](../../ai/agents/arxiv-2605-08681.md) ([Source](https://arxiv.org/abs/2605.08681)) - `ai/agents`
+1494. [Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights](../../ai/agents/arxiv-2612-26840.md) ([Source](https://arxiv.org/abs/2612.26840)) - `ai/agents`
+1495. [Recovering Tool Caches from Mutable Contexts via Projection Steering](../../ai/agents/arxiv-2612-25827.md) ([Source](https://arxiv.org/abs/2612.25827)) - `ai/agents`
+1496. [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](../../ai/agents/arxiv-2612-04826.md) ([Source](https://arxiv.org/abs/2612.04826)) - `ai/agents`
+1497. [DiPO: Disentangled Perplexity Policy Optimization for Fine-grained Exploration-Exploitation Trade-Off](../../ai/agents/arxiv-2604-13902.md) ([Source](https://arxiv.org/abs/2604.13902)) - `ai/agents`
+1498. [Automating Auditing Games of Sandbagging](../../ai/agents/arxiv-2612-19345.md) ([Source](https://arxiv.org/abs/2612.19345)) - `ai/agents`
+1499. [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](../../ai/agents/arxiv-2612-25217.md) ([Source](https://arxiv.org/abs/2612.25217)) - `ai/agents`
+1500. [MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation](../../ai/agents/arxiv-2611-36894.md) ([Source](https://arxiv.org/abs/2611.36894)) - `ai/agents`
+1501. [Learning What to Remember: A Cognitively Grounded Multi-Factor Value Model for Agentic Memory](../../ai/agents/arxiv-2606-12945.md) ([Source](https://arxiv.org/abs/2606.12945)) - `ai/agents`
+1502. [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](../../ai/agents/arxiv-2612-20526.md) ([Source](https://arxiv.org/abs/2612.20526)) - `ai/agents`
+1503. [LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces](../../ai/agents/arxiv-2612-17584.md) ([Source](https://arxiv.org/abs/2612.17584)) - `ai/agents`
+1504. [APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution](../../ai/agents/arxiv-2612-20788.md) ([Source](https://arxiv.org/abs/2612.20788)) - `ai/agents`
+1505. [Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding](../../ai/agents/arxiv-2612-20811.md) ([Source](https://arxiv.org/abs/2612.20811)) - `ai/agents`
+1506. [HintTrees: Counterfactual Credit Assignment for Self-Guided Agent Reinforcement Learning](../../ai/agents/arxiv-2612-21469.md) ([Source](https://arxiv.org/abs/2612.21469)) - `ai/agents`
+1507. [CF-MoE: Decision-Aligned Credit Factorization for Mixture-of-Experts Agents](../../ai/agents/arxiv-2612-16587.md) ([Source](https://arxiv.org/abs/2612.16587)) - `ai/agents`
+1508. [CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](../../ai/agents/arxiv-2612-18082.md) ([Source](https://arxiv.org/abs/2612.18082)) - `ai/agents`
+1509. [Co-Harness: Co-Evolving Harnesses and Model Weights for LLM Agents](../../ai/agents/arxiv-2607-22688.md) ([Source](https://arxiv.org/abs/2607.22688)) - `ai/agents`
+1510. [Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents](../../ai/agents/arxiv-2612-22220.md) ([Source](https://arxiv.org/abs/2612.22220)) - `ai/agents`
+1511. [A Neuro-Symbolic Approach to Strategy Synthesis for Strategic Logics](../../ai/agents/arxiv-2606-17962.md) ([Source](https://arxiv.org/abs/2606.17962)) - `ai/agents`
+1512. [Canonifier: Byzantine Fault-Tolerant, Deterministic LLM Inference Across Heterogeneous GPUs](../../ai/agents/arxiv-2612-08359.md) ([Source](https://arxiv.org/abs/2612.08359)) - `ai/agents`
+1513. [Explicit Intelligence: Scaling Real-Time and Closed-Loop Code-as-Policies for Robot Deployments](../../ai/agents/arxiv-2612-26639.md) ([Source](https://arxiv.org/abs/2612.26639)) - `ai/agents`
+1514. [BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement](../../ai/agents/arxiv-2612-26389.md) ([Source](https://arxiv.org/abs/2612.26389)) - `ai/agents`
+1515. [ResearchWorld: Evaluating and Improving AI Research Agents](../../ai/agents/arxiv-2612-09905.md) ([Source](https://arxiv.org/abs/2612.09905)) - `ai/agents`
+1516. [A Lifecycle Assurance Framework for Agentic Software with a Formally Analysed Decommissioning Phase](../../ai/agents/arxiv-2612-22059.md) ([Source](https://arxiv.org/abs/2612.22059)) - `ai/agents`
+1517. [BubbleTune: Moving Agent Experience into Weights with Spare Serving Capacity](../../ai/agents/arxiv-2612-21547.md) ([Source](https://arxiv.org/abs/2612.21547)) - `ai/agents`
+1518. [TrialCopilot: An agentic AI system for target trial emulation using real-world data](../../ai/agents/arxiv-2612-27064.md) ([Source](https://arxiv.org/abs/2612.27064)) - `ai/agents`
+1519. [SLA-Aware Task Offloading in the IoT Edge-Cloud Continuum: Class-Weighted Deep Reinforcement Learning Against an Exact Optimum](../../ai/agents/arxiv-2611-10638.md) ([Source](https://arxiv.org/abs/2611.10638)) - `ai/agents`
+1520. [Transparent Context Compaction Improves Commitment Adherence and Reduces Confident Errors in Coding Agents](../../ai/agents/arxiv-2610-20116.md) ([Source](https://arxiv.org/abs/2610.20116)) - `ai/agents`
+1521. [Agentic AI Optimization of a Verifiable $1/\sqrt{x}$ Quantum Circuit](../../ai/agents/arxiv-2612-20052.md) ([Source](https://arxiv.org/abs/2612.20052)) - `ai/agents`
+1522. [Locate, Then Orient: Factorized Supervision for Situated Pose Retrieval in 3D Scenes](../../ai/agents/arxiv-2612-17775.md) ([Source](https://arxiv.org/abs/2612.17775)) - `ai/agents`
+1523. [Intelligent Dialog Agent Modeling in Human-Centered Artificial Intelligence Applications](../../ai/agents/arxiv-2612-20172.md) ([Source](https://arxiv.org/abs/2612.20172)) - `ai/agents`
+1524. [Multimodal Learning Analytics in Open-Ended Learning Environments](../../ai/agents/arxiv-2612-26618.md) ([Source](https://arxiv.org/abs/2612.26618)) - `ai/agents`
+1525. [Self-Improvements in Modern Agentic Systems: A Survey](../../ai/agents/arxiv-2607-13104.md) ([Source](https://arxiv.org/abs/2607.13104)) - `ai/agents`
+1526. [Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation](../../ai/agents/arxiv-2612-26529.md) ([Source](https://arxiv.org/abs/2612.26529)) - `ai/agents`
+1527. [Swarms as Hot Molecules: A Thermodynamics of Agentic Communication](../../ai/agents/arxiv-2612-21331.md) ([Source](https://arxiv.org/abs/2612.21331)) - `ai/agents`
+1528. [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](../../ai/agents/arxiv-2612-17952.md) ([Source](https://arxiv.org/abs/2612.17952)) - `ai/agents`
+1529. [VIC-HTN: Verifiable Intent Compilation with LLMs as Untrusted Parsers](../../ai/agents/arxiv-2612-21640.md) ([Source](https://arxiv.org/abs/2612.21640)) - `ai/agents`
+1530. [Beyond Loop Escape: Recurrent Horizon Truncation and the Limits of Feature Hijacking in LLM Weight-Space Editing](../../ai/agents/arxiv-2612-19633.md) ([Source](https://arxiv.org/abs/2612.19633)) - `ai/agents`
+1531. [Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning](../../ai/agents/arxiv-2612-22921.md) ([Source](https://arxiv.org/abs/2612.22921)) - `ai/agents`
+1532. [SheetCompass: Hierarchical Relation Graphs for Agentic Spreadsheet Reasoning](../../ai/agents/arxiv-2608-14452.md) ([Source](https://arxiv.org/abs/2608.14452)) - `ai/agents`
+1533. [One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering](../../ai/agents/arxiv-2612-20485.md) ([Source](https://arxiv.org/abs/2612.20485)) - `ai/agents`
+1534. [A Workforce Agent for Labor Market Question and Answering](../../ai/agents/arxiv-2612-19497.md) ([Source](https://arxiv.org/abs/2612.19497)) - `ai/agents`
+1535. [Agentic AI uncovers conserved cross-tissue protein co-abundance programs inaccessible to single-dataset analysis](../../ai/agents/arxiv-2608-28990.md) ([Source](https://arxiv.org/abs/2608.28990)) - `ai/agents`
+1536. [DriveCache: Action-Aware Cache for Efficient Driving World Model Inference](../../ai/agents/arxiv-2608-16354.md) ([Source](https://arxiv.org/abs/2608.16354)) - `ai/agents`
+1537. [Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model](../../ai/agents/arxiv-2612-19988.md) ([Source](https://arxiv.org/abs/2612.19988)) - `ai/agents`
+1538. [AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science](../../ai/agents/arxiv-2612-19557.md) ([Source](https://arxiv.org/abs/2612.19557)) - `ai/agents`
+1539. [Ask Me Anything: Towards Designing an Effective Code Chat Agent with Heterogeneous Information Sources](../../ai/agents/arxiv-2612-26015.md) ([Source](https://arxiv.org/abs/2612.26015)) - `ai/agents`
+1540. [Predict, Reconcile, Direct: Three Skills for Digital-Twin Enabled Agentic 6G Base Stations](../../ai/agents/arxiv-2612-22426.md) ([Source](https://arxiv.org/abs/2612.22426)) - `ai/agents`
+1541. [A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data](../../ai/agents/arxiv-2612-22685.md) ([Source](https://arxiv.org/abs/2612.22685)) - `ai/agents`
+1542. [Minara Agent: A Finance-Native Runtime with Outcome-Gated Self-Improvement](../../ai/agents/arxiv-2612-19065.md) ([Source](https://arxiv.org/abs/2612.19065)) - `ai/agents`
+1543. [Operator Language Model: a world model of PDEs with the precision of numerical solvers](../../ai/agents/arxiv-2612-22806.md) ([Source](https://arxiv.org/abs/2612.22806)) - `ai/agents`
+1544. [Failure-Transparent Agents: Benchmarking Post-Failure Reporting in Tool-Using Language Models](../../ai/agents/arxiv-2609-35732.md) ([Source](https://arxiv.org/abs/2609.35732)) - `ai/agents`
+1545. [StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents](../../ai/agents/arxiv-2612-26972.md) ([Source](https://arxiv.org/abs/2612.26972)) - `ai/agents`
+1546. [PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs](../../ai/agents/arxiv-2612-22794.md) ([Source](https://arxiv.org/abs/2612.22794)) - `ai/agents`
+1547. [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](../../ai/agents/arxiv-2612-27214.md) ([Source](https://arxiv.org/abs/2612.27214)) - `ai/agents`
+1548. [Before the Next Rollout: Diagnosing Skill Utility Shifts from Policy Updates](../../ai/agents/arxiv-2610-39358.md) ([Source](https://arxiv.org/abs/2610.39358)) - `ai/agents`
+1549. [CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering](../../ai/agents/arxiv-2612-21750.md) ([Source](https://arxiv.org/abs/2612.21750)) - `ai/agents`
+1550. [A World-modelling Account of Long-term Theory of Mind in Humans and Machines](../../ai/agents/arxiv-2612-22006.md) ([Source](https://arxiv.org/abs/2612.22006)) - `ai/agents`
+1551. [Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop](../../ai/agents/arxiv-2612-19276.md) ([Source](https://arxiv.org/abs/2612.19276)) - `ai/agents`
+1552. [FastCWM: Streaming Code World Models That Learn from Their Own Renders](../../ai/agents/arxiv-2612-01144.md) ([Source](https://arxiv.org/abs/2612.01144)) - `ai/agents`
+1553. [KG-Based Memory of Intervention Scenarios and Decisions for Agents Assisting Industrial Maintenance](../../ai/agents/arxiv-2612-26456.md) ([Source](https://arxiv.org/abs/2612.26456)) - `ai/agents`
+1554. [CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle](../../ai/agents/arxiv-2612-22656.md) ([Source](https://arxiv.org/abs/2612.22656)) - `ai/agents`
+1555. [How Many Human Approvals Can an LLM Guardrail Save? A Case Study on Production Agent Logs](../../ai/agents/arxiv-2612-21585.md) ([Source](https://arxiv.org/abs/2612.21585)) - `ai/agents`
+1556. [SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](../../ai/agents/arxiv-2612-21946.md) ([Source](https://arxiv.org/abs/2612.21946)) - `ai/agents`
+1557. [Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents](../../ai/agents/arxiv-2612-22025.md) ([Source](https://arxiv.org/abs/2612.22025)) - `ai/agents`
+1558. [Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?](../../ai/agents/arxiv-2612-17605.md) ([Source](https://arxiv.org/abs/2612.17605)) - `ai/agents`
+1559. [ACES: Specializing Query Engines with AI Agents under Assumption Contracts](../../ai/agents/arxiv-2612-26905.md) ([Source](https://arxiv.org/abs/2612.26905)) - `ai/agents`
+1560. [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](../../ai/agents/arxiv-2612-22634.md) ([Source](https://arxiv.org/abs/2612.22634)) - `ai/agents`
+1561. [Multi-objective molecular inverse design through weighted and autonomous preference optimization](../../ai/agents/arxiv-2612-25761.md) ([Source](https://arxiv.org/abs/2612.25761)) - `ai/agents`
+1562. [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](../../ai/agents/arxiv-2612-26760.md) ([Source](https://arxiv.org/abs/2612.26760)) - `ai/agents`
+1563. [Agentic Algorithm Design: LLMs that Propose, Formalise, and Prove Runtime Bounds for Evolutionary Algorithms in Lean](../../ai/agents/arxiv-2610-35595.md) ([Source](https://arxiv.org/abs/2610.35595)) - `ai/agents`
+1564. [SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?](../../ai/agents/arxiv-2612-26678.md) ([Source](https://arxiv.org/abs/2612.26678)) - `ai/agents`
+1565. [Policy Placement and Evidence Access in Multi-Agent EHR Workflows](../../ai/agents/arxiv-2612-17996.md) ([Source](https://arxiv.org/abs/2612.17996)) - `ai/agents`
+1566. [Gleaner: A Searchable Catalogue of What a Large AI-Written Proof Leaves Behind](../../ai/agents/arxiv-2612-18066.md) ([Source](https://arxiv.org/abs/2612.18066)) - `ai/agents`
+1567. [SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps](../../ai/agents/arxiv-2612-20489.md) ([Source](https://arxiv.org/abs/2612.20489)) - `ai/agents`
+1568. [Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence](../../ai/agents/arxiv-2612-20695.md) ([Source](https://arxiv.org/abs/2612.20695)) - `ai/agents`
+1569. [A Deep Reinforcement Learning Framework for Closed-loop Guidance of Fish Schools via Virtual Agents](../../ai/agents/arxiv-2603-28200.md) ([Source](https://arxiv.org/abs/2603.28200)) - `ai/agents`
+1570. [Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More](../../ai/agents/arxiv-2612-26198.md) ([Source](https://arxiv.org/abs/2612.26198)) - `ai/agents`
+1571. [Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills](../../ai/agents/arxiv-2612-25352.md) ([Source](https://arxiv.org/abs/2612.25352)) - `ai/agents`
+1572. [Online Fair Division with Budget Constraints](../../ai/agents/arxiv-2607-23310.md) ([Source](https://arxiv.org/abs/2607.23310)) - `ai/agents`
+1573. [REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces](../../ai/agents/arxiv-2612-18589.md) ([Source](https://arxiv.org/abs/2612.18589)) - `ai/agents`
+1574. [Agentic Continual Pre-training for Data Science Agents](../../ai/agents/arxiv-2612-20062.md) ([Source](https://arxiv.org/abs/2612.20062)) - `ai/agents`
+1575. [CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](../../ai/agents/arxiv-2612-19067.md) ([Source](https://arxiv.org/abs/2612.19067)) - `ai/agents`
+1576. [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](../../ai/agents/arxiv-2611-35062.md) ([Source](https://arxiv.org/abs/2611.35062)) - `ai/agents`
+1577. [Seeing or Guessing? An Empirical Study of Biases in Spatial Reasoning for Vision-Language Models via Counterfactuals](../../ai/agents/arxiv-2611-38120.md) ([Source](https://arxiv.org/abs/2611.38120)) - `ai/agents`
+1578. [Fish Audio Realtime1-Mini Technical Report](../../ai/agents/arxiv-2612-21664.md) ([Source](https://arxiv.org/abs/2612.21664)) - `ai/agents`
+1579. [Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents](../../ai/agents/arxiv-2605-30159.md) ([Source](https://arxiv.org/abs/2605.30159)) - `ai/agents`
+1580. [Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework](../../ai/agents/arxiv-2612-22279.md) ([Source](https://arxiv.org/abs/2612.22279)) - `ai/agents`
+1581. [FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems](../../ai/agents/arxiv-2612-17924.md) ([Source](https://arxiv.org/abs/2612.17924)) - `ai/agents`
+1582. [Concentrated Liquidity Provision via Reinforcement Learning](../../ai/agents/arxiv-2608-19389.md) ([Source](https://arxiv.org/abs/2608.19389)) - `ai/agents`
+1583. [LatentJoin: Subspace RoPE-Phase Repair and Spectral Anomaly Governance for Fork-Join KV Reuse in Autonomous Network Agent Systems](../../ai/agents/arxiv-2612-21308.md) ([Source](https://arxiv.org/abs/2612.21308)) - `ai/agents`
+1584. [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](../../ai/agents/arxiv-2612-25152.md) ([Source](https://arxiv.org/abs/2612.25152)) - `ai/agents`
+1585. [RE-TRAC: REcursive TRAjectory Compression for Deep Search Agents](../../ai/agents/arxiv-2602-02486.md) ([Source](https://arxiv.org/abs/2602.02486)) - `ai/agents`
+1586. [Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics](../../ai/agents/arxiv-2612-25370.md) ([Source](https://arxiv.org/abs/2612.25370)) - `ai/agents`
+1587. [Aligning scientific language-model agents at methodological decision points](../../ai/agents/arxiv-2612-25625.md) ([Source](https://arxiv.org/abs/2612.25625)) - `ai/agents`
+1588. [ViRAN: Coordinating Task-Aware Video Delivery and RAN Capacity Control](../../ai/agents/arxiv-2612-18067.md) ([Source](https://arxiv.org/abs/2612.18067)) - `ai/agents`
+1589. [From Actions to Agents: Constructing canonical percept-action loops from causal models](../../ai/agents/arxiv-2612-27078.md) ([Source](https://arxiv.org/abs/2612.27078)) - `ai/agents`
+1590. [No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement](../../ai/agents/arxiv-2612-19713.md) ([Source](https://arxiv.org/abs/2612.19713)) - `ai/agents`
+1591. [World Model-Enabled Causal Digital Twins for Semantic Communications in Physical AI Systems](../../ai/agents/arxiv-2605-16547.md) ([Source](https://arxiv.org/abs/2605.16547)) - `ai/agents`
+1592. [Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents](../../ai/agents/arxiv-2612-20339.md) ([Source](https://arxiv.org/abs/2612.20339)) - `ai/agents`
+1593. [The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks](../../ai/agents/arxiv-2611-07461.md) ([Source](https://arxiv.org/abs/2611.07461)) - `ai/agents`
+1594. [Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research](../../ai/agents/arxiv-2612-25399.md) ([Source](https://arxiv.org/abs/2612.25399)) - `ai/agents`
+1595. [Domain as a service in self-evolving ocean acoustic agents: Application and practice](../../ai/agents/arxiv-2612-19114.md) ([Source](https://arxiv.org/abs/2612.19114)) - `ai/agents`
+1596. [A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute](../../ai/agents/arxiv-2612-18784.md) ([Source](https://arxiv.org/abs/2612.18784)) - `ai/agents`
+1597. [RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?](../../ai/agents/arxiv-2612-21771.md) ([Source](https://arxiv.org/abs/2612.21771)) - `ai/agents`
+1598. [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](../../ai/agents/arxiv-2612-22951.md) ([Source](https://arxiv.org/abs/2612.22951)) - `ai/agents`
+1599. [The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI](../../ai/agents/arxiv-2612-26007.md) ([Source](https://arxiv.org/abs/2612.26007)) - `ai/agents`
+1600. [VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation](../../ai/agents/arxiv-2612-26190.md) ([Source](https://arxiv.org/abs/2612.26190)) - `ai/agents`
+1601. [Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies](../../ai/agents/arxiv-2612-26367.md) ([Source](https://arxiv.org/abs/2612.26367)) - `ai/agents`
+1602. [RudderBench: A Benchmark for Assessing the Risk of Loss of Control in Autonomous Task Execution by LLM Agents](../../ai/agents/arxiv-2612-09477.md) ([Source](https://arxiv.org/abs/2612.09477)) - `ai/agents`
+1603. [Slurmtainer: Safer Agentic Supercomputer Use in Userland](../../ai/agents/arxiv-2612-21776.md) ([Source](https://arxiv.org/abs/2612.21776)) - `ai/agents`
+1604. [Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem](../../ai/agents/arxiv-2612-17398.md) ([Source](https://arxiv.org/abs/2612.17398)) - `ai/agents`
+1605. [EMHO: EMbodied Agent Harness Optimization via Experience Traces](../../ai/agents/arxiv-2610-08432.md) ([Source](https://arxiv.org/abs/2610.08432)) - `ai/agents`
+1606. [ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care](../../ai/agents/arxiv-2612-19399.md) ([Source](https://arxiv.org/abs/2612.19399)) - `ai/agents`
+1607. [AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](../../ai/agents/arxiv-2612-25601.md) ([Source](https://arxiv.org/abs/2612.25601)) - `ai/agents`
+1608. [ITDRBench: An Agent in a China Shop](../../ai/agents/arxiv-2612-18871.md) ([Source](https://arxiv.org/abs/2612.18871)) - `ai/agents`
+1609. [Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness](../../ai/agents/arxiv-2612-19499.md) ([Source](https://arxiv.org/abs/2612.19499)) - `ai/agents`
+1610. [Look Then Write: How Attention Heads Turn Temporal Evidence into Decisions in Vision-Language Models](../../ai/agents/arxiv-2612-20531.md) ([Source](https://arxiv.org/abs/2612.20531)) - `ai/agents`
+1611. [VISTA: An Attention-Based Multi-Agent Reinforcement Learning Architecture for Space Situational Awareness Sensor Tasking](../../ai/agents/arxiv-2609-23875.md) ([Source](https://arxiv.org/abs/2609.23875)) - `ai/agents`
+1612. [Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models](../../ai/agents/arxiv-2612-19303.md) ([Source](https://arxiv.org/abs/2612.19303)) - `ai/agents`
+1613. [Formally Verifying Signal's Security at the Machine-Code Level](../../ai/agents/arxiv-2612-26424.md) ([Source](https://arxiv.org/abs/2612.26424)) - `ai/agents`
+1614. [Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?](../../ai/agents/arxiv-2612-20577.md) ([Source](https://arxiv.org/abs/2612.20577)) - `ai/agents`
+1615. [When Should Agents Build Reusable Tools?](../../ai/agents/arxiv-2612-17463.md) ([Source](https://arxiv.org/abs/2612.17463)) - `ai/agents`
+1616. [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](../../ai/agents/arxiv-2612-16433.md) ([Source](https://arxiv.org/abs/2612.16433)) - `ai/agents`
+1617. [Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision](../../ai/agents/arxiv-2612-18060.md) ([Source](https://arxiv.org/abs/2612.18060)) - `ai/agents`
+1618. [Evaluating Scaffolding-Oriented Multi-Agent Large Language Model System for Clinical Interview Training](../../ai/agents/arxiv-2609-10939.md) ([Source](https://arxiv.org/abs/2609.10939)) - `ai/agents`
+1619. [ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes](../../ai/agents/arxiv-2612-18211.md) ([Source](https://arxiv.org/abs/2612.18211)) - `ai/agents`
+1620. [ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?](../../ai/agents/arxiv-2612-26541.md) ([Source](https://arxiv.org/abs/2612.26541)) - `ai/agents`
+1621. [QuantaAlpha: An Evolutionary Framework for LLM-Driven Alpha Mining](../../ai/agents/arxiv-2602-07085.md) ([Source](https://arxiv.org/abs/2602.07085)) - `ai/agents`
+1622. [SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design](../../ai/agents/arxiv-2612-26037.md) ([Source](https://arxiv.org/abs/2612.26037)) - `ai/agents`
+1623. [Behavioral Assurance for Socially Deployed AI Agents](../../ai/agents/arxiv-2611-19564.md) ([Source](https://arxiv.org/abs/2611.19564)) - `ai/agents`
+1624. [Vero: Can AI Agents Build Formally Verified Software Repositories?](../../ai/agents/arxiv-2608-13522.md) ([Source](https://arxiv.org/abs/2608.13522)) - `ai/agents`
+1625. [NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses](../../ai/agents/arxiv-2612-25663.md) ([Source](https://arxiv.org/abs/2612.25663)) - `ai/agents`
+1626. [Can Coding Agents Verify Their Own Diagnoses?](../../ai/agents/arxiv-2612-09483.md) ([Source](https://arxiv.org/abs/2612.09483)) - `ai/agents`
+1627. [SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling](../../ai/agents/arxiv-2607-08565.md) ([Source](https://arxiv.org/abs/2607.08565)) - `ai/agents`
+1628. [CARTA: Composing and Preserving Relational Structure for Deep-Search Training](../../ai/agents/arxiv-2612-20124.md) ([Source](https://arxiv.org/abs/2612.20124)) - `ai/agents`
+1629. [Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents](../../ai/agents/arxiv-2611-39728.md) ([Source](https://arxiv.org/abs/2611.39728)) - `ai/agents`
+1630. [WebRider: Persona-Conditioned Intent Controllers for Live-Web Assistance](../../ai/agents/arxiv-2608-06704.md) ([Source](https://arxiv.org/abs/2608.06704)) - `ai/agents`
+1631. [Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It](../../ai/agents/arxiv-2612-04613.md) ([Source](https://arxiv.org/abs/2612.04613)) - `ai/agents`
+1632. [RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents](../../ai/agents/arxiv-2612-18054.md) ([Source](https://arxiv.org/abs/2612.18054)) - `ai/agents`
+1633. [A Second Opinion for Memory: Label-Free Error Stratification and Selective Repair for Long-Term Conversational Agents](../../ai/agents/arxiv-2612-21999.md) ([Source](https://arxiv.org/abs/2612.21999)) - `ai/agents`
+1634. [CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent](../../ai/agents/arxiv-2612-20859.md) ([Source](https://arxiv.org/abs/2612.20859)) - `ai/agents`
+1635. [Nobody Reads the Code Anymore. Time for Software Engineering!](../../ai/agents/arxiv-2612-26924.md) ([Source](https://arxiv.org/abs/2612.26924)) - `ai/agents`
+1636. [How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents](../../ai/agents/arxiv-2612-18321.md) ([Source](https://arxiv.org/abs/2612.18321)) - `ai/agents`
+1637. [From Pixels to Structure: Compact State-Space Memory for Video World Models](../../ai/agents/arxiv-2612-21326.md) ([Source](https://arxiv.org/abs/2612.21326)) - `ai/agents`
+1638. [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](../../ai/agents/arxiv-2612-18501.md) ([Source](https://arxiv.org/abs/2612.18501)) - `ai/agents`
+1639. [QoSkill: Unifying Skill Selection and Execution for QoS-Aware LLM Agents](../../ai/agents/arxiv-2612-19887.md) ([Source](https://arxiv.org/abs/2612.19887)) - `ai/agents`
+1640. [Evidence-Driven Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](../../ai/agents/arxiv-2612-16358.md) ([Source](https://arxiv.org/abs/2612.16358)) - `ai/agents`
+1641. [From Tasks to Projects: Long-Horizon Software Engineering Agents](../../ai/agents/arxiv-2612-21569.md) ([Source](https://arxiv.org/abs/2612.21569)) - `ai/agents`
+1642. [My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory](../../ai/agents/arxiv-2612-25673.md) ([Source](https://arxiv.org/abs/2612.25673)) - `ai/agents`
+1643. [Flag or Proceed -- Investigating When AI Agents Reach Out to Humans](../../ai/agents/arxiv-2612-18640.md) ([Source](https://arxiv.org/abs/2612.18640)) - `ai/agents`
+1644. [Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation](../../ai/agents/arxiv-2612-17965.md) ([Source](https://arxiv.org/abs/2612.17965)) - `ai/agents`
+1645. [FEAL: The First Exam for Agentic Laboratories](../../ai/agents/arxiv-2612-25628.md) ([Source](https://arxiv.org/abs/2612.25628)) - `ai/agents`
+1646. [Chain-of-World: Video Editing Where the World Follows the Laws of Physics](../../ai/agents/arxiv-2612-26047.md) ([Source](https://arxiv.org/abs/2612.26047)) - `ai/agents`
+1647. [QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation](../../ai/agents/arxiv-2612-18369.md) ([Source](https://arxiv.org/abs/2612.18369)) - `ai/agents`
+1648. [Treating Reasoning as a Cost in Open-World Agentic Planning](../../ai/agents/arxiv-2612-20708.md) ([Source](https://arxiv.org/abs/2612.20708)) - `ai/agents`
+1649. [PaperArena: An Evaluation Benchmark for Tool-Augmented Agentic Reasoning on Scientific Literature](../../ai/agents/arxiv-2510-10909.md) ([Source](https://arxiv.org/abs/2510.10909)) - `ai/agents`
+1650. [Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents](../../ai/agents/arxiv-2611-22245.md) ([Source](https://arxiv.org/abs/2611.22245)) - `ai/agents`
+1651. [Agentic Reinforcement Learning with Observation-Calibrated Self-Distillation](../../ai/agents/arxiv-2608-04788.md) ([Source](https://arxiv.org/abs/2608.04788)) - `ai/agents`
+1652. [COVENANT: Natural-Language Workflow Compilation for Aligned Agent Execution](../../ai/agents/arxiv-2607-25400.md) ([Source](https://arxiv.org/abs/2607.25400)) - `ai/agents`
+1653. [Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments](../../ai/agents/arxiv-2612-19732.md) ([Source](https://arxiv.org/abs/2612.19732)) - `ai/agents`
+1654. [Selective Tool-Context Calibration for MCP Agents](../../ai/agents/arxiv-2612-17474.md) ([Source](https://arxiv.org/abs/2612.17474)) - `ai/agents`
+1655. [Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance](../../ai/agents/arxiv-2612-19310.md) ([Source](https://arxiv.org/abs/2612.19310)) - `ai/agents`
+1656. [Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers](../../ai/agents/arxiv-2612-25687.md) ([Source](https://arxiv.org/abs/2612.25687)) - `ai/agents`
+1657. [AIRun: A Production Framework for Failure-Driven MCP Tool Evolution](../../ai/agents/arxiv-2612-21382.md) ([Source](https://arxiv.org/abs/2612.21382)) - `ai/agents`
+1658. [Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain](../../ai/agents/arxiv-2612-19473.md) ([Source](https://arxiv.org/abs/2612.19473)) - `ai/agents`
+1659. [Cinematic Source Separation with Dialogue-Driven Sidechain Ducking](../../ai/agents/arxiv-2612-22588.md) ([Source](https://arxiv.org/abs/2612.22588)) - `ai/agents`
+1660. [VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents](../../ai/agents/arxiv-2612-05497.md) ([Source](https://arxiv.org/abs/2612.05497)) - `ai/agents`
+1661. [Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles](../../ai/agents/arxiv-2612-17689.md) ([Source](https://arxiv.org/abs/2612.17689)) - `ai/agents`
+1662. [Stochastic Rounding Enables End-to-End Low-Precision Asynchronous RL](../../ai/agents/arxiv-2612-18291.md) ([Source](https://arxiv.org/abs/2612.18291)) - `ai/agents`
+1663. [Bayesian Learning of Graph-Based Interaction Potentials with Applications to Studying Animal Behavior](../../ai/agents/arxiv-2612-18719.md) ([Source](https://arxiv.org/abs/2612.18719)) - `ai/agents`
+1664. [Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems](../../ai/agents/arxiv-2612-27056.md) ([Source](https://arxiv.org/abs/2612.27056)) - `ai/agents`
+1665. [Learning Latent Specifications from Structural Peers](../../ai/agents/arxiv-2612-25449.md) ([Source](https://arxiv.org/abs/2612.25449)) - `ai/agents`
+1666. [When to Remember: Working-Set Scheduling for Agentic RL Rollouts](../../ai/agents/arxiv-2612-22039.md) ([Source](https://arxiv.org/abs/2612.22039)) - `ai/agents`
+1667. [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](../../ai/agents/arxiv-2611-38800.md) ([Source](https://arxiv.org/abs/2611.38800)) - `ai/agents`
+1668. [RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science](../../ai/agents/arxiv-2612-10785.md) ([Source](https://arxiv.org/abs/2612.10785)) - `ai/agents`
+1669. [Cardiologent: Multi-Agent Clinical Decision Support for Patient-Level Arrhythmia Assessment, Urgency, and Management](../../ai/agents/arxiv-2607-25340.md) ([Source](https://arxiv.org/abs/2607.25340)) - `ai/agents`
+1670. [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](../../ai/agents/arxiv-2612-22551.md) ([Source](https://arxiv.org/abs/2612.22551)) - `ai/agents`
+1671. [Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents](../../ai/agents/arxiv-2612-25873.md) ([Source](https://arxiv.org/abs/2612.25873)) - `ai/agents`
+1672. [Engagement Process: Modeling Agents and Environments Evolving in Time](../../ai/agents/arxiv-2605-11484.md) ([Source](https://arxiv.org/abs/2605.11484)) - `ai/agents`
+1673. [Revelio: Cost-Efficient Agentic Memory Safety Vulnerability Detection at Repository Scale](../../ai/agents/arxiv-2606-22263.md) ([Source](https://arxiv.org/abs/2606.22263)) - `ai/agents`
+1674. [What Is a Skill Worth? Structure-Aware Shapley Valuation of Agent Skills](../../ai/agents/arxiv-2608-04562.md) ([Source](https://arxiv.org/abs/2608.04562)) - `ai/agents`
+1675. [The Effect of Security-Focused Prompts on Reported Findings: A Controlled Experiment on 400 AI-Generated Web Applications](../../ai/agents/arxiv-2611-28408.md) ([Source](https://arxiv.org/abs/2611.28408)) - `ai/agents`
+1676. [Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions](../../ai/agents/arxiv-2612-19624.md) ([Source](https://arxiv.org/abs/2612.19624)) - `ai/agents`
+1677. [Micro-Level Inductive Bias Enables Macro-Level Learning of Neural Agent-Based Models](../../ai/agents/arxiv-2612-18257.md) ([Source](https://arxiv.org/abs/2612.18257)) - `ai/agents`
+1678. [Used Car Salesbots? Honesty and Credulity of LLMs as Bargaining Agents under Partial Information](../../ai/agents/arxiv-2605-31445.md) ([Source](https://arxiv.org/abs/2605.31445)) - `ai/agents`
+1679. [KC-Kit: Refining Knowledge Components with Testable Natural-Language Rules](../../ai/agents/arxiv-2612-21287.md) ([Source](https://arxiv.org/abs/2612.21287)) - `ai/agents`
+1680. [Plan commitment: Replanning versus plan repair](../../ai/agents/arxiv-2612-20759.md) ([Source](https://arxiv.org/abs/2612.20759)) - `ai/agents`
+1681. [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](../../ai/agents/arxiv-2612-27211.md) ([Source](https://arxiv.org/abs/2612.27211)) - `ai/agents`
+1682. [RELIC: Revealed Principles for Learning Interpretable Composable Skills in Multi-Agent Planning](../../ai/agents/arxiv-2607-16745.md) ([Source](https://arxiv.org/abs/2607.16745)) - `ai/agents`
+1683. [The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why](../../ai/agents/arxiv-2612-19445.md) ([Source](https://arxiv.org/abs/2612.19445)) - `ai/agents`
+1684. [Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability](../../ai/agents/arxiv-2612-27143.md) ([Source](https://arxiv.org/abs/2612.27143)) - `ai/agents`
+1685. [TOUR: A Trajectory-Level Unlearning Benchmark for Offline Reinforcement Learning](../../ai/agents/arxiv-2607-21111.md) ([Source](https://arxiv.org/abs/2607.21111)) - `ai/agents`
+1686. [PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents](../../ai/agents/arxiv-2612-20095.md) ([Source](https://arxiv.org/abs/2612.20095)) - `ai/agents`
+1687. [MOSAIC: Benchmarking Late-Bound Robotic Manipulation](../../ai/agents/arxiv-2612-27226.md) ([Source](https://arxiv.org/abs/2612.27226)) - `ai/agents`
+1688. [Moved by Reasons: An Adaptive Method to Measure Normative Competence](../../ai/agents/arxiv-2612-08465.md) ([Source](https://arxiv.org/abs/2612.08465)) - `ai/agents`
+1689. [DoctorGym: An Executable Benchmark for Clinical Agents under Changing Evidence](../../ai/agents/arxiv-2612-03266.md) ([Source](https://arxiv.org/abs/2612.03266)) - `ai/agents`
+1690. [cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents](../../ai/agents/arxiv-2612-15388.md) ([Source](https://arxiv.org/abs/2612.15388)) - `ai/agents`
+1691. [A$\tau$A: A Benchmark for Multi-Agent Interaction in Agentic Economies](../../ai/agents/arxiv-2612-19026.md) ([Source](https://arxiv.org/abs/2612.19026)) - `ai/agents`
+1692. [KACoBench: Kernel-Algorithm Co-Optimization for Neural Network Inference](../../ai/agents/arxiv-2612-05286.md) ([Source](https://arxiv.org/abs/2612.05286)) - `ai/agents`
+1693. [Memory Enables Continual Improvement of Biomedical AI Agents](../../ai/agents/arxiv-2612-24873.md) ([Source](https://arxiv.org/abs/2612.24873)) - `ai/agents`
+1694. [AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](../../ai/agents/arxiv-2612-20951.md) ([Source](https://arxiv.org/abs/2612.20951)) - `ai/agents`
+1695. [When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal](../../ai/agents/arxiv-2612-20191.md) ([Source](https://arxiv.org/abs/2612.20191)) - `ai/agents`
+1696. [IterSim: Rethinking Training Simulation in the Agent Era](../../ai/agents/arxiv-2612-21875.md) ([Source](https://arxiv.org/abs/2612.21875)) - `ai/agents`
+1697. [Are We Testing the Target or the Stub? A Study of LLM-Generated Fuzz Harnesses for Autonomous Driving Software Stack](../../ai/agents/arxiv-2612-19864.md) ([Source](https://arxiv.org/abs/2612.19864)) - `ai/agents`
+1698. [ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security](../../ai/agents/arxiv-2612-25451.md) ([Source](https://arxiv.org/abs/2612.25451)) - `ai/agents`
+1699. [Weight-Space Programming Needs a Standard Library](../../ai/agents/arxiv-2612-22773.md) ([Source](https://arxiv.org/abs/2612.22773)) - `ai/agents`
+1700. [What Should Agents Disclose? A Controlled Study of Cost-Aware Multi-Agent LLM Coordination](../../ai/agents/arxiv-2612-21786.md) ([Source](https://arxiv.org/abs/2612.21786)) - `ai/agents`
+1701. [SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation](../../ai/agents/arxiv-2612-21630.md) ([Source](https://arxiv.org/abs/2612.21630)) - `ai/agents`
+1702. [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](../../ai/agents/arxiv-2612-17570.md) ([Source](https://arxiv.org/abs/2612.17570)) - `ai/agents`
+1703. [Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation](../../ai/agents/arxiv-2612-18837.md) ([Source](https://arxiv.org/abs/2612.18837)) - `ai/agents`
+1704. [ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents](../../ai/agents/arxiv-2612-17637.md) ([Source](https://arxiv.org/abs/2612.17637)) - `ai/agents`
+1705. [When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction](../../ai/agents/arxiv-2612-19424.md) ([Source](https://arxiv.org/abs/2612.19424)) - `ai/agents`
+1706. [AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](../../ai/agents/arxiv-2612-22959.md) ([Source](https://arxiv.org/abs/2612.22959)) - `ai/agents`
+1707. [LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation](../../ai/agents/arxiv-2612-26010.md) ([Source](https://arxiv.org/abs/2612.26010)) - `ai/agents`
+1708. [Specular: Push-Button Model Checking of Real-World Systems](../../ai/agents/arxiv-2607-25333.md) ([Source](https://arxiv.org/abs/2607.25333)) - `ai/agents`
+1709. [LoMASA: A Local Multi-Agent Sales Assistant with Confidence-Gated Delegation for B2B Quoting](../../ai/agents/arxiv-2611-11234.md) ([Source](https://arxiv.org/abs/2611.11234)) - `ai/agents`
+1710. [ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution](../../ai/agents/arxiv-2612-18323.md) ([Source](https://arxiv.org/abs/2612.18323)) - `ai/agents`
+1711. [SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation](../../ai/agents/arxiv-2612-19718.md) ([Source](https://arxiv.org/abs/2612.19718)) - `ai/agents`
+1712. [Automated Space Mission Design via Agentic Loops](../../ai/agents/arxiv-2612-25639.md) ([Source](https://arxiv.org/abs/2612.25639)) - `ai/agents`
+1713. [Scientist World: Grow a Research World for AI-Scientists](../../ai/agents/arxiv-2611-08478.md) ([Source](https://arxiv.org/abs/2611.08478)) - `ai/agents`
+1714. [PLANET: A Collection of Benchmarks for Evaluating LLMs' Planning Capabilities](../../ai/agents/arxiv-2504-14773.md) ([Source](https://arxiv.org/abs/2504.14773)) - `ai/agents`
+1715. [Eidolon: Accelerating OS Agent Serving with Speculative Action Execution](../../ai/agents/arxiv-2612-21689.md) ([Source](https://arxiv.org/abs/2612.21689)) - `ai/agents`
+1716. [RoboQuiz 1.0: Towards General Physical Agents](../../ai/agents/arxiv-2612-25717.md) ([Source](https://arxiv.org/abs/2612.25717)) - `ai/agents`
+1717. [Lingjing: A Simulation Testbed for Multi-Agent Embodied Tasks in Open-Ended Cities](../../ai/agents/arxiv-2608-08045.md) ([Source](https://arxiv.org/abs/2608.08045)) - `ai/agents`
+1718. [Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One](../../ai/agents/arxiv-2612-24445.md) ([Source](https://arxiv.org/abs/2612.24445)) - `ai/agents`
+1719. [SSGM: A Framework and Evaluation Protocol for Governed Memory in Agentic AI Systems](../../ai/agents/arxiv-2612-20681.md) ([Source](https://arxiv.org/abs/2612.20681)) - `ai/agents`
+1720. [Accelerating Robotic Reinforcement Learning with Agent Guidance](../../ai/agents/arxiv-2602-11978.md) ([Source](https://arxiv.org/abs/2602.11978)) - `ai/agents`
+1721. [Autonomous Self-Optimization of a Variable-Loop Transformer](../../ai/agents/arxiv-2612-19950.md) ([Source](https://arxiv.org/abs/2612.19950)) - `ai/agents`
+1722. [Detokenization Leaks: Reconstructing Local LLM Outputs From Cache Traces](../../ai/agents/arxiv-2609-06674.md) ([Source](https://arxiv.org/abs/2609.06674)) - `ai/agents`
+1723. [ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents](../../ai/agents/arxiv-2612-18158.md) ([Source](https://arxiv.org/abs/2612.18158)) - `ai/agents`
+1724. [Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction](../../ai/agents/arxiv-2612-19868.md) ([Source](https://arxiv.org/abs/2612.19868)) - `ai/agents`
+1725. [SeamPrune: One Visual-Token Pruner for Any Driving VLA](../../ai/agents/arxiv-2612-25979.md) ([Source](https://arxiv.org/abs/2612.25979)) - `ai/agents`
+1726. [Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](../../ai/agents/arxiv-2612-23859.md) ([Source](https://arxiv.org/abs/2612.23859)) - `ai/agents`
 
 ## Weekly Company Updates
 
-1. [Adding segmentation and text-free pointing to vLLM for Molmo 3](../../ai/models/huggingface-blog-allenai-molmo3-vllm.md) ([Source](https://huggingface.co/blog/allenai/molmo3-vllm)) - `ai/models`
-2. [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](../../ai/models/huggingface-blog-ibm-granite-granite-switch-4-1-2.md) ([Source](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)) - `ai/models`
-3. [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](../../ai/models/huggingface-blog-mapping-evaluation-ecosystem.md) ([Source](https://huggingface.co/blog/mapping-evaluation-ecosystem)) - `ai/models`
-4. [SmolSwarm: learning to collaborate through self-distillation](../../ai/models/huggingface-blog-smolswarm.md) ([Source](https://huggingface.co/blog/smolswarm)) - `ai/models`
-5. [Hugging Face Memo Series](../../ai/models/huggingface-blog-huggingface-hugging-face-memo-series-security.md) ([Source](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security)) - `ai/models`
-6. [tokenizers v1.0.0: Faster. Correct. Everywhere.](../../ai/models/huggingface-blog-tokenizers-v1-release.md) ([Source](https://huggingface.co/blog/tokenizers-v1-release)) - `ai/models`
-7. [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](../../ai/models/huggingface-blog-nvidia-nvidia-kumo-labs-tabular-language-prediction-model.md) ([Source](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)) - `ai/models`
+1. [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](../../ai/models/huggingface-blog-nvidia-nemotron-transcribe-arabic-prompts.md) ([Source](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)) - `ai/models`
+2. [Adding segmentation and text-free pointing to vLLM for Molmo 3](../../ai/models/huggingface-blog-allenai-molmo3-vllm.md) ([Source](https://huggingface.co/blog/allenai/molmo3-vllm)) - `ai/models`
+3. [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](../../ai/models/huggingface-blog-ibm-granite-granite-switch-4-1-2.md) ([Source](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)) - `ai/models`
+4. [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](../../ai/models/huggingface-blog-mapping-evaluation-ecosystem.md) ([Source](https://huggingface.co/blog/mapping-evaluation-ecosystem)) - `ai/models`
+5. [SmolSwarm: learning to collaborate through self-distillation](../../ai/models/huggingface-blog-smolswarm.md) ([Source](https://huggingface.co/blog/smolswarm)) - `ai/models`
+6. [Hugging Face Memo Series](../../ai/models/huggingface-blog-huggingface-hugging-face-memo-series-security.md) ([Source](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security)) - `ai/models`
+7. [tokenizers v1.0.0: Faster. Correct. Everywhere.](../../ai/models/huggingface-blog-tokenizers-v1-release.md) ([Source](https://huggingface.co/blog/tokenizers-v1-release)) - `ai/models`
 8. [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](../../ai/models/huggingface-blog-multiversecomputingcai-ash-on-a-real-robot-arm.md) ([Source](https://huggingface.co/blog/multiversecomputingcai/ash-on-a-real-robot-arm)) - `ai/models`
 9. [Building Robust and Domain-Adapted Tabular Foundation Models](../../ai/models/huggingface-blog-ibm-research-rad-tfm.md) ([Source](https://huggingface.co/blog/ibm-research/rad-tfm)) - `ai/models`
 10. [Introducing Diffusers.js: local image, video and music generation in your browser](../../ai/models/huggingface-blog-diffusersjs.md) ([Source](https://huggingface.co/blog/diffusersjs)) - `ai/models`
@@ -2927,259 +2928,259 @@ No updates collected under this section this week.
 
 ## Weekly Product Launches
 
-1. [yzfly/awesome-context-engineering](../../ai/agents/yzfly-awesome-context-engineering.md) ([Source](https://github.com/yzfly/awesome-context-engineering)) (Stars: 0, Language: Unknown) - `ai/agents`
-2. [cisco-ai-defense/mcp-scanner](../../ai/agents/cisco-ai-defense-mcp-scanner.md) ([Source](https://github.com/cisco-ai-defense/mcp-scanner)) (Stars: 0, Language: Unknown) - `ai/agents`
-3. [amitshekhariitbhu/ai-agents-tutorial](../../ai/agents/amitshekhariitbhu-ai-agents-tutorial.md) ([Source](https://github.com/amitshekhariitbhu/ai-agents-tutorial)) (Stars: 0, Language: Unknown) - `ai/agents`
-4. [PentesterFlow/agent](../../ai/agents/pentesterflow-agent.md) ([Source](https://github.com/pentesterflow/agent)) (Stars: 0, Language: Unknown) - `ai/agents`
-5. [docker/compose-for-agents](../../ai/agents/docker-compose-for-agents.md) ([Source](https://github.com/docker/compose-for-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-6. [EvanThomasLuke/Awesome-AI-Hacking-Agents](../../ai/agents/evanthomasluke-awesome-ai-hacking-agents.md) ([Source](https://github.com/evanthomasluke/awesome-ai-hacking-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-7. [slavakurilyak/awesome-ai-agents](../../ai/agents/slavakurilyak-awesome-ai-agents.md) ([Source](https://github.com/slavakurilyak/awesome-ai-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-8. [LangChain-OpenTutorial/LangChain-OpenTutorial](../../ai/agents/langchain-opentutorial-langchain-opentutorial.md) ([Source](https://github.com/langchain-opentutorial/langchain-opentutorial)) (Stars: 0, Language: Unknown) - `ai/agents`
-9. [BitterSecurity/Decepticon](../../ai/agents/bittersecurity-decepticon.md) ([Source](https://github.com/bittersecurity/decepticon)) (Stars: 0, Language: Unknown) - `ai/agents`
-10. [vercel/ai](../../ai/agents/vercel-ai.md) ([Source](https://github.com/vercel/ai)) (Stars: 0, Language: Unknown) - `ai/agents`
-11. [daveebbelaar/ai-cookbook](../../ai/agents/daveebbelaar-ai-cookbook.md) ([Source](https://github.com/daveebbelaar/ai-cookbook)) (Stars: 0, Language: Unknown) - `ai/agents`
-12. [e2b-dev/awesome-ai-agents](../../ai/agents/e2b-dev-awesome-ai-agents.md) ([Source](https://github.com/e2b-dev/awesome-ai-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-13. [coleam00/ottomator-agents](../../ai/agents/coleam00-ottomator-agents.md) ([Source](https://github.com/coleam00/ottomator-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-14. [GoogleCloudPlatform/agent-starter-pack](../../ai/agents/googlecloudplatform-agent-starter-pack.md) ([Source](https://github.com/googlecloudplatform/agent-starter-pack)) (Stars: 0, Language: Unknown) - `ai/agents`
-15. [elder-plinius/T3MP3ST](../../ai/rag/elder-plinius-t3mp3st.md) ([Source](https://github.com/elder-plinius/t3mp3st)) (Stars: 0, Language: Unknown) - `ai/rag`
-16. [vercel-labs/eve-software-factory-template](../../ai/rag/vercel-labs-eve-software-factory-template.md) ([Source](https://github.com/vercel-labs/eve-software-factory-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-17. [felladrin/awesome-ai-web-search](../../ai/rag/felladrin-awesome-ai-web-search.md) ([Source](https://github.com/felladrin/awesome-ai-web-search)) (Stars: 0, Language: Unknown) - `ai/rag`
-18. [NirDiamant/GenAI_Agents](../../ai/rag/nirdiamant-genai-agents.md) ([Source](https://github.com/nirdiamant/genai_agents)) (Stars: 0, Language: Unknown) - `ai/rag`
-19. [reworkd/AgentGPT](../../ai/rag/reworkd-agentgpt.md) ([Source](https://github.com/reworkd/agentgpt)) (Stars: 0, Language: Unknown) - `ai/rag`
-20. [topoteretes/awesome-ai-memory](../../ai/rag/topoteretes-awesome-ai-memory.md) ([Source](https://github.com/topoteretes/awesome-ai-memory)) (Stars: 0, Language: Unknown) - `ai/rag`
-21. [Polymarket/agents](../../ai/rag/polymarket-agents.md) ([Source](https://github.com/polymarket/agents)) (Stars: 0, Language: Unknown) - `ai/rag`
-22. [JocelynVelarde/rag-template](../../ai/rag/jocelynvelarde-rag-template.md) ([Source](https://github.com/jocelynvelarde/rag-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-23. [Phala-Network/ai-agent-template-openai](../../ai/rag/phala-network-ai-agent-template-openai.md) ([Source](https://github.com/phala-network/ai-agent-template-openai)) (Stars: 0, Language: Unknown) - `ai/rag`
-24. [infranodus/crewai-infranodus-templates](../../ai/rag/infranodus-crewai-infranodus-templates.md) ([Source](https://github.com/infranodus/crewai-infranodus-templates)) (Stars: 0, Language: Unknown) - `ai/rag`
-25. [towardsai/ragbook-notebooks](../../ai/rag/towardsai-ragbook-notebooks.md) ([Source](https://github.com/towardsai/ragbook-notebooks)) (Stars: 0, Language: Unknown) - `ai/rag`
-26. [activepieces/activepieces](../../ai/rag/activepieces-activepieces.md) ([Source](https://github.com/activepieces/activepieces)) (Stars: 0, Language: Unknown) - `ai/rag`
-27. [techwithtim/ProductionGradeRAGPythonApp](../../ai/rag/techwithtim-productiongraderagpythonapp.md) ([Source](https://github.com/techwithtim/productiongraderagpythonapp)) (Stars: 0, Language: Unknown) - `ai/rag`
-28. [wgcyeo/UniversalRAG](../../ai/rag/wgcyeo-universalrag.md) ([Source](https://github.com/wgcyeo/universalrag)) (Stars: 0, Language: Unknown) - `ai/rag`
-29. [rohitg00/agentmemory](../../ai/rag/rohitg00-agentmemory.md) ([Source](https://github.com/rohitg00/agentmemory)) (Stars: 0, Language: Unknown) - `ai/rag`
-30. [microsoft/ai-agents-for-beginners](../../ai/rag/microsoft-ai-agents-for-beginners.md) ([Source](https://github.com/microsoft/ai-agents-for-beginners)) (Stars: 0, Language: Unknown) - `ai/rag`
-31. [jxzhangjhu/Awesome-LLM-RAG](../../ai/rag/jxzhangjhu-awesome-llm-rag.md) ([Source](https://github.com/jxzhangjhu/awesome-llm-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-32. [plusai-solutions/ai-scrum-master-template](../../ai/agents/plusai-solutions-ai-scrum-master-template.md) ([Source](https://github.com/plusai-solutions/ai-scrum-master-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-33. [github/awesome-copilot](../../ai/agents/github-awesome-copilot.md) ([Source](https://github.com/github/awesome-copilot)) (Stars: 0, Language: Unknown) - `ai/agents`
-34. [uber/ADR](../../ai/agents/uber-adr.md) ([Source](https://github.com/uber/adr)) (Stars: 0, Language: Unknown) - `ai/agents`
-35. [secret-mars/loop-starter-kit](../../ai/agents/secret-mars-loop-starter-kit.md) ([Source](https://github.com/secret-mars/loop-starter-kit)) (Stars: 0, Language: Unknown) - `ai/agents`
-36. [mvanhorn/clawdbot-skill-manus](../../ai/agents/mvanhorn-clawdbot-skill-manus.md) ([Source](https://github.com/mvanhorn/clawdbot-skill-manus)) (Stars: 0, Language: Unknown) - `ai/agents`
-37. [cmAIdx/headless-claude-automation-template](../../ai/agents/cmaidx-headless-claude-automation-template.md) ([Source](https://github.com/cmaidx/headless-claude-automation-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-38. [affaan-m/agentshield](../../ai/agents/affaan-m-agentshield.md) ([Source](https://github.com/affaan-m/agentshield)) (Stars: 0, Language: Unknown) - `ai/agents`
-39. [kylestratis/ai_agents_mcp_examples](../../ai/agents/kylestratis-ai-agents-mcp-examples.md) ([Source](https://github.com/kylestratis/ai_agents_mcp_examples)) (Stars: 0, Language: Unknown) - `ai/agents`
-40. [greensock/gsap-skills](../../ai/agents/greensock-gsap-skills.md) ([Source](https://github.com/greensock/gsap-skills)) (Stars: 0, Language: Unknown) - `ai/agents`
-41. [snyk/agent-scan](../../ai/agents/snyk-agent-scan.md) ([Source](https://github.com/snyk/agent-scan)) (Stars: 0, Language: Unknown) - `ai/agents`
-42. [shanraisshan/claude-code-best-practice](../../ai/agents/shanraisshan-claude-code-best-practice.md) ([Source](https://github.com/shanraisshan/claude-code-best-practice)) (Stars: 0, Language: Unknown) - `ai/agents`
-43. [crewAIInc/crewAI-tools](../../ai/agents/crewaiinc-crewai-tools.md) ([Source](https://github.com/crewaiinc/crewai-tools)) (Stars: 0, Language: Unknown) - `ai/agents`
-44. [ludo-technologies/python-best-practices](../../ai/agents/ludo-technologies-python-best-practices.md) ([Source](https://github.com/ludo-technologies/python-best-practices)) (Stars: 0, Language: Unknown) - `ai/agents`
-45. [hoodini/ai-agents-skills](../../ai/agents/hoodini-ai-agents-skills.md) ([Source](https://github.com/hoodini/ai-agents-skills)) (Stars: 0, Language: Unknown) - `ai/agents`
-46. [coleam00/agentic-chat-application-template](../../ai/agents/coleam00-agentic-chat-application-template.md) ([Source](https://github.com/coleam00/agentic-chat-application-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-47. [panaversity/langgraph-agents-template](../../ai/agents/panaversity-langgraph-agents-template.md) ([Source](https://github.com/panaversity/langgraph-agents-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-48. [vonzosten/awesome-LangGraph](../../ai/agents/vonzosten-awesome-langgraph.md) ([Source](https://github.com/vonzosten/awesome-langgraph)) (Stars: 0, Language: Unknown) - `ai/agents`
-49. [wassim249/fastapi-langgraph-agent-production-ready-template](../../ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md) ([Source](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-50. [The-Swarm-Corporation/Multi-Agent-Template-App](../../ai/agents/the-swarm-corporation-multi-agent-template-app.md) ([Source](https://github.com/the-swarm-corporation/multi-agent-template-app)) (Stars: 0, Language: Unknown) - `ai/agents`
-51. [Leonxlnx/agentic-ai-prompt-research](../../ai/agents/leonxlnx-agentic-ai-prompt-research.md) ([Source](https://github.com/leonxlnx/agentic-ai-prompt-research)) (Stars: 0, Language: Unknown) - `ai/agents`
-52. [daimon111/daimon-template](../../ai/agents/daimon111-daimon-template.md) ([Source](https://github.com/daimon111/daimon-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-53. [davila7/claude-code-templates](../../ai/agents/davila7-claude-code-templates.md) ([Source](https://github.com/davila7/claude-code-templates)) (Stars: 0, Language: Unknown) - `ai/agents`
-54. [odsc2015/agentic-hackathon-template](../../ai/agents/odsc2015-agentic-hackathon-template.md) ([Source](https://github.com/odsc2015/agentic-hackathon-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-55. [langchain-ai/new-langgraphjs-project](../../ai/agents/langchain-ai-new-langgraphjs-project.md) ([Source](https://github.com/langchain-ai/new-langgraphjs-project)) (Stars: 0, Language: Unknown) - `ai/agents`
-56. [muhammad-uzair-yasin/CrewAi_starter_template](../../ai/agents/muhammad-uzair-yasin-crewai-starter-template.md) ([Source](https://github.com/muhammad-uzair-yasin/crewai_starter_template)) (Stars: 0, Language: Unknown) - `ai/agents`
-57. [0xSteph/pentest-ai-agents](../../ai/agents/0xsteph-pentest-ai-agents.md) ([Source](https://github.com/0xsteph/pentest-ai-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-58. [zapier/AutomationBench](../../ai/agents/zapier-automationbench.md) ([Source](https://github.com/zapier/automationbench)) (Stars: 0, Language: Unknown) - `ai/agents`
-59. [TIGER-AI-Lab/ClawBench](../../ai/agents/tiger-ai-lab-clawbench.md) ([Source](https://github.com/tiger-ai-lab/clawbench)) (Stars: 0, Language: Unknown) - `ai/agents`
-60. [steel-dev/awesome-web-agents](../../ai/agents/steel-dev-awesome-web-agents.md) ([Source](https://github.com/steel-dev/awesome-web-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-61. [ashishpatel26/500-AI-Agents-Projects](../../ai/agents/ashishpatel26-500-ai-agents-projects.md) ([Source](https://github.com/ashishpatel26/500-ai-agents-projects)) (Stars: 0, Language: Unknown) - `ai/agents`
-62. [ProjectRecon/awesome-ai-agents-security](../../ai/agents/projectrecon-awesome-ai-agents-security.md) ([Source](https://github.com/projectrecon/awesome-ai-agents-security)) (Stars: 0, Language: Unknown) - `ai/agents`
-63. [lgesuellip/langgraph-whatsapp-agent](../../ai/agents/lgesuellip-langgraph-whatsapp-agent.md) ([Source](https://github.com/lgesuellip/langgraph-whatsapp-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
-64. [ghuntley/how-to-build-a-coding-agent](../../ai/agents/ghuntley-how-to-build-a-coding-agent.md) ([Source](https://github.com/ghuntley/how-to-build-a-coding-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
-65. [NousResearch/hermes-agent](../../ai/agents/nousresearch-hermes-agent.md) ([Source](https://github.com/nousresearch/hermes-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
-66. [whobot-ai/awesome-voice-agents](../../ai/agents/whobot-ai-awesome-voice-agents.md) ([Source](https://github.com/whobot-ai/awesome-voice-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-67. [JCodesMore/ai-chrome-extension-template](../../ai/agents/jcodesmore-ai-chrome-extension-template.md) ([Source](https://github.com/jcodesmore/ai-chrome-extension-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-68. [alexfazio/crewAI-quickstart](../../ai/agents/alexfazio-crewai-quickstart.md) ([Source](https://github.com/alexfazio/crewai-quickstart)) (Stars: 0, Language: Unknown) - `ai/agents`
-69. [caramaschiHG/awesome-ai-agents-2026](../../ai/agents/caramaschihg-awesome-ai-agents-2026.md) ([Source](https://github.com/caramaschihg/awesome-ai-agents-2026)) (Stars: 0, Language: Unknown) - `ai/agents`
-70. [microsoft/agentsleague](../../ai/agents/microsoft-agentsleague.md) ([Source](https://github.com/microsoft/agentsleague)) (Stars: 0, Language: Unknown) - `ai/agents`
-71. [pingwu/crewai-similar-framework-finder-template](../../ai/agents/pingwu-crewai-similar-framework-finder-template.md) ([Source](https://github.com/pingwu/crewai-similar-framework-finder-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-72. [PrimeIntellect-ai/prime-agent](../../ai/agents/primeintellect-ai-prime-agent.md) ([Source](https://github.com/primeintellect-ai/prime-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
-73. [earendil-works/pi](../../ai/agents/earendil-works-pi.md) ([Source](https://github.com/earendil-works/pi)) (Stars: 0, Language: Unknown) - `ai/agents`
-74. [pguso/ai-agents-from-scratch](../../ai/agents/pguso-ai-agents-from-scratch.md) ([Source](https://github.com/pguso/ai-agents-from-scratch)) (Stars: 0, Language: Unknown) - `ai/agents`
-75. [CALLE-AI/awesome-phone-call-agents](../../ai/agents/calle-ai-awesome-phone-call-agents.md) ([Source](https://github.com/calle-ai/awesome-phone-call-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-76. [duanyytop/agents-radar](../../ai/agents/duanyytop-agents-radar.md) ([Source](https://github.com/duanyytop/agents-radar)) (Stars: 0, Language: Unknown) - `ai/agents`
-77. [scaleapi/rsi-benchmark](../../ai/agents/scaleapi-rsi-benchmark.md) ([Source](https://github.com/scaleapi/rsi-benchmark)) (Stars: 0, Language: Unknown) - `ai/agents`
-78. [NanGePlus/CrewAITest](../../ai/agents/nangeplus-crewaitest.md) ([Source](https://github.com/nangeplus/crewaitest)) (Stars: 0, Language: Unknown) - `ai/agents`
-79. [OpenMontageInc/OpenMontage](../../ai/agents/openmontageinc-openmontage.md) ([Source](https://github.com/openmontageinc/openmontage)) (Stars: 0, Language: Unknown) - `ai/agents`
-80. [viktoriasemaan/multi-agent](../../ai/agents/viktoriasemaan-multi-agent.md) ([Source](https://github.com/viktoriasemaan/multi-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
-81. [langchain-ai/react-agent](../../ai/agents/langchain-ai-react-agent.md) ([Source](https://github.com/langchain-ai/react-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
-82. [krishnaik06/Agentic-LanggraphCrash-course](../../ai/agents/krishnaik06-agentic-langgraphcrash-course.md) ([Source](https://github.com/krishnaik06/agentic-langgraphcrash-course)) (Stars: 0, Language: Unknown) - `ai/agents`
-83. [Panniantong/Agent-Reach](../../ai/agents/panniantong-agent-reach.md) ([Source](https://github.com/panniantong/agent-reach)) (Stars: 0, Language: Unknown) - `ai/agents`
-84. [addyosmani/agent-skills](../../ai/agents/addyosmani-agent-skills.md) ([Source](https://github.com/addyosmani/agent-skills)) (Stars: 0, Language: Unknown) - `ai/agents`
-85. [strnad/CrewAI-Studio](../../ai/agents/strnad-crewai-studio.md) ([Source](https://github.com/strnad/crewai-studio)) (Stars: 0, Language: Unknown) - `ai/agents`
-86. [TheAgentCompany/TheAgentCompany](../../ai/agents/theagentcompany-theagentcompany.md) ([Source](https://github.com/theagentcompany/theagentcompany)) (Stars: 0, Language: Unknown) - `ai/agents`
-87. [vin67/crewai_docker](../../ai/agents/vin67-crewai-docker.md) ([Source](https://github.com/vin67/crewai_docker)) (Stars: 0, Language: Unknown) - `ai/agents`
-88. [openai/mle-bench](../../ai/agents/openai-mle-bench.md) ([Source](https://github.com/openai/mle-bench)) (Stars: 0, Language: Unknown) - `ai/agents`
-89. [ai-boost/awesome-harness-engineering](../../ai/agents/ai-boost-awesome-harness-engineering.md) ([Source](https://github.com/ai-boost/awesome-harness-engineering)) (Stars: 0, Language: Unknown) - `ai/agents`
-90. [The-Pocket/PocketFlow-Template-Python](../../ai/agents/the-pocket-pocketflow-template-python.md) ([Source](https://github.com/the-pocket/pocketflow-template-python)) (Stars: 0, Language: Unknown) - `ai/agents`
-91. [shanraisshan/codex-cli-best-practice](../../ai/agents/shanraisshan-codex-cli-best-practice.md) ([Source](https://github.com/shanraisshan/codex-cli-best-practice)) (Stars: 0, Language: Unknown) - `ai/agents`
-92. [Robonomics/autonomous_agent_template](../../ai/agents/robonomics-autonomous-agent-template.md) ([Source](https://github.com/robonomics/autonomous_agent_template)) (Stars: 0, Language: Unknown) - `ai/agents`
-93. [msoedov/agentic_security](../../ai/agents/msoedov-agentic-security.md) ([Source](https://github.com/msoedov/agentic_security)) (Stars: 0, Language: Unknown) - `ai/agents`
-94. [sierra-research/tau2-bench](../../ai/agents/sierra-research-tau2-bench.md) ([Source](https://github.com/sierra-research/tau2-bench)) (Stars: 0, Language: Unknown) - `ai/agents`
-95. [AgentOps-AI/agentops](../../ai/agents/agentops-ai-agentops.md) ([Source](https://github.com/agentops-ai/agentops)) (Stars: 0, Language: Unknown) - `ai/agents`
-96. [0x4m4/hexstrike-ai](../../ai/agents/0x4m4-hexstrike-ai.md) ([Source](https://github.com/0x4m4/hexstrike-ai)) (Stars: 0, Language: Unknown) - `ai/agents`
-97. [mergisi/awesome-openclaw-agents](../../ai/agents/mergisi-awesome-openclaw-agents.md) ([Source](https://github.com/mergisi/awesome-openclaw-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-98. [AvdLee/SwiftUI-Agent-Skill](../../ai/agents/avdlee-swiftui-agent-skill.md) ([Source](https://github.com/avdlee/swiftui-agent-skill)) (Stars: 0, Language: Unknown) - `ai/agents`
-99. [continuedev/continue](../../ai/agents/continuedev-continue.md) ([Source](https://github.com/continuedev/continue)) (Stars: 0, Language: Unknown) - `ai/agents`
-100. [transitive-bullshit/agentic](../../ai/agents/transitive-bullshit-agentic.md) ([Source](https://github.com/transitive-bullshit/agentic)) (Stars: 0, Language: Unknown) - `ai/agents`
-101. [HoangNguyen0403/agent-skills-standard](../../ai/agents/hoangnguyen0403-agent-skills-standard.md) ([Source](https://github.com/hoangnguyen0403/agent-skills-standard)) (Stars: 0, Language: Unknown) - `ai/agents`
-102. [sickn33/agentic-awesome-skills](../../ai/agents/sickn33-agentic-awesome-skills.md) ([Source](https://github.com/sickn33/agentic-awesome-skills)) (Stars: 0, Language: Unknown) - `ai/agents`
-103. [gptme/gptme-agent-template](../../ai/agents/gptme-gptme-agent-template.md) ([Source](https://github.com/gptme/gptme-agent-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-104. [AgenticResourceRegistry/AgenticResourceRegistry](../../ai/agents/agenticresourceregistry-agenticresourceregistry.md) ([Source](https://github.com/agenticresourceregistry/agenticresourceregistry)) (Stars: 0, Language: Unknown) - `ai/agents`
-105. [Code-and-Sorts/awesome-copilot-agents](../../ai/agents/code-and-sorts-awesome-copilot-agents.md) ([Source](https://github.com/code-and-sorts/awesome-copilot-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-106. [huangjia2019/ai-agents](../../ai/agents/huangjia2019-ai-agents.md) ([Source](https://github.com/huangjia2019/ai-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
-107. [langchain-ai/open-swe](../../ai/agents/langchain-ai-open-swe.md) ([Source](https://github.com/langchain-ai/open-swe)) (Stars: 0, Language: Unknown) - `ai/agents`
-108. [masumi-network/crewai-masumi-quickstart-template](../../ai/agents/masumi-network-crewai-masumi-quickstart-template.md) ([Source](https://github.com/masumi-network/crewai-masumi-quickstart-template)) (Stars: 0, Language: Unknown) - `ai/agents`
-109. [MuhammadUsmanGM/claude-code-best-practices](../../ai/agents/muhammadusmangm-claude-code-best-practices.md) ([Source](https://github.com/muhammadusmangm/claude-code-best-practices)) (Stars: 0, Language: Unknown) - `ai/agents`
-110. [Nicolepcx/ai-agents-the-definitive-guide](../../ai/agents/nicolepcx-ai-agents-the-definitive-guide.md) ([Source](https://github.com/nicolepcx/ai-agents-the-definitive-guide)) (Stars: 0, Language: Unknown) - `ai/agents`
-111. [BrandPeng/Langchain1.0-Langgraph1.0-Learning](../../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md) ([Source](https://github.com/brandpeng/langchain1.0-langgraph1.0-learning)) (Stars: 0, Language: Unknown) - `ai/agents`
-112. [agent0ai/agent-zero](../../ai/agents/agent0ai-agent-zero.md) ([Source](https://github.com/agent0ai/agent-zero)) (Stars: 0, Language: Unknown) - `ai/agents`
-113. [idosal/git-mcp](../../ai/agents/idosal-git-mcp.md) ([Source](https://github.com/idosal/git-mcp)) (Stars: 0, Language: Unknown) - `ai/agents`
-114. [xindoo/agentic-design-patterns](../../ai/agents/xindoo-agentic-design-patterns.md) ([Source](https://github.com/xindoo/agentic-design-patterns)) (Stars: 0, Language: Unknown) - `ai/agents`
-115. [AlexPEClub/ai-coding-starter-kit](../../ai/agents/alexpeclub-ai-coding-starter-kit.md) ([Source](https://github.com/alexpeclub/ai-coding-starter-kit)) (Stars: 0, Language: Unknown) - `ai/agents`
-116. [IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow](../../ai/rag/icensraghomework-icensraghomework-classroom01-rag3-hw03-workflow.md) ([Source](https://github.com/icensraghomework/icensraghomework-classroom01-rag3-hw03_workflow)) (Stars: 0, Language: Unknown) - `ai/rag`
-117. [stackitcloud/rag-template](../../ai/rag/stackitcloud-rag-template.md) ([Source](https://github.com/stackitcloud/rag-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-118. [HKUDS/VideoRAG](../../ai/rag/hkuds-videorag.md) ([Source](https://github.com/hkuds/videorag)) (Stars: 0, Language: Unknown) - `ai/rag`
-119. [aws-samples/amazon-bedrock-samples](../../ai/rag/aws-samples-amazon-bedrock-samples.md) ([Source](https://github.com/aws-samples/amazon-bedrock-samples)) (Stars: 0, Language: Unknown) - `ai/rag`
-120. [microsoft/promptflow-rag-project-template](../../ai/rag/microsoft-promptflow-rag-project-template.md) ([Source](https://github.com/microsoft/promptflow-rag-project-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-121. [alfredodeza/azure-rag](../../ai/rag/alfredodeza-azure-rag.md) ([Source](https://github.com/alfredodeza/azure-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-122. [elizaOS/eliza](../../ai/rag/elizaos-eliza.md) ([Source](https://github.com/elizaos/eliza)) (Stars: 0, Language: Unknown) - `ai/rag`
-123. [cloudflare/agentic-inbox](../../ai/rag/cloudflare-agentic-inbox.md) ([Source](https://github.com/cloudflare/agentic-inbox)) (Stars: 0, Language: Unknown) - `ai/rag`
-124. [PacktPublishing/LLM-Engineers-Handbook](../../ai/rag/packtpublishing-llm-engineers-handbook.md) ([Source](https://github.com/packtpublishing/llm-engineers-handbook)) (Stars: 0, Language: Unknown) - `ai/rag`
-125. [opendataloader-project/opendataloader-pdf](../../ai/rag/opendataloader-project-opendataloader-pdf.md) ([Source](https://github.com/opendataloader-project/opendataloader-pdf)) (Stars: 0, Language: Unknown) - `ai/rag`
-126. [vstorm-co/full-stack-ai-agent-template](../../ai/rag/vstorm-co-full-stack-ai-agent-template.md) ([Source](https://github.com/vstorm-co/full-stack-ai-agent-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-127. [langchain-ai/retrieval-agent-template](../../ai/rag/langchain-ai-retrieval-agent-template.md) ([Source](https://github.com/langchain-ai/retrieval-agent-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-128. [NirDiamant/RAG_Techniques](../../ai/rag/nirdiamant-rag-techniques.md) ([Source](https://github.com/nirdiamant/rag_techniques)) (Stars: 0, Language: Unknown) - `ai/rag`
-129. [datarobot-community/datarobot-agent-templates](../../ai/rag/datarobot-community-datarobot-agent-templates.md) ([Source](https://github.com/datarobot-community/datarobot-agent-templates)) (Stars: 0, Language: Unknown) - `ai/rag`
-130. [Azure-Samples/chat-with-your-data-solution-accelerator](../../ai/rag/azure-samples-chat-with-your-data-solution-accelerator.md) ([Source](https://github.com/azure-samples/chat-with-your-data-solution-accelerator)) (Stars: 0, Language: Unknown) - `ai/rag`
-131. [bangoc123/retrieval-backend-with-rag](../../ai/rag/bangoc123-retrieval-backend-with-rag.md) ([Source](https://github.com/bangoc123/retrieval-backend-with-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-132. [emarco177/langgraph-course](../../ai/rag/emarco177-langgraph-course.md) ([Source](https://github.com/emarco177/langgraph-course)) (Stars: 0, Language: Unknown) - `ai/rag`
-133. [chaoql/rag-best-practices](../../ai/rag/chaoql-rag-best-practices.md) ([Source](https://github.com/chaoql/rag-best-practices)) (Stars: 0, Language: Unknown) - `ai/rag`
-134. [tonykipkemboi/trip_planner_agent](../../ai/rag/tonykipkemboi-trip-planner-agent.md) ([Source](https://github.com/tonykipkemboi/trip_planner_agent)) (Stars: 0, Language: Unknown) - `ai/rag`
-135. [langchain-ai/rag-research-agent-template](../../ai/rag/langchain-ai-rag-research-agent-template.md) ([Source](https://github.com/langchain-ai/rag-research-agent-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-136. [AI-Application-and-Integration-Lab/MegaRAG](../../ai/rag/ai-application-and-integration-lab-megarag.md) ([Source](https://github.com/ai-application-and-integration-lab/megarag)) (Stars: 0, Language: Unknown) - `ai/rag`
-137. [Azure-Samples/azure-openai-rag-workshop-template](../../ai/rag/azure-samples-azure-openai-rag-workshop-template.md) ([Source](https://github.com/azure-samples/azure-openai-rag-workshop-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-138. [NicholasGoh/fastapi-mcp-langgraph-template](../../ai/rag/nicholasgoh-fastapi-mcp-langgraph-template.md) ([Source](https://github.com/nicholasgoh/fastapi-mcp-langgraph-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-139. [TatarinBlack/ai-runtime-security-sandbox](../../ai/rag/tatarinblack-ai-runtime-security-sandbox.md) ([Source](https://github.com/tatarinblack/ai-runtime-security-sandbox)) (Stars: 0, Language: Unknown) - `ai/rag`
-140. [ParticleMedia/RAGTruth](../../ai/rag/particlemedia-ragtruth.md) ([Source](https://github.com/particlemedia/ragtruth)) (Stars: 0, Language: Unknown) - `ai/rag`
-141. [XMUDeepLIT/MemGraphRAG](../../ai/rag/xmudeeplit-memgraphrag.md) ([Source](https://github.com/xmudeeplit/memgraphrag)) (Stars: 0, Language: Unknown) - `ai/rag`
-142. [langchain-ai/langgraph](../../ai/rag/langchain-ai-langgraph.md) ([Source](https://github.com/langchain-ai/langgraph)) (Stars: 0, Language: Unknown) - `ai/rag`
-143. [TencentCloudADP/youtu-graphrag](../../ai/rag/tencentcloudadp-youtu-graphrag.md) ([Source](https://github.com/tencentcloudadp/youtu-graphrag)) (Stars: 0, Language: Unknown) - `ai/rag`
-144. [Cinnamon/kotaemon](../../ai/rag/cinnamon-kotaemon.md) ([Source](https://github.com/cinnamon/kotaemon)) (Stars: 0, Language: Unknown) - `ai/rag`
-145. [apecloud/ApeRAG](../../ai/rag/apecloud-aperag.md) ([Source](https://github.com/apecloud/aperag)) (Stars: 0, Language: Unknown) - `ai/rag`
-146. [raganwald/raganwald.github.com](../../ai/rag/raganwald-raganwald-github-com.md) ([Source](https://github.com/raganwald/raganwald.github.com)) (Stars: 0, Language: Unknown) - `ai/rag`
-147. [itsdecodingai/llm-twin-course](../../ai/rag/itsdecodingai-llm-twin-course.md) ([Source](https://github.com/itsdecodingai/llm-twin-course)) (Stars: 0, Language: Unknown) - `ai/rag`
-148. [FudanDNN-NLP/RAG](../../ai/rag/fudandnn-nlp-rag.md) ([Source](https://github.com/fudandnn-nlp/rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-149. [coree/awesome-rag](../../ai/rag/coree-awesome-rag.md) ([Source](https://github.com/coree/awesome-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-150. [RaguTeam/RAGU](../../ai/rag/raguteam-ragu.md) ([Source](https://github.com/raguteam/ragu)) (Stars: 0, Language: Unknown) - `ai/rag`
-151. [pipeshub-ai/pipeshub-ai](../../ai/rag/pipeshub-ai-pipeshub-ai.md) ([Source](https://github.com/pipeshub-ai/pipeshub-ai)) (Stars: 0, Language: Unknown) - `ai/rag`
-152. [devloperdevesh/EnterpriseRAG-AI](../../ai/rag/devloperdevesh-enterpriserag-ai.md) ([Source](https://github.com/devloperdevesh/enterpriserag-ai)) (Stars: 0, Language: Unknown) - `ai/rag`
-153. [vercel-labs/coding-agent-template](../../ai/rag/vercel-labs-coding-agent-template.md) ([Source](https://github.com/vercel-labs/coding-agent-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-154. [pinecone-io/examples](../../ai/rag/pinecone-io-examples.md) ([Source](https://github.com/pinecone-io/examples)) (Stars: 0, Language: Unknown) - `ai/rag`
-155. [raga-ai-hub/raga-llm-hub](../../ai/rag/raga-ai-hub-raga-llm-hub.md) ([Source](https://github.com/raga-ai-hub/raga-llm-hub)) (Stars: 0, Language: Unknown) - `ai/rag`
-156. [sleeepeer/PoisonedRAG](../../ai/rag/sleeepeer-poisonedrag.md) ([Source](https://github.com/sleeepeer/poisonedrag)) (Stars: 0, Language: Unknown) - `ai/rag`
-157. [oracle-devrel/oracle-ai-developer-hub](../../ai/rag/oracle-devrel-oracle-ai-developer-hub.md) ([Source](https://github.com/oracle-devrel/oracle-ai-developer-hub)) (Stars: 0, Language: Unknown) - `ai/rag`
-158. [KnowledgeXLab/LeanRAG](../../ai/rag/knowledgexlab-leanrag.md) ([Source](https://github.com/knowledgexlab/leanrag)) (Stars: 0, Language: Unknown) - `ai/rag`
-159. [mongodb-developer/GenAI-Showcase](../../ai/rag/mongodb-developer-genai-showcase.md) ([Source](https://github.com/mongodb-developer/genai-showcase)) (Stars: 0, Language: Unknown) - `ai/rag`
-160. [HKUDS/MiniRAG](../../ai/rag/hkuds-minirag.md) ([Source](https://github.com/hkuds/minirag)) (Stars: 0, Language: Unknown) - `ai/rag`
-161. [datawhalechina/llm-universe](../../ai/rag/datawhalechina-llm-universe.md) ([Source](https://github.com/datawhalechina/llm-universe)) (Stars: 0, Language: Unknown) - `ai/rag`
-162. [EternityJune25/ComoRAG](../../ai/rag/eternityjune25-comorag.md) ([Source](https://github.com/eternityjune25/comorag)) (Stars: 0, Language: Unknown) - `ai/rag`
-163. [modelscope/evalscope](../../ai/rag/modelscope-evalscope.md) ([Source](https://github.com/modelscope/evalscope)) (Stars: 0, Language: Unknown) - `ai/rag`
-164. [IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow](../../ai/rag/icensraghomework-icensraghomework-classroom01-rag2-hw02-workflow.md) ([Source](https://github.com/icensraghomework/icensraghomework-classroom01-rag2-hw02_workflow)) (Stars: 0, Language: Unknown) - `ai/rag`
-165. [Tencent/WeKnora](../../ai/rag/tencent-weknora.md) ([Source](https://github.com/tencent/weknora)) (Stars: 0, Language: Unknown) - `ai/rag`
-166. [ehl-markets/R2R](../../ai/rag/ehl-markets-r2r.md) ([Source](https://github.com/ehl-markets/r2r)) (Stars: 0, Language: Unknown) - `ai/rag`
-167. [google-gemini/gemini-fullstack-langgraph-quickstart](../../ai/rag/google-gemini-gemini-fullstack-langgraph-quickstart.md) ([Source](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart)) (Stars: 0, Language: Unknown) - `ai/rag`
-168. [mayooear/ai-pdf-chatbot-langchain](../../ai/rag/mayooear-ai-pdf-chatbot-langchain.md) ([Source](https://github.com/mayooear/ai-pdf-chatbot-langchain)) (Stars: 0, Language: Unknown) - `ai/rag`
-169. [ConardLi/garden-skills](../../ai/rag/conardli-garden-skills.md) ([Source](https://github.com/conardli/garden-skills)) (Stars: 0, Language: Unknown) - `ai/rag`
-170. [run-llama/ParseBench](../../ai/rag/run-llama-parsebench.md) ([Source](https://github.com/run-llama/parsebench)) (Stars: 0, Language: Unknown) - `ai/rag`
-171. [ajac-zero/example-rag-app](../../ai/rag/ajac-zero-example-rag-app.md) ([Source](https://github.com/ajac-zero/example-rag-app)) (Stars: 0, Language: Unknown) - `ai/rag`
-172. [Yigtwxx/awesome-rag-production](../../ai/rag/yigtwxx-awesome-rag-production.md) ([Source](https://github.com/yigtwxx/awesome-rag-production)) (Stars: 0, Language: Unknown) - `ai/rag`
-173. [lancedb/vectordb-recipes](../../ai/rag/lancedb-vectordb-recipes.md) ([Source](https://github.com/lancedb/vectordb-recipes)) (Stars: 0, Language: Unknown) - `ai/rag`
-174. [IBM/mt-rag-benchmark](../../ai/rag/ibm-mt-rag-benchmark.md) ([Source](https://github.com/ibm/mt-rag-benchmark)) (Stars: 0, Language: Unknown) - `ai/rag`
-175. [pixegami/langchain-rag-tutorial](../../ai/rag/pixegami-langchain-rag-tutorial.md) ([Source](https://github.com/pixegami/langchain-rag-tutorial)) (Stars: 0, Language: Unknown) - `ai/rag`
-176. [krishnaik06/RAG-Tutorials](../../ai/rag/krishnaik06-rag-tutorials.md) ([Source](https://github.com/krishnaik06/rag-tutorials)) (Stars: 0, Language: Unknown) - `ai/rag`
-177. [datawhalechina/all-in-rag](../../ai/rag/datawhalechina-all-in-rag.md) ([Source](https://github.com/datawhalechina/all-in-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-178. [vivy-yi/rag-tutorial](../../ai/rag/vivy-yi-rag-tutorial.md) ([Source](https://github.com/vivy-yi/rag-tutorial)) (Stars: 0, Language: Unknown) - `ai/rag`
-179. [ritik-prog/n8n-automation-templates-5000](../../ai/rag/ritik-prog-n8n-automation-templates-5000.md) ([Source](https://github.com/ritik-prog/n8n-automation-templates-5000)) (Stars: 0, Language: Unknown) - `ai/rag`
-180. [Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository](../../ai/rag/community-dreams-foundation-agentic-rag-chatbot-hackathon-agentic-rag-chatbot-te.md) ([Source](https://github.com/community-dreams-foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-template-repository)) (Stars: 0, Language: Unknown) - `ai/rag`
-181. [IntelLabs/fastRAG](../../ai/rag/intellabs-fastrag.md) ([Source](https://github.com/intellabs/fastrag)) (Stars: 0, Language: Unknown) - `ai/rag`
-182. [vndee/local-assistant-examples](../../ai/rag/vndee-local-assistant-examples.md) ([Source](https://github.com/vndee/local-assistant-examples)) (Stars: 0, Language: Unknown) - `ai/rag`
-183. [streamlit/example-app-langchain-rag](../../ai/rag/streamlit-example-app-langchain-rag.md) ([Source](https://github.com/streamlit/example-app-langchain-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-184. [malonge/RaGOO](../../ai/rag/malonge-ragoo.md) ([Source](https://github.com/malonge/ragoo)) (Stars: 0, Language: Unknown) - `ai/rag`
-185. [KruxAI/ragbuilder](../../ai/rag/kruxai-ragbuilder.md) ([Source](https://github.com/kruxai/ragbuilder)) (Stars: 0, Language: Unknown) - `ai/rag`
-186. [bakrianoo/mini-rag](../../ai/rag/bakrianoo-mini-rag.md) ([Source](https://github.com/bakrianoo/mini-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-187. [didilili/ai-agents-from-zero](../../ai/rag/didilili-ai-agents-from-zero.md) ([Source](https://github.com/didilili/ai-agents-from-zero)) (Stars: 0, Language: Unknown) - `ai/rag`
-188. [IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](../../ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md) ([Source](https://github.com/icensraghomework/icensraghomework-classroom01-rag1-hw01_workflow)) (Stars: 0, Language: Unknown) - `ai/rag`
-189. [pguso/rag-from-scratch](../../ai/rag/pguso-rag-from-scratch.md) ([Source](https://github.com/pguso/rag-from-scratch)) (Stars: 0, Language: Unknown) - `ai/rag`
-190. [eosphoros-ai/DB-GPT](../../ai/rag/eosphoros-ai-db-gpt.md) ([Source](https://github.com/eosphoros-ai/db-gpt)) (Stars: 0, Language: Unknown) - `ai/rag`
-191. [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](../../ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md) ([Source](https://github.com/tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials)) (Stars: 0, Language: Unknown) - `ai/rag`
-192. [DEEP-PolyU/LinearRAG](../../ai/rag/deep-polyu-linearrag.md) ([Source](https://github.com/deep-polyu/linearrag)) (Stars: 0, Language: Unknown) - `ai/rag`
-193. [SecurityClaw/SecurityClaw](../../ai/rag/securityclaw-securityclaw.md) ([Source](https://github.com/securityclaw/securityclaw)) (Stars: 0, Language: Unknown) - `ai/rag`
-194. [Azure-Samples/aisearch-openai-rag-audio](../../ai/rag/azure-samples-aisearch-openai-rag-audio.md) ([Source](https://github.com/azure-samples/aisearch-openai-rag-audio)) (Stars: 0, Language: Unknown) - `ai/rag`
-195. [ragnarokoffline/ragnarokoffline.github.io](../../ai/rag/ragnarokoffline-ragnarokoffline-github-io.md) ([Source](https://github.com/ragnarokoffline/ragnarokoffline.github.io)) (Stars: 0, Language: Unknown) - `ai/rag`
-196. [NVIDIA/workbench-example-agentic-rag](../../ai/rag/nvidia-workbench-example-agentic-rag.md) ([Source](https://github.com/nvidia/workbench-example-agentic-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-197. [enescingoz/awesome-n8n-templates](../../ai/rag/enescingoz-awesome-n8n-templates.md) ([Source](https://github.com/enescingoz/awesome-n8n-templates)) (Stars: 0, Language: Unknown) - `ai/rag`
-198. [HKUDS/DeepTutor](../../ai/rag/hkuds-deeptutor.md) ([Source](https://github.com/hkuds/deeptutor)) (Stars: 0, Language: Unknown) - `ai/rag`
-199. [IAAR-Shanghai/CRUD_RAG](../../ai/rag/iaar-shanghai-crud-rag.md) ([Source](https://github.com/iaar-shanghai/crud_rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-200. [vercel-labs/ai-sdk-preview-rag](../../ai/rag/vercel-labs-ai-sdk-preview-rag.md) ([Source](https://github.com/vercel-labs/ai-sdk-preview-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-201. [SylphAI-Inc/GithubChat](../../ai/rag/sylphai-inc-githubchat.md) ([Source](https://github.com/sylphai-inc/githubchat)) (Stars: 0, Language: Unknown) - `ai/rag`
-202. [olegnazarov/rag-security-scanner](../../ai/rag/olegnazarov-rag-security-scanner.md) ([Source](https://github.com/olegnazarov/rag-security-scanner)) (Stars: 0, Language: Unknown) - `ai/rag`
-203. [ali-bahrainian/RAG_best_practices](../../ai/rag/ali-bahrainian-rag-best-practices.md) ([Source](https://github.com/ali-bahrainian/rag_best_practices)) (Stars: 0, Language: Unknown) - `ai/rag`
-204. [adongwanai/AgentGuide](../../ai/rag/adongwanai-agentguide.md) ([Source](https://github.com/adongwanai/agentguide)) (Stars: 0, Language: Unknown) - `ai/rag`
-205. [Azure/agent-innovator-lab](../../ai/rag/azure-agent-innovator-lab.md) ([Source](https://github.com/azure/agent-innovator-lab)) (Stars: 0, Language: Unknown) - `ai/rag`
-206. [gabrielchua/RAGxplorer](../../ai/rag/gabrielchua-ragxplorer.md) ([Source](https://github.com/gabrielchua/ragxplorer)) (Stars: 0, Language: Unknown) - `ai/rag`
-207. [hllqkb/Spring-AI-Ailibaba-Best-Practices](../../ai/rag/hllqkb-spring-ai-ailibaba-best-practices.md) ([Source](https://github.com/hllqkb/spring-ai-ailibaba-best-practices)) (Stars: 0, Language: Unknown) - `ai/rag`
-208. [DEEP-PolyU/Awesome-GraphRAG](../../ai/rag/deep-polyu-awesome-graphrag.md) ([Source](https://github.com/deep-polyu/awesome-graphrag)) (Stars: 0, Language: Unknown) - `ai/rag`
-209. [WenyuChiou/awesome-agentic-ai-zh](../../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) ([Source](https://github.com/wenyuchiou/awesome-agentic-ai-zh)) (Stars: 0, Language: Unknown) - `ai/rag`
-210. [onyx-dot-app/EnterpriseRAG-Bench](../../ai/rag/onyx-dot-app-enterpriserag-bench.md) ([Source](https://github.com/onyx-dot-app/enterpriserag-bench)) (Stars: 0, Language: Unknown) - `ai/rag`
-211. [jamwithai/production-agentic-rag-course](../../ai/rag/jamwithai-production-agentic-rag-course.md) ([Source](https://github.com/jamwithai/production-agentic-rag-course)) (Stars: 0, Language: Unknown) - `ai/rag`
-212. [pixegami/rag-tutorial-v2](../../ai/rag/pixegami-rag-tutorial-v2.md) ([Source](https://github.com/pixegami/rag-tutorial-v2)) (Stars: 0, Language: Unknown) - `ai/rag`
-213. [NirDiamant/agents-towards-production](../../ai/rag/nirdiamant-agents-towards-production.md) ([Source](https://github.com/nirdiamant/agents-towards-production)) (Stars: 0, Language: Unknown) - `ai/rag`
-214. [XiaomingX/awesome-ai-memory](../../ai/rag/xiaomingx-awesome-ai-memory.md) ([Source](https://github.com/xiaomingx/awesome-ai-memory)) (Stars: 0, Language: Unknown) - `ai/rag`
-215. [tonyzedginidze/awesome-opensource-ai](../../ai/rag/tonyzedginidze-awesome-opensource-ai.md) ([Source](https://github.com/tonyzedginidze/awesome-opensource-ai)) (Stars: 0, Language: Unknown) - `ai/rag`
-216. [deepseek-ai/dsh-superagent-prototype](../../ai/rag/deepseek-ai-dsh-superagent-prototype.md) ([Source](https://github.com/deepseek-ai/dsh-superagent-prototype)) (Stars: 0, Language: Unknown) - `ai/rag`
-217. [NVIDIA/workbench-example-hybrid-rag](../../ai/rag/nvidia-workbench-example-hybrid-rag.md) ([Source](https://github.com/nvidia/workbench-example-hybrid-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-218. [naver/bergen](../../ai/rag/naver-bergen.md) ([Source](https://github.com/naver/bergen)) (Stars: 0, Language: Unknown) - `ai/rag`
-219. [facebookresearch/CRAG](../../ai/rag/facebookresearch-crag.md) ([Source](https://github.com/facebookresearch/crag)) (Stars: 0, Language: Unknown) - `ai/rag`
-220. [MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials](../../ai/rag/marktechpost-ai-media-inc-ai-agents-projects-tutorials.md) ([Source](https://github.com/marktechpost-ai-media-inc/ai-agents-projects-tutorials)) (Stars: 0, Language: Unknown) - `ai/rag`
-221. [Shubhamsaboo/awesome-llm-apps](../../ai/rag/shubhamsaboo-awesome-llm-apps.md) ([Source](https://github.com/shubhamsaboo/awesome-llm-apps)) (Stars: 0, Language: Unknown) - `ai/rag`
-222. [datawhalechina/hello-agents](../../ai/rag/datawhalechina-hello-agents.md) ([Source](https://github.com/datawhalechina/hello-agents)) (Stars: 0, Language: Unknown) - `ai/rag`
-223. [AI-Prompt-Development/rag-prompt-templates](../../ai/rag/ai-prompt-development-rag-prompt-templates.md) ([Source](https://github.com/ai-prompt-development/rag-prompt-templates)) (Stars: 0, Language: Unknown) - `ai/rag`
-224. [Danielskry/Awesome-RAG](../../ai/rag/danielskry-awesome-rag.md) ([Source](https://github.com/danielskry/awesome-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-225. [nicknochnack/Llama2RAG](../../ai/rag/nicknochnack-llama2rag.md) ([Source](https://github.com/nicknochnack/llama2rag)) (Stars: 0, Language: Unknown) - `ai/rag`
-226. [pwnedlabs/ai-security-labs](../../ai/rag/pwnedlabs-ai-security-labs.md) ([Source](https://github.com/pwnedlabs/ai-security-labs)) (Stars: 0, Language: Unknown) - `ai/rag`
-227. [labring/sealos](../../ai/rag/labring-sealos.md) ([Source](https://github.com/labring/sealos)) (Stars: 0, Language: Unknown) - `ai/rag`
-228. [The-Swarm-Corporation/Multi-Agent-RAG-Template](../../ai/rag/the-swarm-corporation-multi-agent-rag-template.md) ([Source](https://github.com/the-swarm-corporation/multi-agent-rag-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-229. [patchy631/ai-engineering-hub](../../ai/rag/patchy631-ai-engineering-hub.md) ([Source](https://github.com/patchy631/ai-engineering-hub)) (Stars: 0, Language: Unknown) - `ai/rag`
-230. [ray-project/llm-applications](../../ai/rag/ray-project-llm-applications.md) ([Source](https://github.com/ray-project/llm-applications)) (Stars: 0, Language: Unknown) - `ai/rag`
-231. [zhengxuJosh/Awesome-RAG-Vision](../../ai/rag/zhengxujosh-awesome-rag-vision.md) ([Source](https://github.com/zhengxujosh/awesome-rag-vision)) (Stars: 0, Language: Unknown) - `ai/rag`
-232. [FlowiseAI/Flowise](../../ai/rag/flowiseai-flowise.md) ([Source](https://github.com/flowiseai/flowise)) (Stars: 0, Language: Unknown) - `ai/rag`
-233. [bojieli/ai-agent-book](../../ai/rag/bojieli-ai-agent-book.md) ([Source](https://github.com/bojieli/ai-agent-book)) (Stars: 0, Language: Unknown) - `ai/rag`
-234. [Chaelsoo/Zetsu](../../ai/rag/chaelsoo-zetsu.md) ([Source](https://github.com/chaelsoo/zetsu)) (Stars: 0, Language: Unknown) - `ai/rag`
-235. [GraphRAG-Bench/GraphRAG-Benchmark](../../ai/rag/graphrag-bench-graphrag-benchmark.md) ([Source](https://github.com/graphrag-bench/graphrag-benchmark)) (Stars: 0, Language: Unknown) - `ai/rag`
-236. [vercel-labs/workflow-builder-template](../../ai/rag/vercel-labs-workflow-builder-template.md) ([Source](https://github.com/vercel-labs/workflow-builder-template)) (Stars: 0, Language: Unknown) - `ai/rag`
-237. [freddy-schuetz/n8n-claw](../../ai/rag/freddy-schuetz-n8n-claw.md) ([Source](https://github.com/freddy-schuetz/n8n-claw)) (Stars: 0, Language: Unknown) - `ai/rag`
-238. [DavidZWZ/Awesome-Deep-Research](../../ai/rag/davidzwz-awesome-deep-research.md) ([Source](https://github.com/davidzwz/awesome-deep-research)) (Stars: 0, Language: Unknown) - `ai/rag`
-239. [CyberSunil/LLMVault](../../ai/rag/cybersunil-llmvault.md) ([Source](https://github.com/cybersunil/llmvault)) (Stars: 0, Language: Unknown) - `ai/rag`
+1. [cloudflare/agentic-inbox](../../ai/rag/cloudflare-agentic-inbox.md) ([Source](https://github.com/cloudflare/agentic-inbox)) (Stars: 0, Language: Unknown) - `ai/rag`
+2. [Polymarket/agents](../../ai/rag/polymarket-agents.md) ([Source](https://github.com/polymarket/agents)) (Stars: 0, Language: Unknown) - `ai/rag`
+3. [mongodb-developer/GenAI-Showcase](../../ai/rag/mongodb-developer-genai-showcase.md) ([Source](https://github.com/mongodb-developer/genai-showcase)) (Stars: 0, Language: Unknown) - `ai/rag`
+4. [wgcyeo/UniversalRAG](../../ai/rag/wgcyeo-universalrag.md) ([Source](https://github.com/wgcyeo/universalrag)) (Stars: 0, Language: Unknown) - `ai/rag`
+5. [AI-Application-and-Integration-Lab/MegaRAG](../../ai/rag/ai-application-and-integration-lab-megarag.md) ([Source](https://github.com/ai-application-and-integration-lab/megarag)) (Stars: 0, Language: Unknown) - `ai/rag`
+6. [labring/sealos](../../ai/rag/labring-sealos.md) ([Source](https://github.com/labring/sealos)) (Stars: 0, Language: Unknown) - `ai/rag`
+7. [rohitg00/agentmemory](../../ai/rag/rohitg00-agentmemory.md) ([Source](https://github.com/rohitg00/agentmemory)) (Stars: 0, Language: Unknown) - `ai/rag`
+8. [microsoft/ai-agents-for-beginners](../../ai/rag/microsoft-ai-agents-for-beginners.md) ([Source](https://github.com/microsoft/ai-agents-for-beginners)) (Stars: 0, Language: Unknown) - `ai/rag`
+9. [NirDiamant/GenAI_Agents](../../ai/rag/nirdiamant-genai-agents.md) ([Source](https://github.com/nirdiamant/genai_agents)) (Stars: 0, Language: Unknown) - `ai/rag`
+10. [pipeshub-ai/pipeshub-ai](../../ai/rag/pipeshub-ai-pipeshub-ai.md) ([Source](https://github.com/pipeshub-ai/pipeshub-ai)) (Stars: 0, Language: Unknown) - `ai/rag`
+11. [infranodus/crewai-infranodus-templates](../../ai/rag/infranodus-crewai-infranodus-templates.md) ([Source](https://github.com/infranodus/crewai-infranodus-templates)) (Stars: 0, Language: Unknown) - `ai/rag`
+12. [activepieces/activepieces](../../ai/rag/activepieces-activepieces.md) ([Source](https://github.com/activepieces/activepieces)) (Stars: 0, Language: Unknown) - `ai/rag`
+13. [langchain-ai/langgraph](../../ai/rag/langchain-ai-langgraph.md) ([Source](https://github.com/langchain-ai/langgraph)) (Stars: 0, Language: Unknown) - `ai/rag`
+14. [elder-plinius/T3MP3ST](../../ai/rag/elder-plinius-t3mp3st.md) ([Source](https://github.com/elder-plinius/t3mp3st)) (Stars: 0, Language: Unknown) - `ai/rag`
+15. [didilili/ai-agents-from-zero](../../ai/rag/didilili-ai-agents-from-zero.md) ([Source](https://github.com/didilili/ai-agents-from-zero)) (Stars: 0, Language: Unknown) - `ai/rag`
+16. [vercel-labs/workflow-builder-template](../../ai/rag/vercel-labs-workflow-builder-template.md) ([Source](https://github.com/vercel-labs/workflow-builder-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+17. [HKUDS/VideoRAG](../../ai/rag/hkuds-videorag.md) ([Source](https://github.com/hkuds/videorag)) (Stars: 0, Language: Unknown) - `ai/rag`
+18. [mayooear/ai-pdf-chatbot-langchain](../../ai/rag/mayooear-ai-pdf-chatbot-langchain.md) ([Source](https://github.com/mayooear/ai-pdf-chatbot-langchain)) (Stars: 0, Language: Unknown) - `ai/rag`
+19. [CyberSunil/LLMVault](../../ai/rag/cybersunil-llmvault.md) ([Source](https://github.com/cybersunil/llmvault)) (Stars: 0, Language: Unknown) - `ai/rag`
+20. [vercel-labs/eve-software-factory-template](../../ai/rag/vercel-labs-eve-software-factory-template.md) ([Source](https://github.com/vercel-labs/eve-software-factory-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+21. [WenyuChiou/awesome-agentic-ai-zh](../../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) ([Source](https://github.com/wenyuchiou/awesome-agentic-ai-zh)) (Stars: 0, Language: Unknown) - `ai/rag`
+22. [datarobot-community/datarobot-agent-templates](../../ai/rag/datarobot-community-datarobot-agent-templates.md) ([Source](https://github.com/datarobot-community/datarobot-agent-templates)) (Stars: 0, Language: Unknown) - `ai/rag`
+23. [run-llama/ParseBench](../../ai/rag/run-llama-parsebench.md) ([Source](https://github.com/run-llama/parsebench)) (Stars: 0, Language: Unknown) - `ai/rag`
+24. [deepseek-ai/dsh-superagent-prototype](../../ai/rag/deepseek-ai-dsh-superagent-prototype.md) ([Source](https://github.com/deepseek-ai/dsh-superagent-prototype)) (Stars: 0, Language: Unknown) - `ai/rag`
+25. [vercel-labs/coding-agent-template](../../ai/rag/vercel-labs-coding-agent-template.md) ([Source](https://github.com/vercel-labs/coding-agent-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+26. [DavidZWZ/Awesome-Deep-Research](../../ai/rag/davidzwz-awesome-deep-research.md) ([Source](https://github.com/davidzwz/awesome-deep-research)) (Stars: 0, Language: Unknown) - `ai/rag`
+27. [NicholasGoh/fastapi-mcp-langgraph-template](../../ai/rag/nicholasgoh-fastapi-mcp-langgraph-template.md) ([Source](https://github.com/nicholasgoh/fastapi-mcp-langgraph-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+28. [freddy-schuetz/n8n-claw](../../ai/rag/freddy-schuetz-n8n-claw.md) ([Source](https://github.com/freddy-schuetz/n8n-claw)) (Stars: 0, Language: Unknown) - `ai/rag`
+29. [langchain-ai/retrieval-agent-template](../../ai/rag/langchain-ai-retrieval-agent-template.md) ([Source](https://github.com/langchain-ai/retrieval-agent-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+30. [FlowiseAI/Flowise](../../ai/rag/flowiseai-flowise.md) ([Source](https://github.com/flowiseai/flowise)) (Stars: 0, Language: Unknown) - `ai/rag`
+31. [MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials](../../ai/rag/marktechpost-ai-media-inc-ai-agents-projects-tutorials.md) ([Source](https://github.com/marktechpost-ai-media-inc/ai-agents-projects-tutorials)) (Stars: 0, Language: Unknown) - `ai/rag`
+32. [oracle-devrel/oracle-ai-developer-hub](../../ai/rag/oracle-devrel-oracle-ai-developer-hub.md) ([Source](https://github.com/oracle-devrel/oracle-ai-developer-hub)) (Stars: 0, Language: Unknown) - `ai/rag`
+33. [naver/bergen](../../ai/rag/naver-bergen.md) ([Source](https://github.com/naver/bergen)) (Stars: 0, Language: Unknown) - `ai/rag`
+34. [google-gemini/gemini-fullstack-langgraph-quickstart](../../ai/rag/google-gemini-gemini-fullstack-langgraph-quickstart.md) ([Source](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart)) (Stars: 0, Language: Unknown) - `ai/rag`
+35. [reworkd/AgentGPT](../../ai/rag/reworkd-agentgpt.md) ([Source](https://github.com/reworkd/agentgpt)) (Stars: 0, Language: Unknown) - `ai/rag`
+36. [sleeepeer/PoisonedRAG](../../ai/rag/sleeepeer-poisonedrag.md) ([Source](https://github.com/sleeepeer/poisonedrag)) (Stars: 0, Language: Unknown) - `ai/rag`
+37. [emarco177/langgraph-course](../../ai/rag/emarco177-langgraph-course.md) ([Source](https://github.com/emarco177/langgraph-course)) (Stars: 0, Language: Unknown) - `ai/rag`
+38. [bojieli/ai-agent-book](../../ai/rag/bojieli-ai-agent-book.md) ([Source](https://github.com/bojieli/ai-agent-book)) (Stars: 0, Language: Unknown) - `ai/rag`
+39. [JocelynVelarde/rag-template](../../ai/rag/jocelynvelarde-rag-template.md) ([Source](https://github.com/jocelynvelarde/rag-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+40. [Phala-Network/ai-agent-template-openai](../../ai/rag/phala-network-ai-agent-template-openai.md) ([Source](https://github.com/phala-network/ai-agent-template-openai)) (Stars: 0, Language: Unknown) - `ai/rag`
+41. [steel-dev/awesome-web-agents](../../ai/agents/steel-dev-awesome-web-agents.md) ([Source](https://github.com/steel-dev/awesome-web-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+42. [cisco-ai-defense/mcp-scanner](../../ai/agents/cisco-ai-defense-mcp-scanner.md) ([Source](https://github.com/cisco-ai-defense/mcp-scanner)) (Stars: 0, Language: Unknown) - `ai/agents`
+43. [cmAIdx/headless-claude-automation-template](../../ai/agents/cmaidx-headless-claude-automation-template.md) ([Source](https://github.com/cmaidx/headless-claude-automation-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+44. [idosal/git-mcp](../../ai/agents/idosal-git-mcp.md) ([Source](https://github.com/idosal/git-mcp)) (Stars: 0, Language: Unknown) - `ai/agents`
+45. [langchain-ai/react-agent](../../ai/agents/langchain-ai-react-agent.md) ([Source](https://github.com/langchain-ai/react-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
+46. [affaan-m/agentshield](../../ai/agents/affaan-m-agentshield.md) ([Source](https://github.com/affaan-m/agentshield)) (Stars: 0, Language: Unknown) - `ai/agents`
+47. [HoangNguyen0403/agent-skills-standard](../../ai/agents/hoangnguyen0403-agent-skills-standard.md) ([Source](https://github.com/hoangnguyen0403/agent-skills-standard)) (Stars: 0, Language: Unknown) - `ai/agents`
+48. [coleam00/agentic-chat-application-template](../../ai/agents/coleam00-agentic-chat-application-template.md) ([Source](https://github.com/coleam00/agentic-chat-application-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+49. [msoedov/agentic_security](../../ai/agents/msoedov-agentic-security.md) ([Source](https://github.com/msoedov/agentic_security)) (Stars: 0, Language: Unknown) - `ai/agents`
+50. [AlexPEClub/ai-coding-starter-kit](../../ai/agents/alexpeclub-ai-coding-starter-kit.md) ([Source](https://github.com/alexpeclub/ai-coding-starter-kit)) (Stars: 0, Language: Unknown) - `ai/agents`
+51. [ashishpatel26/500-AI-Agents-Projects](../../ai/agents/ashishpatel26-500-ai-agents-projects.md) ([Source](https://github.com/ashishpatel26/500-ai-agents-projects)) (Stars: 0, Language: Unknown) - `ai/agents`
+52. [The-Pocket/PocketFlow-Template-Python](../../ai/agents/the-pocket-pocketflow-template-python.md) ([Source](https://github.com/the-pocket/pocketflow-template-python)) (Stars: 0, Language: Unknown) - `ai/agents`
+53. [mergisi/awesome-openclaw-agents](../../ai/agents/mergisi-awesome-openclaw-agents.md) ([Source](https://github.com/mergisi/awesome-openclaw-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+54. [addyosmani/agent-skills](../../ai/agents/addyosmani-agent-skills.md) ([Source](https://github.com/addyosmani/agent-skills)) (Stars: 0, Language: Unknown) - `ai/agents`
+55. [slavakurilyak/awesome-ai-agents](../../ai/agents/slavakurilyak-awesome-ai-agents.md) ([Source](https://github.com/slavakurilyak/awesome-ai-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+56. [langchain-ai/new-langgraphjs-project](../../ai/agents/langchain-ai-new-langgraphjs-project.md) ([Source](https://github.com/langchain-ai/new-langgraphjs-project)) (Stars: 0, Language: Unknown) - `ai/agents`
+57. [transitive-bullshit/agentic](../../ai/agents/transitive-bullshit-agentic.md) ([Source](https://github.com/transitive-bullshit/agentic)) (Stars: 0, Language: Unknown) - `ai/agents`
+58. [plusai-solutions/ai-scrum-master-template](../../ai/agents/plusai-solutions-ai-scrum-master-template.md) ([Source](https://github.com/plusai-solutions/ai-scrum-master-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+59. [Code-and-Sorts/awesome-copilot-agents](../../ai/agents/code-and-sorts-awesome-copilot-agents.md) ([Source](https://github.com/code-and-sorts/awesome-copilot-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+60. [greensock/gsap-skills](../../ai/agents/greensock-gsap-skills.md) ([Source](https://github.com/greensock/gsap-skills)) (Stars: 0, Language: Unknown) - `ai/agents`
+61. [TheAgentCompany/TheAgentCompany](../../ai/agents/theagentcompany-theagentcompany.md) ([Source](https://github.com/theagentcompany/theagentcompany)) (Stars: 0, Language: Unknown) - `ai/agents`
+62. [hoodini/ai-agents-skills](../../ai/agents/hoodini-ai-agents-skills.md) ([Source](https://github.com/hoodini/ai-agents-skills)) (Stars: 0, Language: Unknown) - `ai/agents`
+63. [huangjia2019/ai-agents](../../ai/agents/huangjia2019-ai-agents.md) ([Source](https://github.com/huangjia2019/ai-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+64. [agent0ai/agent-zero](../../ai/agents/agent0ai-agent-zero.md) ([Source](https://github.com/agent0ai/agent-zero)) (Stars: 0, Language: Unknown) - `ai/agents`
+65. [MuhammadUsmanGM/claude-code-best-practices](../../ai/agents/muhammadusmangm-claude-code-best-practices.md) ([Source](https://github.com/muhammadusmangm/claude-code-best-practices)) (Stars: 0, Language: Unknown) - `ai/agents`
+66. [mvanhorn/clawdbot-skill-manus](../../ai/agents/mvanhorn-clawdbot-skill-manus.md) ([Source](https://github.com/mvanhorn/clawdbot-skill-manus)) (Stars: 0, Language: Unknown) - `ai/agents`
+67. [caramaschiHG/awesome-ai-agents-2026](../../ai/agents/caramaschihg-awesome-ai-agents-2026.md) ([Source](https://github.com/caramaschihg/awesome-ai-agents-2026)) (Stars: 0, Language: Unknown) - `ai/agents`
+68. [pguso/ai-agents-from-scratch](../../ai/agents/pguso-ai-agents-from-scratch.md) ([Source](https://github.com/pguso/ai-agents-from-scratch)) (Stars: 0, Language: Unknown) - `ai/agents`
+69. [sierra-research/tau2-bench](../../ai/agents/sierra-research-tau2-bench.md) ([Source](https://github.com/sierra-research/tau2-bench)) (Stars: 0, Language: Unknown) - `ai/agents`
+70. [shanraisshan/codex-cli-best-practice](../../ai/agents/shanraisshan-codex-cli-best-practice.md) ([Source](https://github.com/shanraisshan/codex-cli-best-practice)) (Stars: 0, Language: Unknown) - `ai/agents`
+71. [ghuntley/how-to-build-a-coding-agent](../../ai/agents/ghuntley-how-to-build-a-coding-agent.md) ([Source](https://github.com/ghuntley/how-to-build-a-coding-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
+72. [0xSteph/pentest-ai-agents](../../ai/agents/0xsteph-pentest-ai-agents.md) ([Source](https://github.com/0xsteph/pentest-ai-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+73. [gptme/gptme-agent-template](../../ai/agents/gptme-gptme-agent-template.md) ([Source](https://github.com/gptme/gptme-agent-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+74. [openai/mle-bench](../../ai/agents/openai-mle-bench.md) ([Source](https://github.com/openai/mle-bench)) (Stars: 0, Language: Unknown) - `ai/agents`
+75. [daveebbelaar/ai-cookbook](../../ai/agents/daveebbelaar-ai-cookbook.md) ([Source](https://github.com/daveebbelaar/ai-cookbook)) (Stars: 0, Language: Unknown) - `ai/agents`
+76. [zapier/AutomationBench](../../ai/agents/zapier-automationbench.md) ([Source](https://github.com/zapier/automationbench)) (Stars: 0, Language: Unknown) - `ai/agents`
+77. [odsc2015/agentic-hackathon-template](../../ai/agents/odsc2015-agentic-hackathon-template.md) ([Source](https://github.com/odsc2015/agentic-hackathon-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+78. [ludo-technologies/python-best-practices](../../ai/agents/ludo-technologies-python-best-practices.md) ([Source](https://github.com/ludo-technologies/python-best-practices)) (Stars: 0, Language: Unknown) - `ai/agents`
+79. [sickn33/agentic-awesome-skills](../../ai/agents/sickn33-agentic-awesome-skills.md) ([Source](https://github.com/sickn33/agentic-awesome-skills)) (Stars: 0, Language: Unknown) - `ai/agents`
+80. [Nicolepcx/ai-agents-the-definitive-guide](../../ai/agents/nicolepcx-ai-agents-the-definitive-guide.md) ([Source](https://github.com/nicolepcx/ai-agents-the-definitive-guide)) (Stars: 0, Language: Unknown) - `ai/agents`
+81. [lgesuellip/langgraph-whatsapp-agent](../../ai/agents/lgesuellip-langgraph-whatsapp-agent.md) ([Source](https://github.com/lgesuellip/langgraph-whatsapp-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
+82. [coleam00/ottomator-agents](../../ai/agents/coleam00-ottomator-agents.md) ([Source](https://github.com/coleam00/ottomator-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+83. [continuedev/continue](../../ai/agents/continuedev-continue.md) ([Source](https://github.com/continuedev/continue)) (Stars: 0, Language: Unknown) - `ai/agents`
+84. [AgenticResourceRegistry/AgenticResourceRegistry](../../ai/agents/agenticresourceregistry-agenticresourceregistry.md) ([Source](https://github.com/agenticresourceregistry/agenticresourceregistry)) (Stars: 0, Language: Unknown) - `ai/agents`
+85. [davila7/claude-code-templates](../../ai/agents/davila7-claude-code-templates.md) ([Source](https://github.com/davila7/claude-code-templates)) (Stars: 0, Language: Unknown) - `ai/agents`
+86. [ai-boost/awesome-harness-engineering](../../ai/agents/ai-boost-awesome-harness-engineering.md) ([Source](https://github.com/ai-boost/awesome-harness-engineering)) (Stars: 0, Language: Unknown) - `ai/agents`
+87. [Robonomics/autonomous_agent_template](../../ai/agents/robonomics-autonomous-agent-template.md) ([Source](https://github.com/robonomics/autonomous_agent_template)) (Stars: 0, Language: Unknown) - `ai/agents`
+88. [shanraisshan/claude-code-best-practice](../../ai/agents/shanraisshan-claude-code-best-practice.md) ([Source](https://github.com/shanraisshan/claude-code-best-practice)) (Stars: 0, Language: Unknown) - `ai/agents`
+89. [0x4m4/hexstrike-ai](../../ai/agents/0x4m4-hexstrike-ai.md) ([Source](https://github.com/0x4m4/hexstrike-ai)) (Stars: 0, Language: Unknown) - `ai/agents`
+90. [duanyytop/agents-radar](../../ai/agents/duanyytop-agents-radar.md) ([Source](https://github.com/duanyytop/agents-radar)) (Stars: 0, Language: Unknown) - `ai/agents`
+91. [PrimeIntellect-ai/prime-agent](../../ai/agents/primeintellect-ai-prime-agent.md) ([Source](https://github.com/primeintellect-ai/prime-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
+92. [BitterSecurity/Decepticon](../../ai/agents/bittersecurity-decepticon.md) ([Source](https://github.com/bittersecurity/decepticon)) (Stars: 0, Language: Unknown) - `ai/agents`
+93. [yzfly/awesome-context-engineering](../../ai/agents/yzfly-awesome-context-engineering.md) ([Source](https://github.com/yzfly/awesome-context-engineering)) (Stars: 0, Language: Unknown) - `ai/agents`
+94. [vonzosten/awesome-LangGraph](../../ai/agents/vonzosten-awesome-langgraph.md) ([Source](https://github.com/vonzosten/awesome-langgraph)) (Stars: 0, Language: Unknown) - `ai/agents`
+95. [snyk/agent-scan](../../ai/agents/snyk-agent-scan.md) ([Source](https://github.com/snyk/agent-scan)) (Stars: 0, Language: Unknown) - `ai/agents`
+96. [TIGER-AI-Lab/ClawBench](../../ai/agents/tiger-ai-lab-clawbench.md) ([Source](https://github.com/tiger-ai-lab/clawbench)) (Stars: 0, Language: Unknown) - `ai/agents`
+97. [ProjectRecon/awesome-ai-agents-security](../../ai/agents/projectrecon-awesome-ai-agents-security.md) ([Source](https://github.com/projectrecon/awesome-ai-agents-security)) (Stars: 0, Language: Unknown) - `ai/agents`
+98. [vin67/crewai_docker](../../ai/agents/vin67-crewai-docker.md) ([Source](https://github.com/vin67/crewai_docker)) (Stars: 0, Language: Unknown) - `ai/agents`
+99. [langchain-ai/open-swe](../../ai/agents/langchain-ai-open-swe.md) ([Source](https://github.com/langchain-ai/open-swe)) (Stars: 0, Language: Unknown) - `ai/agents`
+100. [earendil-works/pi](../../ai/agents/earendil-works-pi.md) ([Source](https://github.com/earendil-works/pi)) (Stars: 0, Language: Unknown) - `ai/agents`
+101. [pingwu/crewai-similar-framework-finder-template](../../ai/agents/pingwu-crewai-similar-framework-finder-template.md) ([Source](https://github.com/pingwu/crewai-similar-framework-finder-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+102. [whobot-ai/awesome-voice-agents](../../ai/agents/whobot-ai-awesome-voice-agents.md) ([Source](https://github.com/whobot-ai/awesome-voice-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+103. [docker/compose-for-agents](../../ai/agents/docker-compose-for-agents.md) ([Source](https://github.com/docker/compose-for-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+104. [BrandPeng/Langchain1.0-Langgraph1.0-Learning](../../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md) ([Source](https://github.com/brandpeng/langchain1.0-langgraph1.0-learning)) (Stars: 0, Language: Unknown) - `ai/agents`
+105. [masumi-network/crewai-masumi-quickstart-template](../../ai/agents/masumi-network-crewai-masumi-quickstart-template.md) ([Source](https://github.com/masumi-network/crewai-masumi-quickstart-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+106. [GoogleCloudPlatform/agent-starter-pack](../../ai/agents/googlecloudplatform-agent-starter-pack.md) ([Source](https://github.com/googlecloudplatform/agent-starter-pack)) (Stars: 0, Language: Unknown) - `ai/agents`
+107. [Panniantong/Agent-Reach](../../ai/agents/panniantong-agent-reach.md) ([Source](https://github.com/panniantong/agent-reach)) (Stars: 0, Language: Unknown) - `ai/agents`
+108. [secret-mars/loop-starter-kit](../../ai/agents/secret-mars-loop-starter-kit.md) ([Source](https://github.com/secret-mars/loop-starter-kit)) (Stars: 0, Language: Unknown) - `ai/agents`
+109. [JCodesMore/ai-chrome-extension-template](../../ai/agents/jcodesmore-ai-chrome-extension-template.md) ([Source](https://github.com/jcodesmore/ai-chrome-extension-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+110. [EvanThomasLuke/Awesome-AI-Hacking-Agents](../../ai/agents/evanthomasluke-awesome-ai-hacking-agents.md) ([Source](https://github.com/evanthomasluke/awesome-ai-hacking-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+111. [CALLE-AI/awesome-phone-call-agents](../../ai/agents/calle-ai-awesome-phone-call-agents.md) ([Source](https://github.com/calle-ai/awesome-phone-call-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+112. [OpenMontageInc/OpenMontage](../../ai/agents/openmontageinc-openmontage.md) ([Source](https://github.com/openmontageinc/openmontage)) (Stars: 0, Language: Unknown) - `ai/agents`
+113. [uber/ADR](../../ai/agents/uber-adr.md) ([Source](https://github.com/uber/adr)) (Stars: 0, Language: Unknown) - `ai/agents`
+114. [e2b-dev/awesome-ai-agents](../../ai/agents/e2b-dev-awesome-ai-agents.md) ([Source](https://github.com/e2b-dev/awesome-ai-agents)) (Stars: 0, Language: Unknown) - `ai/agents`
+115. [xindoo/agentic-design-patterns](../../ai/agents/xindoo-agentic-design-patterns.md) ([Source](https://github.com/xindoo/agentic-design-patterns)) (Stars: 0, Language: Unknown) - `ai/agents`
+116. [amitshekhariitbhu/ai-agents-tutorial](../../ai/agents/amitshekhariitbhu-ai-agents-tutorial.md) ([Source](https://github.com/amitshekhariitbhu/ai-agents-tutorial)) (Stars: 0, Language: Unknown) - `ai/agents`
+117. [krishnaik06/Agentic-LanggraphCrash-course](../../ai/agents/krishnaik06-agentic-langgraphcrash-course.md) ([Source](https://github.com/krishnaik06/agentic-langgraphcrash-course)) (Stars: 0, Language: Unknown) - `ai/agents`
+118. [NousResearch/hermes-agent](../../ai/agents/nousresearch-hermes-agent.md) ([Source](https://github.com/nousresearch/hermes-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
+119. [AvdLee/SwiftUI-Agent-Skill](../../ai/agents/avdlee-swiftui-agent-skill.md) ([Source](https://github.com/avdlee/swiftui-agent-skill)) (Stars: 0, Language: Unknown) - `ai/agents`
+120. [daimon111/daimon-template](../../ai/agents/daimon111-daimon-template.md) ([Source](https://github.com/daimon111/daimon-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+121. [LangChain-OpenTutorial/LangChain-OpenTutorial](../../ai/agents/langchain-opentutorial-langchain-opentutorial.md) ([Source](https://github.com/langchain-opentutorial/langchain-opentutorial)) (Stars: 0, Language: Unknown) - `ai/agents`
+122. [github/awesome-copilot](../../ai/agents/github-awesome-copilot.md) ([Source](https://github.com/github/awesome-copilot)) (Stars: 0, Language: Unknown) - `ai/agents`
+123. [scaleapi/rsi-benchmark](../../ai/agents/scaleapi-rsi-benchmark.md) ([Source](https://github.com/scaleapi/rsi-benchmark)) (Stars: 0, Language: Unknown) - `ai/agents`
+124. [wassim249/fastapi-langgraph-agent-production-ready-template](../../ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md) ([Source](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+125. [viktoriasemaan/multi-agent](../../ai/agents/viktoriasemaan-multi-agent.md) ([Source](https://github.com/viktoriasemaan/multi-agent)) (Stars: 0, Language: Unknown) - `ai/agents`
+126. [microsoft/agentsleague](../../ai/agents/microsoft-agentsleague.md) ([Source](https://github.com/microsoft/agentsleague)) (Stars: 0, Language: Unknown) - `ai/agents`
+127. [PentesterFlow/agent](../../ai/agents/pentesterflow-agent.md) ([Source](https://github.com/pentesterflow/agent)) (Stars: 0, Language: Unknown) - `ai/agents`
+128. [Leonxlnx/agentic-ai-prompt-research](../../ai/agents/leonxlnx-agentic-ai-prompt-research.md) ([Source](https://github.com/leonxlnx/agentic-ai-prompt-research)) (Stars: 0, Language: Unknown) - `ai/agents`
+129. [vercel/ai](../../ai/agents/vercel-ai.md) ([Source](https://github.com/vercel/ai)) (Stars: 0, Language: Unknown) - `ai/agents`
+130. [kylestratis/ai_agents_mcp_examples](../../ai/agents/kylestratis-ai-agents-mcp-examples.md) ([Source](https://github.com/kylestratis/ai_agents_mcp_examples)) (Stars: 0, Language: Unknown) - `ai/agents`
+131. [panaversity/langgraph-agents-template](../../ai/agents/panaversity-langgraph-agents-template.md) ([Source](https://github.com/panaversity/langgraph-agents-template)) (Stars: 0, Language: Unknown) - `ai/agents`
+132. [vivy-yi/rag-tutorial](../../ai/rag/vivy-yi-rag-tutorial.md) ([Source](https://github.com/vivy-yi/rag-tutorial)) (Stars: 0, Language: Unknown) - `ai/rag`
+133. [HKUDS/MiniRAG](../../ai/rag/hkuds-minirag.md) ([Source](https://github.com/hkuds/minirag)) (Stars: 0, Language: Unknown) - `ai/rag`
+134. [tonyzedginidze/awesome-opensource-ai](../../ai/rag/tonyzedginidze-awesome-opensource-ai.md) ([Source](https://github.com/tonyzedginidze/awesome-opensource-ai)) (Stars: 0, Language: Unknown) - `ai/rag`
+135. [ConardLi/garden-skills](../../ai/rag/conardli-garden-skills.md) ([Source](https://github.com/conardli/garden-skills)) (Stars: 0, Language: Unknown) - `ai/rag`
+136. [Tencent/WeKnora](../../ai/rag/tencent-weknora.md) ([Source](https://github.com/tencent/weknora)) (Stars: 0, Language: Unknown) - `ai/rag`
+137. [vndee/local-assistant-examples](../../ai/rag/vndee-local-assistant-examples.md) ([Source](https://github.com/vndee/local-assistant-examples)) (Stars: 0, Language: Unknown) - `ai/rag`
+138. [Yigtwxx/awesome-rag-production](../../ai/rag/yigtwxx-awesome-rag-production.md) ([Source](https://github.com/yigtwxx/awesome-rag-production)) (Stars: 0, Language: Unknown) - `ai/rag`
+139. [pixegami/langchain-rag-tutorial](../../ai/rag/pixegami-langchain-rag-tutorial.md) ([Source](https://github.com/pixegami/langchain-rag-tutorial)) (Stars: 0, Language: Unknown) - `ai/rag`
+140. [SylphAI-Inc/GithubChat](../../ai/rag/sylphai-inc-githubchat.md) ([Source](https://github.com/sylphai-inc/githubchat)) (Stars: 0, Language: Unknown) - `ai/rag`
+141. [onyx-dot-app/EnterpriseRAG-Bench](../../ai/rag/onyx-dot-app-enterpriserag-bench.md) ([Source](https://github.com/onyx-dot-app/enterpriserag-bench)) (Stars: 0, Language: Unknown) - `ai/rag`
+142. [alfredodeza/azure-rag](../../ai/rag/alfredodeza-azure-rag.md) ([Source](https://github.com/alfredodeza/azure-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+143. [NVIDIA/workbench-example-hybrid-rag](../../ai/rag/nvidia-workbench-example-hybrid-rag.md) ([Source](https://github.com/nvidia/workbench-example-hybrid-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+144. [IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow](../../ai/rag/icensraghomework-icensraghomework-classroom01-rag2-hw02-workflow.md) ([Source](https://github.com/icensraghomework/icensraghomework-classroom01-rag2-hw02_workflow)) (Stars: 0, Language: Unknown) - `ai/rag`
+145. [AI-Prompt-Development/rag-prompt-templates](../../ai/rag/ai-prompt-development-rag-prompt-templates.md) ([Source](https://github.com/ai-prompt-development/rag-prompt-templates)) (Stars: 0, Language: Unknown) - `ai/rag`
+146. [ray-project/llm-applications](../../ai/rag/ray-project-llm-applications.md) ([Source](https://github.com/ray-project/llm-applications)) (Stars: 0, Language: Unknown) - `ai/rag`
+147. [pinecone-io/examples](../../ai/rag/pinecone-io-examples.md) ([Source](https://github.com/pinecone-io/examples)) (Stars: 0, Language: Unknown) - `ai/rag`
+148. [gabrielchua/RAGxplorer](../../ai/rag/gabrielchua-ragxplorer.md) ([Source](https://github.com/gabrielchua/ragxplorer)) (Stars: 0, Language: Unknown) - `ai/rag`
+149. [ali-bahrainian/RAG_best_practices](../../ai/rag/ali-bahrainian-rag-best-practices.md) ([Source](https://github.com/ali-bahrainian/rag_best_practices)) (Stars: 0, Language: Unknown) - `ai/rag`
+150. [GraphRAG-Bench/GraphRAG-Benchmark](../../ai/rag/graphrag-bench-graphrag-benchmark.md) ([Source](https://github.com/graphrag-bench/graphrag-benchmark)) (Stars: 0, Language: Unknown) - `ai/rag`
+151. [itsdecodingai/llm-twin-course](../../ai/rag/itsdecodingai-llm-twin-course.md) ([Source](https://github.com/itsdecodingai/llm-twin-course)) (Stars: 0, Language: Unknown) - `ai/rag`
+152. [eosphoros-ai/DB-GPT](../../ai/rag/eosphoros-ai-db-gpt.md) ([Source](https://github.com/eosphoros-ai/db-gpt)) (Stars: 0, Language: Unknown) - `ai/rag`
+153. [SecurityClaw/SecurityClaw](../../ai/rag/securityclaw-securityclaw.md) ([Source](https://github.com/securityclaw/securityclaw)) (Stars: 0, Language: Unknown) - `ai/rag`
+154. [stackitcloud/rag-template](../../ai/rag/stackitcloud-rag-template.md) ([Source](https://github.com/stackitcloud/rag-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+155. [techwithtim/ProductionGradeRAGPythonApp](../../ai/rag/techwithtim-productiongraderagpythonapp.md) ([Source](https://github.com/techwithtim/productiongraderagpythonapp)) (Stars: 0, Language: Unknown) - `ai/rag`
+156. [hllqkb/Spring-AI-Ailibaba-Best-Practices](../../ai/rag/hllqkb-spring-ai-ailibaba-best-practices.md) ([Source](https://github.com/hllqkb/spring-ai-ailibaba-best-practices)) (Stars: 0, Language: Unknown) - `ai/rag`
+157. [ehl-markets/R2R](../../ai/rag/ehl-markets-r2r.md) ([Source](https://github.com/ehl-markets/r2r)) (Stars: 0, Language: Unknown) - `ai/rag`
+158. [IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow](../../ai/rag/icensraghomework-icensraghomework-classroom01-rag3-hw03-workflow.md) ([Source](https://github.com/icensraghomework/icensraghomework-classroom01-rag3-hw03_workflow)) (Stars: 0, Language: Unknown) - `ai/rag`
+159. [ParticleMedia/RAGTruth](../../ai/rag/particlemedia-ragtruth.md) ([Source](https://github.com/particlemedia/ragtruth)) (Stars: 0, Language: Unknown) - `ai/rag`
+160. [RaguTeam/RAGU](../../ai/rag/raguteam-ragu.md) ([Source](https://github.com/raguteam/ragu)) (Stars: 0, Language: Unknown) - `ai/rag`
+161. [Shubhamsaboo/awesome-llm-apps](../../ai/rag/shubhamsaboo-awesome-llm-apps.md) ([Source](https://github.com/shubhamsaboo/awesome-llm-apps)) (Stars: 0, Language: Unknown) - `ai/rag`
+162. [felladrin/awesome-ai-web-search](../../ai/rag/felladrin-awesome-ai-web-search.md) ([Source](https://github.com/felladrin/awesome-ai-web-search)) (Stars: 0, Language: Unknown) - `ai/rag`
+163. [TencentCloudADP/youtu-graphrag](../../ai/rag/tencentcloudadp-youtu-graphrag.md) ([Source](https://github.com/tencentcloudadp/youtu-graphrag)) (Stars: 0, Language: Unknown) - `ai/rag`
+164. [nicknochnack/Llama2RAG](../../ai/rag/nicknochnack-llama2rag.md) ([Source](https://github.com/nicknochnack/llama2rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+165. [ajac-zero/example-rag-app](../../ai/rag/ajac-zero-example-rag-app.md) ([Source](https://github.com/ajac-zero/example-rag-app)) (Stars: 0, Language: Unknown) - `ai/rag`
+166. [raga-ai-hub/raga-llm-hub](../../ai/rag/raga-ai-hub-raga-llm-hub.md) ([Source](https://github.com/raga-ai-hub/raga-llm-hub)) (Stars: 0, Language: Unknown) - `ai/rag`
+167. [Azure-Samples/aisearch-openai-rag-audio](../../ai/rag/azure-samples-aisearch-openai-rag-audio.md) ([Source](https://github.com/azure-samples/aisearch-openai-rag-audio)) (Stars: 0, Language: Unknown) - `ai/rag`
+168. [IBM/mt-rag-benchmark](../../ai/rag/ibm-mt-rag-benchmark.md) ([Source](https://github.com/ibm/mt-rag-benchmark)) (Stars: 0, Language: Unknown) - `ai/rag`
+169. [The-Swarm-Corporation/Multi-Agent-RAG-Template](../../ai/rag/the-swarm-corporation-multi-agent-rag-template.md) ([Source](https://github.com/the-swarm-corporation/multi-agent-rag-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+170. [datawhalechina/llm-universe](../../ai/rag/datawhalechina-llm-universe.md) ([Source](https://github.com/datawhalechina/llm-universe)) (Stars: 0, Language: Unknown) - `ai/rag`
+171. [ritik-prog/n8n-automation-templates-5000](../../ai/rag/ritik-prog-n8n-automation-templates-5000.md) ([Source](https://github.com/ritik-prog/n8n-automation-templates-5000)) (Stars: 0, Language: Unknown) - `ai/rag`
+172. [towardsai/ragbook-notebooks](../../ai/rag/towardsai-ragbook-notebooks.md) ([Source](https://github.com/towardsai/ragbook-notebooks)) (Stars: 0, Language: Unknown) - `ai/rag`
+173. [langchain-ai/rag-research-agent-template](../../ai/rag/langchain-ai-rag-research-agent-template.md) ([Source](https://github.com/langchain-ai/rag-research-agent-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+174. [facebookresearch/CRAG](../../ai/rag/facebookresearch-crag.md) ([Source](https://github.com/facebookresearch/crag)) (Stars: 0, Language: Unknown) - `ai/rag`
+175. [XMUDeepLIT/MemGraphRAG](../../ai/rag/xmudeeplit-memgraphrag.md) ([Source](https://github.com/xmudeeplit/memgraphrag)) (Stars: 0, Language: Unknown) - `ai/rag`
+176. [jxzhangjhu/Awesome-LLM-RAG](../../ai/rag/jxzhangjhu-awesome-llm-rag.md) ([Source](https://github.com/jxzhangjhu/awesome-llm-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+177. [PacktPublishing/LLM-Engineers-Handbook](../../ai/rag/packtpublishing-llm-engineers-handbook.md) ([Source](https://github.com/packtpublishing/llm-engineers-handbook)) (Stars: 0, Language: Unknown) - `ai/rag`
+178. [Azure/agent-innovator-lab](../../ai/rag/azure-agent-innovator-lab.md) ([Source](https://github.com/azure/agent-innovator-lab)) (Stars: 0, Language: Unknown) - `ai/rag`
+179. [NirDiamant/RAG_Techniques](../../ai/rag/nirdiamant-rag-techniques.md) ([Source](https://github.com/nirdiamant/rag_techniques)) (Stars: 0, Language: Unknown) - `ai/rag`
+180. [lancedb/vectordb-recipes](../../ai/rag/lancedb-vectordb-recipes.md) ([Source](https://github.com/lancedb/vectordb-recipes)) (Stars: 0, Language: Unknown) - `ai/rag`
+181. [ragnarokoffline/ragnarokoffline.github.io](../../ai/rag/ragnarokoffline-ragnarokoffline-github-io.md) ([Source](https://github.com/ragnarokoffline/ragnarokoffline.github.io)) (Stars: 0, Language: Unknown) - `ai/rag`
+182. [streamlit/example-app-langchain-rag](../../ai/rag/streamlit-example-app-langchain-rag.md) ([Source](https://github.com/streamlit/example-app-langchain-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+183. [jamwithai/production-agentic-rag-course](../../ai/rag/jamwithai-production-agentic-rag-course.md) ([Source](https://github.com/jamwithai/production-agentic-rag-course)) (Stars: 0, Language: Unknown) - `ai/rag`
+184. [Chaelsoo/Zetsu](../../ai/rag/chaelsoo-zetsu.md) ([Source](https://github.com/chaelsoo/zetsu)) (Stars: 0, Language: Unknown) - `ai/rag`
+185. [malonge/RaGOO](../../ai/rag/malonge-ragoo.md) ([Source](https://github.com/malonge/ragoo)) (Stars: 0, Language: Unknown) - `ai/rag`
+186. [EternityJune25/ComoRAG](../../ai/rag/eternityjune25-comorag.md) ([Source](https://github.com/eternityjune25/comorag)) (Stars: 0, Language: Unknown) - `ai/rag`
+187. [Cinnamon/kotaemon](../../ai/rag/cinnamon-kotaemon.md) ([Source](https://github.com/cinnamon/kotaemon)) (Stars: 0, Language: Unknown) - `ai/rag`
+188. [patchy631/ai-engineering-hub](../../ai/rag/patchy631-ai-engineering-hub.md) ([Source](https://github.com/patchy631/ai-engineering-hub)) (Stars: 0, Language: Unknown) - `ai/rag`
+189. [vercel-labs/ai-sdk-preview-rag](../../ai/rag/vercel-labs-ai-sdk-preview-rag.md) ([Source](https://github.com/vercel-labs/ai-sdk-preview-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+190. [enescingoz/awesome-n8n-templates](../../ai/rag/enescingoz-awesome-n8n-templates.md) ([Source](https://github.com/enescingoz/awesome-n8n-templates)) (Stars: 0, Language: Unknown) - `ai/rag`
+191. [DEEP-PolyU/Awesome-GraphRAG](../../ai/rag/deep-polyu-awesome-graphrag.md) ([Source](https://github.com/deep-polyu/awesome-graphrag)) (Stars: 0, Language: Unknown) - `ai/rag`
+192. [raganwald/raganwald.github.com](../../ai/rag/raganwald-raganwald-github-com.md) ([Source](https://github.com/raganwald/raganwald.github.com)) (Stars: 0, Language: Unknown) - `ai/rag`
+193. [tonykipkemboi/trip_planner_agent](../../ai/rag/tonykipkemboi-trip-planner-agent.md) ([Source](https://github.com/tonykipkemboi/trip_planner_agent)) (Stars: 0, Language: Unknown) - `ai/rag`
+194. [aws-samples/amazon-bedrock-samples](../../ai/rag/aws-samples-amazon-bedrock-samples.md) ([Source](https://github.com/aws-samples/amazon-bedrock-samples)) (Stars: 0, Language: Unknown) - `ai/rag`
+195. [pwnedlabs/ai-security-labs](../../ai/rag/pwnedlabs-ai-security-labs.md) ([Source](https://github.com/pwnedlabs/ai-security-labs)) (Stars: 0, Language: Unknown) - `ai/rag`
+196. [bangoc123/retrieval-backend-with-rag](../../ai/rag/bangoc123-retrieval-backend-with-rag.md) ([Source](https://github.com/bangoc123/retrieval-backend-with-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+197. [IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](../../ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md) ([Source](https://github.com/icensraghomework/icensraghomework-classroom01-rag1-hw01_workflow)) (Stars: 0, Language: Unknown) - `ai/rag`
+198. [pixegami/rag-tutorial-v2](../../ai/rag/pixegami-rag-tutorial-v2.md) ([Source](https://github.com/pixegami/rag-tutorial-v2)) (Stars: 0, Language: Unknown) - `ai/rag`
+199. [adongwanai/AgentGuide](../../ai/rag/adongwanai-agentguide.md) ([Source](https://github.com/adongwanai/agentguide)) (Stars: 0, Language: Unknown) - `ai/rag`
+200. [IntelLabs/fastRAG](../../ai/rag/intellabs-fastrag.md) ([Source](https://github.com/intellabs/fastrag)) (Stars: 0, Language: Unknown) - `ai/rag`
+201. [coree/awesome-rag](../../ai/rag/coree-awesome-rag.md) ([Source](https://github.com/coree/awesome-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+202. [NVIDIA/workbench-example-agentic-rag](../../ai/rag/nvidia-workbench-example-agentic-rag.md) ([Source](https://github.com/nvidia/workbench-example-agentic-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+203. [NirDiamant/agents-towards-production](../../ai/rag/nirdiamant-agents-towards-production.md) ([Source](https://github.com/nirdiamant/agents-towards-production)) (Stars: 0, Language: Unknown) - `ai/rag`
+204. [chaoql/rag-best-practices](../../ai/rag/chaoql-rag-best-practices.md) ([Source](https://github.com/chaoql/rag-best-practices)) (Stars: 0, Language: Unknown) - `ai/rag`
+205. [Azure-Samples/chat-with-your-data-solution-accelerator](../../ai/rag/azure-samples-chat-with-your-data-solution-accelerator.md) ([Source](https://github.com/azure-samples/chat-with-your-data-solution-accelerator)) (Stars: 0, Language: Unknown) - `ai/rag`
+206. [modelscope/evalscope](../../ai/rag/modelscope-evalscope.md) ([Source](https://github.com/modelscope/evalscope)) (Stars: 0, Language: Unknown) - `ai/rag`
+207. [olegnazarov/rag-security-scanner](../../ai/rag/olegnazarov-rag-security-scanner.md) ([Source](https://github.com/olegnazarov/rag-security-scanner)) (Stars: 0, Language: Unknown) - `ai/rag`
+208. [devloperdevesh/EnterpriseRAG-AI](../../ai/rag/devloperdevesh-enterpriserag-ai.md) ([Source](https://github.com/devloperdevesh/enterpriserag-ai)) (Stars: 0, Language: Unknown) - `ai/rag`
+209. [Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository](../../ai/rag/community-dreams-foundation-agentic-rag-chatbot-hackathon-agentic-rag-chatbot-te.md) ([Source](https://github.com/community-dreams-foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-template-repository)) (Stars: 0, Language: Unknown) - `ai/rag`
+210. [datawhalechina/all-in-rag](../../ai/rag/datawhalechina-all-in-rag.md) ([Source](https://github.com/datawhalechina/all-in-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+211. [bakrianoo/mini-rag](../../ai/rag/bakrianoo-mini-rag.md) ([Source](https://github.com/bakrianoo/mini-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+212. [apecloud/ApeRAG](../../ai/rag/apecloud-aperag.md) ([Source](https://github.com/apecloud/aperag)) (Stars: 0, Language: Unknown) - `ai/rag`
+213. [elizaOS/eliza](../../ai/rag/elizaos-eliza.md) ([Source](https://github.com/elizaos/eliza)) (Stars: 0, Language: Unknown) - `ai/rag`
+214. [HKUDS/DeepTutor](../../ai/rag/hkuds-deeptutor.md) ([Source](https://github.com/hkuds/deeptutor)) (Stars: 0, Language: Unknown) - `ai/rag`
+215. [krishnaik06/RAG-Tutorials](../../ai/rag/krishnaik06-rag-tutorials.md) ([Source](https://github.com/krishnaik06/rag-tutorials)) (Stars: 0, Language: Unknown) - `ai/rag`
+216. [vstorm-co/full-stack-ai-agent-template](../../ai/rag/vstorm-co-full-stack-ai-agent-template.md) ([Source](https://github.com/vstorm-co/full-stack-ai-agent-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+217. [TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](../../ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md) ([Source](https://github.com/tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials)) (Stars: 0, Language: Unknown) - `ai/rag`
+218. [pguso/rag-from-scratch](../../ai/rag/pguso-rag-from-scratch.md) ([Source](https://github.com/pguso/rag-from-scratch)) (Stars: 0, Language: Unknown) - `ai/rag`
+219. [IAAR-Shanghai/CRUD_RAG](../../ai/rag/iaar-shanghai-crud-rag.md) ([Source](https://github.com/iaar-shanghai/crud_rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+220. [microsoft/promptflow-rag-project-template](../../ai/rag/microsoft-promptflow-rag-project-template.md) ([Source](https://github.com/microsoft/promptflow-rag-project-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+221. [KnowledgeXLab/LeanRAG](../../ai/rag/knowledgexlab-leanrag.md) ([Source](https://github.com/knowledgexlab/leanrag)) (Stars: 0, Language: Unknown) - `ai/rag`
+222. [topoteretes/awesome-ai-memory](../../ai/rag/topoteretes-awesome-ai-memory.md) ([Source](https://github.com/topoteretes/awesome-ai-memory)) (Stars: 0, Language: Unknown) - `ai/rag`
+223. [zhengxuJosh/Awesome-RAG-Vision](../../ai/rag/zhengxujosh-awesome-rag-vision.md) ([Source](https://github.com/zhengxujosh/awesome-rag-vision)) (Stars: 0, Language: Unknown) - `ai/rag`
+224. [Azure-Samples/azure-openai-rag-workshop-template](../../ai/rag/azure-samples-azure-openai-rag-workshop-template.md) ([Source](https://github.com/azure-samples/azure-openai-rag-workshop-template)) (Stars: 0, Language: Unknown) - `ai/rag`
+225. [datawhalechina/hello-agents](../../ai/rag/datawhalechina-hello-agents.md) ([Source](https://github.com/datawhalechina/hello-agents)) (Stars: 0, Language: Unknown) - `ai/rag`
+226. [DEEP-PolyU/LinearRAG](../../ai/rag/deep-polyu-linearrag.md) ([Source](https://github.com/deep-polyu/linearrag)) (Stars: 0, Language: Unknown) - `ai/rag`
+227. [XiaomingX/awesome-ai-memory](../../ai/rag/xiaomingx-awesome-ai-memory.md) ([Source](https://github.com/xiaomingx/awesome-ai-memory)) (Stars: 0, Language: Unknown) - `ai/rag`
+228. [Danielskry/Awesome-RAG](../../ai/rag/danielskry-awesome-rag.md) ([Source](https://github.com/danielskry/awesome-rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+229. [TatarinBlack/ai-runtime-security-sandbox](../../ai/rag/tatarinblack-ai-runtime-security-sandbox.md) ([Source](https://github.com/tatarinblack/ai-runtime-security-sandbox)) (Stars: 0, Language: Unknown) - `ai/rag`
+230. [KruxAI/ragbuilder](../../ai/rag/kruxai-ragbuilder.md) ([Source](https://github.com/kruxai/ragbuilder)) (Stars: 0, Language: Unknown) - `ai/rag`
+231. [opendataloader-project/opendataloader-pdf](../../ai/rag/opendataloader-project-opendataloader-pdf.md) ([Source](https://github.com/opendataloader-project/opendataloader-pdf)) (Stars: 0, Language: Unknown) - `ai/rag`
+232. [FudanDNN-NLP/RAG](../../ai/rag/fudandnn-nlp-rag.md) ([Source](https://github.com/fudandnn-nlp/rag)) (Stars: 0, Language: Unknown) - `ai/rag`
+233. [muhammad-uzair-yasin/CrewAi_starter_template](../../ai/agents/muhammad-uzair-yasin-crewai-starter-template.md) ([Source](https://github.com/muhammad-uzair-yasin/crewai_starter_template)) (Stars: 0, Language: Unknown) - `ai/agents`
+234. [AgentOps-AI/agentops](../../ai/agents/agentops-ai-agentops.md) ([Source](https://github.com/agentops-ai/agentops)) (Stars: 0, Language: Unknown) - `ai/agents`
+235. [alexfazio/crewAI-quickstart](../../ai/agents/alexfazio-crewai-quickstart.md) ([Source](https://github.com/alexfazio/crewai-quickstart)) (Stars: 0, Language: Unknown) - `ai/agents`
+236. [The-Swarm-Corporation/Multi-Agent-Template-App](../../ai/agents/the-swarm-corporation-multi-agent-template-app.md) ([Source](https://github.com/the-swarm-corporation/multi-agent-template-app)) (Stars: 0, Language: Unknown) - `ai/agents`
+237. [strnad/CrewAI-Studio](../../ai/agents/strnad-crewai-studio.md) ([Source](https://github.com/strnad/crewai-studio)) (Stars: 0, Language: Unknown) - `ai/agents`
+238. [crewAIInc/crewAI-tools](../../ai/agents/crewaiinc-crewai-tools.md) ([Source](https://github.com/crewaiinc/crewai-tools)) (Stars: 0, Language: Unknown) - `ai/agents`
+239. [NanGePlus/CrewAITest](../../ai/agents/nangeplus-crewaitest.md) ([Source](https://github.com/nangeplus/crewaitest)) (Stars: 0, Language: Unknown) - `ai/agents`
 240. [RUC-NLPIR/FlashRAG](../../ai/rag/ruc-nlpir-flashrag-2.md) ([Source](https://github.com/ruc-nlpir/flashrag)) (Stars: 0, Language: Unknown) - `ai/rag`
 
 ## Most Updated Skills
 
-- [RAG](../../skills/rag.md) (1640 updates)
+- [RAG](../../skills/rag.md) (1898 updates)
 - [AI Agents](../../skills/ai-agents.md) (709 updates)
-- [Vector Databases](../../skills/vector-databases.md) (677 updates)
+- [Vector Databases](../../skills/vector-databases.md) (678 updates)
 - [Workflow Automation](../../skills/automation.md) (497 updates)
 - [AI Coding Agents](../../skills/ai-coding-agents.md) (463 updates)
-- [LLMOps](../../skills/llmops.md) (174 updates)
-- [Local LLMs & Inference](../../skills/local-llm.md) (82 updates)
-- [Prompt Engineering](../../skills/prompt-engineering.md) (56 updates)
-- [Model Context Protocol (MCP)](../../skills/mcp.md) (43 updates)
-- [FastAPI](../../skills/fastapi.md) (39 updates)
+- [LLMOps](../../skills/llmops.md) (172 updates)
+- [Local LLMs & Inference](../../skills/local-llm.md) (81 updates)
+- [Prompt Engineering](../../skills/prompt-engineering.md) (57 updates)
+- [Model Context Protocol (MCP)](../../skills/mcp.md) (44 updates)
+- [FastAPI](../../skills/fastapi.md) (41 updates)
 
 ## Recommended Projects To Build
 
@@ -3188,4 +3189,4 @@ No updates collected under this section this week.
 
 ## Generated At
 
-2026-12-18T02:30:50.826282+05:30
+2026-12-18T11:24:32.133711+05:30

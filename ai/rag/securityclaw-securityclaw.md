@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/SecurityClaw/SecurityClaw
-collected_at: '2026-12-18T02:16:09.429428+05:30'
-published_at: '2026-12-08T23:59:38Z'
+collected_at: '2026-12-18T11:09:58.283203+05:30'
+published_at: '2026-12-17T22:46:06Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
 - scripts
-- workflows
-stars: 280
+stars: 281
 language: Python
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2026-03-03T04:38:03Z'
 pushed_at: '2026-10-19T15:39:16Z'
 resource_id: github:securityclaw/securityclaw
-first_seen: '2026-12-18T02:16:09.429428+05:30'
-last_seen: '2026-12-18T02:16:09.429428+05:30'
-last_checked: '2026-12-18T02:16:09.429428+05:30'
+first_seen: '2026-12-18T11:09:58.283203+05:30'
+last_seen: '2026-12-18T11:09:58.283203+05:30'
+last_checked: '2026-12-18T11:09:58.283203+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular, skill-based autonomous SOC agent architecture in Python for real-time threat detection and anomaly validation using LLMs.
-* Integrates OpenSearch and Elasticsearch data sources to continuously monitor telemetry and drive automated threat hunting workflows.
-* Utilizes Retrieval-Augmented Generation (RAG)
+* Implements a modular, skill-based autonomous SOC agent architecture designed for real-time security telemetry monitoring across OpenSearch and Elasticsearch data sources.
+* Utilizes Retrieval-Augmented Generation (RAG) to construct and maintain a persistent behavioral memory for contextualized threat analysis.
+* Leverages Large Language Models (LLMs) to perform automated validation and hunting of real-time security anomalies.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: SecurityClaw
-- Stars: 280
-- Forks: 31
+- Stars: 281
+- Forks: 30
 - Language: Python
 - Topics: ai-agents, ai-security, anomaly-detection, autonomous-agents, cybersecurity, llm, opensearch, rag, retrieval-augmented-generation, security-operations-center, soc, soc-automation, threat-detection, threat-hunting
-- Last Updated: 2026-12-08T23:59:38Z
+- Last Updated: 2026-12-17T22:46:06Z
 - License: MIT
 - Archived: No
 - Created At: 2026-03-03T04:38:03Z

@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/devloperdevesh/EnterpriseRAG-AI
-collected_at: '2026-12-18T02:16:14.666427+05:30'
+collected_at: '2026-12-18T11:10:03.312678+05:30'
 published_at: '2026-08-25T05:09:47Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - python
 - rag
 stars: 18
@@ -20,9 +19,9 @@ archived: false
 created_at: '2026-01-02T09:29:28Z'
 pushed_at: '2026-09-15T11:27:41Z'
 resource_id: github:devloperdevesh/enterpriserag-ai
-first_seen: '2026-12-18T02:16:14.666427+05:30'
-last_seen: '2026-12-18T02:16:14.666427+05:30'
-last_checked: '2026-12-18T02:16:14.666427+05:30'
+first_seen: '2026-12-18T11:10:03.312678+05:30'
+last_seen: '2026-12-18T11:10:03.312678+05:30'
+last_checked: '2026-12-18T11:10:03.312678+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Linux-native security and governance mesh specifically engineered for AI agent and Retrieval-Augmented Generation (RAG) workloads.
-* Utilizes eBPF (Extended Berkeley Packet Filter) technology for deep, low-overhead kernel-level observability and runtime enforcement.
-* Designed for cloud-native distributed systems to secure enterprise AI infrastructure and monitor data flows across production environments.
+* Implements a Linux-native security and governance mesh utilizing eBPF for monitoring and securing AI agent workloads at the kernel level.
+* Provides production-grade observability and distributed systems tracking specifically tailored for Retrieval-Augmented Generation (RAG) and Generative AI pipelines.
+* Designed as a cloud-native infrastructure tool to enforce security policies and compliance across enterprise AI deployments.
 
 ## Why It Matters
 

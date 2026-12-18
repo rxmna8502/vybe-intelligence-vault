@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AI-Prompt-Development/rag-prompt-templates
-collected_at: '2026-12-18T02:15:19.362649+05:30'
+collected_at: '2026-12-18T11:09:08.225565+05:30'
 published_at: '2026-12-15T18:03:43Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2026-12-02T13:13:18Z'
 pushed_at: '2026-12-02T13:13:33Z'
 resource_id: github:ai-prompt-development/rag-prompt-templates
-first_seen: '2026-12-18T02:15:19.362649+05:30'
-last_seen: '2026-12-18T02:15:19.362649+05:30'
-last_checked: '2026-12-18T02:15:19.362649+05:30'
+first_seen: '2026-12-18T11:09:08.225565+05:30'
+last_seen: '2026-12-18T11:09:08.225565+05:30'
+last_checked: '2026-12-18T11:09:08.225565+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Provides production-ready prompt templates specifically optimized for Retrieval-Augmented Generation (RAG) pipelines.
-* Focuses on enforcing strict contextual grounding to minimize LLM hallucinations during document Q&A and vector search tasks.
-* Designed for open-source integration within LLM-based document question-answering architectures.
+* Provides production-ready prompt templates specifically optimized for Retrieval-Augmented Generation (RAG) pipelines to ensure grounded LLM responses.
+* Enforces strict constraint mechanisms within prompts to eliminate hallucinations and restrict answers exclusively to provided context data.
+* Designed for vector search and document QA integrations requiring high-fidelity information extraction from retrieved knowledge bases.
 
 ## Why It Matters
 

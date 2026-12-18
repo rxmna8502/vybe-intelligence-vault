@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IntelLabs/fastRAG
-collected_at: '2026-12-18T02:16:09.406793+05:30'
+collected_at: '2026-12-18T11:09:58.348638+05:30'
 published_at: '2026-12-17T00:45:55Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: true
 created_at: '2023-01-23T16:25:35Z'
 pushed_at: '2026-01-12T19:58:22Z'
 resource_id: github:intellabs/fastrag
-first_seen: '2026-12-18T02:16:09.406793+05:30'
-last_seen: '2026-12-18T02:16:09.406793+05:30'
-last_checked: '2026-12-18T02:16:09.406793+05:30'
+first_seen: '2026-12-18T11:09:58.348638+05:30'
+last_seen: '2026-12-18T11:09:58.348638+05:30'
+last_checked: '2026-12-18T11:09:58.348638+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an optimized Python framework specifically engineered for high-throughput, low-latency Retrieval-Augmentation and Generation (RAG) pipelines.
-* Integrates advanced information retrieval and semantic search models—including ColBERT and sentence-transformers—with support for multi-modal data and knowledge graphs.
-* Tailored for hardware-accelerated execution of large language models and diffusion-based generative AI tasks utilizing Intel architectures.
+* Implements an efficient Retrieval-Augmented Generation (RAG) framework optimized for Intel hardware architectures using advanced semantic search and transformer models.
+* Integrates dense retrieval mechanisms (such as ColBERT) alongside knowledge graph integration and generative diffusion components for high-throughput question answering and summarization.
+* Provides modular pipelines supporting multi-modal information retrieval, sentence transformers, and standardized NLP benchmarking utilities.
 
 ## Why It Matters
 

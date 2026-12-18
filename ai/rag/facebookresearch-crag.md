@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-18T02:16:04.443990+05:30'
+collected_at: '2026-12-18T11:09:53.356791+05:30'
 published_at: '2026-12-17T09:05:12Z'
 tags:
 - benchmark
-- dataset
 - github-repo
 - jupyter notebook
 - rag
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-18T02:16:04.443990+05:30'
-last_seen: '2026-12-18T02:16:04.443990+05:30'
-last_checked: '2026-12-18T02:16:04.443990+05:30'
+first_seen: '2026-12-18T11:09:53.356791+05:30'
+last_seen: '2026-12-18T11:09:53.356791+05:30'
+last_checked: '2026-12-18T11:09:53.356791+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Serves as a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems.
-* Implements rigorous evaluation methodologies using Jupyter Notebook environments for data analysis and pipeline testing.
-* Provides standardized tasks and datasets to measure the retrieval accuracy and generation quality of large language model architectures.
+* Provides a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems.
+* Incorporates diverse, knowledge-intensive tasks and realistic web search simulation to test retrieval robustness and factual accuracy.
+* Utilizes Jupyter Notebooks for interactive benchmark execution, analysis, and metric evaluation.
 
 ## Why It Matters
 

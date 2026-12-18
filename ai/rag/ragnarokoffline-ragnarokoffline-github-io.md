@@ -4,13 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ragnarokoffline/ragnarokoffline.github.io
-collected_at: '2026-12-18T02:14:59.305469+05:30'
+collected_at: '2026-12-18T11:08:48.193000+05:30'
 published_at: '2026-12-08T23:33:21Z'
 tags:
 - github-repo
 - html
 - rag
-- scripts
 stars: 26
 language: HTML
 status: active
@@ -18,9 +17,9 @@ archived: false
 created_at: '2025-02-06T11:16:38Z'
 pushed_at: '2026-12-03T14:07:19Z'
 resource_id: github:ragnarokoffline/ragnarokoffline.github.io
-first_seen: '2026-12-18T02:14:59.305469+05:30'
-last_seen: '2026-12-18T02:14:59.305469+05:30'
-last_checked: '2026-12-18T02:14:59.305469+05:30'
+first_seen: '2026-12-18T11:08:48.193000+05:30'
+last_seen: '2026-12-18T11:08:48.193000+05:30'
+last_checked: '2026-12-18T11:08:48.193000+05:30'
 health_score: 100
 ---
 
@@ -28,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Packages pre-renewal Ragnarok Online game assets and configurations tailored for legacy server environments.
-* Integrates OpenKore automation tools and rAthena emulation support for classic gameplay replication.
-* Hosted via GitHub Pages utilizing HTML-based documentation and resource distribution interfaces.
+* Provides a curated Ragnarok Online Pre-Renewal offline pack integrating OpenKore and rAthena emulator components.
+* Designed for localized, standalone gameplay and script testing targeting legacy Pre-Renewal game mechanics.
+* Distributed as a static GitHub Pages documentation and resource repository utilizing HTML for access.
 
 ## Why It Matters
 

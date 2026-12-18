@@ -4,11 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-18T02:15:09.403748+05:30'
+collected_at: '2026-12-18T11:08:58.248964+05:30'
 published_at: '2026-12-16T19:40:04Z'
 tags:
 - agents
-- benchmark
 - github-repo
 - python
 - rag
@@ -20,9 +19,9 @@ archived: false
 created_at: '2017-07-13T19:46:01Z'
 pushed_at: '2026-12-09T18:48:07Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-18T02:15:09.403748+05:30'
-last_seen: '2026-12-18T02:15:09.403748+05:30'
-last_checked: '2026-12-18T02:15:09.403748+05:30'
+first_seen: '2026-12-18T11:08:58.248964+05:30'
+last_seen: '2026-12-18T11:08:58.248964+05:30'
+last_checked: '2026-12-18T11:08:58.248964+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides cross-platform, hands-on AI tutorials with automated evaluation designed to execute in environments including Google Colab, Kaggle, Binder, and local Jupyter notebooks.
-* Covers advanced MLOps and regulatory compliance topics, featuring modules on EU AI Act conformity evidence, model validation, and risk management.
-* Implements specialized architectures ranging from Retrieval-Augmented Generation (RAG) and document extraction to autonomous AI agents (MCP) and MuJoCo-simulated humanoid robotics.
+* Provides free, autograded, hands-on AI and machine learning notebooks executable across multiple environments including Google Colab, Kaggle, Binder, and local Jupyter instances.
+* Covers advanced enterprise and regulatory topics, including EU AI Act conformity evidence, model validation, and MLOps risk management.
+* Implements specialized applied modules spanning Retrieval-Augmented Generation (RAG), AI agents with Model Context Protocol (MCP), document extraction, predictive maintenance, and MuJoCo-based humanoid robotics simulation.
 
 ## Why It Matters
 

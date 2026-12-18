@@ -5,19 +5,19 @@ source_type: hackernews
 source_name: Hacker News AI
 source_url: https://terra.security/blog/1leak-1password-autofill-leak
 hn_url: https://news.ycombinator.com/item?id=50939439
-score: 148
+score: 398
 author: mkmk
-comments_count: 77
+comments_count: 192
 published_at: '2026-12-17T23:13:42+05:30'
-collected_at: '2026-12-18T02:13:59.860461+05:30'
+collected_at: '2026-12-18T11:07:34.904940+05:30'
 tags:
 - ai
 - hackernews
 status: active
 resource_id: hackernews:1password-autofill-leaked-name-email-and-partial-c
 first_seen: '2026-12-18T02:13:59.860461+05:30'
-last_seen: '2026-12-18T02:13:59.860461+05:30'
-last_checked: '2026-12-18T02:13:59.860461+05:30'
+last_seen: '2026-12-18T11:07:34.904940+05:30'
+last_checked: '2026-12-18T11:07:34.904940+05:30'
 health_score: 100
 ---
 
@@ -25,7 +25,7 @@ health_score: 100
 
 ## Summary
 
-Hacker News story by mkmk. Score: 148, Comments: 77.
+Hacker News story by mkmk. Score: 398, Comments: 192.
 Original Link: https://www.terra.security/blog/1leak-1password-autofill-leak
 
 ## Why It Matters
@@ -35,8 +35,8 @@ This is a trending discussion or resource collected from the Hacker News communi
 ## Discussion Details
 
 - Author: mkmk
-- Score: 148 Upvotes
-- Comments: 77 Discussions
+- Score: 398 Upvotes
+- Comments: 192 Discussions
 - Hacker News Link: https://news.ycombinator.com/item?id=50939439
 - Original Article: https://terra.security/blog/1leak-1password-autofill-leak
 
