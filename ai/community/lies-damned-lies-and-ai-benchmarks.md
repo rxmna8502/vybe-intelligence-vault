@@ -5,11 +5,11 @@ source_type: hackernews
 source_name: Hacker News AI
 source_url: https://hamel.dev/blog/posts/benchmarks
 hn_url: https://news.ycombinator.com/item?id=50948647
-score: 254
+score: 410
 author: matt_d
-comments_count: 98
+comments_count: 160
 published_at: '2026-12-18T14:14:07+05:30'
-collected_at: '2026-12-18T20:41:29.222161+05:30'
+collected_at: '2026-12-19T02:09:23.578595+05:30'
 tags:
 - ai
 - benchmark
@@ -17,8 +17,8 @@ tags:
 status: active
 resource_id: hackernews:lies-damned-lies-and-ai-benchmarks
 first_seen: '2026-12-18T20:41:29.222161+05:30'
-last_seen: '2026-12-18T20:41:29.222161+05:30'
-last_checked: '2026-12-18T20:41:29.222161+05:30'
+last_seen: '2026-12-19T02:09:23.578595+05:30'
+last_checked: '2026-12-19T02:09:23.578595+05:30'
 health_score: 100
 ---
 
@@ -26,7 +26,7 @@ health_score: 100
 
 ## Summary
 
-Hacker News story by matt_d. Score: 254, Comments: 98.
+Hacker News story by matt_d. Score: 410, Comments: 160.
 Original Link: https://hamel.dev/blog/posts/benchmarks/
 
 ## Why It Matters
@@ -36,8 +36,8 @@ This is a trending discussion or resource collected from the Hacker News communi
 ## Discussion Details
 
 - Author: matt_d
-- Score: 254 Upvotes
-- Comments: 98 Discussions
+- Score: 410 Upvotes
+- Comments: 160 Discussions
 - Hacker News Link: https://news.ycombinator.com/item?id=50948647
 - Original Article: https://hamel.dev/blog/posts/benchmarks
 

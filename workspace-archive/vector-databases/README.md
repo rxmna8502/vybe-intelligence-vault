@@ -13,8 +13,8 @@ Vector databases provide sub-millisecond similarity search across millions of em
 - [Pinecone · GitHub](https://github.com/pinecone-io) (framework - ESSENTIAL Tier)
 - [weaviate/Verba](https://github.com/weaviate/Verba) (benchmark - ESSENTIAL Tier)
 - [🧩 Integrations | Haystack](https://haystack.deepset.ai/integrations) (framework - ESSENTIAL Tier)
-- [vivy-yi/rag-tutorial](https://github.com/vivy-yi/rag-tutorial) (framework - ESSENTIAL Tier)
 - [AI-Prompt-Development/rag-prompt-templates](https://github.com/AI-Prompt-Development/rag-prompt-templates) (template - ESSENTIAL Tier)
+- [itsdecodingai/llm-twin-course](https://github.com/itsdecodingai/llm-twin-course) (tutorial - ESSENTIAL Tier)
 - [dannyblaker/rag-tutorial](https://github.com/dannyblaker/rag-tutorial) (tutorial - ESSENTIAL Tier)
 
 ## Best GitHub Repositories
@@ -26,7 +26,7 @@ https://github.com/lancedb/lancedb (LanceDB)
 - [neuml/txtai](https://github.com/neuml/txtai)
 - [Pinecone · GitHub](https://github.com/pinecone-io)
 - [weaviate/Verba](https://github.com/weaviate/Verba)
-- [vivy-yi/rag-tutorial](https://github.com/vivy-yi/rag-tutorial)
+- [AI-Prompt-Development/rag-prompt-templates](https://github.com/AI-Prompt-Development/rag-prompt-templates)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/lancedb/lancedb (LanceDB)
 
 ---
 
-*Last updated: 2026-12-18 21:04 IST*
+*Last updated: 2026-12-19 02:28 IST*

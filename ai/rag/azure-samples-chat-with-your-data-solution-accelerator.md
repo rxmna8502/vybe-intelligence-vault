@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator
-collected_at: '2026-12-18T11:09:38.316694+05:30'
+collected_at: '2026-12-19T02:11:05.164960+05:30'
 published_at: '2026-12-14T12:09:03Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-06-06T01:40:48Z'
 pushed_at: '2026-12-15T05:43:04Z'
 resource_id: github:azure-samples/chat-with-your-data-solution-accelerator
-first_seen: '2026-12-18T11:09:38.316694+05:30'
-last_seen: '2026-12-18T11:09:38.316694+05:30'
-last_checked: '2026-12-18T11:09:38.316694+05:30'
+first_seen: '2026-12-19T02:11:05.164960+05:30'
+last_seen: '2026-12-19T02:11:05.164960+05:30'
+last_checked: '2026-12-19T02:11:05.164960+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the Retrieval-Augmented Generation (RAG) architecture using Azure AI Search for scalable data retrieval and Azure OpenAI large language models for generative Q&A.
-* Serves as an enterprise-grade solution accelerator incorporating production-ready design patterns, security best practices, and common integration requirements for custom data interactions.
-* Provisioned and deployed via Azure Developer CLI (`azd`) templates, streamlining infrastructure setup and orchestration on Azure.
+* Implements a Retrieval-Augmented Generation (RAG) architecture using Azure AI Search for enterprise data retrieval and Azure OpenAI models for generative Q&A.
+* Provides a production-ready solution accelerator compliant with enterprise requirements and best practices for secure cloud deployments.
+* Supports rapid provisioning and deployment via Azure Developer CLI (`azd`) templates utilizing Python.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Azure-Samples
 - Stars: 1186
-- Forks: 651
+- Forks: 650
 - Language: Python
 - Topics: ai-search, azd-templates, azure, azure-openai, openai
 - Last Updated: 2026-12-14T12:09:03Z

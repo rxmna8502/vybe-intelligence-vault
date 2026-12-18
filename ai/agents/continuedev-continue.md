@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/continuedev/continue
-collected_at: '2026-12-18T20:47:57.254134+05:30'
-published_at: '2026-12-18T15:04:40Z'
+collected_at: '2026-12-19T02:12:20.139395+05:30'
+published_at: '2026-12-18T19:04:42Z'
 tags:
 - agents
 - github-repo
 - typescript
 - workflows
-stars: 36699
+stars: 36701
 language: TypeScript
 status: active
 license: Apache-2.0
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-05-24T03:39:39Z'
 pushed_at: '2026-12-09T10:05:43Z'
 resource_id: github:continuedev/continue
-first_seen: '2026-12-18T20:47:57.254134+05:30'
-last_seen: '2026-12-18T20:47:57.254134+05:30'
-last_checked: '2026-12-18T20:47:57.254134+05:30'
+first_seen: '2026-12-19T02:12:20.139395+05:30'
+last_seen: '2026-12-19T02:12:20.139395+05:30'
+last_checked: '2026-12-19T02:12:20.139395+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Open-source coding agent built primarily in TypeScript designed to function as an extensible developer tool and CLI.
-* Integrates AI-driven capabilities directly into development environments to automate coding tasks and workflows.
-* Highly starred and actively maintained repository supporting customizable AI coding assistant features.
+* Open-source coding agent built primarily in TypeScript for developer tooling and CLI environments.
+* Integrates AI-driven code generation and modification workflows directly into developer interfaces.
+* Highly extensible architecture designed for customizable LLM interactions and repository-level context management.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: continuedev
-- Stars: 36699
-- Forks: 5646
+- Stars: 36701
+- Forks: 5644
 - Language: TypeScript
 - Topics: agent, ai, cli, developer-tools, open-source
-- Last Updated: 2026-12-18T15:04:40Z
+- Last Updated: 2026-12-18T19:04:42Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2023-05-24T03:39:39Z

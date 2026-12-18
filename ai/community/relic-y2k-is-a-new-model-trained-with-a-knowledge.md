@@ -13,13 +13,14 @@ collected_at: '2026-12-18T20:41:31.397102+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:relic-y2k-is-a-new-model-trained-with-a-knowledge
 first_seen: '2026-12-18T11:07:36.835730+05:30'
 last_seen: '2026-12-18T20:41:31.397102+05:30'
 last_checked: '2026-12-18T20:41:31.397102+05:30'
 health_score: 100
 ---
+
 
 # Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999
 

@@ -4,14 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/greensock/gsap-skills
-collected_at: '2026-12-18T20:48:12.247044+05:30'
-published_at: '2026-12-18T15:01:05Z'
+collected_at: '2026-12-19T02:12:35.202828+05:30'
+published_at: '2026-12-18T20:00:48Z'
 tags:
 - agents
 - animation
 - github-repo
 - unknown
-stars: 20117
+- workflows
+stars: 20126
 language: Unknown
 status: active
 license: MIT
@@ -19,9 +20,9 @@ archived: false
 created_at: '2026-03-04T17:22:35Z'
 pushed_at: '2026-07-29T17:36:08Z'
 resource_id: github:greensock/gsap-skills
-first_seen: '2026-12-18T20:48:12.247044+05:30'
-last_seen: '2026-12-18T20:48:12.247044+05:30'
-last_checked: '2026-12-18T20:48:12.247044+05:30'
+first_seen: '2026-12-19T02:12:35.202828+05:30'
+last_seen: '2026-12-19T02:12:35.202828+05:30'
+last_checked: '2026-12-19T02:12:35.202828+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides official instruction sets and context for AI coding agents to accurately generate GreenSock Animation Platform (GSAP) code.
-* Encodes best practices, standard animation patterns, and proper plugin utilization guidelines into a machine-readable format.
-* Aims to eliminate common AI hallucination errors and outdated syntax when working with GSAP libraries.
+* Provides official AI coding agent skills and guidelines for correctly implementing the GreenSock Animation Platform (GSAP).
+* Codifies best practices, standard animation patterns, and proper plugin usage to prevent common AI generation errors.
+* Designed to integrate directly into AI development workflows for accurate, context-aware code generation.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: greensock
-- Stars: 20117
-- Forks: 1340
+- Stars: 20126
+- Forks: 1342
 - Language: Unknown
 - Topics: None
-- Last Updated: 2026-12-18T15:01:05Z
+- Last Updated: 2026-12-18T20:00:48Z
 - License: MIT
 - Archived: No
 - Created At: 2026-03-04T17:22:35Z

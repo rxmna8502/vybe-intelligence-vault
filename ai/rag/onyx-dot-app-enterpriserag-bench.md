@@ -4,12 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/onyx-dot-app/EnterpriseRAG-Bench
-collected_at: '2026-12-18T20:46:57.287694+05:30'
+collected_at: '2026-12-19T02:11:20.179573+05:30'
 published_at: '2026-12-18T08:08:16Z'
 tags:
 - benchmark
 - dataset
 - github-repo
+- hackernews
 - rag
 - unknown
 stars: 666
@@ -20,9 +21,9 @@ archived: false
 created_at: '2026-02-19T02:48:25Z'
 pushed_at: '2026-09-03T23:20:07Z'
 resource_id: github:onyx-dot-app/enterpriserag-bench
-first_seen: '2026-12-18T20:46:57.287694+05:30'
-last_seen: '2026-12-18T20:46:57.287694+05:30'
-last_checked: '2026-12-18T20:46:57.287694+05:30'
+first_seen: '2026-12-19T02:11:20.179573+05:30'
+last_seen: '2026-12-19T02:11:20.179573+05:30'
+last_checked: '2026-12-19T02:11:20.179573+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates Retrieval-Augmented Generation (RAG) pipelines specifically on complex internal company documents and enterprise knowledge bases.
-* Provides a standardized benchmark suite utilizing synthetic data generation for rigorous assessment of semantic search and LLM question-answering capabilities.
-* Measures end-to-end performance metrics across information retrieval, knowledge base querying, and generative-ai accuracy in enterprise environments.
+* Provides a specialized dataset and evaluation framework tailored for Retrieval-Augmented Generation (RAG) systems operating on internal enterprise documents and knowledge bases.
+* Focuses on assessing LLM performance, semantic search accuracy, and information retrieval pipelines within complex organizational data environments.
+* Utilizes synthetic data generation techniques to simulate realistic enterprise question-answering scenarios for standardized RAG benchmarking.
 
 ## Why It Matters
 

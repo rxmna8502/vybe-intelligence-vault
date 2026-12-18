@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IAAR-Shanghai/CRUD_RAG
-collected_at: '2026-12-18T20:47:02.301956+05:30'
+collected_at: '2026-12-19T02:11:25.200991+05:30'
 published_at: '2026-12-18T06:57:11Z'
 tags:
 - benchmark
-- dataset
 - github-repo
 - python
 - rag
+- workflows
 stars: 423
 language: Python
 status: active
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-01-26T08:37:25Z'
 pushed_at: '2025-05-20T08:38:28Z'
 resource_id: github:iaar-shanghai/crud_rag
-first_seen: '2026-12-18T20:47:02.301956+05:30'
-last_seen: '2026-12-18T20:47:02.301956+05:30'
-last_checked: '2026-12-18T20:47:02.301956+05:30'
+first_seen: '2026-12-19T02:11:25.200991+05:30'
+last_seen: '2026-12-19T02:11:25.200991+05:30'
+last_checked: '2026-12-19T02:11:25.200991+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Introduces a comprehensive Chinese benchmark specifically designed to evaluate Retrieval-Augmented Generation (RAG) pipelines across Create, Read, Update, and Delete (CRUD) operations.
-* Assesses Large Language Models on dynamic knowledge maintenance, multi-turn reasoning, and information integration within complex retrieval contexts.
-* Provides standardized evaluation metrics and datasets to analyze the robustness and hallucination rates of RAG architectures under data modification scenarios.
+* Introduces CRUD-RAG, a comprehensive Chinese benchmark specifically designed to evaluate Retrieval-Augmented Generation (RAG) pipelines across diverse data modification operations (Create, Read, Update, Delete).
+* Evaluates Large Language Models on their capability to handle dynamic knowledge bases, context integration, and information synthesis within complex retrieval workflows.
+* Implements standardized Python-based evaluation frameworks and metrics to quantify retrieval efficacy and generation fidelity in real-world, evolving Chinese text corpora.
 
 ## Why It Matters
 

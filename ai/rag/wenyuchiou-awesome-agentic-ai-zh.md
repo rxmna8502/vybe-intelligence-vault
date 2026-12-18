@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/WenyuChiou/awesome-agentic-ai-zh
-collected_at: '2026-12-18T20:48:07.250768+05:30'
+collected_at: '2026-12-19T02:12:30.194901+05:30'
 published_at: '2026-12-18T14:00:00Z'
 tags:
 - agents
@@ -20,11 +20,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2026-05-04T22:18:51Z'
-pushed_at: '2026-12-18T13:45:48Z'
+pushed_at: '2026-12-18T15:29:18Z'
 resource_id: github:wenyuchiou/awesome-agentic-ai-zh
-first_seen: '2026-12-18T20:48:07.250768+05:30'
-last_seen: '2026-12-18T20:48:07.250768+05:30'
-last_checked: '2026-12-18T20:48:07.250768+05:30'
+first_seen: '2026-12-19T02:12:30.194901+05:30'
+last_seen: '2026-12-19T02:12:30.194901+05:30'
+last_checked: '2026-12-19T02:12:30.194901+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive trilingual learning roadmap spanning foundational LLM architectures to advanced multi-agent systems and agentic workflows.
-* Curated repository containing over 240 technical resources, tutorials, and practical implementation examples.
-* Focuses on modern agent tooling and paradigms including prompt engineering, RAG, and Model Context Protocol (MCP).
+* Provides a comprehensive, trilingual (Traditional Chinese, English, Simplified Chinese) learning roadmap spanning foundational LLMs to advanced multi-agent systems.
+* Curates over 240 technical resources, tutorials, and hands-on examples leveraging Python for practical implementation.
+* Integrates cutting-edge agentic paradigms and tools, including prompt engineering, RAG pipelines, Model Context Protocol (MCP), and multi-agent orchestration frameworks.
 
 ## Why It Matters
 
@@ -51,7 +51,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: MIT
 - Archived: No
 - Created At: 2026-05-04T22:18:51Z
-- Pushed At: 2026-12-18T13:45:48Z
+- Pushed At: 2026-12-18T15:29:18Z
 
 ## Possible Use Cases
 

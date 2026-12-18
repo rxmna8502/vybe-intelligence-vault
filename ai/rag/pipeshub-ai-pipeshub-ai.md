@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pipeshub-ai/pipeshub-ai
-collected_at: '2026-12-18T02:16:39.461249+05:30'
-published_at: '2026-12-17T20:26:38Z'
+collected_at: '2026-12-19T02:11:55.255631+05:30'
+published_at: '2026-12-18T16:22:41Z'
 tags:
 - agents
 - anthropic
@@ -20,11 +20,11 @@ status: active
 license: NOASSERTION
 archived: false
 created_at: '2025-03-06T18:51:10Z'
-pushed_at: '2026-12-17T20:19:51Z'
+pushed_at: '2026-12-18T20:30:57Z'
 resource_id: github:pipeshub-ai/pipeshub-ai
-first_seen: '2026-12-18T02:16:39.461249+05:30'
-last_seen: '2026-12-18T02:16:39.461249+05:30'
-last_checked: '2026-12-18T02:16:39.461249+05:30'
+first_seen: '2026-12-19T02:11:55.255631+05:30'
+last_seen: '2026-12-19T02:11:55.255631+05:30'
+last_checked: '2026-12-19T02:11:55.255631+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source, permission-aware context layer supporting hybrid search, knowledge graphs, and GraphRAG across 30+ enterprise data sources.
-* Provides native integration capabilities for AI agents and developers via the Model Context Protocol (MCP), Python SDKs, and pre-built agents.
-* Architected for flexible deployment models, offering fully self-hosted options alongside cloud infrastructure for private AI environments.
+* Provides a permission-aware enterprise context layer and hybrid search engine supporting 30+ data sources (e.g., Slack, Drive, Jira, GitHub, M365) for AI agents and enterprise search.
+* Implements advanced context engineering and agentic RAG using knowledge graphs, deep research capabilities, and self-hosted or cloud deployment models.
+* Exposes functionality natively to human users and autonomous agents via Model Context Protocol (MCP) servers, programmatic SDKs, and built-in agent architectures.
 
 ## Why It Matters
 
@@ -47,11 +47,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - Forks: 711
 - Language: Python
 - Topics: agentic-rag, ai-agents, claude-code, context-engineering, context-layer, deep-research, enterprise-ai-search, enterprise-rag, enterprise-search, glean-alternative, graphrag, hybrid-search, knowledge-graph, mcp, mcp-server, ollama, private-ai, rag, self-hosted, workplace-ai
-- Last Updated: 2026-12-17T20:26:38Z
+- Last Updated: 2026-12-18T16:22:41Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2025-03-06T18:51:10Z
-- Pushed At: 2026-12-17T20:19:51Z
+- Pushed At: 2026-12-18T20:30:57Z
 
 ## Possible Use Cases
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/techwithtim/ProductionGradeRAGPythonApp
-collected_at: '2026-12-18T11:10:13.393089+05:30'
+collected_at: '2026-12-19T02:11:40.117147+05:30'
 published_at: '2026-11-24T12:58:56Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2025-09-10T15:52:23Z'
 pushed_at: '2025-09-10T15:54:33Z'
 resource_id: github:techwithtim/productiongraderagpythonapp
-first_seen: '2026-12-18T11:10:13.393089+05:30'
-last_seen: '2026-12-18T11:10:13.393089+05:30'
-last_checked: '2026-12-18T11:10:13.393089+05:30'
+first_seen: '2026-12-19T02:11:40.117147+05:30'
+last_seen: '2026-12-19T02:11:40.117147+05:30'
+last_checked: '2026-12-19T02:11:40.117147+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,7 @@ health_score: 100
 
 ## Summary
 
-* Implements a production-grade Retrieval-Augmented Generation (RAG) architecture in Python for scalable context-aware LLM applications.
-* Designed to handle document ingestion, embedding generation, vector storage, and semantic retrieval pipelines following enterprise best practices.
-* Provides a modular codebase optimized for reliability, maintainability, and integration with modern AI and machine learning deployment frameworks.
+* Implements a production-grade Retrieval-Augmented Generation (RAG) architecture in Python for
 
 ## Why It Matters
 

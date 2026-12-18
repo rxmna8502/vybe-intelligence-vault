@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TIGER-AI-Lab/ClawBench
-collected_at: '2026-12-18T02:17:39.491410+05:30'
-published_at: '2026-12-17T18:13:30Z'
+collected_at: '2026-12-19T02:12:55.364958+05:30'
+published_at: '2026-12-18T05:45:34Z'
 tags:
 - agents
 - benchmark
@@ -13,8 +13,7 @@ tags:
 - github-repo
 - python
 - scripts
-- workflows
-stars: 1425
+stars: 1430
 language: Python
 status: active
 license: Apache-2.0
@@ -22,9 +21,9 @@ archived: false
 created_at: '2026-04-10T01:59:17Z'
 pushed_at: '2026-12-13T03:00:56Z'
 resource_id: github:tiger-ai-lab/clawbench
-first_seen: '2026-12-18T02:17:39.491410+05:30'
-last_seen: '2026-12-18T02:17:39.491410+05:30'
-last_checked: '2026-12-18T02:17:39.491410+05:30'
+first_seen: '2026-12-19T02:12:55.364958+05:30'
+last_seen: '2026-12-19T02:12:55.364958+05:30'
+last_checked: '2026-12-19T02:12:55.364958+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Serves as an open-source evaluation benchmark specifically designed for assessing browser-based AI agents on real-world, everyday web tasks.
-* Utilizes a Chrome extension and browser automation framework to test agentic capabilities in authentic web environments.
-* Provides a standardized dataset and metrics for measuring Large Language Model (LLM) performance in executing complex online workflows.
+* Evaluates browser-based AI agents and computer-use models on practical, real-world everyday tasks.
+* Provides a standardized Python-based framework and dataset for benchmarking LLM-driven browser automation and Chrome extension interactions.
+* Measures agentic performance in web navigation and online task execution to advance web-agent research.
 
 ## Why It Matters
 
@@ -43,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: TIGER-AI-Lab
-- Stars: 1425
-- Forks: 93
+- Stars: 1430
+- Forks: 95
 - Language: Python
 - Topics: agent-evaluation, agentic-ai, ai-agent-benchmark, ai-agents, benchmark, browser-agent, browser-automation, browser-use, chrome-agent, chrome-extension, computer-use, dataset, evaluation, everyday-tasks, llm, llm-evaluation, online-tasks, real-world-benchmark, web-agent, web-agents
-- Last Updated: 2026-12-17T18:13:30Z
+- Last Updated: 2026-12-18T05:45:34Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-04-10T01:59:17Z

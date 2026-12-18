@@ -23,10 +23,10 @@ https://github.com/danielmiessler/fabric (Fabric)
 https://github.com/f/awesome-chatgpt-prompts (Awesome Prompts)
 - [AI-Prompt-Development/rag-prompt-templates](https://github.com/AI-Prompt-Development/rag-prompt-templates)
 - [junwoojeong100/azure-intelligent-app-labs](https://github.com/junwoojeong100/azure-intelligent-app-labs)
-- [didilili/ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero)
+- [datawhalechina/llm-universe](https://github.com/datawhalechina/llm-universe)
 - [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh)
-- [chaoql/rag-best-practices](https://github.com/chaoql/rag-best-practices)
 - [techwithtim/Langflow-RAG-Tutorial](https://github.com/techwithtim/Langflow-RAG-Tutorial)
+- [Code-and-Sorts/awesome-copilot-agents](https://github.com/Code-and-Sorts/awesome-copilot-agents)
 
 ## Best Learning Resources
 
@@ -44,4 +44,4 @@ https://github.com/f/awesome-chatgpt-prompts (Awesome Prompts)
 
 ---
 
-*Last updated: 2026-12-18 21:05 IST*
+*Last updated: 2026-12-19 02:28 IST*

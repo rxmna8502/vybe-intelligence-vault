@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/krishnaik06/RAG-Tutorials
-collected_at: '2026-12-18T11:08:53.197483+05:30'
+collected_at: '2026-12-19T02:10:20.256287+05:30'
 published_at: '2026-12-13T16:24:35Z'
 tags:
 - github-repo
 - hackernews
 - jupyter notebook
 - rag
-- workflows
 stars: 530
 language: Jupyter Notebook
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2025-09-03T03:41:25Z'
 pushed_at: '2026-04-03T17:43:05Z'
 resource_id: github:krishnaik06/rag-tutorials
-first_seen: '2026-12-18T11:08:53.197483+05:30'
-last_seen: '2026-12-18T11:08:53.197483+05:30'
-last_checked: '2026-12-18T11:08:53.197483+05:30'
+first_seen: '2026-12-19T02:10:20.256287+05:30'
+last_seen: '2026-12-19T02:10:20.256287+05:30'
+last_checked: '2026-12-19T02:10:20.256287+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,7 @@ health_score: 100
 
 ## Summary
 
-* Provides educational Jupyter Notebook tutorials focused on Retrieval-Augmented Generation (RAG) implementation paradigms.
-* Explores vector database integration, document parsing, and semantic search workflows for large language models.
-* Demonstrates practical code implementations for building context-aware generative AI applications.
+* Implements foundational
 
 ## Why It Matters
 

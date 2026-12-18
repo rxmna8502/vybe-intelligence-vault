@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TencentCloudADP/youtu-graphrag
-collected_at: '2026-12-18T11:10:18.300638+05:30'
+collected_at: '2026-12-19T02:11:45.142448+05:30'
 published_at: '2026-12-17T08:51:24Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
+- workflows
 stars: 1279
 language: Python
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2025-09-01T02:52:13Z'
 pushed_at: '2026-02-26T12:57:55Z'
 resource_id: github:tencentcloudadp/youtu-graphrag
-first_seen: '2026-12-18T11:10:18.300638+05:30'
-last_seen: '2026-12-18T11:10:18.300638+05:30'
-last_checked: '2026-12-18T11:10:18.300638+05:30'
+first_seen: '2026-12-19T02:11:45.142448+05:30'
+last_seen: '2026-12-19T02:11:45.142448+05:30'
+last_checked: '2026-12-19T02:11:45.142448+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a vertically unified agentic architecture for Graph Retrieval-Augmented Generation (GraphRAG) optimized for complex reasoning tasks.
-* Combines graph-based structural retrieval with large language model (LLM) agents to traverse and reason over multi-hop relational data.
-* Designed for high-accuracy information extraction and complex query resolution leveraging Tencent's Youtu Lab research methodologies.
+* Implements a vertically unified agentic framework designed for graph-based Retrieval-Augmented Generation (GraphRAG) to handle complex reasoning tasks.
+* Employs structured knowledge graphs combined with large language models (LLMs) to optimize multi-hop retrieval and contextual synthesis.
+* Provides scalable Python implementations tailored for advanced graph-driven query processing and information extraction workflows.
 
 ## Why It Matters
 

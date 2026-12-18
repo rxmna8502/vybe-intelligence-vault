@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/RUC-NLPIR/FlashRAG
-collected_at: '2026-12-18T11:09:48.347861+05:30'
+collected_at: '2026-12-19T02:11:15.180675+05:30'
 published_at: '2026-12-18T05:12:01Z'
 tags:
 - benchmark
@@ -13,7 +13,6 @@ tags:
 - python
 - rag
 - reddit
-- workflows
 stars: 3630
 language: Python
 status: active
@@ -22,9 +21,9 @@ archived: false
 created_at: '2024-03-14T01:40:33Z'
 pushed_at: '2026-12-08T07:49:41Z'
 resource_id: github:ruc-nlpir/flashrag
-first_seen: '2026-12-18T11:09:48.347861+05:30'
-last_seen: '2026-12-18T11:09:48.347861+05:30'
-last_checked: '2026-12-18T11:09:48.347861+05:30'
+first_seen: '2026-12-19T02:11:15.180675+05:30'
+last_seen: '2026-12-19T02:11:15.180675+05:30'
+last_checked: '2026-12-19T02:11:15.180675+05:30'
 health_score: 100
 ---
 
@@ -32,9 +31,8 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and experimentation.
-* Includes standardized implementations for benchmarking various RAG pipelines, datasets, and large language models.
-* Optimizes retrieval and generation workflows to improve execution speed and scalability for advanced NLP tasks.
+* Implements a comprehensive Python toolkit tailored for efficient Retrieval-Augmented Generation (RAG) research and experimentation.
+* Integrates standardized benchmarks and diverse datasets to facilitate the systematic evaluation of large language models and retrieval
 
 ## Why It Matters
 

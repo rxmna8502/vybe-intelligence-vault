@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ProjectRecon/awesome-ai-agents-security
-collected_at: '2026-12-18T02:17:49.522068+05:30'
+collected_at: '2026-12-19T02:13:05.223171+05:30'
 published_at: '2026-12-15T00:49:13Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-12-08T07:58:57Z'
 pushed_at: '2026-06-12T10:52:03Z'
 resource_id: github:projectrecon/awesome-ai-agents-security
-first_seen: '2026-12-18T02:17:49.522068+05:30'
-last_seen: '2026-12-18T02:17:49.522068+05:30'
-last_checked: '2026-12-18T02:17:49.522068+05:30'
+first_seen: '2026-12-19T02:13:05.223171+05:30'
+last_seen: '2026-12-19T02:13:05.223171+05:30'
+last_checked: '2026-12-19T02:13:05.223171+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive security ecosystem map for autonomous AI agents, covering risk vectors such as prompt injection, jailbreaking, and vulnerabilities in large language models.
-* Categorizes technical defense mechanisms including runtime protection, sandboxing, input guardrails, and automated red-teaming frameworks.
-* Provides resources for secure LLMOps, static analysis, and specialized vulnerability scanners designed for generative AI applications.
+* Curated, comprehensive directory mapping the ecosystem of AI agent security, encompassing autonomous agent vulnerabilities and defenses.
+* Focuses on specialized technical domains including prompt injection, jailbreaking, red-teaming methodologies, and static analysis tools.
+* Catalogs runtime protection mechanisms, LLMOps security integrations
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: ProjectRecon
 - Stars: 84
-- Forks: 191
+- Forks: 195
 - Language: Unknown
 - Topics: ai-agents, ai-security, autonomous-agents, awesome, awesome-list, cybersecurity, generative-ai, guardrails, jailbreak, large-language-models, llm, llm-ops, llm-security, prompt-injection, red-teaming, runtime-protection, sandboxing, secure-ai, static-analysis, vulnerability-scanners
 - Last Updated: 2026-12-15T00:49:13Z

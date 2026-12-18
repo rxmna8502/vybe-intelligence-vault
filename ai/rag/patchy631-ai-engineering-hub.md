@@ -4,14 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/patchy631/ai-engineering-hub
-collected_at: '2026-12-18T20:45:56.960608+05:30'
-published_at: '2026-12-18T15:11:44Z'
+collected_at: '2026-12-19T02:10:20.320254+05:30'
+published_at: '2026-12-18T19:55:15Z'
 tags:
 - agents
 - github-repo
 - jupyter notebook
 - rag
-stars: 42457
+- workflows
+stars: 42458
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-10-21T10:43:24Z'
 pushed_at: '2026-11-01T04:39:16Z'
 resource_id: github:patchy631/ai-engineering-hub
-first_seen: '2026-12-18T20:45:56.960608+05:30'
-last_seen: '2026-12-18T20:45:56.960608+05:30'
-last_checked: '2026-12-18T20:45:56.960608+05:30'
+first_seen: '2026-12-19T02:10:20.320254+05:30'
+last_seen: '2026-12-19T02:10:20.320254+05:30'
+last_checked: '2026-12-19T02:10:20.320254+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides advanced, code-centric tutorials and implementations focusing on large language models (LLMs) and retrieval-augmented generation (RAG) pipelines.
-* Covers production-ready design patterns for building and deploying real-world AI agent architectures.
-* Integrates emerging machine learning paradigms and protocols, including the Model Context Protocol (MCP), utilizing Jupyter Notebooks for hands-on experimentation.
+* Provides comprehensive, code-driven Jupyter Notebook tutorials focusing on Large Language Models (LLMs) and advanced Retrieval-Augmented Generation (RAG) architectures.
+* Implements practical architectures and workflows for real-world autonomous AI agents using modern orchestration patterns.
+* Integrates emerging AI engineering paradigms, including the Model Context Protocol (MCP), for scalable machine learning applications.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: patchy631
-- Stars: 42457
+- Stars: 42458
 - Forks: 6779
 - Language: Jupyter Notebook
 - Topics: agents, ai, llms, machine-learning, mcp, rag
-- Last Updated: 2026-12-18T15:11:44Z
+- Last Updated: 2026-12-18T19:55:15Z
 - License: MIT
 - Archived: No
 - Created At: 2024-10-21T10:43:24Z

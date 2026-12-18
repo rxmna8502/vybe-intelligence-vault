@@ -4,26 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Shubhamsaboo/awesome-llm-apps
-collected_at: '2026-12-18T11:09:08.247928+05:30'
-published_at: '2026-12-18T05:31:35Z'
+collected_at: '2026-12-19T02:10:35.136950+05:30'
+published_at: '2026-12-18T20:40:33Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - python
 - rag
-- workflows
-stars: 148394
+stars: 148495
 language: Python
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2024-04-29T05:30:25Z'
-pushed_at: '2026-12-18T03:11:39Z'
+pushed_at: '2026-12-18T08:07:18Z'
 resource_id: github:shubhamsaboo/awesome-llm-apps
-first_seen: '2026-12-18T11:09:08.247928+05:30'
-last_seen: '2026-12-18T11:09:08.247928+05:30'
-last_checked: '2026-12-18T11:09:08.247928+05:30'
+first_seen: '2026-12-19T02:10:35.136950+05:30'
+last_seen: '2026-12-19T02:10:35.136950+05:30'
+last_checked: '2026-12-19T02:10:35.136950+05:30'
 health_score: 100
 ---
 
@@ -31,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository containing over 100 open-source Python applications focusing on Large Language Model (LLM) agents, autonomous agent skills, and Retrieval-Augmented Generation (RAG) pipelines.
-* Serves as a comprehensive technical resource for developers implementing advanced generative AI architectures, automated reasoning workflows, and custom vector search integrations.
-* Features widespread community adoption with nearly 150,000 stars, indicating a high-standard reference collection for scalable LLM-driven software engineering.
+* Curates over 100 open-source Python implementations of AI agents, agent skills, and Retrieval-Augmented Generation (RAG) applications.
+* Provides production-ready blueprints leveraging Large Language Models for automated multi-agent orchestration and advanced search architectures.
+* Serves as a centralized developer resource with nearly 150k GitHub stars focused on modern LLM application engineering.
 
 ## Why It Matters
 
@@ -42,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Shubhamsaboo
-- Stars: 148394
-- Forks: 21911
+- Stars: 148495
+- Forks: 21921
 - Language: Python
 - Topics: agents, llms, python, rag
-- Last Updated: 2026-12-18T05:31:35Z
+- Last Updated: 2026-12-18T20:40:33Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-04-29T05:30:25Z
-- Pushed At: 2026-12-18T03:11:39Z
+- Pushed At: 2026-12-18T08:07:18Z
 
 ## Possible Use Cases
 

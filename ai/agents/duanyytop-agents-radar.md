@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/duanyytop/agents-radar
-collected_at: '2026-12-18T02:16:39.384501+05:30'
+collected_at: '2026-12-19T02:11:55.272204+05:30'
 published_at: '2026-12-17T00:55:44Z'
 tags:
 - agents
@@ -19,11 +19,11 @@ status: active
 license: MIT
 archived: false
 created_at: '2026-02-23T03:22:26Z'
-pushed_at: '2026-12-17T02:52:27Z'
+pushed_at: '2026-12-18T02:01:05Z'
 resource_id: github:duanyytop/agents-radar
-first_seen: '2026-12-18T02:16:39.384501+05:30'
-last_seen: '2026-12-18T02:16:39.384501+05:30'
-last_checked: '2026-12-18T02:16:39.384501+05:30'
+first_seen: '2026-12-19T02:11:55.272204+05:30'
+last_seen: '2026-12-19T02:11:55.272204+05:30'
+last_checked: '2026-12-19T02:11:55.272204+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,7 @@ health_score: 100
 
 ## Summary
 
-* Aggregates daily AI ecosystem intelligence from ten distinct technical sources including GitHub, ArXiv, Hacker News, and Hugging Face.
-* Generates comprehensive bilingual (ZH/EN) automated digest reports executed via GitHub Actions.
-* Developed in TypeScript to process, curate, and distribute multi-source developer and research data.
+* Aggregates
 
 ## Why It Matters
 
@@ -43,14 +41,14 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: duanyytop
 - Stars: 1176
-- Forks: 226
+- Forks: 225
 - Language: TypeScript
 - Topics: None
 - Last Updated: 2026-12-17T00:55:44Z
 - License: MIT
 - Archived: No
 - Created At: 2026-02-23T03:22:26Z
-- Pushed At: 2026-12-17T02:52:27Z
+- Pushed At: 2026-12-18T02:01:05Z
 
 ## Possible Use Cases
 

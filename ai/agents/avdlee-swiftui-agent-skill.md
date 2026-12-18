@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/AvdLee/SwiftUI-Agent-Skill
-collected_at: '2026-12-18T02:17:24.446797+05:30'
+collected_at: '2026-12-19T02:12:40.204798+05:30'
 published_at: '2026-12-17T15:01:14Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-01-21T14:42:30Z'
 pushed_at: '2026-12-14T12:27:30Z'
 resource_id: github:avdlee/swiftui-agent-skill
-first_seen: '2026-12-18T02:17:24.446797+05:30'
-last_seen: '2026-12-18T02:17:24.446797+05:30'
-last_checked: '2026-12-18T02:17:24.446797+05:30'
+first_seen: '2026-12-19T02:12:40.204798+05:30'
+last_seen: '2026-12-19T02:12:40.204798+05:30'
+last_checked: '2026-12-19T02:12:40.204798+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-format agent skill configuration designed to inject expert SwiftUI architectural patterns and best practices directly into AI coding assistants.
-* Utilizes a Python-based infrastructure to parse and manage structured context guidelines tailored for declarative UI development workflows.
-* Standardizes automated code generation constraints to reduce common anti-patterns and performance bottlenecks in modern iOS application codebases.
+* Implements an open-format agent skill configuration designed to inject expert-level SwiftUI architectural guidelines and best practices directly into AI coding assistants.
+* Utilizes a Python-based infrastructure to parse and manage domain-specific knowledge bases for automated code generation workflows.
+* Enforces modern declarative UI paradigms, state management patterns, and performance optimizations native to the Swift ecosystem.
 
 ## Why It Matters
 

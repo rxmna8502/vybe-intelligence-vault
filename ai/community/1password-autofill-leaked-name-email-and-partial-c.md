@@ -13,13 +13,14 @@ collected_at: '2026-12-18T20:41:31.295077+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:1password-autofill-leaked-name-email-and-partial-c
 first_seen: '2026-12-18T02:13:59.860461+05:30'
 last_seen: '2026-12-18T20:41:31.295077+05:30'
 last_checked: '2026-12-18T20:41:31.295077+05:30'
 health_score: 100
 ---
+
 
 # 1Password autofill leaked name, email and partial card numbers
 

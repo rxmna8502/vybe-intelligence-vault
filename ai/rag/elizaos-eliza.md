@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/elizaOS/eliza
-collected_at: '2026-12-18T11:09:13.287308+05:30'
-published_at: '2026-12-18T03:57:29Z'
+collected_at: '2026-12-19T02:10:40.165516+05:30'
+published_at: '2026-12-18T18:10:24Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
-- workflows
 stars: 19990
 language: TypeScript
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-07-09T07:55:40Z'
 pushed_at: '2026-12-18T04:00:19Z'
 resource_id: github:elizaos/eliza
-first_seen: '2026-12-18T11:09:13.287308+05:30'
-last_seen: '2026-12-18T11:09:13.287308+05:30'
-last_checked: '2026-12-18T11:09:13.287308+05:30'
+first_seen: '2026-12-19T02:10:40.165516+05:30'
+last_seen: '2026-12-19T02:10:40.165516+05:30'
+last_checked: '2026-12-19T02:10:40.165516+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source, TypeScript-based agentic operating system designed for autonomous multi-agent swarms and RAG workflows.
-* Supports extensible plugin architectures for cross-platform integration across chat protocols including Discord, Telegram, and Slack.
-* Features specialized capabilities
+* Modular TypeScript-based agentic operating system designed for autonomous multi-platform deployments across Discord, Telegram, and Slack.
+* Extensible plugin architecture supporting Retrieval-Augmented Generation (RAG), specialized swarm intelligence, and crypto-native integrations.
+* Provides a comprehensive execution framework optimized for running stateful, context-aware AI chatbots and autonomous agents.
 
 ## Why It Matters
 
@@ -42,10 +41,10 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: elizaOS
 - Stars: 19990
-- Forks: 5926
+- Forks: 5921
 - Language: TypeScript
 - Topics: agent, agentic, ai, autonomous, chatbot, crypto, discord, eliza, elizaos, framework, plugins, rag, slack, swarm, telegram
-- Last Updated: 2026-12-18T03:57:29Z
+- Last Updated: 2026-12-18T18:10:24Z
 - License: MIT
 - Archived: No
 - Created At: 2024-07-09T07:55:40Z

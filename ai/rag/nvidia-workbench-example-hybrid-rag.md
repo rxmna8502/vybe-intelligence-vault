@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NVIDIA/workbench-example-hybrid-rag
-collected_at: '2026-12-18T11:09:18.239155+05:30'
+collected_at: '2026-12-19T02:10:45.166941+05:30'
 published_at: '2026-12-17T16:54:28Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: true
 created_at: '2024-03-11T15:57:29Z'
 pushed_at: '2026-12-17T16:50:37Z'
 resource_id: github:nvidia/workbench-example-hybrid-rag
-first_seen: '2026-12-18T11:09:18.239155+05:30'
-last_seen: '2026-12-18T11:09:18.239155+05:30'
-last_checked: '2026-12-18T11:09:18.239155+05:30'
+first_seen: '2026-12-19T02:10:45.166941+05:30'
+last_seen: '2026-12-19T02:10:45.166941+05:30'
+last_checked: '2026-12-19T02:10:45.166941+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a hybrid Retrieval-Augmented Generation (RAG) pipeline utilizing NVIDIA AI Workbench for containerized deployment across local and cloud environments.
-* Combines dense vector search with sparse keyword retrieval methods to optimize semantic relevance and context precision for large language model generation.
-* Integrates NVIDIA-optimized libraries and inference microservices to accelerate embedding generation, document parsing, and token throughput.
+* Implements a hybrid Retrieval-Augmented Generation (RAG) pipeline utilizing the NVIDIA AI Workbench framework.
+* Combines traditional lexical search with dense vector retrieval to optimize document relevance and context precision.
+* Orchestrates containerized Python workloads designed for execution across local and accelerated cloud infrastructure.
 
 ## Why It Matters
 
@@ -40,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: NVIDIA
 - Stars: 386
-- Forks: 993
+- Forks: 992
 - Language: Python
 - Topics: None
 - Last Updated: 2026-12-17T16:54:28Z

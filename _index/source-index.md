@@ -46053,7 +46053,7 @@ Resources organized by publisher feed and query sources.
   - [QwenLM/Qwen-Agent](../ai/rag/qwenlm-qwen-agent.md)
   - [QwenLM/Qwen3](../ai/resources/qwenlm-qwen3.md)
   - [RAIVNLab/MRL](../ai/resources/raivnlab-mrl.md)
-  - [RUC-NLPIR/FlashRAG](../ai/rag/ruc-nlpir-flashrag-2.md)
+  - [RUC-NLPIR/FlashRAG](../ai/rag/ruc-nlpir-flashrag.md)
   - [RaguTeam/RAGU](../ai/rag/raguteam-ragu.md)
   - [Rehan-Ul-Haq/openai-agents-sdk-tutorial](../ai/agents/rehan-ul-haq-openai-agents-sdk-tutorial.md)
   - [Robonomics/autonomous_agent_template](../ai/agents/robonomics-autonomous-agent-template.md)
@@ -46811,12 +46811,12 @@ Resources organized by publisher feed and query sources.
 
 ## Unknown Source (type: hackernews)
 
-  - [1Password autofill leaked name, email and partial card numbers](../ai/community/1password-autofill-leaked-name-email-and-partial-c.md)
+  - [Anthropic's Rattle Language](../ai/community/anthropics-rattle.md)
   - [Gmail "Send as" for third-party accounts is staying](../ai/community/gmail-send-as-for-third-party-accounts-is-staying.md)
   - [Lies, Damned Lies, and AI Benchmarks](../ai/community/lies-damned-lies-and-ai-benchmarks.md)
+  - [M 7.1 – East of Hokkaido, Japan](../ai/community/m-7-1-east-of-hokkaido-japan.md)
+  - [Major US retailers pull AI chatbot toys after troubling consumer tests](../ai/community/major-us-retailers-pull-ai-chatbot-toys-after-trou.md)
   - [Open-source ~30 MB Go alternative to OpenAI Skydive](../ai/community/web-casa-divemakeup.md)
-  - [Pangram Bounty Claimed](../ai/community/pangram-bounty-claimed.md)
-  - [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](../ai/community/relic-y2k-is-a-new-model-trained-with-a-knowledge.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -49937,4 +49937,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-18T21:01:51.654261+05:30*
+*Index generated on 2026-12-19T02:25:58.394186+05:30*

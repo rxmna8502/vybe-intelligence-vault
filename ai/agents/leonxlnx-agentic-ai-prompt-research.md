@@ -4,24 +4,23 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Leonxlnx/agentic-ai-prompt-research
-collected_at: '2026-12-18T02:17:54.485484+05:30'
-published_at: '2026-12-15T10:11:36Z'
+collected_at: '2026-12-19T02:13:10.206574+05:30'
+published_at: '2026-12-18T06:03:14Z'
 tags:
 - agents
 - anthropic
 - github-repo
 - unknown
-- workflows
-stars: 2580
+stars: 2579
 language: Unknown
 status: active
 archived: false
 created_at: '2026-03-31T11:47:04Z'
 pushed_at: '2026-03-31T19:04:33Z'
 resource_id: github:leonxlnx/agentic-ai-prompt-research
-first_seen: '2026-12-18T02:17:54.485484+05:30'
-last_seen: '2026-12-18T02:17:54.485484+05:30'
-last_checked: '2026-12-18T02:17:54.485484+05:30'
+first_seen: '2026-12-19T02:13:10.206574+05:30'
+last_seen: '2026-12-19T02:13:10.206574+05:30'
+last_checked: '2026-12-19T02:13:10.206574+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Reconstructs proprietary system prompts and internal coordination patterns used by state-of-the-art agentic AI coding assistants.
-* Analyzes multi-agent orchestration workflows, detailing task delegation, context window management, and iterative self-correction loops.
-* Categorizes security vulnerabilities and prompt injection vectors specific to autonomous code generation and execution environments.
+* Reconstructs and analyzes proprietary system prompts and internal mechanics of advanced agentic AI coding assistants like Claude.
+* Documents multi-agent coordination frameworks, task decomposition strategies, and tool-use loop patterns.
+* Evaluates security classification methodologies, trust boundaries, and vulnerability mitigations implemented within agentic execution environments.
 
 ## Why It Matters
 
@@ -40,11 +39,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Leonxlnx
-- Stars: 2580
+- Stars: 2579
 - Forks: 1033
 - Language: Unknown
 - Topics: agentic-ai, ai-research, claude, prompt-engineering, system-prompts
-- Last Updated: 2026-12-15T10:11:36Z
+- Last Updated: 2026-12-18T06:03:14Z
 - Archived: No
 - Created At: 2026-03-31T11:47:04Z
 - Pushed At: 2026-03-31T19:04:33Z

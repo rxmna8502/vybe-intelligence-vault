@@ -4,13 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/XiaomingX/awesome-ai-memory
-collected_at: '2026-12-18T11:09:48.313516+05:30'
+collected_at: '2026-12-19T02:11:15.111740+05:30'
 published_at: '2026-12-13T11:10:41Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - rag
 - unknown
+- workflows
 stars: 210
 language: Unknown
 status: active
@@ -19,9 +21,9 @@ archived: false
 created_at: '2024-12-04T06:34:08Z'
 pushed_at: '2026-10-06T12:33:17Z'
 resource_id: github:xiaomingx/awesome-ai-memory
-first_seen: '2026-12-18T11:09:48.313516+05:30'
-last_seen: '2026-12-18T11:09:48.313516+05:30'
-last_checked: '2026-12-18T11:09:48.313516+05:30'
+first_seen: '2026-12-19T02:11:15.111740+05:30'
+last_seen: '2026-12-19T02:11:15.111740+05:30'
+last_checked: '2026-12-19T02:11:15.111740+05:30'
 health_score: 100
 ---
 
@@ -29,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive repository of open-source and commercial projects focused on long-term memory architectures for AI agents and large language models.
-* Categorizes tools and frameworks related to retrieval-augmented generation (RAG) and persistent state management to enhance contextual awareness.
-* Serves as a centralized reference for developers building stateful AI systems and persistent conversational memory layers.
+* Curated ecosystem index tracking open-source and commercial long-term memory architectures designed for AI agents and large language models.
+* Categorizes implementations utilizing advanced Retrieval-Augmented Generation (RAG) paradigms to persist and contextualize conversational state.
+* Serves as a technical reference repository for developers integrating external persistent memory layers into LLM-driven workflows.
 
 ## Why It Matters
 
@@ -41,7 +43,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: XiaomingX
 - Stars: 210
-- Forks: 52
+- Forks: 53
 - Language: Unknown
 - Topics: agent, ai, gpt, memory, rag
 - Last Updated: 2026-12-13T11:10:41Z

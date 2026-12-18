@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pwnedlabs/ai-security-labs
-collected_at: '2026-12-18T11:10:03.277244+05:30'
-published_at: '2026-12-16T12:20:11Z'
+collected_at: '2026-12-19T02:11:30.197880+05:30'
+published_at: '2026-12-18T20:06:47Z'
 tags:
 - agents
 - github-repo
 - rag
 - unknown
-stars: 131
+stars: 133
 language: Unknown
 status: active
 license: CC-BY-4.0
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-10-29T18:14:11Z'
 pushed_at: '2026-10-30T12:25:25Z'
 resource_id: github:pwnedlabs/ai-security-labs
-first_seen: '2026-12-18T11:10:03.277244+05:30'
-last_seen: '2026-12-18T11:10:03.277244+05:30'
-last_checked: '2026-12-18T11:10:03.277244+05:30'
+first_seen: '2026-12-19T02:11:30.197880+05:30'
+last_seen: '2026-12-19T02:11:30.197880+05:30'
+last_checked: '2026-12-19T02:11:30.197880+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides hands-on security training, labs, and courses specifically designed for LLMs, RAG pipelines, and autonomous AI agents.
-* Focuses on practical AI red-teaming methodologies, including prompt injection and vulnerability mitigation aligned with the OWASP LLM Top 10.
-* Serves as an curated repository of specialized security tooling and resources for testing artificial intelligence architectures.
+* Provides hands-on labs, tools, and educational courses focused on LLM, RAG, and AI agent security architectures.
+* Addresses core vulnerability classes including prompt injection and threats mapped to the OWASP LLM Top 10.
+* Serves as an applied resource and curated list for AI red teaming and defensive security practices.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: pwnedlabs
-- Stars: 131
+- Stars: 133
 - Forks: 28
 - Language: Unknown
 - Topics: ai-agents, ai-red-teaming, ai-security, awesome-list, llm-security, owasp-llm-top-10, prompt-injection, rag, red-team
-- Last Updated: 2026-12-16T12:20:11Z
+- Last Updated: 2026-12-18T20:06:47Z
 - License: CC-BY-4.0
 - Archived: No
 - Created At: 2026-10-29T18:14:11Z

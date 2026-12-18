@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/hllqkb/Spring-AI-Ailibaba-Best-Practices
-collected_at: '2026-12-18T11:09:38.328944+05:30'
+collected_at: '2026-12-19T02:11:05.132264+05:30'
 published_at: '2026-11-18T16:08:31Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-04-17T11:50:47Z'
 pushed_at: '2025-09-07T10:50:31Z'
 resource_id: github:hllqkb/spring-ai-ailibaba-best-practices
-first_seen: '2026-12-18T11:09:38.328944+05:30'
-last_seen: '2026-12-18T11:09:38.328944+05:30'
-last_checked: '2026-12-18T11:09:38.328944+05:30'
+first_seen: '2026-12-19T02:11:05.132264+05:30'
+last_seen: '2026-12-19T02:11:05.132264+05:30'
+last_checked: '2026-12-19T02:11:05.132264+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an enterprise-grade AI Q&A system leveraging Spring AI and Alibaba Cloud, featuring Server-Sent Events (SSE) streaming for real-time response generation.
-* Integrates advanced retrieval-augmented generation (RAG) pipelines combining vector databases with knowledge graphs for enhanced context retrieval.
-* Supports complex agentic workflows including Function Calling, multi-turn historical message management, multimodal image understanding, and text-to-image generation.
+* Implements a personal knowledge base Q&A system leveraging Spring AI Alibaba with SSE (Server-Sent Events) streaming, history management, and multi-modal capabilities including image generation and understanding.
+* Integrates advanced retrieval-augmented generation (RAG) paradigms by combining vector databases with knowledge graph structures to improve context precision.
+* Extends LLM capabilities using function calling and agentic workflows for autonomous task execution and dynamic tool orchestration.
 
 ## Why It Matters
 

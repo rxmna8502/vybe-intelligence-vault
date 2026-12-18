@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/rag-from-scratch
-collected_at: '2026-12-18T11:08:58.250752+05:30'
-published_at: '2026-12-13T06:52:29Z'
+collected_at: '2026-12-19T02:10:25.118847+05:30'
+published_at: '2026-12-18T12:26:26Z'
 tags:
 - agents
 - github-repo
@@ -13,7 +13,7 @@ tags:
 - meta-ai
 - models
 - rag
-stars: 1675
+stars: 1676
 language: JavaScript
 status: active
 license: MIT
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-10-27T16:19:58Z'
 pushed_at: '2026-03-11T11:44:33Z'
 resource_id: github:pguso/rag-from-scratch
-first_seen: '2026-12-18T11:08:58.250752+05:30'
-last_seen: '2026-12-18T11:08:58.250752+05:30'
-last_checked: '2026-12-18T11:08:58.250752+05:30'
+first_seen: '2026-12-19T02:10:25.118847+05:30'
+last_seen: '2026-12-19T02:10:25.118847+05:30'
+last_checked: '2026-12-19T02:10:25.118847+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a complete Retrieval-Augmented Generation (RAG) pipeline natively in Node.js from scratch, avoiding high-level abstractions and black-box frameworks.
-* Utilizes `node-llama-cpp` to execute local Large Language Models and embedding generation entirely on local hardware.
-* Covers core components including vector search mechanics, custom embedding spaces, and context-augmented prompt generation for AI agents.
+* Implements a fully transparent Retrieval-Augmented Generation (RAG) pipeline from scratch in JavaScript without relying on opaque black-box frameworks.
+* Integrates local Large Language Models and embedding generation natively using `node-llama-cpp` within a Node.js environment.
+* Demonstrates core RAG mechanics including vector search algorithms, precise context retrieval, and context-augmented generation for AI agents.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: pguso
-- Stars: 1675
+- Stars: 1676
 - Forks: 199
 - Language: JavaScript
 - Topics: agents, ai-agents, educational, llm, node-llama-cpp, nodejs, rag, rag-chatbot, rag-pipeline, tutorial
-- Last Updated: 2026-12-13T06:52:29Z
+- Last Updated: 2026-12-18T12:26:26Z
 - License: MIT
 - Archived: No
 - Created At: 2025-10-27T16:19:58Z

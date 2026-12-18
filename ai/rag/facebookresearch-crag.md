@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-18T11:09:53.356791+05:30'
+collected_at: '2026-12-19T02:11:20.192080+05:30'
 published_at: '2026-12-17T09:05:12Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-18T11:09:53.356791+05:30'
-last_seen: '2026-12-18T11:09:53.356791+05:30'
-last_checked: '2026-12-18T11:09:53.356791+05:30'
+first_seen: '2026-12-19T02:11:20.192080+05:30'
+last_seen: '2026-12-19T02:11:20.192080+05:30'
+last_checked: '2026-12-19T02:11:20.192080+05:30'
 health_score: 100
 ---
 
@@ -30,8 +30,7 @@ health_score: 100
 ## Summary
 
 * Provides a comprehensive evaluation benchmark specifically designed for Retrieval-Augmented Generation (RAG) systems.
-* Incorporates diverse, knowledge-intensive tasks and realistic web search simulation to test retrieval robustness and factual accuracy.
-* Utilizes Jupyter Notebooks for interactive benchmark execution, analysis, and metric evaluation.
+* Incorporates diverse and realistic knowledge-intensive tasks to rigorously
 
 ## Why It Matters
 

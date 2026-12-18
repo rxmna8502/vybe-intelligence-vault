@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-18T11:09:33.332503+05:30'
+collected_at: '2026-12-19T02:11:00.148243+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
+- benchmark
 - github-repo
 - python
 - rag
@@ -17,9 +18,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-18T11:09:33.332503+05:30'
-last_seen: '2026-12-18T11:09:33.332503+05:30'
-last_checked: '2026-12-18T11:09:33.332503+05:30'
+first_seen: '2026-12-19T02:11:00.148243+05:30'
+last_seen: '2026-12-19T02:11:00.148243+05:30'
+last_checked: '2026-12-19T02:11:00.148243+05:30'
 health_score: 100
 ---
 
@@ -27,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) optimization pipelines using Python to enhance context relevancy and reduce hallucination rates.
-* Incorporates chunking strategies, embedding model selection, and hybrid search mechanisms (dense and sparse retrievers) for improved recall.
-* Utilizes reranking architectures and post-processing filters to refine retrieved context prior to LLM generation.
+* Implements advanced Retrieval-Augmented Generation (RAG) methodologies, optimization pipelines, and evaluation metrics using Python.
+* Focuses on best practices for chunking strategies, embedding models, vector database indexing, and hybrid search configurations.
+* Provides modular codebase architecture for mitigating hallucination, optimizing context windows, and reranking retrieved passages.
 
 ## Why It Matters
 

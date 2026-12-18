@@ -4,13 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TheAgentCompany/TheAgentCompany
-collected_at: '2026-12-18T02:17:44.543034+05:30'
+collected_at: '2026-12-19T02:13:00.219905+05:30'
 published_at: '2026-12-17T13:56:46Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - python
+- workflows
 stars: 841
 language: Python
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-03-11T09:08:11Z'
 pushed_at: '2025-11-17T20:31:16Z'
 resource_id: github:theagentcompany/theagentcompany
-first_seen: '2026-12-18T02:17:44.543034+05:30'
-last_seen: '2026-12-18T02:17:44.543034+05:30'
-last_checked: '2026-12-18T02:17:44.543034+05:30'
+first_seen: '2026-12-19T02:13:00.219905+05:30'
+last_seen: '2026-12-19T02:13:00.219905+05:30'
+last_checked: '2026-12-19T02:13:00.219905+05:30'
 health_score: 100
 ---
 
@@ -29,8 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates autonomous AI agents within a fully simulated, multi-department software company environment.
-* Implements realistic software engineering, IT
+* Evaluates AI agents within a fully functional, simulated software company environment featuring realistic workplace infrastructure.
+* Benchmarks LLM performance across complex, multi-step software engineering and organizational workflows using Python-based tooling.
+* Provides standardized task execution frameworks to measure autonomous agent capabilities in enterprise-grade scenarios.
 
 ## Why It Matters
 
