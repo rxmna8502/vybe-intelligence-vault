@@ -1,75 +1,61 @@
 ---
-title: xchang1121/pi
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-19
-tech_stack:
-- TypeScript
-- Rust
-- Linux Namespaces
-- Landlock
-- Seccomp
-- Git
-- FUSE
-- Node.js
-- npm
-quality_score: 8
-rag_relevance: 9
-deployment_complexity: High
-tags:
-- speculative execution
-- tool orchestration
-- isolation policies
-- AI agent framework
-- process sandboxing
-source: https://github.com/xchang1121/pi
-stars: 0
-language: TypeScript
-last_updated: '2026-09-01T15:53:54Z'
-discovered_at: '2026-09-01T15:54:40Z'
-evaluated_by: mistral-small-latest
+title: "sky-valley/pi"
+content_type: "repo"
+engine: "v2"
+category: "Agent Framework"
+tech_stack: ["Go", "LLM API Integration", "SSE (Server-Sent Events)", "JSON-Schema", "Concurrency (goroutines, channels)", "HTTP", "Model Catalog", "Agent Loop", "Coding Tools"]
+quality_score: 9
+rag_relevance: 8
+deployment_complexity: "Medium"
+tags: ["Go-native", "Multi-provider LLM", "Agent Loop", "Coding Agent", "Streaming Protocol"]
+source: "https://github.com/sky-valley/pi"
+stars: 10
+language: "Go"
+last_updated: "2026-07-17T10:44:48Z"
+discovered_at: "2026-07-17T10:46:21Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-This repository provides a standalone speculative execution layer for the Pi AI agent framework, enabling tool call prediction and safe execution routing without modifying Pi's core. It introduces Drafter and PatternAware for planning, canonicalizes actions for validation, and enforces strict isolation policies via execution worlds and effect transactions.
+A pure-Go port of the `@earendil-works/pi` agent harness and coding agent, providing a unified multi-provider LLM API, agent loop, and CLI for Go-native AI applications without Node.js dependencies. It mirrors the original pi architecture with idiomatic Go implementations of streaming protocols, tool contracts, and coding agent features.
 
 ## Key Features
-- Predictive tool execution with Drafter and PatternAware for planning future actions
-- Strict isolation via layered execution worlds (runtime_sandbox, resource_snapshot, workspace_branch, Actor fallback)
-- Canonical action identity (K(a)) for validation and lossless projection of tool semantics
-- Provenance certificates for dynamic dependency validation and reuse of results
-- Platform-aware policy enforcement with automatic fallback to safer routes on unsupported systems
+- Unified multi-provider LLM API with Anthropic, OpenAI, Google, and others
+- Idiomatic Go implementation of pi's agent loop and tool execution
+- Built-in coding agent with tools like read, write, edit, bash, ls, find, and grep
+- Session persistence and context file integration (AGENTS.md/CLAUDE.md)
+- Structured SDK for embedding in Go applications with streaming and tool customization
 
 ## Why It Matters for RAG Builders
-It enables AI agents to safely predict and execute tool calls with rigorous isolation and provenance tracking, reducing latency and improving reliability in RAG pipelines.
+It enables Go-centric AI engineering teams to leverage a mature agent framework without Node.js dependencies, simplifying integration into Go-based RAG and AI stacks.
 
 ## Tech Stack Deep Dive
-### TypeScript
-Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Go
+Automated review identified **Go** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Rust
-Automated review identified **Rust** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### LLM API Integration
+Automated review identified **LLM API Integration** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Linux Namespaces
-Automated review identified **Linux Namespaces** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### SSE (Server-Sent Events)
+Automated review identified **SSE (Server-Sent Events)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Landlock
-Automated review identified **Landlock** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### JSON-Schema
+Automated review identified **JSON-Schema** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Seccomp
-Automated review identified **Seccomp** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Concurrency (goroutines, channels)
+Automated review identified **Concurrency (goroutines, channels)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Git
-Automated review identified **Git** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### HTTP
+Automated review identified **HTTP** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### FUSE
-Automated review identified **FUSE** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Model Catalog
+Automated review identified **Model Catalog** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Node.js
-Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Agent Loop
+Automated review identified **Agent Loop** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### npm
-Automated review identified **npm** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Coding Tools
+Automated review identified **Coding Tools** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

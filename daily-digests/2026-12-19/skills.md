@@ -1,59 +1,55 @@
 ---
-title: AgentHouse-org/skills
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-19
-tech_stack:
-- YAML
-- Markdown
-- GitHub Actions
-- Node.js
-- Python
-quality_score: 8
-rag_relevance: 7
-deployment_complexity: Low
-tags:
-- AI agent skills
-- SKILL.md
-- reusable templates
-- business workflows
-- agent orchestration
-source: https://github.com/AgentHouse-org/skills
-stars: 0
-language: Python
-last_updated: '2026-08-07T14:14:52Z'
-discovered_at: '2026-08-07T14:18:58Z'
-evaluated_by: mistral-small-latest
+title: "modelstudioai/skills"
+content_type: "repo"
+engine: "v2"
+category: "Agent Framework"
+tech_stack: ["Node.js", "Python", "Bailian CLI", "Alibaba Cloud APIs", "MCP (Model Context Protocol)", "React", "TypeScript"]
+quality_score: 9
+rag_relevance: 8
+deployment_complexity: "Medium"
+tags: ["AI agents", "skill management", "curated skills", "multimodal", "Bailian platform"]
+source: "https://github.com/modelstudioai/skills"
+stars: 46
+language: "Python"
+last_updated: "2026-08-03T20:27:50Z"
+discovered_at: "2026-08-03T20:28:30Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-AgentHouse Skills is an open-source collection of reusable, structured skills for AI agents that perform professional tasks like sales qualification, innovation capacity building, and role profiling. Each skill includes instructions, templates, and examples for consistent agent execution.
+A curated collection of AI Agent Skills for Aliyun Model Studio (DashScope) platform, offering both first-party and third-party skills to extend AI agent capabilities. It includes tools for documentation, model recommendation, financial analysis, video production, and interactive fiction, all designed to integrate seamlessly with the Bailian CLI ecosystem.
 
 ## Key Features
-- Pre-built, modular skills for AI agents with structured instructions and examples
-- Supports CLI-based installation and ZIP-based deployment for compatibility with SKILL.md-based agents
-- Automated release pipeline with versioned skill packages and checksums
-- Covers diverse domains like sales, governance, innovation, and organization design
-- Designed for interoperability with tools like Claude Code, Cursor, and Gemini CLI
+- Pre-built and curated AI agent skills for rapid deployment
+- Supports both first-party (ModelStudio team) and third-party (community) skills
+- Integrates with Aliyun Model Studio (DashScope) for multimodal and RAG capabilities
+- Modular and composable skill architecture for flexible agent customization
+- Includes tools for documentation, financial analysis, video production, and interactive fiction
 
 ## Why It Matters for RAG Builders
-It provides a standardized, reusable framework for AI agents to perform complex business tasks efficiently, reducing development overhead and ensuring consistency in agent outputs.
+It provides a centralized, verified repository of AI agent skills that accelerates the development and deployment of RAG and multimodal AI systems on the Aliyun platform.
 
 ## Tech Stack Deep Dive
-### YAML
-Automated review identified **YAML** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Markdown
-Automated review identified **Markdown** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### GitHub Actions
-Automated review identified **GitHub Actions** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
 ### Node.js
 Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### Python
 Automated review identified **Python** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Bailian CLI
+Automated review identified **Bailian CLI** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Alibaba Cloud APIs
+Automated review identified **Alibaba Cloud APIs** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### MCP (Model Context Protocol)
+Automated review identified **MCP (Model Context Protocol)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### React
+Automated review identified **React** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### TypeScript
+Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

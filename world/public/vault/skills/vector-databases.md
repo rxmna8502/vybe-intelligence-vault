@@ -20,11 +20,11 @@ Vector databases form the retrieval core of semantic search, recommendation engi
 <!-- GENERATED:CURRENT_SIGNAL_START -->
 Active signals: 15069 resources matched in the intelligence vault.
 Recently detected signals:
-- [adongwanai/AgentGuide](../ai/rag/adongwanai-agentguide.md) (Source: Unknown Source) - Collected 2026-12-19
-- [The-Swarm-Corporation/Multi-Agent-RAG-Template](../ai/rag/the-swarm-corporation-multi-agent-rag-template.md) (Source: Unknown Source) - Collected 2026-12-19
-- [infranodus/crewai-infranodus-templates](../ai/rag/infranodus-crewai-infranodus-templates.md) (Source: Unknown Source) - Collected 2026-12-19
-- [datarobot-community/datarobot-agent-templates](../ai/rag/datarobot-community-datarobot-agent-templates.md) (Source: Unknown Source) - Collected 2026-12-19
-- [emarco177/langgraph-course](../ai/rag/emarco177-langgraph-course.md) (Source: Unknown Source) - Collected 2026-12-19
+- [run-llama/ParseBench](../ai/rag/run-llama-parsebench.md) (Source: Unknown Source) - Collected 2026-12-19
+- [oracle-devrel/oracle-ai-developer-hub](../ai/rag/oracle-devrel-oracle-ai-developer-hub.md) (Source: Unknown Source) - Collected 2026-12-19
+- [mongodb-developer/GenAI-Showcase](../ai/rag/mongodb-developer-genai-showcase.md) (Source: Unknown Source) - Collected 2026-12-19
+- [WenyuChiou/awesome-agentic-ai-zh](../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) (Source: Unknown Source) - Collected 2026-12-19
+- [vercel-labs/coding-agent-template](../ai/rag/vercel-labs-coding-agent-template.md) (Source: Unknown Source) - Collected 2026-12-19
 <!-- GENERATED:CURRENT_SIGNAL_END -->
 
 ## Best Repositories
@@ -33,7 +33,7 @@ Recently detected signals:
 ### 1. [pinecone-io/examples](../ai/rag/pinecone-io-examples.md) ([GitHub](https://github.com/pinecone-io/examples))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides hands-on Jupyter Notebook implementations for integrating and querying vector embeddings using the Pinecone vector database.
+- Description: * Provides programmatic Jupyter Notebook tutorials demonstrating vector database operations, semantic search, and RAG pipelines using the Pinecone Python client.
 
 ### 2. [The-Swarm-Corporation/Multi-Agent-RAG-Template](../ai/rag/the-swarm-corporation-multi-agent-rag-template.md) ([GitHub](https://github.com/the-swarm-corporation/multi-agent-rag-template))
 - Stars: 0
@@ -88,7 +88,7 @@ Recently detected signals:
 ### 12. [vstorm-co/full-stack-ai-agent-template](../ai/rag/vstorm-co-full-stack-ai-agent-template.md) ([GitHub](https://github.com/vstorm-co/full-stack-ai-agent-template))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements a full-stack architecture combining a FastAPI Python backend with a Next.js TypeScript frontend, featuring native WebSocket streaming and built-in authentication.
+- Description: * Integrates a FastAPI backend with a Next.js frontend, featuring pre-configured authentication, PostgreSQL persistence, and WebSocket-based streaming.
 
 ### 13. [weaviate/weaviate](../ai/rag/weaviate-weaviate.md) ([GitHub](https://github.com/weaviate/weaviate))
 - Stars: 0
@@ -110,95 +110,95 @@ Recently detected signals:
 - Language: Unknown
 - Description: * Implements an autonomous AI-driven software development factory framework utilizing TypeScript and Vercel infrastructure.
 
-### 17. [freddy-schuetz/n8n-claw](../ai/rag/freddy-schuetz-n8n-claw.md) ([GitHub](https://github.com/freddy-schuetz/n8n-claw))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements an autonomous AI agent framework natively within n8n, utilizing adaptive RAG-powered memory and Supabase for persistent context.
-
-### 18. [NirDiamant/agents-towards-production](../ai/rag/nirdiamant-agents-towards-production.md) ([GitHub](https://github.com/nirdiamant/agents-towards-production))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides code-first tutorials and architectural patterns for transitioning generative AI agents from prototypes to enterprise-grade production deployments.
-
-### 19. [ritik-prog/n8n-automation-templates-5000](../ai/rag/ritik-prog-n8n-automation-templates-5000.md) ([GitHub](https://github.com/ritik-prog/n8n-automation-templates-5000))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides a curated collection of 5,000+ production-ready n8n workflow templates covering enterprise domains including AI, CRM, finance, e-commerce, and marketing.
-
-### 20. [langchain-ai/rag-research-agent-template](../ai/rag/langchain-ai-rag-research-agent-template.md) ([GitHub](https://github.com/langchain-ai/rag-research-agent-template))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture utilizing LangChain for automated information retrieval and synthesis.
-
-### 21. [lancedb/vectordb-recipes](../ai/rag/lancedb-vectordb-recipes.md) ([GitHub](https://github.com/lancedb/vectordb-recipes))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides Jupyter Notebook examples and architectural tutorials implementing retrieval-augmented generation (RAG) and multimodal AI pipelines using vector search and large language models.
-
-### 22. [datarobot-community/datarobot-agent-templates](../ai/rag/datarobot-community-datarobot-agent-templates.md) ([GitHub](https://github.com/datarobot-community/datarobot-agent-templates))
+### 17. [datarobot-community/datarobot-agent-templates](../ai/rag/datarobot-community-datarobot-agent-templates.md) ([GitHub](https://github.com/datarobot-community/datarobot-agent-templates))
 - Stars: 0
 - Language: Unknown
 - Description: * Provides integration templates for building agentic AI workflows leveraging DataRobot alongside frameworks like CrewAI, LangGraph, and LlamaIndex.
 
-### 23. [enescingoz/awesome-n8n-templates](../ai/rag/enescingoz-awesome-n8n-templates.md) ([GitHub](https://github.com/enescingoz/awesome-n8n-templates))
+### 18. [freddy-schuetz/n8n-claw](../ai/rag/freddy-schuetz-n8n-claw.md) ([GitHub](https://github.com/freddy-schuetz/n8n-claw))
 - Stars: 0
 - Language: Unknown
-- Description: * Curated open-source collection of over 280 production-ready n8n workflow automation templates spanning enterprise integrations and communication platforms.
+- Description: * Implements an autonomous AI agent framework natively within n8n, utilizing adaptive RAG-powered memory and Supabase for persistent context.
 
-### 24. [NVIDIA/workbench-example-agentic-rag](../ai/rag/nvidia-workbench-example-agentic-rag.md) ([GitHub](https://github.com/nvidia/workbench-example-agentic-rag))
+### 19. [NirDiamant/GenAI_Agents](../ai/rag/nirdiamant-genai-agents.md) ([GitHub](https://github.com/nirdiamant/genai_agents))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements an Agentic Retrieval-Augmented Generation (RAG) pipeline designed for deployment within the NVIDIA AI Workbench environment.
+- Description: * Provides over 50 programmatic tutorials and implementations covering generative AI agent architectures, ranging from basic conversational models to advanced multi-agent systems.
 
-### 25. [weaviate/Verba](../ai/rag/weaviate-verba.md) ([GitHub](https://github.com/weaviate/verba))
+### 20. [langchain-ai/rag-research-agent-template](../ai/rag/langchain-ai-rag-research-agent-template.md) ([GitHub](https://github.com/langchain-ai/rag-research-agent-template))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture using LangChain for automated research workflows.
+
+### 21. [NVIDIA/workbench-example-agentic-rag](../ai/rag/nvidia-workbench-example-agentic-rag.md) ([GitHub](https://github.com/nvidia/workbench-example-agentic-rag))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements an Agentic Retrieval-Augmented Generation (RAG) architecture natively containerized within the NVIDIA AI Workbench development environment.
+
+### 22. [NirDiamant/agents-towards-production](../ai/rag/nirdiamant-agents-towards-production.md) ([GitHub](https://github.com/nirdiamant/agents-towards-production))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides code-first tutorials and architectural patterns for transitioning generative AI agents from prototype stages to enterprise-grade production environments.
+
+### 23. [weaviate/Verba](../ai/rag/weaviate-verba.md) ([GitHub](https://github.com/weaviate/verba))
 - Stars: 0
 - Language: Unknown
 - Description: - **RAG Implementation**: Verba is a Retrieval Augmented Generation (RAG) chatbot leveraging Weaviate as its vector database and retrieval engine, enabling dynamic, context-aware responses by combi...
 
-### 26. [NirDiamant/RAG_Techniques](../ai/rag/nirdiamant-rag-techniques.md) ([GitHub](https://github.com/nirdiamant/rag_techniques))
+### 24. [NirDiamant/RAG_Techniques](../ai/rag/nirdiamant-rag-techniques.md) ([GitHub](https://github.com/nirdiamant/rag_techniques))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements comprehensive Jupyter Notebook tutorials covering state-of-the-art advanced Retrieval-Augmented Generation (RAG) paradigms, including agentic workflows and multi-vector search.
+- Description: * Implements advanced Retrieval-Augmented Generation (RAG) architectures including agentic workflows, semantic search, and multi-step reasoning pipelines via executable Jupyter notebooks.
 
-### 27. [fetchai/innovation-lab-examples](../ai/rag/fetchai-innovation-lab-examples.md) ([GitHub](https://github.com/fetchai/innovation-lab-examples))
+### 25. [fetchai/innovation-lab-examples](../ai/rag/fetchai-innovation-lab-examples.md) ([GitHub](https://github.com/fetchai/innovation-lab-examples))
 - Stars: 0
 - Language: Unknown
 - Description: - **Comprehensive AI Agent Examples**: Repository contains 80+ production-ready Python examples demonstrating autonomous agents, multi-agent systems, and agentic AI workflows using frameworks like ...
 
-### 28. [NirDiamant/GenAI_Agents](../ai/rag/nirdiamant-genai-agents.md) ([GitHub](https://github.com/nirdiamant/genai_agents))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides over 50 programmatic tutorials and implementations covering generative AI agent architectures, ranging from basic conversational interfaces to advanced multi-agent systems.
-
-### 29. [vercel-labs/workflow-builder-template](../ai/rag/vercel-labs-workflow-builder-template.md) ([GitHub](https://github.com/vercel-labs/workflow-builder-template))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a visual node-based editor interface specifically designed for orchestrating complex AI agent pipelines and multi-step automation workflows.
-
-### 30. [WenyuChiou/awesome-agentic-ai-zh](../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) ([GitHub](https://github.com/wenyuchiou/awesome-agentic-ai-zh))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides a comprehensive, trilingual (Traditional Chinese, English, Simplified Chinese) learning roadmap spanning foundational LLMs to advanced multi-agent systems.
-
-### 31. [vercel-labs/coding-agent-template](../ai/rag/vercel-labs-coding-agent-template.md) ([GitHub](https://github.com/vercel-labs/coding-agent-template))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a multi-agent AI coding architecture designed for autonomous software generation and execution.
-
-### 32. [Phala-Network/ai-agent-template-openai](../ai/rag/phala-network-ai-agent-template-openai.md) ([GitHub](https://github.com/phala-network/ai-agent-template-openai))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a TypeScript-based smart contract template for integrating OpenAI LLMs within the Phala Network decentralized infrastructure.
-
-### 33. [infranodus/crewai-infranodus-templates](../ai/rag/infranodus-crewai-infranodus-templates.md) ([GitHub](https://github.com/infranodus/crewai-infranodus-templates))
+### 26. [infranodus/crewai-infranodus-templates](../ai/rag/infranodus-crewai-infranodus-templates.md) ([GitHub](https://github.com/infranodus/crewai-infranodus-templates))
 - Stars: 0
 - Language: Unknown
 - Description: * Integrates CrewAI agent workflows with the InfraNodus API to construct and manipulate dynamic knowledge graphs.
 
-### 34. [oracle-devrel/oracle-ai-developer-hub](../ai/rag/oracle-devrel-oracle-ai-developer-hub.md) ([GitHub](https://github.com/oracle-devrel/oracle-ai-developer-hub))
+### 27. [vercel-labs/workflow-builder-template](../ai/rag/vercel-labs-workflow-builder-template.md) ([GitHub](https://github.com/vercel-labs/workflow-builder-template))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides reference applications, notebooks, and workshops implementing Retrieval-Augmented Generation (RAG) and vector/hybrid search architectures on Oracle AI Database and OCI Generative AI.
+- Description: * Implements a visual node-based editor interface specifically designed for orchestrating complex AI agent pipelines and multi-step automation workflows.
+
+### 28. [Phala-Network/ai-agent-template-openai](../ai/rag/phala-network-ai-agent-template-openai.md) ([GitHub](https://github.com/phala-network/ai-agent-template-openai))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements a TypeScript-based smart contract template for integrating OpenAI LLMs within the Phala Network decentralized infrastructure.
+
+### 29. [mongodb-developer/GenAI-Showcase](../ai/rag/mongodb-developer-genai-showcase.md) ([GitHub](https://github.com/mongodb-developer/genai-showcase))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides comprehensive Python and Jupyter Notebook implementations for Retrieval-Augmented Generation (RAG) pipelines and autonomous AI agents leveraging MongoDB Atlas.
+
+### 30. [WenyuChiou/awesome-agentic-ai-zh](../ai/rag/wenyuchiou-awesome-agentic-ai-zh.md) ([GitHub](https://github.com/wenyuchiou/awesome-agentic-ai-zh))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides a comprehensive, trilingual learning roadmap covering Agentic AI from foundational Large Language Model (LLM) concepts to advanced multi-agent systems.
+
+### 31. [enescingoz/awesome-n8n-templates](../ai/rag/enescingoz-awesome-n8n-templates.md) ([GitHub](https://github.com/enescingoz/awesome-n8n-templates))
+- Stars: 0
+- Language: Unknown
+- Description: * Curated open-source repository featuring over 280 production-ready n8n workflow automation templates spanning enterprise integrations, AI agents, and DevOps pipelines.
+
+### 32. [vercel-labs/coding-agent-template](../ai/rag/vercel-labs-coding-agent-template.md) ([GitHub](https://github.com/vercel-labs/coding-agent-template))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements a multi-agent AI coding platform architecture utilizing TypeScript.
+
+### 33. [MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials](../ai/rag/marktechpost-ai-media-inc-ai-agents-projects-tutorials.md) ([GitHub](https://github.com/marktechpost-ai-media-inc/ai-agents-projects-tutorials))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements multi-agent architectural paradigms featuring decoupled reasoning loops, persistent memory systems, and dynamic task planning capabilities.
+
+### 34. [TatarinBlack/ai-runtime-security-sandbox](../ai/rag/tatarinblack-ai-runtime-security-sandbox.md) ([GitHub](https://github.com/tatarinblack/ai-runtime-security-sandbox))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements a live RAG chatbot security sandbox to demonstrate vulnerabilities including prompt injection, tool abuse, and excessive agency.
 
 ### 35. [zilliztech/milvus-backup](../ai/rag/zilliztech-milvus-backup.md) ([GitHub](https://github.com/zilliztech/milvus-backup))
 - Stars: 0
@@ -215,10 +215,10 @@ Recently detected signals:
 - Language: Unknown
 - Description: - **Purpose**: Extends PostgreSQL with vector similarity search capabilities via approximate nearest neighbor (ANN) algorithms, enabling efficient similarity queries on high-dimensional vectors.
 
-### 38. [mongodb-developer/GenAI-Showcase](../ai/rag/mongodb-developer-genai-showcase.md) ([GitHub](https://github.com/mongodb-developer/genai-showcase))
+### 38. [topoteretes/awesome-ai-memory](../ai/rag/topoteretes-awesome-ai-memory.md) ([GitHub](https://github.com/topoteretes/awesome-ai-memory))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements comprehensive sample applications and reference architectures leveraging MongoDB Atlas for Generative AI workloads.
+- Description: * Curated collection of open-source projects, frameworks, and libraries dedicated to AI agent memory management and persistence architectures.
 
 ### 39. [vercel-labs/knowledge-agent-template](../ai/rag/vercel-labs-knowledge-agent-template.md) ([GitHub](https://github.com/vercel-labs/knowledge-agent-template))
 - Stars: 0
@@ -230,55 +230,55 @@ Recently detected signals:
 - Language: Unknown
 - Description: * Provides an open-source AI workflow automation framework and no-code alternative built in TypeScript, supporting autonomous AI agents and complex orchestration pipelines.
 
-### 41. [TencentCloudADP/youtu-graphrag](../ai/rag/tencentcloudadp-youtu-graphrag.md) ([GitHub](https://github.com/tencentcloudadp/youtu-graphrag))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements a vertically unified agentic framework designed for graph-based Retrieval-Augmented Generation (GraphRAG) to handle complex reasoning tasks.
-
-### 42. [didilili/ai-agents-from-zero](../ai/rag/didilili-ai-agents-from-zero.md) ([GitHub](https://github.com/didilili/ai-agents-from-zero))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides a comprehensive, production-oriented curriculum for mastering AI agents, covering foundational concepts to enterprise-grade deployment, LLM fine-tuning, and RAG architectures.
-
-### 43. [towardsai/ragbook-notebooks](../ai/rag/towardsai-ragbook-notebooks.md) ([GitHub](https://github.com/towardsai/ragbook-notebooks))
-- Stars: 0
-- Language: Unknown
-- Description: * Provides production-grade Jupyter Notebook implementations accompanying the "Building LLMs for Production" book by Towards AI.
-
-### 44. [weaviate/weaviate-python-client](../ai/rag/weaviate-weaviate-python-client.md) ([GitHub](https://github.com/weaviate/weaviate-python-client))
+### 41. [weaviate/weaviate-python-client](../ai/rag/weaviate-weaviate-python-client.md) ([GitHub](https://github.com/weaviate/weaviate-python-client))
 - Stars: 0
 - Language: Unknown
 - Description: - **Python-native client** for seamless interaction with Weaviate, a vector search database.
 
-### 45. [DavidZWZ/Awesome-Deep-Research](../ai/rag/davidzwz-awesome-deep-research.md) ([GitHub](https://github.com/davidzwz/awesome-deep-research))
+### 42. [google-gemini/gemini-fullstack-langgraph-quickstart](../ai/rag/google-gemini-gemini-fullstack-langgraph-quickstart.md) ([GitHub](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart))
 - Stars: 0
 - Language: Unknown
-- Description: * Curates a comprehensive repository of resources focused on agentic deep research systems and autonomous knowledge-finding models (KnowFM).
+- Description: * Implements full-stack agent architectures leveraging Gemini 2.5 and LangGraph for complex, stateful LLM workflows.
 
-### 46. [apecloud/ApeRAG](../ai/rag/apecloud-aperag.md) ([GitHub](https://github.com/apecloud/aperag))
-- Stars: 0
-- Language: Unknown
-- Description: * Implements production-grade GraphRAG leveraging multi-modal document indexing and hybrid search capabilities for enterprise knowledge bases.
-
-### 47. [bojieli/ai-agent-book](../ai/rag/bojieli-ai-agent-book.md) ([GitHub](https://github.com/bojieli/ai-agent-book))
+### 43. [bojieli/ai-agent-book](../ai/rag/bojieli-ai-agent-book.md) ([GitHub](https://github.com/bojieli/ai-agent-book))
 - Stars: 0
 - Language: Unknown
 - Description: * Open-source comprehensive repository for the book *Deep Understanding of AI Agents: Design Principles and Engineering Practice* by Bojie Li, containing full text, compiled PDFs, and chapter-by-ch...
 
-### 48. [TatarinBlack/ai-runtime-security-sandbox](../ai/rag/tatarinblack-ai-runtime-security-sandbox.md) ([GitHub](https://github.com/tatarinblack/ai-runtime-security-sandbox))
+### 44. [eosphoros-ai/DB-GPT](../ai/rag/eosphoros-ai-db-gpt.md) ([GitHub](https://github.com/eosphoros-ai/db-gpt))
 - Stars: 0
 - Language: Unknown
-- Description: * Implements a live RAG chatbot security sandbox demonstrating vulnerabilities including prompt injection, tool abuse, and excessive agency.
+- Description: * Provides an open-source framework for building secure, controlled data agents powered by large language models and private Retrieval-Augmented Generation (RAG).
 
-### 49. [ConardLi/garden-skills](../ai/rag/conardli-garden-skills.md) ([GitHub](https://github.com/conardli/garden-skills))
+### 45. [ajac-zero/example-rag-app](../ai/rag/ajac-zero-example-rag-app.md) ([GitHub](https://github.com/ajac-zero/example-rag-app))
 - Stars: 0
 - Language: Unknown
-- Description: * Integrates a comprehensive, modular collection of agentic skills optimized for large language models including Claude and GPT architectures.
+- Description: * Implements an open-source Retrieval-Augmented Generation (RAG) architecture in TypeScript featuring complete type-checking and 100% test coverage.
 
-### 50. [eosphoros-ai/DB-GPT](../ai/rag/eosphoros-ai-db-gpt.md) ([GitHub](https://github.com/eosphoros-ai/db-gpt))
+### 46. [didilili/ai-agents-from-zero](../ai/rag/didilili-ai-agents-from-zero.md) ([GitHub](https://github.com/didilili/ai-agents-from-zero))
 - Stars: 0
 - Language: Unknown
-- Description: * Provides an open-source framework for building controlled data agents leveraging Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG).
+- Description: * Provides a comprehensive, enterprise-grade learning path and practical tutorial for AI Agent development, targeting large model application engineering roles.
+
+### 47. [Azure/agent-innovator-lab](../ai/rag/azure-agent-innovator-lab.md) ([GitHub](https://github.com/azure/agent-innovator-lab))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements architectural patterns and best practices for building, evaluating, and deploying production-grade AI agents on Microsoft Azure.
+
+### 48. [lancedb/vectordb-recipes](../ai/rag/lancedb-vectordb-recipes.md) ([GitHub](https://github.com/lancedb/vectordb-recipes))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides Jupyter Notebook implementations and end-to-end tutorials for Retrieval-Augmented Generation (RAG), autonomous agents, and deep learning workflows.
+
+### 49. [jamwithai/production-agentic-rag-course](../ai/rag/jamwithai-production-agentic-rag-course.md) ([GitHub](https://github.com/jamwithai/production-agentic-rag-course))
+- Stars: 0
+- Language: Unknown
+- Description: * Implements advanced agentic Retrieval-Augmented Generation (RAG) architectures designed specifically for production-grade environments using Python.
+
+### 50. [patchy631/ai-engineering-hub](../ai/rag/patchy631-ai-engineering-hub.md) ([GitHub](https://github.com/patchy631/ai-engineering-hub))
+- Stars: 0
+- Language: Unknown
+- Description: * Provides hands-on Jupyter Notebook implementations focusing on Large Language Models (LLMs), advanced Retrieval-Augmented Generation (RAG) architectures, and autonomous AI agents.
 <!-- GENERATED:BEST_REPOS_END -->
 
 ## Project Ideas
@@ -300,4 +300,4 @@ Useful for roles such as: AI Engineer, ML Engineer, NLP Architect, RAG Pipeline 
 
 ## Last Updated
 
-Auto-updated by Local AI + Web Harvester on 2026-12-19T11:11:47.591888+05:30.820721+05:30.079054+05:30.968106+05:30.483928+05:30.701095+05:30.432734+05:30.781034+05:30.082401+05:30.484201+05:30.231635+05:30.995354+05:30.570043+05:30.010039+05:30.643808+05:30.492703+05:30.318397+05:30.910662+05:30.968408+05:30.403853+05:30.482872+05:30.149767+05:30.288666+05:30.900765+05:30.693507+05:30.570342+05:30.807941+05:30.620878+05:30.823741+05:30.931438+05:30.212750+05:30.268038+05:30.303602+05:30.938262+05:30.534502+05:30.057046+05:30.792521+05:30.984898+05:30.934445+05:30.517678+05:30.339364+05:30.603484+05:30.054154+05:30.265330+05:30.538827+05:30.034971+05:30.132795+05:30.181220+05:30.314583+05:30.766623+05:30.142552+05:30.558807+05:30.378143+05:30.744964+05:30.766817+05:30.234006+05:30.642274+05:30.892683+05:30.380456+05:30.614961+05:30.458884+05:30.077361+05:30.469044+05:30.001192+05:30.955962+05:30.426351+05:30.051150+05:30.307205+05:30.743150+05:30.410028+05:30.511427+05:30.356842+05:30.147178+05:30.907841+05:30.487132+05:30.040019+05:30.891913+05:30.142226+05:30.942264+05:30.066613+05:30.083823+05:30.178070+05:30.949631+05:30.647324+05:30.855089+05:30.517068+05:30.220762+05:30.815269+05:30.055711+05:30.069103+05:30.689165+05:30.460736+05:30.113338+05:30.577721+05:30.939423+05:30.042719+05:30.805501+05:30.108371+05:30.899715+05:30.841660+05:30.040263+05:30.646879+05:30.102400+05:30.939938+05:30.424302+05:30.883426+05:30.595271+05:30.760335+05:30.844078+05:30.216337+05:30.492259+05:30.247942+05:30.169413+05:30.929650+05:30.632127+05:30.315831+05:30.161991+05:30.118248+05:30.971944+05:30.365159+05:30.534781+05:30.106390+05:30.061126+05:30.599231+05:30.130553+05:30.092765+05:30.867516+05:30.230103+05:30.690417+05:30.731401+05:30.821763+05:30.832350+05:30.575017+05:30.701617+05:30.765165+05:30.095081+05:30.792081+05:30.952102+05:30.661438+05:30.309113+05:30.330064+05:30.174057+05:30.625970+05:30.688123+05:30.849233+05:30.286011+05:30.738632+05:30.488229+05:30.803673+05:30.184178+05:30.035916+05:30.029356+05:30.022884+05:30.663511+05:30.824188+05:30.091081+05:30.508372+05:30.075630+05:30.801270+05:30.860081+05:30.580318+05:30.081257+05:30.941463+05:30.620086+05:30.330733+05:30.827592+05:30.215537+05:30.335367+05:30.647288+05:30.457690+05:30.382523+05:30.036809+05:30.247770+05:30.746435+05:30.279874+05:30.660136+05:30.318661+05:30.079316+05:30.003264+05:30.941647+05:30.616141+05:30.313414+05:30.944701+05:30.843667+05:30.593305+05:30.377257+05:30.102821+05:30.808950+05:30.623526+05:30.258295+05:30.658759+05:30.886410+05:30.016574+05:30.692353+05:30.549571+05:30.778528+05:30.533355+05:30.928272+05:30.972609+05:30.871314+05:30.604698+05:30.262822+05:30.054568+05:30.893545+05:30.529691+05:30.390309+05:30.793677+05:30.443684+05:30.248940+05:30.367771+05:30.926127+05:30.938020+05:30.241253+05:30.854413+05:30.984463+05:30.114737+05:30.937480+05:30.827680+05:30.046194+05:30.998282+05:30.688451+05:30.494219+05:30.233707+05:30.032394+05:30.692844+05:30.290099+05:30.084442+05:30.075247+05:30.198543+05:30.817002+05:30.011589+05:30.934839+05:30.387014+05:30.281726+05:30.479716+05:30.408005+05:30.034041+05:30.078291+05:30.596284+05:30.507888+05:30.619336+05:30.029702+05:30.908330+05:30.426586+05:30.247619+05:30.649957+05:30.014052+05:30.083159+05:30.677843+05:30.259730+05:30.329057+05:30.638215+05:30.465007+05:30.115464+05:30.035346+05:30.242595+05:30.319646+05:30.795020+05:30.995491+05:30.708881+05:30.891950+05:30.063621+05:30.146306+05:30.183363+05:30.852368+05:30.705861+05:30.175523+05:30.573967+05:30.984843+05:30.581772+05:30.785828+05:30.200011+05:30.706634+05:30.046796+05:30.493626+05:30.943264+05:30.499062+05:30.226791+05:30.106558+05:30.132380+05:30.561693+05:30.192103+05:30.946193+05:30.628591+05:30.457806+05:30.599735+05:30.507378+05:30.231059+05:30.549484+05:30.630809+05:30.310058+05:30.392010+05:30.908840+05:30.624439+05:30.323331+05:30.687769+05:30.594263+05:30.929417+05:30.480901+05:30.279909+05:30.327981+05:30.235193+05:30.035775+05:30.050834+05:30.893038+05:30.824366+05:30.089642+05:30.604464+05:30.376271+05:30.179941+05:30.804534+05:30.968089+05:30.571127+05:30.481826+05:30.328053+05:30.178857+05:30.758801+05:30.015179+05:30.155194+05:30.647359+05:30.638866+05:30.043264+05:30.490430+05:30.068443+05:30.580688+05:30.092639+05:30.178428+05:30.895228+05:30.489470+05:30.490221+05:30.247422+05:30.652107+05:30.770969+05:30.973243+05:30.528841+05:30.069645+05:30.295139+05:30.964840+05:30.663107+05:30.167763+05:30.378926+05:30.126411+05:30.898605+05:30.776821+05:30.984561+05:30.450328+05:30.687588+05:30.122025+05:30.514012+05:30.048558+05:30.047724+05:30.028383+05:30.876076+05:30.684594+05:30.234604+05:30.879735+05:30.559951+05:30.216784+05:30.865884+05:30.573651+05:30.859407+05:30.895275+05:30.970388+05:30.389962+05:30.266058+05:30.527274+05:30.067982+05:30.465767+05:30.631556+05:30.639730+05:30.483170+05:30.582309+05:30.957485+05:30.572374+05:30.130908+05:30.924750+05:30.484018+05:30.229259+05:30.331090+05:30.507190+05:30.085658+05:30.724509+05:30.802339+05:30.087529+05:30.681927+05:30.306415+05:30.600257+05:30.068676+05:30.123474+05:30.776049+05:30.598570+05:30.175650+05:30.869473+05:30.434453+05:30.674093+05:30.346130+05:30.369314+05:30.742711+05:30.842737+05:30.471991+05:30.802321+05:30.013804+05:30.651068+05:30.560177+05:30.018858+05:30.788076+05:30.933685+05:30.477613+05:30.708267+05:30.499292+05:30.822574+05:30.608724+05:30.721085+05:30.572450+05:30.373993+05:30.137589+05:30.656092+05:30.175914+05:30.459455+05:30.318711+05:30.929738+05:30.208885+05:30.314812+05:30.064248+05:30.835677+05:30.652523+05:30.694097+05:30.415887+05:30.623995+05:30.296001+05:30.169171+05:30.279474+05:30.623188+05:30.306341+05:30.239037+05:30.851828+05:30.997808+05:30.989492+05:30.151049+05:30.214632+05:30.224465+05:30.105594+05:30.252112+05:30.893164+05:30.270980+05:30.678405+05:30.831922+05:30.464397+05:30.080711+05:30.515286+05:30.148435+05:30.445937+05:30.657440+05:30.086015+05:30.712658+05:30.492812+05:30.587730+05:30.365087+05:30.909478+05:30.757851+05:30.855929+05:30.739291+05:30.446700+05:30.241567+05:30.315217+05:30.895838+05:30.321576+05:30.689088+05:30.753754+05:30.305801+05:30.939586+05:30.387197+05:30.703642+05:30.651512+05:30.997557+05:30.025450+05:30.849515+05:30.762750+05:30.298479+05:30.458696+05:30.030052+05:30.441978+05:30.887171+05:30.099177+05:30.611625+05:30.017674+05:30.207092+05:30.299509+05:30.842034+05:30.043063+05:30.598515+05:30.627372+05:30.691117+05:30.958569+05:30.469437+05:30.315737+05:30.913193+05:30.377163+05:30.697137+05:30.614301+05:30.336116+05:30.589992+05:30.112639+05:30.198230+05:30.702206+05:30.153750+05:30.817682+05:30.407306+05:30.762027+05:30.029768+05:30.397102+05:30.178049+05:30.026582+05:30.770326+05:30.231194+05:30.354606+05:30.960347+05:30.045773+05:30.624313+05:30.757960+05:30.430517+05:30.588508+05:30.075252+05:30.696562+05:30.642673+05:30.469919+05:30.703156+05:30.251941+05:30.460808+05:30.184858+05:30.131240+05:30.218933+05:30.811006+05:30.750395+05:30.947155+05:30.824850+05:30.199752+05:30.573405+05:30.690444+05:30.673189+05:30.247973+05:30.396194+05:30.350706+05:30.750880+05:30.497366+05:30.739696+05:30.049327+05:30.453182+05:30.955672+05:30.381750+05:30.152165+05:30.523267+05:30.046937+05:30.866948+05:30.825272+05:30.774730+05:30.941168+05:30.800397+05:30.557628+05:30.663660+05:30.167504+05:30.073294+05:30.284923+05:30.421976+05:30.850561+05:30.707620+05:30.119298+05:30.297484+05:30.242465+05:30.151650+05:30.314862+05:30.076400+05:30.703175+05:30.798681+05:30.466126+05:30.589982+05:30.933382+05:30.283410+05:30.277409+05:30.638018+05:30.577059+05:30.107484+05:30.018009+05:30.164497+05:30.642075+05:30.664174+05:30.711551+05:30.029393+05:30.546069+05:30.868173+05:30.672332+05:30.017610+05:30.235319+05:30.032490+05:30.187241+05:30.681147+05:30.814935+05:30.
+Auto-updated by Local AI + Web Harvester on 2026-12-19T20:06:01.592197+05:30.591888+05:30.820721+05:30.079054+05:30.968106+05:30.483928+05:30.701095+05:30.432734+05:30.781034+05:30.082401+05:30.484201+05:30.231635+05:30.995354+05:30.570043+05:30.010039+05:30.643808+05:30.492703+05:30.318397+05:30.910662+05:30.968408+05:30.403853+05:30.482872+05:30.149767+05:30.288666+05:30.900765+05:30.693507+05:30.570342+05:30.807941+05:30.620878+05:30.823741+05:30.931438+05:30.212750+05:30.268038+05:30.303602+05:30.938262+05:30.534502+05:30.057046+05:30.792521+05:30.984898+05:30.934445+05:30.517678+05:30.339364+05:30.603484+05:30.054154+05:30.265330+05:30.538827+05:30.034971+05:30.132795+05:30.181220+05:30.314583+05:30.766623+05:30.142552+05:30.558807+05:30.378143+05:30.744964+05:30.766817+05:30.234006+05:30.642274+05:30.892683+05:30.380456+05:30.614961+05:30.458884+05:30.077361+05:30.469044+05:30.001192+05:30.955962+05:30.426351+05:30.051150+05:30.307205+05:30.743150+05:30.410028+05:30.511427+05:30.356842+05:30.147178+05:30.907841+05:30.487132+05:30.040019+05:30.891913+05:30.142226+05:30.942264+05:30.066613+05:30.083823+05:30.178070+05:30.949631+05:30.647324+05:30.855089+05:30.517068+05:30.220762+05:30.815269+05:30.055711+05:30.069103+05:30.689165+05:30.460736+05:30.113338+05:30.577721+05:30.939423+05:30.042719+05:30.805501+05:30.108371+05:30.899715+05:30.841660+05:30.040263+05:30.646879+05:30.102400+05:30.939938+05:30.424302+05:30.883426+05:30.595271+05:30.760335+05:30.844078+05:30.216337+05:30.492259+05:30.247942+05:30.169413+05:30.929650+05:30.632127+05:30.315831+05:30.161991+05:30.118248+05:30.971944+05:30.365159+05:30.534781+05:30.106390+05:30.061126+05:30.599231+05:30.130553+05:30.092765+05:30.867516+05:30.230103+05:30.690417+05:30.731401+05:30.821763+05:30.832350+05:30.575017+05:30.701617+05:30.765165+05:30.095081+05:30.792081+05:30.952102+05:30.661438+05:30.309113+05:30.330064+05:30.174057+05:30.625970+05:30.688123+05:30.849233+05:30.286011+05:30.738632+05:30.488229+05:30.803673+05:30.184178+05:30.035916+05:30.029356+05:30.022884+05:30.663511+05:30.824188+05:30.091081+05:30.508372+05:30.075630+05:30.801270+05:30.860081+05:30.580318+05:30.081257+05:30.941463+05:30.620086+05:30.330733+05:30.827592+05:30.215537+05:30.335367+05:30.647288+05:30.457690+05:30.382523+05:30.036809+05:30.247770+05:30.746435+05:30.279874+05:30.660136+05:30.318661+05:30.079316+05:30.003264+05:30.941647+05:30.616141+05:30.313414+05:30.944701+05:30.843667+05:30.593305+05:30.377257+05:30.102821+05:30.808950+05:30.623526+05:30.258295+05:30.658759+05:30.886410+05:30.016574+05:30.692353+05:30.549571+05:30.778528+05:30.533355+05:30.928272+05:30.972609+05:30.871314+05:30.604698+05:30.262822+05:30.054568+05:30.893545+05:30.529691+05:30.390309+05:30.793677+05:30.443684+05:30.248940+05:30.367771+05:30.926127+05:30.938020+05:30.241253+05:30.854413+05:30.984463+05:30.114737+05:30.937480+05:30.827680+05:30.046194+05:30.998282+05:30.688451+05:30.494219+05:30.233707+05:30.032394+05:30.692844+05:30.290099+05:30.084442+05:30.075247+05:30.198543+05:30.817002+05:30.011589+05:30.934839+05:30.387014+05:30.281726+05:30.479716+05:30.408005+05:30.034041+05:30.078291+05:30.596284+05:30.507888+05:30.619336+05:30.029702+05:30.908330+05:30.426586+05:30.247619+05:30.649957+05:30.014052+05:30.083159+05:30.677843+05:30.259730+05:30.329057+05:30.638215+05:30.465007+05:30.115464+05:30.035346+05:30.242595+05:30.319646+05:30.795020+05:30.995491+05:30.708881+05:30.891950+05:30.063621+05:30.146306+05:30.183363+05:30.852368+05:30.705861+05:30.175523+05:30.573967+05:30.984843+05:30.581772+05:30.785828+05:30.200011+05:30.706634+05:30.046796+05:30.493626+05:30.943264+05:30.499062+05:30.226791+05:30.106558+05:30.132380+05:30.561693+05:30.192103+05:30.946193+05:30.628591+05:30.457806+05:30.599735+05:30.507378+05:30.231059+05:30.549484+05:30.630809+05:30.310058+05:30.392010+05:30.908840+05:30.624439+05:30.323331+05:30.687769+05:30.594263+05:30.929417+05:30.480901+05:30.279909+05:30.327981+05:30.235193+05:30.035775+05:30.050834+05:30.893038+05:30.824366+05:30.089642+05:30.604464+05:30.376271+05:30.179941+05:30.804534+05:30.968089+05:30.571127+05:30.481826+05:30.328053+05:30.178857+05:30.758801+05:30.015179+05:30.155194+05:30.647359+05:30.638866+05:30.043264+05:30.490430+05:30.068443+05:30.580688+05:30.092639+05:30.178428+05:30.895228+05:30.489470+05:30.490221+05:30.247422+05:30.652107+05:30.770969+05:30.973243+05:30.528841+05:30.069645+05:30.295139+05:30.964840+05:30.663107+05:30.167763+05:30.378926+05:30.126411+05:30.898605+05:30.776821+05:30.984561+05:30.450328+05:30.687588+05:30.122025+05:30.514012+05:30.048558+05:30.047724+05:30.028383+05:30.876076+05:30.684594+05:30.234604+05:30.879735+05:30.559951+05:30.216784+05:30.865884+05:30.573651+05:30.859407+05:30.895275+05:30.970388+05:30.389962+05:30.266058+05:30.527274+05:30.067982+05:30.465767+05:30.631556+05:30.639730+05:30.483170+05:30.582309+05:30.957485+05:30.572374+05:30.130908+05:30.924750+05:30.484018+05:30.229259+05:30.331090+05:30.507190+05:30.085658+05:30.724509+05:30.802339+05:30.087529+05:30.681927+05:30.306415+05:30.600257+05:30.068676+05:30.123474+05:30.776049+05:30.598570+05:30.175650+05:30.869473+05:30.434453+05:30.674093+05:30.346130+05:30.369314+05:30.742711+05:30.842737+05:30.471991+05:30.802321+05:30.013804+05:30.651068+05:30.560177+05:30.018858+05:30.788076+05:30.933685+05:30.477613+05:30.708267+05:30.499292+05:30.822574+05:30.608724+05:30.721085+05:30.572450+05:30.373993+05:30.137589+05:30.656092+05:30.175914+05:30.459455+05:30.318711+05:30.929738+05:30.208885+05:30.314812+05:30.064248+05:30.835677+05:30.652523+05:30.694097+05:30.415887+05:30.623995+05:30.296001+05:30.169171+05:30.279474+05:30.623188+05:30.306341+05:30.239037+05:30.851828+05:30.997808+05:30.989492+05:30.151049+05:30.214632+05:30.224465+05:30.105594+05:30.252112+05:30.893164+05:30.270980+05:30.678405+05:30.831922+05:30.464397+05:30.080711+05:30.515286+05:30.148435+05:30.445937+05:30.657440+05:30.086015+05:30.712658+05:30.492812+05:30.587730+05:30.365087+05:30.909478+05:30.757851+05:30.855929+05:30.739291+05:30.446700+05:30.241567+05:30.315217+05:30.895838+05:30.321576+05:30.689088+05:30.753754+05:30.305801+05:30.939586+05:30.387197+05:30.703642+05:30.651512+05:30.997557+05:30.025450+05:30.849515+05:30.762750+05:30.298479+05:30.458696+05:30.030052+05:30.441978+05:30.887171+05:30.099177+05:30.611625+05:30.017674+05:30.207092+05:30.299509+05:30.842034+05:30.043063+05:30.598515+05:30.627372+05:30.691117+05:30.958569+05:30.469437+05:30.315737+05:30.913193+05:30.377163+05:30.697137+05:30.614301+05:30.336116+05:30.589992+05:30.112639+05:30.198230+05:30.702206+05:30.153750+05:30.817682+05:30.407306+05:30.762027+05:30.029768+05:30.397102+05:30.178049+05:30.026582+05:30.770326+05:30.231194+05:30.354606+05:30.960347+05:30.045773+05:30.624313+05:30.757960+05:30.430517+05:30.588508+05:30.075252+05:30.696562+05:30.642673+05:30.469919+05:30.703156+05:30.251941+05:30.460808+05:30.184858+05:30.131240+05:30.218933+05:30.811006+05:30.750395+05:30.947155+05:30.824850+05:30.199752+05:30.573405+05:30.690444+05:30.673189+05:30.247973+05:30.396194+05:30.350706+05:30.750880+05:30.497366+05:30.739696+05:30.049327+05:30.453182+05:30.955672+05:30.381750+05:30.152165+05:30.523267+05:30.046937+05:30.866948+05:30.825272+05:30.774730+05:30.941168+05:30.800397+05:30.557628+05:30.663660+05:30.167504+05:30.073294+05:30.284923+05:30.421976+05:30.850561+05:30.707620+05:30.119298+05:30.297484+05:30.242465+05:30.151650+05:30.314862+05:30.076400+05:30.703175+05:30.798681+05:30.466126+05:30.589982+05:30.933382+05:30.283410+05:30.277409+05:30.638018+05:30.577059+05:30.107484+05:30.018009+05:30.164497+05:30.642075+05:30.664174+05:30.711551+05:30.029393+05:30.546069+05:30.868173+05:30.672332+05:30.017610+05:30.235319+05:30.032490+05:30.187241+05:30.681147+05:30.814935+05:30.
