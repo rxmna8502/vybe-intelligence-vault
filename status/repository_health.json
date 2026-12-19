@@ -1,9 +1,9 @@
 {
-  "invalid_files_count": 203361,
-  "broken_links_count": 2298,
-  "duplicate_resources_count": 402120,
+  "invalid_files_count": 2561,
+  "broken_links_count": 2547,
+  "duplicate_resources_count": 0,
   "duplicate_filenames_count": 0,
   "yaml_errors_count": 0,
   "validation_status": "degraded",
-  "last_successful_validation": "2026-12-19T02:30:01.943824+05:30"
+  "last_successful_validation": "2026-12-19T06:01:37.749358+05:30"
 }
