@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/bangoc123/retrieval-backend-with-rag
-collected_at: '2026-12-19T02:10:55.105656+05:30'
+collected_at: '2026-12-19T10:57:18.261501+05:30'
 published_at: '2026-12-04T21:27:45Z'
 tags:
 - github-repo
@@ -17,9 +17,9 @@ archived: false
 created_at: '2024-06-13T03:43:42Z'
 pushed_at: '2025-10-03T03:29:43Z'
 resource_id: github:bangoc123/retrieval-backend-with-rag
-first_seen: '2026-12-19T02:10:55.105656+05:30'
-last_seen: '2026-12-19T02:10:55.105656+05:30'
-last_checked: '2026-12-19T02:10:55.105656+05:30'
+first_seen: '2026-12-19T10:57:18.261501+05:30'
+last_seen: '2026-12-19T10:57:18.261501+05:30'
+last_checked: '2026-12-19T10:57:18.261501+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements Retrieval-Augmented Generation (RAG) backend pipelines specifically optimized for Vietnamese natural language processing and semantic search tasks.
-* Integrates modular vector storage and retrieval mechanisms to reduce hallucination and improve context grounding for domain-specific queries.
-* Provides production-ready architectural patterns for efficient document ingestion, chunking, and embedding generation tailored to Vietnamese text semantics.
+* Implements Retrieval-Augmented Generation (RAG) architecture tailored specifically for the Vietnamese language processing pipeline.
+* Optimizes backend document retrieval mechanisms and indexing strategies to handle Vietnamese tokenization and semantics effectively.
+* Provides a production-ready template incorporating modern embedding models and LLM integration standards for Vietnamese text corpora.
 
 ## Why It Matters
 

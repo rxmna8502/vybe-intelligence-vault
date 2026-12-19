@@ -5,19 +5,19 @@ source_type: hackernews
 source_name: Hacker News AI
 source_url: https://github.com/anthropics/rattle
 hn_url: https://news.ycombinator.com/item?id=50953345
-score: 403
+score: 614
 author: guybedo
-comments_count: 288
+comments_count: 371
 published_at: '2026-12-18T21:45:01+05:30'
-collected_at: '2026-12-19T02:09:23.216899+05:30'
+collected_at: '2026-12-19T10:55:54.509149+05:30'
 tags:
 - anthropic
 - hackernews
 status: active
 resource_id: github:anthropics/rattle
 first_seen: '2026-12-19T02:09:23.216899+05:30'
-last_seen: '2026-12-19T02:09:23.216899+05:30'
-last_checked: '2026-12-19T02:09:23.216899+05:30'
+last_seen: '2026-12-19T10:55:54.509149+05:30'
+last_checked: '2026-12-19T10:55:54.509149+05:30'
 health_score: 100
 ---
 
@@ -25,7 +25,7 @@ health_score: 100
 
 ## Summary
 
-Hacker News story by guybedo. Score: 403, Comments: 288.
+Hacker News story by guybedo. Score: 614, Comments: 371.
 Original Link: https://github.com/anthropics/rattle
 
 ## Why It Matters
@@ -35,8 +35,8 @@ This is a trending discussion or resource collected from the Hacker News communi
 ## Discussion Details
 
 - Author: guybedo
-- Score: 403 Upvotes
-- Comments: 288 Discussions
+- Score: 614 Upvotes
+- Comments: 371 Discussions
 - Hacker News Link: https://news.ycombinator.com/item?id=50953345
 - Original Article: https://github.com/anthropics/rattle
 

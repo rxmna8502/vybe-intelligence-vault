@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pinecone-io/examples
-collected_at: '2026-12-19T02:10:50.413925+05:30'
+collected_at: '2026-12-19T10:57:13.268150+05:30'
 published_at: '2026-12-16T23:28:18Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2021-03-09T19:42:10Z'
 pushed_at: '2026-12-18T15:45:18Z'
 resource_id: github:pinecone-io/examples
-first_seen: '2026-12-19T02:10:50.413925+05:30'
-last_seen: '2026-12-19T02:10:50.413925+05:30'
-last_checked: '2026-12-19T02:10:50.413925+05:30'
+first_seen: '2026-12-19T10:57:13.268150+05:30'
+last_seen: '2026-12-19T10:57:13.268150+05:30'
+last_checked: '2026-12-19T10:57:13.268150+05:30'
 health_score: 100
 ---
 
@@ -29,8 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides hands-on Jupyter Notebook implementations for integrating and querying the Pinecone vector database using Python.
-* Demonstrates advanced AI workflows including Retrieval-Aug
+* Provides hands-on Jupyter Notebook implementations for integrating and querying vector embeddings using the Pinecone vector database.
+* Demonstrates end-to-end workflows for Retrieval-Augmented Generation (RAG) pipelines and high-performance semantic search systems.
+* Utilizes Python-based tooling to showcase advanced vector search patterns, metadata filtering, and Large Language Model (LLM) integration.
 
 ## Why It Matters
 
@@ -40,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: pinecone-io
 - Stars: 3046
-- Forks: 1062
+- Forks: 1063
 - Language: Jupyter Notebook
 - Topics: ai, jupyter-notebook, llm, pinecone, python, rag, semantic-search, vector-database, vector-search
 - Last Updated: 2026-12-16T23:28:18Z

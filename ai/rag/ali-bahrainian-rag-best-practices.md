@@ -4,11 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-19T02:11:00.148243+05:30'
+collected_at: '2026-12-19T10:57:23.289106+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
 - benchmark
 - github-repo
+- hackernews
 - python
 - rag
 stars: 107
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-19T02:11:00.148243+05:30'
-last_seen: '2026-12-19T02:11:00.148243+05:30'
-last_checked: '2026-12-19T02:11:00.148243+05:30'
+first_seen: '2026-12-19T10:57:23.289106+05:30'
+last_seen: '2026-12-19T10:57:23.289106+05:30'
+last_checked: '2026-12-19T10:57:23.289106+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) methodologies, optimization pipelines, and evaluation metrics using Python.
-* Focuses on best practices for chunking strategies, embedding models, vector database indexing, and hybrid search configurations.
-* Provides modular codebase architecture for mitigating hallucination, optimizing context windows, and reranking retrieved passages.
+* Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search and re-ranking pipelines, to maximize retrieval precision and contextual relevance.
+* Incorporates chunking strategy benchmarks and semantic embedding evaluations to mitigate context window limitations and information loss.
+* Provides modular Python-based evaluation frameworks leveraging metrics like faithfulness and answer relevance to systematically assess end-to-end generation quality.
 
 ## Why It Matters
 

@@ -21076,7 +21076,6 @@ Resources organized by publisher feed and query sources.
   - [Intelligent Feedback for Individualized Introductory Programming Exercises](../ai/research/arxiv-2612-19867.md)
   - [Intelligent Identification and Repair of Design Defects in BIM via Domain-Specific Large Language Models](../ai/rag/arxiv-2608-28629.md)
   - [Intelligent Multi-UAV Navigation in ITNTNs: A Hierarchical LLM Approach](../ai/agents/arxiv-2607-18604.md)
-  - [Intelligent Sensing-Aware Network Control: Joint Orchestration of SOP and DAS Monitoring in a ROADM Mesh Network](../ai/research/arxiv-2612-28079.md)
   - [Intelligent Three Level Learning Architecture for Autonomous UAV Swarms in Search and Rescue](../ai/agents/arxiv-2607-14093.md)
   - [Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery](../ai/research/arxiv-2612-27911.md)
   - [Intent Contracts: Taking Tools Away from Agents](../ai/agents/arxiv-2611-24025.md)
@@ -45866,7 +45865,6 @@ Resources organized by publisher feed and query sources.
   - [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](../ai/companies/anthropic/disrupting-the-use-of-claude-in-a-deceptive-recrui.md)
   - [Engineering](../ai/companies/openai/engineering.md)
   - [EngineeringContent authenticity and detection tools for generative AI transparencyDecember 2, 2026By Mistral](../ai/companies/mistral/engineeringcontent-authenticity-and-detection-tool.md)
-  - [Expanding our partnership with GSA to bring Claude to all levels of government](../ai/companies/anthropic/expanding-our-partnership-with-gsa-to-bring-claude.md)
   - [Global Affairs](../ai/companies/openai/global-affairs.md)
   - [Graphics & multimedia](../ai/companies/graphics-multimedia.md)
   - [Human language technologies](../ai/companies/human-language-technologies.md)
@@ -45876,13 +45874,13 @@ Resources organized by publisher feed and query sources.
   - [Learn more](../ai/companies/deepmind/learn-more.md)
   - [Mistral 5. Nano and Flash](../ai/companies/mistral/mistral-5-nano-and-flash.md)
   - [NewsDiscover our latest AI breakthroughs, projects, and updates](../ai/companies/deepmind/newsdiscover-our-latest-ai-breakthroughs-projects.md)
-  - [Partnerships](../ai/companies/anthropic/partnerships.md)
   - [Policy principles for embedding independent evaluators in frontier AI companies](../ai/companies/anthropic/policy-principles-for-embedding-independent-evalua.md)
   - [Publications](../ai/companies/publications.md)
   - [ResearchIntroducing Mistral Large 4October 6, 2026By Mistral](../ai/companies/mistral/researchintroducing-mistral-large-4october-6-2026b.md)
   - [ResearchIntroducing Robostral Navigate Robostral Navigate, our first model built for embodied navigation. July 8, 2026By Mistral](../ai/companies/mistral/researchintroducing-robostral-navigate-robostral-n.md)
   - [ResearchVoxtral 3Build agents that can listen, reason, speak, and act, with Voxtral 3.October 20, 2026By Mistral](../ai/companies/mistral/researchvoxtral-3build-agents-that-can-listen-reas.md)
   - [SIMAAn agent that plays, reasons, and learns with you](../ai/companies/deepmind/simaan-agent-that-plays-reasons-and-learns-with-yo.md)
+  - [Safeguards](../ai/companies/anthropic/safeguards.md)
   - [Safety and Alignment](../ai/companies/openai/safety-and-alignment.md)
   - [Search & information retrieval](../ai/companies/search-information-retrieval.md)
   - [SolutionsIntroducing Shieldstral.August 4, 2026By Mistral](../ai/companies/mistral/solutionsintroducing-shieldstral-august-4-2026by-m.md)
@@ -46812,11 +46810,8 @@ Resources organized by publisher feed and query sources.
 ## Unknown Source (type: hackernews)
 
   - [Anthropic's Rattle Language](../ai/community/anthropics-rattle.md)
-  - [Gmail "Send as" for third-party accounts is staying](../ai/community/gmail-send-as-for-third-party-accounts-is-staying.md)
-  - [Lies, Damned Lies, and AI Benchmarks](../ai/community/lies-damned-lies-and-ai-benchmarks.md)
-  - [M 7.1 – East of Hokkaido, Japan](../ai/community/m-7-1-east-of-hokkaido-japan.md)
-  - [Major US retailers pull AI chatbot toys after troubling consumer tests](../ai/community/major-us-retailers-pull-ai-chatbot-toys-after-trou.md)
-  - [Open-source ~30 MB Go alternative to OpenAI Skydive](../ai/community/web-casa-divemakeup.md)
+  - [Expanding our safeguards on AI research](../ai/community/expanding-our-safeguards-on-ai-research.md)
+  - [Three bugs in Anthropic's verified Rattle parser](../ai/community/three-bugs-in-anthropic-s-verified-rattle-parser.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -49937,4 +49932,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-19T02:25:58.394186+05:30*
+*Index generated on 2026-12-19T11:12:20.038989+05:30*

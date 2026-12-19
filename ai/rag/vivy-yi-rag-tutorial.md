@@ -4,12 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vivy-yi/rag-tutorial
-collected_at: '2026-12-19T02:10:25.128211+05:30'
+collected_at: '2026-12-19T10:56:48.247324+05:30'
 published_at: '2026-12-18T03:02:20Z'
 tags:
 - github-repo
+- hackernews
 - jupyter notebook
 - rag
+- workflows
 stars: 128
 language: Jupyter Notebook
 status: active
@@ -18,9 +20,9 @@ archived: false
 created_at: '2026-02-10T16:43:21Z'
 pushed_at: '2026-02-11T01:29:17Z'
 resource_id: github:vivy-yi/rag-tutorial
-first_seen: '2026-12-19T02:10:25.128211+05:30'
-last_seen: '2026-12-19T02:10:25.128211+05:30'
-last_checked: '2026-12-19T02:10:25.128211+05:30'
+first_seen: '2026-12-19T10:56:48.247324+05:30'
+last_seen: '2026-12-19T10:56:48.247324+05:30'
+last_checked: '2026-12-19T10:56:48.247324+05:30'
 health_score: 100
 ---
 
@@ -28,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive RAG curriculum structured across 4 modules and 20 chapters, featuring 17 Jupyter Notebooks and 6 enterprise-grade production case studies.
-* Covers the end-to-end Retrieval-Augmented Generation lifecycle, ranging from foundational embedding and vector database concepts to advanced optimization and deployment strategies.
-* Utilizes LangChain and LLM integrations within a modular codebase to demonstrate practical implementations of retrieval pipelines in Chinese.
+* Structured RAG curriculum spanning 4 core modules, 20 chapters, and 17 Jupyter Notebooks designed for progressive technical mastery from fundamentals to production deployment.
+* Comprehensive implementation of 6 enterprise-grade RAG practice cases leveraging modern LLM orchestration frameworks and vector databases.
+* End-to-end coverage of retrieval-augmented generation pipelines, specifically optimized for Chinese natural language processing workflows and tooling.
 
 ## Why It Matters
 

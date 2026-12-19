@@ -4,25 +4,26 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TauricResearch/TradingAgents
-collected_at: '2026-12-13T14:20:44.472877+05:30'
-published_at: '2026-12-13T08:45:20Z'
+collected_at: '2026-12-19T11:00:13.316202+05:30'
+published_at: '2026-12-19T05:07:40Z'
 tags:
 - agents
+- dataset
 - github-repo
-- hackernews
 - rag
 - typescript
-stars: 126208
+- workflows
+stars: 126713
 language: TypeScript
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2024-12-28T03:31:08Z'
-pushed_at: '2026-12-12T03:38:08Z'
+pushed_at: '2026-12-15T21:48:11Z'
 resource_id: github:tauricresearch/tradingagents
-first_seen: '2026-12-13T14:20:44.472877+05:30'
-last_seen: '2026-12-13T14:20:44.472877+05:30'
-last_checked: '2026-12-13T14:20:44.472877+05:30'
+first_seen: '2026-12-19T11:00:13.316202+05:30'
+last_seen: '2026-12-19T11:00:13.316202+05:30'
+last_checked: '2026-12-19T11:00:13.316202+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a decentralized multi-agent architecture for automated quantitative finance research and autonomous trade execution using large language models.
-* Utilizes specialized agent personas (such as risk managers, sentiment analyzers, and technical strategists) to collaboratively generate, backtest, and validate investment theses.
-* Leverages TypeScript for robust type safety and concurrent asynchronous processing across distributed agent communication pipelines.
+* Implements a TypeScript-based multi-agent architecture specifically designed for autonomous financial research and algorithmic trading simulations.
+* Leverages Large Language Models (LLMs) to orchestrate collaborative agent workflows for real-time market analysis and investment strategy generation.
+* Provides a modular framework for testing and deploying agent-driven decision-making systems across diverse financial datasets.
 
 ## Why It Matters
 
@@ -41,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: TauricResearch
-- Stars: 126208
-- Forks: 24126
+- Stars: 126713
+- Forks: 24183
 - Language: TypeScript
 - Topics: agent, finance, investment, llm, multiagent, trading
-- Last Updated: 2026-12-13T08:45:20Z
+- Last Updated: 2026-12-19T05:07:40Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-12-28T03:31:08Z
-- Pushed At: 2026-12-12T03:38:08Z
+- Pushed At: 2026-12-15T21:48:11Z
 
 ## Possible Use Cases
 

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ludo-technologies/python-best-practices
-collected_at: '2026-12-19T02:12:45.216719+05:30'
+collected_at: '2026-12-19T10:59:08.217038+05:30'
 published_at: '2026-12-16T03:35:40Z'
 tags:
 - agents
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-01-27T17:41:32Z'
 pushed_at: '2026-10-21T02:21:17Z'
 resource_id: github:ludo-technologies/python-best-practices
-first_seen: '2026-12-19T02:12:45.216719+05:30'
-last_seen: '2026-12-19T02:12:45.216719+05:30'
-last_checked: '2026-12-19T02:12:45.216719+05:30'
+first_seen: '2026-12-19T10:59:08.217038+05:30'
+last_seen: '2026-12-19T10:59:08.217038+05:30'
+last_checked: '2026-12-19T10:59:08.217038+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a specialized skill definition tailored for AI coding agents to enforce Python development standards.
-* Encapsulates idiomatic patterns and architectural best practices specifically optimized for machine-generated Python code.
-* Integrates directly into AI developer workflows to improve code quality, maintainability, and consistency across Python repositories.
+* Provides standardized Python coding guidelines and best practices specifically engineered for AI coding agents.
+* Focuses on maintaining clean, maintainable, and idiomatic Python code generation across automated development workflows.
+* Acts as a structured skill module to enhance the contextual awareness and output quality of AI models writing Python.
 
 ## Why It Matters
 

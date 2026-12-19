@@ -14,21 +14,21 @@ This index groups resources by direct developer use-cases and design goals.
 
 ## Orchestrating Multi-Agent Logic
 
+- [vstorm-co/full-stack-ai-agent-template](https://github.com/vstorm-co/full-stack-ai-agent-template) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/vstorm-co-full-stack-ai-agent-template.md))
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/fetchai-innovation-lab-examples.md))
 - [scotthavird/crewai-template](https://github.com/scotthavird/crewai-template) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/scotthavird-crewai-template.md))
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/deepset-ai-haystack.md))
-- [vonzosten/awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/vonzosten-awesome-langgraph.md))
+- [BrandPeng/Langchain1.0-Langgraph1.0-Learning](https://github.com/BrandPeng/Langchain1.0-Langgraph1.0-Learning) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/brandpeng-langchain1-0-langgraph1-0-learning.md))
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/maunappl8-openai-agents-ts-kit.md))
+- [panaversity/langgraph-agents-template](https://github.com/panaversity/langgraph-agents-template) (Category: `agent-frameworks` | [`Local File`](../../ai/agents/panaversity-langgraph-agents-template.md))
 - [yonatangross/orchestkit](https://github.com/yonatangross/orchestkit) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/yonatangross-orchestkit.md))
-- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/shubhamsaboo-awesome-llm-apps.md))
-- [run-llama/llama_deploy](https://github.com/run-llama/llama_deploy) (Category: `agent-frameworks` | [`Local File`](../../ai/rag/run-llama-llama-deploy.md))
 
 ## Document Knowledge base & Search (RAG)
 
 - [weaviate/Verba](https://github.com/weaviate/Verba) (Category: `rag-systems` | [`Local File`](../../ai/rag/weaviate-verba.md))
-- [bangoc123/retrieval-backend-with-rag](https://github.com/bangoc123/retrieval-backend-with-rag) (Category: `rag-systems` | [`Local File`](../../ai/rag/bangoc123-retrieval-backend-with-rag.md))
 - [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) (Category: `vector-databases` | [`Local File`](../../ai/rag/pinecone-io-pinecone-claude-code-plugin.md))
 - [RAG Application Tutorial 2025: Build Production-Ready Retrieval Augmented Generation Systems · System Debug](https://sysdebug.com/posts/rag-application-tutorial-production-guide/) (Category: `rag-systems` | [`Local File`](../../ai/rag/rag-application-tutorial-2025-build-production-rea.md))
+- [itsdecodingai/llm-twin-course](https://github.com/itsdecodingai/llm-twin-course) (Category: `rag-systems` | [`Local File`](../../ai/rag/itsdecodingai-llm-twin-course.md))
 - [dannyblaker/rag-tutorial](https://github.com/dannyblaker/rag-tutorial) (Category: `rag-systems` | [`Local File`](../../ai/rag/dannyblaker-rag-tutorial.md))
 - [SciPhi-AI/R2R](https://github.com/SciPhi-AI/R2R) (Category: `rag-systems` | [`Local File`](../../ai/rag/sciphi-ai-r2r.md))
 - [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) (Category: `rag-systems` | [`Local File`](../../ai/rag/pinecone-io-pinecone-claude-code-plugin.md))
@@ -48,35 +48,35 @@ This index groups resources by direct developer use-cases and design goals.
 ## Production Auditing & Prompt Injection Protection
 
 - [OpenAI · GitHub](https://github.com/openai) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/agents/openai-github.md))
-- [GraphRAG-Bench/GraphRAG-Benchmark](https://github.com/GraphRAG-Bench/GraphRAG-Benchmark) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/graphrag-bench-graphrag-benchmark.md))
 - [weaviate/Verba](https://github.com/weaviate/Verba) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/weaviate-verba.md))
 - [KruxAI/ragbuilder](https://github.com/KruxAI/ragbuilder) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/kruxai-ragbuilder.md))
 - [GoogleCloudPlatform/agent-starter-pack](https://github.com/GoogleCloudPlatform/agent-starter-pack) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/agents/googlecloudplatform-agent-starter-pack.md))
 - [microsoft/TREC-2019-Deep-Learning](https://github.com/microsoft/TREC-2019-Deep-Learning) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/resources/microsoft-trec-2019-deep-learning.md))
 - [AI-Prompt-Development/rag-prompt-templates](https://github.com/AI-Prompt-Development/rag-prompt-templates) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/ai-prompt-development-rag-prompt-templates.md))
 - [ray-project/llm-applications](https://github.com/ray-project/llm-applications) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/ray-project-llm-applications.md))
+- [itsdecodingai/llm-twin-course](https://github.com/itsdecodingai/llm-twin-course) (Category: `evals-and-benchmarks` | [`Local File`](../../ai/rag/itsdecodingai-llm-twin-course.md))
 
 ## Script Automations & External API Integration
 
 - [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000) (Category: `automation-workflows` | [`Local File`](../../ai/rag/ritik-prog-n8n-automation-templates-5000.md))
 - [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) (Category: `automation-workflows` | [`Local File`](../../ai/rag/enescingoz-awesome-n8n-templates.md))
 - [fetchai/innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples) (Category: `automation-workflows` | [`Local File`](../../ai/rag/fetchai-innovation-lab-examples.md))
-- [AI-Prompt-Development/rag-prompt-templates](https://github.com/AI-Prompt-Development/rag-prompt-templates) (Category: `automation-workflows` | [`Local File`](../../ai/rag/ai-prompt-development-rag-prompt-templates.md))
 - [ElevenLabs · GitHub](https://github.com/elevenlabs) (Category: `automation-workflows` | [`Local File`](../../ai/rag/elevenlabs-github.md))
 - [run-llama/llama_deploy](https://github.com/run-llama/llama_deploy) (Category: `automation-workflows` | [`Local File`](../../ai/rag/run-llama-llama-deploy.md))
 - [explosion/spaCy](https://github.com/explosion/spaCy) (Category: `automation-workflows` | [`Local File`](../../ai/rag/explosion-spacy.md))
 - [neuml/txtai](https://github.com/neuml/txtai) (Category: `automation-workflows` | [`Local File`](../../ai/rag/neuml-txtai.md))
+- [Denis2054/Context-Engineering-for-Multi-Agent-Systems](https://github.com/Denis2054/Context-Engineering-for-Multi-Agent-Systems) (Category: `automation-workflows` | [`Local File`](../../ai/rag/denis2054-context-engineering-for-multi-agent-systems.md))
 
 ## Streaming UI Layouts & Next.js AI SaaS Templates
 
 - [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) (Category: `frontend-ai-ui` | [`Local File`](../../ai/agents/jcodesmore-ai-website-cloner-template.md))
-- [vonzosten/awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) (Category: `llm-app-templates` | [`Local File`](../../ai/agents/vonzosten-awesome-langgraph.md))
 - [ElevenLabs · GitHub](https://github.com/elevenlabs) (Category: `frontend-ai-ui` | [`Local File`](../../ai/rag/elevenlabs-github.md))
 - [The Hitchhiker's Guide to Agentic AI: From Foundations to Systems](https://arxiv.org/abs/2606.24937) (Category: `llm-app-templates` | [`Local File`](../../ai/rag/arxiv-2606-24937.md))
 - [ToolCUA: Towards Optimal GUI-Tool Path Orchestration for Computer Use Agents](https://arxiv.org/abs/2605.12481) (Category: `llm-app-templates` | [`Local File`](../../ai/rag/arxiv-2605-12481.md))
 - [LongMedBench: Benchmarking Medical Agents for Long-Horizon Clinical Decision-Making](https://arxiv.org/abs/2607.09322) (Category: `llm-app-templates` | [`Local File`](../../ai/rag/arxiv-2607-09322.md))
 - [Genkit - Open-source AI framework by Google in JavaScript, Go and Python](https://genkit.dev) (Category: `llm-app-templates` | [`Local File`](../../ai/rag/genkit-open-source-ai-framework-by-google-in-javas.md))
 - [$A^2E$ : An End-to-End Agent Auditing Engine](https://arxiv.org/abs/2608.07346) (Category: `llm-app-templates` | [`Local File`](../../ai/rag/arxiv-2608-07346.md))
+- [Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents](https://arxiv.org/abs/2611.33676) (Category: `llm-app-templates` | [`Local File`](../../ai/rag/arxiv-2611-33676.md))
 
 ## WebGL / WebGPU 3D Experiences & Creative Design
 
@@ -101,4 +101,4 @@ This index groups resources by direct developer use-cases and design goals.
 - [FISHER: A Foundation Model for Multi-Modal Industrial Signal Comprehensive Representation](https://arxiv.org/abs/2507.16696) (Category: `learning-paths` | [`Local File`](../../ai/research/arxiv-2507-16696.md))
 
 ---
-*Last updated: 2026-12-19 02:28 IST*
+*Last updated: 2026-12-19 11:14 IST*

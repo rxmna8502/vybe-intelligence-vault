@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/itsdecodingai/llm-twin-course
-collected_at: '2026-12-19T02:11:05.156635+05:30'
+collected_at: '2026-12-19T10:57:28.273168+05:30'
 published_at: '2026-12-17T06:43:47Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2024-03-08T09:21:28Z'
 pushed_at: '2026-04-20T10:53:45Z'
 resource_id: github:itsdecodingai/llm-twin-course
-first_seen: '2026-12-19T02:11:05.156635+05:30'
-last_seen: '2026-12-19T02:11:05.156635+05:30'
-last_checked: '2026-12-19T02:11:05.156635+05:30'
+first_seen: '2026-12-19T10:57:28.273168+05:30'
+last_seen: '2026-12-19T10:57:28.273168+05:30'
+last_checked: '2026-12-19T10:57:28.273168+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an end-to-end LLMOps architecture for building production-ready LLM and RAG systems using modular Python microservices.
-* Integrates distributed data ingestion and streaming pipelines via Bytewax with vector storage in Qdrant and experiment tracking through Comet ML.
-* Leverages infrastructure-as-code (Pulumi) and containerization (Docker) for reproducible cloud deployments on AWS and Qwak.
+* Implements an end-to-end production-ready LLM and RAG system architecture emphasizing rigorous MLOps best practices across 12 hands-on Python lessons.
+* Integrates distributed stream processing and vector databases (Qdrant, Superlinked) for real-time data ingestion and semantic retrieval pipelines.
+* Utilizes infrastructure-as-code and orchestration tools (Docker, AWS, Pulumi, Qwak, Comet ML) to manage model deployment and system scalability.
 
 ## Why It Matters
 

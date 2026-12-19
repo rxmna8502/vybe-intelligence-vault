@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/GraphRAG-Bench/GraphRAG-Benchmark
-collected_at: '2026-12-19T02:11:15.113369+05:30'
+collected_at: '2026-12-19T10:57:38.294280+05:30'
 published_at: '2026-12-17T04:33:56Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-06-09T03:34:06Z'
 pushed_at: '2026-06-07T02:17:59Z'
 resource_id: github:graphrag-bench/graphrag-benchmark
-first_seen: '2026-12-19T02:11:15.113369+05:30'
-last_seen: '2026-12-19T02:11:15.113369+05:30'
-last_checked: '2026-12-19T02:11:15.113369+05:30'
+first_seen: '2026-12-19T10:57:38.294280+05:30'
+last_seen: '2026-12-19T10:57:38.294280+05:30'
+last_checked: '2026-12-19T10:57:38.294280+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an official evaluation framework and benchmark dataset (GraphRAG-Bench) specifically designed to assess Graph Retrieval-Augmented Generation (GraphRAG) models.
-* Implements analytical testing suites to determine the optimal operational scenarios and retrieval conditions for leveraging knowledge graphs within RAG architectures.
-* Built entirely in Python to facilitate systematic benchmarking, reproducibility, and comparative performance analysis of graph-based retrieval systems.
+* Introduces GraphRAG-Bench, an evaluation framework and dataset suite designed to systematically assess Graph Retrieval-Augmented Generation (GraphRAG) models.
+* Implements analytical tools and standardized benchmarks to determine optimal conditions for leveraging knowledge graphs within RAG pipelines.
+* Built entirely in Python to facilitate extensible testing, integration, and performance comparison of varying graph-based retrieval architectures.
 
 ## Why It Matters
 

@@ -14,13 +14,14 @@ tags:
 - ai
 - benchmark
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:lies-damned-lies-and-ai-benchmarks
 first_seen: '2026-12-18T20:41:29.222161+05:30'
 last_seen: '2026-12-19T02:09:23.578595+05:30'
 last_checked: '2026-12-19T02:09:23.578595+05:30'
 health_score: 100
 ---
+
 
 # Lies, Damned Lies, and AI Benchmarks
 

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/xindoo/agentic-design-patterns
-collected_at: '2026-12-18T20:49:32.361259+05:30'
+collected_at: '2026-12-19T11:00:18.348852+05:30'
 published_at: '2026-12-18T02:40:32Z'
 tags:
 - agents
@@ -17,9 +17,9 @@ archived: false
 created_at: '2025-09-30T03:58:49Z'
 pushed_at: '2026-11-27T06:11:12Z'
 resource_id: github:xindoo/agentic-design-patterns
-first_seen: '2026-12-18T20:49:32.361259+05:30'
-last_seen: '2026-12-18T20:49:32.361259+05:30'
-last_checked: '2026-12-18T20:49:32.361259+05:30'
+first_seen: '2026-12-19T11:00:18.348852+05:30'
+last_seen: '2026-12-19T11:00:18.348852+05:30'
+last_checked: '2026-12-19T11:00:18.348852+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive Chinese translation and optimization of Google's official guide on Agentic Design Patterns.
-* Covers foundational and advanced architectural patterns for building autonomous LLM-based agents.
-* Offers multi-format distribution including online reading, PDF, and EPUB exports for offline consumption.
+* Comprehensive Chinese translation and localization of Google's official guide on Agentic Design Patterns.
+* Provides architectural patterns and implementation strategies for building autonomous LLM agents.
+* Accessible in multiple formats, including continuous online reading, PDF, and EPUB editions.
 
 ## Why It Matters
 

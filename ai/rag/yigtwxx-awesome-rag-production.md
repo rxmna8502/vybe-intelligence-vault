@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Yigtwxx/awesome-rag-production
-collected_at: '2026-12-19T02:11:00.116035+05:30'
+collected_at: '2026-12-19T10:57:23.263096+05:30'
 published_at: '2026-12-18T11:08:12Z'
 tags:
+- benchmark
 - github-repo
 - python
 - rag
@@ -18,9 +19,9 @@ archived: false
 created_at: '2025-12-19T08:13:33Z'
 pushed_at: '2026-12-16T18:07:13Z'
 resource_id: github:yigtwxx/awesome-rag-production
-first_seen: '2026-12-19T02:11:00.116035+05:30'
-last_seen: '2026-12-19T02:11:00.116035+05:30'
-last_checked: '2026-12-19T02:11:00.116035+05:30'
+first_seen: '2026-12-19T10:57:23.263096+05:30'
+last_seen: '2026-12-19T10:57:23.263096+05:30'
+last_checked: '2026-12-19T10:57:23.263096+05:30'
 health_score: 100
 ---
 
@@ -28,7 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Cur
+* Curated collection of battle-tested frameworks, infrastructure tools, and architectural patterns specifically focused on scaling Retrieval-Augmented Generation (RAG) systems in production environments.
+* Covers critical enterprise deployment domains including vector databases, embedding pipelines, LLMOps, and evaluation frameworks for large language models.
+* Aggregates practical Python-centric resources designed to optimize retrieval accuracy, latency, and system reliability for generative AI applications.
 
 ## Why It Matters
 

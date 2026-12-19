@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/The-Swarm-Corporation/Multi-Agent-RAG-Template
-collected_at: '2026-12-18T20:49:52.496180+05:30'
+collected_at: '2026-12-19T11:00:38.477269+05:30'
 published_at: '2026-12-11T18:37:07Z'
 tags:
 - agents
@@ -22,9 +22,9 @@ archived: false
 created_at: '2024-11-11T19:34:21Z'
 pushed_at: '2025-01-13T21:43:05Z'
 resource_id: github:the-swarm-corporation/multi-agent-rag-template
-first_seen: '2026-12-18T20:49:52.496180+05:30'
-last_seen: '2026-12-18T20:49:52.496180+05:30'
-last_checked: '2026-12-18T20:49:52.496180+05:30'
+first_seen: '2026-12-19T11:00:38.477269+05:30'
+last_seen: '2026-12-19T11:00:38.477269+05:30'
+last_checked: '2026-12-19T11:00:38.477269+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a multi-agent orchestration framework utilizing platforms like AutoGen, CrewAI, and LangChain to collaboratively ingest, process, and analyze document corpora.
-* Integrates vector database backends including ChromaDB, Pinecone, and Weaviate to facilitate high-performance Retrieval-Augmented Generation (RAG) pipelines.
-* Leverages advanced Large Language Models—including OpenAI and Anthropic endpoints—to drive autonomous, multi-step agent reasoning and insight generation workflows.
+* Implements a collaborative multi-agent architecture using frameworks like AutoGen, CrewAI, and Swarms for distributed document processing, analysis, and insight generation.
+* Integrates multiple vector database backends—including ChromaDB, Pinecone, and Weaviate—to support scalable retrieval-augmented generation (RAG) pipelines.
+* Leverages advanced Large Language Models (OpenAI GPT variants, Anthropic) combined with LangChain orchestration to execute complex, multi-step document workflows.
 
 ## Why It Matters
 

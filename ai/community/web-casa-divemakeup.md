@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: github:web-casa/divemakeup
 first_seen: '2026-12-18T20:41:30.494743+05:30'
 last_seen: '2026-12-19T02:09:25.023834+05:30'
 last_checked: '2026-12-19T02:09:25.023834+05:30'
 health_score: 100
 ---
+
 
 # Open-source ~30 MB Go alternative to OpenAI Skydive
 

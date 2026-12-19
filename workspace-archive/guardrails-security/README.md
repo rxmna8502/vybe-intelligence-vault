@@ -23,8 +23,8 @@ https://github.com/guardrails-ai/guardrails (Guardrails AI)
 https://github.com/neuri-ai/llm-guard (LLM Guard)
 - [maunappl8/openai-agents-ts-kit](https://github.com/maunappl8/openai-agents-ts-kit)
 - [ProjectRecon/awesome-ai-agents-security](https://github.com/ProjectRecon/awesome-ai-agents-security)
-- [msoedov/agentic_security](https://github.com/msoedov/agentic_security)
 - [CyberSunil/LLMVault](https://github.com/CyberSunil/LLMVault)
+- [msoedov/agentic_security](https://github.com/msoedov/agentic_security)
 - [pwnedlabs/ai-security-labs](https://github.com/pwnedlabs/ai-security-labs)
 - [0sec-labs/0security](https://github.com/0sec-labs/0security)
 
@@ -44,4 +44,4 @@ https://github.com/neuri-ai/llm-guard (LLM Guard)
 
 ---
 
-*Last updated: 2026-12-19 02:27 IST*
+*Last updated: 2026-12-19 11:14 IST*

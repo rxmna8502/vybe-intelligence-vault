@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IntelLabs/fastRAG
-collected_at: '2026-12-19T02:11:25.198509+05:30'
+collected_at: '2026-12-19T10:57:48.261800+05:30'
 published_at: '2026-12-17T00:45:55Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: true
 created_at: '2023-01-23T16:25:35Z'
 pushed_at: '2026-01-12T19:58:22Z'
 resource_id: github:intellabs/fastrag
-first_seen: '2026-12-19T02:11:25.198509+05:30'
-last_seen: '2026-12-19T02:11:25.198509+05:30'
-last_checked: '2026-12-19T02:11:25.198509+05:30'
+first_seen: '2026-12-19T10:57:48.261800+05:30'
+last_seen: '2026-12-19T10:57:48.261800+05:30'
+last_checked: '2026-12-19T10:57:48.261800+05:30'
 health_score: 100
 ---
 
@@ -29,7 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements high
+* Implements an efficient research framework optimized for Retrieval-Augmented Generation (RAG) pipelines leveraging Intel hardware architectures.
+* Integrates advanced components including ColBERT for dense retrieval, sentence-transformers for semantic search, and support for multi-modal and knowledge-graph-enhanced question answering.
+* Provides modular pipelines supporting state-of-the-art Large Language Models (LLMs), diffusion models, and comprehensive benchmarking utilities for NLP tasks.
 
 ## Why It Matters
 

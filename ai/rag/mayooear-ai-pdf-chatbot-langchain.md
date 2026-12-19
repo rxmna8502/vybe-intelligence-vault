@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mayooear/ai-pdf-chatbot-langchain
-collected_at: '2026-12-18T02:18:49.531799+05:30'
-published_at: '2026-12-17T04:07:36Z'
+collected_at: '2026-12-19T11:00:28.356222+05:30'
+published_at: '2026-12-18T09:54:04Z'
 tags:
 - agents
 - frontend_ui
@@ -15,7 +15,7 @@ tags:
 - reddit
 - typescript
 - workflows
-stars: 16560
+stars: 16561
 language: TypeScript
 status: active
 license: MIT
@@ -23,9 +23,9 @@ archived: true
 created_at: '2023-03-17T01:23:26Z'
 pushed_at: '2026-03-27T16:04:05Z'
 resource_id: github:mayooear/ai-pdf-chatbot-langchain
-first_seen: '2026-12-18T02:18:49.531799+05:30'
-last_seen: '2026-12-18T02:18:49.531799+05:30'
-last_checked: '2026-12-18T02:18:49.531799+05:30'
+first_seen: '2026-12-19T11:00:28.356222+05:30'
+last_seen: '2026-12-19T11:00:28.356222+05:30'
+last_checked: '2026-12-19T11:00:28.356222+05:30'
 health_score: 100
 ---
 
@@ -33,9 +33,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a full-stack AI PDF chatbot leveraging LangChain and LangGraph for advanced agentic workflow orchestration in TypeScript.
-* Integrates Next.js for the frontend/backend framework and OpenAI models for natural language processing and document reasoning.
-* Utilizes a stateful graph-based architecture to handle complex conversational loops and retrieval-augmented generation (RAG) over PDF inputs.
+* Implements an AI-driven PDF chatbot utilizing LangChain and LangGraph for advanced agentic workflow orchestration.
+* Built with a TypeScript and Next.js full-stack architecture leveraging OpenAI integration for natural language processing and document parsing.
+* Features state-managed multi-step agent reasoning loops optimized for querying and extracting context from unstructured PDF documents.
 
 ## Why It Matters
 
@@ -44,11 +44,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: mayooear
-- Stars: 16560
+- Stars: 16561
 - Forks: 3219
 - Language: TypeScript
 - Topics: agents, ai, chatbot, langchain, langgraph, nextjs, openai, pdf, typescript
-- Last Updated: 2026-12-17T04:07:36Z
+- Last Updated: 2026-12-18T09:54:04Z
 - License: MIT
 - Archived: Yes
 - Created At: 2023-03-17T01:23:26Z

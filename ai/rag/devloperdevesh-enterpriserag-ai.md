@@ -4,11 +4,12 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/devloperdevesh/EnterpriseRAG-AI
-collected_at: '2026-12-19T02:11:30.183602+05:30'
+collected_at: '2026-12-19T10:57:53.194275+05:30'
 published_at: '2026-08-25T05:09:47Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - python
 - rag
 stars: 18
@@ -19,9 +20,9 @@ archived: false
 created_at: '2026-01-02T09:29:28Z'
 pushed_at: '2026-09-15T11:27:41Z'
 resource_id: github:devloperdevesh/enterpriserag-ai
-first_seen: '2026-12-19T02:11:30.183602+05:30'
-last_seen: '2026-12-19T02:11:30.183602+05:30'
-last_checked: '2026-12-19T02:11:30.183602+05:30'
+first_seen: '2026-12-19T10:57:53.194275+05:30'
+last_seen: '2026-12-19T10:57:53.194275+05:30'
+last_checked: '2026-12-19T10:57:53.194275+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Linux-native security and governance mesh utilizing eBPF specifically tailored for enterprise AI agent and RAG workloads.
-* Provides deep cloud-native observability and telemetry collection directly at the kernel level for distributed AI infrastructure.
-* Designed for production environments to enforce fine-grained access control, security compliance, and runtime monitoring across GenAI pipelines.
+* Implements a Linux-native security and governance mesh specifically engineered for AI agent and Retrieval-Augmented Generation (RAG) workloads.
+* Utilizes eBPF (Extended Berkeley Packet Filter) technology for deep, low-overhead kernel-level observability and runtime enforcement.
+* Built to secure distributed cloud-native AI infrastructures with production-grade monitoring and policy enforcement capabilities.
 
 ## Why It Matters
 

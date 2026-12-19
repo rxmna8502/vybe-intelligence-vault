@@ -25,7 +25,6 @@ https://github.com/vllm-project/vllm (vLLM)
 - [ray-project/llm-applications](https://github.com/ray-project/llm-applications)
 - [pathwaycom/llm-app](https://github.com/pathwaycom/llm-app)
 - [llamasearchai/OpenAGI-Customization](https://github.com/llamasearchai/OpenAGI-Customization)
-- [vndee/local-assistant-examples](https://github.com/vndee/local-assistant-examples)
 - [stackitcloud/rag-template](https://github.com/stackitcloud/rag-template)
 
 ## Best Learning Resources
@@ -44,4 +43,4 @@ https://github.com/vllm-project/vllm (vLLM)
 
 ---
 
-*Last updated: 2026-12-19 02:27 IST*
+*Last updated: 2026-12-19 11:14 IST*

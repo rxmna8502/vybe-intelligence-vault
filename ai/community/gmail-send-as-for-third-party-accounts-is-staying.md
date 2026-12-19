@@ -14,13 +14,14 @@ tags:
 - ai
 - hackernews
 - reddit
-status: active
+status: inactive
 resource_id: hackernews:gmail-send-as-for-third-party-accounts-is-staying
 first_seen: '2026-12-18T11:07:34.210632+05:30'
 last_seen: '2026-12-19T02:09:24.900906+05:30'
 last_checked: '2026-12-19T02:09:24.900906+05:30'
 health_score: 100
 ---
+
 
 # Gmail "Send as" for third-party accounts is staying
 

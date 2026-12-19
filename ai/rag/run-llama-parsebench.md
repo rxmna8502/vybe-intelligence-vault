@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/run-llama/ParseBench
-collected_at: '2026-12-19T02:12:55.225594+05:30'
+collected_at: '2026-12-19T10:59:18.293687+05:30'
 published_at: '2026-12-16T05:48:41Z'
 tags:
 - agents
@@ -22,9 +22,9 @@ archived: false
 created_at: '2026-04-10T20:46:33Z'
 pushed_at: '2026-12-18T16:16:18Z'
 resource_id: github:run-llama/parsebench
-first_seen: '2026-12-19T02:12:55.225594+05:30'
-last_seen: '2026-12-19T02:12:55.225594+05:30'
-last_checked: '2026-12-19T02:12:55.225594+05:30'
+first_seen: '2026-12-19T10:59:18.293687+05:30'
+last_seen: '2026-12-19T10:59:18.293687+05:30'
+last_checked: '2026-12-19T10:59:18.293687+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized evaluation benchmark specifically designed for assessing document parsing, OCR, and table extraction capabilities in AI agents and Vision-Language Models.
-* Integrates directly with LlamaIndex to streamline the execution and scoring of various LLM-based document-parsing pipelines.
-* Measures parsing fidelity across complex PDF layouts to benchmark machine learning performance on unstructured data extraction.
+* Serves as a specialized document parsing benchmark and evaluation framework designed specifically for AI agents and vision-language models.
+* Evaluates complex document understanding capabilities, including PDF parsing, optical character recognition (OCR), and structured table extraction.
+* Integrates directly into the LlamaIndex ecosystem to benchmark machine learning pipelines processing unstructured documents.
 
 ## Why It Matters
 

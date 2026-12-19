@@ -4,12 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vin67/crewai_docker
-collected_at: '2026-12-18T20:49:47.329610+05:30'
+collected_at: '2026-12-19T11:00:33.352724+05:30'
 published_at: '2026-03-15T20:13:41Z'
 tags:
 - agents
 - github-repo
 - python
+- workflows
 stars: 9
 language: Python
 status: active
@@ -17,9 +18,9 @@ archived: false
 created_at: '2024-12-02T21:32:28Z'
 pushed_at: '2024-12-02T22:01:46Z'
 resource_id: github:vin67/crewai_docker
-first_seen: '2026-12-18T20:49:47.329610+05:30'
-last_seen: '2026-12-18T20:49:47.329610+05:30'
-last_checked: '2026-12-18T20:49:47.329610+05:30'
+first_seen: '2026-12-19T11:00:33.352724+05:30'
+last_seen: '2026-12-19T11:00:33.352724+05:30'
+last_checked: '2026-12-19T11:00:33.352724+05:30'
 health_score: 100
 ---
 
@@ -27,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a standardized Dockerfile template specifically configured for deploying Python-based CrewAI multi-agent applications.
-* Establishes a containerized execution environment to isolate dependencies and runtime configurations for CrewAI agents and tools.
-* Simplifies reproducibility and deployment pipelines by encapsulating the required Python runtime and framework dependencies within a single container image.
+* Provides a standardized Dockerfile template specifically configured for containerizing Python-based CrewAI multi-agent applications.
+* Encapsulates system dependencies and Python runtime environments to ensure consistent execution of CrewAI workflows across different host infrastructures.
+* Streamlines deployment pipelines by abstracting containerization setups for AI agent orchestrations.
 
 ## Why It Matters
 

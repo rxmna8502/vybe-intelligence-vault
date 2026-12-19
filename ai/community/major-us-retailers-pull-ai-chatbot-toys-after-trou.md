@@ -13,13 +13,14 @@ collected_at: '2026-12-19T02:09:24.667514+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:major-us-retailers-pull-ai-chatbot-toys-after-trou
 first_seen: '2026-12-19T02:09:24.667514+05:30'
 last_seen: '2026-12-19T02:09:24.667514+05:30'
 last_checked: '2026-12-19T02:09:24.667514+05:30'
 health_score: 100
 ---
+
 
 # Major US retailers pull AI chatbot toys after troubling consumer tests
 

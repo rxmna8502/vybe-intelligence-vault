@@ -13,13 +13,14 @@ collected_at: '2026-12-19T02:09:23.096095+05:30'
 tags:
 - ai
 - hackernews
-status: active
+status: inactive
 resource_id: hackernews:m-7-1-east-of-hokkaido-japan
 first_seen: '2026-12-19T02:09:23.096095+05:30'
 last_seen: '2026-12-19T02:09:23.096095+05:30'
 last_checked: '2026-12-19T02:09:23.096095+05:30'
 health_score: 100
 ---
+
 
 # M 7.1 – East of Hokkaido, Japan
 

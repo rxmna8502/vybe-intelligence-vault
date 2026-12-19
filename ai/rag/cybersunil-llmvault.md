@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/CyberSunil/LLMVault
-collected_at: '2026-12-19T02:11:25.186558+05:30'
+collected_at: '2026-12-19T10:57:48.211537+05:30'
 published_at: '2026-12-18T20:01:50Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2026-07-15T08:18:22Z'
 pushed_at: '2026-11-13T14:26:14Z'
 resource_id: github:cybersunil/llmvault
-first_seen: '2026-12-19T02:11:25.186558+05:30'
-last_seen: '2026-12-19T02:11:25.186558+05:30'
-last_checked: '2026-12-19T02:11:25.186558+05:30'
+first_seen: '2026-12-19T10:57:48.211537+05:30'
+last_seen: '2026-12-19T10:57:48.211537+05:30'
+last_checked: '2026-12-19T10:57:48.211537+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a training platform specifically engineered around the OWASP LLM Top 10 vulnerabilities for offensive AI security and penetration testing.
-* Covers distinct attack surfaces including direct/indirect prompt injection, Retrieval-Augmented Generation (RAG) security flaws, and autonomous agent vulnerabilities.
-* Delivered as a containerized Python environment designed for Capture-the-Flag (CTF) challenges and Generative AI red-teaming exercises.
+* Implements an intentionally vulnerable training platform mapping directly to the OWASP LLM Top 10 vulnerabilities for structured AI security assessment.
+* Covers specialized attack surfaces including direct/indirect prompt injection, Retrieval-Augmented Generation (RAG) manipulation, and autonomous agent security flaws.
+* Containerized via Docker to facilitate GenAI penetration testing, red teaming exercises, and Capture-the-Flag (CTF) challenges.
 
 ## Why It Matters
 

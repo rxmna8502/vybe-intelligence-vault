@@ -4,9 +4,10 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ritik-prog/n8n-automation-templates-5000
-collected_at: '2026-12-19T02:10:30.139253+05:30'
+collected_at: '2026-12-19T10:56:53.240422+05:30'
 published_at: '2026-12-16T12:14:01Z'
 tags:
+- agents
 - github-repo
 - rag
 - scripts
@@ -20,9 +21,9 @@ archived: false
 created_at: '2025-08-05T16:00:00Z'
 pushed_at: '2026-07-10T11:27:53Z'
 resource_id: github:ritik-prog/n8n-automation-templates-5000
-first_seen: '2026-12-19T02:10:30.139253+05:30'
-last_seen: '2026-12-19T02:10:30.139253+05:30'
-last_checked: '2026-12-19T02:10:30.139253+05:30'
+first_seen: '2026-12-19T10:56:53.240422+05:30'
+last_seen: '2026-12-19T10:56:53.240422+05:30'
+last_checked: '2026-12-19T10:56:53.240422+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a collection of 5,000+ production-ready n8n workflow templates spanning AI, CRM, finance, e-commerce, marketing, and RAG automations.
-* Serves as an open-source repository designed to accelerate the deployment of complex, real-world data pipelines and integrations.
-* Facilitates scalable node-based orchestration and enterprise process automation without manual workflow design overhead.
+* Provides a curated collection of 5,000+ production-ready n8n workflow templates covering enterprise domains including AI, CRM, finance, e-commerce, and marketing.
+* Features specialized automation pipelines for Retrieval-Augmented Generation (RAG) and complex multi-agent system integrations.
+* Serves as an open-source repository designed for rapid deployment and scaling of enterprise-grade node-based workflows.
 
 ## Why It Matters
 

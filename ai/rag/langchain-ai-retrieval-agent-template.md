@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/langchain-ai/retrieval-agent-template
-collected_at: '2026-12-18T02:18:44.649462+05:30'
-published_at: '2026-11-15T13:07:32Z'
+collected_at: '2026-12-19T11:00:23.479867+05:30'
+published_at: '2026-12-18T04:06:04Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
 - workflows
-stars: 183
+stars: 184
 language: Python
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-08-21T20:47:35Z'
 pushed_at: '2026-12-06T22:15:34Z'
 resource_id: github:langchain-ai/retrieval-agent-template
-first_seen: '2026-12-18T02:18:44.649462+05:30'
-last_seen: '2026-12-18T02:18:44.649462+05:30'
-last_checked: '2026-12-18T02:18:44.649462+05:30'
+first_seen: '2026-12-19T11:00:23.479867+05:30'
+last_seen: '2026-12-19T11:00:23.479867+05:30'
+last_checked: '2026-12-19T11:00:23.479867+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a stateful retrieval agent architecture utilizing Python and LangGraph for deterministic and cyclical graph-based workflow orchestration.
-* Provides a standardized project structure designed for rapid instantiation of Retrieval-Augmented Generation (RAG) applications with built-in agentic decision-making loops.
-* Leverages LangGraph-specific primitives to manage conversation state, memory persistence, and tool-calling routines for context-aware document retrieval.
+* Implements a retrieval-augmented generation (RAG) agent architecture using LangGraph and Python.
+* Designed as a standardized template for deploying stateful, graph-based retrieval workflows.
+* Integrates with LangChain ecosystem primitives for document ingestion, indexing, and agentic query execution.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: langchain-ai
-- Stars: 183
+- Stars: 184
 - Forks: 57
 - Language: Python
 - Topics: langgraph, langgraph-python, langgraph-template
-- Last Updated: 2026-11-15T13:07:32Z
+- Last Updated: 2026-12-18T04:06:04Z
 - License: MIT
 - Archived: No
 - Created At: 2024-08-21T20:47:35Z

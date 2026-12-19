@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ajac-zero/example-rag-app
-collected_at: '2026-12-19T02:10:55.169417+05:30'
+collected_at: '2026-12-19T10:57:18.242246+05:30'
 published_at: '2026-12-14T20:24:18Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-02-18T16:15:24Z'
 pushed_at: '2026-01-15T20:18:12Z'
 resource_id: github:ajac-zero/example-rag-app
-first_seen: '2026-12-19T02:10:55.169417+05:30'
-last_seen: '2026-12-19T02:10:55.169417+05:30'
-last_checked: '2026-12-19T02:10:55.169417+05:30'
+first_seen: '2026-12-19T10:57:18.242246+05:30'
+last_seen: '2026-12-19T10:57:18.242246+05:30'
+last_checked: '2026-12-19T10:57:18.242246+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source Retrieval-Augmented Generation (RAG) architecture in TypeScript featuring comprehensive type-checking and complete 100% test coverage.
-* Integrates LiteLLM to provide multi-model support across over 100 LLM providers alongside Langfuse for end-to-end LLM observability and tracing.
-* Packaged as a fully Dockerized deployment ready for rapid containerized execution and scaling.
+* Implements a full-stack TypeScript RAG application featuring complete static type-checking and 100% test coverage.
+* Integrates LiteLLM for multi-provider support across 100+ LLM backends and Langfuse for production-grade observability.
+* Fully containerized via Docker for streamlined deployment and execution.
 
 ## Why It Matters
 

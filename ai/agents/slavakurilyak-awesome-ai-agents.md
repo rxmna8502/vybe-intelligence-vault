@@ -4,14 +4,14 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/slavakurilyak/awesome-ai-agents
-collected_at: '2026-12-19T02:12:45.208903+05:30'
-published_at: '2026-12-18T18:04:42Z'
+collected_at: '2026-12-19T10:59:08.301243+05:30'
+published_at: '2026-12-19T01:19:27Z'
 tags:
 - agents
 - github-repo
 - go
 - hackernews
-stars: 3105
+stars: 3108
 language: Go
 status: active
 license: MIT
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-01-15T12:48:42Z'
 pushed_at: '2026-12-18T17:35:17Z'
 resource_id: github:slavakurilyak/awesome-ai-agents
-first_seen: '2026-12-19T02:12:45.208903+05:30'
-last_seen: '2026-12-19T02:12:45.208903+05:30'
-last_checked: '2026-12-19T02:12:45.208903+05:30'
+first_seen: '2026-12-19T10:59:08.301243+05:30'
+last_seen: '2026-12-19T10:59:08.301243+05:30'
+last_checked: '2026-12-19T10:59:08.301243+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating over 300 technical resources, frameworks, and tools dedicated to agentic AI development.
-* Serves as a comprehensive directory for tracking state-of-the-art architectures, multi-agent systems, and autonomous execution paradigms.
-* Maintained with community-driven updates focusing specifically on the software engineering and algorithmic components of AI agents.
+* Curated repository containing over 300 technical resources, frameworks, and tools dedicated to agentic AI systems.
+* Written in Go and maintained as an exhaustive reference list for developers building autonomous software agents.
+* Aggregates diverse topics across the AI agent ecosystem, tracking community-driven contributions and emerging design patterns.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: slavakurilyak
-- Stars: 3105
+- Stars: 3108
 - Forks: 849
 - Language: Go
 - Topics: agent, agentic, agents
-- Last Updated: 2026-12-18T18:04:42Z
+- Last Updated: 2026-12-19T01:19:27Z
 - License: MIT
 - Archived: No
 - Created At: 2024-01-15T12:48:42Z

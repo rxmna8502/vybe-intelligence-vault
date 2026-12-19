@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/jxzhangjhu/Awesome-LLM-RAG
-collected_at: '2026-12-19T02:11:10.127033+05:30'
+collected_at: '2026-12-19T10:57:33.243122+05:30'
 published_at: '2026-12-15T17:57:32Z'
 tags:
 - github-repo
 - hackernews
-- paper
 - rag
 - unknown
 stars: 1377
@@ -19,9 +18,9 @@ archived: false
 created_at: '2023-10-26T17:47:05Z'
 pushed_at: '2026-12-16T22:18:18Z'
 resource_id: github:jxzhangjhu/awesome-llm-rag
-first_seen: '2026-12-19T02:11:10.127033+05:30'
-last_seen: '2026-12-19T02:11:10.127033+05:30'
-last_checked: '2026-12-19T02:11:10.127033+05:30'
+first_seen: '2026-12-19T10:57:33.243122+05:30'
+last_seen: '2026-12-19T10:57:33.243122+05:30'
+last_checked: '2026-12-19T10:57:33.243122+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating research papers, frameworks, and tools focused on advanced Retrieval-Augmented Generation (RAG) for Large Language Models.
-* Covers core technical subdomains including dense/sparse embedding models, vector database integration, and retrieval optimization pipelines.
-* Tracks state-of-the-art methodologies for mitigating hallucinations, improving context relevance, and scaling knowledge-intensive NLP tasks.
+* Curated collection of advanced Retrieval-Augmented Generation (RAG) techniques, models, and frameworks tailored for Large Language Models.
+* Comprehensive coverage of information retrieval methodologies, dense and sparse embedding strategies, and vector database integrations.
+* Structured resources focused on mitigating LLM hallucinations and optimizing context injection pipelines for domain-specific knowledge generation.
 
 ## Why It Matters
 

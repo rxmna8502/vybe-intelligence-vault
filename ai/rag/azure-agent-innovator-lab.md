@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Azure/agent-innovator-lab
-collected_at: '2026-12-19T02:11:05.178018+05:30'
+collected_at: '2026-12-19T10:57:28.296756+05:30'
 published_at: '2026-07-27T08:49:39Z'
 tags:
 - agents
@@ -22,9 +22,9 @@ archived: false
 created_at: '2025-01-02T08:11:52Z'
 pushed_at: '2026-02-20T14:45:01Z'
 resource_id: github:azure/agent-innovator-lab
-first_seen: '2026-12-19T02:11:05.178018+05:30'
-last_seen: '2026-12-19T02:11:05.178018+05:30'
-last_checked: '2026-12-19T02:11:05.178018+05:30'
+first_seen: '2026-12-19T10:57:28.296756+05:30'
+last_seen: '2026-12-19T10:57:28.296756+05:30'
+last_checked: '2026-12-19T10:57:28.296756+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides architectural patterns and implementation guides for building, evaluating, and scaling AI agents on Azure infrastructure.
-* Focuses on advanced Retrieval-Augmented Generation (RAG) methodologies and search optimization techniques to improve agent context retrieval.
-* Utilizes Jupyter Notebooks to demonstrate practical workflows for agent design, orchestration, and performance evaluation.
+* Implements advanced Retrieval-Augmented Generation (RAG) architectures and search optimization techniques within Azure environments.
+* Provides reference implementations for autonomous AI agent design patterns and execution workflows.
+* Features comprehensive evaluation frameworks for assessing agent performance and reliability using Jupyter Notebooks.
 
 ## Why It Matters
 
