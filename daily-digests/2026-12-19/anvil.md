@@ -1,42 +1,19 @@
 ---
-title: jeganxthan/Anvil
-content_type: repo
-engine: v2
-category: daily-digests/2026-12-19
-tech_stack:
-- Rust
-- Python
-- FastAPI
-- React
-- TypeScript
-- Tauri
-- SQLite
-- PostgreSQL
-- Redis
-- LangChain
-- LlamaIndex
-- LangGraph
-- Qdrant
-- FAISS
-- Chroma
-- MCP
-- Tokio
-- Tailwind CSS
+title: "jeganxthan/Anvil"
+content_type: "repo"
+engine: "v2"
+category: "Orchestrator"
+tech_stack: ["Rust", "Python", "FastAPI", "React", "TypeScript", "Tauri", "SQLite", "PostgreSQL", "Redis", "LangChain", "LlamaIndex", "LangGraph", "Qdrant", "FAISS", "Chroma", "MCP", "Tokio", "Tailwind CSS"]
 quality_score: 8
 rag_relevance: 10
-deployment_complexity: Medium
-tags:
-- AI Workspace
-- Multi-Provider LLM
-- RAG/CAG/MAG
-- Modular Architecture
-- Desktop Application
-source: https://github.com/jeganxthan/Anvil
+deployment_complexity: "Medium"
+tags: ["AI Workspace", "Multi-Provider LLM", "RAG/CAG/MAG", "Modular Architecture", "Desktop Application"]
+source: "https://github.com/jeganxthan/Anvil"
 stars: 0
-language: Python
-last_updated: '2026-08-07T12:27:09Z'
-discovered_at: '2026-08-07T13:03:48Z'
-evaluated_by: mistral-small-latest
+language: "Python"
+last_updated: "2026-08-07T12:27:09Z"
+discovered_at: "2026-08-07T13:03:48Z"
+evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
