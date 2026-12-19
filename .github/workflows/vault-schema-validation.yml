@@ -1,0 +1,30 @@
+﻿name: Vault Schema Validation
+
+on:
+  pull_request:
+    paths:
+      - "ai/**"
+      - "intelligence/**"
+      - "schema/**"
+      - "scripts/validate_vault.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml jsonschema
+      - name: Validate node frontmatter (schema + semantic rules)
+        run: python scripts/validate_vault.py --fail-on-errors --report vault-validation-report.json
+      - name: Upload report
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: vault-validation-report
+          path: vault-validation-report.json

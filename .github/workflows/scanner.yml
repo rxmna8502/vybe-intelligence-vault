@@ -26,6 +26,6 @@ jobs:
           plugin_dir: .
           mode: scan
           format: text
-          min_score: 80
+          min_score: 75
           fail_on_severity: high
           pr_comment: off

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <style>
+    .apex { fill: #F0ECE1; }
+    @media (prefers-color-scheme: light) { .apex { fill: #141413; } }
+  </style>
+  <g id="icon">
+    <rect fill="#E05A47" x="80" y="96" width="128" height="64" rx="4" />
+    <rect fill="#E05A47" x="304" y="96" width="128" height="64" rx="4" />
+    <rect fill="#E5A93C" x="128" y="192" width="112" height="64" rx="4" />
+    <rect fill="#E5A93C" x="272" y="192" width="112" height="64" rx="4" />
+    <rect fill="#5BA88F" x="176" y="288" width="160" height="64" rx="4" />
+    <rect class="apex" x="224" y="384" width="64" height="48" rx="4" />
+  </g>
+</svg>

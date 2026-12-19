@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/rxmna8502/vybe-intelligence-vault/schema/node.schema.json",
+  "title": "Vybe Intelligence Node Frontmatter",
+  "description": "Schema for the YAML frontmatter of every intelligence node in the vault. Sentinel strings (\"None\", \"N/A\") are rejected by the validator's semantic pass; types here enforce null instead.",
+  "type": "object",
+  "required": ["title", "category", "resource_id", "status"],
+  "additionalProperties": true,
+  "properties": {
+    "title": { "type": "string", "minLength": 3, "maxLength": 300 },
+    "category": { "type": "string", "pattern": "^[a-z0-9][a-z0-9/_-]*$" },
+    "source_type": { "type": ["string", "null"], "pattern": "^[a-z0-9_-]+$" },
+    "source_name": { "type": ["string", "null"], "maxLength": 200 },
+    "source_url": { "type": ["string", "null"], "pattern": "^https?://\\S+$" },
+    "authors": { "type": "array", "items": { "type": "string", "minLength": 1, "maxLength": 200 } },
+    "year": { "type": ["integer", "null"], "minimum": 1970, "maximum": 2100 },
+    "citation_count": { "type": ["integer", "null"], "minimum": 0 },
+    "code_url": { "type": ["string", "null"], "pattern": "^https?://\\S+$" },
+    "stars": { "type": ["integer", "null"], "minimum": 0 },
+    "published_at": { "type": ["string", "null"], "format": "date-time" },
+    "collected_at": { "type": ["string", "null"], "format": "date-time" },
+    "first_seen": { "type": ["string", "null"], "format": "date-time" },
+    "last_seen": { "type": ["string", "null"], "format": "date-time" },
+    "last_checked": { "type": ["string", "null"], "format": "date-time" },
+    "tags": {
+      "type": "array",
+      "maxItems": 16,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$", "maxLength": 40 }
+    },
+    "status": { "type": "string", "enum": ["new", "active", "degraded", "archived"] },
+    "resource_id": { "type": "string", "minLength": 3, "maxLength": 200 },
+    "health_score": { "type": ["integer", "null"], "minimum": 0, "maximum": 100 },
+    "content_type": { "type": ["string", "null"], "enum": ["repo", "paper", "blog", "tool", "dataset", null] },
+    "engine": { "type": ["string", "null"] },
+    "quality_score": { "type": ["number", "null"], "minimum": 0, "maximum": 10 },
+    "summary": { "type": ["string", "null"], "maxLength": 2000 }
+  }
+}
+

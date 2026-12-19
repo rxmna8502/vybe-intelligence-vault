@@ -1,4 +1,4 @@
-name: Deploy World to GitHub Pages
+name: Deploy Editorial Web UI to GitHub Pages
 
 on:
   push:
@@ -18,32 +18,29 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - name: Checkout vybe-intelligence-engine (web adapter)
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          node-version: 20
+          repository: rxmna8502/vybe-intelligence-engine
+          path: engine
 
-      - name: Build Index
-        run: node scripts/build-index.js
-        
-      - name: Install dependencies
-        working-directory: ./world
-        run: npm install
-        
-      - name: Build website
-        working-directory: ./world
-        run: npm run build
+      - name: Refresh manifest and rules-index from latest engine release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p engine/adapters/web/data
+          gh release download -R rxmna8502/vybe-intelligence-engine \
+            --pattern "manifest.json" \
+            --pattern "rules-index.json" \
+            --dir engine/adapters/web/data --clobber || echo "Using bundled web data"
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with:
-          path: './world/dist'
+          path: ./engine/adapters/web
 
   deploy:
     environment:
@@ -54,4 +51,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

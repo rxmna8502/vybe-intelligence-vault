@@ -1,0 +1,78 @@
+name: Skills Ownership Guard
+
+on:
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  guard-skills:
+    name: Enforce Author-Scoped Skills
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Check skills/ ownership and append-only rules
+        env:
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          REPO_OWNER: ${{ github.repository_owner }}
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, sys
+          from pathlib import Path
+
+          author = os.environ["PR_AUTHOR"].strip().lower()
+          owner = os.environ["REPO_OWNER"].strip().lower()
+          base_ref = os.environ["BASE_REF"].strip()
+
+          if author == owner:
+              print(f"Owner '{author}' allowed to maintain all skills/ paths.")
+              sys.exit(0)
+
+          raw = subprocess.check_output(
+              ["git", "diff", "--name-status", "-z", f"origin/{base_ref}...HEAD", "--", "skills/"]
+          )
+          if not raw:
+              print("No changes in skills/. Check passed.")
+              sys.exit(0)
+
+          tokens = raw.decode("utf-8", errors="replace").split("\0")
+          i = 0
+          errors = []
+          allowed_prefix = f"skills/{author}/"
+
+          while i < len(tokens) and tokens[i]:
+              status = tokens[i]
+              i += 1
+              code = status[0]
+              if code in ("R", "C"):
+                  old_path = tokens[i]; new_path = tokens[i + 1]; i += 2
+                  paths = [old_path, new_path]
+              else:
+                  path = tokens[i]; i += 1
+                  paths = [path]
+
+              for p in paths:
+                  norm = p.replace("\\", "/")
+                  if not norm.lower().startswith(allowed_prefix):
+                      errors.append(
+                          f"[{status}] '{norm}' — blocked. Contributors may only add/edit inside '{allowed_prefix}'."
+                      )
+                  elif code != "D" and Path(norm).name.lower() == "skill.md":
+                      text = Path(norm).read_text(encoding="utf-8", errors="replace")
+                      if not text.startswith("---"):
+                          errors.append(f"[{status}] '{norm}' — SKILL.md must start with YAML frontmatter ('---').")
+
+          if errors:
+              print("Skills Ownership Guard FAILED:")
+              for e in errors:
+                  print("  -", e)
+              sys.exit(1)
+
+          print(f"All skills/ changes belong to '{allowed_prefix}'. Passed.")
+          PY
