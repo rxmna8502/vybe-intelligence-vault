@@ -1,49 +1,52 @@
 ---
-title: "roicai/mcp-server"
+title: "openfacet/mcp-server"
 content_type: "repo"
 engine: "v2"
 category: "Tooling"
-tech_stack: ["JavaScript", "Node.js", "Model Context Protocol (MCP)", "REST API", "npm"]
-quality_score: 9
-rag_relevance: 10
-deployment_complexity: "Low"
-tags: ["financial data", "MCP server", "stock market", "real-time data", "AI assistants"]
-source: "https://github.com/roicai/mcp-server"
+tech_stack: ["JavaScript", "Model Context Protocol (MCP)", "Node.js", "Cloudflare Workers", "HTTP", "JSON-RPC"]
+quality_score: 8
+rag_relevance: 6
+deployment_complexity: "Medium"
+tags: ["diamond pricing", "real-time analytics", "MCP server", "market data", "interpolation algorithms"]
+source: "https://github.com/openfacet/mcp-server"
 stars: 2
 language: "JavaScript"
-last_updated: "2026-08-07T10:02:59Z"
-discovered_at: "2026-08-07T10:03:51Z"
+last_updated: "2026-08-08T03:24:30Z"
+discovered_at: "2026-08-08T03:28:07Z"
 evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-A financial data MCP server that connects AI assistants to real-time and historical financial data for 60,000+ public companies via the Model Context Protocol (MCP). It provides standardized financial statements, ratios, valuation multiples, earnings call transcripts, and stock prices through a self-hosted or hosted solution.
+A Model Context Protocol (MCP) server implementation for OpenFacet's Diamond Pricing API, providing real-time diamond pricing data, interpolation algorithms, and market depth analytics via MCP-compliant tools.
 
 ## Key Features
-- 25+ read-only tools for financial analysis including income statements, balance sheets, cash flow, ratios, valuation multiples, and earnings call transcripts
-- Supports 60,000+ public companies across 70+ global exchanges with standardized financial data
-- Compatible with major AI assistants (Claude, ChatGPT, Cursor, VS Code, Codex) via MCP
-- Self-hosted or hosted solution with free API key access
-- Real-time and historical stock prices, financial ratios, and company profiles
+- Implements MCP 2026-07-28 protocol for structured tool calls and responses
+- Provides real-time diamond pricing with interpolation across carat, color, and clarity
+- Offers DCX Index and market depth analytics for trend tracking
+- Supports multiple deployment modes: Node.js HTTP server, Cloudflare Worker, and stdio transport
+- Zero external dependencies with vanilla JavaScript implementation
 
 ## Why It Matters for RAG Builders
-It enables AI assistants to fetch clean, standardized financial data on demand, eliminating manual data retrieval and improving RAG accuracy for financial applications.
+This MCP server enables AI agents to fetch real-time diamond pricing and market analytics, enhancing decision-making for e-commerce, financial modeling, or procurement applications.
 
 ## Tech Stack Deep Dive
 ### JavaScript
 Automated review identified **JavaScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Node.js
-Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
 ### Model Context Protocol (MCP)
 Automated review identified **Model Context Protocol (MCP)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### REST API
-Automated review identified **REST API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Node.js
+Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### npm
-Automated review identified **npm** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Cloudflare Workers
+Automated review identified **Cloudflare Workers** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### HTTP
+Automated review identified **HTTP** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### JSON-RPC
+Automated review identified **JSON-RPC** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

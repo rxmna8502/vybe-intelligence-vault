@@ -1,6 +1,6 @@
 # Vybe AI Intelligence Synthesis Report
 
-Generated at: `2026-12-19T06:01:26.531540+05:30`
+Generated at: `2026-12-19T09:58:34.886168+05:30`
 
 ## Executive Summary
 
@@ -8,7 +8,7 @@ This report summarizes the major shifts, new entries, and delta movements across
 
 ## ✨ New Discoveries
 
-- **[SUGGEST] - ** - Score: `0` in category `` ([File](../.github/ISSUE_TEMPLATE/resource-suggestion.md))
+- **langchain-ai/langgraph** - Score: `0` in category `Agent Framework` ([File](../docs/sample-digest.md))
 
 ## Top Trending Resources
 
@@ -26,7 +26,7 @@ This report summarizes the major shifts, new entries, and delta movements across
 ## 🚀 Fastest Rising Tools
 
 - **infiniflow/ragflow** - (Rank Change: `+27174`) ([File](../ai/rag/infiniflow-ragflow-2.md))
-- **Medium Status** - (Rank Change: `+265`) ([File](../ai/rag/medium-status.md))
+- **Medium Privacy Policy | by Medium | Medium Policy** - (Rank Change: `+8518`) ([File](../ai/rag/medium-privacy-policy-by-medium-medium-policy.md))
 - **AgentOps-AI/agentops** - (Rank Change: `+264`) ([File](../ai/agents/agentops-ai-agentops.md))
 - **alexfazio/crewAI-quickstart** - (Rank Change: `+264`) ([File](../ai/agents/alexfazio-crewai-quickstart.md))
 - **crewAIInc/crewAI-tools** - (Rank Change: `+264`) ([File](../ai/agents/crewaiinc-crewai-tools.md))

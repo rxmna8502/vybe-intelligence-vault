@@ -1,55 +1,55 @@
 ---
-title: "supernavyl/cortex"
+title: "Obelyth/cortex"
 content_type: "repo"
 engine: "v2"
-category: "Tooling"
-tech_stack: ["Rust", "Cargo", "Unix sockets", "SQLite", "MCP (Model Context Protocol)", "systemd", "musl libc"]
+category: "Orchestrator"
+tech_stack: ["TypeScript", "Node.js", "MCP (Model Context Protocol)", "GitHub API", "Vercel (for deployment)", "Markdown", "Git"]
 quality_score: 9
-rag_relevance: 8
+rag_relevance: 10
 deployment_complexity: "Medium"
-tags: ["code verification", "sandboxing", "Rust development", "AI safety", "pre-apply gating"]
-source: "https://github.com/supernavyl/cortex"
-stars: 0
-language: "Rust"
-last_updated: "2026-07-10T18:19:20Z"
-discovered_at: "2026-07-10T18:22:47Z"
+tags: ["MCP", "private knowledge base", "citation verification", "markdown notes", "AI assistant integration"]
+source: "https://github.com/Obelyth/cortex"
+stars: 1
+language: "TypeScript"
+last_updated: "2026-08-05T02:09:05Z"
+discovered_at: "2026-08-05T02:18:05Z"
 evaluated_by: "mistral-small-latest"
 ---
 
 ## Summary
-Cortex is a Rust-specific pre-apply verification daemon that gates AI-generated code edits by running `cargo check` in a sandbox before allowing changes to touch the filesystem. It ensures only compilable diffs are applied, reducing hallucinations in coding AI workflows.
+Cortex is a private markdown-based memory system served over MCP, enabling trusted AI assistants like Claude to access and cite your notes with verifiable accuracy. It acts as a bridge between your private GitHub repo (containing markdown notes) and MCP clients, ensuring every answer is backed by direct citations from your files.
 
 ## Key Features
-- Pre-apply compilation gate using `cargo check` in a sandboxed environment
-- Automatic retry loop (up to 6 rounds) for failed edits with compiler feedback
-- MCP server integration for seamless use with AI coding agents (Claude Code, Cursor)
-- Atomic, fsync-backed writes to ensure data integrity
-- Strict Rust-only scope with clear architectural decision records (ADRs) for future expansion
+- Private markdown brain stored in a GitHub repo with git history as the undo mechanism
+- Deterministic citation verification for every answer (no model-in-the-loop trust assumptions)
+- Nine MCP tools for reading, writing, and reviewing notes with granular access control
+- Model-agnostic architecture with allowlisted readers (Claude, OpenAI, Gemini) and default Claude due to proven accuracy
+- Guest mode for untrusted assistants with scoped read/propose capabilities and daily budgets
 
 ## Why It Matters for RAG Builders
-Cortex prevents AI-generated code hallucinations from corrupting Rust projects by verifying edits compile before they touch disk, making it essential for reliable AI-assisted Rust development.
+Cortex provides a secure, verifiable way to integrate private knowledge bases with AI assistants, ensuring answers are grounded in direct citations from your files without relying on model-generated summaries.
 
 ## Tech Stack Deep Dive
-### Rust
-Automated review identified **Rust** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### TypeScript
+Automated review identified **TypeScript** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### Cargo
-Automated review identified **Cargo** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### Unix sockets
-Automated review identified **Unix sockets** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
-
-### SQLite
-Automated review identified **SQLite** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Node.js
+Automated review identified **Node.js** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 ### MCP (Model Context Protocol)
 Automated review identified **MCP (Model Context Protocol)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### systemd
-Automated review identified **systemd** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### GitHub API
+Automated review identified **GitHub API** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
-### musl libc
-Automated review identified **musl libc** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+### Vercel (for deployment)
+Automated review identified **Vercel (for deployment)** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Markdown
+Automated review identified **Markdown** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
+
+### Git
+Automated review identified **Git** as a key module contributing to infrastructure orchestration or cognitive reasoning boundaries in this project.
 
 
 

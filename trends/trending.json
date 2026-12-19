@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:01:26.531540+05:30",
+  "generated_at": "2026-12-19T09:58:34.886168+05:30",
   "trending_resources": [
     {
       "id": "github:agentops-ai/agentops",
@@ -147,15 +147,15 @@
       "tier": "tier-3"
     },
     {
-      "id": "blog:medium-status",
-      "title": "Medium Status",
+      "id": "blog:medium-privacy-policy-by-medium-medium-policy",
+      "title": "Medium Privacy Policy | by Medium | Medium Policy",
       "category": "ai/rag",
       "source_type": "web",
-      "url": "https://status.medium.com",
-      "file_path": "ai/rag/medium-status.md",
+      "url": "https://policy.medium.com/medium-privacy-policy-f03bf92035c9",
+      "file_path": "ai/rag/medium-privacy-policy-by-medium-medium-policy.md",
       "score": 0,
       "score_change": 0,
-      "rank_change": 265,
+      "rank_change": 8518,
       "new_resource": false,
       "tier": "tier-3"
     },
@@ -266,12 +266,12 @@
   ],
   "new_discoveries": [
     {
-      "id": "blog:suggest",
-      "title": "[SUGGEST] - ",
-      "category": "",
+      "id": "blog:langchain-ai-langgraph",
+      "title": "langchain-ai/langgraph",
+      "category": "Agent Framework",
       "source_type": "",
       "url": "",
-      "file_path": ".github/ISSUE_TEMPLATE/resource-suggestion.md",
+      "file_path": "docs/sample-digest.md",
       "score": 0,
       "score_change": 0,
       "rank_change": 0,
