@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials
-collected_at: '2026-12-19T10:56:48.221459+05:30'
+collected_at: '2026-12-19T19:50:56.625030+05:30'
 published_at: '2026-12-16T19:40:04Z'
 tags:
 - agents
 - github-repo
+- hackernews
 - python
 - rag
-- workflows
 stars: 4040
 language: Python
 status: active
@@ -20,9 +20,9 @@ archived: false
 created_at: '2017-07-13T19:46:01Z'
 pushed_at: '2026-12-09T18:48:07Z'
 resource_id: github:tarrysingh/artificial-intelligence-deep-learning-machine-learning-tutorials
-first_seen: '2026-12-19T10:56:48.221459+05:30'
-last_seen: '2026-12-19T10:56:48.221459+05:30'
-last_checked: '2026-12-19T10:56:48.221459+05:30'
+first_seen: '2026-12-19T19:50:56.625030+05:30'
+last_seen: '2026-12-19T19:50:56.625030+05:30'
+last_checked: '2026-12-19T19:50:56.625030+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides free, hands-on Python tutorials and autograded lessons compatible across multiple execution environments, including Google Colab, Kaggle, Binder, GitHub Codespaces, and local Jupyter instances.
-* Covers advanced MLOps and responsible AI topics, featuring EU AI Act conformity evidence, model risk management, model validation, and predictive maintenance workflows.
-* Implements cutting-edge architectures such as Retrieval-Augmented Generation (RAG), autonomous AI agents, Model Context Protocol (MCP), document extraction, and MuJoCo-simulated humanoid robotics.
+* Provides free, hands-on AI and deep learning courses compatible across multiple execution environments, including Google Colab, Kaggle, Binder, and Jupyter notebooks.
+* Features autograded lessons covering advanced technical domains such as RAG systems, AI agents, Model Context Protocol (MCP), and MuJoCo-based humanoid robotics simulation.
+* Implements enterprise-grade MLOps and responsible AI components focusing on EU AI Act conformity evidence, model validation, risk management, and predictive maintenance.
 
 ## Why It Matters
 

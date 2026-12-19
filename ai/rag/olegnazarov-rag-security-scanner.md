@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/olegnazarov/rag-security-scanner
-collected_at: '2026-12-19T10:57:53.249573+05:30'
+collected_at: '2026-12-19T19:52:01.595564+05:30'
 published_at: '2026-11-29T17:11:49Z'
 tags:
 - github-repo
 - openai
 - python
 - rag
+- workflows
 stars: 78
 language: Python
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2025-07-15T14:16:25Z'
 pushed_at: '2025-09-14T06:39:55Z'
 resource_id: github:olegnazarov/rag-security-scanner
-first_seen: '2026-12-19T10:57:53.249573+05:30'
-last_seen: '2026-12-19T10:57:53.249573+05:30'
-last_checked: '2026-12-19T10:57:53.249573+05:30'
+first_seen: '2026-12-19T19:52:01.595564+05:30'
+last_seen: '2026-12-19T19:52:01.595564+05:30'
+last_checked: '2026-12-19T19:52:01.595564+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements automated security scanning and penetration testing specifically targeting Retrieval-Augmented Generation (RAG) pipelines, LLM-based chatbots, and virtual assistants.
-* Detects and evaluates critical AI vulnerabilities mapped to the OWASP Top 10 for Large Language Models, with a primary focus on prompt injection and knowledge retrieval bypasses.
-* Built in Python to facilitate automated red-teaming, security audits, and continuous vulnerability assessment for AI-powered applications.
+* Automates vulnerability assessment and penetration testing specifically targeting Retrieval-Augmented Generation (RAG) pipelines, LLM-based chatbots, and AI knowledge bases.
+* Detects critical AI security flaws including prompt injection vectors, context manipulation, and adherence risks mapped to OWASP standards.
+* Implements programmatic security auditing and red-teaming workflows within Python environments to validate AI application robustness prior to deployment.
 
 ## Why It Matters
 

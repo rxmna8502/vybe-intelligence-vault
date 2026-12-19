@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IBM/mt-rag-benchmark
-collected_at: '2026-12-19T10:57:43.331684+05:30'
+collected_at: '2026-12-19T19:51:51.684323+05:30'
 published_at: '2026-12-11T08:04:23Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-12-17T19:26:10Z'
 pushed_at: '2026-10-29T02:15:06Z'
 resource_id: github:ibm/mt-rag-benchmark
-first_seen: '2026-12-19T10:57:43.331684+05:30'
-last_seen: '2026-12-19T10:57:43.331684+05:30'
-last_checked: '2026-12-19T10:57:43.331684+05:30'
+first_seen: '2026-12-19T19:51:51.684323+05:30'
+last_seen: '2026-12-19T19:51:51.684323+05:30'
+last_checked: '2026-12-19T19:51:51.684323+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Evaluates Multi-Turn Retrieval-Augmented Generation (RAG) systems to measure performance across conversational dialogue states and context retention.
-* Implements automated benchmarking pipelines in Python for testing retrieval precision, response relevance, and multi-turn hallucination rates.
-* Simulates complex, stateful user interactions to assess how downstream Large Language Models (LLMs) handle dynamic context updates over extended dialogue sessions.
+* Evaluates Retrieval-Augmented Generation (RAG) systems specifically across complex, multi-turn conversational interactions.
+* Implements standardized benchmarks to measure context retention, multi-hop reasoning, and dialogue consistency in LLM pipelines.
+* Built as a Python framework designed for automated testing and performance profiling of retrieval and generation components.
 
 ## Why It Matters
 

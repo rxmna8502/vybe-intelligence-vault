@@ -4,14 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/sierra-research/tau2-bench
-collected_at: '2026-12-19T10:59:18.346390+05:30'
-published_at: '2026-12-19T04:53:49Z'
+collected_at: '2026-12-19T19:53:26.754792+05:30'
+published_at: '2026-12-19T09:54:45Z'
 tags:
 - agents
 - benchmark
 - github-repo
 - python
-stars: 2649
+- workflows
+stars: 2650
 language: Python
 status: active
 license: MIT
@@ -19,9 +20,9 @@ archived: false
 created_at: '2025-06-09T23:46:17Z'
 pushed_at: '2026-12-18T16:41:10Z'
 resource_id: github:sierra-research/tau2-bench
-first_seen: '2026-12-19T10:59:18.346390+05:30'
-last_seen: '2026-12-19T10:59:18.346390+05:30'
-last_checked: '2026-12-19T10:59:18.346390+05:30'
+first_seen: '2026-12-19T19:53:26.754792+05:30'
+last_seen: '2026-12-19T19:53:26.754792+05:30'
+last_checked: '2026-12-19T19:53:26.754792+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements $\tau$-Bench, a specialized framework and benchmark for evaluating language model agents on complex tool-use, multi-turn conversational interactions, and dynamic user simulation.
-* Focuses on real-world domains requiring stateful execution, precise API calling, and alignment with user intent over extended dialogue trajectories.
-* Provides a standardized Python-based evaluation harness to measure agent robustness, reliability, and task completion rates in interactive environments.
+* Evaluates LLM-based conversational agents on complex, multi-turn tool use and user interaction within realistic, domain-specific environments.
+* Models realistic user behavior and dynamic states to test agents under conditions requiring constraint verification and state tracking.
+* Provides a standardized Python framework for benchmarking end-to-end task completion and procedural adherence in agentic workflows.
 
 ## Why It Matters
 
@@ -40,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: sierra-research
-- Stars: 2649
-- Forks: 731
+- Stars: 2650
+- Forks: 732
 - Language: Python
 - Topics: ai, benchmark, conversational-agents, language-model-agent, llm
-- Last Updated: 2026-12-19T04:53:49Z
+- Last Updated: 2026-12-19T09:54:45Z
 - License: MIT
 - Archived: No
 - Created At: 2025-06-09T23:46:17Z

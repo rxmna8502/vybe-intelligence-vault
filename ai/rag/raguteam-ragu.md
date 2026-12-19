@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/RaguTeam/RAGU
-collected_at: '2026-12-19T02:11:45.190581+05:30'
+collected_at: '2026-12-19T19:52:16.675071+05:30'
 published_at: '2026-12-09T18:24:18Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-02-04T16:52:42Z'
 pushed_at: '2026-12-09T13:00:51Z'
 resource_id: github:raguteam/ragu
-first_seen: '2026-12-19T02:11:45.190581+05:30'
-last_seen: '2026-12-19T02:11:45.190581+05:30'
-last_checked: '2026-12-19T02:11:45.190581+05:30'
+first_seen: '2026-12-19T19:52:16.675071+05:30'
+last_seen: '2026-12-19T19:52:16.675071+05:30'
+last_checked: '2026-12-19T19:52:16.675071+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular GraphRAG framework designed to enhance Retrieval-Augmented Generation with structured knowledge graphs.
-* Utilizes advanced Natural Language Processing and Large Language Models for automated graph extraction and contextual querying.
-* Open-source Python architecture optimized for scalable knowledge-intensive NLP tasks and relational data integration.
+* Implements a modular GraphRAG framework designed for advanced knowledge graph construction and LLM-driven retrieval-augmented generation pipelines.
+* Integrates natural language processing and graph-based data structures to optimize context extraction and relational querying.
+* Open-source Python architecture presented at EMNLP 2026 for scalable semantic search and domain-specific knowledge integration.
 
 ## Why It Matters
 

@@ -4,8 +4,8 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/OpenMontageInc/OpenMontage
-collected_at: '2026-12-18T20:48:02.311559+05:30'
-published_at: '2026-12-18T15:16:34Z'
+collected_at: '2026-12-19T19:52:56.651818+05:30'
+published_at: '2026-12-19T14:06:53Z'
 tags:
 - agents
 - anthropic
@@ -13,17 +13,17 @@ tags:
 - openai
 - python
 - youtube
-stars: 89456
+stars: 89656
 language: Python
 status: active
 license: AGPL-3.0
 archived: false
 created_at: '2026-03-29T15:23:22Z'
-pushed_at: '2026-12-17T17:16:34Z'
+pushed_at: '2026-12-18T17:19:47Z'
 resource_id: github:openmontageinc/openmontage
-first_seen: '2026-12-18T20:48:02.311559+05:30'
-last_seen: '2026-12-18T20:48:02.311559+05:30'
-last_checked: '2026-12-18T20:48:02.311559+05:30'
+first_seen: '2026-12-19T19:52:56.651818+05:30'
+last_seen: '2026-12-19T19:52:56.651818+05:30'
+last_checked: '2026-12-19T19:52:56.651818+05:30'
 health_score: 100
 ---
 
@@ -31,7 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Im
+* Implements an agentic AI video production pipeline that translates natural language prompts into fully rendered videos, orchestrating end-to-end tasks from automated script generation to final rendering.
+* Integrates multimodal AI services—including OpenAI, Claude, ElevenLabs, FLUX, and Stable Diffusion—to automate asset synthesis such as text-to-speech, image generation, and animation.
+* Utilizes Remotion and FFmpeg as core rendering and editing engines to programmatically assemble, edit, and export complex multi-media timelines.
 
 ## Why It Matters
 
@@ -40,15 +42,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: OpenMontageInc
-- Stars: 89456
-- Forks: 12250
+- Stars: 89656
+- Forks: 12285
 - Language: Python
 - Topics: agent, agentic-ai, ai, claude, copilot, cursor, elevenlabs, ffmpeg, flux, image-generation, open-source, openai, python, remotion, stable-diffusion, text-to-speech, text-to-video, video-generation, video-production
-- Last Updated: 2026-12-18T15:16:34Z
+- Last Updated: 2026-12-19T14:06:53Z
 - License: AGPL-3.0
 - Archived: No
 - Created At: 2026-03-29T15:23:22Z
-- Pushed At: 2026-12-17T17:16:34Z
+- Pushed At: 2026-12-18T17:19:47Z
 
 ## Possible Use Cases
 

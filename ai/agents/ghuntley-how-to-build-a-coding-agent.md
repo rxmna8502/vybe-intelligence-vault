@@ -4,22 +4,22 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ghuntley/how-to-build-a-coding-agent
-collected_at: '2026-12-19T02:12:10.174497+05:30'
-published_at: '2026-12-18T16:09:39Z'
+collected_at: '2026-12-19T19:52:41.648911+05:30'
+published_at: '2026-12-19T14:01:42Z'
 tags:
 - agents
 - github-repo
 - go
-stars: 5963
+stars: 5966
 language: Go
 status: active
 archived: false
 created_at: '2025-07-24T03:56:29Z'
 pushed_at: '2026-12-12T17:51:59Z'
 resource_id: github:ghuntley/how-to-build-a-coding-agent
-first_seen: '2026-12-19T02:12:10.174497+05:30'
-last_seen: '2026-12-19T02:12:10.174497+05:30'
-last_checked: '2026-12-19T02:12:10.174497+05:30'
+first_seen: '2026-12-19T19:52:41.648911+05:30'
+last_seen: '2026-12-19T19:52:41.648911+05:30'
+last_checked: '2026-12-19T19:52:41.648911+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a workshop curriculum in Go for engineering custom AI coding agents analogous to systems like Cursor, Cline, and Windsurf.
-* Focuses on foundational agentic architectures, including tool execution loops, context management, and interacting with Large Language Models.
-* Teaches programmatic file manipulation, execution primitives, and state management required for autonomous code generation and refactoring.
+* Provides a comprehensive workshop and implementation blueprint in Go for constructing autonomous software engineering agents similar to Cursor and Cline.
+* Covers core agentic primitives including LLM integration, workspace context management, and iterative execution loops for modifying codebase state.
+* Designed for systems engineers looking to understand the underlying architecture and state-machine mechanics of AI-powered development tools.
 
 ## Why It Matters
 
@@ -38,11 +38,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ghuntley
-- Stars: 5963
+- Stars: 5966
 - Forks: 681
 - Language: Go
 - Topics: agent, ai, cursor, tutorial, workshop
-- Last Updated: 2026-12-18T16:09:39Z
+- Last Updated: 2026-12-19T14:01:42Z
 - Archived: No
 - Created At: 2025-07-24T03:56:29Z
 - Pushed At: 2026-12-12T17:51:59Z

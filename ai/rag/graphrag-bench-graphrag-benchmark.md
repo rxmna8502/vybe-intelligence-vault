@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/GraphRAG-Bench/GraphRAG-Benchmark
-collected_at: '2026-12-19T10:57:38.294280+05:30'
-published_at: '2026-12-17T04:33:56Z'
+collected_at: '2026-12-19T19:51:46.633465+05:30'
+published_at: '2026-12-19T07:17:17Z'
 tags:
 - benchmark
 - dataset
 - github-repo
 - python
 - rag
-stars: 528
+stars: 529
 language: Python
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-06-09T03:34:06Z'
 pushed_at: '2026-06-07T02:17:59Z'
 resource_id: github:graphrag-bench/graphrag-benchmark
-first_seen: '2026-12-19T10:57:38.294280+05:30'
-last_seen: '2026-12-19T10:57:38.294280+05:30'
-last_checked: '2026-12-19T10:57:38.294280+05:30'
+first_seen: '2026-12-19T19:51:46.633465+05:30'
+last_seen: '2026-12-19T19:51:46.633465+05:30'
+last_checked: '2026-12-19T19:51:46.633465+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Introduces GraphRAG-Bench, an evaluation framework and dataset suite designed to systematically assess Graph Retrieval-Augmented Generation (GraphRAG) models.
-* Implements analytical tools and standardized benchmarks to determine optimal conditions for leveraging knowledge graphs within RAG pipelines.
-* Built entirely in Python to facilitate extensible testing, integration, and performance comparison of varying graph-based retrieval architectures.
+* Provides a comprehensive evaluation framework and benchmark (GraphRAG-Bench) specifically designed to assess Graph Retrieval-Augmented Generation (GraphRAG) models.
+* Implements analytical tools and standardized datasets to determine optimal use cases and performance bottlenecks for integrating knowledge graphs into RAG architectures.
+* Built entirely in Python to facilitate reproducible experimentation and comparative analysis of retrieval and generation strategies in graph-augmented pipelines.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: GraphRAG-Bench
-- Stars: 528
+- Stars: 529
 - Forks: 62
 - Language: Python
 - Topics: analysis, benchmark, dataset, graphrag, graphrag-bench, graphrag-benchmark, graphragdataset
-- Last Updated: 2026-12-17T04:33:56Z
+- Last Updated: 2026-12-19T07:17:17Z
 - License: MIT
 - Archived: No
 - Created At: 2025-06-09T03:34:06Z

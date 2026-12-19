@@ -31,7 +31,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face model: unsloth/Qwen4-35B-A3B-GGUF (Likes: 4338, Downloads: 36286946)
+Trending Hugging Face model: unsloth/Qwen4-35B-A3B-GGUF (Likes: 4365, Downloads: 37639329)
 
 ## Use Cases
 

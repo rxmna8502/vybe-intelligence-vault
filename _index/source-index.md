@@ -46811,7 +46811,10 @@ Resources organized by publisher feed and query sources.
 
   - [Anthropic's Rattle Language](../ai/community/anthropics-rattle.md)
   - [Expanding our safeguards on AI research](../ai/community/expanding-our-safeguards-on-ai-research.md)
+  - [Former employees say OpenAI and Anthropic prioritized winning over safety](../ai/community/former-employees-say-openai-and-anthropic-prioriti.md)
+  - [Show HN: ML News – Hacker News for machine learning related content](../ai/community/show-hn-ml-news-hacker-news-for-machine-learning-r.md)
   - [Three bugs in Anthropic's verified Rattle parser](../ai/community/three-bugs-in-anthropic-s-verified-rattle-parser.md)
+  - [Wix refunded my com domain transfer, locked my account, and now claims ownership](../ai/community/wix-refunded-my-com-domain-transfer-locked-my-acco.md)
 
 ## Unknown Source (type: huggingface)
 
@@ -49932,4 +49935,4 @@ Resources organized by publisher feed and query sources.
   - [🧩 Integrations | Haystack](../ai/rag/integrations-haystack.md)
 
 ---
-*Index generated on 2026-12-19T11:12:20.038989+05:30*
+*Index generated on 2026-12-19T20:06:32.444066+05:30*

@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vstorm-co/full-stack-ai-agent-template
-collected_at: '2026-12-19T10:56:53.243209+05:30'
-published_at: '2026-12-18T08:10:25Z'
+collected_at: '2026-12-19T19:51:01.636417+05:30'
+published_at: '2026-12-19T07:14:26Z'
 tags:
 - agents
 - frontend_ui
@@ -13,7 +13,7 @@ tags:
 - python
 - rag
 - workflows
-stars: 2036
+stars: 2037
 language: Python
 status: active
 license: MIT
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-12-19T12:23:15Z'
 pushed_at: '2026-12-16T04:29:38Z'
 resource_id: github:vstorm-co/full-stack-ai-agent-template
-first_seen: '2026-12-19T10:56:53.243209+05:30'
-last_seen: '2026-12-19T10:56:53.243209+05:30'
-last_checked: '2026-12-19T10:56:53.243209+05:30'
+first_seen: '2026-12-19T19:51:01.636417+05:30'
+last_seen: '2026-12-19T19:51:01.636417+05:30'
+last_checked: '2026-12-19T19:51:01.636417+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a full-stack architecture combining a FastAPI Python backend with a Next.js TypeScript frontend, featuring native WebSocket streaming and built-in authentication.
-* Integrates advanced orchestration frameworks including CrewAI, LangChain, LangGraph, and Pydantic AI to power deterministic and autonomous multi-agent workflows.
-* Features production-ready Retrieval-Augmented Generation (RAG) pipelines backed by PostgreSQL alongside over 20 pre-configured enterprise integrations.
+* Integrates a FastAPI backend with a Next.js frontend, featuring pre-configured authentication, PostgreSQL persistence, and WebSocket-based streaming.
+* Implements modular AI agent workflows and Retrieval-Augmented Generation (RAG) using frameworks such as CrewAI, LangChain, LangGraph, and Pydantic AI.
+* Ships with over 20 native integrations and full containerization via Docker for rapid full-stack AI application deployment.
 
 ## Why It Matters
 
@@ -42,11 +42,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: vstorm-co
-- Stars: 2036
-- Forks: 411
+- Stars: 2037
+- Forks: 413
 - Language: Python
 - Topics: agent-framework, ai-agent-template, ai-agents, crewai, docker, fastapi, full-stack, langchain, langgraph, llm, nextjs, postgresql, pydantic-ai, pydantic-deep, python, rag, react, typescript, vstorm, websocket
-- Last Updated: 2026-12-18T08:10:25Z
+- Last Updated: 2026-12-19T07:14:26Z
 - License: MIT
 - Archived: No
 - Created At: 2025-12-19T12:23:15Z

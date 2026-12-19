@@ -6374,9 +6374,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `reddit`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.16345>
 
-* **[affaan-m/agentshield](ai/agents/affaan-m-agentshield.md)** (`workflow` | `useful` tier)
-  * Summary: * Scans AI agent configurations, Model Context Protocol (MCP) servers, and tool permission boundaries for security vulnerabilities. * Implemented as a TypeScript-based utility deployable via CLI, GitHub Actions, ECC plugins, and native GitHub App int
-  * Tags: `agents`, `anthropic`, `github-repo`, `scripts`, `typescript`, `workflows`
+* **[affaan-m/agentshield](ai/agents/affaan-m-agentshield.md)** (`tool` | `useful` tier)
+  * Summary: * Provides a security scanner for AI agents to detect configuration vulnerabilities, Model Context Protocol (MCP) server flaws, and dangerous tool permission mappings. * Implements multi-platform integration support, deploying as a standalone CLI uti
+  * Tags: `agents`, `anthropic`, `github-repo`, `typescript`
   * Source URL: <https://github.com/affaan-m/agentshield>
 
 * **[AffectWorld: Benchmarking Emotion-Driven Future World Prediction](ai/agents/arxiv-2610-18305.md)** (`framework` | `useful` tier)
@@ -8000,8 +8000,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://www.geeksforgeeks.org/machine-learning/ai-ml-and-data-science-tutorial-learn-ai-ml-and-data-science/>
 
 * **[ai-boost/awesome-harness-engineering](ai/agents/ai-boost-awesome-harness-engineering.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository dedicated to AI agent harness engineering, encompassing tools, architectural patterns, and evaluation frameworks. * Covers critical infrastructure components including context and memory management, Model Context Protocol (MCP) i
-  * Tags: `agents`, `benchmark`, `github-repo`, `python`
+  * Summary: * Curates a comprehensive collection of tools, design patterns, and frameworks dedicated to AI agent harness engineering and orchestration. * Covers critical agent infrastructure components including memory management, context engineering, Model Cont
+  * Tags: `agents`, `github-repo`, `python`
   * Source URL: <https://github.com/ai-boost/awesome-harness-engineering>
 
 * **[AI-driven Prices for Externalities and Sustainability in Production Markets](ai/agents/arxiv-2106-06060.md)** (`framework` | `useful` tier)
@@ -8169,7 +8169,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/alexfazio/crewAI-quickstart>
 
 * **[AlexPEClub/ai-coding-starter-kit](ai/agents/alexpeclub-ai-coding-starter-kit.md)** (`template` | `essential` tier)
-  * Summary: * Implements a production-ready Next.js architecture integrated with a multi-agent AI development workflow. * Utilizes six specialized autonomous agents designed to automate various stages of the software engineering lifecycle. * Built entirely in Ty
+  * Summary: * Implements a production-ready Next.js architecture integrated with a multi-agent AI development workflow. * Utilizes a specialized orchestration of six distinct AI agents to automate software engineering tasks. * Built entirely in TypeScript to mai
   * Tags: `agents`, `frontend_ui`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/AlexPEClub/ai-coding-starter-kit>
 
@@ -8367,8 +8367,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2603.28662>
 
-* **[amitshekhariitbhu/ai-agents-tutorial](ai/agents/amitshekhariitbhu-ai-agents-tutorial.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a progressive, step-by-step curriculum covering foundational concepts from basic function calling to complex agent loops. * Implements advanced architectural patterns including multi-agent systems and orchestration frameworks. * Focuses on
+* **[amitshekhariitbhu/ai-agents-tutorial](ai/agents/amitshekhariitbhu-ai-agents-tutorial.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides a progressive, step-by-step curriculum for building AI agents from scratch, starting with fundamental function calling and tool integration. * Explores advanced agentic architectures, covering iterative agent loops, multi-agent orchestrati
   * Tags: `agents`, `benchmark`, `github-repo`, `unknown`
   * Source URL: <https://github.com/amitshekhariitbhu/ai-agents-tutorial>
 
@@ -9328,9 +9328,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `frontend_ui`, `web-crawled`, `workflows`
   * Source URL: <https://selfserve.apache.org>
 
-* **[ashishpatel26/500-AI-Agents-Projects](ai/agents/ashishpatel26-500-ai-agents-projects.md)** (`tutorial` | `useful` tier)
-  * Summary: * Curated repository containing 500 practical AI agent use cases and open-source implementation projects spanning industries such as healthcare, finance, education, and retail. * Implemented primarily in Python, focusing on applied Generative AI and
-  * Tags: `agents`, `github-repo`, `python`, `scripts`, `workflows`
+* **[ashishpatel26/500-AI-Agents-Projects](ai/agents/ashishpatel26-500-ai-agents-projects.md)** (`framework` | `useful` tier)
+  * Summary: * Curated collection of 500+ production-grade AI agent use cases spanning healthcare, finance, education, and retail sectors. * Serves as a comprehensive reference repository mapping real-world Generative AI enterprise workflows to open-source implem
+  * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/ashishpatel26/500-AI-Agents-Projects>
 
 * **[ASIL: Replacing Screenshot-and-Click with Structured State and Semantic Actions](ai/agents/arxiv-2608-26991.md)** (`framework` | `useful` tier)
@@ -10483,7 +10483,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.21586>
 
 * **[AvdLee/SwiftUI-Agent-Skill](ai/agents/avdlee-swiftui-agent-skill.md)** (`tutorial` | `useful` tier)
-  * Summary: * Implements an open-format agent skill configuration designed to inject expert-level SwiftUI architectural guidelines and best practices directly into AI coding assistants. * Utilizes a Python-based infrastructure to parse and manage domain-specific
+  * Summary: * Implements the open Agent Skills format to integrate expert-level SwiftUI best practices directly into AI coding assistants. * Provides structured domain knowledge to guide LLMs in generating idiomatic, performant, and structurally sound SwiftUI co
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/AvdLee/SwiftUI-Agent-Skill>
 
@@ -12868,8 +12868,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.16919>
 
 * **[caramaschiHG/awesome-ai-agents-2026](ai/agents/caramaschihg-awesome-ai-agents-2026.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository containing over 300 AI agent resources categorized across 20+ functional domains. * Tracks advanced LLM orchestration frameworks, development tools, and deployment pipelines tailored for autonomous agent architectures. * Maintain
-  * Tags: `agents`, `github-repo`, `openai`, `unknown`
+  * Summary: * Curated repository containing over 300 resources spanning 20+ specialized categories for AI agents, frameworks, and tools in 2026. * Features a frequently updated index designed to track the latest advancements in LLM orchestration, machine learnin
+  * Tags: `agents`, `github-repo`, `hackernews`, `openai`, `unknown`
   * Source URL: <https://github.com/caramaschiHG/awesome-ai-agents-2026>
 
 * **[CarBench: A Comprehensive Benchmark for Neural Surrogates on High-Fidelity 3D Car Aerodynamics](ai/research/arxiv-2512-07847.md)** (`framework` | `useful` tier)
@@ -13960,7 +13960,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.00425>
 
 * **[Code-and-Sorts/awesome-copilot-agents](ai/agents/code-and-sorts-awesome-copilot-agents.md)** (`prompt` | `useful` tier)
-  * Summary: * Curated collection of GitHub Copilot configurations including custom instructions, prompt engineering patterns, and agent markdown files. * Integrates Model Context Protocol (MCP) servers and specialized agent skills to extend GitHub Copilot Chat f
+  * Summary: * Curated resource repository dedicated to enhancing GitHub Copilot through custom instructions, prompts, and agent markdown files. * Supports advanced AI agent configurations including custom agent definitions, skills, and prompt engineering strateg
   * Tags: `agents`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/Code-and-Sorts/awesome-copilot-agents>
 
@@ -14264,8 +14264,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `youtube`
   * Source URL: <https://arxiv.org/abs/2612.05037>
 
-* **[coleam00/ottomator-agents](ai/agents/coleam00-ottomator-agents.md)** (`workflow` | `useful` tier)
-  * Summary: * Hosts a collection of open-source AI agents specifically integrated with the oTTomator Live Agent Studio platform. * Built primarily using Python to orchestrate agent behaviors, workflows, and external API integrations. * Designed for modular deplo
+* **[coleam00/ottomator-agents](ai/agents/coleam00-ottomator-agents.md)** (`template` | `useful` tier)
+  * Summary: * Houses open-source AI agent implementations built specifically for the oTTomator Live Agent Studio platform. * Implements autonomous agent workflows and logic using Python. * Serves as a centralized repository for community-driven AI agent architec
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/coleam00/ottomator-agents>
 
@@ -15177,8 +15177,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2611.19537>
 
-* **[continuedev/continue](ai/agents/continuedev-continue.md)** (`workflow` | `useful` tier)
-  * Summary: * Open-source AI coding assistant and agent designed to integrate directly into developer environments and workflows. * Implements a TypeScript-based architecture supporting extensibility, custom commands, and integration with various Large Language
+* **[continuedev/continue](ai/agents/continuedev-continue.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements an open-source coding agent and developer tool integrating directly into IDEs via TypeScript. * Provides extensible architecture for AI-assisted software development through command-line interfaces and plugin integrations. * Facilitates
   * Tags: `agents`, `github-repo`, `typescript`, `workflows`
   * Source URL: <https://github.com/continuedev/continue>
 
@@ -16437,8 +16437,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/daveebbelaar/ai-cookbook>
 
 * **[davila7/claude-code-templates](ai/agents/davila7-claude-code-templates.md)** (`template` | `useful` tier)
-  * Summary: * Implements an open-source registry and command-line interface for managing and distributing modular Claude Code extensions, including agents, custom commands, and skills. * Supports extensibility across core Anthropic Claude ecosystem primitives su
-  * Tags: `agents`, `anthropic`, `github-repo`, `python`, `workflows`
+  * Summary: * Provides an open-source registry and CLI tool to manage, share, and deploy modular Claude Code components including agents, commands, skills, hooks, and Model Context Protocol (MCP) servers. * Facilitates the integration of customized AI agent beha
+  * Tags: `agents`, `anthropic`, `github-repo`, `python`
   * Source URL: <https://github.com/davila7/claude-code-templates>
 
 * **[daVinci-kernel: Co-Evolving Skill Selection, Summarization, and Utilization via RL for GPU Kernel Optimization](ai/agents/arxiv-2606-16497.md)** (`framework` | `useful` tier)
@@ -18093,8 +18093,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `meta-ai`, `models`, `openai`, `reddit`, `web-crawled`, `workflows`
   * Source URL: <https://docs.docker.com/ai/model-runner/>
 
-* **[docker/compose-for-agents](ai/agents/docker-compose-for-agents.md)** (`workflow` | `useful` tier)
-  * Summary: * Provides ready-to-use Docker Compose configurations for orchestrating multi-container AI agent workflows, open-source LLMs, and execution environments. * Integrates self-hosted infrastructure components like `llama.cpp` and OpenAI-compatible gym en
+* **[docker/compose-for-agents](ai/agents/docker-compose-for-agents.md)** (`template` | `useful` tier)
+  * Summary: * Orchestrates containerized AI agent workflows, open-source LLMs, and supporting tools utilizing native Docker Compose configurations. * Provides standardized, self-hosted deployment templates integrating runtime environments like llama.cpp and Open
   * Tags: `agents`, `github-repo`, `meta-ai`, `models`, `openai`, `reddit`, `typescript`, `workflows`
   * Source URL: <https://github.com/docker/compose-for-agents>
 
@@ -18661,7 +18661,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.03821>
 
 * **[duanyytop/agents-radar](ai/agents/duanyytop-agents-radar.md)** (`product` | `useful` tier)
-  * Summary: * Aggregates
+  * Summary: * Aggregates daily AI ecosystem data across 10 distinct platforms including GitHub, ArXiv, Hacker News, HuggingFace, Product Hunt, Dev.to, and Lobste.rs. * Automated via GitHub Actions to continuously fetch, process, and compile cross-platform update
   * Tags: `agents`, `github-repo`, `hackernews`, `producthunt`, `scripts`, `typescript`
   * Source URL: <https://github.com/duanyytop/agents-radar>
 
@@ -18849,7 +18849,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.23722>
 
 * **[e2b-dev/awesome-ai-agents](ai/agents/e2b-dev-awesome-ai-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Curated directory of autonomous AI agents, frameworks, and developer tools spanning multiple use cases and architectures. * Includes implementations of prominent agentic paradigms such as AutoGPT, BabyAGI, and specialized LLM-driven software engine
+  * Summary: * Curated, open-source registry of autonomous AI agent frameworks, applications, and developer tools spanning multiple use cases and architectures. * Categorized collection highlighting foundational implementations (e.g., AutoGPT, BabyAGI) alongside
   * Tags: `agents`, `github-repo`, `models`, `openai`, `unknown`
   * Source URL: <https://github.com/e2b-dev/awesome-ai-agents>
 
@@ -20278,8 +20278,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.30818>
 
 * **[EvanThomasLuke/Awesome-AI-Hacking-Agents](ai/agents/evanthomasluke-awesome-ai-hacking-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Curates a comprehensive directory of autonomous AI agents designed for offensive security and penetration testing workflows. * Focuses on tooling that automates vulnerability discovery, exploit generation, and security assessment pipelines. * Serve
-  * Tags: `agents`, `github-repo`, `unknown`, `workflows`
+  * Summary: * Curated collection of autonomous AI agents designed for offensive security, penetration testing, and vulnerability exploitation. * Focuses on machine learning-driven frameworks capable of automating attack lifecycles, from reconnaissance to post-ex
+  * Tags: `agents`, `github-repo`, `unknown`
   * Source URL: <https://github.com/EvanThomasLuke/Awesome-AI-Hacking-Agents>
 
 * **[Even More Deception: Objective Misalignment in Mixed-Motive LLM Multi-Agent Systems](ai/agents/arxiv-2607-26120.md)** (`framework` | `useful` tier)
@@ -23753,7 +23753,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2106.04770>
 
 * **[ghuntley/how-to-build-a-coding-agent](ai/agents/ghuntley-how-to-build-a-coding-agent.md)** (`tutorial` | `useful` tier)
-  * Summary: * Implements a workshop curriculum in Go for engineering custom AI coding agents analogous to systems like Cursor, Cline, and Windsurf. * Focuses on foundational agentic architectures, including tool execution loops, context management, and interacti
+  * Summary: * Provides a comprehensive workshop and implementation blueprint in Go for constructing autonomous software engineering agents similar to Cursor and Cline. * Covers core agentic primitives including LLM integration, workspace context management, and
   * Tags: `agents`, `github-repo`, `go`
   * Source URL: <https://github.com/ghuntley/how-to-build-a-coding-agent>
 
@@ -23812,9 +23812,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://marketplace.atlassian.com/apps/1219592/github-for-atlassian>
 
-* **[github/awesome-copilot](ai/agents/github-awesome-copilot.md)** (`prompt` | `useful` tier)
-  * Summary: * Curated community repository containing custom instructions, agents, skills, and configurations for GitHub Copilot. * Focuses on advanced prompt engineering, custom agent development, and workflow automation. * Serves as an open-source hub for exte
-  * Tags: `agents`, `github-repo`, `javascript`, `scripts`, `workflows`
+* **[github/awesome-copilot](ai/agents/github-awesome-copilot.md)** (`framework` | `useful` tier)
+  * Summary: * Aggregates community-contributed configurations, prompts, and instructions designed to extend GitHub Copilot's core functionality. * Provides frameworks and examples for defining custom AI agents, specialized skills, and advanced prompt engineering
+  * Tags: `agents`, `github-repo`, `javascript`, `workflows`
   * Source URL: <https://github.com/github/awesome-copilot>
 
 * **[GitLake: Git-for-data for the agentic lakehouse](ai/agents/arxiv-2607-08319.md)** (`framework` | `useful` tier)
@@ -24302,9 +24302,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.05337>
 
-* **[greensock/gsap-skills](ai/agents/greensock-gsap-skills.md)** (`tutorial` | `essential` tier)
-  * Summary: * Provides official AI coding agent skills and guidelines for correctly implementing the GreenSock Animation Platform (GSAP). * Codifies best practices, standard animation patterns, and proper plugin usage to prevent common AI generation errors. * De
-  * Tags: `agents`, `animation`, `github-repo`, `unknown`, `workflows`
+* **[greensock/gsap-skills](ai/agents/greensock-gsap-skills.md)** (`framework` | `essential` tier)
+  * Summary: * Provides official GreenSock Animation Platform (GSAP) instruction sets tailored to optimize AI coding agents for accurate animation generation. * Encodes framework best practices, complex animation patterns, and proper plugin integration directly i
+  * Tags: `agents`, `animation`, `github-repo`, `unknown`
   * Source URL: <https://github.com/greensock/gsap-skills>
 
 * **[GREP: Grounding Generated Room Evaluation in Principles](ai/agents/arxiv-2611-05802.md)** (`framework` | `useful` tier)
@@ -25321,8 +25321,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.06791>
 
 * **[HoangNguyen0403/agent-skills-standard](ai/agents/hoangnguyen0403-agent-skills-standard.md)** (`framework` | `useful` tier)
-  * Summary: * Provides standardized agent skills and coding rules to enforce framework-specific best practices across diverse programming languages and tech stacks. * Integrates directly with AI coding assistants (such as Cursor rules) to guide agentic code gene
-  * Tags: `agents`, `frontend_ui`, `github-repo`, `typescript`
+  * Summary: * Provides a curated collection of coding standards and best-practice guidelines specifically optimized for AI agents across multiple programming languages and frameworks. * Integrates with developer tools and configuration systems (such as Cursor ru
+  * Tags: `agents`, `frontend_ui`, `github-repo`, `hackernews`, `typescript`
   * Source URL: <https://github.com/HoangNguyen0403/agent-skills-standard>
 
 * **[HOBA: Hierarchical On-Policy Bidding Agents for Adaptive Online Advertising](ai/agents/arxiv-2607-24779.md)** (`framework` | `useful` tier)
@@ -25390,9 +25390,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.02074>
 
-* **[hoodini/ai-agents-skills](ai/agents/hoodini-ai-agents-skills.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a curated collection of specialized skills designed for AI coding agents including Claude Code, GitHub Copilot, Cursor, and Windsurf. * Implemented primarily in Python to extend the capabilities, automation workflows, and contextual awaren
-  * Tags: `agents`, `anthropic`, `github-repo`, `python`, `scripts`, `workflows`
+* **[hoodini/ai-agents-skills](ai/agents/hoodini-ai-agents-skills.md)** (`workflow` | `useful` tier)
+  * Summary: * Curated collection of modular, specialized skills designed to extend the capabilities of AI coding agents like Claude Code, GitHub Copilot, Cursor, and Windsurf. * Implemented primarily in Python, providing functional capabilities and workflow inte
+  * Tags: `agents`, `anthropic`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/hoodini/ai-agents-skills>
 
 * **[HoosierHelp: Benchmarking LLM Agents for Social Service Navigation](ai/agents/arxiv-2608-09946.md)** (`framework` | `useful` tier)
@@ -25729,9 +25729,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `hackernews`, `web-crawled`
   * Source URL: <https://developer.mozilla.org/en-US/docs/Web/HTTP/Authentication>
 
-* **[huangjia2019/ai-agents](ai/agents/huangjia2019-ai-agents.md)** (`tool` | `useful` tier)
-  * Summary: * Provides foundational, introductory Jupyter Notebook examples for building Large Language Model (LLM) based AI agents. * Serves as the accompanying code repository for the asynchronous book "大模型应用开发 动手做AI Agent" (Large Model Application Development
-  * Tags: `agents`, `github-repo`, `jupyter notebook`, `openai`
+* **[huangjia2019/ai-agents](ai/agents/huangjia2019-ai-agents.md)** (`prompt` | `useful` tier)
+  * Summary: * Provides foundational Jupyter Notebook examples for building and understanding LLM-based autonomous AI agents targeted at beginners. * Serves as the companion code repository for the asynchronous book "大模型应用开发 动手做AI Agent" (Large Model Application
+  * Tags: `agents`, `github-repo`, `jupyter notebook`, `openai`, `workflows`
   * Source URL: <https://github.com/huangjia2019/ai-agents>
 
 * **[Hugging Face · GitHub](ai/agents/hugging-face-github.md)** (`framework` | `useful` tier)
@@ -26103,9 +26103,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `hackernews`, `paper`
   * Source URL: <https://arxiv.org/abs/2607.07775>
 
-* **[idosal/git-mcp](ai/agents/idosal-git-mcp.md)** (`workflow` | `useful` tier)
-  * Summary: * Implements a remote Model Context Protocol (MCP) server designed to ground LLM code generation directly in real-time GitHub repository data. * Written in TypeScript to support agentic AI workflows across popular developer environments like Claude,
-  * Tags: `agents`, `anthropic`, `github-repo`, `typescript`, `workflows`
+* **[idosal/git-mcp](ai/agents/idosal-git-mcp.md)** (`tool` | `useful` tier)
+  * Summary: * Implements a remote Model Context Protocol (MCP) server designed to interface AI
+  * Tags: `agents`, `anthropic`, `github-repo`, `typescript`
   * Source URL: <https://github.com/idosal/git-mcp>
 
 * **[If LLMs Have Human-Like Attributes, Then So Does Age of Empires II](ai/agents/arxiv-2605-31514.md)** (`framework` | `useful` tier)
@@ -27328,7 +27328,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/jayta1314/awesome-ai-sre>
 
 * **[JCodesMore/ai-chrome-extension-template](ai/agents/jcodesmore-ai-chrome-extension-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an autonomous development loop utilizing AI agents for planning, building, iterative testing, and releasing Chrome extensions. * Targets Manifest V3 (MV3) architecture for modern Chrome extension compatibility. * Integrates specialized e
+  * Summary: * Implements an autonomous development loop utilizing AI agents for planning, building, iterative testing in real browsers, packaging, and releasing Manifest V3 (MV3) Chrome extensions. * Integrates specialized skill execution frameworks tailored for
   * Tags: `agents`, `anthropic`, `github-repo`, `javascript`, `workflows`
   * Source URL: <https://github.com/JCodesMore/ai-chrome-extension-template>
 
@@ -28039,8 +28039,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `hackernews`
   * Source URL: <https://arxiv.org/abs/2604.24432>
 
-* **[kylestratis/ai_agents_mcp_examples](ai/agents/kylestratis-ai-agents-mcp-examples.md)** (`mcp-server` | `useful` tier)
-  * Summary: * Implements Python-based examples demonstrating Model Context Protocol (MCP) integrations for autonomous AI agents. * Provides functional reference architectures showing how LLMs can securely interface with external tools, APIs, and data sources via
+* **[kylestratis/ai_agents_mcp_examples](ai/agents/kylestratis-ai-agents-mcp-examples.md)** (`workflow` | `useful` tier)
+  * Summary: * Implements practical Python-based examples demonstrating the integration of AI agents with the Model Context Protocol (MCP). * Provides reference architectures for bridging LLM tool-calling capabilities with external data sources and local executio
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/kylestratis/ai_agents_mcp_examples>
 
@@ -31786,8 +31786,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.10333>
 
 * **[mergisi/awesome-openclaw-agents](ai/agents/mergisi-awesome-openclaw-agents.md)** (`template` | `essential` tier)
-  * Summary: * Provides 197 production-ready AI agent templates configured via `SOUL.md` files across 24 distinct automation categories. * Supports multi-agent orchestration frameworks (CrewClaw) and integrates natively with Model Context Protocol (MCP) servers a
-  * Tags: `agents`, `anthropic`, `github-repo`, `html`, `scripts`
+  * Summary: * Provides 197 production-ready AI agent templates configured via `SOUL.md` files spanning 24 distinct automation categories. * Supports multi-agent orchestration, Model Context Protocol (MCP) integrations, and containerized deployment workflows usin
+  * Tags: `agents`, `anthropic`, `github-repo`, `html`, `scripts`, `workflows`
   * Source URL: <https://github.com/mergisi/awesome-openclaw-agents>
 
 * **[MERID: Multimodal Exploration via Recursive Self-Improvement Agents for Major Depression Analysis](ai/agents/arxiv-2609-36235.md)** (`framework` | `useful` tier)
@@ -31941,8 +31941,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.06183>
 
 * **[microsoft/agentsleague](ai/agents/microsoft-agentsleague.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an e-sports-inspired competitive framework for agentic AI, featuring live matches and asynchronous community developer challenges. * Utilizes a GitHub-based submission architecture to evaluate, test, and benchmark competing autonomous AI
-  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`
+  * Summary: * Implements a competitive e-sports-style framework for agentic AI featuring live battles and asynchronous community challenges. * Utilizes a GitHub-based submission workflow to evaluate and pit autonomous software agents against one another. * Desig
+  * Tags: `agents`, `benchmark`, `github-repo`, `unknown`, `workflows`
   * Source URL: <https://github.com/microsoft/agentsleague>
 
 * **[microsoft/playwright](ai/resources/microsoft-playwright.md)** (`api` | `useful` tier)
@@ -32870,8 +32870,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/msitarzewski/agency-agents>
 
 * **[msoedov/agentic_security](ai/agents/msoedov-agentic-security.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an agent-driven vulnerability scanner and fuzzing framework specifically designed for automated AI red teaming and LLM security evaluation. * Evaluates language model robustness against advanced threats, including prompt injection, autom
-  * Tags: `agents`, `benchmark`, `github-repo`, `hackernews`, `python`
+  * Summary: * Utilizes an agentic framework to automate LLM vulnerability scanning, prompt testing, and AI red teaming workflows. * Implements fuzzing mechanisms and specialized security checks specifically designed to detect LLM jailbreaks and bypass guardrails
+  * Tags: `agents`, `benchmark`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/msoedov/agentic_security>
 
 * **[MT-PingEval: Evaluating Multi-Turn Collaboration with Private Information Games](ai/agents/arxiv-2602-24188.md)** (`framework` | `useful` tier)
@@ -32890,8 +32890,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/muhammad-uzair-yasin/CrewAi_starter_template>
 
 * **[MuhammadUsmanGM/claude-code-best-practices](ai/agents/muhammadusmangm-claude-code-best-practices.md)** (`template` | `useful` tier)
-  * Summary: * Provides architectural patterns and configuration templates for optimizing Claude Code CLI workflows, context management, and system prompts via structured `CLAUDE.md` files. * Implements multi-agent orchestration paradigms and Model Context Protoc
-  * Tags: `agents`, `anthropic`, `github-repo`, `hackernews`, `shell`, `workflows`
+  * Summary: * Provides a comprehensive configuration wiki and templates for initializing and structuring `CLAUDE.md` files for agentic workflows. * Implements multi-agent orchestration patterns and Model Context Protocol (MCP) integrations to extend CLI-based LL
+  * Tags: `agents`, `anthropic`, `github-repo`, `shell`, `workflows`
   * Source URL: <https://github.com/MuhammadUsmanGM/claude-code-best-practices>
 
 * **[MulRobBench: A Decision-Level Benchmark for Safe and Security-Policy-Compliant Multimodal UAV Agents](ai/agents/arxiv-2607-23870.md)** (`benchmark` | `useful` tier)
@@ -34963,7 +34963,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.35799>
 
 * **[openai/mle-bench](ai/agents/openai-mle-bench.md)** (`benchmark` | `useful` tier)
-  * Summary: * Evaluates AI agent performance across 75 diverse machine learning engineering tasks, including Kaggle competitions, research replication, and data science challenges. * Provides a standardized, containerized evaluation harness that executes untrust
+  * Summary: * Evaluates AI agent performance specifically on end-to-end machine learning engineering tasks and workflows. * Benchmarks capabilities across diverse ML domains including data preprocessing, model training, and hyperparameter tuning. * Provides a st
   * Tags: `agents`, `benchmark`, `github-repo`, `openai`, `python`, `workflows`
   * Source URL: <https://github.com/openai/mle-bench>
 
@@ -35022,8 +35022,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `dataset`
   * Source URL: <https://arxiv.org/abs/2609.21527>
 
-* **[OpenMontageInc/OpenMontage](ai/agents/openmontageinc-openmontage.md)** (`product` | `useful` tier)
-  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
+* **[OpenMontageInc/OpenMontage](ai/agents/openmontageinc-openmontage.md)** (`prompt` | `useful` tier)
+  * Summary: * Implements an agentic AI video production pipeline that translates natural language prompts into fully rendered videos, orchestrating end-to-end tasks from automated script generation to final rendering. * Integrates multimodal AI services—includin
   * Tags: `agents`, `anthropic`, `github-repo`, `openai`, `python`, `youtube`
   * Source URL: <https://github.com/OpenMontageInc/OpenMontage>
 
@@ -35644,7 +35644,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2612.05227>
 
 * **[Panniantong/Agent-Reach](ai/agents/panniantong-agent-reach.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides zero-cost web scraping and search infrastructure via a single CLI, bypassing paid API dependencies across major platforms like Twitter, Reddit, YouTube, and GitHub. * Implements Model Context Protocol (MCP) and LLM tools to natively integr
+  * Summary: * Implements a unified CLI-based infrastructure providing AI agents with direct, zero-API-fee read and search capabilities across major platforms including Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu. * Functions as an open-source age
   * Tags: `agents`, `anthropic`, `github-repo`, `python`, `reddit`, `scripts`, `workflows`, `youtube`
   * Source URL: <https://github.com/Panniantong/Agent-Reach>
 
@@ -36192,7 +36192,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.23936>
 
 * **[pguso/ai-agents-from-scratch](ai/agents/pguso-ai-agents-from-scratch.md)** (`tutorial` | `useful` tier)
-  * Summary: * Implements core AI agent architectures from scratch in TypeScript using local LLMs via `node-llama-cpp`, completely avoiding black-box abstractions. * Demonstrates foundational agent mechanics including custom function calling pipelines and statefu
+  * Summary: * Implements autonomous AI agents from scratch using TypeScript and local Large Language Models via `node-llama-cpp` to eliminate black-box abstractions. * Demonstrates core agentic architectures including custom function-calling mechanisms, state ma
   * Tags: `agents`, `frontend_ui`, `github-repo`, `meta-ai`, `models`, `typescript`
   * Source URL: <https://github.com/pguso/ai-agents-from-scratch>
 
@@ -37786,8 +37786,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2406.12264>
 
 * **[ProjectRecon/awesome-ai-agents-security](ai/agents/projectrecon-awesome-ai-agents-security.md)** (`prompt` | `useful` tier)
-  * Summary: * Curated, comprehensive directory mapping the ecosystem of AI agent security, encompassing autonomous agent vulnerabilities and defenses. * Focuses on specialized technical domains including prompt injection, jailbreaking, red-teaming methodologies,
-  * Tags: `agents`, `github-repo`, `hackernews`, `unknown`
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
+  * Tags: `agents`, `github-repo`, `unknown`
   * Source URL: <https://github.com/ProjectRecon/awesome-ai-agents-security>
 
 * **[PrologMCP: A Standardized Prolog Tool Interface for LLM Agents](ai/agents/arxiv-2606-14935.md)** (`framework` | `useful` tier)
@@ -41716,9 +41716,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.22233>
 
-* **[scaleapi/rsi-benchmark](ai/agents/scaleapi-rsi-benchmark.md)** (`framework` | `useful` tier)
-  * Summary: * Evaluates autonomous AI agent capabilities specifically targeted at advancing artificial intelligence research and development (AI R&D). * Implements rigorous benchmarking protocols to measure automated code generation, problem-solving, and recursi
-  * Tags: `agents`, `benchmark`, `github-repo`, `python`
+* **[scaleapi/rsi-benchmark](ai/agents/scaleapi-rsi-benchmark.md)** (`benchmark` | `useful` tier)
+  * Summary: * Evaluates AI agents on their capability to autonomously execute and advance artificial intelligence research and development tasks. * Implements a rigorous benchmark suite designed to test complex, multi-step engineering and algorithmic workflows.
+  * Tags: `agents`, `benchmark`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/scaleapi/rsi-benchmark>
 
 * **[SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL](ai/agents/arxiv-2607-11185.md)** (`framework` | `useful` tier)
@@ -42939,14 +42939,14 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`
   * Source URL: <https://arxiv.org/abs/2611.06084>
 
-* **[shanraisshan/claude-code-best-practice](ai/agents/shanraisshan-claude-code-best-practice.md)** (`framework` | `useful` tier)
-  * Summary: * Establishes a comprehensive framework for transitioning from heuristic "vibe coding" to structured agentic engineering utilizing Anthropic's Claude Code ecosystem. * Provides advanced command implementations, workflow optimizations, and custom skil
-  * Tags: `agents`, `anthropic`, `github-repo`, `html`, `workflows`
+* **[shanraisshan/claude-code-best-practice](ai/agents/shanraisshan-claude-code-best-practice.md)** (`workflow` | `useful` tier)
+  * Summary: * Establishes standardized methodologies for transitioning from exploratory "vibe coding" to systematic agentic engineering using Anthropic's Claude Code. * Implements advanced context engineering and workflow optimizations to maximize AI agent relia
+  * Tags: `agents`, `anthropic`, `github-repo`, `html`, `models`, `workflows`
   * Source URL: <https://github.com/shanraisshan/claude-code-best-practice>
 
-* **[shanraisshan/codex-cli-best-practice](ai/agents/shanraisshan-codex-cli-best-practice.md)** (`workflow` | `useful` tier)
-  * Summary: * Establishes standardized architectural patterns and workflows for transitioning from heuristic "vibe coding" to deterministic agentic engineering using Codex CLI. * Implements advanced context-engineering strategies, custom hooks, and CLI skills to
-  * Tags: `agents`, `github-repo`, `openai`, `python`, `scripts`, `workflows`
+* **[shanraisshan/codex-cli-best-practice](ai/agents/shanraisshan-codex-cli-best-practice.md)** (`prompt` | `useful` tier)
+  * Summary: * Implements advanced agentic engineering workflows using Codex CLI through structured command-line patterns, custom skills, and execution hooks. * Focuses on context engineering to optimize prompt token efficiency and state management for autonomous
+  * Tags: `agents`, `github-repo`, `openai`, `python`, `workflows`
   * Source URL: <https://github.com/shanraisshan/codex-cli-best-practice>
 
 * **[Shape Operator PCA: Curvature-Aware Projections for Geometric Machine Learning](ai/rag/arxiv-2608-15313.md)** (`framework` | `useful` tier)
@@ -43133,8 +43133,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.14548>
 
 * **[sierra-research/tau2-bench](ai/agents/sierra-research-tau2-bench.md)** (`framework` | `useful` tier)
-  * Summary: * Implements $\tau$-Bench, a specialized framework and benchmark for evaluating language model agents on complex tool-use, multi-turn conversational interactions, and dynamic user simulation. * Focuses on real-world domains requiring stateful executi
-  * Tags: `agents`, `benchmark`, `github-repo`, `python`
+  * Summary: * Evaluates LLM-based conversational agents on complex, multi-turn tool use and user interaction within realistic, domain-specific environments. * Models realistic user behavior and dynamic states to test agents under conditions requiring constraint
+  * Tags: `agents`, `benchmark`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/sierra-research/tau2-bench>
 
 * **[SiGMA: Learning under Graph-Level Heterogeneity with Gated Message-Passing and Attention](ai/research/arxiv-2503-00547.md)** (`template` | `useful` tier)
@@ -43756,9 +43756,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `frontend_ui`, `producthunt`, `reddit`, `web-crawled`
   * Source URL: <https://flags-sdk.dev>
 
-* **[slavakurilyak/awesome-ai-agents](ai/agents/slavakurilyak-awesome-ai-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository containing over 300 technical resources, frameworks, and tools dedicated to agentic AI systems. * Written in Go and maintained as an exhaustive reference list for developers building autonomous software agents. * Aggregates diver
-  * Tags: `agents`, `github-repo`, `go`, `hackernews`
+* **[slavakurilyak/awesome-ai-agents](ai/agents/slavakurilyak-awesome-ai-agents.md)** (`tool` | `useful` tier)
+  * Summary: Explain why this repository is useful for advanced web development, 3D frontend, animations, UI systems, or creative development.
+  * Tags: `agents`, `github-repo`, `go`
   * Source URL: <https://github.com/slavakurilyak/awesome-ai-agents>
 
 * **[SLED: Sensor SLicing from Edge to Datacenter](ai/agents/arxiv-2611-21937.md)** (`framework` | `useful` tier)
@@ -43872,7 +43872,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.15762>
 
 * **[snyk/agent-scan](ai/agents/snyk-agent-scan.md)** (`tool` | `useful` tier)
-  * Summary: * Provides security scanning capabilities specifically engineered for AI agents, Model Context Protocol (MCP) servers, and agent skills. * Built using Python to detect vulnerabilities, risks, and misconfigurations across modern autonomous AI architec
+  * Summary: * Specialized security scanner designed to audit autonomous AI agents, Model Context Protocol (MCP) servers, and agent skills for vulnerabilities. * Implements static and dynamic analysis checks specifically targeting risks unique to LLM-driven archi
   * Tags: `agents`, `github-repo`, `python`
   * Source URL: <https://github.com/snyk/agent-scan>
 
@@ -44971,8 +44971,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.10795>
 
 * **[steel-dev/awesome-web-agents](ai/agents/steel-dev-awesome-web-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository aggregating tools, frameworks, and resources specifically designed for developing AI-driven web agents and browser automation workflows. * Focuses on integrating Large Language Models (LLMs) with web interaction pipelines, featur
-  * Tags: `agents`, `benchmark`, `github-repo`, `python`, `scripts`, `workflows`
+  * Summary: * Curated collection of open-source frameworks, tools, and libraries specifically designed for engineering AI-driven web navigation agents. * Comprehensive resource hub covering underlying Large Language Model integrations, headless browser automatio
+  * Tags: `agents`, `benchmark`, `github-repo`, `python`, `scripts`
   * Source URL: <https://github.com/steel-dev/awesome-web-agents>
 
 * **[Steer, Don't Solve: Training Small Critic Models for Large Code Agents](ai/agents/arxiv-2606-21811.md)** (`framework` | `useful` tier)
@@ -45229,8 +45229,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`
   * Source URL: <https://arxiv.org/abs/2608.24237>
 
-* **[strnad/CrewAI-Studio](ai/agents/strnad-crewai-studio.md)** (`workflow` | `useful` tier)
-  * Summary: * Provides a multi-platform, Streamlit-based graphical user interface for zero-code orchestration and execution of CrewAI agents and tasks. * Features native environment management support for both Conda and Python virtual environments directly withi
+* **[strnad/CrewAI-Studio](ai/agents/strnad-crewai-studio.md)** (`framework` | `useful` tier)
+  * Summary: * Provides a cross-platform, Streamlit-based graphical user interface for zero-code orchestration and execution of CrewAI agents and tasks. * Supports runtime environment isolation by integrating directly with both Conda and standard Python virtual e
   * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/strnad/CrewAI-Studio>
 
@@ -47672,8 +47672,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.10402>
 
 * **[TIGER-AI-Lab/ClawBench](ai/agents/tiger-ai-lab-clawbench.md)** (`framework` | `useful` tier)
-  * Summary: * Evaluates browser AI agents on complex, real-world daily web tasks using a standardized Python-based framework. * Integrates with Chrome via extensions and browser automation tools to test agentic interactions in live online environments. * Provide
-  * Tags: `agents`, `benchmark`, `dataset`, `github-repo`, `python`, `scripts`
+  * Summary: * Evaluates browser-based AI agents and LLMs on complex, real-world everyday tasks and web automation workflows. * Utilizes a Chrome extension and computer-use framework to benchmark agent performance in native browser environments. * Provides a stan
+  * Tags: `agents`, `benchmark`, `dataset`, `github-repo`, `python`, `scripts`, `workflows`
   * Source URL: <https://github.com/TIGER-AI-Lab/ClawBench>
 
 * **[Tight Majorizations and Convergence Rates of Nuclear Norm Minimization IRLS](ai/research/arxiv-2608-23765.md)** (`framework` | `useful` tier)
@@ -49426,9 +49426,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `paper`
   * Source URL: <https://arxiv.org/abs/2512.10835>
 
-* **[uber/ADR](ai/agents/uber-adr.md)** (`framework` | `useful` tier)
-  * Summary: * Provides comprehensive runtime observability and threat detection mechanisms specifically engineered to secure enterprise AI agents against prompt injection and malicious tool execution. * Integrates automated security benchmarking frameworks to ri
-  * Tags: `agents`, `anthropic`, `benchmark`, `github-repo`, `python`, `reddit`
+* **[uber/ADR](ai/agents/uber-adr.md)** (`prompt` | `useful` tier)
+  * Summary: * Provides comprehensive observability, security benchmarking, and real-time threat detection specifically engineered to secure enterprise AI agents and LLM deployments. * Supports advanced AI ecosystems and protocols including Claude, Claude Code, C
+  * Tags: `agents`, `anthropic`, `benchmark`, `github-repo`, `python`, `reddit`, `workflows`
   * Source URL: <https://github.com/uber/ADR>
 
 * **[UC-PSRO: Utility-Conditioned Policy-Space Response Oracles with a Communication-Dropout Curriculum for Game-Theoretic Course-of-Action Generation in Adversarial Swarms](ai/agents/arxiv-2608-15372.md)** (`benchmark` | `useful` tier)
@@ -50145,9 +50145,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `typescript`
   * Source URL: <https://github.com/vercel-labs/skills>
 
-* **[vercel/ai](ai/agents/vercel-ai.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a TypeScript-native abstraction layer for integrating large language models from providers like OpenAI, Anthropic, and Google Gemini into web applications. * Features specialized hooks and utilities for rendering generative UI and streamin
-  * Tags: `agents`, `anthropic`, `frontend_ui`, `github-repo`, `openai`, `typescript`
+* **[vercel/ai](ai/agents/vercel-ai.md)** (`template` | `useful` tier)
+  * Summary: * Provides a standardized TypeScript/JavaScript abstraction layer for integrating multi-provider Large Language Models (LLMs) such as OpenAI, Anthropic, and Gemini into web applications. * Features native primitives for building complex agentic workf
+  * Tags: `agents`, `anthropic`, `frontend_ui`, `github-repo`, `openai`, `typescript`, `workflows`
   * Source URL: <https://github.com/vercel/ai>
 
 * **[VeriCUA: Verification as Agentic Exploration for Computer-Using Agents](ai/agents/arxiv-2610-40578.md)** (`framework` | `useful` tier)
@@ -50480,9 +50480,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2605.29640>
 
-* **[viktoriasemaan/multi-agent](ai/agents/viktoriasemaan-multi-agent.md)** (`tool` | `useful` tier)
-  * Summary: * Provides Jupyter Notebook
-  * Tags: `agents`, `github-repo`, `jupyter notebook`
+* **[viktoriasemaan/multi-agent](ai/agents/viktoriasemaan-multi-agent.md)** (`workflow` | `useful` tier)
+  * Summary: * Implements multi-agent AI system architectures utilizing Jupyter Notebooks for interactive execution and prototyping. * Demonstrates collaborative agent workflows and autonomous task decomposition patterns. * Provides reference implementations for
+  * Tags: `agents`, `github-repo`, `jupyter notebook`, `workflows`
   * Source URL: <https://github.com/viktoriasemaan/multi-agent>
 
 * **[vin67/crewai_docker](ai/agents/vin67-crewai-docker.md)** (`template` | `useful` tier)
@@ -50806,8 +50806,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.17556>
 
 * **[wassim249/fastapi-langgraph-agent-production-ready-template](ai/agents/wassim249-fastapi-langgraph-agent-production-ready-template.md)** (`template` | `essential` tier)
-  * Summary: * Integrates FastAPI
-  * Tags: `agents`, `github-repo`, `python`
+  * Summary: * Provides a production-ready asynchronous FastAPI backend integrated natively with LangGraph and LangChain for scalable AI agent orchestration. * Implements robust state management and persistence layers supporting advanced LLM agent memory architec
+  * Tags: `agents`, `github-repo`, `python`, `workflows`
   * Source URL: <https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template>
 
 * **[WattCouncil: Context-Aware Household Energy Scenario Generation With Governed LLMs](ai/agents/arxiv-2607-10720.md)** (`framework` | `useful` tier)
@@ -52462,8 +52462,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.09996>
 
 * **[whobot-ai/awesome-voice-agents](ai/agents/whobot-ai-awesome-voice-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Curated collection of voice AI agent frameworks, software tools, and engineering best practices for building conversational voice interfaces. * Focuses on core pipeline components including Speech-to-Text (STT), Text-to-Speech (TTS), and Voice Acti
-  * Tags: `agents`, `github-repo`, `hackernews`, `unknown`
+  * Summary: * Curated collection of open-source frameworks, tools, and best practices for developing real-time conversational voice AI agents. * Comprehensive categorization spanning core pipeline components including Speech-to-Text (STT), Text-to-Speech (TTS),
+  * Tags: `agents`, `github-repo`, `unknown`
   * Source URL: <https://github.com/whobot-ai/awesome-voice-agents>
 
 * **[Whole-Body Dexterity](ai/research/arxiv-2610-22184.md)** (`framework` | `useful` tier)
@@ -53064,7 +53064,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/zahere-dev/openai-agents-sdk-tutorial>
 
 * **[zapier/AutomationBench](ai/agents/zapier-automationbench.md)** (`framework` | `useful` tier)
-  * Summary: * Evaluates Large Language Model (LLM) agents on end-to-end, multi-step business workflows within simulated enterprise software environments. * Provides a standardized benchmark framework for measuring autonomous execution, tool-use capability, and t
+  * Summary: * Evaluates Large Language Model (LLM) agents on end-to-end, multi-step business workflows modeled after real-world Zapier integrations. * Provides a Python-based benchmarking framework to measure task completion, API orchestration, and error handlin
   * Tags: `agents`, `benchmark`, `github-repo`, `python`, `reddit`, `scripts`, `workflows`
   * Source URL: <https://github.com/zapier/AutomationBench>
 
@@ -53361,6 +53361,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2610.17110v1 Announce Type: cross Abstract: AI-assisted research leaves instructions, computations, artifact revisions and checks whose relationships matter when another researcher receives the work. We present AIPOCH Open-Science, an open-sour
   * Source URL: <https://arxiv.org/abs/2610.17110>
 
+* **[alfredodeza/azure-rag](ai/rag/alfredodeza-azure-rag.md)** (`template` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Azure services within a Python-based architecture. * Integrates vector search mechanisms to ground large language model responses with external corpus data retrieved from Azure st
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/alfredodeza/azure-rag>
+
 * **[Align AI to Dynamic Human-AI Workflows](ai/research/arxiv-2607-14240.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.14240v2 Announce Type: replace Abstract: Current alignment approaches typically focus on emulating human behavior using static representations of human preferences, failing to capture the dynamic, context-dependent nature of real-world hum
   * Tags: `paper`, `workflows`
@@ -53460,11 +53465,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.31252v1 Announce Type: cross Abstract: Estimating the quality of generative AI workflows is challenging because these workflows comprise multiple stages, and errors can propagate across them, making end-to-end performance depend not only o
   * Tags: `dataset`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2611.31252>
-
-* **[Danielskry/Awesome-RAG](ai/rag/danielskry-awesome-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository of Retrieval-Augmented Generation (RAG) frameworks, libraries, and generative AI production tools. * Comprehensive resource indexing research papers, evaluation methodologies, and architectural patterns for LLM grounding. * Serve
-  * Tags: `benchmark`, `github-repo`, `paper`, `rag`, `unknown`
-  * Source URL: <https://github.com/Danielskry/Awesome-RAG>
 
 * **[Data-Driven Priors for Uncertainty-Aware Risk Prediction of Clinical Deterioration using Multimodal Data](ai/rag/arxiv-2603-08459.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2603.08459v2 Announce Type: replace Abstract: Safe predictions are a crucial requirement for integrating predictive models into clinical decision support systems. One approach to improving trustworthiness is to enable models to express uncertai
@@ -53756,6 +53756,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `hackernews`, `openai`, `paper`
   * Source URL: <https://arxiv.org/abs/2505.04531>
 
+* **[PacktPublishing/LLM-Engineers-Handbook](ai/rag/packtpublishing-llm-engineers-handbook.md)** (`framework` | `useful` tier)
+  * Summary: * Provides an end-to-end practical framework for architecting, fine-tuning, and deploying advanced Large Language Model (LLM) and Retrieval-Augmented Generation (RAG) applications in production environments. * Emphasizes robust LLMOps and MLOps best
+  * Tags: `benchmark`, `github-repo`, `models`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/PacktPublishing/LLM-Engineers-Handbook>
+
 * **[PacktPublishing/Operational-AI-with-Docker](ai/resources/packtpublishing-operational-ai-with-docker.md)** (`workflow` | `useful` tier)
   * Summary: - **Repository Overview**: GitHub repository for *Operational AI with Docker*, a Python-based project focused on containerizing AI workflows using Docker. - **Metadata**: 17 stars, 10 forks, last updated on 2026-08-09. - **Purpose**: Demonstrates dep
   * Tags: `github-repo`, `python`, `workflows`
@@ -53944,11 +53949,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2612.25357v1 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences betwe
   * Tags: `benchmark`, `paper`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2612.25357>
-
-* **[topoteretes/awesome-ai-memory](ai/rag/topoteretes-awesome-ai-memory.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository aggregating open-source AI memory management systems, agent persistence frameworks, and Retrieval-Augmented Generation (RAG) utilities. * Categorizes technical tooling designed to extend LLM context windows, implement state persi
-  * Tags: `agents`, `github-repo`, `hackernews`, `html`, `rag`
-  * Source URL: <https://github.com/topoteretes/awesome-ai-memory>
 
 * **[Twilio Events](ai/rag/twilio-events.md)** (`benchmark` | `useful` tier)
   * Summary: - **ROI & Scalability Metrics**: Twilio’s Conversational AI report highlights key ROI metrics and benchmarks for scaling AI-driven customer engagement, emphasizing cost-effective personalization and productivity gains without requiring full tech stac
@@ -60531,10 +60531,20 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `workflows`
   * Source URL: <https://arxiv.org/abs/2608.03742>
 
+* **[AI-Prompt-Development/rag-prompt-templates](ai/rag/ai-prompt-development-rag-prompt-templates.md)** (`template` | `essential` tier)
+  * Summary: * Provides production-ready prompt templates specifically optimized for Retrieval-Augmented Generation (RAG) pipelines to ensure grounded LLM outputs. * Implements strict constraint mechanisms within system prompts to minimize hallucinations and enfo
+  * Tags: `github-repo`, `rag`, `unknown`, `workflows`
+  * Source URL: <https://github.com/AI-Prompt-Development/rag-prompt-templates>
+
 * **[AIPatient Arena: EHR-grounded evaluation of large language models in end-to-end clinical consultation workflows](ai/rag/arxiv-2606-17474.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.17474v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly considered for use in clinical consultation tasks, yet most medical evaluations remain static, single-turn, or narrowly outcome-based, limiting their abil
   * Tags: `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2606.17474>
+
+* **[ajac-zero/example-rag-app](ai/rag/ajac-zero-example-rag-app.md)** (`dataset` | `useful` tier)
+  * Summary: * Implements an open-source Retrieval-Augmented Generation (RAG) architecture in TypeScript featuring complete type-checking and 100% test coverage. * Integrates LiteLLM to provide native routing and compatibility across 100+ large language model pro
+  * Tags: `github-repo`, `rag`, `typescript`, `workflows`
+  * Source URL: <https://github.com/ajac-zero/example-rag-app>
 
 * **[Akashic: A Low-Overhead LLM Inference Service with MemAttention](ai/rag/arxiv-2607-05708.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.05708v1 Announce Type: new Abstract: Recent LLM-based agent systems continuously accumulate context across multi-turn interactions, tool invocations, and cross-session workflows. Replaying the full history for every request quickly becomes
@@ -60662,7 +60672,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2603.07053>
 
 * **[Anthropic's Rattle Language](ai/community/anthropics-rattle.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by guybedo. Score: 614, Comments: 371. Original Link: https://github.com/anthropics/rattle
+  * Summary: Hacker News story by guybedo. Score: 725, Comments: 405. Original Link: https://github.com/anthropics/rattle
   * Tags: `anthropic`, `hackernews`
   * Source URL: <https://github.com/anthropics/rattle>
 
@@ -60670,11 +60680,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Multi-repository aggregation**: Antora retrieves and aggregates AsciiDoc documentation from one or more Git repositories (local, remote, private, or public), supporting versioning via branches and ignoring non-published branches, enabling decentr
   * Tags: `reddit`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://antora.org>
-
-* **[apecloud/ApeRAG](ai/rag/apecloud-aperag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements production-grade GraphRAG leveraging multi-modal document indexing and hybrid search capabilities for enterprise knowledge bases. * Integrates autonomous AI agents and Model Context Protocol (MCP) support to streamline context engineerin
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/apecloud/ApeRAG>
 
 * **[API Overview | OpenAI API Reference](ai/rag/api-overview-openai-api-reference.md)** (`tutorial` | `useful` tier)
   * Summary: - **API Surface Selection**: OpenAI API offers three primary surfaces: **Responses** (for direct model interactions, tool use, and multi-modal inputs), **Realtime API** (for low-latency audio/voice via WebRTC/WebSocket/SIP), and **Administration** (f
@@ -60906,14 +60911,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `frontend_ui`, `hackernews`, `producthunt`, `rag`, `scripts`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <http://6pillars.ai/>
 
-* **[Azure-Samples/azure-openai-rag-workshop-template](ai/rag/azure-samples-azure-openai-rag-workshop-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture template leveraging Azure OpenAI services for custom ChatGPT deployment. * Built using TypeScript to orchestrate backend workflows, data ingestion, and context retrieval for large langu
-  * Tags: `github-repo`, `openai`, `rag`, `typescript`, `workflows`
-  * Source URL: <https://github.com/Azure-Samples/azure-openai-rag-workshop-template>
-
-* **[Azure/agent-innovator-lab](ai/rag/azure-agent-innovator-lab.md)** (`framework` | `useful` tier)
-  * Summary: * Implements advanced Retrieval-Augmented Generation (RAG) architectures and search optimization techniques within Azure environments. * Provides reference implementations for autonomous AI agent design patterns and execution workflows. * Features co
-  * Tags: `agents`, `benchmark`, `github-repo`, `hackernews`, `jupyter notebook`, `rag`, `workflows`
+* **[Azure/agent-innovator-lab](ai/rag/azure-agent-innovator-lab.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements architectural patterns and best practices for building, evaluating, and deploying production-grade AI agents on Microsoft Azure. * Demonstrates advanced Retrieval-Augmented Generation (RAG) workflows, including semantic search optimizati
+  * Tags: `agents`, `benchmark`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/Azure/agent-innovator-lab>
 
 * **[Azure/azure-search-vector-samples](ai/rag/azure-azure-search-vector-samples.md)** (`benchmark` | `useful` tier)
@@ -60925,6 +60925,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.11232v1 Announce Type: cross Abstract: Evaluating LLM coding agents in algorithmic trading is difficult because static benchmarks risk data contamination and numerical backtest outputs require ground truth from actual code execution. We pr
   * Tags: `agents`, `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.11232>
+
+* **[bakrianoo/mini-rag](ai/rag/bakrianoo-mini-rag.md)** (`benchmark` | `essential` tier)
+  * Summary: * Implements a modular, step-by-step educational architecture designed for building production-ready Retrieval-Augmented Generation (RAG) pipelines in Python. * Exposes core application logic and retrieval workflows through a high-performance FastAPI
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/bakrianoo/mini-rag>
 
 * **[BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents](ai/rag/arxiv-2612-04538.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomousl
@@ -61581,6 +61586,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `reddit`, `web-crawled`, `workflows`
   * Source URL: <https://jupyterbook.org/>
 
+* **[Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository](ai/rag/community-dreams-foundation-agentic-rag-chatbot-hackathon-agentic-rag-chatbot-te.md)** (`template` | `useful` tier)
+  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) chatbot architecture utilizing Python for hackathon project development. * Provides a standardized repository structure designed for rapid agentic workflow integration and modular LLM orche
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository>
+
 * **[Compass: Prostate Cancer Detection Needs Multi-View Context](ai/research/arxiv-2607-06919.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.06919v1 Announce Type: cross Abstract: Artificial intelligence (AI) analysis of micro-ultrasound ($\mu$US) has shown promise for prostate cancer (PCa) detection. However, most existing AI methods focus on the analysis of single $\mu$US ima
   * Tags: `dataset`, `workflows`, `youtube`
@@ -61601,8 +61611,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`, `models`, `rag`, `scripts`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.33665>
 
-* **[ConardLi/garden-skills](ai/rag/conardli-garden-skills.md)** (`framework` | `useful` tier)
-  * Summary: * Integrates a comprehensive, modular collection of agentic skills optimized for large language models including Claude and GPT architectures. * Implements specialized capabilities for web design, retrieval-augmented generation (RAG) knowledge retrie
+* **[ConardLi/garden-skills](ai/rag/conardli-garden-skills.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides a comprehensive, open-source collection of specialized AI agent skills including automated web design, knowledge retrieval (RAG), and image generation (GPT-Image-2). * Designed for integration with advanced large language model architectur
   * Tags: `agents`, `anthropic`, `github-repo`, `javascript`, `rag`, `workflows`
   * Source URL: <https://github.com/ConardLi/garden-skills>
 
@@ -61846,10 +61856,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `meta-ai`, `mistral`, `models`, `paper`, `workflows`
   * Source URL: <https://arxiv.org/abs/2603.26164>
 
-* **[datawhalechina/hello-agents](ai/rag/datawhalechina-hello-agents.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides a comprehensive, from-scratch Python tutorial and implementation guide for understanding and building Large Language Model (LLM) agents. * Covers core agent architectural paradigms, including autonomous reasoning loops, planning mechanisms
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/datawhalechina/hello-agents>
+* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`framework` | `useful` tier)
+  * Summary: * Comprehensive Python-based technical guide for Retrieval-Augmented Generation (RAG) application development, covering embedding models, multimodal retrieval, and modern LLM integrations like DeepSeek and Kimi-k2. * Implements advanced RAG orchestra
+  * Tags: `github-repo`, `hackernews`, `meta-ai`, `models`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/datawhalechina/all-in-rag>
 
 * **[Davinci-Tool: Scaling Agentic Tool-Use Supervision with Verifiable Executable Environments](ai/rag/arxiv-2610-16867.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.16867v1 Announce Type: cross Abstract: Reliable agentic tool use requires training data that pair diverse multi-step workflows with executable evidence that the requested outcomes were achieved. Scaling either trajectory coverage or verifi
@@ -62351,6 +62361,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `models`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2610.27889>
 
+* **[elizaOS/eliza](ai/rag/elizaos-eliza.md)** (`framework` | `useful` tier)
+  * Summary: * Modular TypeScript-based agentic operating system designed for building, orchestrating, and deploying autonomous AI agents and multi-agent swarms. * Extensible architecture supporting customizable plugins for RAG (Retrieval-Augmented Generation) an
+  * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`, `youtube`
+  * Source URL: <https://github.com/elizaOS/eliza>
+
 * **[emarco177/langgraph-course](ai/rag/emarco177-langgraph-course.md)** (`benchmark` | `useful` tier)
   * Summary: * Implements production-grade LLM agent architectures utilizing LangGraph, LangChain, and stateful multi-agent workflows. * Features advanced agentic patterns including retrieval-augmented generation (RAG), ReAct reasoning loops, and iterative self-r
   * Tags: `agents`, `frontend_ui`, `github-repo`, `rag`, `unknown`, `workflows`
@@ -62362,8 +62377,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.18122>
 
 * **[enescingoz/awesome-n8n-templates](ai/rag/enescingoz-awesome-n8n-templates.md)** (`template` | `essential` tier)
-  * Summary: * Curated open-source collection of over 280 production-ready n8n workflow automation templates spanning enterprise integrations and communication platforms. * Features advanced low-code architectures including autonomous AI agents, Retrieval-Augment
-  * Tags: `agents`, `github-repo`, `openai`, `rag`, `scripts`, `unknown`, `workflows`, `youtube`
+  * Summary: * Curated open-source repository featuring over 280 production-ready n8n workflow automation templates spanning enterprise integrations, AI agents, and DevOps pipelines. * Comprehensive support for complex data pipelines including RAG chatbots, vecto
+  * Tags: `agents`, `github-repo`, `openai`, `rag`, `scripts`, `unknown`, `workflows`
   * Source URL: <https://github.com/enescingoz/awesome-n8n-templates>
 
 * **[EngTrace: A Symbolic Benchmark for Verifiable Process Supervision of Engineering Reasoning](ai/research/arxiv-2511-01650.md)** (`template` | `useful` tier)
@@ -62380,11 +62395,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.23258v1 Announce Type: cross Abstract: AI agents are transforming scientific computing and software workflows, but generating and executing code requires a correctly configured execution environment. Automating environment construction rem
   * Tags: `agents`, `anthropic`, `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2611.23258>
-
-* **[eosphoros-ai/DB-GPT](ai/rag/eosphoros-ai-db-gpt.md)** (`framework` | `useful` tier)
-  * Summary: * Provides an open-source framework for building controlled data agents leveraging Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG). * Implements multi-model management, secure private data processing, and workflow orchestration
-  * Tags: `agents`, `github-repo`, `models`, `openai`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/eosphoros-ai/DB-GPT>
 
 * **[EPC-3D-Diff: Equivariant Physics Consistent Conditional 3D Latent Diffusion for CBCT to CT Synthesis](ai/research/arxiv-2605-20470.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.20470v2 Announce Type: replace-cross Abstract: Cone-beam CT (CBCT) is routinely acquired during radiotherapy for patient setup, but its quantitative reliability is degraded by scatter, noise, and reconstruction artifacts, limiting Hounsfie
@@ -62517,7 +62527,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/executablebooks/MyST-Parser>
 
 * **[Expanding our safeguards on AI research](ai/community/expanding-our-safeguards-on-ai-research.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by surprisetalk. Score: 242, Comments: 196. Original Link: https://www.anthropic.com/news/expanding-safeguards-ai-research
+  * Summary: Hacker News story by surprisetalk. Score: 604, Comments: 629. Original Link: https://www.anthropic.com/news/expanding-safeguards-ai-research
   * Tags: `ai`, `anthropic`, `hackernews`
   * Source URL: <https://anthropic.com/news/expanding-safeguards-ai-research>
 
@@ -62610,6 +62620,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Static Site Generator**: Docusaurus is a modern static site generator optimized for documentation websites, leveraging React and TypeScript for dynamic content rendering and customization. - **MDX & Markdown Support**: Enables seamless integratio
   * Tags: `frontend_ui`, `github-repo`, `rag`, `typescript`, `workflows`
   * Source URL: <https://github.com/facebook/docusaurus>
+
+* **[facebookresearch/CRAG](ai/rag/facebookresearch-crag.md)** (`dataset` | `useful` tier)
+  * Summary: * Evaluates Retrieval-Augmented Generation (RAG) systems using the Comprehensive RAG (CRAG) benchmark to test factuality and knowledge integration. * Employs diverse domain queries and dynamic web-based grounding to measure model robustness against n
+  * Tags: `benchmark`, `dataset`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
+  * Source URL: <https://github.com/facebookresearch/CRAG>
 
 * **[Fair Property Tax: Reducing Regressivity in Machine-Learning Valuation](ai/research/arxiv-2611-27009.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2611.27009v1 Announce Type: new Abstract: Advanced machine-learning models are increasingly used for property valuation in tax assessment. Although these models can achieve high predictive accuracy, they may systematically assign higher valuati
@@ -62805,6 +62820,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.24037v1 Announce Type: cross Abstract: Functional errors in hardware designs can compromise correctness and security, and must be fixed before tape-out. Formal property verification (FPV) provides strong guarantees by proving or refuting a
   * Tags: `workflows`
   * Source URL: <https://arxiv.org/abs/2611.24037>
+
+* **[Former employees say OpenAI and Anthropic prioritized winning over safety](ai/community/former-employees-say-openai-and-anthropic-prioriti.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by pseudolus. Score: 14, Comments: 8. Original Link: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety
+  * Tags: `ai`, `anthropic`, `hackernews`, `openai`
+  * Source URL: <https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety>
 
 * **[Fortifying Fully Convolutional Generative Adversarial Networks for Image Super-Resolution Using Divergence Measures](ai/research/arxiv-2404-06294.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2404.06294v2 Announce Type: replace-cross Abstract: Super-Resolution (SR) is a time-hallowed image processing problem that aims to improve the quality of a Low-Resolution (LR) sample up to the standard of its High-Resolution (HR) counterpart. W
@@ -63546,10 +63566,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.02746>
 
-* **[HKUDS/DeepTutor](ai/rag/hkuds-deeptutor.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a lifelong personalized AI tutoring system utilizing multi-agent architectures and interactive learning paradigms. * Integrates retrieval-augmented generation (RAG) and deep research capabilities for context-aware, dynamic educational co
+* **[HKUDS/DeepTutor](ai/rag/hkuds-deeptutor.md)** (`framework` | `useful` tier)
+  * Summary: * Implements a lifelong personalized AI tutoring framework utilizing multi-agent systems and advanced Retrieval-Augmented Generation (RAG) for interactive learning. * Features integrated deep-research capabilities and a dedicated CLI tool (Clawbot) t
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/HKUDS/DeepTutor>
+
+* **[hllqkb/Spring-AI-Ailibaba-Best-Practices](ai/rag/hllqkb-spring-ai-ailibaba-best-practices.md)** (`workflow` | `useful` tier)
+  * Summary: * Implements an enterprise-grade AI Q&A system leveraging Spring AI Alibaba, featuring Server-Sent Events (SSE) for real-time streaming responses and persistent conversation history. * Integrates advanced RAG architectures with vector databases and k
+  * Tags: `agents`, `github-repo`, `java`, `rag`, `workflows`
+  * Source URL: <https://github.com/hllqkb/Spring-AI-Ailibaba-Best-Practices>
 
 * **[Home - Google Developers Blog](ai/rag/home-google-developers-blog.md)** (`mcp-server` | `useful` tier)
   * Summary: - **Agent Plugins 1.0.0**: Vendor-neutral specification (backed by Google, Amazon, Microsoft) for packaging Agent Skills and MCP servers into portable units via standardized `plugin.json` manifests and fixed directory layouts, eliminating multi-wrapp
@@ -63716,24 +63741,29 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `workflows`
   * Source URL: <https://arxiv.org/abs/2610.02954>
 
+* **[IAAR-Shanghai/CRUD_RAG](ai/rag/iaar-shanghai-crud-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Introduces CRUD-RAG, a comprehensive Chinese benchmark specifically designed to evaluate Retrieval-Augmented Generation (RAG) capabilities across Large Language Models. * Evaluates foundational LLM behaviors spanning Create, Read, Update, and Delet
+  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/IAAR-Shanghai/CRUD_RAG>
+
 * **[ICA Lens: Non-Gaussianity Reveals Interpretable Directions in Language Models](ai/research/arxiv-2606-11722.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2606.11722v3 Announce Type: replace-cross Abstract: Finding human-interpretable directions in language-model activations is important for understanding and controlling model behavior. These directions are usually discovered through indirect lea
   * Tags: `benchmark`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2606.11722>
 
-* **[IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md)** (`template` | `useful` tier)
-  * Summary: * Implements a foundational Retrieval-Augmented Generation (RAG) pipeline workflow tailored for educational assignments using Python. * Designed as a GitHub Classroom template repository utilized for structured student coursework and automated evalua
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
+* **[IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag1-hw01-workflow.md)** (`prompt` | `useful` tier)
+  * Summary: * Implements a foundational Retrieval-Augmented Generation (RAG) pipeline workflow as part of an educational repository using Python. * Designed as a GitHub Classroom assignment for evaluating student implementations of document ingestion, retrieval,
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag1-hw01_workflow>
 
 * **[IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag2-hw02-workflow.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements an educational assignment workflow focusing on Retrieval-Augmented Generation (RAG) architectures using Python. * Designed for classroom environments via GitHub Classroom integration, tracking student submissions and workflow execution.
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) workflow as part of an educational assignment repository. * Utilizes Python for orchestrating retrieval and generation pipeline components. * Designed for classroom instruction focusing on advanced
   * Tags: `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag2-hw02_workflow>
 
 * **[IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow](ai/rag/icensraghomework-icensraghomework-classroom01-rag3-hw03-workflow.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements advanced Retrieval-Augmented Generation (RAG) workflow automation using Python as part of a structured educational assignment. * Focuses on orchestrating multi-step RAG pipelines, likely integrating document ingestion, vector retrieval,
-  * Tags: `github-repo`, `python`, `rag`, `scripts`, `workflows`
+  * Summary: * Implements an educational assignment workflow focusing on Retrieval-Augmented Generation (RAG) using Python. * Designed for structured classroom execution via GitHub Classroom for tracking and grading student submissions. * Explores advanced RAG pi
+  * Tags: `github-repo`, `hackernews`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/IcensRAGHomework/icensraghomework-classroom01-rag3-hw03_workflow>
 
 * **[IDP AutoOpt: Agent-Driven Optimization of Document Processing Pipeline Configurations](ai/rag/arxiv-2607-26075.md)** (`framework` | `useful` tier)
@@ -63866,6 +63896,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `dataset`, `meta-ai`, `models`, `openai`, `rag`, `scripts`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://docs.pinecone.io/integrations/overview>
 
+* **[IntelLabs/fastRAG](ai/rag/intellabs-fastrag.md)** (`framework` | `useful` tier)
+  * Summary: * Provides an optimized Python framework for Retrieval-Augmented Generation (RAG) designed specifically for high-efficiency execution on Intel architecture. * Integrates advanced NLP models and pipelines including ColBERT, sentence-transformers, know
+  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/IntelLabs/fastRAG>
+
 * **[Intelligence-Guided Adaptive Purification for DDoS-Resilient Quantum Networks: A CUDA-Q based Study](ai/research/arxiv-2607-16276.md)** (`tutorial` | `useful` tier)
   * Summary: arXiv:2607.16276v1 Announce Type: cross Abstract: Quantum-repeater networks require adaptive control policies that balance entanglement generation rate, end-to-end fidelity, purification overhead, and memory-induced latency. This tradeoff becomes mor
   * Tags: `workflows`
@@ -63986,11 +64021,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.16465>
 
-* **[jamwithai/production-agentic-rag-course](ai/rag/jamwithai-production-agentic-rag-course.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements production-grade Retrieval-Augmented Generation (RAG) pipelines leveraging agentic workflows in Python. * Designed for scalable architectures that integrate autonomous agents with advanced vector search and context retrieval mechanisms.
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/jamwithai/production-agentic-rag-course>
-
 * **[JANUS: Synthesizing Cross-Layer Defenses Against Web Deserialization Attacks](ai/rag/arxiv-2610-35532.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.35532v2 Announce Type: replace-cross Abstract: Unsafe deserialization turns untrusted data into attacker-controlled execution, and a single vulnerability can admit diverse exploit variants that evade defenses tailored to a known exploit. E
   * Tags: `rag`, `workflows`
@@ -64081,13 +64111,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `paper`, `producthunt`, `web-crawled`, `workflows`
   * Source URL: <https://help.turnitin.com/known-issues.htm>
 
-* **[KruxAI/ragbuilder](ai/rag/kruxai-ragbuilder.md)** (`framework` | `essential` tier)
-  * Summary: * Automates the generation and evaluation of production-ready Retrieval-Augmented Generation (RAG) pipelines across multiple framework configurations. * Supports comparative benchmarking of various embedding models, vector databases, chunking strateg
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/KruxAI/ragbuilder>
-
-* **[lancedb/vectordb-recipes](ai/rag/lancedb-vectordb-recipes.md)** (`framework` | `useful` tier)
-  * Summary: * Provides Jupyter Notebook examples and architectural tutorials implementing retrieval-augmented generation (RAG) and multimodal AI pipelines using vector search and large language models. * Integrates LanceDB with popular orchestration frameworks s
+* **[lancedb/vectordb-recipes](ai/rag/lancedb-vectordb-recipes.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides Jupyter Notebook implementations and end-to-end tutorials for Retrieval-Augmented Generation (RAG), autonomous agents, and deep learning workflows. * Demonstrates multimodal AI capabilities utilizing vision-language models like GPT-4 Visio
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `meta-ai`, `models`, `openai`, `rag`, `workflows`
   * Source URL: <https://github.com/lancedb/vectordb-recipes>
 
@@ -64117,8 +64142,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/langchain-ai/langgraph-swarm-py>
 
 * **[langchain-ai/rag-research-agent-template](ai/rag/langchain-ai-rag-research-agent-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture utilizing LangChain for automated information retrieval and synthesis. * Designed as an extensible template for orchestrating multi-step research workflows, including query for
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
+  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture using LangChain for automated research workflows. * Utilizes Python for orchestrating iterative information retrieval, synthesis, and evaluation loops. * Provides a modular tem
+  * Tags: `agents`, `benchmark`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/langchain-ai/rag-research-agent-template>
 
 * **[langchain-ai/retrieval-agent-template](ai/rag/langchain-ai-retrieval-agent-template.md)** (`template` | `useful` tier)
@@ -64572,7 +64597,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.25675>
 
 * **[MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials](ai/rag/marktechpost-ai-media-inc-ai-agents-projects-tutorials.md)** (`framework` | `useful` tier)
-  * Summary: * Implements multi-agent architectures utilizing iterative reasoning loops, advanced memory management, and autonomous planning workflows. * Provides practical Jupyter Notebook tutorials focusing on agentic RAG, dynamic skill acquisition, and complex
+  * Summary: * Implements multi-agent architectural paradigms featuring decoupled reasoning loops, persistent memory systems, and dynamic task planning capabilities. * Provides executable Jupyter Notebook tutorials demonstrating advanced agentic workflows, includ
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials>
 
@@ -64741,11 +64766,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `frontend_ui`, `hackernews`, `meta-ai`, `models`, `openai`, `producthunt`, `rag`, `reddit`, `scripts`, `web-crawled`, `workflows`
   * Source URL: <https://developer.microsoft.com>
 
-* **[microsoft/promptflow-rag-project-template](ai/rag/microsoft-promptflow-rag-project-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements an end-to-end Retrieval-Augmented Generation (RAG) pipeline utilizing Microsoft Promptflow for development, experimentation, evaluation, and deployment workflows. * Integrates multiple enterprise-grade vector and relational data stores i
-  * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
-  * Source URL: <https://github.com/microsoft/promptflow-rag-project-template>
-
 * **[MILP-Evo: Closed-Loop Fully Automatic Design of MILP Solvers](ai/research/arxiv-2607-18252.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.18252v1 Announce Type: new Abstract: Machine learning methods have shown that data-driven policies can accelerate mixed-integer linear programming (MILP) solvers, but many such approaches remain difficult to inspect, adapt, and deploy beca
   * Tags: `benchmark`, `workflows`
@@ -64807,7 +64827,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.00162>
 
 * **[modelscope/evalscope](ai/rag/modelscope-evalscope.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a unified evaluation and performance benchmarking framework supporting Large Language Models (LLMs), Vision Language Models (VLMs), and AIGC systems. * Integrates modular assessment pipelines tailored for specialized tasks, including Retri
+  * Summary: * Provides a streamlined, customizable Python framework for evaluating and benchmarking Large Language Models (LLMs), Vision-Language Models (VLMs), and AIGC systems. * Supports comprehensive evaluation workflows including Retrieval-Augmented Generat
   * Tags: `benchmark`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/modelscope/evalscope>
 
@@ -65006,8 +65026,18 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/NicholasGoh/fastapi-mcp-langgraph-template>
 
+* **[nicknochnack/Llama2RAG](ai/rag/nicknochnack-llama2rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing the Llama 2 70B large language model. * Integrates LlamaIndex for efficient document indexing, data structuring, and context retrieval workflows. * Delivered as an interactive Jup
+  * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `meta-ai`, `models`, `rag`, `workflows`
+  * Source URL: <https://github.com/nicknochnack/Llama2RAG>
+
+* **[NirDiamant/GenAI_Agents](ai/rag/nirdiamant-genai-agents.md)** (`framework` | `useful` tier)
+  * Summary: * Provides over 50 programmatic tutorials and implementations covering generative AI agent architectures, ranging from basic conversational models to advanced multi-agent systems. * Implements core orchestration frameworks like LangChain and LangGrap
+  * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `openai`, `rag`, `workflows`
+  * Source URL: <https://github.com/NirDiamant/GenAI_Agents>
+
 * **[NirDiamant/RAG_Techniques](ai/rag/nirdiamant-rag-techniques.md)** (`framework` | `useful` tier)
-  * Summary: * Implements comprehensive Jupyter Notebook tutorials covering state-of-the-art advanced Retrieval-Augmented Generation (RAG) paradigms, including agentic workflows and multi-vector search. * Integrates core orchestration frameworks such as LangChain
+  * Summary: * Implements advanced Retrieval-Augmented Generation (RAG) architectures including agentic workflows, semantic search, and multi-step reasoning pipelines via executable Jupyter notebooks. * Integrates foundational LLM orchestration frameworks such as
   * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `meta-ai`, `models`, `openai`, `rag`, `workflows`
   * Source URL: <https://github.com/NirDiamant/RAG_Techniques>
 
@@ -65057,14 +65087,9 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://numfocus.org>
 
 * **[NVIDIA/workbench-example-agentic-rag](ai/rag/nvidia-workbench-example-agentic-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements an Agentic Retrieval-Augmented Generation (RAG) pipeline designed for deployment within the NVIDIA AI Workbench environment. * Utilizes Jupyter Notebooks to orchestrate multi-agent workflows, dynamic retrieval strategies, and context-awa
+  * Summary: * Implements an Agentic Retrieval-Augmented Generation (RAG) architecture natively containerized within the NVIDIA AI Workbench development environment. * Utilizes Jupyter Notebooks to orchestrate multi-step autonomous agent workflows combined with v
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/NVIDIA/workbench-example-agentic-rag>
-
-* **[NVIDIA/workbench-example-hybrid-rag](ai/rag/nvidia-workbench-example-hybrid-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a hybrid Retrieval-Augmented Generation (RAG) pipeline optimized for execution within the NVIDIA AI Workbench environment. * Utilizes Python to orchestrate vector search and contextual data retrieval for large language model inference. *
-  * Tags: `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/NVIDIA/workbench-example-hybrid-rag>
 
 * **[NVISOsecurity/cyber-security-llm-agents](ai/rag/nvisosecurity-cyber-security-llm-agents.md)** (`framework` | `useful` tier)
   * Summary: - **LLM-Powered Cybersecurity Agents**: Repository contains Jupyter Notebook-based agents leveraging Large Language Models (LLMs) to automate common cybersecurity tasks, including adversary emulation. - **Integration with CALDERA**: Agents are design
@@ -65110,6 +65135,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.23696v1 Announce Type: cross Abstract: Ad creative optimization is increasingly constrained by evaluation rather than generation. Generative models can produce many plausible creatives, but reliable evaluation requires online experiments,
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.23696>
+
+* **[olegnazarov/rag-security-scanner](ai/rag/olegnazarov-rag-security-scanner.md)** (`prompt` | `useful` tier)
+  * Summary: * Automates vulnerability assessment and penetration testing specifically targeting Retrieval-Augmented Generation (RAG) pipelines, LLM-based chatbots, and AI knowledge bases. * Detects critical AI security flaws including prompt injection vectors, c
+  * Tags: `github-repo`, `openai`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/olegnazarov/rag-security-scanner>
 
 * **[OMatG-flash: An All-Atom Flow Map with Reinforce Adjoint Matching for Scalable Materials Discovery](ai/rag/arxiv-2609-26402.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.26402v1 Announce Type: new Abstract: The discovery of novel inorganic materials drives technological breakthroughs in critical fields such as computing and energy storage. Generative AI has promised to accelerate the materials discovery pi
@@ -65176,8 +65206,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `reddit`, `scripts`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://openssf.org/?hsLang=en>
 
-* **[opendataloader-project/opendataloader-pdf](ai/rag/opendataloader-project-opendataloader-pdf.md)** (`workflow` | `useful` tier)
-  * Summary: * High-performance Java-based PDF parsing engine specifically engineered to convert unstructured documents into AI-ready, structured formats like Markdown, JSON, and HTML for RAG pipelines. * Integrates native OCR capabilities and precise bounding-bo
+* **[opendataloader-project/opendataloader-pdf](ai/rag/opendataloader-project-opendataloader-pdf.md)** (`benchmark` | `useful` tier)
+  * Summary: * High-performance Java-based PDF parsing engine specifically engineered to convert unstructured documents into AI-ready, structured formats like Markdown, JSON, and HTML. * Integrates robust Optical Character Recognition (OCR) and bounding-box extra
   * Tags: `github-repo`, `java`, `rag`, `workflows`
   * Source URL: <https://github.com/opendataloader-project/opendataloader-pdf>
 
@@ -65225,11 +65255,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.29829v2 Announce Type: replace Abstract: Leveraging Large Language Models (LLMs) to automatically formulate and solve optimization problems from natural language has emerged as an efficient paradigm for automated optimization. However, exi
   * Tags: `agents`, `benchmark`, `dataset`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2605.29829>
-
-* **[oracle-devrel/oracle-ai-developer-hub](ai/rag/oracle-devrel-oracle-ai-developer-hub.md)** (`framework` | `useful` tier)
-  * Summary: * Provides reference applications, notebooks, and workshops implementing Retrieval-Augmented Generation (RAG) and vector/hybrid search architectures on Oracle AI Database and OCI Generative AI. * Integrates orchestration frameworks like LangChain and
-  * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `reddit`, `workflows`
-  * Source URL: <https://github.com/oracle-devrel/oracle-ai-developer-hub>
 
 * **[ORCA: A Platform for Open-Source Dexterity Research](ai/rag/arxiv-2606-14561.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.14561v1 Announce Type: cross Abstract: Robotics manipulation research increasingly focuses on two-finger parallel grippers for their effectiveness, affordability, and ease of teleoperation. Grippers are nonetheless limited by their form fa
@@ -65286,11 +65311,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`, `workflows`, `youtube`
   * Source URL: <https://arxiv.org/abs/2608.10131>
 
-* **[PacktPublishing/LLM-Engineers-Handbook](ai/rag/packtpublishing-llm-engineers-handbook.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides a comprehensive, production-oriented implementation guide covering foundational concepts, advanced RAG architectures, and model fine-tuning methodologies. * Implements robust LLMOps and MLOps best practices for systematic LLM evaluation an
-  * Tags: `benchmark`, `github-repo`, `models`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/PacktPublishing/LLM-Engineers-Handbook>
-
 * **[PailitaoMMSearch2.0 Technical Report: Scaling Generative Retrieval to Unified End-to-End Multimodal Search](ai/research/arxiv-2610-36958.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.36958v1 Announce Type: cross Abstract: Generative retrieval models have been increasingly adopted in search and recommendation systems. However, industrial generative retrieval models are commonly specialized to a fixed online scenario: th
   * Tags: `hackernews`, `models`, `workflows`
@@ -65341,8 +65361,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.05483>
 
-* **[patchy631/ai-engineering-hub](ai/rag/patchy631-ai-engineering-hub.md)** (`dataset` | `useful` tier)
-  * Summary: * Provides comprehensive, code-driven Jupyter Notebook tutorials focusing on Large Language Model (LLM) architectures and implementation. * Covers advanced Retrieval-Augmented Generation (RAG) pipelines and real-world autonomous AI agent workflows. *
+* **[patchy631/ai-engineering-hub](ai/rag/patchy631-ai-engineering-hub.md)** (`dataset` | `essential` tier)
+  * Summary: * Provides hands-on Jupyter Notebook implementations focusing on Large Language Models (LLMs), advanced Retrieval-Augmented Generation (RAG) architectures, and autonomous AI agents. * Incorporates modern AI engineering paradigms, including Model Cont
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/patchy631/ai-engineering-hub>
 
@@ -65436,8 +65456,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`, `openai`, `rag`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://docs.pinecone.io/guides/assistant/overview>
 
-* **[pinecone-io/examples](ai/rag/pinecone-io-examples.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides hands-on Jupyter Notebook implementations for integrating and querying vector embeddings using the Pinecone vector database. * Demonstrates end-to-end workflows for Retrieval-Augmented Generation (RAG) pipelines and high-performance semant
+* **[pinecone-io/examples](ai/rag/pinecone-io-examples.md)** (`tutorial` | `useful` tier)
+  * Summary: * Provides programmatic Jupyter Notebook tutorials demonstrating vector database operations, semantic search, and RAG pipelines using the Pinecone Python client. * Implements end-to-end artificial intelligence workflows integrating Pinecone with larg
   * Tags: `github-repo`, `jupyter notebook`, `rag`, `workflows`
   * Source URL: <https://github.com/pinecone-io/examples>
 
@@ -66072,8 +66092,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.41901>
 
 * **[ritik-prog/n8n-automation-templates-5000](ai/rag/ritik-prog-n8n-automation-templates-5000.md)** (`template` | `essential` tier)
-  * Summary: * Provides a curated collection of 5,000+ production-ready n8n workflow templates covering enterprise domains including AI, CRM, finance, e-commerce, and marketing. * Features specialized automation pipelines for Retrieval-Augmented Generation (RAG)
-  * Tags: `agents`, `github-repo`, `rag`, `scripts`, `unknown`, `workflows`
+  * Summary: * Provides a curated collection of over 5,000 production-ready n8n workflow templates spanning AI, CRM, finance, e-commerce, marketing, and RAG automation domains. * Designed for low-code infrastructure deployment to streamline complex data pipelines
+  * Tags: `github-repo`, `rag`, `scripts`, `unknown`, `workflows`
   * Source URL: <https://github.com/ritik-prog/n8n-automation-templates-5000>
 
 * **[RL-Struct: A Lightweight Reinforcement Learning Framework for Reliable Structured Output in LLMs](ai/research/arxiv-2512-00319.md)** (`framework` | `useful` tier)
@@ -66120,6 +66140,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2602.13576v2 Announce Type: replace-cross Abstract: Evaluation and alignment pipelines for large language models increasingly rely on LLM-based judges, whose behavior is guided by natural-language rubrics and validated on benchmarks. We identif
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2602.13576>
+
+* **[RUC-NLPIR/FlashRAG](ai/rag/ruc-nlpir-flashrag-2.md)** (`dataset` | `useful` tier)
+  * Summary: * Provides an open-source Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and experimentation. * Includes standardized implementations for benchmarking various RAG pipelines, large language models, and
+  * Tags: `benchmark`, `dataset`, `github-repo`, `python`, `rag`, `reddit`, `workflows`
+  * Source URL: <https://github.com/RUC-NLPIR/FlashRAG>
 
 * **[Rule Taxonomy and Evolution in AI IDEs: A Mining and Survey Study](ai/rag/arxiv-2606-12231.md)** (`prompt` | `useful` tier)
   * Summary: arXiv:2606.12231v1 Announce Type: cross Abstract: The adoption of AI-powered Integrated Development Environments (AI IDEs) has introduced "Rules" as a novel software artifact, allowing developers to persistently inject project-specific constraints an
@@ -66431,13 +66456,18 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `frontend_ui`, `web-crawled`, `workflows`
   * Source URL: <https://shibuya.lepture.com>
 
+* **[Show HN: ML News – Hacker News for machine learning related content](ai/community/show-hn-ml-news-hacker-news-for-machine-learning-r.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by FailMore. Score: 24, Comments: 17. Original Link: https://mlnews.fyi/
+  * Tags: `hackernews`, `machine learning`
+  * Source URL: <https://mlnews.fyi>
+
 * **[shprink/nonharmful-and-must-have-actions](ai/resources/shprink-nonharmful-and-must-have-actions.md)** (`workflow` | `useful` tier)
   * Summary: - Demonstrates GitHub Actions workflows exploiting CI/CD secrets exposure via log poisoning and environment variable leaks. - Includes JavaScript-based payloads to extract secrets from GitHub Actions logs, CI/CD pipelines, and third-party integration
   * Tags: `github-repo`, `javascript`, `scripts`, `workflows`
   * Source URL: <https://github.com/shprink/nonharmful-and-must-have-actions>
 
 * **[Shubhamsaboo/awesome-llm-apps](ai/rag/shubhamsaboo-awesome-llm-apps.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides over 100 open-source Python implementations of advanced AI agents, agent skills, and Retrieval-Augmented Generation (RAG) applications. * Features comprehensive architectures for orchestrating autonomous LLM workflows and integrating exter
+  * Summary: * Curates a comprehensive open-source collection of over 100 Python-based Large Language Model applications, focusing on autonomous AI agents and Retrieval-Augmented Generation (RAG) architectures. * Provides practical implementations of specialized
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/Shubhamsaboo/awesome-llm-apps>
 
@@ -66775,11 +66805,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `models`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2612.29124>
 
-* **[SylphAI-Inc/GithubChat](ai/rag/sylphai-inc-githubchat.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline optimized for downloading, parsing, and querying GitHub repositories locally via conversational interfaces. * Utilizes Python to ingest source code and documentation, converting repository
-  * Tags: `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/SylphAI-Inc/GithubChat>
-
 * **[Symbolic Temporal Supervision of LLM Agents Using Contracts](ai/rag/arxiv-2609-18128.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.18128v1 Announce Type: new Abstract: Large language model (LLM) agents augmented by tools can automate complex, multi-step tasks, such as web navigation, code generation, and workflow orchestration, by acting on external systems through to
   * Tags: `agents`, `benchmark`, `rag`, `workflows`
@@ -66845,11 +66870,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `dataset`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.25657>
 
-* **[TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides free, hands-on Python tutorials and autograded lessons compatible across multiple execution environments, including Google Colab, Kaggle, Binder, GitHub Codespaces, and local Jupyter instances. * Covers advanced MLOps and responsible AI to
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials>
-
 * **[Task Decomposition for Efficient Annotation](ai/research/arxiv-2606-24734.md)** (`dataset` | `useful` tier)
   * Summary: arXiv:2606.24734v1 Announce Type: cross Abstract: High-quality annotations of structured representations are expensive to collect over large corpora. Manual annotation of structure is laborious, and model-based annotation, although cheaper to generat
   * Tags: `workflows`
@@ -66860,9 +66880,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `workflows`
   * Source URL: <https://arxiv.org/abs/2608.08528>
 
-* **[TatarinBlack/ai-runtime-security-sandbox](ai/rag/tatarinblack-ai-runtime-security-sandbox.md)** (`prompt` | `useful` tier)
-  * Summary: * Implements a live RAG chatbot security sandbox demonstrating vulnerabilities including prompt injection, tool abuse, and excessive agency. * Provides a runtime security evaluation environment specifically targeted at LLM agent architectures and ret
-  * Tags: `agents`, `benchmark`, `github-repo`, `python`, `rag`, `workflows`
+* **[TatarinBlack/ai-runtime-security-sandbox](ai/rag/tatarinblack-ai-runtime-security-sandbox.md)** (`framework` | `useful` tier)
+  * Summary: * Implements a live RAG chatbot security sandbox to demonstrate vulnerabilities including prompt injection, tool abuse, and excessive agency. * Built entirely in Python to simulate runtime security risks in AI agent workflows. * Provides a practical
+  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/TatarinBlack/ai-runtime-security-sandbox>
 
 * **[TauricResearch/TradingAgents](ai/rag/tauricresearch-tradingagents.md)** (`framework` | `useful` tier)
@@ -66909,16 +66929,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - GitHub leverages Git for distributed version control, enabling tracking of all changes (from minor fixes to major redesigns) with unique identifiers, ensuring traceability and reproducibility in bioinformatics projects. - The platform supports coll
   * Tags: `dataset`, `hackernews`, `paper`, `rag`, `reddit`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004947>
-
-* **[Tencent/WeKnora](ai/rag/tencent-weknora.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements an open-source, multi-tenant LLM knowledge platform in Go that converts raw documentation into query-optimized Retrieval-Augmented Generation (RAG) pipelines. * Integrates autonomous reasoning agent architectures alongside a self-maintai
-  * Tags: `agents`, `benchmark`, `github-repo`, `go`, `meta-ai`, `models`, `openai`, `rag`, `workflows`
-  * Source URL: <https://github.com/Tencent/WeKnora>
-
-* **[TencentCloudADP/youtu-graphrag](ai/rag/tencentcloudadp-youtu-graphrag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a vertically unified agentic framework designed for graph-based Retrieval-Augmented Generation (GraphRAG) to handle complex reasoning tasks. * Employs structured knowledge graphs combined with large language models (LLMs) to optimize mul
-  * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/TencentCloudADP/youtu-graphrag>
 
 * **[Tensor playground](ai/resources/tensor-playground.md)** (`tutorial` | `useful` tier)
   * Summary: - **Tensor Playground** is an interactive tool for experimenting with tensor algebra operations, including dense/sparse tensor dot products, vector-matrix products, matrix multiplication, tensor generation, dimension renaming, concatenation, and Jacc
@@ -67076,7 +67086,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2604.00528>
 
 * **[Three bugs in Anthropic's verified Rattle parser](ai/community/three-bugs-in-anthropic-s-verified-rattle-parser.md)** (`workflow` | `useful` tier)
-  * Summary: Hacker News story by modulovalue. Score: 388, Comments: 91. Original Link: https://modulovalue.com/blog/bugs-in-a-verified-parser/
+  * Summary: Hacker News story by modulovalue. Score: 513, Comments: 130. Original Link: https://modulovalue.com/blog/bugs-in-a-verified-parser/
   * Tags: `anthropic`, `hackernews`, `reddit`
   * Source URL: <https://modulovalue.com/blog/bugs-in-a-verified-parser>
 
@@ -67240,8 +67250,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `models`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.00879>
 
-* **[towardsai/ragbook-notebooks](ai/rag/towardsai-ragbook-notebooks.md)** (`framework` | `useful` tier)
-  * Summary: * Provides production-grade Jupyter Notebook implementations accompanying the "Building LLMs for Production" book by Towards AI. * Utilizes core orchestration frameworks including LangChain and LlamaIndex for developing Retrieval-Augmented Generation
+* **[towardsai/ragbook-notebooks](ai/rag/towardsai-ragbook-notebooks.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides production-grade Jupyter Notebook implementations for building Retrieval-Augmented Generation (RAG) systems as detailed in the "Building LLMs for Production" book. * Integrates core ecosystem tooling including LangChain, LlamaIndex, and cu
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `meta-ai`, `models`, `rag`, `workflows`
   * Source URL: <https://github.com/towardsai/ragbook-notebooks>
 
@@ -67565,6 +67575,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `hackernews`, `rag`, `rust`, `scripts`, `workflows`
   * Source URL: <https://github.com/vercel-labs/agent-browser>
 
+* **[vercel-labs/ai-sdk-preview-rag](ai/rag/vercel-labs-ai-sdk-preview-rag.md)** (`template` | `useful` tier)
+  * Summary: * Implements a retrieval-augmented generation (RAG) architecture natively integrated with the Vercel AI SDK. * Built with TypeScript and NextJS to provide a full-stack, scalable template for context-aware LLM applications. * Leverages vector search a
+  * Tags: `github-repo`, `rag`, `typescript`, `workflows`
+  * Source URL: <https://github.com/vercel-labs/ai-sdk-preview-rag>
+
 * **[vercel-labs/eve-software-factory-template](ai/rag/vercel-labs-eve-software-factory-template.md)** (`template` | `useful` tier)
   * Summary: * Implements an autonomous AI-driven software development factory framework utilizing TypeScript and Vercel infrastructure. * Leverages agentic workflows coordinated by "Foreman" to automate software engineering tasks and project execution. * Designe
   * Tags: `agents`, `github-repo`, `rag`, `typescript`, `workflows`
@@ -67690,25 +67705,20 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `workflows`
   * Source URL: <https://arxiv.org/abs/2608.04170>
 
-* **[vivy-yi/rag-tutorial](ai/rag/vivy-yi-rag-tutorial.md)** (`framework` | `useful` tier)
-  * Summary: * Structured RAG curriculum spanning 4 core modules, 20 chapters, and 17 Jupyter Notebooks designed for progressive technical mastery from fundamentals to production deployment. * Comprehensive implementation of 6 enterprise-grade RAG practice cases
-  * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`, `workflows`
-  * Source URL: <https://github.com/vivy-yi/rag-tutorial>
-
 * **[VLD-RAG: Agentic Vision-Language Retrieval-Augmented Generation for Long, Visually-Rich Multi-Page Documents](ai/rag/arxiv-2607-24748.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.24748v1 Announce Type: cross Abstract: Visually-rich documents such as reports, slides, and manuals often distribute the evidence needed to answer a question across multiple pages, mixing text with layout cues, tables, charts, and figures.
   * Tags: `agents`, `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2607.24748>
 
+* **[vndee/local-assistant-examples](ai/rag/vndee-local-assistant-examples.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a local Retrieval-Augmented Generation (RAG) pipeline to build private, offline ChatPDF applications using Python. * Integrates LangChain for document processing, chunking, and orchestrating retrieval workflows with local vector storage.
+  * Tags: `github-repo`, `meta-ai`, `models`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/vndee/local-assistant-examples>
+
 * **[volcengine/OpenViking](ai/rag/volcengine-openviking.md)** (`benchmark` | `useful` tier)
   * Summary: - **File System-Based Context Management**: OpenViking implements a hierarchical context database for AI Agents using a file system paradigm, enabling structured storage and retrieval of memory, resources, and skills via familiar filesystem operation
   * Tags: `agents`, `github-repo`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/volcengine/OpenViking>
-
-* **[vstorm-co/full-stack-ai-agent-template](ai/rag/vstorm-co-full-stack-ai-agent-template.md)** (`template` | `essential` tier)
-  * Summary: * Implements a full-stack architecture combining a FastAPI Python backend with a Next.js TypeScript frontend, featuring native WebSocket streaming and built-in authentication. * Integrates advanced orchestration frameworks including CrewAI, LangChain
-  * Tags: `agents`, `frontend_ui`, `github-repo`, `python`, `rag`, `workflows`
-  * Source URL: <https://github.com/vstorm-co/full-stack-ai-agent-template>
 
 * **[WAMJET: A Harness for World Action Model Acceleration](ai/rag/arxiv-2610-03797.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.03797v3 Announce Type: replace-cross Abstract: World Action Models (WAMs) leverage pretrained video foundation models for robot manipulation, but their large backbones and video-action co-prediction are expensive. Although existing acceler
@@ -67880,6 +67890,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`, `workflows`
   * Source URL: <https://arxiv.org/abs/2609.00568>
 
+* **[Wix refunded my com domain transfer, locked my account, and now claims ownership](ai/community/wix-refunded-my-com-domain-transfer-locked-my-acco.md)** (`workflow` | `useful` tier)
+  * Summary: Hacker News story by 0-day. Score: 527, Comments: 127. Original Link: None
+  * Tags: `ai`, `hackernews`
+  * Source URL: <https://news.ycombinator.com/item?id=50962809>
+
 * **[WordPress Playground](ai/rag/wordpress-playground.md)** (`tutorial` | `useful` tier)
   * Summary: - **Instant WordPress Execution**: WordPress Playground enables zero-setup WordPress execution in any environment (browser, Node.js, mobile, VS Code) via a single-click install, leveraging WebAssembly (PHP-WASM) for client-side PHP processing without
   * Tags: `openai`, `producthunt`, `rag`, `scripts`, `web-crawled`, `workflows`
@@ -67929,6 +67944,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Service Eligibility**: All academic and administrative units within the university can utilize web development and application services, with technical support requests submitted via the [İş Takip Sistemi](https://istakip.boun.edu.tr/). - **Devel
   * Tags: `hackernews`, `producthunt`, `reddit`, `web-crawled`, `workflows`
   * Source URL: <https://dev.boun.edu.tr>
+
+* **[Yigtwxx/awesome-rag-production](ai/rag/yigtwxx-awesome-rag-production.md)** (`framework` | `useful` tier)
+  * Summary: * Curated repository focusing exclusively on production-grade tools, frameworks, and architectural best practices for scalable Retrieval-Augmented Generation (RAG) systems. * Covers critical enterprise LLMOps and machine learning infrastructure compo
+  * Tags: `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/Yigtwxx/awesome-rag-production>
 
 * **[yzhao062/pyod](ai/rag/yzhao062-pyod.md)** (`dataset` | `useful` tier)
   * Summary: * Provides multimodal anomaly detection capabilities across tabular, time series, graph, text, image, and audio data, integrating 60+ diverse detectors. * Leverages ADEngine for benchmark-backed orchestration of anomaly detection workflows. * Incorpo
@@ -74970,7 +74990,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.02339>
 
 * **[agibot-world/AgiBotWorld2026](ai/models/huggingface-datasets-agibot-world.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: agibot-world/AgiBotWorld2026 (Likes: 117, Downloads: 5272849)
+  * Summary: Trending Hugging Face dataset: agibot-world/AgiBotWorld2026 (Likes: 117, Downloads: 5312110)
   * Tags: `dataset`, `hf-dataset`, `huggingface`, `youtube`
   * Source URL: <https://huggingface.co/datasets/agibot-world>
 
@@ -78282,7 +78302,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.38409>
 
 * **[argmaxinc/whisperkit-coreml](ai/models/huggingface-argmaxinc-whisperkit-coreml.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 230, Downloads: 103205316)
+  * Summary: Trending Hugging Face model: argmaxinc/whisperkit-coreml (Likes: 231, Downloads: 103388759)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/argmaxinc/whisperkit-coreml>
 
@@ -79910,7 +79930,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2612.29152>
 
 * **[autogluon/chronos-2](ai/models/huggingface-autogluon-chronos-2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 58, Downloads: 131305100)
+  * Summary: Trending Hugging Face model: autogluon/chronos-2 (Likes: 59, Downloads: 133654448)
   * Tags: `dataset`, `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/autogluon/chronos-2>
 
@@ -81796,7 +81816,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2503.17020>
 
 * **[Benjy/typed_digital_signatures](ai/models/huggingface-datasets-benjy.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: Benjy/typed_digital_signatures (Likes: 9, Downloads: 2871135)
+  * Summary: Trending Hugging Face dataset: Benjy/typed_digital_signatures (Likes: 9, Downloads: 2889219)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/benjy>
 
@@ -89688,7 +89708,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.22907>
 
 * **[Comfy-Org/MiniMax-H3](ai/models/huggingface-comfy-org-minimax-h3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2833, Downloads: 35330393)
+  * Summary: Trending Hugging Face model: Comfy-Org/MiniMax-H3 (Likes: 2837, Downloads: 35651877)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/comfy-org/minimax-h3>
 
@@ -93654,7 +93674,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.27549>
 
 * **[cross-encoder/ms-marco-MiniLM-L6-v2](ai/rag/huggingface-cross-encoder-ms-marco-minilm-l6-v2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: cross-encoder/ms-marco-MiniLM-L6-v2 (Likes: 336, Downloads: 48638872)
+  * Summary: Trending Hugging Face model: cross-encoder/ms-marco-MiniLM-L6-v2 (Likes: 336, Downloads: 48310512)
   * Tags: `dataset`, `hf-model`, `huggingface`, `rag`, `reddit`
   * Source URL: <https://huggingface.co/cross-encoder/ms-marco-minilm-l6-v2>
 
@@ -108156,11 +108176,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/facebook>
 
-* **[facebookresearch/CRAG](ai/rag/facebookresearch-crag.md)** (`dataset` | `useful` tier)
-  * Summary: * Implements the Comprehensive RAG (CRAG) benchmark designed to evaluate Retrieval-Augmented Generation models across diverse and complex knowledge-intensive tasks. * Features standardized evaluation datasets and metrics to rigorously assess the fact
-  * Tags: `benchmark`, `dataset`, `github-repo`, `jupyter notebook`, `rag`
-  * Source URL: <https://github.com/facebookresearch/CRAG>
-
 * **[facebookresearch/faiss](ai/rag/facebookresearch-faiss.md)** (`framework` | `useful` tier)
   * Summary: - **Core Functionality**: FAISS (Facebook AI Similarity Search) is a C++ library optimized for efficient similarity search and clustering of dense vectors, leveraging approximate nearest neighbor (ANN) techniques to handle large-scale datasets. - **K
   * Tags: `c++`, `dataset`, `github-repo`, `hackernews`, `models`, `rag`
@@ -116650,7 +116665,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://research.google>
 
 * **[google-bert/bert-base-uncased](ai/models/huggingface-google-bert-bert-base-uncased.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 2852, Downloads: 27357999)
+  * Summary: Trending Hugging Face model: google-bert/bert-base-uncased (Likes: 2854, Downloads: 27982454)
   * Tags: `dataset`, `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/google-bert/bert-base-uncased>
 
@@ -117547,7 +117562,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2509.21489>
 
 * **[GraphRAG-Bench/GraphRAG-Benchmark](ai/rag/graphrag-bench-graphrag-benchmark.md)** (`framework` | `useful` tier)
-  * Summary: * Introduces GraphRAG-Bench, an evaluation framework and dataset suite designed to systematically assess Graph Retrieval-Augmented Generation (GraphRAG) models. * Implements analytical tools and standardized benchmarks to determine optimal conditions
+  * Summary: * Provides a comprehensive evaluation framework and benchmark (GraphRAG-Bench) specifically designed to assess Graph Retrieval-Augmented Generation (GraphRAG) models. * Implements analytical tools and standardized datasets to determine optimal use ca
   * Tags: `benchmark`, `dataset`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/GraphRAG-Bench/GraphRAG-Benchmark>
 
@@ -119081,7 +119096,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.11744>
 
 * **[hf-doc-build/doc-build-dev](ai/models/huggingface-datasets-hf-doc-build.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: hf-doc-build/doc-build-dev (Likes: 18, Downloads: 4700898)
+  * Summary: Trending Hugging Face dataset: hf-doc-build/doc-build-dev (Likes: 18, Downloads: 4698671)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/hf-doc-build>
 
@@ -121082,7 +121097,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/huggingface/datasets>
 
 * **[huggingface/documentation-images](ai/models/huggingface-datasets-huggingface.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 316, Downloads: 2986643)
+  * Summary: Trending Hugging Face dataset: huggingface/documentation-images (Likes: 316, Downloads: 2955607)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/huggingface>
 
@@ -121840,7 +121855,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.01789>
 
 * **[IaLoverSpaghetti/LocaIAinHTML](ai/models/huggingface-datasets-ialoverspaghetti.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 6, Downloads: 4117183)
+  * Summary: Trending Hugging Face dataset: IaLoverSpaghetti/LocaIAinHTML (Likes: 6, Downloads: 4045804)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/ialoverspaghetti>
 
@@ -125778,7 +125793,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.13826>
 
 * **[jbilcke-hf/ai-comic-factory](ai/models/huggingface-spaces-jbilcke-hf.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: jbilcke-hf/ai-comic-factory (Likes: 11360, Downloads: 0)
+  * Summary: Trending Hugging Face space: jbilcke-hf/ai-comic-factory (Likes: 11361, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/jbilcke-hf>
 
@@ -127101,7 +127116,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.18654>
 
 * **[Kwai-Kolors/Kolors-Virtual-Try-On](ai/models/huggingface-spaces-kwai-kolors.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: Kwai-Kolors/Kolors-Virtual-Try-On (Likes: 10240, Downloads: 0)
+  * Summary: Trending Hugging Face space: Kwai-Kolors/Kolors-Virtual-Try-On (Likes: 10241, Downloads: 0)
   * Tags: `hf-space`, `huggingface`
   * Source URL: <https://huggingface.co/spaces/kwai-kolors>
 
@@ -131508,7 +131523,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.10722>
 
 * **[linxy/USDT-M_Perpetual_Futures](ai/models/huggingface-datasets-linxy.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: linxy/USDT-M_Perpetual_Futures (Likes: 8, Downloads: 3349285)
+  * Summary: Trending Hugging Face dataset: linxy/USDT-M_Perpetual_Futures (Likes: 8, Downloads: 3465441)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/linxy>
 
@@ -133689,7 +133704,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.10611>
 
 * **[m-a-p/FineFineWeb](ai/models/huggingface-datasets-m-a-p.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: m-a-p/FineFineWeb (Likes: 168, Downloads: 4863337)
+  * Summary: Trending Hugging Face dataset: m-a-p/FineFineWeb (Likes: 168, Downloads: 5127490)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/m-a-p>
 
@@ -139230,7 +139245,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.25334>
 
 * **[mteb/leaderboard](ai/models/huggingface-spaces-mteb.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face space: mteb/leaderboard (Likes: 7828, Downloads: 0)
+  * Summary: Trending Hugging Face space: mteb/leaderboard (Likes: 7829, Downloads: 0)
   * Tags: `hf-space`, `huggingface`, `leaderboard`
   * Source URL: <https://huggingface.co/spaces/mteb>
 
@@ -145250,7 +145265,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.08174>
 
 * **[onyx-dot-app/EnterpriseRAG-Bench](ai/rag/onyx-dot-app-enterpriserag-bench.md)** (`dataset` | `useful` tier)
-  * Summary: * Provides a specialized dataset and evaluation benchmark tailored specifically for Retrieval-Augmented Generation (RAG) performance on enterprise internal documents and knowledge bases. * Evaluates end-to-end information retrieval, semantic search,
+  * Summary: * Provides a specialized dataset and evaluation benchmark specifically engineered for assessing Retrieval-Augmented Generation (RAG) performance on internal enterprise documents and knowledge bases. * Evaluates end-to-end enterprise search, informati
   * Tags: `benchmark`, `dataset`, `github-repo`, `rag`, `unknown`
   * Source URL: <https://github.com/onyx-dot-app/EnterpriseRAG-Bench>
 
@@ -145386,7 +145401,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.08308>
 
 * **[openai-community/gpt2](ai/models/huggingface-openai-community-gpt2.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 3803, Downloads: 29981623)
+  * Summary: Trending Hugging Face model: openai-community/gpt2 (Likes: 3806, Downloads: 29393240)
   * Tags: `hf-model`, `huggingface`, `openai`
   * Source URL: <https://huggingface.co/openai-community/gpt2>
 
@@ -147587,11 +147602,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`
   * Source URL: <https://arxiv.org/abs/2608.02844>
 
-* **[ParticleMedia/RAGTruth](ai/rag/particlemedia-ragtruth.md)** (`dataset` | `useful` tier)
-  * Summary: * Provides the RAGTruth corpus, a specialized dataset designed for evaluating and mitigating hallucinations in Retrieval-Augmented Generation (RAG) language models. * Includes data collection and annotation pipelines to identify token-level and sente
-  * Tags: `benchmark`, `dataset`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/ParticleMedia/RAGTruth>
-
 * **[Partition of Unity Neural Networks for Interpretable Classification with Explicit Class Regions](ai/research/arxiv-2602-00511.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2602.00511v3 Announce Type: replace Abstract: We introduce \emph{Partition of Unity Neural Networks} (PUNNs), a neural-network architecture for multiclass classification based on the classical mathematical notion of a partition of unity. The st
   * Tags: `dataset`
@@ -149526,7 +149536,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.30684>
 
 * **[pjpjq/blofin-oi-data](ai/models/huggingface-datasets-pjpjq.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: pjpjq/blofin-oi-data (Likes: 2, Downloads: 3777006)
+  * Summary: Trending Hugging Face dataset: pjpjq/blofin-oi-data (Likes: 2, Downloads: 3804466)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/pjpjq>
 
@@ -161450,11 +161460,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Toolkit Overview**: FlashRAG is a Python-based framework designed for efficient Retrieval-Augmented Generation (RAG) research, optimized for speed and scalability in large language model (LLM) applications. - **Key Features**: Provides benchmarki
   * Source URL: <https://github.com/RUC-NLPIR/FlashRAG?source=>
 
-* **[RUC-NLPIR/FlashRAG](ai/rag/ruc-nlpir-flashrag-2.md)** (`dataset` | `useful` tier)
-  * Summary: * Implements a modular Python toolkit specifically engineered to accelerate and streamline Efficient Retrieval-Augmented Generation (RAG) research. * Integrates standardized benchmarks and diverse pre-processed datasets to facilitate reproducible eva
-  * Tags: `benchmark`, `dataset`, `github-repo`, `python`, `rag`, `reddit`
-  * Source URL: <https://github.com/RUC-NLPIR/FlashRAG>
-
 * **[RUFNet: Query-Guided Support Mask Refinement and Uncertainty Fusion based on Hybrid Mamba for Few-Shot Brain Tumor Segmentation](ai/research/arxiv-2607-05035.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2607.05035v1 Announce Type: cross Abstract: Few-shot brain tumor segmentation remains challenging due to noisy support masks, inter-patient variations between support and query images, and the lack of pixel-wise confidence estimation. This stud
   * Tags: `dataset`
@@ -162047,7 +162052,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.05259>
 
 * **[Salesforce/wikitext](ai/models/huggingface-datasets-salesforce.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 833, Downloads: 4243631)
+  * Summary: Trending Hugging Face dataset: Salesforce/wikitext (Likes: 833, Downloads: 4273997)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/salesforce>
 
@@ -165049,7 +165054,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.19845>
 
 * **[sentence-transformers/all-MiniLM-L6-v2](ai/rag/huggingface-sentence-transformers-all-minilm-l6-v2.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 5941, Downloads: 145032501)
+  * Summary: Trending Hugging Face model: sentence-transformers/all-MiniLM-L6-v2 (Likes: 5941, Downloads: 143863993)
   * Tags: `dataset`, `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/sentence-transformers/all-minilm-l6-v2>
 
@@ -182956,7 +182961,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2511.13714>
 
 * **[unsloth/Qwen4-35B-A3B-GGUF](ai/models/huggingface-unsloth-qwen4-35b-a3b-gguf.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: unsloth/Qwen4-35B-A3B-GGUF (Likes: 4338, Downloads: 36286946)
+  * Summary: Trending Hugging Face model: unsloth/Qwen4-35B-A3B-GGUF (Likes: 4365, Downloads: 37639329)
   * Tags: `hf-model`, `huggingface`
   * Source URL: <https://huggingface.co/unsloth/qwen4-35b-a3b-gguf>
 
@@ -185702,7 +185707,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.16927>
 
 * **[wegrthj/l36l5h-qi9l-data](ai/models/huggingface-datasets-wegrthj.md)** (`dataset` | `useful` tier)
-  * Summary: Trending Hugging Face dataset: wegrthj/l36l5h-qi9l-data (Likes: 3, Downloads: 2828456)
+  * Summary: Trending Hugging Face dataset: wegrthj/l36l5h-qi9l-data (Likes: 3, Downloads: 2828622)
   * Tags: `dataset`, `hf-dataset`, `huggingface`
   * Source URL: <https://huggingface.co/datasets/wegrthj>
 
@@ -191078,6 +191083,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `frontend_ui`, `github-repo`, `openai`, `python`, `scripts`, `workflows`
   * Source URL: <https://github.com/Haohao-end/openagent>
 
+* **[HKUDS/VideoRAG](ai/rag/hkuds-videorag.md)** (`framework` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal large language models (LLMs). * Utilizes advanced video indexing and retrieval mechanisms to query massive video datasets efficiently
+  * Tags: `dataset`, `github-repo`, `python`, `rag`, `youtube`
+  * Source URL: <https://github.com/HKUDS/VideoRAG>
+
 * **[Home | Cornell Research Services](ai/resources/home-cornell-research-services.md)** (`framework` | `useful` tier)
   * Summary: - **Compliance & Safety Frameworks**: Cornell Research Services provides centralized systems for regulatory compliance, including RASS (COI, IACUC, IBC, IRB, VetCare), export controls, and research security protocols for human/animal subjects, biohaz
   * Tags: `hackernews`, `paper`, `reddit`, `web-crawled`
@@ -192246,11 +192256,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `anthropic`, `benchmark`, `dataset`, `hackernews`, `leaderboard`, `meta-ai`, `mistral`, `models`, `openai`, `paper`, `producthunt`, `rag`, `reddit`, `scripts`, `web-crawled`, `workflows`, `youtube`
   * Source URL: <https://datahack.analyticsvidhya.com/?ref=global_footer>
 
-* **[datawhalechina/all-in-rag](ai/rag/datawhalechina-all-in-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive, production-oriented technical guide and full-stack implementation roadmap for Retrieval-Augmented Generation (RAG) system development. * Integrates modern LLM ecosystems and orchestration frameworks, including LangChain, L
-  * Tags: `github-repo`, `hackernews`, `meta-ai`, `models`, `python`, `rag`
-  * Source URL: <https://github.com/datawhalechina/all-in-rag>
-
 * **[Deep Tech to Space: Space Data Centers and AI Revolution at the Edge](ai/research/arxiv-2605-19892.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2605.19892v2 Announce Type: replace-cross Abstract: Dramatic cost reductions driven by private sector innovations have led to a rapid increase in the number of satellites in orbit and a corresponding surge in space-generated data. As this trend
   * Tags: `hackernews`, `models`
@@ -192267,7 +192272,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.30863>
 
 * **[didilili/ai-agents-from-zero](ai/rag/didilili-ai-agents-from-zero.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive, production-oriented curriculum for mastering AI agents, covering foundational concepts to enterprise-grade deployment, LLM fine-tuning, and RAG architectures. * Integrates modern agentic frameworks and tools including Lang
+  * Summary: * Provides a comprehensive, enterprise-grade learning path and practical tutorial for AI Agent development, targeting large model application engineering roles. * Covers modern agent frameworks, orchestration tools, and protocols including LangChain,
   * Tags: `agents`, `github-repo`, `models`, `python`, `rag`
   * Source URL: <https://github.com/didilili/ai-agents-from-zero>
 
@@ -192819,8 +192824,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`
   * Source URL: <https://arxiv.org/abs/2610.03036>
 
-* **[WenyuChiou/awesome-agentic-ai-zh](ai/rag/wenyuchiou-awesome-agentic-ai-zh.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive, trilingual (Traditional Chinese, English, Simplified Chinese) learning roadmap spanning foundational LLMs to advanced multi-agent systems. * Curates over 240 technical resources, tutorials, and hands-on examples leveraging
+* **[WenyuChiou/awesome-agentic-ai-zh](ai/rag/wenyuchiou-awesome-agentic-ai-zh.md)** (`prompt` | `useful` tier)
+  * Summary: * Provides a comprehensive, trilingual learning roadmap covering Agentic AI from foundational Large Language Model (LLM) concepts to advanced multi-agent systems. * Curates over 240 technical resources, including hands-on examples, prompt engineering
   * Tags: `agents`, `anthropic`, `github-repo`, `hackernews`, `python`, `rag`, `workflows`
   * Source URL: <https://github.com/WenyuChiou/awesome-agentic-ai-zh>
 
@@ -193750,9 +193755,9 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.12288v3 Announce Type: replace-cross Abstract: Direct Preference Optimization (DPO) is a widely used RL-free method for aligning language models from pairwise preferences, but it models preferences over full sequences even though generatio
   * Source URL: <https://arxiv.org/abs/2605.12288>
 
-* **[tonyzedginidze/awesome-opensource-ai](ai/rag/tonyzedginidze-awesome-opensource-ai.md)** (`benchmark` | `useful` tier)
-  * Summary: * Curated repository aggregating fully open-source AI projects, models, tools, and infrastructure across multiple machine learning domains. * Categorized resources cover advanced technical implementation areas including autonomous agents, retrieval-a
-  * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`
+* **[tonyzedginidze/awesome-opensource-ai](ai/rag/tonyzedginidze-awesome-opensource-ai.md)** (`tool` | `useful` tier)
+  * Summary: * Curated, daily-updated repository indexing fully open-source AI projects, models, tools, and underlying infrastructure. * Covers critical machine learning domains including LLMs, generative AI, autonomous agents, and RAG architectures. * Serves as
+  * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/tonyzedginidze/awesome-opensource-ai>
 
 * **[TreeSeeker: Tree-Structured Trial, Error, and Return in Deep Search](ai/agents/arxiv-2606-11662.md)** (`framework` | `useful` tier)
@@ -193763,6 +193768,11 @@ All resources are linked to their local vault paths and preserve original source
 * **[VIA-SD: Verification via Intra-Model Routing for Speculative Decoding](ai/research/arxiv-2606-12243.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.12243v1 Announce Type: cross Abstract: Speculative decoding (SD) addresses the high inference costs of LLMs by having lightweight drafters generate candidates for large verifiers to validate in parallel. Existing draft-verify methods use b
   * Source URL: <https://arxiv.org/abs/2606.12243>
+
+* **[vstorm-co/full-stack-ai-agent-template](ai/rag/vstorm-co-full-stack-ai-agent-template.md)** (`template` | `useful` tier)
+  * Summary: * Integrates a FastAPI backend with a Next.js frontend, featuring pre-configured authentication, PostgreSQL persistence, and WebSocket-based streaming. * Implements modular AI agent workflows and Retrieval-Augmented Generation (RAG) using frameworks
+  * Tags: `agents`, `frontend_ui`, `github-repo`, `python`, `rag`, `workflows`
+  * Source URL: <https://github.com/vstorm-co/full-stack-ai-agent-template>
 
 * **[Weakly Supervised Segmentation as Semantic-Based Regularization](ai/rag/arxiv-2605-13674.md)** (`prompt` | `useful` tier)
   * Summary: arXiv:2605.13674v2 Announce Type: replace-cross Abstract: Weakly supervised semantic segmentation (WSSS) trains dense pixel-level segmentation models from partial or coarse annotations such as bounding boxes, scribbles, or image-level tags. While rec
@@ -193839,11 +193849,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `dataset`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.24655>
 
-* **[AI-Prompt-Development/rag-prompt-templates](ai/rag/ai-prompt-development-rag-prompt-templates.md)** (`template` | `essential` tier)
-  * Summary: * Provides production-ready prompt templates specifically optimized for Retrieval-Augmented Generation (RAG) pipelines to enforce factual grounding and minimize hallucinations. * Implements strict constraint-based instructions for Large Language Mode
-  * Tags: `github-repo`, `rag`, `unknown`
-  * Source URL: <https://github.com/AI-Prompt-Development/rag-prompt-templates>
-
 * **[Air Traffic Control Using Large Language Models: Prompt Engineering, Architecture, and Evaluation](ai/research/arxiv-2608-19299.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.19299v1 Announce Type: new Abstract: Air traffic control (ATC) communication is a safety-critical dialogue that remains largely human-driven even as other parts of air traffic management have been semi-automated. In this article, we experi
   * Tags: `benchmark`
@@ -193903,11 +193908,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2607.14105v1 Announce Type: cross Abstract: For Large Language Models to reliably answer user queries, users must clearly specify requirements, context, and constraints. In practice, however, user queries are often underspecified, forcing model
   * Tags: `benchmark`, `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.14105>
-
-* **[aws-samples/amazon-bedrock-samples](ai/rag/aws-samples-amazon-bedrock-samples.md)** (`prompt` | `useful` tier)
-  * Summary: * Provides end-to-end Jupyter Notebook implementations for integrating and invoking all available foundational models via the Amazon Bedrock service. * Demonstrates advanced Retrieval-Augmented Generation (RAG) architectures leveraging vector embeddi
-  * Tags: `github-repo`, `jupyter notebook`, `models`, `rag`
-  * Source URL: <https://github.com/aws-samples/amazon-bedrock-samples>
 
 * **[Base Models Can Detect Hidden Intentions that Prompted Classifiers Miss](ai/research/arxiv-2610-36202.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.36202v2 Announce Type: replace-cross Abstract: The Persona Selection Model (PSM) posits that post-training selects a persona the model learned during pre-training. Work on subliminal learning has shown that models can impart covert signals
@@ -199084,7 +199084,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.10539>
 
 * **[AI-Application-and-Integration-Lab/MegaRAG](ai/rag/ai-application-and-integration-lab-megarag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a multimodal graph-based Retrieval-Augmented Generation (RAG) framework designed to process and index heterogeneous data modalities. * Leverages structured graph representations to capture complex cross-modal relationships and dependenci
+  * Summary: * Implements a multimodal graph-based Retrieval-Augmented Generation (RAG) framework designed to process and synthesize heterogeneous data modalities. * Leverages graph structures to model complex relationships and contextual dependencies across mult
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/AI-Application-and-Integration-Lab/MegaRAG>
 
@@ -199213,11 +199213,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/aiwaves-cn/agents>
 
-* **[ajac-zero/example-rag-app](ai/rag/ajac-zero-example-rag-app.md)** (`product` | `useful` tier)
-  * Summary: * Implements a full-stack TypeScript RAG application featuring complete static type-checking and 100% test coverage. * Integrates LiteLLM for multi-provider support across 100+ LLM backends and Langfuse for production-grade observability. * Fully con
-  * Tags: `github-repo`, `rag`, `typescript`
-  * Source URL: <https://github.com/ajac-zero/example-rag-app>
-
 * **[Akasha 2: Hamiltonian State Space Duality and Visual-Language Joint Embedding Predictive Architectur](ai/rag/arxiv-2601-06212.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2601.06212v2 Announce Type: replace-cross Abstract: We present Akasha 2, a state-of-the-art multimodal architecture that integrates Hamiltonian State Space Duality (H-SSD) with Visual-Language Joint Embedding Predictive Architecture (VL-JEPA).
   * Tags: `rag`, `youtube`
@@ -199237,11 +199232,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.11445v1 Announce Type: cross Abstract: Machine-learned circuit parameters could remove one of the main bottlenecks of variational quantum eigensolvers: the classical optimization loop, with its typical barren plateaus, local minima, and co
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.11445>
-
-* **[alfredodeza/azure-rag](ai/rag/alfredodeza-azure-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture using Azure cloud services and Python. * Leverages Azure's vector search and LLM infrastructure to ground model responses in external document repositories. * Provides a foundational im
-  * Tags: `github-repo`, `openai`, `python`, `rag`
-  * Source URL: <https://github.com/alfredodeza/azure-rag>
 
 * **[AlgoRAG: Retrieval-Augmented Generation for Theoretical Computer Science Education -- A Comprehensive Evaluation Framework for Algorithm Analysis and Complexity Theory](ai/rag/arxiv-2609-14572.md)** (`template` | `useful` tier)
   * Summary: arXiv:2609.14572v1 Announce Type: cross Abstract: Teaching abstract theoretical computer science (TCS) concepts such as algorithm analysis and complexity theory is challenging because students must handle formal proofs and asymptotic reasoning that c
@@ -199267,8 +199257,8 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.28639v3 Announce Type: replace-cross Abstract: We establish mathematical limits of algorithmic safety verification for Turing-complete self-modifying systems, the class in which recursive self-improvement takes place, both for a fixed syst
   * Source URL: <https://arxiv.org/abs/2606.28639>
 
-* **[ali-bahrainian/RAG_best_practices](ai/rag/ali-bahrainian-rag-best-practices.md)** (`framework` | `useful` tier)
-  * Summary: * Implements advanced Retrieval-Augmented Generation (RAG) optimization techniques, including hybrid search and re-ranking pipelines, to maximize retrieval precision and contextual relevance. * Incorporates chunking strategy benchmarks and semantic e
+* **[ali-bahrainian/RAG_best_practices](ai/rag/ali-bahrainian-rag-best-practices.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements advanced Retrieval-Augmented Generation (RAG) architectural patterns and optimization techniques in Python. * Focuses on mitigating common failure modes in vector search, context window management, and generation grounding. * Provides mo
   * Tags: `benchmark`, `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/ali-bahrainian/RAG_best_practices>
 
@@ -199916,6 +199906,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2606.12991v1 Announce Type: new Abstract: Cyclic peptides represent a promising class of therapeutic compounds in modern drug discovery, often offering improved stability and binding affinity. However, the de novo design of cyclic peptides rema
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.12991>
+
+* **[apecloud/ApeRAG](ai/rag/apecloud-aperag.md)** (`product` | `essential` tier)
+  * Summary: * Implements production-ready GraphRAG utilizing multi-modal indexing and hybrid search capabilities for enterprise knowledge bases. * Integrates AI agents with Model Context Protocol (MCP) support for advanced context engineering and LLM orchestrati
+  * Tags: `agents`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/apecloud/ApeRAG>
 
 * **[Aperture: Merge-Consistent Rotary States for Compressed Tokens](ai/rag/arxiv-2609-36781.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.36781v1 Announce Type: new Abstract: Token compression combines content from several positions, yet rotary position embeddings usually assign the merged token one coordinate. We ask what positional information must survive later merges. Ap
@@ -200991,13 +200986,18 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `hackernews`, `rag`, `web-crawled`, `youtube`
   * Source URL: <https://aws.amazon.com/terms/?nc1=f_pr>
 
+* **[aws-samples/amazon-bedrock-samples](ai/rag/aws-samples-amazon-bedrock-samples.md)** (`framework` | `useful` tier)
+  * Summary: * Provides implementation examples and architectural patterns for integrating all foundational models available within the Amazon Bedrock service. * Features end-to-end Jupyter Notebook implementations for Retrieval-Augmented Generation (RAG), embedd
+  * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`
+  * Source URL: <https://github.com/aws-samples/amazon-bedrock-samples>
+
 * **[AYLA: Architecting a loss landscape in shallow neural networks to accelerate feature recovery](ai/rag/arxiv-2504-01875.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2504.01875v4 Announce Type: replace Abstract: Feature learning in shallow neural networks exhibits rich yet fragile dynamics, including prolonged plateaus, abrupt phase transitions, and sensitivity to optimization hyperparameters. While recent
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2504.01875>
 
 * **[Azure-Samples/aisearch-openai-rag-audio](ai/rag/azure-samples-aisearch-openai-rag-audio.md)** (`template` | `useful` tier)
-  * Summary: * Implements the
+  * Summary: * Implements the VoiceRAG pattern to enable interactive, real-time voice-driven generative AI experiences leveraging Retrieval-Augmented Generation. * Integrates Azure AI Search as a vector database for retrieving relevant context to ground model res
   * Tags: `github-repo`, `models`, `openai`, `python`, `rag`
   * Source URL: <https://github.com/Azure-Samples/aisearch-openai-rag-audio>
 
@@ -201006,13 +201006,18 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `github-repo`, `html`, `openai`, `rag`
   * Source URL: <https://github.com/Azure-Samples/app-service-rag-openai-ai-search-dotnet>
 
-* **[Azure-Samples/chat-with-your-data-solution-accelerator](ai/rag/azure-samples-chat-with-your-data-solution-accelerator.md)** (`template` | `essential` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture on Azure utilizing Azure AI Search for context retrieval and Azure OpenAI large language models for generative Q&A. * Designed as a production-ready solution accelerator incorporating s
+* **[Azure-Samples/azure-openai-rag-workshop-template](ai/rag/azure-samples-azure-openai-rag-workshop-template.md)** (`template` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture using Azure OpenAI services for custom ChatGPT deployments. * Built with TypeScript to provide a typed, scalable codebase template tailored for developer workshops. * Facilitates docume
+  * Tags: `github-repo`, `openai`, `rag`, `typescript`
+  * Source URL: <https://github.com/Azure-Samples/azure-openai-rag-workshop-template>
+
+* **[Azure-Samples/chat-with-your-data-solution-accelerator](ai/rag/azure-samples-chat-with-your-data-solution-accelerator.md)** (`template` | `useful` tier)
+  * Summary: * Implements the Retrieval-Augmented Generation (RAG) architectural pattern utilizing Azure OpenAI large language models and Azure AI Search for enterprise Q&A workloads. * Incorporates production-grade best practices for deploying scalable, ChatGPT-
   * Tags: `github-repo`, `openai`, `python`, `rag`
   * Source URL: <https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator>
 
 * **[BAAI/bge-m3](ai/rag/huggingface-baai-bge-m3.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 3701, Downloads: 32931338)
+  * Summary: Trending Hugging Face model: BAAI/bge-m3 (Likes: 3702, Downloads: 32193313)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-m3>
 
@@ -201022,7 +201027,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://huggingface.co/BAAI/bge-reranker-v2-m3>
 
 * **[BAAI/bge-small-en-v1.5](ai/rag/huggingface-baai-bge-small-en-v1-5.md)** (`tutorial` | `useful` tier)
-  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 592, Downloads: 38228396)
+  * Summary: Trending Hugging Face model: BAAI/bge-small-en-v1.5 (Likes: 592, Downloads: 37961909)
   * Tags: `hf-model`, `huggingface`, `rag`
   * Source URL: <https://huggingface.co/baai/bge-small-en-v1.5>
 
@@ -201116,11 +201121,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.15207>
 
-* **[bakrianoo/mini-rag](ai/rag/bakrianoo-mini-rag.md)** (`benchmark` | `essential` tier)
-  * Summary: * Implements a modular, step-by-step educational architecture designed for building production-ready Retrieval-Augmented Generation (RAG) applications in Python. * Exposes system capabilities via a FastAPI backend, ensuring high-performance asynchron
-  * Tags: `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/bakrianoo/mini-rag>
-
 * **[Balance of Benchmarks: Evidence Retention and Multiplicity-Aware Model Comparison](ai/rag/arxiv-2608-30044.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2608.30044v4 Announce Type: replace-cross Abstract: Benchmark aggregation requires decisions about how much evidence to use and how much influence each benchmark receives. Curated suites control influence through selection, which can exclude in
   * Tags: `benchmark`, `models`, `rag`
@@ -201166,8 +201166,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2510.09596>
 
-* **[bangoc123/retrieval-backend-with-rag](ai/rag/bangoc123-retrieval-backend-with-rag.md)** (`template` | `essential` tier)
-  * Summary: * Implements Retrieval-Augmented Generation (RAG) architecture tailored specifically for the Vietnamese language processing pipeline. * Optimizes backend document retrieval mechanisms and indexing strategies to handle Vietnamese tokenization and sema
+* **[bangoc123/retrieval-backend-with-rag](ai/rag/bangoc123-retrieval-backend-with-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements production-grade Retrieval-Augmented Generation (RAG) backend architectures optimized specifically for the Vietnamese language. * Integrates advanced text retrieval pipelines, leveraging domain-specific tokenization and embedding models
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/bangoc123/retrieval-backend-with-rag>
 
@@ -204045,9 +204045,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.03819>
 
-* **[Chaelsoo/Zetsu](ai/rag/chaelsoo-zetsu.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a localized Retrieval-Augmented Generation (RAG) architecture tailored specifically for offensive security knowledge retrieval and analysis. * Built using Python to ingest, embed, and query specialized penetration testing documentation,
-  * Tags: `github-repo`, `python`, `rag`
+* **[Chaelsoo/Zetsu](ai/rag/chaelsoo-zetsu.md)** (`prompt` | `useful` tier)
+  * Summary: * Implements a personalized Retrieval-Augmented Generation (RAG) architecture tailored specifically for offensive security knowledge retrieval and analysis. * Utilizes Python for backend processing, vector database management, and contextual prompt o
+  * Tags: `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/Chaelsoo/Zetsu>
 
 * **[Chain of Physics: Supporting Fault Diagnosis with Engineering-Inspired Large Language Model Reasoning](ai/rag/arxiv-2611-14263.md)** (`framework` | `useful` tier)
@@ -204135,9 +204135,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`, `youtube`
   * Source URL: <https://arxiv.org/abs/2604.05543>
 
-* **[chaoql/rag-best-practices](ai/rag/chaoql-rag-best-practices.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides production-grade architecture patterns and implementation guidelines for Retrieval-Augmented Generation (RAG) pipelines using Large Language Models. * Focuses on optimizing core RAG components including data ingestion, vector database inde
-  * Tags: `github-repo`, `hackernews`, `python`, `rag`
+* **[chaoql/rag-best-practices](ai/rag/chaoql-rag-best-practices.md)** (`framework` | `essential` tier)
+  * Summary: * Synthesizes production-ready best practices and design patterns for Large Language Model (LLM) Retrieval-Augmented Generation (RAG) architectures. * Implements optimization strategies for data ingestion, chunking, embedding generation, and vector d
+  * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/chaoql/rag-best-practices>
 
 * **[Chaos Is a LADDER: Domain Generalization Beyond Invariance via Reweighting](ai/rag/arxiv-2607-26458.md)** (`framework` | `useful` tier)
@@ -204416,7 +204416,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.36218>
 
 * **[Cinnamon/kotaemon](ai/rag/cinnamon-kotaemon.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a modular Retrieval-Augmented Generation (RAG) framework optimized for document-based question-answering and conversational retrieval. * Provides a Python-based engine supporting customizable document parsing, embedding generation, and v
+  * Summary: * Implements an open-source Retrieval-Augmented Generation (RAG) framework optimized for context-aware document querying and conversational interaction with LLMs. * Provides a Python-based, end-to-end architecture designed for processing, embedding,
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/Cinnamon/kotaemon>
 
@@ -205199,11 +205199,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Two Community Providers**: Ollama integration in AI SDK is supported via `nordwestt/ollama-ai-provider-v2` (direct HTTP API) and `ai-sdk-ollama` (official Ollama JS client), each offering distinct feature sets and optimization paths. - **Feature
   * Tags: `agents`, `hackernews`, `meta-ai`, `models`, `rag`, `web-crawled`
   * Source URL: <https://ai-sdk.dev/providers/community-providers/ollama>
-
-* **[Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository](ai/rag/community-dreams-foundation-agentic-rag-chatbot-hackathon-agentic-rag-chatbot-te.md)** (`template` | `useful` tier)
-  * Summary: * Provides a foundational Python-based template repository designed specifically for developing agentic Retrieval-Augmented Generation (RAG) chatbot architectures within hackathon environments. * Integrates multi-agent orchestration frameworks to han
-  * Tags: `agents`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/Community-Dreams-Foundation/agentic-rag-chatbot-hackathon-agentic-rag-chatbot-Template-repository>
 
 * **[Community-Driven API and AI Writer Design for Openly Scaling Community Notes](ai/rag/arxiv-2609-40067.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.40067v1 Announce Type: cross Abstract: Community Notes is a crowd-sourced approach for adding context to posts on X. Contributors propose and rate notes, forming the inputs to an open-source, open-data algorithm that determines which notes
@@ -206320,8 +206315,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.04083>
 
 * **[coree/awesome-rag](ai/rag/coree-awesome-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Curated catalog of Retrieval-Augmented Generation (RAG) resources, architectures, and implementation frameworks for large language models. * Categorizes core technical components including embedding models, vector databases, and retrieval optimizat
-  * Tags: `benchmark`, `github-repo`, `hackernews`, `paper`, `rag`, `unknown`
+  * Summary: * Curated collection of resources focused on Retrieval-Augmented Generation (RAG) architectures for Large Language Models (LLMs). * Covers foundational components including vector embeddings, information retrieval systems, and RAG evaluation framewor
+  * Tags: `benchmark`, `github-repo`, `paper`, `rag`, `unknown`
   * Source URL: <https://github.com/coree/awesome-rag>
 
 * **[Coresets Before Score Sets: Evaluation-Unsupervised Prompt Subset Selection for LLM Benchmarks](ai/rag/arxiv-2607-09739.md)** (`framework` | `useful` tier)
@@ -207263,7 +207258,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://www.nist.gov/cybersecurity/cybersecurity-privacy-stakeholder-engagement>
 
 * **[CyberSunil/LLMVault](ai/rag/cybersunil-llmvault.md)** (`prompt` | `useful` tier)
-  * Summary: * Implements an intentionally vulnerable training platform mapping directly to the OWASP LLM Top 10 vulnerabilities for structured AI security assessment. * Covers specialized attack surfaces including direct/indirect prompt injection, Retrieval-Augm
+  * Summary: * Implements an intentionally vulnerable training platform mapping directly to the OWASP LLM Top 10 vulnerabilities. * Provides hands-on labs and Capture-the-Flag (CTF) challenges covering prompt injection, RAG security, and AI agent exploitation. *
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/CyberSunil/LLMVault>
 
@@ -207381,6 +207376,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2611.18248v1 Announce Type: new Abstract: Large language models (LLMs) generate text one token at a time, yet how a particular generation relates to the geometry learned in pre-training remains unclear. The fundamental explainability of LLMs is
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2611.18248>
+
+* **[Danielskry/Awesome-RAG](ai/rag/danielskry-awesome-rag.md)** (`framework` | `useful` tier)
+  * Summary: * Curated repository cataloging Retrieval-Augmented Generation (RAG) frameworks, applications, and tools within the generative AI ecosystem. * Serves as a comprehensive resource for developers exploring architectures that integrate external knowledge
+  * Tags: `github-repo`, `paper`, `rag`, `unknown`
+  * Source URL: <https://github.com/Danielskry/Awesome-RAG>
 
 * **[dannyblaker/rag-tutorial](ai/rag/dannyblaker-rag-tutorial.md)** (`tutorial` | `essential` tier)
   * Summary: * Comprehensive RAG tutorial covering foundational components (embeddings, vector databases, LLMs) through advanced techniques. * Structured into 6 progressive lessons with working Python code examples and reusable utilities for practical RAG system
@@ -207537,8 +207537,13 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.24717>
 
-* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`framework` | `essential` tier)
-  * Summary: * Comprehensive tutorial repository focused on Large Language Model (LLM) application development using Python and Jupyter Notebooks. * Core curriculum emphasizes Retrieval-Augmented Generation (RAG) pipelines and the integration of the LangChain fra
+* **[datawhalechina/hello-agents](ai/rag/datawhalechina-hello-agents.md)** (`framework` | `useful` tier)
+  * Summary: * Comprehensive Python-based tutorial repository ("hello-agents") dedicated to teaching the foundational principles and architectural design of AI agents from scratch. * Implements core LLM agent components, including reasoning loops, function callin
+  * Tags: `agents`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/datawhalechina/hello-agents>
+
+* **[datawhalechina/llm-universe](ai/rag/datawhalechina-llm-universe.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides a comprehensive, hands-on tutorial for building Large Language Model (LLM) applications using Jupyter Notebooks. * Focuses on core implementation stacks including LangChain and Retrieval-Augmented Generation (RAG) pipelines. * Designed as
   * Tags: `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/datawhalechina/llm-universe>
 
@@ -207572,9 +207577,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.01821>
 
-* **[DavidZWZ/Awesome-Deep-Research](ai/rag/davidzwz-awesome-deep-research.md)** (`framework` | `useful` tier)
-  * Summary: * Curates a comprehensive repository of resources focused on agentic deep research systems and autonomous knowledge-finding models (KnowFM). * Categorizes state-of-the-art literature and implementations intersecting large language models, agentic ret
-  * Tags: `agents`, `github-repo`, `rag`, `unknown`
+* **[DavidZWZ/Awesome-Deep-Research](ai/rag/davidzwz-awesome-deep-research.md)** (`tool` | `useful` tier)
+  * Summary: * Curated collection of academic papers
+  * Tags: `agents`, `github-repo`, `paper`, `rag`, `unknown`
   * Source URL: <https://github.com/DavidZWZ/Awesome-Deep-Research>
 
 * **[DAYJOB: A Benchmark for Long-Horizon Professional Work](ai/rag/arxiv-2610-01306.md)** (`framework` | `useful` tier)
@@ -207993,12 +207998,12 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.14161>
 
 * **[DEEP-PolyU/Awesome-GraphRAG](ai/rag/deep-polyu-awesome-graphrag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Curates comprehensive resources, including academic surveys, foundational papers, and evaluation benchmarks for graph-based retrieval-augmented generation (GraphRAG). * Provides a centralized catalog of open-source projects and software implementat
+  * Summary: * Curates a comprehensive research repository encompassing academic surveys, foundational papers, and evaluation benchmarks for graph-based retrieval-augmented generation (GraphRAG). * Provides a centralized index of open-source projects integrating
   * Tags: `benchmark`, `github-repo`, `paper`, `rag`, `unknown`
   * Source URL: <https://github.com/DEEP-PolyU/Awesome-GraphRAG>
 
 * **[DEEP-PolyU/LinearRAG](ai/rag/deep-polyu-linearrag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements LinearRAG, a scalable graph-based Retrieval-Augmented Generation (RAG) framework designed for large-scale corpora. * Leverages linear graph structures to optimize retrieval efficiency and contextual precision for Large Language Models (L
+  * Summary: * Implements LinearRAG, a linear graph retrieval-augmented generation framework optimized for large-scale corpora. * Leverages graph-based structures to enhance context retrieval and generation accuracy in large language models. * Designed for scalab
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/DEEP-PolyU/LinearRAG>
 
@@ -208437,9 +208442,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `creative_dev`, `hackernews`, `paper`, `rag`, `scripts`, `web-crawled`
   * Source URL: <https://adamdrake.com/developing-your-ai-bs-detector-v2.html>
 
-* **[devloperdevesh/EnterpriseRAG-AI](ai/rag/devloperdevesh-enterpriserag-ai.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a Linux-native security and governance mesh specifically engineered for AI agent and Retrieval-Augmented Generation (RAG) workloads. * Utilizes eBPF (Extended Berkeley Packet Filter) technology for deep, low-overhead kernel-level observa
-  * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`
+* **[devloperdevesh/EnterpriseRAG-AI](ai/rag/devloperdevesh-enterpriserag-ai.md)** (`workflow` | `useful` tier)
+  * Summary: * Implements a Linux-native security and governance mesh specifically engineered for AI agent workloads and enterprise RAG pipelines. * Utilizes eBPF (Extended Berkeley Packet Filter) for low-overhead, kernel-level observability, monitoring, and poli
+  * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/devloperdevesh/EnterpriseRAG-AI>
 
 * **[DevPilot: Operation Recommendation for IoT Devices in a Smart Home Platform](ai/rag/arxiv-2511-14227.md)** (`framework` | `useful` tier)
@@ -210747,7 +210752,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.16728>
 
 * **[ehl-markets/R2R](ai/rag/ehl-markets-r2r.md)** (`benchmark` | `essential` tier)
-  * Summary: * Implements a production-ready, agentic Retrieval-Augmented Generation (RAG) architecture exposed via a native RESTful API. * Provides advanced AI retrieval capabilities tailored for large language model integration and scalable question-answering s
+  * Summary: * Implements an agentic Retrieval-Augmented Generation (RAG) architecture exposed via a production-ready RESTful API. * Provides advanced AI retrieval capabilities tailored for large-scale question-answering and search tasks. * Built entirely in Pyth
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/ehl-markets/R2R>
 
@@ -210855,11 +210860,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2609.08025v1 Announce Type: new Abstract: Reasoning agents increasingly rely on external tools such as web search to answer complex queries. Reinforcement learning (RL) finetuning algorithms such as GRPO have improved long-form reasoning in tex
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.08025>
-
-* **[elizaOS/eliza](ai/rag/elizaos-eliza.md)** (`framework` | `useful` tier)
-  * Summary: * Open-source, TypeScript-based agentic operating system designed for building, deploying, and orchestrating autonomous AI agents and swarms. * Modular architecture featuring extensibility through plugins for various chat platforms (Discord, Slack, T
-  * Tags: `agents`, `github-repo`, `rag`, `typescript`
-  * Source URL: <https://github.com/elizaOS/eliza>
 
 * **[ELVA: Exploring Ranking-Driven Universal Multimodal Retrieval](ai/rag/arxiv-2606-20280.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.20280v2 Announce Type: replace-cross Abstract: Leveraging Multimodal Large Language Models (MLLMs) via contrastive learning has become a mainstream paradigm for improving the performance of Universal Multimodal Retrieval (UMR). However, pr
@@ -211346,6 +211346,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2612.18500>
 
+* **[eosphoros-ai/DB-GPT](ai/rag/eosphoros-ai-db-gpt.md)** (`framework` | `useful` tier)
+  * Summary: * Provides an open-source framework for building secure, controlled data agents powered by large language models and private Retrieval-Augmented Generation (RAG). * Implements multi-model management and orchestration supporting deep integration with
+  * Tags: `agents`, `github-repo`, `models`, `openai`, `python`, `rag`
+  * Source URL: <https://github.com/eosphoros-ai/DB-GPT>
+
 * **[EpiFlow: A framework for improving the utility of wastewater signals for disease forecasting](ai/rag/arxiv-2608-06671.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2608.06671v1 Announce Type: new Abstract: Wastewater-based surveillance is an effective tool for disease monitoring and can provide early warning of outbreaks. Although wastewater viral loads (WVL) correlate with disease burden, their utility f
   * Tags: `paper`, `rag`
@@ -211515,8 +211520,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2609.06551>
 
-* **[EternityJune25/ComoRAG](ai/rag/eternityjune25-comorag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a cognitive-inspired memory-organized architecture (ComoRAG) designed specifically for stateful long narrative reasoning tasks. * Employs structured memory management mechanisms to maintain contextual consistency and handle complex state
+* **[EternityJune25/ComoRAG](ai/rag/eternityjune25-comorag.md)** (`framework` | `useful` tier)
+  * Summary: * Implements a cognitive-inspired, memory-organized Retrieval-Augmented Generation (RAG) framework tailored for stateful long narrative reasoning. * Designed to maintain and process complex, long-range contextual states across extended narrative stru
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/EternityJune25/ComoRAG>
 
@@ -212901,8 +212906,8 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.00543>
 
 * **[felladrin/awesome-ai-web-search](ai/rag/felladrin-awesome-ai-web-search.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository cataloging software frameworks, metasearch engines, and tools implementing AI-assisted web search and generative information retrieval. * Focuses on implementations utilizing Retrieval-Augmented Generation (RAG), question-answeri
-  * Tags: `agents`, `github-repo`, `html`, `rag`
+  * Summary: * Curated repository cataloging software frameworks, tools, and platforms that integrate Large Language Models with real-time web search capabilities. * Focuses on implementations utilizing Retrieval-Augmented Generation (RAG), neural information ret
+  * Tags: `github-repo`, `html`, `rag`
   * Source URL: <https://github.com/felladrin/awesome-ai-web-search>
 
 * **[FeLoG: Scalable and Efficient Distributed Graph Embedding with Feedback Loop Mechanism](ai/rag/arxiv-2606-22180.md)** (`framework` | `useful` tier)
@@ -214604,8 +214609,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`, `web-crawled`
   * Source URL: <https://www.ftc.gov/tips-advice/business-center/guidance/ftcs-endorsement-guides-what-people-are-asking>
 
-* **[FudanDNN-NLP/RAG](ai/rag/fudandnn-nlp-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements the systematic evaluation framework from the EMNLP 2024 paper "Searching for Best Practices in Retrieval-Augmented Generation." * Evaluates and optimizes key RAG pipeline components, including data preparation, retrieval mechanisms, and
+* **[FudanDNN-NLP/RAG](ai/rag/fudandnn-nlp-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements the systematic empirical study and best practices for Retrieval-Augmented Generation (RAG) pipelines as presented in the EMNLP 2024 paper. * Evaluates and optimizes key RAG components including retrieval algorithms, chunking strategies,
   * Tags: `benchmark`, `github-repo`, `paper`, `python`, `rag`
   * Source URL: <https://github.com/FudanDNN-NLP/RAG>
 
@@ -214775,7 +214780,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2603.27910>
 
 * **[gabrielchua/RAGxplorer](ai/rag/gabrielchua-ragxplorer.md)** (`benchmark` | `useful` tier)
-  * Summary: * Provides interactive visualization of Retrieval-Augmented Generation (RAG) vector spaces using Streamlit and Jupyter Notebooks. * Enables semantic mapping and inspection of document embeddings and retrieval results to evaluate RAG pipeline performa
+  * Summary: * Provides an interactive Streamlit-based web interface to visually inspect and analyze Retrieval-Augmented Generation (RAG) vector spaces. * Utilizes dimensionality reduction techniques (e.g., UMAP, t-SNE) to plot embeddings of documents and user qu
   * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/gabrielchua/RAGxplorer>
 
@@ -217204,7 +217209,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://github.com/HKUDS/LightRAG>
 
 * **[HKUDS/MiniRAG](ai/rag/hkuds-minirag.md)** (`framework` | `useful` tier)
-  * Summary: * Introduces MiniRAG, a simplified Retrieval-Augmented Generation (RAG) framework optimized specifically for small-scale, open-source Language Models. * Streamlines standard RAG pipelines to reduce computational overhead and inference latency while m
+  * Summary: * Introduces a streamlined Retrieval-Augmented Generation (RAG) framework optimized for small and open-sourced language models. * Simplifies standard RAG architectures to minimize computational overhead while maintaining downstream generation quality
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/HKUDS/MiniRAG>
 
@@ -217218,20 +217223,10 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/HKUDS/UrbanGPT>
 
-* **[HKUDS/VideoRAG](ai/rag/hkuds-videorag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) framework optimized for long-video understanding and multi-modal large language models (MLLMs). * Combines visual and textual feature indexing to enable precise context retrieval and conversational
-  * Tags: `github-repo`, `python`, `rag`, `youtube`
-  * Source URL: <https://github.com/HKUDS/VideoRAG>
-
 * **[HKUNLP/instructor-embedding](ai/rag/hkunlp-instructor-embedding.md)** (`prompt` | `useful` tier)
   * Summary: - Introduces **Instructor**, a text embedding model fine-tuned with instructions to generalize across diverse tasks (e.g., classification, retrieval, clustering) without task-specific retraining. - Leverages **instruction-aware embeddings** by condit
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/HKUNLP/instructor-embedding>
-
-* **[hllqkb/Spring-AI-Ailibaba-Best-Practices](ai/rag/hllqkb-spring-ai-ailibaba-best-practices.md)** (`dataset` | `useful` tier)
-  * Summary: * Implements a personal knowledge base Q&A system leveraging Spring AI Alibaba with Server-Sent Events (SSE) for real-time streaming responses. * Integrates advanced RAG pipelines incorporating knowledge graphs, vector databases, and embedding genera
-  * Tags: `agents`, `github-repo`, `java`, `rag`
-  * Source URL: <https://github.com/hllqkb/Spring-AI-Ailibaba-Best-Practices>
 
 * **[HO-FL: Hybrid-Order Federated Learning for Heterogeneous Edge Devices](ai/rag/arxiv-2609-39074.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.39074v1 Announce Type: new Abstract: Federated learning (FL) on memory-constrained edge devices faces a dilemma: first-order (FO) optimization (i.e., backpropagation) demands substantial memory, whereas zeroth-order (ZO) optimization suffe
@@ -218073,11 +218068,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2608.12957>
 
-* **[IAAR-Shanghai/CRUD_RAG](ai/rag/iaar-shanghai-crud-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Introduces CRUD-RAG, a comprehensive Chinese benchmark specifically designed to evaluate Retrieval-Augmented Generation (RAG) systems across Creation, Reading, Update, and Deletion operations. * Evaluates Large Language Models on dynamic knowledge
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/IAAR-Shanghai/CRUD_RAG>
-
 * **[IAD-Unify: Task-Specific Interfaces for Industrial Anomaly Understanding, Segmentation, and Generation](ai/rag/arxiv-2604-12440.md)** (`reference` | `useful` tier)
   * Summary: arXiv:2604.12440v3 Announce Type: replace-cross Abstract: Industrial anomaly inspection requires complementary capabilities: explaining an observed defect, localizing its pixels, and synthesizing a controlled edit. We present IAD-Unify, a unified arc
   * Tags: `rag`
@@ -218103,8 +218093,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.13725>
 
-* **[IBM/mt-rag-benchmark](ai/rag/ibm-mt-rag-benchmark.md)** (`benchmark` | `useful` tier)
-  * Summary: * Evaluates Multi-Turn Retrieval-Augmented Generation (RAG) systems to measure performance across conversational dialogue states and context retention. * Implements automated benchmarking pipelines in Python for testing retrieval precision, response
+* **[IBM/mt-rag-benchmark](ai/rag/ibm-mt-rag-benchmark.md)** (`framework` | `useful` tier)
+  * Summary: * Evaluates Retrieval-Augmented Generation (RAG) systems specifically across complex, multi-turn conversational interactions. * Implements standardized benchmarks to measure context retention, multi-hop reasoning, and dialogue consistency in LLM pipe
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/IBM/mt-rag-benchmark>
 
@@ -218882,11 +218872,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `deepmind`, `models`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.17373>
 
-* **[IntelLabs/fastRAG](ai/rag/intellabs-fastrag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an efficient research framework optimized for Retrieval-Augmented Generation (RAG) pipelines leveraging Intel hardware architectures. * Integrates advanced components including ColBERT for dense retrieval, sentence-transformers for seman
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/IntelLabs/fastRAG>
-
 * **[Intellectual Property | Electronic Frontier Foundation](ai/rag/intellectual-property-electronic-frontier-foundati.md)** (`tutorial` | `useful` tier)
   * Summary: - **Fair Use Criteria**: Copyright infringement analysis hinges on four statutory factors ([17 U.S.C. § 107](http://www4.law.cornell.edu/uscode/17/107.html)): (1) purpose/character of use (transformative > mere copying), (2) nature of copyrighted wor
   * Tags: `agents`, `hackernews`, `paper`, `rag`, `web-crawled`
@@ -219437,8 +219422,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.19407>
 
-* **[itsdecodingai/llm-twin-course](ai/rag/itsdecodingai-llm-twin-course.md)** (`benchmark` | `essential` tier)
-  * Summary: * Implements an end-to-end production-ready LLM and RAG system architecture emphasizing rigorous MLOps best practices across 12 hands-on Python lessons. * Integrates distributed stream processing and vector databases (Qdrant, Superlinked) for real-ti
+* **[itsdecodingai/llm-twin-course](ai/rag/itsdecodingai-llm-twin-course.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements an end-to-end LLM and RAG system architecture utilizing MLOps best practices across 12 hands-on Python lessons. * Integrates distributed data processing and vector search pipelines using Bytewax and Qdrant for real-time embedding generat
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/itsdecodingai/llm-twin-course>
 
@@ -219476,6 +219461,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **Jetpack Compose for Terminal UI**: Enables building terminal-based user interfaces in Kotlin using Jetpack Compose's declarative UI model, adapting Compose's reactive paradigm to terminal rendering. - **Cross-Platform Compatibility**: Leverages K
   * Tags: `frontend_ui`, `github-repo`, `kotlin`, `rag`
   * Source URL: <https://github.com/JakeWharton/mosaic>
+
+* **[jamwithai/production-agentic-rag-course](ai/rag/jamwithai-production-agentic-rag-course.md)** (`framework` | `useful` tier)
+  * Summary: * Implements advanced agentic Retrieval-Augmented Generation (RAG) architectures designed specifically for production-grade environments using Python. * Integrates multi-agent orchestration frameworks to handle complex query decomposition, iterative
+  * Tags: `agents`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/jamwithai/production-agentic-rag-course>
 
 * **[JANUS: Evaluating Goal-Conditioned Distortion in Factually Grounded LLM Communication](ai/rag/arxiv-2606-10852.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.10852v2 Announce Type: replace-cross Abstract: LLM deception is often evaluated through fabricated claims, explicit lies, or strategic concealment. Yet misleading communication can also arise from selectively presenting true facts, for exa
@@ -219712,9 +219702,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.28421>
 
-* **[jxzhangjhu/Awesome-LLM-RAG](ai/rag/jxzhangjhu-awesome-llm-rag.md)** (`framework` | `useful` tier)
-  * Summary: * Curated collection of advanced Retrieval-Augmented Generation (RAG) techniques, models, and frameworks tailored for Large Language Models. * Comprehensive coverage of information retrieval methodologies, dense and sparse embedding strategies, and v
-  * Tags: `github-repo`, `hackernews`, `rag`, `unknown`
+* **[jxzhangjhu/Awesome-LLM-RAG](ai/rag/jxzhangjhu-awesome-llm-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Curated repository focused exclusively on advanced Retrieval-Augmented Generation (RAG) methodologies for Large Language Models. * Aggregates foundational research, libraries, tools, and benchmarks concerning embeddings and information retrieval. *
+  * Tags: `benchmark`, `github-repo`, `hackernews`, `rag`, `unknown`
   * Source URL: <https://github.com/jxzhangjhu/Awesome-LLM-RAG>
 
 * **[K-Bench: a clinically calibrated benchmark for evaluating large language models in high-risk mental health conversations](ai/rag/arxiv-2609-15855.md)** (`framework` | `useful` tier)
@@ -219978,7 +219968,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.24294>
 
 * **[KnowledgeXLab/LeanRAG](ai/rag/knowledgexlab-leanrag.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a knowledge-graph-based Retrieval-Augmented Generation (RAG) framework utilizing semantic aggregation to enhance contextual dense representations. * Employs a
+  * Summary: * Implements a knowledge-graph-based Retrieval-Augmented Generation (RAG) framework utilizing semantic aggregation to enhance contextual representation. * Features a hierarchical retrieval mechanism designed to efficiently traverse multi-hop relation
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/KnowledgeXLab/LeanRAG>
 
@@ -220012,10 +220002,15 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.25647>
 
-* **[krishnaik06/RAG-Tutorials](ai/rag/krishnaik06-rag-tutorials.md)** (`prompt` | `useful` tier)
-  * Summary: * Implements end-to-end Retrieval-Augmented Generation (RAG) pipelines utilizing Jupyter Notebooks for data ingestion, vector embedding generation, and semantic search. * Integrates Large Language Models with external vector databases and document lo
+* **[krishnaik06/RAG-Tutorials](ai/rag/krishnaik06-rag-tutorials.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements Retrieval-Augmented Generation (RAG) pipelines using Jupyter Notebooks for educational and hands-on experimentation. * Focuses on integrating vector databases, embeddings, and Large Language Models (LLMs) to enhance contextual query resp
   * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/krishnaik06/RAG-Tutorials>
+
+* **[KruxAI/ragbuilder](ai/rag/kruxai-ragbuilder.md)** (`framework` | `essential` tier)
+  * Summary: * Provides an automated toolkit for engineering, benchmarking, and deploying production-ready Retrieval-Augmented Generation (RAG) pipelines. * Facilitates systematic evaluation and optimization of varying RAG configurations, including chunking strat
+  * Tags: `benchmark`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/KruxAI/ragbuilder>
 
 * **[Kubernetes](ai/rag/kubernetes.md)** (`tutorial` | `useful` tier)
   * Summary: - **Container Orchestration**: Kubernetes automates deployment, scaling, and management of containerized applications by grouping containers into logical units (Pods) for simplified operations and discovery. - **Core Features**: Includes automated ro
@@ -222912,7 +222907,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.11288>
 
 * **[malonge/RaGOO](ai/rag/malonge-ragoo.md)** (`tutorial` | `useful` tier)
-  * Summary: * Deprecated bioinformatics tool designed for reference-guided genome scaffolding and ordering via minimap2 alignments. * Replaced by its successor, RagTag, which provides continued maintenance and updated functionality for genome assembly tasks. * D
+  * Summary: * Deprecated bioinformatics tool designed for rapid reference-guided genome scaffolding and ordering of genomic assemblies using minimap2 alignments. * Replaced by its successor, RagTag, which provides continued maintenance and updated algorithmic im
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/malonge/RaGOO>
 
@@ -223987,6 +223982,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/microsoft/ai-agents-for-beginners>
 
+* **[microsoft/promptflow-rag-project-template](ai/rag/microsoft-promptflow-rag-project-template.md)** (`template` | `useful` tier)
+  * Summary: * Implements an end-to-end Retrieval-Augmented Generation (RAG) lifecycle using Microsoft Promptflow for development, experimentation, evaluation, and deployment. * Integrates multiple vector and relational search backends including Azure AI Search,
+  * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`
+  * Source URL: <https://github.com/microsoft/promptflow-rag-project-template>
+
 * **[microsoft/rag-time](ai/rag/microsoft-rag-time.md)** (`benchmark` | `useful` tier)
   * Summary: - **RAG Time**: A structured 5-week learning program focused on Retrieval-Augmented Generation (RAG) techniques, covering hybrid search, vector indexing, and quantization methods (binary/scalar) for efficient LLM augmentation. - **Key Technologies**:
   * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `models`, `openai`, `rag`
@@ -224721,9 +224721,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `models`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2609.07345>
 
-* **[mongodb-developer/GenAI-Showcase](ai/rag/mongodb-developer-genai-showcase.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements comprehensive sample applications and reference architectures leveraging MongoDB Atlas for Generative AI workloads. * Demonstrates advanced technical patterns including Retrieval-Augmented Generation (RAG) and autonomous AI agents using
-  * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `rag`, `reddit`
+* **[mongodb-developer/GenAI-Showcase](ai/rag/mongodb-developer-genai-showcase.md)** (`framework` | `useful` tier)
+  * Summary: * Provides comprehensive Python and Jupyter Notebook implementations for Retrieval-Augmented Generation (RAG) pipelines and autonomous AI agents leveraging MongoDB Atlas. * Demonstrates industry-specific Generative AI use cases integrated with vector
+  * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`, `reddit`
   * Source URL: <https://github.com/mongodb-developer/GenAI-Showcase>
 
 * **[MongoDB: The World’s Leading Modern Data Platform | MongoDB](ai/rag/mongodb-the-worlds-leading-modern-data-platform-mo.md)** (`tutorial` | `useful` tier)
@@ -225592,7 +225592,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.13121>
 
 * **[naver/bergen](ai/rag/naver-bergen.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive benchmarking framework specifically designed for evaluating Retrieval-Augmented Generation (RAG) systems. * Implements modular evaluation pipelines to measure the performance of both retrieval mechanisms and large language
+  * Summary: * Provides an extensible benchmarking framework specifically designed for evaluating Retrieval-Augmented Generation (RAG) pipelines. * Evaluates pipeline components including retrieval accuracy and language model generation quality using Jupyter Note
   * Tags: `benchmark`, `github-repo`, `jupyter notebook`, `rag`, `reddit`
   * Source URL: <https://github.com/naver/bergen>
 
@@ -226061,11 +226061,6 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2607.07855>
 
-* **[nicknochnack/Llama2RAG](ai/rag/nicknochnack-llama2rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing the Llama 2 70B large language model. * Integrates LlamaIndex (formerly GPT Index) for efficient document indexing, vector storage, and context retrieval. * Provided as an interac
-  * Tags: `github-repo`, `hackernews`, `jupyter notebook`, `meta-ai`, `models`, `rag`
-  * Source URL: <https://github.com/nicknochnack/Llama2RAG>
-
 * **[NIFA: Nonlinear IMC enhanced FPGA for efficient ML inference](ai/rag/arxiv-2607-15123.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2607.15123v1 Announce Type: cross Abstract: Recent FPGAs have improved deep learning (DL) inference efficiency through dedicated tensor blocks and in-BRAM computation. ReRAM-based analog in-memory computing (IMC) pushes efficiency further, offe
   * Tags: `benchmark`, `models`, `rag`
@@ -226087,14 +226082,9 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2611.14284>
 
 * **[NirDiamant/agents-towards-production](ai/rag/nirdiamant-agents-towards-production.md)** (`framework` | `useful` tier)
-  * Summary: * Provides code-first tutorials and architectural patterns for transitioning generative AI agents from prototypes to enterprise-grade production deployments. * Implements multi-agent systems and advanced Retrieval-Augmented Generation (RAG) pipelines
+  * Summary: * Provides code-first tutorials and architectural patterns for transitioning generative AI agents from prototype stages to enterprise-grade production environments. * Covers advanced multi-agent system implementations, retrieval-augmented generation
   * Tags: `agents`, `github-repo`, `jupyter notebook`, `rag`
   * Source URL: <https://github.com/NirDiamant/agents-towards-production>
-
-* **[NirDiamant/GenAI_Agents](ai/rag/nirdiamant-genai-agents.md)** (`framework` | `useful` tier)
-  * Summary: * Provides over 50 programmatic tutorials and implementations covering generative AI agent architectures, ranging from basic conversational interfaces to advanced multi-agent systems. * Implements core orchestration frameworks like LangChain, LangGra
-  * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `openai`, `rag`
-  * Source URL: <https://github.com/NirDiamant/GenAI_Agents>
 
 * **[NIST Finalizes ‘Lightweight Cryptography’ Standard to Protect Small Devices | NIST](ai/rag/nist-finalizes-lightweight-cryptography-standard-t.md)** (`tutorial` | `useful` tier)
   * Summary: - NIST finalized *Ascon-Based Lightweight Cryptography Standards for Constrained Devices* (NIST SP 800-232), selecting four Ascon-family algorithms (ASCON-128 AEAD, ASCON-Hash 256, ASCON-XOF 128, ASCON-CXOF 128) optimized for resource-constrained IoT
@@ -226506,6 +226496,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`
   * Source URL: <https://github.com/NVIDIA/SkillSpector>
 
+* **[NVIDIA/workbench-example-hybrid-rag](ai/rag/nvidia-workbench-example-hybrid-rag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a hybrid Retrieval-Augmented Generation (RAG) pipeline utilizing NVIDIA AI Workbench for scalable deployment and execution across local and cloud environments. * Combines dense vector retrieval with traditional keyword-based search to im
+  * Tags: `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/NVIDIA/workbench-example-hybrid-rag>
+
 * **[OA-RAG: Ontology-based Agentic RAG for Faithful LLM Reasoning](ai/rag/arxiv-2610-36335.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.36335v1 Announce Type: new Abstract: Large language models (LLMs) perform well across many real-world tasks but remain prone to hallucination, limiting their reliability in domains such as biomedicine and healthcare, where answers must be
   * Tags: `agents`, `benchmark`, `rag`
@@ -226605,11 +226600,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2608.03839v1 Announce Type: new Abstract: Training-free speculative decoding drafts by matching an exact suffix of the context against a pool of earlier context. That lookup misses correct drafts already in the pool, most visibly on tool-callin
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.03839>
-
-* **[olegnazarov/rag-security-scanner](ai/rag/olegnazarov-rag-security-scanner.md)** (`prompt` | `useful` tier)
-  * Summary: * Implements automated security scanning and penetration testing specifically targeting Retrieval-Augmented Generation (RAG) pipelines, LLM-based chatbots, and virtual assistants. * Detects and evaluates critical AI vulnerabilities mapped to the OWAS
-  * Tags: `github-repo`, `openai`, `python`, `rag`
-  * Source URL: <https://github.com/olegnazarov/rag-security-scanner>
 
 * **[ollama/ollama](ai/rag/ollama-ollama.md)** (`tool` | `useful` tier)
   * Summary: - **Multi-Model Support**: Enables local execution of advanced LLMs including Kimi-K2.6, GLM-5.2, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma, and Llama3 variants via optimized Go-based inference. - **Go-Powered Architecture**: Implements a high-performa
@@ -227601,6 +227591,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.28437>
 
+* **[oracle-devrel/oracle-ai-developer-hub](ai/rag/oracle-devrel-oracle-ai-developer-hub.md)** (`framework` | `useful` tier)
+  * Summary: * Provides reference architectures, Jupyter notebooks, and workshops implementing Retrieval-Augmented Generation (RAG) and vector/hybrid search leveraging Oracle AI Database and OCI Generative AI. * Integrates orchestration frameworks like LangChain
+  * Tags: `agents`, `github-repo`, `hackernews`, `jupyter notebook`, `rag`, `reddit`
+  * Source URL: <https://github.com/oracle-devrel/oracle-ai-developer-hub>
+
 * **[Oracle-Efficient Combinatorial Semi-Bandits](ai/rag/arxiv-2510-21431.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2510.21431v2 Announce Type: replace-cross Abstract: We study the combinatorial semi-bandit problem where an agent selects a subset of base arms and receives individual feedback. While this generalizes the classical multi-armed bandit and has br
   * Tags: `agents`, `rag`
@@ -228161,6 +228156,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `hackernews`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2604.20711>
 
+* **[ParticleMedia/RAGTruth](ai/rag/particlemedia-ragtruth.md)** (`dataset` | `useful` tier)
+  * Summary: * Provides a specialized hallucination corpus designed for evaluating and developing trustworthy Retrieval-Augmented Generation (RAG) language models. * Contains token-level annotations mapping model-generated text back to source contexts to identify
+  * Tags: `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/ParticleMedia/RAGTruth>
+
 * **[Partition, Refine, and Detect: Preserving Novel Category Capacity in Open-Vocabulary Object Detection](ai/rag/arxiv-2611-12976.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2611.12976v1 Announce Type: cross Abstract: Open-vocabulary object detection (OVD) expects the model trained on base classes to recognize both base and novel classes at inference. Typical methods rely on CLIP-style vision-language embeddings, y
   * Tags: `benchmark`, `rag`
@@ -228542,7 +228542,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.05488>
 
 * **[pguso/rag-from-scratch](ai/rag/pguso-rag-from-scratch.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a fully transparent Retrieval-Augmented Generation (RAG) pipeline from scratch in Node.js using `node-llama-cpp` to eliminate black-box abstractions. * Demonstrates core RAG mechanics including text embedding generation, vector search ma
+  * Summary: * Implements a complete Retrieval-Augmented Generation (RAG) pipeline from scratch in Node.js using `node-llama-cpp` for fully local, transparent LLM execution without external black-box APIs. * Demonstrates core RAG mechanics including text chunking
   * Tags: `agents`, `github-repo`, `javascript`, `meta-ai`, `models`, `rag`
   * Source URL: <https://github.com/pguso/rag-from-scratch>
 
@@ -228932,7 +228932,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.12789>
 
 * **[pipeshub-ai/pipeshub-ai](ai/rag/pipeshub-ai-pipeshub-ai.md)** (`mcp-server` | `useful` tier)
-  * Summary: * Provides a permission-aware enterprise context layer and hybrid search engine supporting 30+ data sources (e.g., Slack, Drive, Jira, GitHub, M365) for AI agents and enterprise search. * Implements advanced context engineering and agentic RAG using
+  * Summary: * Implements an open-source enterprise context layer and agentic RAG system supporting 30+ data connectors (Slack, Google Drive, Jira, GitHub, M365) with permission-aware search and citation-backed synthesis. * Exposes ingestion, hybrid search, and k
   * Tags: `agents`, `anthropic`, `github-repo`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/pipeshub-ai/pipeshub-ai>
 
@@ -228982,12 +228982,12 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2602.00593>
 
 * **[pixegami/langchain-rag-tutorial](ai/rag/pixegami-langchain-rag-tutorial.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a retrieval-augmented generation (RAG) pipeline leveraging LangChain and Python for context-aware question answering. * Utilizes vector embeddings and vector stores to index and query unstructured document data. * Integrates Large Langua
+  * Summary: * Implements a modular Retrieval-Augmented Generation (RAG) pipeline leveraging LangChain and Python for context-aware document querying. * Utilizes vector embeddings to index unstructured textual data into a searchable vector database for semantic s
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/pixegami/langchain-rag-tutorial>
 
 * **[pixegami/rag-tutorial-v2](ai/rag/pixegami-rag-tutorial-v2.md)** (`framework` | `useful` tier)
-  * Summary: * Implements an improved Retrieval-Augmented Generation (RAG) pipeline utilizing LangChain combined with local Large Language Models (LLMs). * Features automated database synchronization and update mechanisms for managing vector store embeddings. * I
+  * Summary: * Implements an upgraded Retrieval-Augmented Generation (RAG) pipeline utilizing LangChain, localized Large Language Models (LLMs), and persistent vector databases. * Features automated database synchronization and state update mechanisms for increme
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/pixegami/rag-tutorial-v2>
 
@@ -230551,7 +230551,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2610.26891>
 
 * **[pwnedlabs/ai-security-labs](ai/rag/pwnedlabs-ai-security-labs.md)** (`prompt` | `useful` tier)
-  * Summary: * Provides hands-on labs, tools, and educational courses focused on LLM, RAG, and AI agent security architectures. * Addresses core vulnerability classes including prompt injection and threats mapped to the OWASP LLM Top 10. * Serves as an applied re
+  * Summary: * Provides hands-on security training, labs, and tools specifically focused on Large Language Models (LLMs), Retrieval-Augmented Generation (RAG) pipelines, and autonomous AI agents. * Covers practical attack vectors and red-teaming methodologies map
   * Tags: `agents`, `github-repo`, `rag`, `unknown`
   * Source URL: <https://github.com/pwnedlabs/ai-security-labs>
 
@@ -231056,12 +231056,12 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2510.08667>
 
 * **[raga-ai-hub/raga-llm-hub](ai/rag/raga-ai-hub-raga-llm-hub.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive Python framework tailored for Large Language Model (LLM) evaluation, validation, and continuous monitoring within MLOps pipelines. * Integrates robust LLM security mechanisms and guardrails to detect vulnerabilities, halluc
+  * Summary: * Implements a comprehensive framework for Large Language Model evaluation, focusing on automated testing, performance metrics, and quality assessment. * Provides runtime guardrails to monitor, intercept, and filter out malicious, toxic, or out-of-po
   * Tags: `benchmark`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/raga-ai-hub/raga-llm-hub>
 
 * **[raganwald/raganwald.github.com](ai/rag/raganwald-raganwald-github-com.md)** (`tool` | `useful` tier)
-  * Summary: * Serves as the Jekyll-based static site source repository for the personal technical blog raganwald.com. * Contains Markdown-formatted articles, essays, and documentation focused on software development paradigms and functional programming. * Utiliz
+  * Summary: * Serves as the Jekyll-based static site source repository for raganwald.com, managing technical essays and blog posts. * Utilizes HTML and Markdown templating to generate the static web architecture hosted on GitHub Pages. * Contains historical cont
   * Tags: `github-repo`, `hackernews`, `html`, `rag`
   * Source URL: <https://github.com/raganwald/raganwald.github.com>
 
@@ -231075,8 +231075,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `rag`
   * Source URL: <https://arxiv.org/abs/2611.22991>
 
-* **[ragnarokoffline/ragnarokoffline.github.io](ai/rag/ragnarokoffline-ragnarokoffline-github-io.md)** (`framework` | `useful` tier)
-  * Summary: * Provides a comprehensive Ragnarok Online Pre-Renewal offline game and tooling pack centered around the `rathena` server emulator ecosystem. * Integrates support for `OpenKore` automation and botting frameworks tailored specifically to classic pre-r
+* **[ragnarokoffline/ragnarokoffline.github.io](ai/rag/ragnarokoffline-ragnarokoffline-github-io.md)** (`tool` | `useful` tier)
+  * Summary: * Implements a pre-renewal Ragnarok Online game environment and resource pack targeted at classic server emulation. * Integrates support for OpenKore automation tools and rAthena server backend configurations. * Structured as a static web deployment
   * Tags: `github-repo`, `html`, `rag`, `scripts`
   * Source URL: <https://github.com/ragnarokoffline/ragnarokoffline.github.io>
 
@@ -231096,7 +231096,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2607.11683>
 
 * **[RaguTeam/RAGU](ai/rag/raguteam-ragu.md)** (`framework` | `useful` tier)
-  * Summary: * Implements a modular GraphRAG framework designed to enhance Retrieval-Augmented Generation with structured knowledge graphs. * Utilizes advanced Natural Language Processing and Large Language Models for automated graph extraction and contextual que
+  * Summary: * Implements a modular GraphRAG framework designed for advanced knowledge graph construction and LLM-driven retrieval-augmented generation pipelines. * Integrates natural language processing and graph-based data structures to optimize context extract
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/RaguTeam/RAGU>
 
@@ -231315,8 +231315,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `rag`
   * Source URL: <https://arxiv.org/abs/2611.21641>
 
-* **[ray-project/llm-applications](ai/rag/ray-project-llm-applications.md)** (`framework` | `essential` tier)
-  * Summary: * Provides a comprehensive, production-ready framework for building Retrieval-Augmented Generation (RAG) and LLM applications using Ray and Anyscale. * Implements distributed execution patterns for heavy machine learning workloads, including data pre
+* **[ray-project/llm-applications](ai/rag/ray-project-llm-applications.md)** (`benchmark` | `useful` tier)
+  * Summary: * Provides an architectural blueprint and code implementations for scaling Retrieval-Augmented Generation (RAG) pipelines in production using distributed computing. * Leverages Ray for parallelized data ingestion, vector database integration, and hig
   * Tags: `github-repo`, `jupyter notebook`, `meta-ai`, `models`, `openai`, `rag`
   * Source URL: <https://github.com/ray-project/llm-applications>
 
@@ -233870,8 +233870,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `github-repo`, `kotlin`, `meta-ai`, `models`, `rag`
   * Source URL: <https://github.com/run-llama/llama-parse-java>
 
-* **[run-llama/ParseBench](ai/rag/run-llama-parsebench.md)** (`framework` | `useful` tier)
-  * Summary: * Serves as a specialized document parsing benchmark and evaluation framework designed specifically for AI agents and vision-language models. * Evaluates complex document understanding capabilities, including PDF parsing, optical character recognitio
+* **[run-llama/ParseBench](ai/rag/run-llama-parsebench.md)** (`benchmark` | `useful` tier)
+  * Summary: * Evaluates document parsing and extraction capabilities of AI agents and Vision-Language Models (VLMs) across complex layouts and formats. * Provides standardized metrics for core tasks including OCR, PDF parsing, and multi-modal table extraction. *
   * Tags: `agents`, `benchmark`, `github-repo`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/run-llama/ParseBench>
 
@@ -235096,7 +235096,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2609.38477>
 
 * **[SecurityClaw/SecurityClaw](ai/rag/securityclaw-securityclaw.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a modular, skill-based autonomous SOC agent architecture designed for real-time anomaly monitoring across OpenSearch and Elasticsearch data stores. * Utilizes Retrieval-Augmented Generation (RAG) to construct and query behavioral memory
+  * Summary: * Implements a modular, skill-based autonomous SOC agent architecture designed for real-time security monitoring across OpenSearch and Elasticsearch data sources. * Utilizes Retrieval-Augmented Generation (RAG) to construct behavioral memory for cont
   * Tags: `agents`, `github-repo`, `python`, `rag`, `scripts`
   * Source URL: <https://github.com/SecurityClaw/SecurityClaw>
 
@@ -236555,9 +236555,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.06612>
 
-* **[sleeepeer/PoisonedRAG](ai/rag/sleeepeer-poisonedrag.md)** (`framework` | `useful` tier)
-  * Summary: * Demonstrates "PoisonedRAG," a knowledge corruption attack targeting Retrieval-Augmented Generation (RAG) frameworks accepted at USENIX Security 2025. * Introduces adversarial document injection techniques designed to manipulate large language model
-  * Tags: `github-repo`, `hackernews`, `python`, `rag`, `reddit`
+* **[sleeepeer/PoisonedRAG](ai/rag/sleeepeer-poisonedrag.md)** (`dataset` | `useful` tier)
+  * Summary: * Implements knowledge corruption attacks targeting Retrieval-Augmented Generation (RAG) pipelines in Large Language Models, accepted at USENIX Security 2025. * Exploys vulnerabilities in the retrieval phase by injecting malicious documents to manipu
+  * Tags: `github-repo`, `python`, `rag`, `reddit`
   * Source URL: <https://github.com/sleeepeer/PoisonedRAG>
 
 * **[SLEM: Spectrum-Aware Latent Expert Merging](ai/rag/arxiv-2610-16484.md)** (`framework` | `useful` tier)
@@ -237530,7 +237530,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://stackoverflow.co>
 
 * **[stackitcloud/rag-template](ai/rag/stackitcloud-rag-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture combining vector search capabilities with large language models for AI chatbots and document management. * Exposes backend functionality via a high-performance Python FastAPI service de
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture for AI chatbots and document management utilizing vector search capabilities. * Exposes core functionalities via a Python-based FastAPI backend integrated with local or external LLM exe
   * Tags: `github-repo`, `meta-ai`, `models`, `python`, `rag`
   * Source URL: <https://github.com/stackitcloud/rag-template>
 
@@ -238025,7 +238025,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://www.jamsadr.com/rules-streamlined-arbitration/>
 
 * **[streamlit/example-app-langchain-rag](ai/rag/streamlit-example-app-langchain-rag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture using LangChain for contextual document querying and generation. * Integrates a vector store backend to support efficient similarity searches and information retrieval. * Combines hybri
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture using LangChain for contextual document querying. * Integrates a vectorstore backend configured to execute hybrid search strategies for optimized information retrieval. * Features a Str
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/streamlit/example-app-langchain-rag>
 
@@ -238549,6 +238549,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `models`, `openai`, `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2606.16617>
 
+* **[SylphAI-Inc/GithubChat](ai/rag/sylphai-inc-githubchat.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) pipeline optimized for downloading, parsing, and conversing with GitHub repositories. * Utilizes Python for backend processing, repository ingestion, and embedding management. * Provides localized q
+  * Tags: `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/SylphAI-Inc/GithubChat>
+
 * **[SylphxAI/pdf-reader-mcp](ai/rag/sylphxai-pdf-reader-mcp.md)** (`mcp-server` | `essential` tier)
   * Summary: 📄 Production-ready MCP server for PDF processing - 5-10x faster with parallel processing and 94%+ test coverage
   * Tags: `agents`, `github-repo`, `rag`, `typescript`
@@ -238884,6 +238889,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.03699>
 
+* **[TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](ai/rag/tarrysingh-artificial-intelligence-deep-learning-machine-learning-tutorials.md)** (`tutorial` | `useful` tier)
+  * Summary: * Provides free, hands-on AI and deep learning courses compatible across multiple execution environments, including Google Colab, Kaggle, Binder, and Jupyter notebooks. * Features autograded lessons covering advanced technical domains such as RAG sys
+  * Tags: `agents`, `github-repo`, `hackernews`, `python`, `rag`
+  * Source URL: <https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials>
+
 * **[TART: A Modular Tool for Technique-Aware Audio-to-Tablature Guitar Transcription](ai/rag/arxiv-2609-11904.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2609.11904v1 Announce Type: new Abstract: Automatic Music Transcription (AMT) for guitar remains limited by three challenges: existing systems often fail to capture expressive techniques such as slides, bends, and percussive hits; they often as
   * Tags: `benchmark`, `hackernews`, `rag`
@@ -239125,7 +239135,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2606.01613>
 
 * **[techwithtim/ProductionGradeRAGPythonApp](ai/rag/techwithtim-productiongraderagpythonapp.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a production-grade Retrieval-Augmented Generation (RAG) architecture in Python for
+  * Summary: * Implements a production-grade Retrieval-Augmented Generation (RAG) architecture in Python designed for scalable and robust document querying. * Utilizes vector embeddings and vector databases to execute low-latency semantic search and context retri
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/techwithtim/ProductionGradeRAGPythonApp>
 
@@ -239268,6 +239278,16 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: - **EFRC Program Overview**: Established in 2009 by DOE's Office of Basic Energy Sciences, EFRCs are collaborative, multi-institutional research centers focused on high-risk, high-reward fundamental energy science, leveraging advanced characterizatio
   * Tags: `hackernews`, `rag`, `web-crawled`
   * Source URL: <https://www.energy.gov/articles/ten-years-frontiers-energy-science>
+
+* **[Tencent/WeKnora](ai/rag/tencent-weknora.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements an open-source LLM knowledge platform in Go that converts unstructured documents into queryable Retrieval-Augmented Generation (RAG) pipelines, autonomous reasoning agents, and self-maintaining wikis. * Features multi-tenant architecture
+  * Tags: `agents`, `benchmark`, `github-repo`, `go`, `meta-ai`, `models`, `openai`, `rag`
+  * Source URL: <https://github.com/Tencent/WeKnora>
+
+* **[TencentCloudADP/youtu-graphrag](ai/rag/tencentcloudadp-youtu-graphrag.md)** (`benchmark` | `useful` tier)
+  * Summary: * Implements a vertically unified agentic architecture tailored for Graph Retrieval-Augmented Generation (GraphRAG) to handle complex multi-step reasoning tasks. * Integrates Large Language Models (LLMs) natively with structured graph traversal and r
+  * Tags: `agents`, `github-repo`, `python`, `rag`
+  * Source URL: <https://github.com/TencentCloudADP/youtu-graphrag>
 
 * **[Tensor Data Scattering and the Impossibility of Slicing Theorem](ai/rag/arxiv-2012-01982.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2012.01982v3 Announce Type: replace Abstract: This paper proposes a standard way to represent sparse tensors. A broad theoretical framework for tensor data scattering methods used in various deep learning frameworks is established. This paper p
@@ -240952,6 +240972,11 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2509.03242v3 Announce Type: replace Abstract: Testing Deep Learning (DL)-based systems is an open challenge. Although it is relatively easy to find inputs that cause a DL model to misbehave, the grouping of such inputs by features that make the
   * Tags: `benchmark`, `hackernews`, `rag`
   * Source URL: <https://arxiv.org/abs/2509.03242>
+
+* **[topoteretes/awesome-ai-memory](ai/rag/topoteretes-awesome-ai-memory.md)** (`framework` | `useful` tier)
+  * Summary: * Curated collection of open-source projects, frameworks, and libraries dedicated to AI agent memory management and persistence architectures. * Categorizes resources spanning vector databases, knowledge graphs, and retrieval-augmented generation (RA
+  * Tags: `agents`, `github-repo`, `html`, `rag`
+  * Source URL: <https://github.com/topoteretes/awesome-ai-memory>
 
 * **[TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference](ai/rag/arxiv-2606-27161.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2606.27161v3 Announce Type: replace Abstract: Multimodal large language models (MLLMs) have achieved strong multimodal reasoning capabilities, but their efficiency is limited by the large number of visual tokens, which introduces substantial co
@@ -243081,13 +243106,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.22961>
 
-* **[vercel-labs/ai-sdk-preview-rag](ai/rag/vercel-labs-ai-sdk-preview-rag.md)** (`template` | `useful` tier)
-  * Summary: * Implements a Retrieval-Augmented Generation (RAG) architecture using TypeScript and Next.js, powered natively by the Vercel AI SDK. * Integrates vector search and context injection pipelines to augment LLM prompts with external, domain-specific dat
-  * Tags: `frontend_ui`, `github-repo`, `rag`, `typescript`
-  * Source URL: <https://github.com/vercel-labs/ai-sdk-preview-rag>
-
 * **[vercel-labs/coding-agent-template](ai/rag/vercel-labs-coding-agent-template.md)** (`template` | `useful` tier)
-  * Summary: * Implements a multi-agent AI coding architecture designed for autonomous software generation and execution. * Integrates with Vercel Sandbox to provide isolated, secure execution environments for running generated code. * Leverages Vercel AI Gateway
+  * Summary: * Implements a multi-agent AI coding platform architecture utilizing TypeScript. * Integrates directly with Vercel Sandbox for secure, isolated code execution environments. * Leverages Vercel AI Gateway to route and manage underlying large language m
   * Tags: `agents`, `github-repo`, `rag`, `typescript`
   * Source URL: <https://github.com/vercel-labs/coding-agent-template>
 
@@ -243561,6 +243581,11 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `meta-ai`, `models`, `openai`, `rag`
   * Source URL: <https://arxiv.org/abs/2608.03095>
 
+* **[vivy-yi/rag-tutorial](ai/rag/vivy-yi-rag-tutorial.md)** (`benchmark` | `useful` tier)
+  * Summary: * Comprehensive Retrieval-Augmented Generation (RAG) tutorial structured into 4 modules and 20 chapters, covering foundational concepts through production deployment. * Includes 17 practical Jupyter Notebooks demonstrating implementations using LangC
+  * Tags: `github-repo`, `jupyter notebook`, `rag`
+  * Source URL: <https://github.com/vivy-yi/rag-tutorial>
+
 * **[VLA-GAUGE: Systematically Evaluating Generalization and Robustness in Vision-Language-Action Models](ai/rag/arxiv-2610-16567.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2610.16567v1 Announce Type: cross Abstract: Vision-Language-Action models (VLAs) have achieved high success rates on familiar manipulation tasks, yet it remains unclear whether such scores reflect genuine zero-shot generalization and perturbati
   * Tags: `benchmark`, `models`, `rag`
@@ -243595,11 +243620,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2410.00296v2 Announce Type: replace Abstract: Vision-language Models (VLMs) are essential for contextual understanding of both visual and textual information. However, their vulnerability to adversarially manipulated inputs presents significant
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2410.00296>
-
-* **[vndee/local-assistant-examples](ai/rag/vndee-local-assistant-examples.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a local Retrieval-Augmented Generation (RAG) pipeline to build private ChatPDF applications without external API dependencies. * Leverages LangChain for orchestration and text splitting, integrating with Ollama to run large language mode
-  * Tags: `github-repo`, `meta-ai`, `models`, `python`, `rag`
-  * Source URL: <https://github.com/vndee/local-assistant-examples>
 
 * **[Vocabulary Dropout for Curriculum Diversity in LLM Co-Evolution](ai/rag/arxiv-2604-03472.md)** (`framework` | `useful` tier)
   * Summary: arXiv:2604.03472v4 Announce Type: replace-cross Abstract: Co-evolutionary self-play, where one language model generates problems and another solves them, promises curriculum learning without human supervision. The promise breaks down early in practic
@@ -243952,7 +243972,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.15092>
 
 * **[wgcyeo/UniversalRAG](ai/rag/wgcyeo-universalrag.md)** (`framework` | `useful` tier)
-  * Summary: * Introduces a multimodal Retrieval-Augmented Generation (RAG) framework capable of processing and indexing corpora across diverse data modalities and granularities. * Implements unified embedding and retrieval mechanisms to bridge semantic gaps betw
+  * Summary: * Implements a Retrieval-Augmented Generation (RAG) framework capable of processing and indexing corpora featuring diverse modalities and varying granularities. * Designed to handle complex cross-modal retrieval and generation tasks by unifying dispa
   * Tags: `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/wgcyeo/UniversalRAG>
 
@@ -245476,7 +245496,7 @@ All resources are linked to their local vault paths and preserve original source
   * Source URL: <https://arxiv.org/abs/2608.27481>
 
 * **[XiaomingX/awesome-ai-memory](ai/rag/xiaomingx-awesome-ai-memory.md)** (`benchmark` | `useful` tier)
-  * Summary: * Curated collection of open-source and commercial AI long-term memory projects tailored for LLMs and autonomous agents. * Focuses on architectures integrating Retrieval-Augmented Generation (RAG) and dynamic state management for persistent context r
+  * Summary: * Curates a comprehensive collection of open-source and commercial projects focused on long-term memory architectures for AI agents and large language models. * Categorizes ecosystem tooling centered around Retrieval-Augmented Generation (RAG), vecto
   * Tags: `agents`, `github-repo`, `rag`, `unknown`
   * Source URL: <https://github.com/XiaomingX/awesome-ai-memory>
 
@@ -245495,8 +245515,8 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `benchmark`, `rag`
   * Source URL: <https://arxiv.org/abs/2607.22595>
 
-* **[XMUDeepLIT/MemGraphRAG](ai/rag/xmudeeplit-memgraphrag.md)** (`benchmark` | `useful` tier)
-  * Summary: * Implements a multi-agent system utilizing agent-memory and ontological graph construction for enhanced Retrieval-Augmented Generation (GraphRAG). * Leverages structured ontology construction to improve context retrieval, relation extraction, and kn
+* **[XMUDeepLIT/MemGraphRAG](ai/rag/xmudeeplit-memgraphrag.md)** (`dataset` | `useful` tier)
+  * Summary: * Implements a multi-agent system utilizing agent-memory mechanisms to optimize Graph Retrieval-Augmented Generation (GraphRAG). * Incorporates automated ontology construction and graph-building pipelines to structure complex data for enhanced retrie
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/XMUDeepLIT/MemGraphRAG>
 
@@ -245544,11 +245564,6 @@ All resources are linked to their local vault paths and preserve original source
   * Summary: arXiv:2605.12764v3 Announce Type: replace-cross Abstract: This paper introduces a physics-informed generative framework that resolves the fundamental conflict between the statistical flexibility of deep learning and the rigorous theoretical constrain
   * Tags: `paper`, `rag`
   * Source URL: <https://arxiv.org/abs/2605.12764>
-
-* **[Yigtwxx/awesome-rag-production](ai/rag/yigtwxx-awesome-rag-production.md)** (`framework` | `useful` tier)
-  * Summary: * Curated collection of battle-tested frameworks, infrastructure tools, and architectural patterns specifically focused on scaling Retrieval-Augmented Generation (RAG) systems in production environments. * Covers critical enterprise deployment domain
-  * Tags: `benchmark`, `github-repo`, `python`, `rag`
-  * Source URL: <https://github.com/Yigtwxx/awesome-rag-production>
 
 * **[YingLan: A Multimodal Ocean Foundation Model for Unified Representation Learning from Heterogeneous Observations](ai/rag/arxiv-2610-29313.md)** (`benchmark` | `useful` tier)
   * Summary: arXiv:2610.29313v1 Announce Type: cross Abstract: Multimodal ocean modeling remains challenging due to substantial heterogeneity in data structures, physical semantics, and spatiotemporal characteristics across satellite imagery, gridded oceanographi
@@ -245715,9 +245730,9 @@ All resources are linked to their local vault paths and preserve original source
   * Tags: `agents`, `github-repo`, `python`, `rag`
   * Source URL: <https://github.com/zhadyz/AI_SOC>
 
-* **[zhengxuJosh/Awesome-RAG-Vision](ai/rag/zhengxujosh-awesome-rag-vision.md)** (`framework` | `useful` tier)
-  * Summary: * Curated repository focusing on advanced Retrieval-Augmented Generation (RAG) techniques applied specifically to Computer Vision tasks. * Aggregates state-of-the-art research papers, frameworks, and methodologies bridging multimodal learning and vis
-  * Tags: `github-repo`, `hackernews`, `paper`, `rag`, `tex`
+* **[zhengxuJosh/Awesome-RAG-Vision](ai/rag/zhengxujosh-awesome-rag-vision.md)** (`benchmark` | `useful` tier)
+  * Summary: * Curated collection of advanced Retrieval-Augmented Generation (RAG) methodologies specifically tailored for Computer Vision and multimodal applications. * Provides a comprehensive literature map and resource repository for integrating visual modali
+  * Tags: `github-repo`, `rag`, `tex`
   * Source URL: <https://github.com/zhengxuJosh/Awesome-RAG-Vision>
 
 * **[Zilliz - YouTube](ai/rag/zilliz-youtube.md)** (`tutorial` | `useful` tier)

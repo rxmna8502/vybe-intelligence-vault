@@ -4,10 +4,9 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/felladrin/awesome-ai-web-search
-collected_at: '2026-12-19T10:57:38.246289+05:30'
+collected_at: '2026-12-19T19:51:46.649212+05:30'
 published_at: '2026-12-18T12:51:22Z'
 tags:
-- agents
 - github-repo
 - html
 - rag
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-11-09T19:13:37Z'
 pushed_at: '2026-12-19T02:51:32Z'
 resource_id: github:felladrin/awesome-ai-web-search
-first_seen: '2026-12-19T10:57:38.246289+05:30'
-last_seen: '2026-12-19T10:57:38.246289+05:30'
-last_checked: '2026-12-19T10:57:38.246289+05:30'
+first_seen: '2026-12-19T19:51:46.649212+05:30'
+last_seen: '2026-12-19T19:51:46.649212+05:30'
+last_checked: '2026-12-19T19:51:46.649212+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository cataloging software frameworks, metasearch engines, and tools implementing AI-assisted web search and generative information retrieval.
-* Focuses on implementations utilizing Retrieval-Augmented Generation (RAG), question-answering systems, and Large Language Model (LLM) inference.
-* Provides a centralized index of open-source projects for deploying autonomous, LLM-powered web search agents and search interfaces.
+* Curated repository cataloging software frameworks, tools, and platforms that integrate Large Language Models with real-time web search capabilities.
+* Focuses on implementations utilizing Retrieval-Augmented Generation (RAG), neural information retrieval, and generative AI-driven question-answering systems.
+* Categorizes open-source metasearch engines and LLM inference pipelines designed for dynamic web-scale knowledge retrieval.
 
 ## Why It Matters
 

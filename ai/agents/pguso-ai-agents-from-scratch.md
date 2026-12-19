@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/ai-agents-from-scratch
-collected_at: '2026-12-19T02:12:05.256033+05:30'
+collected_at: '2026-12-19T19:52:36.616807+05:30'
 published_at: '2026-12-18T17:30:42Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-10-23T19:39:04Z'
 pushed_at: '2026-12-14T22:28:44Z'
 resource_id: github:pguso/ai-agents-from-scratch
-first_seen: '2026-12-19T02:12:05.256033+05:30'
-last_seen: '2026-12-19T02:12:05.256033+05:30'
-last_checked: '2026-12-19T02:12:05.256033+05:30'
+first_seen: '2026-12-19T19:52:36.616807+05:30'
+last_seen: '2026-12-19T19:52:36.616807+05:30'
+last_checked: '2026-12-19T19:52:36.616807+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements core AI agent architectures from scratch in TypeScript using local LLMs via `node-llama-cpp`, completely avoiding black-box abstractions.
-* Demonstrates foundational agent mechanics including custom function calling pipelines and stateful conversation memory management.
-* Implements the ReAct (Reason + Act) design pattern to enable iterative problem-solving and tool execution loops.
+* Implements autonomous AI agents from scratch using TypeScript and local Large Language Models via `node-llama-cpp` to eliminate black-box abstractions.
+* Demonstrates core agentic architectures including custom function-calling mechanisms, state management, and memory systems.
+* Explores programmatic execution of the Reasoning and Acting (ReAct) pattern for multi-step task resolution.
 
 ## Why It Matters
 
@@ -43,7 +43,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: pguso
 - Stars: 4944
-- Forks: 716
+- Forks: 715
 - Language: TypeScript
 - Topics: ai-agents, educational, function-calling, llm, llm-agent, node-llama-cpp, react-agent, tutorial
 - Last Updated: 2026-12-18T17:30:42Z

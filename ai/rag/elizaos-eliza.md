@@ -4,24 +4,26 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/elizaOS/eliza
-collected_at: '2026-12-19T10:57:03.268732+05:30'
+collected_at: '2026-12-19T19:51:11.666090+05:30'
 published_at: '2026-12-19T05:17:22Z'
 tags:
 - agents
 - github-repo
 - rag
 - typescript
+- workflows
+- youtube
 stars: 19992
 language: TypeScript
 status: active
 license: MIT
 archived: false
 created_at: '2024-07-09T07:55:40Z'
-pushed_at: '2026-12-18T04:00:19Z'
+pushed_at: '2026-12-19T14:17:13Z'
 resource_id: github:elizaos/eliza
-first_seen: '2026-12-19T10:57:03.268732+05:30'
-last_seen: '2026-12-19T10:57:03.268732+05:30'
-last_checked: '2026-12-19T10:57:03.268732+05:30'
+first_seen: '2026-12-19T19:51:11.666090+05:30'
+last_seen: '2026-12-19T19:51:11.666090+05:30'
+last_checked: '2026-12-19T19:51:11.666090+05:30'
 health_score: 100
 ---
 
@@ -29,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Open-source, TypeScript-based agentic operating system designed for building, deploying, and orchestrating autonomous AI agents and swarms.
-* Modular architecture featuring extensibility through plugins for various chat platforms (Discord, Slack, Telegram), LLM providers, and Retrieval-Augmented Generation (RAG) pipelines.
-* Integrated capabilities for cryptocurrency operations and multi-agent coordination within a unified framework.
+* Modular TypeScript-based agentic operating system designed for building, orchestrating, and deploying autonomous AI agents and multi-agent swarms.
+* Extensible architecture supporting customizable plugins for RAG (Retrieval-Augmented Generation) and native integrations with communication channels like Discord, Slack, and Telegram.
+* Provides robust infrastructure tailored for crypto and Web3 agent workflows alongside conversational chatbot interfaces.
 
 ## Why It Matters
 
@@ -48,7 +50,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: MIT
 - Archived: No
 - Created At: 2024-07-09T07:55:40Z
-- Pushed At: 2026-12-18T04:00:19Z
+- Pushed At: 2026-12-19T14:17:13Z
 
 ## Possible Use Cases
 

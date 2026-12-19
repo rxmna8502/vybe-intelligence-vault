@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/facebookresearch/CRAG
-collected_at: '2026-12-19T10:57:43.341103+05:30'
+collected_at: '2026-12-19T19:51:51.669047+05:30'
 published_at: '2026-12-17T09:05:12Z'
 tags:
 - benchmark
@@ -12,6 +12,7 @@ tags:
 - github-repo
 - jupyter notebook
 - rag
+- workflows
 stars: 320
 language: Jupyter Notebook
 status: active
@@ -20,9 +21,9 @@ archived: false
 created_at: '2024-03-08T00:05:15Z'
 pushed_at: '2025-06-14T20:40:14Z'
 resource_id: github:facebookresearch/crag
-first_seen: '2026-12-19T10:57:43.341103+05:30'
-last_seen: '2026-12-19T10:57:43.341103+05:30'
-last_checked: '2026-12-19T10:57:43.341103+05:30'
+first_seen: '2026-12-19T19:51:51.669047+05:30'
+last_seen: '2026-12-19T19:51:51.669047+05:30'
+last_checked: '2026-12-19T19:51:51.669047+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the Comprehensive RAG (CRAG) benchmark designed to evaluate Retrieval-Augmented Generation models across diverse and complex knowledge-intensive tasks.
-* Features standardized evaluation datasets and metrics to rigorously assess the factuality, robustness, and hallucination rates of RAG pipelines against web-scale data.
-* Provides reproducible Jupyter Notebooks and evaluation scripts to facilitate standardized benchmarking of generative retrieval architectures.
+* Evaluates Retrieval-Augmented Generation (RAG) systems using the Comprehensive RAG (CRAG) benchmark to test factuality and knowledge integration.
+* Employs diverse domain queries and dynamic web-based grounding to measure model robustness against noisy and missing contexts.
+* Utilizes Jupyter Notebook workflows to analyze and benchmark LLM generation performance against structured ground-truth datasets.
 
 ## Why It Matters
 

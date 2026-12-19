@@ -4,25 +4,24 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/tonyzedginidze/awesome-opensource-ai
-collected_at: '2026-12-19T10:57:33.297155+05:30'
-published_at: '2026-12-18T12:18:39Z'
+collected_at: '2026-12-19T19:51:41.576498+05:30'
+published_at: '2026-12-19T12:27:33Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - python
 - rag
-stars: 5125
+stars: 5127
 language: Python
 status: active
 license: CC0-1.0
 archived: false
 created_at: '2026-03-24T15:58:22Z'
-pushed_at: '2026-12-18T07:31:19Z'
+pushed_at: '2026-12-19T10:07:39Z'
 resource_id: github:tonyzedginidze/awesome-opensource-ai
-first_seen: '2026-12-19T10:57:33.297155+05:30'
-last_seen: '2026-12-19T10:57:33.297155+05:30'
-last_checked: '2026-12-19T10:57:33.297155+05:30'
+first_seen: '2026-12-19T19:51:41.576498+05:30'
+last_seen: '2026-12-19T19:51:41.576498+05:30'
+last_checked: '2026-12-19T19:51:41.576498+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating fully open-source AI projects, models, tools, and infrastructure across multiple machine learning domains.
-* Categorized resources cover advanced technical implementation areas including autonomous agents, retrieval-augmented generation (RAG), and MLOps.
-* Actively maintained daily index of open-source artificial intelligence implementations primarily developed in Python.
+* Curated, daily-updated repository indexing fully open-source AI projects, models, tools, and underlying infrastructure.
+* Covers critical machine learning domains including LLMs, generative AI, autonomous agents, and RAG architectures.
+* Serves as a comprehensive MLOps and open-source AI resource catalog implemented primarily in Python.
 
 ## Why It Matters
 
@@ -41,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: tonyzedginidze
-- Stars: 5125
-- Forks: 875
+- Stars: 5127
+- Forks: 876
 - Language: Python
 - Topics: agents, ai, artificial-intelligence, awesome, awesome-list, generative-ai, llm, machine-learning, mlops, open-source, open-source-ai, rag
-- Last Updated: 2026-12-18T12:18:39Z
+- Last Updated: 2026-12-19T12:27:33Z
 - License: CC0-1.0
 - Archived: No
 - Created At: 2026-03-24T15:58:22Z
-- Pushed At: 2026-12-18T07:31:19Z
+- Pushed At: 2026-12-19T10:07:39Z
 
 ## Possible Use Cases
 

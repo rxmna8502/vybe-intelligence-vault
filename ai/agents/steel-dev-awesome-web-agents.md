@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/steel-dev/awesome-web-agents
-collected_at: '2026-12-19T10:59:13.389914+05:30'
+collected_at: '2026-12-19T19:53:21.807637+05:30'
 published_at: '2026-12-17T06:20:48Z'
 tags:
 - agents
@@ -12,7 +12,6 @@ tags:
 - github-repo
 - python
 - scripts
-- workflows
 stars: 1634
 language: Python
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2025-03-06T05:23:47Z'
 pushed_at: '2026-11-10T20:42:56Z'
 resource_id: github:steel-dev/awesome-web-agents
-first_seen: '2026-12-19T10:59:13.389914+05:30'
-last_seen: '2026-12-19T10:59:13.389914+05:30'
-last_checked: '2026-12-19T10:59:13.389914+05:30'
+first_seen: '2026-12-19T19:53:21.807637+05:30'
+last_seen: '2026-12-19T19:53:21.807637+05:30'
+last_checked: '2026-12-19T19:53:21.807637+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository aggregating tools, frameworks, and resources specifically designed for developing AI-driven web agents and browser automation workflows.
-* Focuses on integrating Large Language Models (LLMs) with web interaction pipelines, featuring dedicated sections for LLM benchmarking in browser environments.
-* Built primarily around the Python ecosystem, serving as a comprehensive index for developers constructing autonomous web-navigation and interaction systems.
+* Curated collection of open-source frameworks, tools, and libraries specifically designed for engineering AI-driven web navigation agents.
+* Comprehensive resource hub covering underlying Large Language Model integrations, headless browser automation primitives, and execution runtimes.
+* Includes specialized benchmarking suites and evaluation frameworks utilized to measure autonomous agent performance on complex web interaction tasks.
 
 ## Why It Matters
 

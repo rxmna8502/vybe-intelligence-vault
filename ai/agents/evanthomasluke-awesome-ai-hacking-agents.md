@@ -4,23 +4,22 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/EvanThomasLuke/Awesome-AI-Hacking-Agents
-collected_at: '2026-12-17T11:45:17.674288+05:30'
-published_at: '2026-12-17T05:30:05Z'
+collected_at: '2026-12-19T19:53:21.694010+05:30'
+published_at: '2026-12-18T00:56:09Z'
 tags:
 - agents
 - github-repo
 - unknown
-- workflows
-stars: 815
+stars: 816
 language: Unknown
 status: active
 archived: false
 created_at: '2026-02-06T02:08:01Z'
 pushed_at: '2026-12-14T05:17:27Z'
 resource_id: github:evanthomasluke/awesome-ai-hacking-agents
-first_seen: '2026-12-17T11:45:17.674288+05:30'
-last_seen: '2026-12-17T11:45:17.674288+05:30'
-last_checked: '2026-12-17T11:45:17.674288+05:30'
+first_seen: '2026-12-19T19:53:21.694010+05:30'
+last_seen: '2026-12-19T19:53:21.694010+05:30'
+last_checked: '2026-12-19T19:53:21.694010+05:30'
 health_score: 100
 ---
 
@@ -28,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive directory of autonomous AI agents designed for offensive security and penetration testing workflows.
-* Focuses on tooling that automates vulnerability discovery, exploit generation, and security assessment pipelines.
-* Serves as a centralized reference for researchers tracking the intersection of artificial intelligence and automated exploitation frameworks.
+* Curated collection of autonomous AI agents designed for offensive security, penetration testing, and vulnerability exploitation.
+* Focuses on machine learning-driven frameworks capable of automating attack lifecycles, from reconnaissance to post-exploitation.
+* Serves as a centralized resource for researchers studying automated threat generation and AI-driven cybersecurity capabilities.
 
 ## Why It Matters
 
@@ -39,11 +38,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: EvanThomasLuke
-- Stars: 815
-- Forks: 136
+- Stars: 816
+- Forks: 134
 - Language: Unknown
 - Topics: None
-- Last Updated: 2026-12-17T05:30:05Z
+- Last Updated: 2026-12-18T00:56:09Z
 - Archived: No
 - Created At: 2026-02-06T02:08:01Z
 - Pushed At: 2026-12-14T05:17:27Z

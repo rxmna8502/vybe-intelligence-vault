@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/raga-ai-hub/raga-llm-hub
-collected_at: '2026-12-19T10:57:53.177888+05:30'
+collected_at: '2026-12-19T19:52:01.694270+05:30'
 published_at: '2026-11-18T09:49:55Z'
 tags:
 - benchmark
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-03-02T18:32:13Z'
 pushed_at: '2024-09-09T10:53:31Z'
 resource_id: github:raga-ai-hub/raga-llm-hub
-first_seen: '2026-12-19T10:57:53.177888+05:30'
-last_seen: '2026-12-19T10:57:53.177888+05:30'
-last_checked: '2026-12-19T10:57:53.177888+05:30'
+first_seen: '2026-12-19T19:52:01.694270+05:30'
+last_seen: '2026-12-19T19:52:01.694270+05:30'
+last_checked: '2026-12-19T19:52:01.694270+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a comprehensive Python framework tailored for Large Language Model (LLM) evaluation, validation, and continuous monitoring within MLOps pipelines.
-* Integrates robust LLM security mechanisms and guardrails to detect vulnerabilities, hallucinations, and adversarial attacks in real-time.
-* Features specialized tools for quantitative and qualitative assessment of LLM outputs to ensure reliability, safety, and compliance in production environments.
+* Implements a comprehensive framework for Large Language Model evaluation, focusing on automated testing, performance metrics, and quality assessment.
+* Provides runtime guardrails to monitor, intercept, and filter out malicious, toxic, or out-of-policy inputs and outputs.
+* Integrates robust LLM security mechanisms to detect vulnerabilities, data leakage, and adversarial attacks within LLMOps pipelines.
 
 ## Why It Matters
 

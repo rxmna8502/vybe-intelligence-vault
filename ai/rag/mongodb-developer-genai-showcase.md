@@ -4,16 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/mongodb-developer/GenAI-Showcase
-collected_at: '2026-12-19T02:12:30.359839+05:30'
-published_at: '2026-12-18T09:20:46Z'
+collected_at: '2026-12-19T19:53:01.729663+05:30'
+published_at: '2026-12-19T06:53:17Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - jupyter notebook
 - rag
 - reddit
-stars: 4265
+stars: 4266
 language: Jupyter Notebook
 status: active
 license: MIT
@@ -21,9 +20,9 @@ archived: false
 created_at: '2024-01-30T14:20:36Z'
 pushed_at: '2026-11-20T21:00:33Z'
 resource_id: github:mongodb-developer/genai-showcase
-first_seen: '2026-12-19T02:12:30.359839+05:30'
-last_seen: '2026-12-19T02:12:30.359839+05:30'
-last_checked: '2026-12-19T02:12:30.359839+05:30'
+first_seen: '2026-12-19T19:53:01.729663+05:30'
+last_seen: '2026-12-19T19:53:01.729663+05:30'
+last_checked: '2026-12-19T19:53:01.729663+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements comprehensive sample applications and reference architectures leveraging MongoDB Atlas for Generative AI workloads.
-* Demonstrates advanced technical patterns including Retrieval-Augmented Generation (RAG) and autonomous AI agents using Python and Jupyter Notebooks.
-* Provides industry-specific use cases integrating Large Language Models (LLMs) with vector search and database capabilities.
+* Provides comprehensive Python and Jupyter Notebook implementations for Retrieval-Augmented Generation (RAG) pipelines and autonomous AI agents leveraging MongoDB Atlas.
+* Demonstrates industry-specific Generative AI use cases integrated with vector search capabilities and modern Large Language Model (LLM) frameworks.
+* Serves as a reference architecture showcasing database-backed memory, semantic search, and data orchestration for AI applications.
 
 ## Why It Matters
 
@@ -42,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: mongodb-developer
-- Stars: 4265
+- Stars: 4266
 - Forks: 744
 - Language: Jupyter Notebook
 - Topics: agents, artificial-intelligence, atlas, generative-ai, jupyter-notebook, llms, mongodb, python, rag
-- Last Updated: 2026-12-18T09:20:46Z
+- Last Updated: 2026-12-19T06:53:17Z
 - License: MIT
 - Archived: No
 - Created At: 2024-01-30T14:20:36Z

@@ -4,15 +4,15 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Shubhamsaboo/awesome-llm-apps
-collected_at: '2026-12-19T10:56:58.206598+05:30'
-published_at: '2026-12-19T05:14:11Z'
+collected_at: '2026-12-19T19:51:06.611043+05:30'
+published_at: '2026-12-19T13:45:17Z'
 tags:
 - agents
 - github-repo
 - python
 - rag
 - workflows
-stars: 148526
+stars: 148559
 language: Python
 status: active
 license: Apache-2.0
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-04-29T05:30:25Z'
 pushed_at: '2026-12-18T08:07:18Z'
 resource_id: github:shubhamsaboo/awesome-llm-apps
-first_seen: '2026-12-19T10:56:58.206598+05:30'
-last_seen: '2026-12-19T10:56:58.206598+05:30'
-last_checked: '2026-12-19T10:56:58.206598+05:30'
+first_seen: '2026-12-19T19:51:06.611043+05:30'
+last_seen: '2026-12-19T19:51:06.611043+05:30'
+last_checked: '2026-12-19T19:51:06.611043+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides over 100 open-source Python implementations of advanced AI agents, agent skills, and Retrieval-Augmented Generation (RAG) applications.
-* Features comprehensive architectures for orchestrating autonomous LLM workflows and integrating external tools.
-* Serves as a heavily starred (148k+ stars) practical reference repository for deploying modern LLM-powered systems.
+* Curates a comprehensive open-source collection of over 100 Python-based Large Language Model applications, focusing on autonomous AI agents and Retrieval-Augmented Generation (RAG) architectures.
+* Provides practical implementations of specialized agent skills, workflow orchestration patterns, and advanced context-retrieval mechanisms.
+* Serves as a high-velocity developer resource with nearly 150k GitHub stars for building production-grade generative AI systems.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: Shubhamsaboo
-- Stars: 148526
-- Forks: 21928
+- Stars: 148559
+- Forks: 21930
 - Language: Python
 - Topics: agents, llms, python, rag
-- Last Updated: 2026-12-19T05:14:11Z
+- Last Updated: 2026-12-19T13:45:17Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2024-04-29T05:30:25Z

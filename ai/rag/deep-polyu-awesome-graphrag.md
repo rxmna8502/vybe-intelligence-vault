@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/DEEP-PolyU/Awesome-GraphRAG
-collected_at: '2026-12-19T10:57:33.290806+05:30'
+collected_at: '2026-12-19T19:51:41.619010+05:30'
 published_at: '2026-12-19T02:10:54Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-10-21T08:29:58Z'
 pushed_at: '2026-06-02T12:52:38Z'
 resource_id: github:deep-polyu/awesome-graphrag
-first_seen: '2026-12-19T10:57:33.290806+05:30'
-last_seen: '2026-12-19T10:57:33.290806+05:30'
-last_checked: '2026-12-19T10:57:33.290806+05:30'
+first_seen: '2026-12-19T19:51:41.619010+05:30'
+last_seen: '2026-12-19T19:51:41.619010+05:30'
+last_checked: '2026-12-19T19:51:41.619010+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Curates comprehensive resources, including academic surveys, foundational papers, and evaluation benchmarks for graph-based retrieval-augmented generation (GraphRAG).
-* Provides a centralized catalog of open-source projects and software implementations leveraging knowledge graphs to enhance large language model context retrieval.
-* Categorizes state-of-the-art methodologies intersecting graph structures with traditional RAG architectures to mitigate hallucination and improve reasoning over complex data.
+* Curates a comprehensive research repository encompassing academic surveys, foundational papers, and evaluation benchmarks for graph-based retrieval-augmented generation (GraphRAG).
+* Provides a centralized index of open-source projects integrating knowledge graphs with large language models to enhance contextual retrieval.
+* Tracks emerging methodologies at the intersection of graph databases, semantic retrieval, and LLM reasoning architectures.
 
 ## Why It Matters
 

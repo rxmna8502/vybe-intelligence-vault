@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vercel-labs/coding-agent-template
-collected_at: '2026-12-19T02:12:15.165842+05:30'
+collected_at: '2026-12-19T19:52:46.676373+05:30'
 published_at: '2026-12-18T01:44:24Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-09-23T14:00:46Z'
 pushed_at: '2026-08-25T14:46:27Z'
 resource_id: github:vercel-labs/coding-agent-template
-first_seen: '2026-12-19T02:12:15.165842+05:30'
-last_seen: '2026-12-19T02:12:15.165842+05:30'
-last_checked: '2026-12-19T02:12:15.165842+05:30'
+first_seen: '2026-12-19T19:52:46.676373+05:30'
+last_seen: '2026-12-19T19:52:46.676373+05:30'
+last_checked: '2026-12-19T19:52:46.676373+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a multi-agent AI coding architecture designed for autonomous software generation and execution.
-* Integrates with Vercel Sandbox to provide isolated, secure execution environments for running generated code.
-* Leverages Vercel AI Gateway to route and manage LLM requests across different underlying model providers.
+* Implements a multi-agent AI coding platform architecture utilizing TypeScript.
+* Integrates directly with Vercel Sandbox for secure, isolated code execution environments.
+* Leverages Vercel AI Gateway to route and manage underlying large language model interactions.
 
 ## Why It Matters
 

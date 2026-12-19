@@ -4,10 +4,9 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Danielskry/Awesome-RAG
-collected_at: '2026-12-19T10:57:28.247795+05:30'
+collected_at: '2026-12-19T19:51:36.590521+05:30'
 published_at: '2026-12-17T03:33:15Z'
 tags:
-- benchmark
 - github-repo
 - paper
 - rag
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-04-12T14:45:44Z'
 pushed_at: '2026-12-16T18:35:41Z'
 resource_id: github:danielskry/awesome-rag
-first_seen: '2026-12-19T10:57:28.247795+05:30'
-last_seen: '2026-12-19T10:57:28.247795+05:30'
-last_checked: '2026-12-19T10:57:28.247795+05:30'
+first_seen: '2026-12-19T19:51:36.590521+05:30'
+last_seen: '2026-12-19T19:51:36.590521+05:30'
+last_checked: '2026-12-19T19:51:36.590521+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated repository of Retrieval-Augmented Generation (RAG) frameworks, libraries, and generative AI production tools.
-* Comprehensive resource indexing research papers, evaluation methodologies, and architectural patterns for LLM grounding.
-* Serves as an industry-standard directory for developers implementing knowledge-retrieval and vector-database integrations.
+* Curated repository cataloging Retrieval-Augmented Generation (RAG) frameworks, applications, and tools within the generative AI ecosystem.
+* Serves as a comprehensive resource for developers exploring architectures that integrate external knowledge retrieval with large language models.
+* Categorizes community-driven libraries, research papers, and deployment patterns aimed at optimizing context grounding and mitigating LLM hallucination.
 
 ## Why It Matters
 
@@ -42,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Danielskry
 - Stars: 1446
-- Forks: 321
+- Forks: 323
 - Language: Unknown
 - Topics: artificial-intelligence, generative-ai, large-language-models, rag, retrieval-augmented-generation
 - Last Updated: 2026-12-17T03:33:15Z

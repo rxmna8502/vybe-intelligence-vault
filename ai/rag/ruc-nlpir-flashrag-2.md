@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/RUC-NLPIR/FlashRAG
-collected_at: '2026-12-19T10:57:38.321345+05:30'
+collected_at: '2026-12-19T19:51:46.624639+05:30'
 published_at: '2026-12-19T05:00:21Z'
 tags:
 - benchmark
@@ -13,6 +13,7 @@ tags:
 - python
 - rag
 - reddit
+- workflows
 stars: 3631
 language: Python
 status: active
@@ -21,9 +22,9 @@ archived: false
 created_at: '2024-03-14T01:40:33Z'
 pushed_at: '2026-12-08T07:49:41Z'
 resource_id: github:ruc-nlpir/flashrag
-first_seen: '2026-12-19T10:57:38.321345+05:30'
-last_seen: '2026-12-19T10:57:38.321345+05:30'
-last_checked: '2026-12-19T10:57:38.321345+05:30'
+first_seen: '2026-12-19T19:51:46.624639+05:30'
+last_seen: '2026-12-19T19:51:46.624639+05:30'
+last_checked: '2026-12-19T19:51:46.624639+05:30'
 health_score: 100
 ---
 
@@ -31,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular Python toolkit specifically engineered to accelerate and streamline Efficient Retrieval-Augmented Generation (RAG) research.
-* Integrates standardized benchmarks and diverse pre-processed datasets to facilitate reproducible evaluation of RAG architectures.
-* Optimizes pipeline components for large language models and neural retrievers to reduce computational overhead during experimentation.
+* Provides an open-source Python toolkit designed specifically for efficient Retrieval-Augmented Generation (RAG) research and experimentation.
+* Includes standardized implementations for benchmarking various RAG pipelines, large language models, and external retrieval datasets.
+* Optimizes end-to-end RAG workflows to accelerate execution and facilitate scalable component evaluation.
 
 ## Why It Matters
 
@@ -43,7 +44,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: RUC-NLPIR
 - Stars: 3631
-- Forks: 335
+- Forks: 337
 - Language: Python
 - Topics: benchmark, datasets, large-language-models, retrieval-augmented-generation
 - Last Updated: 2026-12-19T05:00:21Z

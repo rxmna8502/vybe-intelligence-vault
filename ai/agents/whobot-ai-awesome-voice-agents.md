@@ -4,12 +4,11 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/whobot-ai/awesome-voice-agents
-collected_at: '2026-12-19T02:12:35.232661+05:30'
+collected_at: '2026-12-19T19:53:06.694866+05:30'
 published_at: '2026-12-18T16:11:27Z'
 tags:
 - agents
 - github-repo
-- hackernews
 - unknown
 stars: 80
 language: Unknown
@@ -19,9 +18,9 @@ archived: false
 created_at: '2025-11-03T02:20:30Z'
 pushed_at: '2026-11-01T03:16:27Z'
 resource_id: github:whobot-ai/awesome-voice-agents
-first_seen: '2026-12-19T02:12:35.232661+05:30'
-last_seen: '2026-12-19T02:12:35.232661+05:30'
-last_checked: '2026-12-19T02:12:35.232661+05:30'
+first_seen: '2026-12-19T19:53:06.694866+05:30'
+last_seen: '2026-12-19T19:53:06.694866+05:30'
+last_checked: '2026-12-19T19:53:06.694866+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of voice AI agent frameworks, software tools, and engineering best practices for building conversational voice interfaces.
-* Focuses on core pipeline components including Speech-to-Text (STT), Text-to-Speech (TTS), and Voice Activity Detection (VAD) technologies.
-* Encompasses advanced audio capabilities such as real-time chat, voice cloning, voice conversion, and automatic speech recognition.
+* Curated collection of open-source frameworks, tools, and best practices for developing real-time conversational voice AI agents.
+* Comprehensive categorization spanning core pipeline components including Speech-to-Text (STT), Text-to-Speech (TTS), and Voice Activity Detection (VAD).
+* Advanced audio capabilities indexing resources for voice cloning, voice conversion, and low-latency speech recognition.
 
 ## Why It Matters
 
@@ -41,7 +40,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: whobot-ai
 - Stars: 80
-- Forks: 139
+- Forks: 144
 - Language: Unknown
 - Topics: agents, realtime-chat, stt, tts, vad, voice-activity-detection, voice-agents, voice-assistant, voice-cloning, voice-conversion, voice-recognition, voice-synthesis
 - Last Updated: 2026-12-18T16:11:27Z

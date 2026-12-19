@@ -4,25 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/github/awesome-copilot
-collected_at: '2026-12-19T02:11:55.248730+05:30'
-published_at: '2026-12-18T20:36:56Z'
+collected_at: '2026-12-19T19:52:26.643914+05:30'
+published_at: '2026-12-19T12:06:23Z'
 tags:
 - agents
 - github-repo
 - javascript
-- scripts
 - workflows
-stars: 42255
+stars: 42270
 language: JavaScript
 status: active
 license: MIT
 archived: false
 created_at: '2025-06-11T16:57:39Z'
-pushed_at: '2026-12-18T03:41:00Z'
+pushed_at: '2026-12-18T22:41:49Z'
 resource_id: github:github/awesome-copilot
-first_seen: '2026-12-19T02:11:55.248730+05:30'
-last_seen: '2026-12-19T02:11:55.248730+05:30'
-last_checked: '2026-12-19T02:11:55.248730+05:30'
+first_seen: '2026-12-19T19:52:26.643914+05:30'
+last_seen: '2026-12-19T19:52:26.643914+05:30'
+last_checked: '2026-12-19T19:52:26.643914+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated community repository containing custom instructions, agents, skills, and configurations for GitHub Copilot.
-* Focuses on advanced prompt engineering, custom agent development, and workflow automation.
-* Serves as an open-source hub for extending GitHub Copilot's core capabilities using JavaScript-based implementations.
+* Aggregates community-contributed configurations, prompts, and instructions designed to extend GitHub Copilot's core functionality.
+* Provides frameworks and examples for defining custom AI agents, specialized skills, and advanced prompt engineering workflows.
+* Serves as a centralized repository for developers to share and integrate extensibility patterns for GitHub Copilot.
 
 ## Why It Matters
 
@@ -41,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: github
-- Stars: 42255
-- Forks: 5608
+- Stars: 42270
+- Forks: 5609
 - Language: JavaScript
 - Topics: agent-skills, agents, ai, awesome, custom-agents, github-copilot, hacktoberfest, prompt-engineering
-- Last Updated: 2026-12-18T20:36:56Z
+- Last Updated: 2026-12-19T12:06:23Z
 - License: MIT
 - Archived: No
 - Created At: 2025-06-11T16:57:39Z
-- Pushed At: 2026-12-18T03:41:00Z
+- Pushed At: 2026-12-18T22:41:49Z
 
 ## Possible Use Cases
 

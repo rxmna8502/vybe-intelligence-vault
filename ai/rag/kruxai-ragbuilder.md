@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/KruxAI/ragbuilder
-collected_at: '2026-12-19T02:11:40.166583+05:30'
+collected_at: '2026-12-19T19:52:11.668425+05:30'
 published_at: '2026-12-02T13:16:11Z'
 tags:
 - benchmark
 - github-repo
 - python
 - rag
-- workflows
 stars: 1544
 language: Python
 status: active
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-06-24T07:25:00Z'
 pushed_at: '2026-10-02T02:28:43Z'
 resource_id: github:kruxai/ragbuilder
-first_seen: '2026-12-19T02:11:40.166583+05:30'
-last_seen: '2026-12-19T02:11:40.166583+05:30'
-last_checked: '2026-12-19T02:11:40.166583+05:30'
+first_seen: '2026-12-19T19:52:11.668425+05:30'
+last_seen: '2026-12-19T19:52:11.668425+05:30'
+last_checked: '2026-12-19T19:52:11.668425+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Automates the generation and evaluation of production-ready Retrieval-Augmented Generation (RAG) pipelines across multiple framework configurations.
-* Supports comparative benchmarking of various embedding models, vector databases, chunking strategies, and LLMs to determine optimal setup performance.
-* Provides a modular Python toolkit for systematic experimentation and integration into LLM developer workflows.
+* Provides an automated toolkit for engineering, benchmarking, and deploying production-ready Retrieval-Augmented Generation (RAG) pipelines.
+* Facilitates systematic evaluation and optimization of varying RAG configurations, including chunking strategies, embedding models, and vector stores.
+* Implements a Python-based developer framework designed to streamline the transition from prototyping to performant, domain-specific GenAI architectures.
 
 ## Why It Matters
 

@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/amitshekhariitbhu/ai-agents-tutorial
-collected_at: '2026-12-19T02:12:10.191261+05:30'
+collected_at: '2026-12-19T19:52:41.659410+05:30'
 published_at: '2026-12-07T04:10:45Z'
 tags:
 - agents
@@ -17,11 +17,11 @@ status: active
 license: Apache-2.0
 archived: false
 created_at: '2026-07-02T04:58:22Z'
-pushed_at: '2026-12-17T02:11:03Z'
+pushed_at: '2026-12-19T02:06:36Z'
 resource_id: github:amitshekhariitbhu/ai-agents-tutorial
-first_seen: '2026-12-19T02:12:10.191261+05:30'
-last_seen: '2026-12-19T02:12:10.191261+05:30'
-last_checked: '2026-12-19T02:12:10.191261+05:30'
+first_seen: '2026-12-19T19:52:41.659410+05:30'
+last_seen: '2026-12-19T19:52:41.659410+05:30'
+last_checked: '2026-12-19T19:52:41.659410+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a progressive, step-by-step curriculum covering foundational concepts from basic function calling to complex agent loops.
-* Implements advanced architectural patterns including multi-agent systems and orchestration frameworks.
-* Focuses on rigorous harness engineering principles, specifically addressing agent evaluation and tool-calling mechanics.
+* Provides a progressive, step-by-step curriculum for building AI agents from scratch, starting with fundamental function calling and tool integration.
+* Explores advanced agentic architectures, covering iterative agent loops, multi-agent orchestration, and complex system coordination.
+* Includes specialized modules dedicated to harness engineering and rigorous agent evaluation methodologies.
 
 ## Why It Matters
 
@@ -48,7 +48,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 - License: Apache-2.0
 - Archived: No
 - Created At: 2026-07-02T04:58:22Z
-- Pushed At: 2026-12-17T02:11:03Z
+- Pushed At: 2026-12-19T02:06:36Z
 
 ## Possible Use Cases
 

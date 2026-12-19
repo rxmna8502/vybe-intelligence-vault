@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/pguso/rag-from-scratch
-collected_at: '2026-12-19T10:56:48.235735+05:30'
+collected_at: '2026-12-19T19:50:56.593393+05:30'
 published_at: '2026-12-18T12:26:26Z'
 tags:
 - agents
@@ -21,9 +21,9 @@ archived: false
 created_at: '2025-10-27T16:19:58Z'
 pushed_at: '2026-03-11T11:44:33Z'
 resource_id: github:pguso/rag-from-scratch
-first_seen: '2026-12-19T10:56:48.235735+05:30'
-last_seen: '2026-12-19T10:56:48.235735+05:30'
-last_checked: '2026-12-19T10:56:48.235735+05:30'
+first_seen: '2026-12-19T19:50:56.593393+05:30'
+last_seen: '2026-12-19T19:50:56.593393+05:30'
+last_checked: '2026-12-19T19:50:56.593393+05:30'
 health_score: 100
 ---
 
@@ -31,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a fully transparent Retrieval-Augmented Generation (RAG) pipeline from scratch in Node.js using `node-llama-cpp` to eliminate black-box abstractions.
-* Demonstrates core RAG mechanics including text embedding generation, vector search mathematics, context retrieval, and context-augmented generation with local LLMs.
-* Provides educational tooling for building AI agents and RAG chatbots entirely locally without relying on external cloud LLM APIs.
+* Implements a complete Retrieval-Augmented Generation (RAG) pipeline from scratch in Node.js using `node-llama-cpp` for fully local, transparent LLM execution without external black-box APIs.
+* Demonstrates core RAG mechanics including text chunking, generation of dense vector embeddings, and vector similarity search.
+* Combines retrieved context with local model generation to build functional AI agents and educational RAG chatbots.
 
 ## Why It Matters
 

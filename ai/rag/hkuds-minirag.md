@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/HKUDS/MiniRAG
-collected_at: '2026-12-19T10:57:08.302875+05:30'
+collected_at: '2026-12-19T19:51:16.657507+05:30'
 published_at: '2026-12-14T06:14:33Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2025-01-11T13:24:14Z'
 pushed_at: '2025-10-16T07:43:16Z'
 resource_id: github:hkuds/minirag
-first_seen: '2026-12-19T10:57:08.302875+05:30'
-last_seen: '2026-12-19T10:57:08.302875+05:30'
-last_checked: '2026-12-19T10:57:08.302875+05:30'
+first_seen: '2026-12-19T19:51:16.657507+05:30'
+last_seen: '2026-12-19T19:51:16.657507+05:30'
+last_checked: '2026-12-19T19:51:16.657507+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Introduces MiniRAG, a simplified Retrieval-Augmented Generation (RAG) framework optimized specifically for small-scale, open-source Language Models.
-* Streamlines standard RAG pipelines to reduce computational overhead and inference latency while maintaining competitive generation performance.
-* Integrates modular retrieval and generation components designed to mitigate hallucination and knowledge-boundary issues in resource-constrained LLMs.
+* Introduces a streamlined Retrieval-Augmented Generation (RAG) framework optimized for small and open-sourced language models.
+* Simplifies standard RAG architectures to minimize computational overhead while maintaining downstream generation quality.
+* Published as part of ACL 2026 research focusing on efficient deployment of LLMs for knowledge-intensive NLP tasks.
 
 ## Why It Matters
 

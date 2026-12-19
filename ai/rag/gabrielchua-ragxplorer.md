@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-19T10:57:08.293365+05:30'
+collected_at: '2026-12-19T19:51:16.635006+05:30'
 published_at: '2026-12-09T18:09:52Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-19T10:57:08.293365+05:30'
-last_seen: '2026-12-19T10:57:08.293365+05:30'
-last_checked: '2026-12-19T10:57:08.293365+05:30'
+first_seen: '2026-12-19T19:51:16.635006+05:30'
+last_seen: '2026-12-19T19:51:16.635006+05:30'
+last_checked: '2026-12-19T19:51:16.635006+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides interactive visualization of Retrieval-Augmented Generation (RAG) vector spaces using Streamlit and Jupyter Notebooks.
-* Enables semantic mapping and inspection of document embeddings and retrieval results to evaluate RAG pipeline performance.
-* Utilizes dimensionality reduction techniques to graphically represent high-dimensional vector embeddings in two or three dimensions.
+* Provides an interactive Streamlit-based web interface to visually inspect and analyze Retrieval-Augmented Generation (RAG) vector spaces.
+* Utilizes dimensionality reduction techniques (e.g., UMAP, t-SNE) to plot embeddings of documents and user queries in a 2D/3D scatter plot.
+* Evaluates retrieval performance by mapping semantic proximity between query embeddings and retrieved chunks to diagnose relevance and context drift.
 
 ## Why It Matters
 

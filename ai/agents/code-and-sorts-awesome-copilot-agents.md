@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Code-and-Sorts/awesome-copilot-agents
-collected_at: '2026-12-19T02:12:00.264538+05:30'
+collected_at: '2026-12-19T19:52:31.745528+05:30'
 published_at: '2026-12-17T11:43:58Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-04-19T17:37:01Z'
 pushed_at: '2026-04-29T06:42:59Z'
 resource_id: github:code-and-sorts/awesome-copilot-agents
-first_seen: '2026-12-19T02:12:00.264538+05:30'
-last_seen: '2026-12-19T02:12:00.264538+05:30'
-last_checked: '2026-12-19T02:12:00.264538+05:30'
+first_seen: '2026-12-19T19:52:31.745528+05:30'
+last_seen: '2026-12-19T19:52:31.745528+05:30'
+last_checked: '2026-12-19T19:52:31.745528+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of GitHub Copilot configurations including custom instructions, prompt engineering patterns, and agent markdown files.
-* Integrates Model Context Protocol (MCP) servers and specialized agent skills to extend GitHub Copilot Chat functionality.
-* Provides extensible developer resources optimized for VS Code Copilot Chat and autonomous AI coding workflows.
+* Curated resource repository dedicated to enhancing GitHub Copilot through custom instructions, prompts, and agent markdown files.
+* Supports advanced AI agent configurations including custom agent definitions, skills, and prompt engineering strategies for VS Code Copilot Chat.
+* Incorporates Model Context Protocol (MCP) implementations to extend the context and capabilities of GitHub Copilot workflows.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: Code-and-Sorts
 - Stars: 607
-- Forks: 114
+- Forks: 115
 - Language: TypeScript
 - Topics: agent-skills, ai-agents, awesome, awesome-list, copilot-instructions, copilot-prompting, custom-agents, github-copilot, mcp, prompt-engineering, vscode-copilot-chat
 - Last Updated: 2026-12-17T11:43:58Z
