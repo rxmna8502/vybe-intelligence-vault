@@ -9,23 +9,23 @@ WebGL/WebGPU and 3D creative design elevate traditional UI pages into wow-worthy
 ## Top Matched Resources
 
 - [ektogamat/r3f-webgpu-starter](https://github.com/ektogamat/r3f-webgpu-starter) (tool - USEFUL Tier)
-- [playcanvas/engine](https://github.com/playcanvas/engine) (tool - USEFUL Tier)
-- [hjlld/LearningWebGPU](https://github.com/hjlld/learningwebgpu) (tutorial - USEFUL Tier)
-- [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia) (framework - USEFUL Tier)
-- [mrdoob/three.js](https://github.com/mrdoob/three.js) (framework - USEFUL Tier)
-- [spite/Wagner](https://github.com/spite/wagner) (tool - USEFUL Tier)
-- [luosijie/threejs-examples](https://github.com/luosijie/threejs-examples) (tool - USEFUL Tier)
 - [pixiv/three-vrm](https://github.com/pixiv/three-vrm) (tool - USEFUL Tier)
+- [mrdoob/three.js](https://github.com/mrdoob/three.js) (framework - USEFUL Tier)
+- [luosijie/threejs-examples](https://github.com/luosijie/threejs-examples) (tool - USEFUL Tier)
+- [spite/Wagner](https://github.com/spite/wagner) (tool - USEFUL Tier)
+- [pmndrs/react-three-next](https://github.com/pmndrs/react-three-next) (tool - USEFUL Tier)
+- [juniorxsound/R3F.Multiplayer](https://github.com/juniorxsound/r3f.multiplayer) (template - USEFUL Tier)
+- [whoisryosuke/r3f-next-starter](https://github.com/whoisryosuke/r3f-next-starter) (template - USEFUL Tier)
 
 ## Best GitHub Repositories
 
 https://github.com/mrdoob/three.js (Three.js)
 https://github.com/pmndrs/react-three-fiber (React Three Fiber)
 - [ektogamat/r3f-webgpu-starter](https://github.com/ektogamat/r3f-webgpu-starter)
-- [playcanvas/engine](https://github.com/playcanvas/engine)
-- [hjlld/LearningWebGPU](https://github.com/hjlld/learningwebgpu)
-- [patriciogonzalezvivo/lygia](https://github.com/patriciogonzalezvivo/lygia)
+- [pixiv/three-vrm](https://github.com/pixiv/three-vrm)
+- [luosijie/threejs-examples](https://github.com/luosijie/threejs-examples)
 - [spite/Wagner](https://github.com/spite/wagner)
+- [pmndrs/react-three-next](https://github.com/pmndrs/react-three-next)
 
 ## Best Learning Resources
 
@@ -43,4 +43,4 @@ https://github.com/pmndrs/react-three-fiber (React Three Fiber)
 
 ---
 
-*Last updated: 2026-12-19 20:08 IST*
+*Last updated: 2026-12-20 01:46 IST*

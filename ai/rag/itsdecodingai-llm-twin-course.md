@@ -4,10 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/itsdecodingai/llm-twin-course
-collected_at: '2026-12-19T19:51:36.691800+05:30'
+collected_at: '2026-12-20T01:28:48.076545+05:30'
 published_at: '2026-12-17T06:43:47Z'
 tags:
 - github-repo
+- hackernews
 - python
 - rag
 stars: 4426
@@ -18,9 +19,9 @@ archived: false
 created_at: '2024-03-08T09:21:28Z'
 pushed_at: '2026-04-20T10:53:45Z'
 resource_id: github:itsdecodingai/llm-twin-course
-first_seen: '2026-12-19T19:51:36.691800+05:30'
-last_seen: '2026-12-19T19:51:36.691800+05:30'
-last_checked: '2026-12-19T19:51:36.691800+05:30'
+first_seen: '2026-12-20T01:28:48.076545+05:30'
+last_seen: '2026-12-20T01:28:48.076545+05:30'
+last_checked: '2026-12-20T01:28:48.076545+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an end-to-end LLM and RAG system architecture utilizing MLOps best practices across 12 hands-on Python lessons.
-* Integrates distributed data processing and vector search pipelines using Bytewax and Qdrant for real-time embedding generation and retrieval.
-* Leverages production-grade infrastructure tools including Docker, Pulumi for Infrastructure-as-Code, Qwak, and Comet ML for model deployment and experiment tracking on AWS.
+* Implements an end-to-end production-ready LLM and RAG system architecture emphasizing MLOps and LLMOps best practices.
+* Integrates a comprehensive Python technology stack including Bytewax for data streaming, Qdrant for vector search, and Pulumi for infrastructure-as-code on AWS.
+* Structures the curriculum around 12 hands-on machine learning engineering lessons focused on scalable generative AI system design and deployment.
 
 ## Why It Matters
 

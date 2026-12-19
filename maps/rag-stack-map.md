@@ -10,11 +10,11 @@ Semantic search, vector embeddings, chunking strategies, reranking, hybrid searc
 Qdrant, Pinecone, Milvus, pgvector, llamaindex, LangChain.
 
 ## Recommended Resources from the Vault
-*   [AI Models Can Provably Hide Arbitrary Capabilities](https://arxiv.org/abs/2610.13928)
-*   [Procedural Graphs: Self-Evolving Execution Structures for LLM Agents](https://arxiv.org/abs/2609.09153)
-*   [Predictive Uncertainty for Neural CAE Surrogates](https://arxiv.org/abs/2609.25430)
-*   [CoMNO: Commutator Memory Neural Operators for Long-Horizon PDE Prediction](https://arxiv.org/abs/2611.32274)
-*   [FMMVCC: Fuzzy Mamba-based Multi-View Contrastive Clustering for Univariate Time Series](https://arxiv.org/abs/2607.07258)
+*   [A context-adaptive policy framework for robust and reactive robotic manipulation via uncertainty-aware imitation learning](https://arxiv.org/abs/2410.24035)
+*   [Evaluating LLM Personalization via Semantic Constraint Verification](https://arxiv.org/abs/2606.16368)
+*   [Uncertainty-aware reinforcement learning for chemical language models](https://arxiv.org/abs/2606.24990)
+*   [Cluster Aggregated GAN (CAG): A Cluster-Based Hybrid Model for Appliance Pattern Generation](https://arxiv.org/abs/2512.22287)
+*   [Transferable knowledge graphs with executable learned operators for algorithm design](https://arxiv.org/abs/2603.27922)
 
 ## Project Ideas
 *   PDF QA script that processes papers and saves vector embeddings to pgvector.

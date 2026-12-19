@@ -4,15 +4,15 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ludo-technologies/python-best-practices
-collected_at: '2026-12-19T10:59:08.217038+05:30'
-published_at: '2026-12-16T03:35:40Z'
+collected_at: '2026-12-20T01:30:28.174602+05:30'
+published_at: '2026-12-19T19:03:16Z'
 tags:
 - agents
 - github-repo
 - hackernews
 - unknown
 - workflows
-stars: 46
+stars: 47
 language: Unknown
 status: active
 license: MIT
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-01-27T17:41:32Z'
 pushed_at: '2026-10-21T02:21:17Z'
 resource_id: github:ludo-technologies/python-best-practices
-first_seen: '2026-12-19T10:59:08.217038+05:30'
-last_seen: '2026-12-19T10:59:08.217038+05:30'
-last_checked: '2026-12-19T10:59:08.217038+05:30'
+first_seen: '2026-12-20T01:30:28.174602+05:30'
+last_seen: '2026-12-20T01:30:28.174602+05:30'
+last_checked: '2026-12-20T01:30:28.174602+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides standardized Python coding guidelines and best practices specifically engineered for AI coding agents.
-* Focuses on maintaining clean, maintainable, and idiomatic Python code generation across automated development workflows.
-* Acts as a structured skill module to enhance the contextual awareness and output quality of AI models writing Python.
+* Provides a curated set of Python coding standards, design patterns, and architectural guidelines specifically formatted as a skill set for AI coding agents.
+* Enforces deterministic code generation, type hinting, and robust error-handling paradigms to minimize hallucinations and syntax drift in LLM-generated Python code.
+* Aligns AI-driven refactoring and generation workflows with modern Python ecosystem standards, including dependency management and PEP compliance.
 
 ## Why It Matters
 
@@ -41,11 +41,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: ludo-technologies
-- Stars: 46
-- Forks: 6
+- Stars: 47
+- Forks: 7
 - Language: Unknown
 - Topics: python, skills
-- Last Updated: 2026-12-16T03:35:40Z
+- Last Updated: 2026-12-19T19:03:16Z
 - License: MIT
 - Archived: No
 - Created At: 2026-01-27T17:41:32Z

@@ -4,23 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/agent0ai/agent-zero
-collected_at: '2026-12-18T02:18:19.570694+05:30'
-published_at: '2026-12-17T20:42:55Z'
+collected_at: '2026-12-20T01:31:18.220354+05:30'
+published_at: '2026-12-19T19:09:31Z'
 tags:
 - agents
 - github-repo
 - python
-stars: 20170
+- workflows
+stars: 20188
 language: Python
 status: active
 license: NOASSERTION
 archived: false
 created_at: '2024-06-10T09:10:45Z'
-pushed_at: '2026-12-17T17:11:52Z'
+pushed_at: '2026-12-18T13:37:42Z'
 resource_id: github:agent0ai/agent-zero
-first_seen: '2026-12-18T02:18:19.570694+05:30'
-last_seen: '2026-12-18T02:18:19.570694+05:30'
-last_checked: '2026-12-18T02:18:19.570694+05:30'
+first_seen: '2026-12-20T01:31:18.220354+05:30'
+last_seen: '2026-12-20T01:31:18.220354+05:30'
+last_checked: '2026-12-20T01:31:18.220354+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an autonomous AI agent framework designed for deep execution capabilities, including direct interaction with local Linux environments and system tools.
-* Features a modular architecture supporting dynamic code generation, multi-agent collaboration, and real-time execution feedback loops.
-* Integrates extensible toolsets for system administration, web navigation, and programmable problem-solving directly within the host infrastructure.
+* Implements a modular, autonomous AI agent framework designed for dynamic task execution and multi-agent collaboration in Python.
+* Integrates native Linux environment control, allowing the agent to interact directly with the operating system, execute commands, and manage files.
+* Features advanced contextual reasoning and persistent memory loops to adapt and self-correct during complex, long-running operational workflows.
 
 ## Why It Matters
 
@@ -39,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: agent0ai
-- Stars: 20170
-- Forks: 3929
+- Stars: 20188
+- Forks: 3932
 - Language: Python
 - Topics: agent, ai, assistant, autonomous, linux, zero
-- Last Updated: 2026-12-17T20:42:55Z
+- Last Updated: 2026-12-19T19:09:31Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-06-10T09:10:45Z
-- Pushed At: 2026-12-17T17:11:52Z
+- Pushed At: 2026-12-18T13:37:42Z
 
 ## Possible Use Cases
 

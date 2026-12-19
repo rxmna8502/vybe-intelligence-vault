@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/secret-mars/loop-starter-kit
-collected_at: '2026-12-18T02:18:19.532321+05:30'
+collected_at: '2026-12-20T01:31:18.197935+05:30'
 published_at: '2026-04-15T18:57:02Z'
 tags:
 - agents
@@ -18,9 +18,9 @@ archived: false
 created_at: '2026-02-20T00:25:20Z'
 pushed_at: '2026-11-23T10:29:15Z'
 resource_id: github:secret-mars/loop-starter-kit
-first_seen: '2026-12-18T02:18:19.532321+05:30'
-last_seen: '2026-12-18T02:18:19.532321+05:30'
-last_checked: '2026-12-18T02:18:19.532321+05:30'
+first_seen: '2026-12-20T01:31:18.197935+05:30'
+last_seen: '2026-12-20T01:31:18.197935+05:30'
+last_checked: '2026-12-20T01:31:18.197935+05:30'
 health_score: 100
 ---
 
@@ -28,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a fork-ready, 10-phase perpetual execution cycle designed for autonomous agents within the AIBTC ecosystem.
-* Incorporates a self-updating prompt architecture refined through over 166 production-grade operational cycles.
-* Provides a standardized template optimized for continuous, unattended agent state management and decision-making loops.
+* Implements a fork-ready autonomous agent loop template for the AIBTC ecosystem, structured around a deterministic 10-phase perpetual execution cycle.
+* Features a self-updating prompt architecture that dynamically refines agent behavior and state based on runtime execution feedback.
+* Hardened through 166+ production-grade cycles to ensure reliable, long-running agent persistence and state management.
 
 ## Why It Matters
 

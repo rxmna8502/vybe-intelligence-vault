@@ -11,10 +11,10 @@ React, TailwindCSS, shadcn/ui, Vercel AI SDK.
 
 ## Recommended Resources from the Vault
 *   [LMS Software for Learning Businesses | LearnWorlds](https://www.learnworlds.com/?utm_source=lwsites&utm_medium=hean tech&utm_content=lwfooter&utm_campaign=lwsites)
-*   [Troubleshoot video removals - YouTube Help](https://support.google.com/youtube/answer/6395024)
-*   [Getting started | CHI@Edge](https://chameleoncloud.gitbook.io/chi-edge/getting-started)
 *   [Privacy Practices & Protections - Google Safety Center](https://safety.google/principles)
-*   [Home | Cornell Research Services](https://researchservices.cornell.edu/)
+*   [Getting started | CHI@Edge](https://chameleoncloud.gitbook.io/chi-edge/getting-started)
+*   [GitHub - algolia/firestore-algolia-search at 36c6ebd00e6a2b43cdc6103ee2f54a5a0d8c56fe · GitHub](https://github.com/algolia/firestore-algolia-search/tree/36c6ebd00e6a2b43cdc6103ee2f54a5a0d8c56fe)
+*   [CORDIS | European Commission](https://cordis.europa.eu)
 
 ## Project Ideas
 *   AI chat assistant with smooth message bubbles and streaming text rendering.

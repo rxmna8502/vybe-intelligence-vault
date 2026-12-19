@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/SecurityClaw/SecurityClaw
-collected_at: '2026-12-19T19:51:56.711150+05:30'
+collected_at: '2026-12-20T01:29:08.147782+05:30'
 published_at: '2026-12-17T22:46:06Z'
 tags:
 - agents
@@ -12,6 +12,7 @@ tags:
 - python
 - rag
 - scripts
+- workflows
 stars: 281
 language: Python
 status: active
@@ -20,9 +21,9 @@ archived: false
 created_at: '2026-03-03T04:38:03Z'
 pushed_at: '2026-10-19T15:39:16Z'
 resource_id: github:securityclaw/securityclaw
-first_seen: '2026-12-19T19:51:56.711150+05:30'
-last_seen: '2026-12-19T19:51:56.711150+05:30'
-last_checked: '2026-12-19T19:51:56.711150+05:30'
+first_seen: '2026-12-20T01:29:08.147782+05:30'
+last_seen: '2026-12-20T01:29:08.147782+05:30'
+last_checked: '2026-12-20T01:29:08.147782+05:30'
 health_score: 100
 ---
 
@@ -30,9 +31,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a modular, skill-based autonomous SOC agent architecture designed for real-time security monitoring across OpenSearch and Elasticsearch data sources.
-* Utilizes Retrieval-Augmented Generation (RAG) to construct behavioral memory for context-aware historical analysis and threat hunting.
-* Leverages Large Language Models (LLMs) to perform automated validation and triage of real-time operational anomalies.
+* Implements a modular, skill-based autonomous SOC agent architecture designed to ingest and monitor telemetry from OpenSearch and Elasticsearch.
+* Utilizes Retrieval-Augmented Generation (RAG) to maintain behavioral memory for contextualizing operational data and threat patterns.
+* Leverages Large Language Models (LLMs) to perform real-time anomaly validation, threat detection, and automated hunting workflows.
 
 ## Why It Matters
 
@@ -42,7 +43,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: SecurityClaw
 - Stars: 281
-- Forks: 30
+- Forks: 31
 - Language: Python
 - Topics: ai-agents, ai-security, anomaly-detection, autonomous-agents, cybersecurity, llm, opensearch, rag, retrieval-augmented-generation, security-operations-center, soc, soc-automation, threat-detection, threat-hunting
 - Last Updated: 2026-12-17T22:46:06Z

@@ -10,10 +10,10 @@ Quantization, inference optimization, model evaluations, security guardrails.
 Langfuse, Ollama, llama.cpp, vLLM, Phoenix.
 
 ## Recommended Resources from the Vault
-*   [Design Tech - Cornell University](https://designtech.cornell.edu/design-tech)
-*   [Sanjeev Arora](https://www.cs.princeton.edu/~arora)
-*   [Google - YouTube](https://www.youtube.com/user/Google)
+*   [[2106.09685] LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)
 *   [Pinecone - YouTube](https://www.youtube.com/@pinecone-io)
+*   [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)
+*   [The Linux Kernel documentation — The Linux Kernel documentation](https://docs.kernel.org/)
 *   [Newly identified barrier cells seal off choroid plexus from CSF, rest of brain | The Transmitter: Neuroscience News and](https://www.thetransmitter.org/choroid-plexus/newly-identified-barrier-cells-seal-off-choroid-plexus-from-csf-rest-of-brain/)
 
 ## Project Ideas

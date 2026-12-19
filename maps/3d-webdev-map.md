@@ -10,11 +10,11 @@ Scene graphs, camera constraints, shaders, layout grids, animations.
 Three.js, React Three Fiber (R3F), GSAP, WebGPU, Spline.
 
 ## Recommended Resources from the Vault
-*   [Listen to WasmAssembly podcast | Deezer](https://www.deezer.com/show/1000884501)
 *   [Static Asset Handling | Vite](https://vite.dev/guide/assets.html#importing-asset-as-url)
-*   [idflood/ThreeNodes.js](https://github.com/idflood/threenodes.js)
-*   [playcanvas/engine](https://github.com/playcanvas/engine)
-*   [szebniok/tree-sitter-wgsl](https://github.com/szebniok/tree-sitter-wgsl)
+*   [Listen to WasmAssembly podcast | Deezer](https://www.deezer.com/show/1000884501)
+*   [ykob/sketch-threejs](https://github.com/ykob/sketch-threejs)
+*   [wechat-miniprogram/threejs-miniprogram](https://github.com/wechat-miniprogram/threejs-miniprogram)
+*   [xiao149/ThreeJsDemo](https://github.com/xiao149/threejsdemo)
 
 ## Project Ideas
 *   Interactive 3D landing landing page using React Three Fiber and GSAP.

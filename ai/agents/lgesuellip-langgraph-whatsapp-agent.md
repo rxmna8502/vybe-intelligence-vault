@@ -4,12 +4,13 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/lgesuellip/langgraph-whatsapp-agent
-collected_at: '2026-12-19T11:00:23.336297+05:30'
+collected_at: '2026-12-20T01:31:43.215147+05:30'
 published_at: '2026-11-18T09:49:18Z'
 tags:
 - agents
 - github-repo
 - python
+- workflows
 stars: 243
 language: Python
 status: active
@@ -18,9 +19,9 @@ archived: false
 created_at: '2025-04-11T15:05:10Z'
 pushed_at: '2025-06-10T19:14:06Z'
 resource_id: github:lgesuellip/langgraph-whatsapp-agent
-first_seen: '2026-12-19T11:00:23.336297+05:30'
-last_seen: '2026-12-19T11:00:23.336297+05:30'
-last_checked: '2026-12-19T11:00:23.336297+05:30'
+first_seen: '2026-12-20T01:31:43.215147+05:30'
+last_seen: '2026-12-20T01:31:43.215147+05:30'
+last_checked: '2026-12-20T01:31:43.215147+05:30'
 health_score: 100
 ---
 
@@ -28,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a stateful WhatsApp agent template utilizing LangGraph for complex graph-based execution flows and Twilio for messaging integration.
-* Supports multimodal input processing, enabling the agent to ingest and analyze both text and image payloads from users.
-* Integrates with the Model Context Protocol (MCP) and is engineered for deployment natively on the LangGraph Platform.
+* Implements a WhatsApp agent template using LangGraph, Twilio, and the LangGraph Platform for stateful graph-based execution.
+* Processes incoming multimodal user inputs, including both text messages and images, within the agent workflow.
+* Integrates with the Model Context Protocol (MCP) to extend agent capabilities and external tool interoperability.
 
 ## Why It Matters
 

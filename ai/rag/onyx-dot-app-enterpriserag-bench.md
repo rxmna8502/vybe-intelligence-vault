@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/onyx-dot-app/EnterpriseRAG-Bench
-collected_at: '2026-12-19T19:51:51.648147+05:30'
+collected_at: '2026-12-20T01:29:03.126582+05:30'
 published_at: '2026-12-18T08:08:16Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2026-02-19T02:48:25Z'
 pushed_at: '2026-09-03T23:20:07Z'
 resource_id: github:onyx-dot-app/enterpriserag-bench
-first_seen: '2026-12-19T19:51:51.648147+05:30'
-last_seen: '2026-12-19T19:51:51.648147+05:30'
-last_checked: '2026-12-19T19:51:51.648147+05:30'
+first_seen: '2026-12-20T01:29:03.126582+05:30'
+last_seen: '2026-12-20T01:29:03.126582+05:30'
+last_checked: '2026-12-20T01:29:03.126582+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,7 @@ health_score: 100
 
 ## Summary
 
-* Provides a specialized dataset and evaluation benchmark specifically engineered for assessing Retrieval-Augmented Generation (RAG) performance on internal enterprise documents and knowledge bases.
-* Evaluates end-to-end enterprise search, information retrieval, and generative AI pipelines using both synthetic data generation and curated question-answering scenarios.
-* Focuses on semantic search accuracy and LLM evaluation metrics tailored to complex, multi-format organizational data stores.
+* Provides a specialized evaluation benchmark and dataset specifically designed for Retrieval-Augmented Generation (RAG) performance on internal
 
 ## Why It Matters
 

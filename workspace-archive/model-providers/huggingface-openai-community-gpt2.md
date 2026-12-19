@@ -32,7 +32,7 @@ selection_reason:
 
 ## Summary
 
-Trending Hugging Face model: openai-community/gpt2 (Likes: 3806, Downloads: 29393240)
+Trending Hugging Face model: openai-community/gpt2 (Likes: 3807, Downloads: 29393240)
 
 ## Use Cases
 

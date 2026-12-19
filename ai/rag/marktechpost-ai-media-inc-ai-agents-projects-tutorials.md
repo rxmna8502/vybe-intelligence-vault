@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/MARKTECHPOST-AI-MEDIA-INC/AI-Agents-Projects-Tutorials
-collected_at: '2026-12-19T19:52:36.698639+05:30'
+collected_at: '2026-12-20T01:29:48.151748+05:30'
 published_at: '2026-12-19T09:31:52Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-05-15T09:00:54Z'
 pushed_at: '2026-11-06T23:04:28Z'
 resource_id: github:marktechpost-ai-media-inc/ai-agents-projects-tutorials
-first_seen: '2026-12-19T19:52:36.698639+05:30'
-last_seen: '2026-12-19T19:52:36.698639+05:30'
-last_checked: '2026-12-19T19:52:36.698639+05:30'
+first_seen: '2026-12-20T01:29:48.151748+05:30'
+last_seen: '2026-12-20T01:29:48.151748+05:30'
+last_checked: '2026-12-20T01:29:48.151748+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements multi-agent architectural paradigms featuring decoupled reasoning loops, persistent memory systems, and dynamic task planning capabilities.
-* Provides executable Jupyter Notebook tutorials demonstrating advanced agentic workflows, including agent skills integration and autonomous agentic coding.
-* Demonstrates implementation patterns for agentic Retrieval-Augmented Generation (RAG) and complex pipeline orchestration frameworks.
+* Implements multi-agent orchestration frameworks focusing on collaborative problem-solving architectures and autonomous reasoning loops.
+* Features advanced agentic Retrieval-Augmented Generation (RAG) pipelines utilizing dynamic planning and specialized tool-use capabilities.
+* Provides executable Jupyter Notebook tutorials demonstrating persistent memory management and programmatic agentic coding workflows.
 
 ## Why It Matters
 

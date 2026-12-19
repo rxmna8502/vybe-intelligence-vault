@@ -15,13 +15,14 @@ tags:
 - anthropic
 - hackernews
 - openai
-status: active
+status: inactive
 resource_id: hackernews:former-employees-say-openai-and-anthropic-prioriti
 first_seen: '2026-12-19T19:50:05.484863+05:30'
 last_seen: '2026-12-19T19:50:05.484863+05:30'
 last_checked: '2026-12-19T19:50:05.484863+05:30'
 health_score: 100
 ---
+
 
 # Former employees say OpenAI and Anthropic prioritized winning over safety
 

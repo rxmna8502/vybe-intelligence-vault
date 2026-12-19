@@ -4,14 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/IAAR-Shanghai/CRUD_RAG
-collected_at: '2026-12-19T19:51:56.663985+05:30'
+collected_at: '2026-12-20T01:29:08.182652+05:30'
 published_at: '2026-12-18T06:57:11Z'
 tags:
 - benchmark
 - github-repo
 - python
 - rag
-- workflows
 stars: 423
 language: Python
 status: active
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-01-26T08:37:25Z'
 pushed_at: '2025-05-20T08:38:28Z'
 resource_id: github:iaar-shanghai/crud_rag
-first_seen: '2026-12-19T19:51:56.663985+05:30'
-last_seen: '2026-12-19T19:51:56.663985+05:30'
-last_checked: '2026-12-19T19:51:56.663985+05:30'
+first_seen: '2026-12-20T01:29:08.182652+05:30'
+last_seen: '2026-12-20T01:29:08.182652+05:30'
+last_checked: '2026-12-20T01:29:08.182652+05:30'
 health_score: 100
 ---
 
@@ -30,8 +29,8 @@ health_score: 100
 ## Summary
 
 * Introduces CRUD-RAG, a comprehensive Chinese benchmark specifically designed to evaluate Retrieval-Augmented Generation (RAG) capabilities across Large Language Models.
-* Evaluates foundational LLM behaviors spanning Create, Read, Update, and Delete operations within retrieval-augmented workflows.
-* Implements standardized Python-based evaluation pipelines to measure generation robustness, factual accuracy, and knowledge-editing capabilities under retrieval constraints.
+* Assesses core data operations (Create, Read, Update, Delete) within retrieval-augmented generation pipelines to measure robustness against dynamic knowledge modifications.
+* Implements structured Python evaluation frameworks to benchmark LLM performance on complex, multi-step knowledge retrieval and synthesis tasks.
 
 ## Why It Matters
 

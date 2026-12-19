@@ -4,8 +4,8 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/NirDiamant/GenAI_Agents
-collected_at: '2026-12-19T19:52:36.662456+05:30'
-published_at: '2026-12-19T14:20:21Z'
+collected_at: '2026-12-20T01:29:48.081095+05:30'
+published_at: '2026-12-19T19:55:57Z'
 tags:
 - agents
 - github-repo
@@ -14,7 +14,7 @@ tags:
 - openai
 - rag
 - workflows
-stars: 25310
+stars: 25311
 language: Jupyter Notebook
 status: active
 license: NOASSERTION
@@ -22,9 +22,9 @@ archived: false
 created_at: '2024-09-09T20:10:19Z'
 pushed_at: '2026-11-24T09:20:28Z'
 resource_id: github:nirdiamant/genai_agents
-first_seen: '2026-12-19T19:52:36.662456+05:30'
-last_seen: '2026-12-19T19:52:36.662456+05:30'
-last_checked: '2026-12-19T19:52:36.662456+05:30'
+first_seen: '2026-12-20T01:29:48.081095+05:30'
+last_seen: '2026-12-20T01:29:48.081095+05:30'
+last_checked: '2026-12-20T01:29:48.081095+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides over 50 programmatic tutorials and implementations covering generative AI agent architectures, ranging from basic conversational models to advanced multi-agent systems.
-* Implements core orchestration frameworks like LangChain and LangGraph to build complex agentic workflows, autonomous execution loops, and Retrieval-Augmented Generation (RAG) pipelines.
-* Features modular Python codebases utilizing Jupyter Notebooks to demonstrate state-of-the-art machine learning patterns for model integration, tool use, and multi-agent coordination.
+* Provides over 50 programmatic tutorials and implementations covering architectures from basic conversational bots to advanced multi-agent systems.
+* Utilizes core frameworks such as LangChain, LangGraph, and OpenAI APIs to implement modular generative AI workflows.
+* Implements complex agentic design patterns including Retrieval-Augmented Generation (RAG), autonomous execution loops, and Model Context Protocol (MCP) integrations.
 
 ## Why It Matters
 
@@ -43,11 +43,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: NirDiamant
-- Stars: 25310
+- Stars: 25311
 - Forks: 4235
 - Language: Jupyter Notebook
 - Topics: agentic-ai, agents, ai, ai-agents, autonomous-agents, genai, generative-ai, langchain, langgraph, llm, llms, machine-learning, mcp, multi-agent, multi-agent-systems, openai, python, rag, tutorials
-- Last Updated: 2026-12-19T14:20:21Z
+- Last Updated: 2026-12-19T19:55:57Z
 - License: NOASSERTION
 - Archived: No
 - Created At: 2024-09-09T20:10:19Z

@@ -4,13 +4,13 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/aws-samples/amazon-bedrock-samples
-collected_at: '2026-12-19T19:51:26.858078+05:30'
+collected_at: '2026-12-20T01:28:38.235059+05:30'
 published_at: '2026-12-13T09:21:33Z'
 tags:
-- benchmark
 - github-repo
 - jupyter notebook
 - rag
+- workflows
 stars: 1546
 language: Jupyter Notebook
 status: active
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-07-05T18:23:34Z'
 pushed_at: '2026-12-18T18:46:38Z'
 resource_id: github:aws-samples/amazon-bedrock-samples
-first_seen: '2026-12-19T19:51:26.858078+05:30'
-last_seen: '2026-12-19T19:51:26.858078+05:30'
-last_checked: '2026-12-19T19:51:26.858078+05:30'
+first_seen: '2026-12-20T01:28:38.235059+05:30'
+last_seen: '2026-12-20T01:28:38.235059+05:30'
+last_checked: '2026-12-20T01:28:38.235059+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Provides implementation examples and architectural patterns for integrating all foundational models available within the Amazon Bedrock service.
-* Features end-to-end Jupyter Notebook implementations for Retrieval-Augmented Generation (RAG), embedding generation, and custom model evaluations.
-* Demonstrates native integrations with orchestration frameworks like LangChain alongside native AWS knowledge base components.
+* Provides comprehensive Jupyter Notebook implementations and code examples for integrating and utilizing Amazon Bedrock foundational models.
+* Demonstrates advanced generative AI workflows including Retrieval-Augmented Generation (RAG), vector embeddings, and knowledge base configurations.
+* Integrates orchestration frameworks like LangChain with various LLMs (such as Amazon Titan) for production-ready AWS applications.
 
 ## Why It Matters
 

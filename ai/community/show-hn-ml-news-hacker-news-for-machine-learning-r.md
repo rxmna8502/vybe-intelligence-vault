@@ -13,13 +13,14 @@ collected_at: '2026-12-19T19:50:06.569624+05:30'
 tags:
 - hackernews
 - machine learning
-status: active
+status: inactive
 resource_id: hackernews:show-hn-ml-news-hacker-news-for-machine-learning-r
 first_seen: '2026-12-19T19:50:06.569624+05:30'
 last_seen: '2026-12-19T19:50:06.569624+05:30'
 last_checked: '2026-12-19T19:50:06.569624+05:30'
 health_score: 100
 ---
+
 
 # Show HN: ML News – Hacker News for machine learning related content
 

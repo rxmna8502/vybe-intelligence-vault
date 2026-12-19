@@ -14,13 +14,14 @@ tags:
 - anthropic
 - hackernews
 - reddit
-status: active
+status: inactive
 resource_id: hackernews:three-bugs-in-anthropic-s-verified-rattle-parser
 first_seen: '2026-12-19T10:55:53.265015+05:30'
 last_seen: '2026-12-19T19:50:05.988273+05:30'
 last_checked: '2026-12-19T19:50:05.988273+05:30'
 health_score: 100
 ---
+
 
 # Three bugs in Anthropic's verified Rattle parser
 

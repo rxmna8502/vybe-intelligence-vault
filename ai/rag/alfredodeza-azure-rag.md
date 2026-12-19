@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/alfredodeza/azure-rag
-collected_at: '2026-12-19T19:51:21.603016+05:30'
+collected_at: '2026-12-20T01:28:33.060840+05:30'
 published_at: '2026-11-03T07:39:56Z'
 tags:
 - github-repo
@@ -19,9 +19,9 @@ archived: false
 created_at: '2023-12-26T16:03:29Z'
 pushed_at: '2024-01-03T12:16:36Z'
 resource_id: github:alfredodeza/azure-rag
-first_seen: '2026-12-19T19:51:21.603016+05:30'
-last_seen: '2026-12-19T19:51:21.603016+05:30'
-last_checked: '2026-12-19T19:51:21.603016+05:30'
+first_seen: '2026-12-20T01:28:33.060840+05:30'
+last_seen: '2026-12-20T01:28:33.060840+05:30'
+last_checked: '2026-12-20T01:28:33.060840+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a Retrieval-Augmented Generation (RAG) pipeline utilizing Azure services within a Python-based architecture.
-* Integrates vector search mechanisms to ground large language model responses with external corpus data retrieved from Azure storage backends.
-* Provides a foundational template for deploying context-aware generative AI workflows directly onto the Azure cloud ecosystem.
+* Implements a Retrieval-Augmented Generation (RAG) architecture using Azure services via Python.
+* Facilitates contextual document querying and vector search workflows tailored to cloud-native LLM deployments.
+* Provides a foundational implementation pattern for integrating enterprise data stores with generative AI models on Azure.
 
 ## Why It Matters
 

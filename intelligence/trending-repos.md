@@ -4,30 +4,30 @@ Open-source codebases, libraries, and developer configurations indexed on GitHub
 
 | Repository | Focus Category | Quality Score |
 | :--- | :--- | :--- |
-| [labring/sealos](https://github.com/labring/sealos) | `ai-coding-agents/` | 70 |
-| [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) | `ai-coding-agents/` | 70 |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | `ai-coding-agents/` | 70 |
-| [yonatangross/orchestkit](https://github.com/yonatangross/orchestkit) | `ai-coding-agents/` | 70 |
-| [sanjeed5 (Sanjeed) · GitHub](https://github.com/sanjeed5) | `ai-coding-agents/` | 70 |
-| [study8677/antigravity-workspace-template](https://github.com/study8677/antigravity-workspace-template) | `ai-coding-agents/` | 70 |
-| [DeckardGer/tanstack-agent-skills](https://github.com/DeckardGer/tanstack-agent-skills) | `ai-coding-agents/` | 70 |
-| [GitHub recognized as a Leader by 2026 Gartner® Magic Quadrant™ for Enterprise AI Coding Agents · GitHub](https://github.com/resources/whitepapers/gartner-magic-quadrant-and-critical-capabilities-for-ai-code-assistants) | `ai-coding-agents/` | 70 |
-| [atticus98/codex-turbo](https://github.com/atticus98/codex-turbo) | `ai-coding-agents/` | 70 |
-| [didilili/ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero) | `ai-coding-agents/` | 70 |
-| [wxmb01/codex-app-autonomous-runs](https://github.com/wxmb01/codex-app-autonomous-runs) | `ai-coding-agents/` | 70 |
-| [vercel-labs/eve-software-factory-template](https://github.com/vercel-labs/eve-software-factory-template) | `ai-coding-agents/` | 70 |
-| [pinecone-io/pinecone-claude-code-plugin](https://github.com/pinecone-io/pinecone-claude-code-plugin) | `ai-coding-agents/` | 70 |
-| [girijesh-ai/ai-interview-codex](https://github.com/girijesh-ai/ai-interview-codex) | `ai-coding-agents/` | 70 |
-| [vercel-labs/coding-agent-template](https://github.com/vercel-labs/coding-agent-template) | `ai-coding-agents/` | 70 |
-| [LangChain · GitHub](https://github.com/langchain-ai) | `ai-coding-agents/` | 70 |
-| [Doorman11991/smallcode](https://github.com/Doorman11991/smallcode) | `ai-coding-agents/` | 70 |
-| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | `ai-coding-agents/` | 70 |
-| [feiskyer/claude-code-settings](https://github.com/feiskyer/claude-code-settings) | `ai-coding-agents/` | 70 |
-| [alirazapoonja/OpenAIAgents-SDK](https://github.com/alirazapoonja/OpenAIAgents-SDK) | `ai-coding-agents/` | 70 |
-| [steel-dev/awesome-web-agents](https://github.com/steel-dev/awesome-web-agents) | `ai-coding-agents/` | 70 |
-| [HKUDS/OpenHarness](https://github.com/HKUDS/OpenHarness) | `ai-coding-agents/` | 70 |
-| [danielt69/awesome-agent-observability](https://github.com/danielt69/awesome-agent-observability) | `ai-coding-agents/` | 70 |
-| [cisco-ai-defense/mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner) | `ai-coding-agents/` | 70 |
-| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | `ai-coding-agents/` | 70 |
+| [firecrawl/firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | `ai-coding-agents/` | 70 |
+| [Mintlify · GitHub](https://github.com/mintlify) | `ai-coding-agents/` | 70 |
+| [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | `ai-coding-agents/` | 70 |
+| [HA2345567/awesome-autonomus-ai-agents](https://github.com/HA2345567/awesome-autonomus-ai-agents) | `ai-coding-agents/` | 70 |
+| [docker/compose-for-agents](https://github.com/docker/compose-for-agents) | `ai-coding-agents/` | 70 |
+| [agent0ai/agent-zero](https://github.com/agent0ai/agent-zero) | `ai-coding-agents/` | 70 |
+| [Kotlin/Kotlin-AI-Examples](https://github.com/Kotlin/Kotlin-AI-Examples) | `ai-coding-agents/` | 70 |
+| [ksm26/Multi-AI-Agent-Systems-with-crewAI](https://github.com/ksm26/Multi-AI-Agent-Systems-with-crewAI) | `ai-coding-agents/` | 70 |
+| [TEN-framework/ten-framework](https://github.com/TEN-framework/ten-framework) | `ai-coding-agents/` | 70 |
+| [ilexistools/agents-sdk-templates](https://github.com/ilexistools/agents-sdk-templates) | `ai-coding-agents/` | 70 |
+| [The-Swarm-Corporation/Multi-Agent-Template-App](https://github.com/The-Swarm-Corporation/Multi-Agent-Template-App) | `ai-coding-agents/` | 70 |
+| [HeadyZhang/agent-audit](https://github.com/HeadyZhang/agent-audit) | `ai-coding-agents/` | 70 |
+| [LangChain-OpenTutorial/LangChain-OpenTutorial](https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial) | `ai-coding-agents/` | 70 |
+| [interviewstreet/hiring-agent](https://github.com/interviewstreet/hiring-agent) | `ai-coding-agents/` | 70 |
+| [mvanhorn/clawdbot-skill-manus](https://github.com/mvanhorn/clawdbot-skill-manus) | `ai-coding-agents/` | 70 |
+| [iris-eval/mcp-server](https://github.com/iris-eval/mcp-server) | `ai-coding-agents/` | 70 |
+| [CALLE-AI/awesome-phone-call-agents](https://github.com/CALLE-AI/awesome-phone-call-agents) | `ai-coding-agents/` | 70 |
+| [langchain-ai/react-agent](https://github.com/langchain-ai/react-agent) | `ai-coding-agents/` | 70 |
+| [mjunaidca/create-daca](https://github.com/mjunaidca/create-daca) | `ai-coding-agents/` | 70 |
+| [neocypher-x/openai-agents-sdk-tutorial](https://github.com/neocypher-x/openai-agents-sdk-tutorial) | `ai-coding-agents/` | 70 |
+| [Vercel · GitHub](https://github.com/vercel) | `ai-coding-agents/` | 70 |
+| [vonzosten/awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) | `ai-coding-agents/` | 70 |
+| [cline/cline](https://github.com/cline/cline) | `ai-coding-agents/` | 70 |
+| [zhihao1998/LLM4NetLab](https://github.com/zhihao1998/LLM4NetLab) | `ai-coding-agents/` | 70 |
+| [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) | `ai-coding-agents/` | 70 |
 
 More resources will appear as the harvester collects them.

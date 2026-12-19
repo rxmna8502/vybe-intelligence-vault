@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Phala-Network/ai-agent-template-openai
-collected_at: '2026-12-17T20:49:50.480183+05:30'
+collected_at: '2026-12-20T01:30:03.157438+05:30'
 published_at: '2026-12-17T13:59:09Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-03-28T19:00:47Z'
 pushed_at: '2026-09-04T13:17:15Z'
 resource_id: github:phala-network/ai-agent-template-openai
-first_seen: '2026-12-17T20:49:50.480183+05:30'
-last_seen: '2026-12-17T20:49:50.480183+05:30'
-last_checked: '2026-12-17T20:49:50.480183+05:30'
+first_seen: '2026-12-20T01:30:03.157438+05:30'
+last_seen: '2026-12-20T01:30:03.157438+05:30'
+last_checked: '2026-12-20T01:30:03.157438+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a TypeScript-based smart contract template for integrating OpenAI LLMs within the Phala Network decentralized infrastructure.
-* Leverages secure execution environments to handle API keys and execute verifiable AI agent logic trustlessly.
-* Facilitates automated off-chain computations and on-chain interactions using customizable
+* Implements a TypeScript-based smart contract template for integrating OpenAI-powered AI agents within the Phala Network ecosystem.
+* Leverages Phala's decentralized execution environment to securely process Large Language Model inference and state management.
+* Facilitates autonomous agent logic and external API interactions through verifiable off-chain compute primitives.
 
 ## Why It Matters
 

@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/coree/awesome-rag
-collected_at: '2026-12-19T19:51:41.588223+05:30'
+collected_at: '2026-12-20T01:28:53.078977+05:30'
 published_at: '2026-12-15T17:58:03Z'
 tags:
-- benchmark
 - github-repo
-- paper
+- hackernews
 - rag
 - unknown
 stars: 456
@@ -20,9 +19,9 @@ archived: false
 created_at: '2024-02-10T12:01:04Z'
 pushed_at: '2025-12-01T08:45:44Z'
 resource_id: github:coree/awesome-rag
-first_seen: '2026-12-19T19:51:41.588223+05:30'
-last_seen: '2026-12-19T19:51:41.588223+05:30'
-last_checked: '2026-12-19T19:51:41.588223+05:30'
+first_seen: '2026-12-20T01:28:53.078977+05:30'
+last_seen: '2026-12-20T01:28:53.078977+05:30'
+last_checked: '2026-12-20T01:28:53.078977+05:30'
 health_score: 100
 ---
 
@@ -30,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated collection of resources focused on Retrieval-Augmented Generation (RAG) architectures for Large Language Models (LLMs).
-* Covers foundational components including vector embeddings, information retrieval systems, and RAG evaluation frameworks.
-* Aggregates academic papers, open-source tools, tutorials, and implementation guides for optimizing LLM context grounding.
+* Comprehensive, curated repository of resources dedicated to Retrieval-Augmented Generation (RAG) architectures in Large Language Models.
+* Features specialized technical references covering vector embeddings, retrieval systems, and advanced RAG model implementations.
+* Serves as an index for developers and researchers tracking state-of-the-art methodologies in contextual LLM grounding.
 
 ## Why It Matters
 

@@ -4,9 +4,9 @@ All notable additions and changes to **Vybe Intelligence Vault** are documented 
 Updated weekly. Format: `[Week] — [Date Range]`
 
 <!-- LATEST:START -->
-* Last updated: 2026-12-19 20:09 IST
-* Resources tracked: 49887
-* Archive files: 203437
+* Last updated: 2026-12-20 01:47 IST
+* Resources tracked: 49890
+* Archive files: 203449
 * Archive categories: 27
 * Changed sections: Refreshed all active archive directories and living skill guides
 * Safety scan: Passed
@@ -49,6 +49,7 @@ Updated weekly. Format: `[Week] — [Date Range]`
 
 ### Daily Summaries
 <!-- DAILY:START -->
+* **2026-12-20**: Added 285 resources. Rebuilt archive and search index.
 * **2026-12-19**: Added 796 resources. Rebuilt archive and search index.
 * **2026-12-18**: Added 2882 resources. Rebuilt archive and search index.
 * **2026-12-17**: Added 2549 resources. Rebuilt archive and search index.
@@ -78,7 +79,6 @@ Updated weekly. Format: `[Week] — [Date Range]`
 * **2026-11-21**: Added 2149 resources. Rebuilt archive and search index.
 * **2026-11-20**: Added 3530 resources. Rebuilt archive and search index.
 * **2026-11-19**: Added 2532 resources. Rebuilt archive and search index.
-* **2026-11-18**: Added 3619 resources. Rebuilt archive and search index.
 <!-- DAILY:END -->
 
 ### Weekly Intelligence Reports

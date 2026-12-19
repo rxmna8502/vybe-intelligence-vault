@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/XiaomingX/awesome-ai-memory
-collected_at: '2026-12-19T19:51:46.688826+05:30'
+collected_at: '2026-12-20T01:28:58.154467+05:30'
 published_at: '2026-12-13T11:10:41Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2024-12-04T06:34:08Z'
 pushed_at: '2026-10-06T12:33:17Z'
 resource_id: github:xiaomingx/awesome-ai-memory
-first_seen: '2026-12-19T19:51:46.688826+05:30'
-last_seen: '2026-12-19T19:51:46.688826+05:30'
-last_checked: '2026-12-19T19:51:46.688826+05:30'
+first_seen: '2026-12-20T01:28:58.154467+05:30'
+last_seen: '2026-12-20T01:28:58.154467+05:30'
+last_checked: '2026-12-20T01:28:58.154467+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curates a comprehensive collection of open-source and commercial projects focused on long-term memory architectures for AI agents and large language models.
-* Categorizes ecosystem tooling centered around Retrieval-Augmented Generation (RAG), vector database integrations, and state persistence.
-* Serves as a reference repository for developers building context-aware, stateful AI systems requiring persistent user and interaction data.
+* Curated repository cataloging open-source and commercial AI long-term memory projects tailored for LLMs and autonomous agents.
+* Focuses on architectural solutions bridging context window limitations, including retrieval-augmented generation (RAG) and persistent state management.
+* Targets developers building stateful AI architectures by aggregating state-of-the-art memory persistence and context retrieval frameworks.
 
 ## Why It Matters
 

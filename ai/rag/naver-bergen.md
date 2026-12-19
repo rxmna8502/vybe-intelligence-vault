@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/naver/bergen
-collected_at: '2026-12-19T19:51:51.679510+05:30'
+collected_at: '2026-12-20T01:29:03.097239+05:30'
 published_at: '2026-12-16T06:20:44Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-05-09T14:13:44Z'
 pushed_at: '2026-07-14T11:04:39Z'
 resource_id: github:naver/bergen
-first_seen: '2026-12-19T19:51:51.679510+05:30'
-last_seen: '2026-12-19T19:51:51.679510+05:30'
-last_checked: '2026-12-19T19:51:51.679510+05:30'
+first_seen: '2026-12-20T01:29:03.097239+05:30'
+last_seen: '2026-12-20T01:29:03.097239+05:30'
+last_checked: '2026-12-20T01:29:03.097239+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an extensible benchmarking framework specifically designed for evaluating Retrieval-Augmented Generation (RAG) pipelines.
-* Evaluates pipeline components including retrieval accuracy and language model generation quality using Jupyter Notebook integrations.
-* Measures overall system performance metrics for LLM-based information retrieval and context augmentation tasks.
+* Provides an evaluation and benchmarking framework specifically engineered for Retrieval-Augmented Generation (RAG) pipelines.
+* Measures the performance of integrated LLM generation and information retrieval components within a unified testing environment.
+* Utilizes a Jupyter Notebook-based interface for interactive experimentation and visualization of RAG metrics.
 
 ## Why It Matters
 

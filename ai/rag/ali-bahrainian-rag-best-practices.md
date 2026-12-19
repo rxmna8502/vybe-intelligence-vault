@@ -4,12 +4,11 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ali-bahrainian/RAG_best_practices
-collected_at: '2026-12-19T19:51:31.623270+05:30'
+collected_at: '2026-12-20T01:28:43.118464+05:30'
 published_at: '2026-12-03T09:22:59Z'
 tags:
 - benchmark
 - github-repo
-- hackernews
 - python
 - rag
 stars: 107
@@ -19,9 +18,9 @@ archived: false
 created_at: '2024-12-12T14:15:52Z'
 pushed_at: '2025-03-25T10:37:20Z'
 resource_id: github:ali-bahrainian/rag_best_practices
-first_seen: '2026-12-19T19:51:31.623270+05:30'
-last_seen: '2026-12-19T19:51:31.623270+05:30'
-last_checked: '2026-12-19T19:51:31.623270+05:30'
+first_seen: '2026-12-20T01:28:43.118464+05:30'
+last_seen: '2026-12-20T01:28:43.118464+05:30'
+last_checked: '2026-12-20T01:28:43.118464+05:30'
 health_score: 100
 ---
 
@@ -29,9 +28,9 @@ health_score: 100
 
 ## Summary
 
-* Implements advanced Retrieval-Augmented Generation (RAG) architectural patterns and optimization techniques in Python.
-* Focuses on mitigating common failure modes in vector search, context window management, and generation grounding.
-* Provides modular implementations for ingestion, embedding, reranking, and evaluation pipelines to enhance retrieval precision.
+* Implements production-grade Retrieval-Augmented Generation (RAG) optimization strategies using Python.
+* Focuses on advanced document ingestion, chunking algorithms, and vector embedding retrieval tuning.
+* Integrates evaluation frameworks and re-ranking mechanisms to minimize hallucinations and maximize context relevance.
 
 ## Why It Matters
 

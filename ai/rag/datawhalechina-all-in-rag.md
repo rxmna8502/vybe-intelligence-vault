@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datawhalechina/all-in-rag
-collected_at: '2026-12-19T19:50:41.665941+05:30'
+collected_at: '2026-12-20T01:27:47.908016+05:30'
 published_at: '2026-12-19T07:55:29Z'
 tags:
 - github-repo
@@ -13,7 +13,6 @@ tags:
 - models
 - python
 - rag
-- workflows
 stars: 13736
 language: Python
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2025-06-05T08:12:35Z'
 pushed_at: '2026-11-16T11:47:34Z'
 resource_id: github:datawhalechina/all-in-rag
-first_seen: '2026-12-19T19:50:41.665941+05:30'
-last_seen: '2026-12-19T19:50:41.665941+05:30'
-last_checked: '2026-12-19T19:50:41.665941+05:30'
+first_seen: '2026-12-20T01:27:47.908016+05:30'
+last_seen: '2026-12-20T01:27:47.908016+05:30'
+last_checked: '2026-12-20T01:27:47.908016+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive Python-based technical guide for Retrieval-Augmented Generation (RAG) application development, covering embedding models, multimodal retrieval, and modern LLM integrations like DeepSeek and Kimi-k2.
-* Implements advanced RAG orchestration and vector database infrastructures utilizing industry-standard frameworks such as LangChain, LlamaIndex, and Milvus.
-* Integrates graph-based knowledge representation methodologies using Neo4j to enhance relational context retrieval within LLM workflows.
+* Comprehensive full-stack Retrieval-Augmented Generation (RAG) technical guide utilizing Python frameworks such as LangChain and LlamaIndex for LLM application development.
+* Integrates advanced database and graph technologies including Milvus for vector embeddings and Neo4j for knowledge graph-enhanced retrieval.
+* Features support for multimodal data processing and cutting-edge models like DeepSeek and Kimi-k2.
 
 ## Why It Matters
 
@@ -43,7 +42,7 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 
 - Owner: datawhalechina
 - Stars: 13736
-- Forks: 7069
+- Forks: 7068
 - Language: Python
 - Topics: ai, deepseek, embedding, kimi-k2, langchain, llama-index, llm, milvus, multimodal, neo4j, python, rag
 - Last Updated: 2026-12-19T07:55:29Z

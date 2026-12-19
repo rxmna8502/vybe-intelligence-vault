@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/raganwald/raganwald.github.com
-collected_at: '2026-12-19T19:50:36.599222+05:30'
+collected_at: '2026-12-20T01:27:52.800050+05:30'
 published_at: '2026-07-08T15:07:53Z'
 tags:
 - github-repo
@@ -18,9 +18,9 @@ archived: false
 created_at: '2012-02-19T03:15:00Z'
 pushed_at: '2026-07-08T15:06:30Z'
 resource_id: github:raganwald/raganwald.github.com
-first_seen: '2026-12-19T19:50:36.599222+05:30'
-last_seen: '2026-12-19T19:50:36.599222+05:30'
-last_checked: '2026-12-19T19:50:36.599222+05:30'
+first_seen: '2026-12-20T01:27:52.800050+05:30'
+last_seen: '2026-12-20T01:27:52.800050+05:30'
+last_checked: '2026-12-20T01:27:52.800050+05:30'
 health_score: 100
 ---
 
@@ -29,8 +29,8 @@ health_score: 100
 ## Summary
 
 * Serves as the Jekyll-based static site source repository for raganwald.com, managing technical essays and blog posts.
-* Utilizes HTML and Markdown templating to generate the static web architecture hosted on GitHub Pages.
-* Contains historical content and source files reflecting advanced functional programming concepts and software design patterns.
+* Utilizes HTML and Markdown templates to generate static web pages deployed directly via GitHub Pages.
+* Contains historical revision control and source assets for the author's published programming and software design literature.
 
 ## Why It Matters
 

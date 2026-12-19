@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/datarobot-community/datarobot-agent-templates
-collected_at: '2026-12-19T11:00:33.450104+05:30'
+collected_at: '2026-12-20T01:31:53.338803+05:30'
 published_at: '2026-09-16T01:06:46Z'
 tags:
 - agents
@@ -22,9 +22,9 @@ archived: false
 created_at: '2025-05-14T14:40:53Z'
 pushed_at: '2026-07-31T15:56:17Z'
 resource_id: github:datarobot-community/datarobot-agent-templates
-first_seen: '2026-12-19T11:00:33.450104+05:30'
-last_seen: '2026-12-19T11:00:33.450104+05:30'
-last_checked: '2026-12-19T11:00:33.450104+05:30'
+first_seen: '2026-12-20T01:31:53.338803+05:30'
+last_seen: '2026-12-20T01:31:53.338803+05:30'
+last_checked: '2026-12-20T01:31:53.338803+05:30'
 health_score: 100
 ---
 
@@ -32,9 +32,9 @@ health_score: 100
 
 ## Summary
 
-* Provides integration templates for building agentic AI workflows leveraging DataRobot alongside frameworks like CrewAI, LangGraph, and LlamaIndex.
-* Implements orchestration patterns in Python for multi-agent LLM systems and automated decision-making pipelines.
-* Serves as a reference repository for deploying enterprise-grade AI agents within the DataRobot ecosystem.
+* Provides standardized Python templates for orchestrating agentic AI workflows integrating the DataRobot platform with popular frameworks like LangGraph, CrewAI, and LlamaIndex.
+* Facilitates the rapid deployment, management, and scaling of autonomous multi-agent systems leveraging enterprise-grade Large Language Model (LLM) infrastructure.
+* Enables seamless integration of DataRobot's predictive and generative AI assets directly into external programmatic agent loops and tool-calling architectures.
 
 ## Why It Matters
 

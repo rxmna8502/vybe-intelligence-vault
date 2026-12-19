@@ -4,22 +4,22 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/xindoo/agentic-design-patterns
-collected_at: '2026-12-19T11:00:18.348852+05:30'
-published_at: '2026-12-18T02:40:32Z'
+collected_at: '2026-12-20T01:31:38.245489+05:30'
+published_at: '2026-12-19T09:12:01Z'
 tags:
 - agents
 - github-repo
 - html
-stars: 8664
+stars: 8665
 language: HTML
 status: active
 archived: false
 created_at: '2025-09-30T03:58:49Z'
 pushed_at: '2026-11-27T06:11:12Z'
 resource_id: github:xindoo/agentic-design-patterns
-first_seen: '2026-12-19T11:00:18.348852+05:30'
-last_seen: '2026-12-19T11:00:18.348852+05:30'
-last_checked: '2026-12-19T11:00:18.348852+05:30'
+first_seen: '2026-12-20T01:31:38.245489+05:30'
+last_seen: '2026-12-20T01:31:38.245489+05:30'
+last_checked: '2026-12-20T01:31:38.245489+05:30'
 health_score: 100
 ---
 
@@ -27,9 +27,9 @@ health_score: 100
 
 ## Summary
 
-* Comprehensive Chinese translation and localization of Google's official guide on Agentic Design Patterns.
-* Provides architectural patterns and implementation strategies for building autonomous LLM agents.
-* Accessible in multiple formats, including continuous online reading, PDF, and EPUB editions.
+* Provides a comprehensive Chinese translation and optimized edition of Google's foundational text on Agentic Design Patterns.
+* Details architectural paradigms and design patterns for building autonomous LLM-based agents.
+* Accessible via multiple formats, including online reading, PDF, and EPUB downloads.
 
 ## Why It Matters
 
@@ -38,11 +38,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: xindoo
-- Stars: 8664
+- Stars: 8665
 - Forks: 1254
 - Language: HTML
 - Topics: None
-- Last Updated: 2026-12-18T02:40:32Z
+- Last Updated: 2026-12-19T09:12:01Z
 - Archived: No
 - Created At: 2025-09-30T03:58:49Z
 - Pushed At: 2026-11-27T06:11:12Z

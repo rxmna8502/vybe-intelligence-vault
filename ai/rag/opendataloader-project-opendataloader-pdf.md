@@ -4,14 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/opendataloader-project/opendataloader-pdf
-collected_at: '2026-12-19T19:51:11.683005+05:30'
-published_at: '2026-12-19T14:16:03Z'
+collected_at: '2026-12-20T01:28:23.111101+05:30'
+published_at: '2026-12-19T19:57:14Z'
 tags:
 - github-repo
 - java
 - rag
 - workflows
-stars: 30554
+stars: 30615
 language: Java
 status: active
 license: Apache-2.0
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-05-13T05:48:02Z'
 pushed_at: '2026-12-17T10:53:40Z'
 resource_id: github:opendataloader-project/opendataloader-pdf
-first_seen: '2026-12-19T19:51:11.683005+05:30'
-last_seen: '2026-12-19T19:51:11.683005+05:30'
-last_checked: '2026-12-19T19:51:11.683005+05:30'
+first_seen: '2026-12-20T01:28:23.111101+05:30'
+last_seen: '2026-12-20T01:28:23.111101+05:30'
+last_checked: '2026-12-20T01:28:23.111101+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* High-performance Java-based PDF parsing engine specifically engineered to convert unstructured documents into AI-ready, structured formats like Markdown, JSON, and HTML.
-* Integrates robust Optical Character Recognition (OCR) and bounding-box extraction capabilities to preserve precise spatial layouts for Retrieval-Augmented Generation (RAG) pipelines.
-* Designed for large-scale data ingestion and document parsing pipelines, targeting downstream machine learning and Large Language Model (LLM) training workflows.
+* High-performance Java-based PDF parser engineered specifically to transform unstructured documents into AI-ready data for LLMs and RAG pipelines.
+* Extracts multi-modal document elements including precise bounding boxes, text blocks, and layout structures with integrated OCR capabilities.
+* Outputs standardized, machine-readable formats such as JSON, HTML, and Markdown to streamline downstream data ingestion workflows.
 
 ## Why It Matters
 
@@ -40,11 +40,11 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: opendataloader-project
-- Stars: 30554
-- Forks: 2915
+- Stars: 30615
+- Forks: 2918
 - Language: Java
 - Topics: ai, bounding-box, document-parsing, html, java, json, llm, markdown, ocr, opendataloader, opendataloader-pdf, pdf, pdf-converter, pdf-extraction, pdf-parser, python, rag
-- Last Updated: 2026-12-19T14:16:03Z
+- Last Updated: 2026-12-19T19:57:14Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2025-05-13T05:48:02Z

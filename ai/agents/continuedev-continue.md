@@ -4,24 +4,24 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/continuedev/continue
-collected_at: '2026-12-19T19:52:51.657331+05:30'
-published_at: '2026-12-19T13:10:09Z'
+collected_at: '2026-12-20T01:30:03.211733+05:30'
+published_at: '2026-12-19T16:49:32Z'
 tags:
 - agents
 - github-repo
 - typescript
 - workflows
-stars: 36699
+stars: 36698
 language: TypeScript
 status: active
 license: Apache-2.0
 archived: false
 created_at: '2023-05-24T03:39:39Z'
-pushed_at: '2026-12-09T10:05:43Z'
+pushed_at: '2026-12-19T17:44:05Z'
 resource_id: github:continuedev/continue
-first_seen: '2026-12-19T19:52:51.657331+05:30'
-last_seen: '2026-12-19T19:52:51.657331+05:30'
-last_checked: '2026-12-19T19:52:51.657331+05:30'
+first_seen: '2026-12-20T01:30:03.211733+05:30'
+last_seen: '2026-12-20T01:30:03.211733+05:30'
+last_checked: '2026-12-20T01:30:03.211733+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Implements an open-source coding agent and developer tool integrating directly into IDEs via TypeScript.
-* Provides extensible architecture for AI-assisted software development through command-line interfaces and plugin integrations.
-* Facilitates automated code generation, refactoring, and context-aware context retrieval within developer workflows.
+* Open-source coding agent built primarily in TypeScript designed to function as an AI-powered developer tool across various environments.
+* Integrates directly into developer workflows via command-line interfaces (CLI) and IDE extensions for context-aware code generation and editing.
+* Highly extensible architecture supporting customizable LLM backends and agentic workflows for software engineering tasks.
 
 ## Why It Matters
 
@@ -40,15 +40,15 @@ Explain why this repository is useful for advanced web development, 3D frontend,
 ## Repository Details
 
 - Owner: continuedev
-- Stars: 36699
-- Forks: 5645
+- Stars: 36698
+- Forks: 5646
 - Language: TypeScript
 - Topics: agent, ai, cli, developer-tools, open-source
-- Last Updated: 2026-12-19T13:10:09Z
+- Last Updated: 2026-12-19T16:49:32Z
 - License: Apache-2.0
 - Archived: No
 - Created At: 2023-05-24T03:39:39Z
-- Pushed At: 2026-12-09T10:05:43Z
+- Pushed At: 2026-12-19T17:44:05Z
 
 ## Possible Use Cases
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/vndee/local-assistant-examples
-collected_at: '2026-12-19T19:51:26.642850+05:30'
+collected_at: '2026-12-20T01:28:38.100173+05:30'
 published_at: '2026-11-29T04:50:49Z'
 tags:
 - github-repo
@@ -12,7 +12,6 @@ tags:
 - models
 - python
 - rag
-- workflows
 stars: 410
 language: Python
 status: active
@@ -21,9 +20,9 @@ archived: false
 created_at: '2023-11-30T15:51:33Z'
 pushed_at: '2025-10-20T09:08:40Z'
 resource_id: github:vndee/local-assistant-examples
-first_seen: '2026-12-19T19:51:26.642850+05:30'
-last_seen: '2026-12-19T19:51:26.642850+05:30'
-last_checked: '2026-12-19T19:51:26.642850+05:30'
+first_seen: '2026-12-20T01:28:38.100173+05:30'
+last_seen: '2026-12-20T01:28:38.100173+05:30'
+last_checked: '2026-12-20T01:28:38.100173+05:30'
 health_score: 100
 ---
 
@@ -31,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements a local Retrieval-Augmented Generation (RAG) pipeline to build private, offline ChatPDF applications using Python.
-* Integrates LangChain for document processing, chunking, and orchestrating retrieval workflows with local vector storage.
-* Utilizes Ollama to execute large language models locally without relying on external cloud APIs.
+* Implements a local Retrieval-Augmented Generation (RAG) pipeline to build private ChatPDF applications without relying on external cloud APIs.
+* Integrates LangChain with Ollama to orchestrate document ingestion, vector embeddings, and local large language model execution.
+* Provides end-to-end Python examples for parsing, chunking, and querying unstructured document stores locally.
 
 ## Why It Matters
 

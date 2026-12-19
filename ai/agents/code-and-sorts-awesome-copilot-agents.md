@@ -4,7 +4,7 @@ category: ai/agents
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/Code-and-Sorts/awesome-copilot-agents
-collected_at: '2026-12-19T19:52:31.745528+05:30'
+collected_at: '2026-12-20T01:29:43.194852+05:30'
 published_at: '2026-12-17T11:43:58Z'
 tags:
 - agents
@@ -19,9 +19,9 @@ archived: false
 created_at: '2025-04-19T17:37:01Z'
 pushed_at: '2026-04-29T06:42:59Z'
 resource_id: github:code-and-sorts/awesome-copilot-agents
-first_seen: '2026-12-19T19:52:31.745528+05:30'
-last_seen: '2026-12-19T19:52:31.745528+05:30'
-last_checked: '2026-12-19T19:52:31.745528+05:30'
+first_seen: '2026-12-20T01:29:43.194852+05:30'
+last_seen: '2026-12-20T01:29:43.194852+05:30'
+last_checked: '2026-12-20T01:29:43.194852+05:30'
 health_score: 100
 ---
 
@@ -29,9 +29,9 @@ health_score: 100
 
 ## Summary
 
-* Curated resource repository dedicated to enhancing GitHub Copilot through custom instructions, prompts, and agent markdown files.
-* Supports advanced AI agent configurations including custom agent definitions, skills, and prompt engineering strategies for VS Code Copilot Chat.
-* Incorporates Model Context Protocol (MCP) implementations to extend the context and capabilities of GitHub Copilot workflows.
+* Curated resource repository dedicated to enhancing GitHub Copilot with custom agent configurations, prompts, and instructions.
+* Integrates Model Context Protocol (MCP) implementations and specialized agent markdown files for advanced AI-driven workflows.
+* Targets VS Code Copilot Chat optimization through structured prompt engineering and custom agent skill definitions.
 
 ## Why It Matters
 

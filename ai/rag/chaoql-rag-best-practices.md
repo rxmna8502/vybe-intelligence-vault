@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/chaoql/rag-best-practices
-collected_at: '2026-12-19T19:51:31.610222+05:30'
+collected_at: '2026-12-20T01:28:43.110533+05:30'
 published_at: '2026-11-25T08:47:36Z'
 tags:
-- benchmark
 - github-repo
+- hackernews
 - python
 - rag
+- workflows
 stars: 98
 language: Python
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-07-23T09:37:21Z'
 pushed_at: '2024-09-04T09:54:21Z'
 resource_id: github:chaoql/rag-best-practices
-first_seen: '2026-12-19T19:51:31.610222+05:30'
-last_seen: '2026-12-19T19:51:31.610222+05:30'
-last_checked: '2026-12-19T19:51:31.610222+05:30'
+first_seen: '2026-12-20T01:28:43.110533+05:30'
+last_seen: '2026-12-20T01:28:43.110533+05:30'
+last_checked: '2026-12-20T01:28:43.110533+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Synthesizes production-ready best practices and design patterns for Large Language Model (LLM) Retrieval-Augmented Generation (RAG) architectures.
-* Implements optimization strategies for data ingestion, chunking, embedding generation, and vector database retrieval performance.
-* Provides Python-based implementations and evaluation frameworks to minimize hallucination and enhance grounding in RAG pipelines.
+* Compiles production-grade engineering patterns and optimization techniques for Retrieval-Augmented Generation (RAG) systems using Large Language Models.
+* Provides Python-based implementations focused on improving retrieval precision, context relevance, and overall generation accuracy.
+* Covers end-to-end architectural workflows including document preprocessing, embedding strategies, vector database integration, and reranking mechanisms.
 
 ## Why It Matters
 

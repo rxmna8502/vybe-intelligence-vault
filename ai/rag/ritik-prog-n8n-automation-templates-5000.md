@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/ritik-prog/n8n-automation-templates-5000
-collected_at: '2026-12-19T19:51:01.697655+05:30'
+collected_at: '2026-12-20T01:28:13.074669+05:30'
 published_at: '2026-12-16T12:14:01Z'
 tags:
 - github-repo
@@ -20,9 +20,9 @@ archived: false
 created_at: '2025-08-05T16:00:00Z'
 pushed_at: '2026-07-10T11:27:53Z'
 resource_id: github:ritik-prog/n8n-automation-templates-5000
-first_seen: '2026-12-19T19:51:01.697655+05:30'
-last_seen: '2026-12-19T19:51:01.697655+05:30'
-last_checked: '2026-12-19T19:51:01.697655+05:30'
+first_seen: '2026-12-20T01:28:13.074669+05:30'
+last_seen: '2026-12-20T01:28:13.074669+05:30'
+last_checked: '2026-12-20T01:28:13.074669+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides a curated collection of over 5,000 production-ready n8n workflow templates spanning AI, CRM, finance, e-commerce, marketing, and RAG automation domains.
-* Designed for low-code infrastructure deployment to streamline complex data pipelines and enterprise integration tasks.
-* Open-source repository serving as a practical reference architecture for scalable workflow orchestration and system automation.
+* Provides a curated collection of 5,000+ production-ready n8n workflow templates targeting diverse operational domains including AI, CRM, finance, e-commerce, and marketing.
+* Integrates advanced automation patterns such as Retrieval-Augmented Generation (RAG) pipelines directly within low-code node architectures.
+* Serves as an open-source, extensible repository designed for rapidly scaling enterprise workflow automation and system integration.
 
 ## Why It Matters
 

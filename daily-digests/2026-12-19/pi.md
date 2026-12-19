@@ -1,19 +1,33 @@
 ---
-title: "sky-valley/pi"
-content_type: "repo"
-engine: "v2"
-category: "Agent Framework"
-tech_stack: ["Go", "LLM API Integration", "SSE (Server-Sent Events)", "JSON-Schema", "Concurrency (goroutines, channels)", "HTTP", "Model Catalog", "Agent Loop", "Coding Tools"]
+title: sky-valley/pi
+content_type: repo
+engine: v2
+category: daily-digests/2026-12-19
+tech_stack:
+- Go
+- LLM API Integration
+- SSE (Server-Sent Events)
+- JSON-Schema
+- Concurrency (goroutines, channels)
+- HTTP
+- Model Catalog
+- Agent Loop
+- Coding Tools
 quality_score: 9
 rag_relevance: 8
-deployment_complexity: "Medium"
-tags: ["Go-native", "Multi-provider LLM", "Agent Loop", "Coding Agent", "Streaming Protocol"]
-source: "https://github.com/sky-valley/pi"
+deployment_complexity: Medium
+tags:
+- Go-native
+- Multi-provider LLM
+- Agent Loop
+- Coding Agent
+- Streaming Protocol
+source: https://github.com/sky-valley/pi
 stars: 10
-language: "Go"
-last_updated: "2026-07-17T10:44:48Z"
-discovered_at: "2026-07-17T10:46:21Z"
-evaluated_by: "mistral-small-latest"
+language: Go
+last_updated: '2026-07-17T10:44:48Z'
+discovered_at: '2026-07-17T10:46:21Z'
+evaluated_by: mistral-small-latest
 ---
 
 ## Summary

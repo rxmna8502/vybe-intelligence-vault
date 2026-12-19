@@ -4,13 +4,14 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/gabrielchua/RAGxplorer
-collected_at: '2026-12-19T19:51:16.635006+05:30'
+collected_at: '2026-12-20T01:28:28.119896+05:30'
 published_at: '2026-12-09T18:09:52Z'
 tags:
 - github-repo
 - hackernews
 - jupyter notebook
 - rag
+- workflows
 stars: 1221
 language: Jupyter Notebook
 status: active
@@ -19,9 +20,9 @@ archived: false
 created_at: '2024-01-11T15:31:36Z'
 pushed_at: '2025-01-03T15:10:06Z'
 resource_id: github:gabrielchua/ragxplorer
-first_seen: '2026-12-19T19:51:16.635006+05:30'
-last_seen: '2026-12-19T19:51:16.635006+05:30'
-last_checked: '2026-12-19T19:51:16.635006+05:30'
+first_seen: '2026-12-20T01:28:28.119896+05:30'
+last_seen: '2026-12-20T01:28:28.119896+05:30'
+last_checked: '2026-12-20T01:28:28.119896+05:30'
 health_score: 100
 ---
 
@@ -29,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Provides an interactive Streamlit-based web interface to visually inspect and analyze Retrieval-Augmented Generation (RAG) vector spaces.
-* Utilizes dimensionality reduction techniques (e.g., UMAP, t-SNE) to plot embeddings of documents and user queries in a 2D/3D scatter plot.
-* Evaluates retrieval performance by mapping semantic proximity between query embeddings and retrieved chunks to diagnose relevance and context drift.
+* Provides interactive 2D and 3D vector space visualization using dimensionality reduction techniques to evaluate Retrieval-Augmented Generation (RAG) chunking and embedding quality.
+* Integrates with Streamlit and Python to enable real-time querying, retrieval inspection, and corpus mapping for LLM applications.
+* Features open-source Jupyter Notebook workflows designed to diagnose semantic overlap, clustering efficiency, and retrieval failures in vector databases.
 
 ## Why It Matters
 

@@ -4,7 +4,7 @@ category: ai/rag
 source_type: github
 source_name: GitHub Discovery
 source_url: https://github.com/FudanDNN-NLP/RAG
-collected_at: '2026-12-19T19:51:31.632071+05:30'
+collected_at: '2026-12-20T01:28:43.123796+05:30'
 published_at: '2026-11-19T06:54:12Z'
 tags:
 - benchmark
@@ -20,9 +20,9 @@ archived: false
 created_at: '2024-06-29T13:07:50Z'
 pushed_at: '2024-12-21T07:32:41Z'
 resource_id: github:fudandnn-nlp/rag
-first_seen: '2026-12-19T19:51:31.632071+05:30'
-last_seen: '2026-12-19T19:51:31.632071+05:30'
-last_checked: '2026-12-19T19:51:31.632071+05:30'
+first_seen: '2026-12-20T01:28:43.123796+05:30'
+last_seen: '2026-12-20T01:28:43.123796+05:30'
+last_checked: '2026-12-20T01:28:43.123796+05:30'
 health_score: 100
 ---
 
@@ -30,9 +30,9 @@ health_score: 100
 
 ## Summary
 
-* Implements the systematic empirical study and best practices for Retrieval-Augmented Generation (RAG) pipelines as presented in the EMNLP 2024 paper.
-* Evaluates and optimizes key RAG components including retrieval algorithms, chunking strategies, reranking mechanisms, and generation models.
-* Provides modular Python implementations designed to reproduce experimental benchmarks for enhanced LLM knowledge retrieval and generation accuracy.
+* Implements systematic empirical evaluations and best practices for Retrieval-Augmented Generation (RAG) pipelines as presented in EMNLP 2024.
+* Optimizes core RAG components including retriever architectures, reranking strategies, chunking strategies, and prompt integration methods.
+* Provides modular Python implementations designed to benchmark and enhance generation faithfulness and retrieval accuracy.
 
 ## Why It Matters
 
