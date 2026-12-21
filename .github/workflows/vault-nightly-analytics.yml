@@ -1,8 +1,6 @@
 name: Vault Nightly Link & Security Scan
 
 on:
-  schedule:
-    - cron: '0 0 * * *' # Midnight daily UTC
   workflow_dispatch:
 
 jobs:
@@ -27,7 +25,7 @@ jobs:
         env:
           VAULT_GITHUB_TOKEN: ${{ secrets.VAULT_GITHUB_TOKEN }}
         run: |
-          REPO="sairaman436/vybe-intelligence-engine"
+          REPO="rxmna8502/vybe-intelligence-engine"
           CONFIG_BRANCH="main"
           DEST_DIR="engine"
 
