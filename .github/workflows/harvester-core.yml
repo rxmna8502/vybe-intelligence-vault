@@ -1,8 +1,6 @@
 name: Harvest Public Vault Core
 
 on:
-  schedule:
-    - cron: "17 */4 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -69,7 +67,7 @@ jobs:
       - name: Checkout private engine repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: sairaman436/vybe-intelligence-engine
+          repository: rxmna8502/vybe-intelligence-engine
           token: ${{ secrets.ENGINE_GITHUB_TOKEN }}
           path: .
 
