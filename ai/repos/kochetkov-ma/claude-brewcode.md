@@ -4,7 +4,7 @@ title: "claude-brewcode"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/kochetkov-ma/claude-brewcode"
-published_at: "2026-12-23T09:15:03Z"
+published_at: "2026-12-23T15:13:08Z"
 quality_score: 81.43
 schema_version: 2
 tags: ["ai-agent", "ai-tools", "anthropic", "claude-code", "claude-code-agents", "claude-code-plugin", "claude-code-skill", "developer-tools", "llm-tools", "marketplace", "mcp", "prompt-engineering"]

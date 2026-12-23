@@ -4,7 +4,7 @@ title: "pipeshub-ai"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/pipeshub-ai/pipeshub-ai"
-published_at: "2026-12-23T09:32:26Z"
+published_at: "2026-12-23T15:27:17Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agentic-rag", "ai-agents", "claude-code", "context-engineering", "context-layer", "deep-research", "enterprise-ai-search", "enterprise-rag", "enterprise-search", "glean-alternative", "graphrag", "hybrid-search", "knowledge-graph", "mcp", "mcp-server", "ollama"]

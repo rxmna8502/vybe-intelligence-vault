@@ -4,7 +4,7 @@ title: "boxlite"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/boxlite-ai/boxlite"
-published_at: "2026-12-23T09:29:57Z"
+published_at: "2026-12-23T15:22:13Z"
 quality_score: 99.45
 schema_version: 2
 tags: ["agentic", "ai-agent", "embedded", "rust", "sandbox", "security", "self-hosted", "serverless", "virtualization"]
