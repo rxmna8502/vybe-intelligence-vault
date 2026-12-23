@@ -4,7 +4,7 @@ title: "norman-mcp-server"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/norman-finance/norman-mcp-server"
-published_at: "2026-12-23T15:20:25Z"
+published_at: "2026-12-23T20:59:07Z"
 quality_score: 83.33
 schema_version: 2
 tags: ["accounting", "bookkeeping", "claude", "cursor-plugin", "datev", "elster", "gemini-cli-extension", "german-accounting", "invoicing", "jdg", "jpk", "kpir", "ksef", "mcp", "mcp-server", "model-context-protocol"]

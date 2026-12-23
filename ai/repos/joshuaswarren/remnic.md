@@ -4,7 +4,7 @@ title: "remnic"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/joshuaswarren/remnic"
-published_at: "2026-12-23T09:27:47Z"
+published_at: "2026-12-23T21:02:04Z"
 quality_score: 89.1
 schema_version: 2
 tags: ["ai-agent", "ai-memory", "claude-code", "engram", "hermes-plugin", "knowledge-graph", "llm", "local-first", "long-term-memory", "markdown", "mcp", "mcp-server", "memory-plugin", "okf", "open-knowledge-format", "openai"]

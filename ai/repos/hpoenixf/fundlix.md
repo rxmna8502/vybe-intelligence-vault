@@ -4,7 +4,7 @@ title: "fundlix"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/hpoenixf/fundlix"
-published_at: "2026-12-23T09:31:31Z"
+published_at: "2026-12-23T20:02:32Z"
 quality_score: 82.71
 schema_version: 2
 tags: ["agent-runtime", "ai-agent", "checkpointing", "cli", "durable-execution", "harness", "harness-engineering", "investment-research", "learning-by-doing", "llm", "nodejs", "personal-finance", "postgresql", "research-agent", "typescript", "wealth-management"]

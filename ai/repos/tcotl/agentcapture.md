@@ -4,7 +4,7 @@ title: "AgentCapture"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Tcotl/AgentCapture"
-published_at: "2026-12-23T15:27:42Z"
+published_at: "2026-12-23T21:02:31Z"
 quality_score: 88.42
 schema_version: 2
 tags: ["ai-agent", "ai-security", "cyber-deception", "deception", "fastapi", "honeypot", "llm-security", "mcp", "prompt-injection", "python", "red-team", "security-tools", "threat-intelligence"]
