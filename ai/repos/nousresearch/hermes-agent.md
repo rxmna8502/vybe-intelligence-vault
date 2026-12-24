@@ -4,7 +4,7 @@ title: "hermes-agent"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/NousResearch/hermes-agent"
-published_at: "2026-12-24T04:43:42Z"
+published_at: "2026-12-24T15:21:42Z"
 quality_score: 90.0
 schema_version: 2
 tags: ["ai", "ai-agent", "ai-agents", "anthropic", "chatgpt", "claude", "claude-code", "codex", "hermes", "hermes-agent", "llm", "nous-research", "openai"]
@@ -20,5 +20,5 @@ The agent that grows with you
 
 The agent that grows with you
 
-Stars: 275799
+Stars: 275901
 URL: https://github.com/NousResearch/hermes-agent

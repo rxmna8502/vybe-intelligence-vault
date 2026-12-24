@@ -4,7 +4,7 @@ title: "publisher"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/malloydata/publisher"
-published_at: "2026-12-23T21:02:18Z"
+published_at: "2026-12-24T15:21:26Z"
 quality_score: 86.43
 schema_version: 2
 tags: ["ai-agents", "ai-governance", "ai-tools", "analytics", "analytics-dashboard", "analytics-engineering", "business-intelligence", "data", "data-modeling", "data-transformation", "data-visualization", "database", "mcp", "mcp-server", "model-context-protocol", "query-engine"]

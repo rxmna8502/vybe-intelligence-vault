@@ -4,7 +4,7 @@ title: "endo"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/contour-terminal/endo"
-published_at: "2026-12-23T20:55:04Z"
+published_at: "2026-12-24T15:23:56Z"
 quality_score: 80.44
 schema_version: 2
 tags: ["ai-agent", "fsharp", "functional-programming", "grapheme-cluster", "shell", "sixel", "terminal", "terminal-graphics", "unicode"]

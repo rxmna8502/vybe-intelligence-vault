@@ -4,7 +4,7 @@ title: "nanobot"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/HKUDS/nanobot"
-published_at: "2026-12-23T15:06:34Z"
+published_at: "2026-12-24T15:19:43Z"
 quality_score: 90.0
 schema_version: 2
 tags: ["agent-framework", "ai-agent", "ai-agents", "chatbot", "chatops", "discord-bot", "llm-agents", "llms", "local-llm", "mcp", "model-context-protocol", "multi-agent", "openai-compatible", "openclaw", "personal-ai-assistant", "python"]
@@ -20,5 +20,5 @@ Your lightweight open-source personal agent.
 
 Your lightweight open-source personal agent.
 
-Stars: 50945
+Stars: 50972
 URL: https://github.com/HKUDS/nanobot

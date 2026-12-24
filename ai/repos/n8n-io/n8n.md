@@ -4,7 +4,7 @@ title: "n8n"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/n8n-io/n8n"
-published_at: "2026-12-23T21:00:50Z"
+published_at: "2026-12-24T15:12:47Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ai", "apis", "automation", "cli", "data-flow", "development", "integration-framework", "integrations", "ipaas", "low-code", "low-code-platform", "mcp", "mcp-client", "mcp-server", "n8n", "no-code"]
@@ -20,5 +20,5 @@ Fair-code workflow automation platform with native AI capabilities. Combine visu
 
 Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 
-Stars: 215085
+Stars: 215360
 URL: https://github.com/n8n-io/n8n

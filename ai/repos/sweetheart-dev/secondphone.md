@@ -4,7 +4,7 @@ title: "secondphone"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/sweetheart-dev/secondphone"
-published_at: "2026-12-23T09:22:32Z"
+published_at: "2026-12-24T15:00:18Z"
 quality_score: 78.22
 schema_version: 2
 tags: ["accessibility", "ai-agent", "android", "android-automation", "automation", "chatgpt", "claude", "claude-code", "codex", "mcp", "mcp-server", "model-context-protocol"]

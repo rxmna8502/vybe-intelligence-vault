@@ -4,7 +4,7 @@ title: "PI-Desktop"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/vastsa/PI-Desktop"
-published_at: "2026-12-24T04:15:51Z"
+published_at: "2026-12-24T14:59:43Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ai-agent", "coding-agent", "desktop-app", "electron", "global", "i18n", "local-first", "mcp", "pi", "pi-agent", "pi-desktop", "plugins", "react", "rust", "typescript"]
@@ -20,5 +20,5 @@ Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harnes
 
 Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins
 
-Stars: 8722
+Stars: 8729
 URL: https://github.com/vastsa/PI-Desktop

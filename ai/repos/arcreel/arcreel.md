@@ -4,21 +4,21 @@ title: "ArcReel"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/ArcReel/ArcReel"
-published_at: "2026-12-23T15:18:45Z"
+published_at: "2026-12-24T15:21:21Z"
 quality_score: 100.0
 schema_version: 2
-tags: ["agentic-workflow", "ai-agent", "ai-animation", "ai-video-generator", "capcut", "claude-agent-sdk", "content-creation", "docker", "ffmpeg", "image-to-video", "multi-provider", "novel-to-video", "reference-to-video", "script-to-video", "self-hosted", "short-drama"]
+tags: ["agentic-workflow", "ai-agent", "ai-animation", "ai-video-generator", "content-creation", "desktop", "docker", "electron", "ffmpeg", "image-to-video", "mcp", "multi-provider", "novel-to-video", "reference-to-video", "script-to-video", "self-hosted"]
 ---
 
 # ArcReel
 
 ## Summary
 
-AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production
+Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace
 
 # ArcReel/ArcReel
 
-AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production
+Agent 驱动的开源 AI 视频创作工作台：将小说、剧本、商品素材或一句灵感转化为角色一致、过程可控、可继续编辑的视频与剪映草稿 | Agent-driven, open-source AI video creation workspace
 
-Stars: 7776
+Stars: 7797
 URL: https://github.com/ArcReel/ArcReel
