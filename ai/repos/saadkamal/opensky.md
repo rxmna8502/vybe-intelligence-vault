@@ -4,7 +4,7 @@ title: "opensky"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/saadkamal/opensky"
-published_at: "2026-12-23T20:02:26Z"
+published_at: "2026-12-24T20:12:51Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ai-agent", "chatgpt", "codex", "computer-use", "desktop-agent", "desktop-automation", "electron", "gemini-live", "hyprland", "linux", "macos", "ollama", "omarchy", "openai-skydive", "openrouter", "skydive"]
@@ -20,5 +20,5 @@ The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux.
 
 The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 
-Stars: 7821
+Stars: 8110
 URL: https://github.com/saadkamal/opensky

@@ -4,7 +4,7 @@ title: "threadnote"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/threadnote/threadnote"
-published_at: "2026-12-23T20:31:20Z"
+published_at: "2026-12-24T20:54:22Z"
 quality_score: 79.91
 schema_version: 2
 tags: ["ai-memory", "claude-code", "code-graph", "codex", "coding-agents", "cursor", "local-first", "mcp", "mcp-server", "model-context-protocol"]

@@ -4,7 +4,7 @@ title: "IncarnaMind"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/IncarnaMind/IncarnaMind"
-published_at: "2026-12-24T15:22:11Z"
+published_at: "2026-12-24T20:42:43Z"
 quality_score: 94.37
 schema_version: 2
 tags: ["ai-agents", "ai-assistant", "chat-with-pdf", "citations", "claude-code", "desktop-app", "document-qa", "fact-checking", "financial-analysis", "knowledge-management", "llm", "local-first", "mcp-server", "meeting-assistant", "note-taking", "notebooklm"]

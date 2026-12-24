@@ -4,7 +4,7 @@ title: "Scout"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Raven-Scout/Scout"
-published_at: "2026-12-24T15:07:29Z"
+published_at: "2026-12-24T20:57:30Z"
 quality_score: 78.42
 schema_version: 2
 tags: ["agentic", "ai-agent", "ai-agents", "anthropic", "autonomous-agents", "claude", "claude-code", "claude-code-plugin", "daily-briefing", "knowledge-graph", "llm", "local-first", "macos", "mcp", "mcp-server", "obsidian"]

@@ -4,7 +4,7 @@ title: "agentconnect"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/agentconnect-md/agentconnect"
-published_at: "2026-12-24T04:45:48Z"
+published_at: "2026-12-24T20:33:02Z"
 quality_score: 97.0
 schema_version: 2
 tags: ["agent-client-protocol", "agent-sandbox", "ai-agent", "claude-tag-alternative", "codereview", "developer-tools", "github", "jev", "kubernetes", "multi-agent", "slack", "typescript"]

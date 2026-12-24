@@ -4,7 +4,7 @@ title: "sutando"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/sonichi/sutando"
-published_at: "2026-12-24T04:40:37Z"
+published_at: "2026-12-24T20:56:11Z"
 quality_score: 91.17
 schema_version: 2
 tags: ["ai-agent", "automation", "claude", "gemini", "macos", "multi-agent", "open-source", "personal-ai", "self-hosted", "self-improving", "voice-agent", "voice-assistant"]

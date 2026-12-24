@@ -4,8 +4,8 @@ title: "PurePoint"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/2witstudios/PurePoint"
-published_at: "2026-12-24T04:43:55Z"
-quality_score: 79.47
+published_at: "2026-12-24T20:47:40Z"
+quality_score: 79.62
 schema_version: 2
 tags: ["agent-client-protocol", "agent-orchestration", "ai-agent", "ai-agents", "ai-assistant", "claude-code", "cli", "codex", "coding-agents", "git-worktree", "ios", "macos", "multiplexer", "native", "opencode", "terminal"]
 ---
@@ -20,5 +20,5 @@ Agent / terminal / file / browser multiplexer with an orchestration CLI for nest
 
 Agent / terminal / file / browser multiplexer with an orchestration CLI for nested-worktree agent workflows. Remote and mobile access. Bring your own agents.
 
-Stars: 27
+Stars: 28
 URL: https://github.com/2witstudios/PurePoint

@@ -4,8 +4,8 @@ title: "OpenContracts"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Open-Source-Legal/OpenContracts"
-published_at: "2026-12-23T15:15:19Z"
-quality_score: 97.01
+published_at: "2026-12-24T20:47:14Z"
+quality_score: 97.02
 schema_version: 2
 tags: ["agent", "agentic-ai", "ai", "ai-agents", "contracts", "document-intelligence", "etl", "etl-pipeline", "knowledge-graph", "legal-ai", "legaltech", "llm", "mcp", "mcp-server", "open-source-legal", "prompt-engineering"]
 ---
@@ -20,5 +20,5 @@ The open-source document backend for legal AI: ingestion, annotation, permission
 
 The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.
 
-Stars: 1588
+Stars: 1591
 URL: https://github.com/Open-Source-Legal/OpenContracts

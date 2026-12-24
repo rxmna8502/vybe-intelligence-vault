@@ -4,7 +4,7 @@ title: "EDDI"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/labsai/EDDI"
-published_at: "2026-12-24T15:21:29Z"
+published_at: "2026-12-24T20:53:32Z"
 quality_score: 91.31
 schema_version: 2
 tags: ["a2a", "ai-agents", "ai-orchestration", "chatbot", "conversation-memory", "conversational-ai", "docker", "enterprise-ai", "java", "langchain4j", "llm", "mcp-client", "mcp-server", "mongodb", "multi-agent", "postgres"]

@@ -4,7 +4,7 @@ title: "oh-my-pi"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/can1357/oh-my-pi"
-published_at: "2026-12-24T04:30:43Z"
+published_at: "2026-12-24T20:45:38Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ai-agent", "ai-coding-agent", "anthropic", "bun", "claude", "cli", "coding-assistant", "llm", "mcp", "multi-provider", "openai", "rust", "terminal", "tui", "typescript"]
@@ -20,5 +20,5 @@ tags: ["ai-agent", "ai-coding-agent", "anthropic", "bun", "claude", "cli", "codi
 
 ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 
-Stars: 41885
+Stars: 41936
 URL: https://github.com/can1357/oh-my-pi
