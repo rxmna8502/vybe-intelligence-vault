@@ -4,8 +4,8 @@ title: "open-walnut"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/EvanZhang008/open-walnut"
-published_at: "2026-12-23T20:59:01Z"
-quality_score: 86.24
+published_at: "2026-12-24T04:43:29Z"
+quality_score: 86.27
 schema_version: 2
 tags: ["acp", "agent-client-protocol", "ai-agent", "ai-productivity", "claude", "claude-code", "cli", "developer-tools", "knowledge-management", "llm", "local-first", "open-source", "personal-assistant", "productivity", "remote-development", "self-hosted"]
 ---
@@ -20,5 +20,5 @@ Claude Code on your laptop and remote dev boxes, in one web page. Sessions keep 
 
 Claude Code on your laptop and remote dev boxes, in one web page. Sessions keep running when SSH drops (no tmux), each session's changes get their own diff, plus tasks, notes, and memory. Self-hosted.
 
-Stars: 132
+Stars: 133
 URL: https://github.com/EvanZhang008/open-walnut

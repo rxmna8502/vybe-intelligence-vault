@@ -4,7 +4,7 @@ title: "agentconnect"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/agentconnect-md/agentconnect"
-published_at: "2026-12-23T09:29:57Z"
+published_at: "2026-12-24T04:45:48Z"
 quality_score: 97.0
 schema_version: 2
 tags: ["agent-client-protocol", "agent-sandbox", "ai-agent", "claude-tag-alternative", "codereview", "developer-tools", "github", "jev", "kubernetes", "multi-agent", "slack", "typescript"]
@@ -20,5 +20,5 @@ The open-source, multi-agent alternative to Claude Tag.  @ any agent, wherever w
 
 The open-source, multi-agent alternative to Claude Tag.  @ any agent, wherever work happens, they work alongside your team, learning as they go.
 
-Stars: 1583
+Stars: 1584
 URL: https://github.com/agentconnect-md/agentconnect

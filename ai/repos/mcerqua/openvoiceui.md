@@ -4,7 +4,7 @@ title: "OpenVoiceUI"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/MCERQUA/OpenVoiceUI"
-published_at: "2026-12-23T20:47:15Z"
+published_at: "2026-12-24T04:14:13Z"
 quality_score: 84.59
 schema_version: 2
 tags: ["ai-agent", "ai-assistant", "ai-canvas", "ai-voice", "docker", "flask", "llm", "music-generation", "openclaw", "pinokio", "self-hosted", "speech-to-text", "stt", "text-to-speech", "tts", "voice-agent"]

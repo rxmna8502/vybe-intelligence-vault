@@ -4,7 +4,7 @@ title: "repowise"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/repowise-dev/repowise"
-published_at: "2026-12-23T20:57:41Z"
+published_at: "2026-12-24T04:46:56Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agentic-coding", "claude-code", "code-complexity", "code-health", "code-intelligence", "code-quality", "code-review", "coding-agents", "context-engineering", "cursor", "dead-code", "documentation", "git-analytics", "mcp", "mcp-server", "profiling"]
@@ -20,5 +20,5 @@ Open source index for coding agents. Up to 99% fewer files opened, plus the call
 
 Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
 
-Stars: 8678
+Stars: 8680
 URL: https://github.com/repowise-dev/repowise

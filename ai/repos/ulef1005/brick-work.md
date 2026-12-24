@@ -4,7 +4,7 @@ title: "brick-work"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Ulef1005/brick-work"
-published_at: "2026-12-23T20:57:53Z"
+published_at: "2026-12-24T04:39:41Z"
 quality_score: 80.8
 schema_version: 2
 tags: ["afol", "bricklink", "bricklink-api", "brickset", "collection-manager", "homelab", "inventory-management", "lego", "lego-collection", "mcp-server", "model-context-protocol", "openapi", "rebrickable", "rebrickable-api", "self-hosted"]

@@ -4,7 +4,7 @@ title: "whitecat-tg-assistant-commercial-build"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/oxbaimao/whitecat-tg-assistant-commercial-build"
-published_at: "2026-12-23T09:07:29Z"
+published_at: "2026-12-24T04:24:26Z"
 quality_score: 84.68
 schema_version: 2
 tags: ["claude-mcp", "mcp-server", "telegram-bot-ai-assistant", "telegram-chinese", "telegram-marketing-automation"]

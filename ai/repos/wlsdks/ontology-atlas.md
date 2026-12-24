@@ -4,7 +4,7 @@ title: "ontology-atlas"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/wlsdks/ontology-atlas"
-published_at: "2026-12-23T21:02:29Z"
+published_at: "2026-12-24T04:47:18Z"
 quality_score: 87.65
 schema_version: 2
 tags: ["ai-agents", "claude-code", "code-visualization", "codebase", "codex", "coding-agents", "developer-tools", "forward-deployed-engineering", "knowledge-graph", "linux", "macos", "markdown", "mcp-server", "ontology", "ontology-engineering", "software-architecture"]

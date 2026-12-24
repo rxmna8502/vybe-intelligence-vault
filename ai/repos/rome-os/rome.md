@@ -4,8 +4,8 @@ title: "rome"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/rome-os/rome"
-published_at: "2026-12-23T15:22:52Z"
-quality_score: 95.75
+published_at: "2026-12-24T04:37:13Z"
+quality_score: 95.77
 schema_version: 2
 tags: ["agent", "agent-os", "ai-agent", "ai-assistant", "claude-code", "codex", "grok-bot-alternative", "llm", "muse-alternative", "open-source", "personal-ai", "self-hosted", "workflow-automation"]
 ---
@@ -20,5 +20,5 @@ A compounding agent OS for recursive agents. Also an open source alternative to 
 
 A compounding agent OS for recursive agents. Also an open source alternative to Grok Bot and Meta's Muse.
 
-Stars: 1187
+Stars: 1194
 URL: https://github.com/rome-os/rome
