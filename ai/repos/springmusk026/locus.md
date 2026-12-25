@@ -4,7 +4,7 @@ title: "locus"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/springmusk026/locus"
-published_at: "2026-12-24T04:44:17Z"
+published_at: "2026-12-25T15:25:19Z"
 quality_score: 78.62
 schema_version: 2
 tags: ["ai-agent", "android", "byok", "claude", "gemma", "jetpack-compose", "kotlin", "llm", "local-first", "mcp", "on-device-ai", "openai", "privacy"]

@@ -4,8 +4,8 @@ title: "dsh-mobile"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/saya-ch/dsh-mobile"
-published_at: "2026-12-23T09:30:43Z"
-quality_score: 95.59
+published_at: "2026-12-25T15:09:34Z"
+quality_score: 95.66
 schema_version: 2
 tags: ["ai-agent", "android", "cloudflared", "coding-agent", "cpolar", "deepseek", "deepseek-harness", "dsh-plugin", "frp", "iroh", "mobile", "pwa", "remote-access", "self-hosted", "tailscale", "webview"]
 ---
@@ -20,5 +20,5 @@ DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和
 
 DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。
 
-Stars: 1145
+Stars: 1164
 URL: https://github.com/saya-ch/dsh-mobile

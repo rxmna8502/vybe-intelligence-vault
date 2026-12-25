@@ -4,7 +4,7 @@ title: "ReadAnyDoc"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/arpitpatel25/ReadAnyDoc"
-published_at: "2026-12-23T20:57:59Z"
+published_at: "2026-12-25T15:01:07Z"
 quality_score: 79.62
 schema_version: 2
 tags: ["citations", "claude", "docling-alternative", "document-ai", "document-parser", "document-parsing", "intelligent-document-processing", "invoice-parsing", "llamaparse-alternative", "llm", "mcp", "mcp-server", "ocr", "ollama", "pdf", "pdf-to-markdown"]

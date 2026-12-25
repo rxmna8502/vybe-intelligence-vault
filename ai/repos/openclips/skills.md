@@ -4,7 +4,7 @@ title: "skills"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/openclips/skills"
-published_at: "2026-12-24T20:33:13Z"
+published_at: "2026-12-25T14:58:00Z"
 quality_score: 83.69
 schema_version: 2
 tags: ["ad-creative", "agent-skills", "ai-agents", "ai-video", "antigravity", "claude-code", "codex", "content-creation", "creative-automation", "cursor", "gemini-cli-extension", "mcp", "mcp-server", "model-context-protocol", "motion-graphics", "openclips"]

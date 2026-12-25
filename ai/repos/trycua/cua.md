@@ -4,7 +4,7 @@ title: "cua"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/trycua/cua"
-published_at: "2026-12-25T04:24:26Z"
+published_at: "2026-12-25T15:23:33Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent", "ai-agent", "apple", "computer-use", "computer-use-agent", "containerization", "cua", "desktop-automation", "hacktoberfest", "lume", "macos", "manus", "operator", "swift", "virtualization", "virtualization-framework"]
@@ -20,5 +20,5 @@ Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchma
 
 Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 
-Stars: 37038
+Stars: 37077
 URL: https://github.com/trycua/cua

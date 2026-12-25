@@ -4,7 +4,7 @@ title: "hermes-conduit"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/kaishi00/hermes-conduit"
-published_at: "2026-12-25T04:28:58Z"
+published_at: "2026-12-25T15:23:44Z"
 quality_score: 94.71
 schema_version: 2
 tags: ["ai-agent", "hermes-agent", "ios", "self-hosted", "swiftui"]
@@ -20,5 +20,5 @@ Conduit — native SwiftUI iOS client for Hermes Agent
 
 Conduit — native SwiftUI iOS client for Hermes Agent
 
-Stars: 934
+Stars: 935
 URL: https://github.com/kaishi00/hermes-conduit

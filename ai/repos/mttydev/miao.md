@@ -4,8 +4,8 @@ title: "miao"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/mttydev/miao"
-published_at: "2026-12-23T15:02:47Z"
-quality_score: 92.32
+published_at: "2026-12-25T15:06:12Z"
+quality_score: 92.33
 schema_version: 2
 tags: ["ai", "ai-agent", "cli", "coding-agent", "developer-tools", "llm", "lsp", "mcp", "rust", "terminal", "tui"]
 ---
@@ -20,5 +20,5 @@ An open-source AI agent that works with you in the terminal. Your models, durabl
 
 An open-source AI agent that works with you in the terminal. Your models, durable sessions, visible cost. Works with mtty for an integrated workspace.
 
-Stars: 539
+Stars: 540
 URL: https://github.com/mttydev/miao
