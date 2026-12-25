@@ -4,7 +4,7 @@ title: "NyxID"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ChronoAIProject/NyxID"
-published_at: "2026-12-23T20:32:54Z"
+published_at: "2026-12-25T20:25:20Z"
 quality_score: 81.43
 schema_version: 2
 tags: ["ai-agents", "api-gateway", "claude-code", "codex", "credential-management", "cursor", "mcp", "mcp-server", "nat-traversal", "nyx", "nyxid", "oauth2", "oidc", "react", "reverse-proxy", "rust"]

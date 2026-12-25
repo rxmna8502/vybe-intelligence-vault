@@ -4,7 +4,7 @@ title: "AssetStudio"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ling-kong-ran/AssetStudio"
-published_at: "2026-12-25T15:16:55Z"
+published_at: "2026-12-25T20:23:49Z"
 quality_score: 78.22
 schema_version: 2
 tags: ["3d-generation", "3d-modeling", "ai-agents", "animation", "blender", "claude-code", "codex", "game-assets", "gamedev", "generative-ai", "godot", "langgraph", "local-first", "mcp", "mcp-server", "motion-capture"]

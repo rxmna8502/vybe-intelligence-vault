@@ -4,7 +4,7 @@ title: "gsd-task-manager"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/vscarpenter/gsd-task-manager"
-published_at: "2026-12-23T20:55:37Z"
+published_at: "2026-12-25T20:23:22Z"
 quality_score: 81.23
 schema_version: 2
 tags: ["eisenhower-matrix", "mcp-server", "model-context-protocol", "nextjs", "npm-package", "task-manager", "typescript"]

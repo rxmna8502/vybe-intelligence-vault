@@ -4,8 +4,8 @@ title: "gortex"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/zzet/gortex"
-published_at: "2026-12-25T04:27:10Z"
-quality_score: 99.83
+published_at: "2026-12-25T20:57:52Z"
+quality_score: 99.84
 schema_version: 2
 tags: ["ai-tools", "code-analysis", "code-assistant", "codegraph", "context-window", "context-window-optimization", "graphrag", "knowledge-graph", "local-first", "mcp", "mcp-server"]
 ---
@@ -20,5 +20,5 @@ Fast code graph and code intelligence with real-time updates. Connect code, infr
 
 Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local daemon serves Claude Code, Codex, Cursor, and 18 more agents at once: exact source, callers and blast radius in one call. 258 languages. MCP + CLI. 100% local.
 
-Stars: 3039
+Stars: 3044
 URL: https://github.com/zzet/gortex

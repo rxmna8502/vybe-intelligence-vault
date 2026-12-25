@@ -4,7 +4,7 @@ title: "flywheel"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/wsauret/flywheel"
-published_at: "2026-12-24T20:28:55Z"
+published_at: "2026-12-25T21:02:46Z"
 quality_score: 78.22
 schema_version: 2
 tags: ["ai", "ai-agent", "bun", "coding-agent", "terminal-ui", "tui"]

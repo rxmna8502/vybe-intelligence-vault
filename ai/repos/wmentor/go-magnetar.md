@@ -1,10 +1,10 @@
 ---
 resource_id: "ai/repos/wmentor/go-magnetar"
 title: "go-magnetar"
-category: "ai/tools"
+category: "ai/agents"
 status: "active"
 source_url: "https://github.com/wmentor/go-magnetar"
-published_at: "2026-12-23T15:06:40Z"
+published_at: "2026-12-25T20:06:41Z"
 quality_score: 80.19
 schema_version: 2
 tags: ["ai-agent", "ai-assistant", "ai-harness", "ai-tools", "cli", "confluence", "gitlab", "golang", "harness", "harness-ai", "jira", "knowledge-base", "llm", "mcp", "mcp-server", "qdrant"]

@@ -4,7 +4,7 @@ title: "evener"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/prime-radiant-inc/evener"
-published_at: "2026-12-25T04:31:48Z"
+published_at: "2026-12-25T21:03:45Z"
 quality_score: 89.03
 schema_version: 2
 tags: ["ai-agent", "cli", "coding-agent", "go", "llm"]

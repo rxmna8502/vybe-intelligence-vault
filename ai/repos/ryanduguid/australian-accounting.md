@@ -4,7 +4,7 @@ title: "australian-accounting"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ryanduguid/australian-accounting"
-published_at: "2026-12-23T20:57:55Z"
+published_at: "2026-12-25T21:04:50Z"
 quality_score: 79.47
 schema_version: 2
 tags: ["accounting", "accounting-ai", "agent-skills", "ato", "ato-benchmarks", "australia", "australian-accounting", "australian-tax", "claude-code", "codex", "cursor", "division-7a", "mcp", "mcp-server", "model-context-protocol", "payday-super"]
@@ -14,11 +14,11 @@ tags: ["accounting", "accounting-ai", "agent-skills", "ato", "ato-benchmarks", "
 
 ## Summary
 
-Australian tax and payroll calculators for accountants. Run the MCP server with Python or use the native Rust build with 83 rate records and 181 worksheet schemas. Use synthetic data only.
+Australian tax, BAS, Division 7A and Payday Super engines with 181 worksheets and 83 rate records. Run the native Rust MCP server locally or try the hosted connector. Synthetic data only.
 
 # ryanduguid/australian-accounting
 
-Australian tax and payroll calculators for accountants. Run the MCP server with Python or use the native Rust build with 83 rate records and 181 worksheet schemas. Use synthetic data only.
+Australian tax, BAS, Division 7A and Payday Super engines with 181 worksheets and 83 rate records. Run the native Rust MCP server locally or try the hosted connector. Synthetic data only.
 
 Stars: 27
 URL: https://github.com/ryanduguid/australian-accounting

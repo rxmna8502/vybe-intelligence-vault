@@ -4,7 +4,7 @@ title: "spree"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/spree/spree"
-published_at: "2026-12-24T15:19:05Z"
+published_at: "2026-12-25T20:55:29Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ai-agents", "b2b-commerce", "docker", "e-commerce", "ecommerce", "ecommerce-api", "ecommerce-framework", "ecommerce-platform", "headless", "headless-commerce", "headless-ecommerce", "marketplace", "mcp-server", "multi-tenant", "multi-vendor", "multi-vendor-ecommerce"]

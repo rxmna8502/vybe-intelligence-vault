@@ -4,7 +4,7 @@ title: "ragon"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/dreamference/ragon"
-published_at: "2026-12-25T15:26:26Z"
+published_at: "2026-12-25T21:04:44Z"
 quality_score: 81.33
 schema_version: 2
 tags: ["ai-agent", "ai-coding-assistant", "air-gapped", "coding-agent", "confidential-ai", "dgx-spark", "gb10", "llm-inference", "local-ai", "local-llm", "nvidia-dgx-spark", "nvidia-gb10", "privacy", "self-hosted", "sglang", "vllm"]

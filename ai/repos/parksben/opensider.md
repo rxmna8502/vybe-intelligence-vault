@@ -4,7 +4,7 @@ title: "opensider"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/parksben/opensider"
-published_at: "2026-12-24T04:47:10Z"
+published_at: "2026-12-25T20:18:50Z"
 quality_score: 78.22
 schema_version: 2
 tags: ["acp", "agent-cli", "ai-agent", "browser-automation", "browser-extension", "chrome-extension", "claude-code", "copilot", "cursor", "opencode", "web-automation"]

@@ -4,7 +4,7 @@ title: "awesome-mcp-servers"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/TensorBlock/awesome-mcp-servers"
-published_at: "2026-12-25T15:27:10Z"
+published_at: "2026-12-25T21:04:54Z"
 quality_score: 96.81
 schema_version: 2
 tags: ["anthropic", "awesome", "genai", "mcp", "mcp-server", "mcp-server-discovery", "mcp-servers", "model-context-protocol"]
@@ -20,5 +20,5 @@ Community-curated MCP server index with project profiles, install-config preview
 
 Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.
 
-Stars: 1516
+Stars: 1517
 URL: https://github.com/TensorBlock/awesome-mcp-servers

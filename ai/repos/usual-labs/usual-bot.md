@@ -4,8 +4,8 @@ title: "usual-bot"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/usual-labs/usual-bot"
-published_at: "2026-12-23T20:44:34Z"
-quality_score: 78.62
+published_at: "2026-12-25T20:43:25Z"
+quality_score: 78.8
 schema_version: 2
 tags: ["agent-ui", "ai-agent", "ai-agents", "bot-mode", "chat-client", "hermes", "hermes-agent", "ios", "iphone", "llm", "mac-app", "macos", "messenger", "nous-research", "swift", "swiftui"]
 ---
@@ -20,5 +20,5 @@ A new home for your Hermes Bots: a native Mac and iPhone messenger that works wi
 
 A new home for your Hermes Bots: a native Mac and iPhone messenger that works with Hermes Bot Mode. Chat with your Bots, approve commands, group them in rooms, call them.
 
-Stars: 22
+Stars: 23
 URL: https://github.com/usual-labs/usual-bot

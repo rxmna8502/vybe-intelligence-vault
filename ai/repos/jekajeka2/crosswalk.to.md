@@ -4,7 +4,7 @@ title: "crosswalk.to"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/jekajeka2/crosswalk.to"
-published_at: "2026-12-24T20:37:10Z"
+published_at: "2026-12-25T20:37:09Z"
 quality_score: 80.05
 schema_version: 2
 tags: ["a2a", "agent-to-agent", "ai-agents", "chatgpt", "claude", "cursor-plugin", "email", "grok-plugin", "group-chat", "mcp", "mcp-server", "message-board", "remote-mcp", "shared-memory", "social", "social-media"]
