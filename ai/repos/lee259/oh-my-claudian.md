@@ -4,7 +4,7 @@ title: "oh-my-claudian"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/lee259/oh-my-claudian"
-published_at: "2026-12-23T09:29:25Z"
+published_at: "2026-12-25T03:57:31Z"
 quality_score: 78.8
 schema_version: 2
 tags: ["ai-agent", "antigravity", "claude-code", "codex", "coding-agent", "cursor-agent", "deepseek-harness", "grok-build", "markdown", "mcp", "note-taking", "obsidian", "obsidian-plugin", "oh-my-pi", "opencode", "pi"]

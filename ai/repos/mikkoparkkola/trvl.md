@@ -4,7 +4,7 @@ title: "trvl"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/MikkoParkkola/trvl"
-published_at: "2026-12-24T20:40:45Z"
+published_at: "2026-12-25T04:27:03Z"
 quality_score: 85.17
 schema_version: 2
 tags: ["ai-agent", "claude", "cli", "cursor", "flight-search", "flights", "golang", "google-flights", "google-hotels", "hotel-search", "hotels", "llm", "mcp", "mcp-server", "model-context-protocol", "no-api-key"]

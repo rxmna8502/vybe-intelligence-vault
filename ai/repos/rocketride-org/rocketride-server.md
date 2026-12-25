@@ -4,7 +4,7 @@ title: "rocketride-server"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/rocketride-org/rocketride-server"
-published_at: "2026-12-23T21:02:04Z"
+published_at: "2026-12-25T04:23:41Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent-framework", "agent-harness", "agent-orchestration", "agentic-ai", "ai-agents", "ai-observability", "cpp", "document-processing", "llm", "llmops", "mcp", "mcp-server", "meta-harness", "model-context-protocol", "open-source", "rag"]

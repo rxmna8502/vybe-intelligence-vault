@@ -4,7 +4,7 @@ title: "customermates"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/customermates/customermates"
-published_at: "2026-12-24T15:19:45Z"
+published_at: "2026-12-25T04:05:59Z"
 quality_score: 88.58
 schema_version: 2
 tags: ["ai-agents", "chatgpt", "claude", "crm", "crm-system", "customer-relationship-management", "docker", "linkedin", "mcp", "mcp-server", "model-context-protocol", "n8n", "nextjs", "sales", "sales-pipeline", "self-hosted"]

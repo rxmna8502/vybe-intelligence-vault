@@ -4,7 +4,7 @@ title: "ssmcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/LIghtJUNction/ssmcp"
-published_at: "2026-12-24T20:46:38Z"
+published_at: "2026-12-25T04:24:28Z"
 quality_score: 79.31
 schema_version: 2
 tags: ["agent", "android", "cli", "file-transfer", "mcp", "mcp-client", "mcp-gateway", "mcp-server", "model-context-protocol", "rust", "self-hosted"]

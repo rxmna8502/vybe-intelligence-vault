@@ -4,7 +4,7 @@ title: "openmake_llm"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/openmake/openmake_llm"
-published_at: "2026-12-24T20:56:13Z"
+published_at: "2026-12-25T04:26:09Z"
 quality_score: 81.81
 schema_version: 2
 tags: ["ai-agent", "ai-assistant", "ai-workspace", "deep-research", "discord-bot", "docker", "homelab", "litellm", "local-llm", "mcp", "model-context-protocol", "multi-agent", "nextjs", "open-source", "open-weight", "openai-compatible"]

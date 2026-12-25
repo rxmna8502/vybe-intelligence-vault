@@ -4,8 +4,8 @@ title: "openSkydive"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/ThinkFlowLab/openSkydive"
-published_at: "2026-12-24T20:22:14Z"
-quality_score: 90.15
+published_at: "2026-12-25T03:55:00Z"
+quality_score: 90.34
 schema_version: 2
 tags: ["ai-agent", "claude", "claude-code", "codex", "computer-use", "desktop-agent", "desktop-automation", "gui-agent", "linux", "macos", "mcp-server", "ollama", "openai-skydive", "openjiuwen", "skydive", "skydive-alternative"]
 ---
@@ -20,5 +20,5 @@ Open-source alternative to OpenAI Skydive. Control your desktop by voice, text o
 
 Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.
 
-Stars: 326
+Stars: 341
 URL: https://github.com/ThinkFlowLab/openSkydive

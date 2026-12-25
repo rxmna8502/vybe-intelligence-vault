@@ -4,7 +4,7 @@ title: "pug"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/pug-sh/pug"
-published_at: "2026-12-24T20:47:27Z"
+published_at: "2026-12-25T04:10:56Z"
 quality_score: 86.58
 schema_version: 2
 tags: ["ai-crawlers", "analytics", "clickhouse", "cookieless", "dpdp", "event-tracking", "gdpr", "golang", "google-analytics-alternative", "mcp-server", "mixpanel", "mobile-analytics", "open-source-analytics", "posthog", "privacy", "privacy-friendly"]

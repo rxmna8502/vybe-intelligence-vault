@@ -1,11 +1,11 @@
 ---
 resource_id: "ai/repos/yushui2022/moltskin-browser"
 title: "Moltskin-Browser"
-category: "ai/agents"
+category: "ai/tools"
 status: "active"
 source_url: "https://github.com/yushui2022/Moltskin-Browser"
-published_at: "2026-12-23T14:57:38Z"
-quality_score: 89.86
+published_at: "2026-12-25T04:21:52Z"
+quality_score: 90.34
 schema_version: 2
 tags: ["ai-agent", "anti-detect-browser", "browser-automation", "claude-code", "fingerprint-browser", "mcp", "mcp-server", "multi-profile"]
 ---
@@ -20,5 +20,5 @@ Open-source anti-detect fingerprint browser built on patched Chromium — isolat
 
 Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
 
-Stars: 305
+Stars: 341
 URL: https://github.com/yushui2022/Moltskin-Browser

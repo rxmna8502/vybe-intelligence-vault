@@ -4,7 +4,7 @@ title: "bitrouter"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/bitrouter/bitrouter"
-published_at: "2026-12-24T20:07:02Z"
+published_at: "2026-12-25T04:26:22Z"
 quality_score: 88.91
 schema_version: 2
 tags: ["acp", "agent-guardrails", "agent-harness", "agent-observability", "ai-agent", "anthropic-compatible", "api-gateway", "claude-code", "codex", "hermes-agent", "litellm", "llm-gateway", "llm-router", "mcp", "openai-compatible", "openclaw"]

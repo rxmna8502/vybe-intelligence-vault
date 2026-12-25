@@ -4,7 +4,7 @@ title: "NestRS"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/YV17labs/NestRS"
-published_at: "2026-12-24T20:40:42Z"
+published_at: "2026-12-25T04:04:36Z"
 quality_score: 80.91
 schema_version: 2
 tags: ["backend", "events-manager", "framework", "graphql", "http-server", "mcp-server", "microservice", "modular-architecture", "nestjs", "nestrs", "orm", "postgresql-client", "queue-workers", "redis-client", "rest-api", "rust-lang"]

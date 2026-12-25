@@ -4,8 +4,8 @@ title: "xibe"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/xibe-ai/xibe"
-published_at: "2026-12-23T14:56:09Z"
-quality_score: 92.66
+published_at: "2026-12-25T04:04:30Z"
+quality_score: 92.65
 schema_version: 2
 tags: ["agentic-coding", "ai-agent", "anthropic", "claude", "claude-code", "claude-code-alternative", "cli", "coding-agent", "cpp", "developer-tools", "llm", "mcp", "ollama", "openai", "rag", "retrieval-augmented-generation"]
 ---
@@ -20,5 +20,5 @@ AI pair programming in your terminal — one static binary, sub-ms startup, any 
 
 AI pair programming in your terminal — one static binary, sub-ms startup, any model
 
-Stars: 582
+Stars: 581
 URL: https://github.com/xibe-ai/xibe

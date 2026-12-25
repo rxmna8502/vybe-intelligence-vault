@@ -4,7 +4,7 @@ title: "gugu"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/GUYI-AI/gugu"
-published_at: "2026-12-24T20:57:13Z"
+published_at: "2026-12-25T04:25:34Z"
 quality_score: 92.23
 schema_version: 2
 tags: ["ai-agent", "ai-agents", "ai-assistant", "ai-employee", "chat", "claude-code", "codex", "collaboration", "developer-tools", "digital-employee", "electron", "enterprise", "multi-agent", "personal-assistant", "self-hosted", "supabase"]

@@ -4,8 +4,8 @@ title: "kelvin"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/hridaya423/kelvin"
-published_at: "2026-12-23T21:00:06Z"
-quality_score: 95.02
+published_at: "2026-12-25T04:23:15Z"
+quality_score: 95.31
 schema_version: 2
 tags: ["ai-agents", "autorouter", "claude-code", "eda", "electronics", "kicad", "mcp", "mcp-server", "pcb", "pcb-design", "rust", "wgpu"]
 ---
@@ -20,5 +20,5 @@ PCB design, reimagined. A free, open-source PCB design tool in Rust that opens a
 
 PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.
 
-Stars: 1004
+Stars: 1073
 URL: https://github.com/hridaya423/kelvin
