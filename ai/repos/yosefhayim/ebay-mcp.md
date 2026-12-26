@@ -4,7 +4,7 @@ title: "ebay-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/YosefHayim/ebay-mcp"
-published_at: "2026-12-26T14:38:30Z"
+published_at: "2026-12-26T23:22:29Z"
 quality_score: 88.69
 schema_version: 2
 tags: ["ai-agents", "chatgpt", "claude", "cursor", "ebay", "ebay-api", "ecommerce", "local-first", "mcp-server", "model-context-protocol", "oauth2", "typescript"]

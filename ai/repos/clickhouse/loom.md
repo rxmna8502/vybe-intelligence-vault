@@ -4,7 +4,7 @@ title: "loom"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ClickHouse/loom"
-published_at: "2026-12-26T14:35:47Z"
+published_at: "2026-12-26T23:22:58Z"
 quality_score: 91.05
 schema_version: 2
 tags: ["agent-memory", "agentic-memory", "ai-memory", "claude-code", "claude-code-plugin", "clickhouse", "code-intelligence", "code-search", "codex", "codex-plugin", "coding-agents", "context-engineering", "document-search", "gemini-cli-extension", "knowledge-base", "long-term-memory"]

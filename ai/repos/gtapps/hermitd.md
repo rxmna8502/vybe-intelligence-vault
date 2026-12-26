@@ -4,8 +4,8 @@ title: "hermitd"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/gtapps/hermitd"
-published_at: "2026-12-25T04:31:24Z"
-quality_score: 74.64
+published_at: "2026-12-26T22:57:15Z"
+quality_score: 74.73
 schema_version: 2
 tags: ["ai", "ai-agent", "anthropic", "autonomous-agent", "claude", "claude-code", "claude-code-plugin", "hermit", "self-hosted"]
 ---
@@ -20,5 +20,5 @@ Always-on Claude Code Agent: Local, customizable.
 
 Always-on Claude Code Agent: Local, customizable.
 
-Stars: 91
+Stars: 93
 URL: https://github.com/gtapps/hermitd

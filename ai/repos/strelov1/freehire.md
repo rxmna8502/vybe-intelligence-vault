@@ -4,7 +4,7 @@ title: "freehire"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/strelov1/freehire"
-published_at: "2026-12-26T14:35:33Z"
+published_at: "2026-12-26T23:17:40Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ats", "career", "golang", "hiring", "job-aggregator", "job-board", "job-scraper", "job-search", "jobs", "jobs-api", "langchain", "llm", "mcp-server", "meilisearch", "postgresql", "recruitment"]
@@ -20,5 +20,5 @@ Free, open-source search engine for tech jobs from company career boards. Crawle
 
 Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.
 
-Stars: 4187
+Stars: 4197
 URL: https://github.com/strelov1/freehire

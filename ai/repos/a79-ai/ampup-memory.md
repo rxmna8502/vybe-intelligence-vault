@@ -4,7 +4,7 @@ title: "ampup-memory"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/A79-ai/ampup-memory"
-published_at: "2026-12-26T19:55:08Z"
+published_at: "2026-12-26T22:46:50Z"
 quality_score: 83.75
 schema_version: 2
 tags: ["agent-memory", "ai-agents", "ai-memory", "apache-iceberg", "claude-code", "coding-agents", "data-lake", "langgraph", "llamaindex", "llm", "llm-agents", "llm-memory", "long-term-memory", "mcp", "mcp-server", "python"]

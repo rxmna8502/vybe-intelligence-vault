@@ -4,7 +4,7 @@ title: "apify-mcp-server"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/apify/apify-mcp-server"
-published_at: "2026-12-26T04:12:52Z"
+published_at: "2026-12-26T23:13:56Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agents", "ai", "mcp", "mcp-server"]
@@ -20,5 +20,5 @@ The Apify MCP server enables your AI agents to extract data from social media, s
 
 The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.
 
-Stars: 22525
+Stars: 22636
 URL: https://github.com/apify/apify-mcp-server

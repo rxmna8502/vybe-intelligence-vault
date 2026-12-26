@@ -4,7 +4,7 @@ title: "oh-my-hermes"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/rlaope/oh-my-hermes"
-published_at: "2026-12-26T19:46:50Z"
+published_at: "2026-12-26T23:17:36Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent", "ai", "ai-agent", "ai-tools", "claude-code", "codex", "coding-agent", "deepseek", "desktop-app", "hermes-agent", "hermes-skill", "multi-agent", "ollama", "qwen", "skills", "tauri"]
@@ -20,5 +20,5 @@ tags: ["agent", "ai", "ai-agent", "ai-tools", "claude-code", "codex", "coding-ag
 
 ⚚ The agentic coding framework built for hermes agent
 
-Stars: 6866
+Stars: 6869
 URL: https://github.com/rlaope/oh-my-hermes

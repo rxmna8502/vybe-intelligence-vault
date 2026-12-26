@@ -4,7 +4,7 @@ title: "freefall"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/walidboulanouar/freefall"
-published_at: "2026-12-24T15:07:43Z"
+published_at: "2026-12-26T22:26:28Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ai-agent", "claude", "computer-use", "desktop-agent", "gemini", "linux", "llm", "macos", "mcp", "open-source", "openai", "screen-agent", "skydive-alternative", "swift", "swiftui", "voice-assistant"]
@@ -20,5 +20,5 @@ The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree
 
 The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-Stars: 42405
+Stars: 44493
 URL: https://github.com/walidboulanouar/freefall

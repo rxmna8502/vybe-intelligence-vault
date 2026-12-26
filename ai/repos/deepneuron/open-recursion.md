@@ -4,7 +4,7 @@ title: "open-recursion"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/DeepNeuron/open-recursion"
-published_at: "2026-12-26T19:29:43Z"
+published_at: "2026-12-26T23:15:29Z"
 quality_score: 90.05
 schema_version: 2
 tags: ["agentic-ai", "ai-agent", "ai-alignment", "ai-evaluation", "ai-governance", "ai-safety", "automated-scientific-discovery", "epistemic-infrastructure", "epistemology", "formal-verification", "human-ai-collaboration", "multi-agent-systems", "open-science", "open-source-ai", "recursive-self-improvement", "reproducible-research"]

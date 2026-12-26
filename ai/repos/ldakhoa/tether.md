@@ -4,21 +4,21 @@ title: "tether"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ldakhoa/tether"
-published_at: "2026-12-24T15:16:59Z"
-quality_score: 81.81
+published_at: "2026-12-26T23:12:07Z"
+quality_score: 81.9
 schema_version: 2
-tags: ["accessibility-testing", "ai-agents", "android", "android-emulator", "claude-code", "developer-tools", "ios", "ios-simulator", "macos", "mcp", "mcp-server", "mobile-testing", "model-context-protocol", "rust", "screen-mirroring", "simulator"]
+tags: ["accessibility-testing", "ai-agents", "android", "android-emulator", "claude-code", "developer-tools", "device-farm", "ios", "ios-simulator", "iphone-mirroring", "macos", "mcp", "mcp-server", "mobile-automation", "mobile-testing", "screen-mirroring"]
 ---
 
 # tether
 
 ## Summary
 
-The all-in-one device app for mobile developers and their coding agents: iOS simulators, iPhones, Android and Apple Watch, with an MCP server and CLI.
+Mirror and control iOS simulators, iPhones and Android from your Mac or browser. MCP server and CLI for AI coding agents, plus a self-hosted device farm.
 
 # ldakhoa/tether
 
-The all-in-one device app for mobile developers and their coding agents: iOS simulators, iPhones, Android and Apple Watch, with an MCP server and CLI.
+Mirror and control iOS simulators, iPhones and Android from your Mac or browser. MCP server and CLI for AI coding agents, plus a self-hosted device farm.
 
-Stars: 47
+Stars: 48
 URL: https://github.com/ldakhoa/tether

@@ -4,8 +4,8 @@ title: "and-code"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/yuga-hashimoto/and-code"
-published_at: "2026-12-26T19:39:16Z"
-quality_score: 92.98
+published_at: "2026-12-26T23:01:11Z"
+quality_score: 92.99
 schema_version: 2
 tags: ["ai", "ai-agent", "android", "antigravity", "claude-code", "codex", "coding-agent", "coding-assistant", "developer-tools", "f-droid", "jetpack-compose", "kotlin", "llm", "mcp", "on-device", "open-source"]
 ---
@@ -20,5 +20,5 @@ Native Android GUI for running AI coding agents locally on-device. No terminal o
 
 Native Android GUI for running AI coding agents locally on-device. No terminal or PC required.
 
-Stars: 627
+Stars: 629
 URL: https://github.com/yuga-hashimoto/and-code
