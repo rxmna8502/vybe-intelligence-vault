@@ -4,8 +4,8 @@ title: "codex-go"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/chongyangzhang92-hub/codex-go"
-published_at: "2026-12-26T04:21:09Z"
-quality_score: 86.99
+published_at: "2026-12-26T14:11:56Z"
+quality_score: 87.1
 schema_version: 2
 tags: ["ai-agent", "android", "automation", "byok", "claude", "codex", "codex-cli", "deepseek", "gemini", "harmonyos", "ios", "kotlin", "mcp", "mobile-agent", "ollama", "open-source"]
 ---
@@ -14,11 +14,11 @@ tags: ["ai-agent", "android", "automation", "byok", "claude", "codex", "codex-cl
 
 ## Summary
 
-Native ARM64 Codex CLI + background Android virtual screen (no PC, no cloud phone, no Root). Off-Wi-Fi continuity after pairing (Android 12+ auto-pair) · 16 provider profiles (ChatGPT OAuth->Skydive) + BYOK · 67 locales · Dec 25-27 FREE UNLIMITED built-in frontier models.
+Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.
 
 # chongyangzhang92-hub/codex-go
 
-Native ARM64 Codex CLI + background Android virtual screen (no PC, no cloud phone, no Root). Off-Wi-Fi continuity after pairing (Android 12+ auto-pair) · 16 provider profiles (ChatGPT OAuth->Skydive) + BYOK · 67 locales · Dec 25-27 FREE UNLIMITED built-in frontier models.
+Run Codex CLI on Android. Get Skydive-style live screen sharing and voice control with any supported model. No ChatGPT sign-in required. Let an AI agent use apps on virtual screens while you keep using your phone. Watch the 20-second Taobao demo with captions in 9 languages.
 
-Stars: 157
+Stars: 161
 URL: https://github.com/chongyangzhang92-hub/codex-go

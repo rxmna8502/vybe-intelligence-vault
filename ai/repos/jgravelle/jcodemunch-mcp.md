@@ -4,8 +4,8 @@ title: "jcodemunch-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/jgravelle/jcodemunch-mcp"
-published_at: "2026-12-25T15:07:08Z"
-quality_score: 99.66
+published_at: "2026-12-26T14:24:06Z"
+quality_score: 99.67
 schema_version: 2
 tags: ["ai-coding", "ast", "claude", "claude-code", "cline", "code-intelligence", "codex", "context-window", "copilot", "cursor", "developer-tools", "gemini-cli", "llm", "mcp", "mcp-server", "model-context-protocol"]
 ---
@@ -20,5 +20,5 @@ Symbol-level code retrieval for AI agents: fetch the function you need, not the 
 
 Symbol-level code retrieval for AI agents: fetch the function you need, not the whole file. Runs locally. 96.2% fewer tokens per lookup on average than grep-and-read on our 15-lookup benchmark. Works with Claude Code, Cursor, Codex and any MCP client. Free for non-commercial use; commercial use needs a one-time license.
 
-Stars: 2924
+Stars: 2927
 URL: https://github.com/jgravelle/jcodemunch-mcp

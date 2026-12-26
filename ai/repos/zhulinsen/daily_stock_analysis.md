@@ -4,7 +4,7 @@ title: "daily_stock_analysis"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/ZhuLinsen/daily_stock_analysis"
-published_at: "2026-12-26T04:29:27Z"
+published_at: "2026-12-26T14:24:40Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["a-stock", "ai-agent", "aigc", "desktop-app", "electron", "equity-research", "hk-stock", "llm", "mcp", "quant", "quantitative-finance", "quantitative-trading", "stock-analysis", "taiwan-stock", "us-stock"]
@@ -20,5 +20,5 @@ LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、�
 
 LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 
-Stars: 78753
+Stars: 78789
 URL: https://github.com/ZhuLinsen/daily_stock_analysis

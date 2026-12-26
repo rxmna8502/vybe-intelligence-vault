@@ -4,21 +4,21 @@ title: "oh-my-claudian"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/lee259/oh-my-claudian"
-published_at: "2026-12-25T03:57:31Z"
-quality_score: 78.8
+published_at: "2026-12-26T14:06:27Z"
+quality_score: 78.62
 schema_version: 2
-tags: ["ai-agent", "antigravity", "claude-code", "codex", "coding-agent", "cursor-agent", "deepseek-harness", "grok-build", "markdown", "mcp", "note-taking", "obsidian", "obsidian-plugin", "oh-my-pi", "opencode", "pi"]
+tags: ["ai-agent", "ai-writing", "antigravity", "claude-code", "claudian", "codex", "cursor-agent", "deepseek-harness", "grok-build", "hermes-agent", "knowledge-management", "markdown", "note-taking", "obsidian", "obsidian-md", "obsidian-plugin"]
 ---
 
 # oh-my-claudian
 
 ## Summary
 
-Run Codex, Claude Code, and other coding agents in Obsidian. Work across notes, follow tool calls, and review file diffs.
+An enhanced Claudian fork for Obsidian. Review AI edits line by line, undo changes per file, and hand off context between 10 agents including Claude Code, Codex, Cursor and Hermes.
 
 # lee259/oh-my-claudian
 
-Run Codex, Claude Code, and other coding agents in Obsidian. Work across notes, follow tool calls, and review file diffs.
+An enhanced Claudian fork for Obsidian. Review AI edits line by line, undo changes per file, and hand off context between 10 agents including Claude Code, Codex, Cursor and Hermes.
 
-Stars: 23
+Stars: 22
 URL: https://github.com/lee259/oh-my-claudian

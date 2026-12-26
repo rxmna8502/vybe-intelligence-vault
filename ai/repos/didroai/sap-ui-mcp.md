@@ -4,8 +4,8 @@ title: "sap-ui-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/DidroAI/sap-ui-mcp"
-published_at: "2026-12-23T15:26:18Z"
-quality_score: 85.41
+published_at: "2026-12-26T14:24:32Z"
+quality_score: 85.49
 schema_version: 2
 tags: ["agent-skills", "ai-agents", "browser-automation", "chrome-extension", "claude", "claude-code", "claude-desktop", "codex", "cursor", "mcp", "mcp-server", "model-context-protocol", "s4hana", "sap", "sap-fiori", "sap-gui"]
 ---
@@ -20,5 +20,5 @@ MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GU
 
 MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.
 
-Stars: 109
+Stars: 111
 URL: https://github.com/DidroAI/sap-ui-mcp

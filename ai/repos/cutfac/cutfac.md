@@ -4,7 +4,7 @@ title: "cutfac"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/cutfac/cutfac"
-published_at: "2026-12-25T04:25:14Z"
+published_at: "2026-12-26T14:19:22Z"
 quality_score: 79.15
 schema_version: 2
 tags: ["ai-agents", "antigravity", "bun", "claude-code", "codex", "electron", "ffmpeg", "gemini", "local-first", "macos", "mcp", "mcp-server", "model-context-protocol", "opencode", "short-form-video", "typescript"]
