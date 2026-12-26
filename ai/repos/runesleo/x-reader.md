@@ -4,8 +4,8 @@ title: "x-reader"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/runesleo/x-reader"
-published_at: "2026-12-24T04:20:04Z"
-quality_score: 95.19
+published_at: "2026-12-26T04:25:27Z"
+quality_score: 95.2
 schema_version: 2
 tags: ["ai-agents", "content-extraction", "mcp", "mcp-server", "python", "twitter", "web-scraping", "youtube"]
 ---
@@ -20,5 +20,5 @@ Universal content reader MCP Server for 10+ platforms
 
 Universal content reader MCP Server for 10+ platforms
 
-Stars: 1043
+Stars: 1047
 URL: https://github.com/runesleo/x-reader

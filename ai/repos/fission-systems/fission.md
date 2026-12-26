@@ -4,7 +4,7 @@ title: "Fission"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/fission-systems/Fission"
-published_at: "2026-12-24T20:56:18Z"
+published_at: "2026-12-26T04:27:18Z"
 quality_score: 81.02
 schema_version: 2
 tags: ["ai-agents", "binary-analysis", "cli", "decompilation", "decompiler", "disassembler", "elf", "emulator", "ghidra", "mach-o", "mcp-server", "model-context-protocol", "pe", "reverse-engineering", "rust", "sleigh"]

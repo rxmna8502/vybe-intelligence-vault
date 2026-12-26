@@ -4,7 +4,7 @@ title: "openharness"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/autonomous-ai/openharness"
-published_at: "2026-12-25T04:25:54Z"
+published_at: "2026-12-26T04:17:10Z"
 quality_score: 97.08
 schema_version: 2
 tags: ["3d-modeling", "agent-framework", "agent-harness", "ai-agents", "cad", "claude-code", "codex", "coding-agents", "developer-tools", "esp32", "game-development", "mcp-server", "multi-agent", "open-hardware", "opencode", "openharness"]

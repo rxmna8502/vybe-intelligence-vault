@@ -4,7 +4,7 @@ title: "zpi"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/syuchua/zpi"
-published_at: "2026-12-25T04:14:27Z"
+published_at: "2026-12-26T04:24:52Z"
 quality_score: 79.31
 schema_version: 2
 tags: ["ai-agent", "cli", "coding-agent", "llm", "mcp", "terminal", "tui", "zig"]

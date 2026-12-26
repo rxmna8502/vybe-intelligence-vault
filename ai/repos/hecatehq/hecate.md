@@ -4,7 +4,7 @@ title: "hecate"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/hecatehq/hecate"
-published_at: "2026-12-25T04:27:04Z"
+published_at: "2026-12-26T04:22:58Z"
 quality_score: 79.15
 schema_version: 2
 tags: ["acp", "ai", "ai-gateway", "ai-harness", "ai-runtime", "llm", "llm-gateway", "mcp-client", "mcp-server", "opentelemetry", "task-runner"]

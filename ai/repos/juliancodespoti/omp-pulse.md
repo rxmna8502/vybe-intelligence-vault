@@ -4,8 +4,8 @@ title: "omp-pulse"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/JulianCodespoti/omp-pulse"
-published_at: "2026-12-24T04:44:39Z"
-quality_score: 78.22
+published_at: "2026-12-26T04:29:38Z"
+quality_score: 78.42
 schema_version: 2
 tags: ["ai-agent", "ai-coding-agent", "android", "cli", "coding-agent", "developer-tools", "mobile", "oh-my-pi", "omp", "open-source", "pwa", "remote-coding", "rust", "self-hosted", "tailscale", "terminal"]
 ---
@@ -20,5 +20,5 @@ OMP Pulse — Mobile app & PWA for the Oh My Pi (omp) AI coding agent. Drive des
 
 OMP Pulse — Mobile app & PWA for the Oh My Pi (omp) AI coding agent. Drive desktop sessions from Android or iPhone, or run omp natively on Android.
 
-Stars: 20
+Stars: 21
 URL: https://github.com/JulianCodespoti/omp-pulse

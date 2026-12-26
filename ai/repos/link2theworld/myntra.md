@@ -4,21 +4,21 @@ title: "Myntra"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Link2theWorld/Myntra"
-published_at: "2026-12-23T15:19:05Z"
-quality_score: 89.17
+published_at: "2026-12-26T04:24:36Z"
+quality_score: 90.05
 schema_version: 2
-tags: ["ai-agent", "clash-meta", "dns-leak", "flclash", "flutter", "hysteria2", "ip-leak", "kill-switch", "leak-protection", "macos", "mihomo", "naive-proxy", "naiveproxy", "privacy", "proxy-client", "strict-route"]
+tags: ["ai-agent", "ai-coding-agents", "android", "claude-code", "codex", "dns-leak", "flutter", "hysteria2", "ip-leak", "kill-switch", "leak-protection", "linux", "macos", "mihomo", "naiveproxy", "privacy"]
 ---
 
 # Myntra
 
 ## Summary
 
-Every packet through the veil, or none at all. Leak-proof proxy client for Windows & macOS on the Concord core: forced TUN, WFP/pf kill switch, IPv6 blocked, server-side DNS, NaiveProxy with paired hy2 UDP/WebRTC, built-in Mintyx server management. Stops AI agents & apps from leaking your real IP.
+The world wrote back. A free, open-source app for Windows and macOS that helps keep AI coding agents from leaking your real IP address. Your own server, or nothing.
 
 # Link2theWorld/Myntra
 
-Every packet through the veil, or none at all. Leak-proof proxy client for Windows & macOS on the Concord core: forced TUN, WFP/pf kill switch, IPv6 blocked, server-side DNS, NaiveProxy with paired hy2 UDP/WebRTC, built-in Mintyx server management. Stops AI agents & apps from leaking your real IP.
+The world wrote back. A free, open-source app for Windows and macOS that helps keep AI coding agents from leaking your real IP address. Your own server, or nothing.
 
-Stars: 260
+Stars: 319
 URL: https://github.com/Link2theWorld/Myntra

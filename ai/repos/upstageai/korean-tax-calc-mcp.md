@@ -1,10 +1,10 @@
 ---
 resource_id: "ai/repos/upstageai/korean-tax-calc-mcp"
 title: "korean-tax-calc-mcp"
-category: "ai/agents"
+category: "ai/tools"
 status: "active"
 source_url: "https://github.com/UpstageAI/korean-tax-calc-mcp"
-published_at: "2026-12-25T20:51:20Z"
+published_at: "2026-12-26T04:28:33Z"
 quality_score: 85.29
 schema_version: 2
 tags: ["ai-agent", "claude", "corporate-tax", "expat", "international-tax", "korea", "korea-tax-for-foreigners", "korean", "mcp", "mcp-server", "model-context-protocol", "nonresident", "solar", "tax", "tax-calculator", "transfer-pricing"]

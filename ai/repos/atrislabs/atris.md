@@ -4,7 +4,7 @@ title: "atris"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/atrislabs/atris"
-published_at: "2026-12-25T20:59:55Z"
+published_at: "2026-12-26T04:29:19Z"
 quality_score: 83.63
 schema_version: 2
 tags: ["agent-memory", "agent-teams", "agentic", "ai-agents", "ai-memory", "ai-operating-system", "ai-workflow", "autonomous-agents", "claude-code", "cli", "codex", "coding-agent", "cursor", "developer-tools", "llm", "llm-memory"]

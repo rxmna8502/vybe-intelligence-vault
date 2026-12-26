@@ -4,7 +4,7 @@ title: "dagu"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/dagucloud/dagu"
-published_at: "2026-12-25T15:26:17Z"
+published_at: "2026-12-26T04:28:49Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agentic-workflows", "ai-agents", "ai-workflows", "airflow-alternative", "cron", "dag", "data-pipeline", "devops", "durable-execution", "human-in-the-loop", "job-scheduler", "llm", "mcp", "mcp-gateway", "mcp-server", "self-hosted"]
@@ -20,5 +20,5 @@ Self-hostable workflow orchestrator for teams whose main work isn't orchestratio
 
 Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.
 
-Stars: 4925
+Stars: 4926
 URL: https://github.com/dagucloud/dagu

@@ -4,7 +4,7 @@ title: "outlook-assistant"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/littlebearapps/outlook-assistant"
-published_at: "2026-12-24T04:12:40Z"
+published_at: "2026-12-26T04:20:43Z"
 quality_score: 81.33
 schema_version: 2
 tags: ["ai", "ai-agents", "automation", "calendar", "claude", "claude-code", "contacts", "cursor", "email", "email-automation", "llm", "mcp", "mcp-server", "microsoft-365", "microsoft-graph", "microsoft-graph-api"]

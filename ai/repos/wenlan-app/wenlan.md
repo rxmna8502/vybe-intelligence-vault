@@ -4,7 +4,7 @@ title: "wenlan"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/wenlan-app/wenlan"
-published_at: "2026-12-25T15:25:44Z"
+published_at: "2026-12-26T04:24:14Z"
 quality_score: 91.72
 schema_version: 2
 tags: ["ai-memory", "claude-code", "claude-code-plugin", "codex", "knowledge-base", "llm-wiki", "local-first", "mcp-server", "second-brain", "skills"]

@@ -4,8 +4,8 @@ title: "remnic"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/joshuaswarren/remnic"
-published_at: "2026-12-24T20:56:45Z"
-quality_score: 89.1
+published_at: "2026-12-26T04:22:05Z"
+quality_score: 89.12
 schema_version: 2
 tags: ["ai-agent", "ai-memory", "claude-code", "engram", "hermes-plugin", "knowledge-graph", "llm", "local-first", "long-term-memory", "markdown", "mcp", "mcp-server", "memory-plugin", "okf", "open-knowledge-format", "openai"]
 ---
@@ -20,5 +20,5 @@ Open-source memory and context for user-aware agents: scoped memory, provenance,
 
 Open-source memory and context for user-aware agents: scoped memory, provenance, retrieval quality, correction, boundaries, evals, and MCP/HTTP access.
 
-Stars: 256
+Stars: 257
 URL: https://github.com/joshuaswarren/remnic

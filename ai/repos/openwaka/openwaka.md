@@ -4,8 +4,8 @@ title: "openwaka"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/openwaka/openwaka"
-published_at: "2026-12-25T04:30:23Z"
-quality_score: 89.7
+published_at: "2026-12-26T04:29:41Z"
+quality_score: 89.8
 schema_version: 2
 tags: ["ai-agent", "ai-coworker", "grok-bot", "mcp", "nextjs", "self-hosted", "slack-bot", "telegram-bot", "typescript", "vercel", "viktor", "whatsapp-bot"]
 ---
@@ -20,5 +20,5 @@ Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to V
 
 Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
 
-Stars: 294
+Stars: 301
 URL: https://github.com/openwaka/openwaka
