@@ -4,8 +4,8 @@ title: "rowel"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/fwdai/rowel"
-published_at: "2026-12-24T15:23:08Z"
-quality_score: 95.47
+published_at: "2026-12-26T19:36:48Z"
+quality_score: 95.5
 schema_version: 2
 tags: ["ai-agents", "claude-code", "credentials", "cryptography", "dotenv", "encryption", "linux", "local-first", "macos", "mcp", "mcp-server", "passkeys", "password-manager", "privacy", "privacy-tools", "secrets-manager"]
 ---
@@ -20,5 +20,5 @@ An on-device encrypted vault for your sensitive data: a local-first secrets and 
 
 An on-device encrypted vault for your sensitive data: a local-first secrets and password manager that AI agents can use without seeing your keys.
 
-Stars: 1114
+Stars: 1120
 URL: https://github.com/fwdai/rowel

@@ -4,21 +4,21 @@ title: "ampup-memory"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/A79-ai/ampup-memory"
-published_at: "2026-12-24T20:52:19Z"
-quality_score: 83.57
+published_at: "2026-12-26T19:55:08Z"
+quality_score: 83.75
 schema_version: 2
-tags: ["agent-memory", "ai-agents", "ai-memory", "apache-iceberg", "claude-code", "coding-agents", "llm", "llm-agents", "mcp", "mcp-server", "rust"]
+tags: ["agent-memory", "ai-agents", "ai-memory", "apache-iceberg", "claude-code", "coding-agents", "data-lake", "langgraph", "llamaindex", "llm", "llm-agents", "llm-memory", "long-term-memory", "mcp", "mcp-server", "python"]
 ---
 
 # ampup-memory
 
 ## Summary
 
-Memory for AI agents that learns from successful runs ·  +28.9 pts root-cause accuracy on ORCA-bench ·  Facts that cite their source, with read permissions ·  Rust · MCP · Claude Code plugin · your laptop or your Iceberg bucket
+Open-source long-term memory for AI agents, stored in your own S3 bucket, Snowflake, Databricks or Google Cloud as Apache Iceberg tables, or on your laptop. Shared across agents with per-user permissions. Learns from past runs. Python, TypeScript, HTTP API, MCP, LangGraph, LlamaIndex, Claude Code.
 
 # A79-ai/ampup-memory
 
-Memory for AI agents that learns from successful runs ·  +28.9 pts root-cause accuracy on ORCA-bench ·  Facts that cite their source, with read permissions ·  Rust · MCP · Claude Code plugin · your laptop or your Iceberg bucket
+Open-source long-term memory for AI agents, stored in your own S3 bucket, Snowflake, Databricks or Google Cloud as Apache Iceberg tables, or on your laptop. Shared across agents with per-user permissions. Learns from past runs. Python, TypeScript, HTTP API, MCP, LangGraph, LlamaIndex, Claude Code.
 
-Stars: 71
+Stars: 74
 URL: https://github.com/A79-ai/ampup-memory

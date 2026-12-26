@@ -4,7 +4,7 @@ title: "dbmcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/haymon-ai/dbmcp"
-published_at: "2026-12-26T14:31:55Z"
+published_at: "2026-12-26T19:49:27Z"
 quality_score: 70.44
 schema_version: 2
 tags: ["ai", "ai-agents", "anonymization", "claude-code", "cursor", "data-masking", "database", "dlp", "gdpr", "mariadb", "mcp", "mcp-server", "model-context-protocol", "mysql", "pii", "postgresql"]

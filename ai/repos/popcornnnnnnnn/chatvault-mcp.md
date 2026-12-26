@@ -4,8 +4,8 @@ title: "chatvault-mcp"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Popcornnnnnnnn/chatvault-mcp"
-published_at: "2026-12-25T15:21:54Z"
-quality_score: 84.29
+published_at: "2026-12-26T19:51:45Z"
+quality_score: 85.13
 schema_version: 2
 tags: ["ai-agent", "chat-archive", "chatvault", "claude", "desktop-chat", "fastmcp", "local-ai", "macos", "mcp", "multi-account", "on-device", "python", "sqlcipher", "sqlite", "windows"]
 ---
@@ -20,5 +20,5 @@ ChatVault MCP: on-device chat archive, SQLCipher 4 decryption, and retrieval MCP
 
 ChatVault MCP: on-device chat archive, SQLCipher 4 decryption, and retrieval MCP for Desktop Chat 4.x on macOS & Windows with sync, hybrid search, multi-account isolation, and guarded send.
 
-Stars: 84
+Stars: 102
 URL: https://github.com/Popcornnnnnnnn/chatvault-mcp

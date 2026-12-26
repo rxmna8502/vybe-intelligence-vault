@@ -4,7 +4,7 @@ title: "open4goods"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/open4good/open4goods"
-published_at: "2026-12-26T14:35:57Z"
+published_at: "2026-12-26T19:51:37Z"
 quality_score: 60.19
 schema_version: 2
 tags: ["elasticsearch", "energy-label", "france", "impact-score", "mcp", "mcp-server", "nuxt", "open-data", "product-comparison", "refurbished", "spring-boot", "sustainability"]

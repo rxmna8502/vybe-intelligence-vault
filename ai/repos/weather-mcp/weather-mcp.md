@@ -4,7 +4,7 @@ title: "weather-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/weather-mcp/weather-mcp"
-published_at: "2026-12-26T14:37:24Z"
+published_at: "2026-12-26T19:38:34Z"
 quality_score: 83.33
 schema_version: 2
 tags: ["ai-tools", "air-quality", "aviation-weather", "claude-code", "historical-weather", "lightning-detection", "marine-weather", "mcp", "mcp-server", "model-context-protocol", "noaa", "open-meteo", "space-weather", "typescript", "weather", "weather-alerts"]

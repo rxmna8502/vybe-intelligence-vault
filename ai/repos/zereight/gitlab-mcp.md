@@ -4,7 +4,7 @@ title: "gitlab-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/zereight/gitlab-mcp"
-published_at: "2026-12-23T15:14:30Z"
+published_at: "2026-12-26T19:49:50Z"
 quality_score: 98.36
 schema_version: 2
 tags: ["ai", "claude", "cursor", "devtools", "gitlab", "gitlab-api", "llm", "mcp", "mcp-server", "model-context-protocol"]
@@ -20,5 +20,5 @@ MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and
 
 MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and more via the GitLab REST/GraphQL API
 
-Stars: 2167
+Stars: 2169
 URL: https://github.com/zereight/gitlab-mcp

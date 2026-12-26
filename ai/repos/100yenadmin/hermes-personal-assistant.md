@@ -4,8 +4,8 @@ title: "hermes-personal-assistant"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/100yenadmin/hermes-personal-assistant"
-published_at: "2026-12-23T20:58:51Z"
-quality_score: 91.09
+published_at: "2026-12-26T19:51:17Z"
+quality_score: 91.06
 schema_version: 2
 tags: ["ai-agent", "hermes", "hermes-agent", "hermes-plugin", "personal-assistant", "travel"]
 ---
@@ -20,5 +20,5 @@ Your Hermes agent runs errands on the real sites, fills every field, and stops a
 
 Your Hermes agent runs errands on the real sites, fills every field, and stops at the last button until you say yes.
 
-Stars: 405
+Stars: 403
 URL: https://github.com/100yenadmin/hermes-personal-assistant
