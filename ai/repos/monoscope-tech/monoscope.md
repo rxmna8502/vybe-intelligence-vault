@@ -4,7 +4,7 @@ title: "monoscope"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/monoscope-tech/monoscope"
-published_at: "2026-12-26T19:39:22Z"
+published_at: "2026-12-27T04:10:06Z"
 quality_score: 98.61
 schema_version: 2
 tags: ["ai-sre", "apm", "datadog-alternative", "distributed-tracing", "haskell", "logging", "logs", "mcp", "mcp-server", "metrics", "monitoring", "observability", "observability-platform", "opentelemetry", "s3", "self-hosted"]

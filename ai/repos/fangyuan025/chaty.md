@@ -4,7 +4,7 @@ title: "Chaty"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Fangyuan025/Chaty"
-published_at: "2026-12-25T20:28:14Z"
+published_at: "2026-12-27T04:05:17Z"
 quality_score: 83.06
 schema_version: 2
 tags: ["ai-agent", "apple-silicon", "coding-agent", "desktop-app", "gguf", "huggingface", "llama-cpp", "llm", "local-llm", "mcp", "mlx", "offline", "privacy", "qwen", "rag", "rust"]

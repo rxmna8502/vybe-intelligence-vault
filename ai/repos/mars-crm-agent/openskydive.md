@@ -4,8 +4,8 @@ title: "OpenSkydive"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Mars-CRM-Agent/OpenSkydive"
-published_at: "2026-12-26T19:52:24Z"
-quality_score: 90.69
+published_at: "2026-12-27T03:52:43Z"
+quality_score: 90.71
 schema_version: 2
 tags: ["ai-agents", "automation", "claude-code", "computer-use", "macos", "mcp", "mcp-server", "windows"]
 ---
@@ -20,5 +20,5 @@ Background MCP computer use for any AI agent on macOS (available) and Windows (a
 
 Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.
 
-Stars: 370
+Stars: 371
 URL: https://github.com/Mars-CRM-Agent/OpenSkydive

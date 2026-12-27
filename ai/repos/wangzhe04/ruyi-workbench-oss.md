@@ -4,7 +4,7 @@ title: "ruyi-workbench-oss"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/wangzhe04/ruyi-workbench-oss"
-published_at: "2026-12-26T14:11:21Z"
+published_at: "2026-12-27T03:55:53Z"
 quality_score: 82.4
 schema_version: 2
 tags: ["agent-orchestration", "ai-agent", "claude-cli", "claude-code", "coding-agent", "computer-use", "desktop-agent", "llm", "local-ai", "mcp", "multi-agent", "office-automation", "offline-first", "ollama", "openai-compatible", "self-hosted"]

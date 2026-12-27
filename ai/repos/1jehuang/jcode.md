@@ -4,7 +4,7 @@ title: "jcode"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/1jehuang/jcode"
-published_at: "2026-12-26T19:53:28Z"
+published_at: "2026-12-27T04:10:16Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ai", "ai-agent", "ai-coding-agent", "claude", "cli", "coding-agent", "llm", "mcp", "openai", "rust", "terminal", "tui"]
@@ -20,5 +20,5 @@ High performance coding agent harness written in Rust, built for heavy multi-age
 
 High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 
-Stars: 24139
+Stars: 24150
 URL: https://github.com/1jehuang/jcode

@@ -4,7 +4,7 @@ title: "Ywiky"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/atukunare/Ywiky"
-published_at: "2026-12-25T15:05:26Z"
+published_at: "2026-12-27T03:58:25Z"
 quality_score: 78.22
 schema_version: 2
 tags: ["ai-agent", "bookmark", "claude-code", "codex", "knowledge-base", "llm", "note-taking", "rag", "skill", "wiki"]

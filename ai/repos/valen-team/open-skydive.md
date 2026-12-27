@@ -4,8 +4,8 @@ title: "open-skydive"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Valen-Team/open-skydive"
-published_at: "2026-12-26T14:32:28Z"
-quality_score: 93.88
+published_at: "2026-12-27T04:07:03Z"
+quality_score: 93.95
 schema_version: 2
 tags: ["ai-agent", "chatgpt", "codex", "computer-use", "computer-use-agent", "deepseek", "desktop-agent", "electron", "gemini", "linux", "macos", "ocr", "open-source", "openai-skydive", "skydive", "skydive-alternative"]
 ---
@@ -20,5 +20,5 @@ Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and
 
 Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.
 
-Stars: 772
+Stars: 785
 URL: https://github.com/Valen-Team/open-skydive

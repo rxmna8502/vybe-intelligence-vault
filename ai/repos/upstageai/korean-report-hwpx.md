@@ -4,8 +4,8 @@ title: "korean-report-hwpx"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/UpstageAI/korean-report-hwpx"
-published_at: "2026-12-25T04:26:12Z"
-quality_score: 79.47
+published_at: "2026-12-27T04:09:24Z"
+quality_score: 79.62
 schema_version: 2
 tags: ["ai-agent", "claude", "document-generation", "government", "hancom", "hangul", "hwpx", "korea", "korean", "korean-government", "mcp", "mcp-server", "model-context-protocol", "official-document", "press-release", "report-generator"]
 ---
@@ -20,5 +20,5 @@ Korean government document MCP server: agency-format reports, press releases and
 
 Korean government document MCP server: agency-format reports, press releases and official drafts as HWPX (Hangul). Runs locally, no external calls. | 한글(HWPX) 공문서 생성 MCP — 기관 서식 보고서·보도자료·기안문
 
-Stars: 27
+Stars: 28
 URL: https://github.com/UpstageAI/korean-report-hwpx

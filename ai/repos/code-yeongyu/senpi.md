@@ -4,7 +4,7 @@ title: "senpi"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/code-yeongyu/senpi"
-published_at: "2026-12-26T19:34:11Z"
+published_at: "2026-12-27T04:09:48Z"
 quality_score: 92.4
 schema_version: 2
 tags: ["agent", "ai-agent", "cli", "coding-agent", "llm", "llm-tools", "monorepo", "multi-provider", "pi-mono", "senpi", "tui", "typescript"]

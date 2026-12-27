@@ -4,7 +4,7 @@ title: "FunASR"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/modelscope/FunASR"
-published_at: "2026-12-26T22:59:55Z"
+published_at: "2026-12-27T04:08:18Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["asr", "audio", "chinese", "emotion-recognition", "funasr", "mcp-server", "multilingual-asr", "openai-compatible-api", "paraformer", "punctuation", "pytorch", "real-time-asr", "speaker-diarization", "speech-recognition", "speech-to-text", "streaming-asr"]

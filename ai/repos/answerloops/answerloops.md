@@ -4,7 +4,7 @@ title: "answerLoops"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/answerLoops/answerLoops"
-published_at: "2026-12-25T04:20:23Z"
+published_at: "2026-12-27T03:50:48Z"
 quality_score: 80.44
 schema_version: 2
 tags: ["ai-agent", "chatbot", "circle", "community-support", "copilotkit", "customer-support", "discord-bot", "discourse", "helpdesk", "knowledge-base", "mastra-ai", "mcp", "mcp-server", "rag", "self-hosted", "slack-bot"]

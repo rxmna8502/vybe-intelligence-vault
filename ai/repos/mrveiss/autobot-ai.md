@@ -4,7 +4,7 @@ title: "AutoBot-AI"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/mrveiss/AutoBot-AI"
-published_at: "2026-12-25T04:30:44Z"
+published_at: "2026-12-27T04:10:15Z"
 quality_score: 82.08
 schema_version: 2
 tags: ["agentic", "agentic-framework", "agentic-os", "ai-agent", "ai-agents", "ai-commerce", "ai-company", "ai-governance", "ai-memory", "ai-memory-system", "computer-use", "knowledge-graph", "multi-agent", "orchestration", "rag", "rbac"]
