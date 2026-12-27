@@ -18,6 +18,8 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-F0ECE1?style=for-the-badge" alt="License" /></a>
 </p>
 
+[![Listed on ValtersIT IT Projects](https://www.valtersit.com/it-projects/badge.svg)](https://www.valtersit.com/it-projects/)
+
 <p align="center">
   <a href="#what-changed-in-v3"><b>v3 Architecture</b></a> |
   <a href="#instant-ide-superpower-npx-vybe-vault-sync"><b>1-Second Sync</b></a> |
