@@ -4,7 +4,7 @@ title: "reformed-agent"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/yungSNAT/reformed-agent"
-published_at: "2026-12-27T14:43:58Z"
+published_at: "2026-12-27T20:17:41Z"
 quality_score: 95.62
 schema_version: 2
 tags: ["agent-harness", "ai-agent", "anthropic", "australia", "autonomous-agents", "cli", "desktop-app", "gemini", "hermes-agent", "llm", "local-first", "mcp", "mit-license", "model-context-protocol", "openai", "rust"]

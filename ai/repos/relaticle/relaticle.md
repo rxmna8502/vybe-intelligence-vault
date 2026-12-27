@@ -4,7 +4,7 @@ title: "relaticle"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/relaticle/relaticle"
-published_at: "2026-12-24T15:03:00Z"
+published_at: "2026-12-27T20:13:23Z"
 quality_score: 97.98
 schema_version: 2
 tags: ["ai", "ai-agents", "attio-alternative", "chatgpt", "claude", "crm", "docker", "filament", "hubspot-alternative", "laravel", "livewire", "mcp", "mcp-server", "open-source", "postgresql", "saas"]
@@ -20,5 +20,5 @@ Open-source CRM your AI agents can read and update: companies, people, opportuni
 
 Open-source CRM your AI agents can read and update: companies, people, opportunities, tasks and notes. REST API, self-hosted or cloud.
 
-Stars: 1986
+Stars: 1987
 URL: https://github.com/relaticle/relaticle

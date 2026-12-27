@@ -4,7 +4,7 @@ title: "cli"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/sandbaseai/cli"
-published_at: "2026-12-27T15:01:32Z"
+published_at: "2026-12-27T20:18:42Z"
 quality_score: 87.67
 schema_version: 2
 tags: ["agent-skills", "ai-agents", "ai-coding", "ai-gateway", "chatgpt", "claude-code", "cli", "codex", "cursor", "gemini-cli", "hermes-agent", "llm", "mcp", "mcp-server", "model-context-protocol", "model-routing"]

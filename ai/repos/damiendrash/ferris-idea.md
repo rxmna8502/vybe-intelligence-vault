@@ -4,21 +4,21 @@ title: "ferris-idea"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/DamienDrash/ferris-idea"
-published_at: "2026-12-26T19:47:43Z"
-quality_score: 84.82
+published_at: "2026-12-27T19:56:02Z"
+quality_score: 85.76
 schema_version: 2
-tags: ["ai-agents", "ai-coding", "code-editor", "database-client", "database-tools", "developer-tools", "gpui", "ide", "intellij", "intellij-ide", "intellij-idea", "llm", "mcp", "mcp-server", "open-source", "rust"]
+tags: ["ai-agents", "ai-coding", "code-editor", "database-client", "debugger", "developer-tools", "gpui", "ide", "intellij", "intellij-idea", "llm", "mcp", "mcp-server", "mysql", "open-source", "postgresql"]
 ---
 
 # ferris-idea
 
 ## Summary
 
-Ferris IDEA: an open-source, Rust-native IDE for code and databases whose operations are MCP tools for AI agents. Stable.
+Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding agents. Code, debugger, Git, PostgreSQL, MySQL and SQLite in one window. macOS, Linux, Windows preview.
 
 # DamienDrash/ferris-idea
 
-Ferris IDEA: an open-source, Rust-native IDE for code and databases whose operations are MCP tools for AI agents. Stable.
+Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding agents. Code, debugger, Git, PostgreSQL, MySQL and SQLite in one window. macOS, Linux, Windows preview.
 
-Stars: 95
+Stars: 118
 URL: https://github.com/DamienDrash/ferris-idea

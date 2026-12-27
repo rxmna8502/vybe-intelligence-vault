@@ -4,8 +4,8 @@ title: "CreativeWorkshop-for-Agents"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/imagine-art/CreativeWorkshop-for-Agents"
-published_at: "2026-12-26T19:51:10Z"
-quality_score: 85.49
+published_at: "2026-12-27T19:47:21Z"
+quality_score: 86.0
 schema_version: 2
 tags: ["agent-tools", "audio-processing", "background-removal", "claude-code", "claude-code-skills", "creative-tools", "design-tools", "fonts", "graphics", "image-editing", "image-processing", "llm-tools", "mcp-server", "media-processing", "pdf-tools", "subtitles"]
 ---
@@ -20,5 +20,5 @@ Creative tools for Claude and AI agents: a free, offline MCP server for image an
 
 Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts.
 
-Stars: 111
+Stars: 125
 URL: https://github.com/imagine-art/CreativeWorkshop-for-Agents

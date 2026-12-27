@@ -4,7 +4,7 @@ title: "karajan-code"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/manufosela/karajan-code"
-published_at: "2026-12-24T04:46:17Z"
+published_at: "2026-12-27T20:18:12Z"
 quality_score: 81.72
 schema_version: 2
 tags: ["ai-agent", "ai-code-review", "ai-governance", "ai-orchestration", "claude-code", "code-review", "developer-tools", "git-hooks", "mcp", "mcp-server", "quality-gates", "tdd"]

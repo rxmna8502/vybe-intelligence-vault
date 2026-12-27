@@ -4,7 +4,7 @@ title: "burger-api"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Isfhan/burger-api"
-published_at: "2026-12-25T20:46:24Z"
+published_at: "2026-12-27T19:53:34Z"
 quality_score: 87.33
 schema_version: 2
 tags: ["agent-skills", "agents-md", "ai-agents", "ai-native", "api-framework", "bun", "file-based-routing", "mcp", "mcp-server", "model-context-protocol", "openapi", "typescript", "websocket", "zod"]

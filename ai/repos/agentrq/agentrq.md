@@ -4,7 +4,7 @@ title: "agentrq"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/agentrq/agentrq"
-published_at: "2026-12-27T04:07:18Z"
+published_at: "2026-12-27T20:18:32Z"
 quality_score: 95.88
 schema_version: 2
 tags: ["a2ui", "acp-client", "acp-gateway", "agentic-workflow", "agentrq", "agents", "ai-memory", "claude-code", "claude-plugin", "dsh-plugin", "gemini-cli-extension", "mcp", "mcp-memory", "mcp-server", "mesher-remote-connector", "project-management"]
@@ -14,11 +14,11 @@ tags: ["a2ui", "acp-client", "acp-gateway", "agentic-workflow", "agentrq", "agen
 
 ## Summary
 
-AgentRQ: Self-learning task manager and orchestrator for AI Agents. Self-hosted! Control your own agents from wherever you want Mobile, Web, Desktop. Designed to work well with your own Claude subscriptions and any harness with ACP support.
+AgentRQ - Multi-tenant software factory with builtin project management, intake hooks, scheduled tasks, workflows, self-learning loops, authn, authz and other addons that works with your favorite agents like claude code, codex, hermes, antigravity.
 
 # agentrq/agentrq
 
-AgentRQ: Self-learning task manager and orchestrator for AI Agents. Self-hosted! Control your own agents from wherever you want Mobile, Web, Desktop. Designed to work well with your own Claude subscriptions and any harness with ACP support.
+AgentRQ - Multi-tenant software factory with builtin project management, intake hooks, scheduled tasks, workflows, self-learning loops, authn, authz and other addons that works with your favorite agents like claude code, codex, hermes, antigravity.
 
 Stars: 1224
 URL: https://github.com/agentrq/agentrq
