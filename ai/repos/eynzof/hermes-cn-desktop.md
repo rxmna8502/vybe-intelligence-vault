@@ -4,7 +4,7 @@ title: "Hermes-CN-Desktop"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Eynzof/Hermes-CN-Desktop"
-published_at: "2026-12-26T19:55:02Z"
+published_at: "2026-12-27T15:01:09Z"
 quality_score: 97.66
 schema_version: 2
 tags: ["ai-agent", "desktop-app", "hermes-agent", "react", "rust", "tauri", "typescript"]

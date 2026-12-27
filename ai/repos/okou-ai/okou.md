@@ -4,7 +4,7 @@ title: "okou"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/okou-ai/okou"
-published_at: "2026-12-26T14:36:26Z"
+published_at: "2026-12-27T15:02:00Z"
 quality_score: 95.69
 schema_version: 2
 tags: ["agentic-development-environment", "agentic-workflow", "ai-agent", "ai-runtime", "ai-sandbox", "dev-tools", "sandbox"]
@@ -20,5 +20,5 @@ Okou connects to the tools your team already uses and does the work — across m
 
 Okou connects to the tools your team already uses and does the work — across marketing, sales, engineering, and operations, under your control.
 
-Stars: 1171
+Stars: 1172
 URL: https://github.com/okou-ai/okou

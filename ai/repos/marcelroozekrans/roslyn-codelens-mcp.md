@@ -4,7 +4,7 @@ title: "roslyn-codelens-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/MarcelRoozekrans/roslyn-codelens-mcp"
-published_at: "2026-12-27T03:49:22Z"
+published_at: "2026-12-27T14:42:01Z"
 quality_score: 84.14
 schema_version: 2
 tags: ["ai-agents", "claude-code", "code-analysis", "code-intelligence", "csharp", "dotnet", "dotnet-tool", "mcp", "mcp-server", "model-context-protocol", "nuget", "roslyn", "static-analysis", "zeroalloc"]

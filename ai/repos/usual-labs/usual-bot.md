@@ -4,7 +4,7 @@ title: "usual-bot"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/usual-labs/usual-bot"
-published_at: "2026-12-26T19:29:46Z"
+published_at: "2026-12-27T14:32:35Z"
 quality_score: 78.98
 schema_version: 2
 tags: ["agent-ui", "ai-agent", "ai-agents", "bot-mode", "chat-client", "hermes", "hermes-agent", "ios", "iphone", "llm", "mac-app", "macos", "messenger", "nous-research", "swift", "swiftui"]

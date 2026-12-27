@@ -4,8 +4,8 @@ title: "rustyard"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/rustyardorg/rustyard"
-published_at: "2026-12-26T23:18:39Z"
-quality_score: 97.43
+published_at: "2026-12-27T14:41:41Z"
+quality_score: 97.56
 schema_version: 2
 tags: ["ai-agents", "app-store", "cli", "cross-platform", "desktop-app", "developer-tools", "iced", "linux", "macos", "mcp", "mcp-server", "model-context-protocol", "openapi", "package-manager", "registry", "rest-api"]
 ---
@@ -20,5 +20,5 @@ Free, open-source app store and package manager for Rust apps. Includes an MCP s
 
 Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
 
-Stars: 1747
+Stars: 1802
 URL: https://github.com/rustyardorg/rustyard

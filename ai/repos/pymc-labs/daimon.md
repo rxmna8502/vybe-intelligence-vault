@@ -4,7 +4,7 @@ title: "daimon"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/pymc-labs/daimon"
-published_at: "2026-12-25T21:02:09Z"
+published_at: "2026-12-27T14:57:10Z"
 quality_score: 79.31
 schema_version: 2
 tags: ["agents", "ai-agent", "anthropic", "bayesian-inference", "claude", "data-science", "llm", "pymc"]

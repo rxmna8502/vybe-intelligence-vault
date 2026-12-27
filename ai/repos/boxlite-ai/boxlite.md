@@ -4,7 +4,7 @@ title: "boxlite"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/boxlite-ai/boxlite"
-published_at: "2026-12-26T14:18:11Z"
+published_at: "2026-12-27T15:00:21Z"
 quality_score: 99.47
 schema_version: 2
 tags: ["agentic", "ai-agent", "embedded", "rust", "sandbox", "security", "self-hosted", "serverless", "virtualization"]
@@ -14,11 +14,11 @@ tags: ["agentic", "ai-agent", "embedded", "rust", "sandbox", "security", "self-h
 
 ## Summary
 
-The micro-VM for AI agents — light enough to embed on your laptop, elastic enough to power an agentic cloud.
+Give your AI agent an isolated microVM. Deploy your app on Micro Cloud with built-in Postgres and authentication.
 
 # boxlite-ai/boxlite
 
-The micro-VM for AI agents — light enough to embed on your laptop, elastic enough to power an agentic cloud.
+Give your AI agent an isolated microVM. Deploy your app on Micro Cloud with built-in Postgres and authentication.
 
-Stars: 2797
+Stars: 2799
 URL: https://github.com/boxlite-ai/boxlite

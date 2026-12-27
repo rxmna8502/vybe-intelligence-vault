@@ -4,7 +4,7 @@ title: "sesori_apps_monorepo"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/sesori-ai/sesori_apps_monorepo"
-published_at: "2026-12-25T15:07:07Z"
+published_at: "2026-12-27T14:51:15Z"
 quality_score: 86.76
 schema_version: 2
 tags: ["ai-agent", "ai-coding", "android", "claude-code", "cli", "codex", "coding-agent", "cursor", "dart", "developer-tools", "end-to-end-encryption", "flutter", "ios", "mobile-app", "mobile-coding", "opencode"]

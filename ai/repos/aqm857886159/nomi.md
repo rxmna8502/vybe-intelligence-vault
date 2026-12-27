@@ -4,7 +4,7 @@ title: "Nomi"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/aqm857886159/Nomi"
-published_at: "2026-12-26T19:55:13Z"
+published_at: "2026-12-27T14:59:00Z"
 quality_score: 93.59
 schema_version: 2
 tags: ["ai-agent", "ai-video", "byok", "creative-tools", "desktop-app", "electron", "filmmaking", "generative-ai", "image-generation", "infinite-canvas", "kling", "local-first", "mcp", "multimodal", "nano-banana", "open-source"]
