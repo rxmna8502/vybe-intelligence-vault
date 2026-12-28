@@ -4,21 +4,21 @@ title: "sesori_apps_monorepo"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/sesori-ai/sesori_apps_monorepo"
-published_at: "2026-12-27T14:51:15Z"
+published_at: "2026-12-28T18:29:07Z"
 quality_score: 86.76
 schema_version: 2
-tags: ["ai-agent", "ai-coding", "android", "claude-code", "cli", "codex", "coding-agent", "cursor", "dart", "developer-tools", "end-to-end-encryption", "flutter", "ios", "mobile-app", "mobile-coding", "opencode"]
+tags: ["agent-orchestration", "ai-agent", "ai-agents", "ai-coding", "android", "background-agents", "claude-code", "codex", "coding-agent", "cursor", "developer-tools", "end-to-end-encryption", "ios", "mobile-app", "mobile-coding", "multi-agent"]
 ---
 
 # sesori_apps_monorepo
 
 ## Summary
 
-One app for the AI coding agents on your computer: get notified the moment Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Antigravity, Pi, OMP, Hermes, DeepSeek or Grok Build needs you, and answer from your phone. Desktop (macOS, Linux), iOS, Android and the Bridge CLI.
+A team of AI agents on your computer, run through one chat. Works with Claude Code, Codex, OpenCode and more. One inbox for what needs you. Desktop (macOS, Linux), iOS, Android and the Bridge CLI.
 
 # sesori-ai/sesori_apps_monorepo
 
-One app for the AI coding agents on your computer: get notified the moment Claude Code, Codex, OpenCode, GitHub Copilot, Cursor, Antigravity, Pi, OMP, Hermes, DeepSeek or Grok Build needs you, and answer from your phone. Desktop (macOS, Linux), iOS, Android and the Bridge CLI.
+A team of AI agents on your computer, run through one chat. Works with Claude Code, Codex, OpenCode and more. One inbox for what needs you. Desktop (macOS, Linux), iOS, Android and the Bridge CLI.
 
 Stars: 149
 URL: https://github.com/sesori-ai/sesori_apps_monorepo

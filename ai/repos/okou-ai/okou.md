@@ -4,7 +4,7 @@ title: "okou"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/okou-ai/okou"
-published_at: "2026-12-28T04:38:48Z"
+published_at: "2026-12-28T18:10:11Z"
 quality_score: 95.69
 schema_version: 2
 tags: ["agentic-development-environment", "agentic-workflow", "ai-agent", "ai-runtime", "ai-sandbox", "dev-tools", "sandbox"]

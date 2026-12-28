@@ -4,7 +4,7 @@ title: "openwaka"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/openwaka/openwaka"
-published_at: "2026-12-28T04:38:29Z"
+published_at: "2026-12-28T18:11:13Z"
 quality_score: 89.81
 schema_version: 2
 tags: ["ai-agent", "ai-coworker", "grok-bot", "mcp", "nextjs", "self-hosted", "slack-bot", "telegram-bot", "typescript", "vercel", "viktor", "whatsapp-bot"]

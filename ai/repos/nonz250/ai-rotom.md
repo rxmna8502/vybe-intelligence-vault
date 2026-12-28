@@ -4,7 +4,7 @@ title: "ai-rotom"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/nonz250/ai-rotom"
-published_at: "2026-12-24T15:13:34Z"
+published_at: "2026-12-28T18:21:34Z"
 quality_score: 68.8
 schema_version: 2
 tags: ["battle-advisor", "damage-calculator", "mcp", "mcp-server", "model-context-protocol", "pokemon", "pokemon-champions", "typescript"]

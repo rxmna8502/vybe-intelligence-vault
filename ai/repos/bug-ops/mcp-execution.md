@@ -4,7 +4,7 @@ title: "mcp-execution"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/bug-ops/mcp-execution"
-published_at: "2026-12-27T20:04:50Z"
+published_at: "2026-12-28T18:29:30Z"
 quality_score: 81.9
 schema_version: 2
 tags: ["ai-agent", "ai-tools", "anthropic", "claude", "llm-tools", "mcp", "rust", "skills"]

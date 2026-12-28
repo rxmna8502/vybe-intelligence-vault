@@ -4,8 +4,8 @@ title: "Myntra"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Link2theWorld/Myntra"
-published_at: "2026-12-26T19:48:19Z"
-quality_score: 90.2
+published_at: "2026-12-28T18:23:21Z"
+quality_score: 90.28
 schema_version: 2
 tags: ["ai-agent", "ai-coding-agents", "android", "claude-code", "codex", "dns-leak", "flutter", "hysteria2", "ip-leak", "kill-switch", "leak-protection", "linux", "macos", "mihomo", "naiveproxy", "privacy"]
 ---
@@ -20,5 +20,5 @@ The world wrote back. A free, open-source app for Windows and macOS that helps k
 
 The world wrote back. A free, open-source app for Windows and macOS that helps keep AI coding agents from leaking your real IP address. Your own server, or nothing.
 
-Stars: 330
+Stars: 336
 URL: https://github.com/Link2theWorld/Myntra

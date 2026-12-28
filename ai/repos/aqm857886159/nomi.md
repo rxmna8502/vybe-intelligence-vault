@@ -4,8 +4,8 @@ title: "Nomi"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/aqm857886159/Nomi"
-published_at: "2026-12-27T14:59:00Z"
-quality_score: 93.59
+published_at: "2026-12-28T18:30:27Z"
+quality_score: 93.6
 schema_version: 2
 tags: ["ai-agent", "ai-video", "byok", "creative-tools", "desktop-app", "electron", "filmmaking", "generative-ai", "image-generation", "infinite-canvas", "kling", "local-first", "mcp", "multimodal", "nano-banana", "open-source"]
 ---
@@ -20,5 +20,5 @@ Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — scrip
 
 Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Nano Banana/MAGI-2/HappyWan generation, timeline & MCP.
 
-Stars: 722
+Stars: 724
 URL: https://github.com/aqm857886159/Nomi
