@@ -4,8 +4,8 @@ title: "mirabase"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/mirabase/mirabase"
-published_at: "2026-12-27T20:09:22Z"
-quality_score: 97.56
+published_at: "2026-12-28T04:10:11Z"
+quality_score: 97.69
 schema_version: 2
 tags: ["agent-context", "agent-memory", "agentic-rag", "ai-agents", "ai-memory", "claude-code", "codex", "context-database", "context-engineering", "knowledge-base", "langchain", "llm", "long-term-memory", "mcp", "mcp-server", "memory-management"]
 ---
@@ -20,5 +20,5 @@ Open-source memory and context system for AI agents: files in, context out. Vers
 
 Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.
 
-Stars: 1800
+Stars: 1855
 URL: https://github.com/mirabase/mirabase

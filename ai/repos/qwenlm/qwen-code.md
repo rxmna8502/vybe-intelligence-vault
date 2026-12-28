@@ -4,7 +4,7 @@ title: "qwen-code"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/QwenLM/qwen-code"
-published_at: "2026-12-27T15:00:07Z"
+published_at: "2026-12-28T04:33:09Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agentic", "ai", "ai-agent", "ai-coding", "cli", "coding-agent", "developer-tools", "llm", "mcp", "qwen", "terminal", "typescript"]
@@ -20,5 +20,5 @@ Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, 
 
 Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
 
-Stars: 31609
+Stars: 31623
 URL: https://github.com/QwenLM/qwen-code

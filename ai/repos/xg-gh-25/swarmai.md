@@ -4,7 +4,7 @@ title: "SwarmAI"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/xg-gh-25/SwarmAI"
-published_at: "2026-12-23T09:12:54Z"
+published_at: "2026-12-28T04:33:29Z"
 quality_score: 83.33
 schema_version: 2
 tags: ["agent-os", "agentic-ai", "ai-agent", "ai-memory", "autonomous-agents", "autonomous-pipeline", "aws-bedrock", "claude", "claude-agent-sdk", "cloud-agents", "compound-knowledge", "context-engineering", "desktop-app", "domain-driven-design", "eval", "knowledge-management"]

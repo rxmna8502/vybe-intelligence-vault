@@ -4,8 +4,8 @@ title: "toolkit"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/getsentry/toolkit"
-published_at: "2026-12-25T21:04:23Z"
-quality_score: 75.05
+published_at: "2026-12-28T04:12:42Z"
+quality_score: 75.08
 schema_version: 2
 tags: ["agentic-workflow", "cli", "mcp-server", "tag-production"]
 ---
@@ -20,5 +20,5 @@ Agentic tooling for Sentry
 
 Agentic tooling for Sentry
 
-Stars: 1011
+Stars: 1017
 URL: https://github.com/getsentry/toolkit

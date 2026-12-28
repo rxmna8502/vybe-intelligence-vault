@@ -4,21 +4,21 @@ title: "AirCue"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/YuyanYYt/AirCue"
-published_at: "2026-12-27T14:59:50Z"
-quality_score: 80.44
+published_at: "2026-12-28T04:19:48Z"
+quality_score: 80.91
 schema_version: 2
-tags: ["ai-agent", "apple-silicon", "desktop-agent", "macos", "multimodal", "open-source", "rust", "swift", "voice-assistant", "webrtc"]
+tags: ["ai-agent", "android", "apple-silicon", "desktop-agent", "jetpack-compose", "kotlin", "macos", "mobile-agent", "multimodal", "open-source", "rust", "swift", "voice-assistant", "webrtc"]
 ---
 
 # AirCue
 
 ## Summary
 
-Native macOS 14+ menu-bar voice+vision desktop agent (Swift + Rust + WebRTC Live, Dual-Brain, ~85% Skydive parity, MIT/Apache-2.0) | macOS 纯原生实时语音视觉桌面助手
+Real-time voice & vision agent for macOS 14+ (Swift/Rust) & Android 11–16 preview (Kotlin/Compose) | 跨平台实时语音视觉助手（macOS 正式版 + Android 预览版）
 
 # YuyanYYt/AirCue
 
-Native macOS 14+ menu-bar voice+vision desktop agent (Swift + Rust + WebRTC Live, Dual-Brain, ~85% Skydive parity, MIT/Apache-2.0) | macOS 纯原生实时语音视觉桌面助手
+Real-time voice & vision agent for macOS 14+ (Swift/Rust) & Android 11–16 preview (Kotlin/Compose) | 跨平台实时语音视觉助手（macOS 正式版 + Android 预览版）
 
-Stars: 34
+Stars: 38
 URL: https://github.com/YuyanYYt/AirCue

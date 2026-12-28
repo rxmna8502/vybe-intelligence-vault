@@ -4,7 +4,7 @@ title: "epi-recorder"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/mohdibrahimaiml/epi-recorder"
-published_at: "2026-12-25T15:26:42Z"
+published_at: "2026-12-28T04:25:23Z"
 quality_score: 79.77
 schema_version: 2
 tags: ["agentic-ai", "ai-agents", "ai-governance", "ai-observability", "ai-safety", "anthropic", "audit-trail", "compliance", "cryptography", "ed25519", "eu-ai-act", "guardrails", "human-in-the-loop", "langchain", "llm-observability", "mcp"]

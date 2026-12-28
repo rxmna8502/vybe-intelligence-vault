@@ -4,7 +4,7 @@ title: "hermitd"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/gtapps/hermitd"
-published_at: "2026-12-27T14:50:24Z"
+published_at: "2026-12-28T04:06:36Z"
 quality_score: 74.73
 schema_version: 2
 tags: ["ai", "ai-agent", "anthropic", "autonomous-agent", "claude", "claude-code", "claude-code-plugin", "hermit", "self-hosted"]

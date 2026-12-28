@@ -4,7 +4,7 @@ title: "flywheel"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/wsauret/flywheel"
-published_at: "2026-12-25T21:02:46Z"
+published_at: "2026-12-28T04:39:12Z"
 quality_score: 78.22
 schema_version: 2
 tags: ["ai", "ai-agent", "bun", "coding-agent", "terminal-ui", "tui"]
@@ -14,11 +14,11 @@ tags: ["ai", "ai-agent", "bun", "coding-agent", "terminal-ui", "tui"]
 
 ## Summary
 
-The coding agent that keeps working. Terminal, web, phone, and VS Code.
+Run a team of coding agents on your subscriptions. Open source, for your terminal, browser, phone, and VS Code.
 
 # wsauret/flywheel
 
-The coding agent that keeps working. Terminal, web, phone, and VS Code.
+Run a team of coding agents on your subscriptions. Open source, for your terminal, browser, phone, and VS Code.
 
 Stars: 20
 URL: https://github.com/wsauret/flywheel

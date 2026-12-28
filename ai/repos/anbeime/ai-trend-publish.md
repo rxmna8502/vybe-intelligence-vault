@@ -4,7 +4,7 @@ title: "ai-trend-publish"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/anbeime/ai-trend-publish"
-published_at: "2026-12-27T04:05:52Z"
+published_at: "2026-12-28T04:35:40Z"
 quality_score: 79.47
 schema_version: 2
 tags: ["ai-agent", "ai-content-platform", "auto-publish", "content-creation", "fastapi", "hot-trends", "miyucaicai", "multi-platform-publish", "react", "wechat-miniprogram"]

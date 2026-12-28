@@ -4,8 +4,8 @@ title: "javis-os"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/blogminhquy/javis-os"
-published_at: "2026-12-27T04:09:15Z"
-quality_score: 75.73
+published_at: "2026-12-28T04:17:44Z"
+quality_score: 75.78
 schema_version: 2
 tags: ["agent-operations", "agent-optimization", "agent-orchestration", "agent-orchestrator", "agent-os", "ai-agent", "ai-agents", "harness", "harness-ai", "harness-engineering", "harness-framework", "jarvis", "jarvis-ai", "javis", "llm", "mcp"]
 ---
@@ -20,5 +20,5 @@ GitHub repository blogminhquy/javis-os
 
 
 
-Stars: 1182
+Stars: 1196
 URL: https://github.com/blogminhquy/javis-os

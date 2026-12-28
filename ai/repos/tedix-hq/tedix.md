@@ -4,8 +4,8 @@ title: "tedix"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/tedix-hq/tedix"
-published_at: "2026-12-26T19:55:00Z"
-quality_score: 82.85
+published_at: "2026-12-28T04:38:57Z"
+quality_score: 82.92
 schema_version: 2
 tags: ["agent-skills", "ai-agents", "claude-code", "cloudflare-workers", "codex", "developer-tools", "mcp", "mcp-server", "task-management", "typescript", "workflow-automation"]
 ---
@@ -20,5 +20,5 @@ A platform for agents, apps, and work. Coordinate people and AI agents with shar
 
 A platform for agents, apps, and work. Coordinate people and AI agents with shared tasks, project knowledge, apps, and approvals.
 
-Stars: 60
+Stars: 61
 URL: https://github.com/tedix-hq/tedix
