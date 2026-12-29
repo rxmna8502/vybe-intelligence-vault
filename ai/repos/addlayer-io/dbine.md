@@ -4,8 +4,8 @@ title: "dbine"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/addlayer-io/dbine"
-published_at: "2026-12-26T04:23:53Z"
-quality_score: 83.51
+published_at: "2026-12-29T02:11:54Z"
+quality_score: 83.63
 schema_version: 2
 tags: ["cassandra", "clickhouse", "database-client", "database-gui", "database-manager", "databricks", "duckdb", "kdb", "mcp-server", "mongodb", "mysql", "oracle", "postgresql", "redis", "rust", "snowflake"]
 ---
@@ -20,5 +20,5 @@ DBine database manager: a free desktop app for 140+ SQL, NoSQL and vector databa
 
 DBine database manager: a free desktop app for 140+ SQL, NoSQL and vector databases and cloud services, with notebooks, schema & data compare, cross-engine migration, a local AI assistant, an MCP server and encrypted cloud sync. Rust + Tauri.
 
-Stars: 70
+Stars: 72
 URL: https://github.com/addlayer-io/dbine

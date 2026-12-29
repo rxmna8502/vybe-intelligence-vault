@@ -4,7 +4,7 @@ title: "redline"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/croutoncreations/redline"
-published_at: "2026-12-28T04:39:09Z"
+published_at: "2026-12-29T02:35:30Z"
 quality_score: 80.31
 schema_version: 2
 tags: ["ai-agents", "claude-code", "codex", "developer-tools", "golang", "llm", "macos", "mcp", "mcp-server", "menu-bar-app", "scheduler", "sqlite"]

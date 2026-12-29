@@ -4,7 +4,7 @@ title: "dsh-plugin-wsl-env"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Big-Dao/dsh-plugin-wsl-env"
-published_at: "2026-12-28T18:23:50Z"
+published_at: "2026-12-29T02:43:25Z"
 quality_score: 79.62
 schema_version: 2
 tags: ["ai-agent", "bubblewrap", "coding-agent", "cordis", "deepseek", "deepseek-harness", "dsh", "dsh-plugin", "linux", "sandbox", "windows", "wsl", "wsl2", "wsl2-sandbox"]

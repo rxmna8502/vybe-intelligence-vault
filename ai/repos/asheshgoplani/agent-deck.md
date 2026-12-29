@@ -4,8 +4,8 @@ title: "agent-deck"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/asheshgoplani/agent-deck"
-published_at: "2026-12-27T20:19:53Z"
-quality_score: 96.65
+published_at: "2026-12-29T02:29:37Z"
+quality_score: 96.67
 schema_version: 2
 tags: ["ai-agent", "ai-agents", "ai-coding-assistant", "aider", "bubble-tea", "claude-code", "cli", "codex", "developer-tools", "discord", "gemini-cli", "golang", "mcp", "productivity", "session-manager", "terminal"]
 ---
@@ -20,5 +20,5 @@ Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenC
 
 Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more.
 
-Stars: 1461
+Stars: 1469
 URL: https://github.com/asheshgoplani/agent-deck

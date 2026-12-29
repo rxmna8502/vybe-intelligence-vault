@@ -4,7 +4,7 @@ title: "LongevityWorldCup"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/nopara73/LongevityWorldCup"
-published_at: "2026-12-28T18:14:42Z"
+published_at: "2026-12-29T02:44:17Z"
 quality_score: 79.62
 schema_version: 2
 tags: ["aging-clock", "aspnet-core", "biohacking", "biological-age", "csharp", "digital-health", "dotnet", "health-data", "healthspan", "llms-txt", "llmstxt", "longevity", "mcp-server", "open-data", "open-source", "openapi"]

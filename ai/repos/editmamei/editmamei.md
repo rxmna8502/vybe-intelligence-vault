@@ -4,7 +4,7 @@ title: "editmamei"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/editmamei/editmamei"
-published_at: "2026-12-26T22:54:36Z"
+published_at: "2026-12-29T02:42:29Z"
 quality_score: 80.44
 schema_version: 2
 tags: ["adobe-photoshop", "ai-image-editing", "ai-photo-editing", "batch-editing", "claude", "gimp", "image-editing", "image-editor", "mcp", "mcp-server", "model-context-protocol", "photo-editing", "photo-editor", "photo-retouching", "photocraft", "photography"]

@@ -4,7 +4,7 @@ title: "skill-repo-skill"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/lufox-digital/skill-repo-skill"
-published_at: "2026-12-26T23:22:58Z"
+published_at: "2026-12-29T02:42:12Z"
 quality_score: 79.15
 schema_version: 2
 tags: ["agent-skills", "ai-agent", "open-standard"]

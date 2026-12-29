@@ -4,8 +4,8 @@ title: "bitrouter"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/bitrouter/bitrouter"
-published_at: "2026-12-25T04:26:22Z"
-quality_score: 88.91
+published_at: "2026-12-29T02:41:06Z"
+quality_score: 88.96
 schema_version: 2
 tags: ["acp", "agent-guardrails", "agent-harness", "agent-observability", "ai-agent", "anthropic-compatible", "api-gateway", "claude-code", "codex", "hermes-agent", "litellm", "llm-gateway", "llm-router", "mcp", "openai-compatible", "openclaw"]
 ---
@@ -20,5 +20,5 @@ An open-source inference gateway & router. openai- & anthropic- compatible
 
 An open-source inference gateway & router. openai- & anthropic- compatible
 
-Stars: 245
+Stars: 248
 URL: https://github.com/bitrouter/bitrouter

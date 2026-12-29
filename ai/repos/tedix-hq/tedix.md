@@ -4,7 +4,7 @@ title: "tedix"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/tedix-hq/tedix"
-published_at: "2026-12-28T04:38:57Z"
+published_at: "2026-12-29T02:41:51Z"
 quality_score: 82.92
 schema_version: 2
 tags: ["agent-skills", "ai-agents", "claude-code", "cloudflare-workers", "codex", "developer-tools", "mcp", "mcp-server", "task-management", "typescript", "workflow-automation"]

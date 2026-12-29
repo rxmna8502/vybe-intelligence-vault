@@ -4,7 +4,7 @@ title: "archestra"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/archestra-ai/archestra"
-published_at: "2026-12-24T15:23:48Z"
+published_at: "2026-12-29T02:34:52Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["a2a", "a2a-mcp", "acp", "agent", "ai", "chatgpt", "chatgpt-api", "claude", "deepseek", "gemini", "k8s", "mcp", "mcp-client", "mcp-gateway", "mcp-host", "mcp-server"]
@@ -20,5 +20,5 @@ Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator
 
 Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator
 
-Stars: 4507
+Stars: 4509
 URL: https://github.com/archestra-ai/archestra

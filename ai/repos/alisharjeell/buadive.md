@@ -4,8 +4,8 @@ title: "BUADive"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/AliSharjeell/BUADive"
-published_at: "2026-12-27T20:08:15Z"
-quality_score: 89.25
+published_at: "2026-12-29T02:22:44Z"
+quality_score: 93.1
 schema_version: 2
 tags: ["ai-agent", "computer-use", "computer-vision", "desktop-automation", "local-first", "rust", "speech-recognition", "ui-automation", "voice-control", "windows"]
 ---
@@ -14,11 +14,11 @@ tags: ["ai-agent", "computer-use", "computer-vision", "desktop-automation", "loc
 
 ## Summary
 
-Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task
+Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task
 
 # AliSharjeell/BUADive
 
-Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task
+Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task
 
-Stars: 265
+Stars: 645
 URL: https://github.com/AliSharjeell/BUADive
