@@ -4,7 +4,7 @@ title: "mobius"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/mobius-os/mobius"
-published_at: "2026-12-29T11:50:14Z"
+published_at: "2026-12-29T19:44:06Z"
 quality_score: 81.9
 schema_version: 2
 tags: ["agentic", "ai-agent", "ai-app-builder", "anthropic", "claude-code", "codex", "coding-agent", "docker", "llm", "mini-apps", "openai", "personal-ai", "pwa", "self-hosted", "self-improving-ai"]

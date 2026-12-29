@@ -4,7 +4,7 @@ title: "superglass"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/royosherove/superglass"
-published_at: "2026-12-28T04:15:33Z"
+published_at: "2026-12-29T19:24:13Z"
 quality_score: 78.98
 schema_version: 2
 tags: ["3d", "3d-visualization", "ai-agents", "architecture-diagram", "architecture-diagrams", "aws-architecture", "bottleneck-analysis", "claude-code", "cli", "diagram-editor", "diagramming", "http-api", "mcp", "mcp-server", "model-context-protocol", "self-hosted"]

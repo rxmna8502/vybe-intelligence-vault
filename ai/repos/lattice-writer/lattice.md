@@ -4,8 +4,8 @@ title: "lattice"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/lattice-writer/lattice"
-published_at: "2026-12-28T03:58:47Z"
-quality_score: 92.99
+published_at: "2026-12-29T19:49:41Z"
+quality_score: 93.03
 schema_version: 2
 tags: ["academic-writing", "ai-agent", "claude-code", "codex", "latex", "local-first", "macos", "overleaf", "tauri"]
 ---
@@ -20,5 +20,5 @@ A local-first, agent-first LaTeX writing app for macOS: live PDF, annotations, p
 
 A local-first, agent-first LaTeX writing app for macOS: live PDF, annotations, papers and Overleaf sync
 
-Stars: 629
+Stars: 634
 URL: https://github.com/lattice-writer/lattice

@@ -4,7 +4,7 @@ title: "agnt"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/standardbeagle/agnt"
-published_at: "2026-12-29T02:34:46Z"
+published_at: "2026-12-29T19:43:19Z"
 quality_score: 78.42
 schema_version: 2
 tags: ["ai-agents", "browser-debugging", "claude-code", "developer-tools", "frontend-instrumentation", "golang", "mcp", "mcp-server", "process-management", "project-detection", "reverse-proxy"]

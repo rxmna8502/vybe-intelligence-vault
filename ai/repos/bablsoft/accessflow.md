@@ -4,7 +4,7 @@ title: "accessflow"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/bablsoft/accessflow"
-published_at: "2026-12-27T19:56:26Z"
+published_at: "2026-12-29T19:46:02Z"
 quality_score: 78.42
 schema_version: 2
 tags: ["access-control", "api-governance", "api-security", "approval-workflow", "audit-log", "compliance", "data-governance", "database", "database-security", "deployment-governance", "devops", "just-in-time-access", "mcp-server", "mongodb", "mysql", "pam"]

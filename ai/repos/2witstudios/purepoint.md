@@ -4,7 +4,7 @@ title: "PurePoint"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/2witstudios/PurePoint"
-published_at: "2026-12-27T04:07:56Z"
+published_at: "2026-12-29T19:29:42Z"
 quality_score: 79.62
 schema_version: 2
 tags: ["agent-client-protocol", "agent-orchestration", "ai-agent", "ai-agents", "ai-assistant", "claude-code", "cli", "codex", "coding-agents", "git-worktree", "ios", "macos", "multiplexer", "native", "opencode", "terminal"]

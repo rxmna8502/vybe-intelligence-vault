@@ -4,8 +4,8 @@ title: "iphone-control"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Derrors/iphone-control"
-published_at: "2026-12-28T18:04:29Z"
-quality_score: 94.13
+published_at: "2026-12-29T19:23:13Z"
+quality_score: 94.16
 schema_version: 2
 tags: ["ai-agent", "automation", "claude", "claude-code", "codex", "computer-use", "gui-agent", "ios", "ios-automation", "ipad", "iphone", "linux", "macos", "mcp", "mcp-server", "mobile-automation"]
 ---
@@ -20,5 +20,5 @@ One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-F
 
 One Rust binary for Linux and macOS. Controls iPhones and iPads over USB or Wi-Fi. No Xcode, no paid developer account, no jailbreak. From iOS 27 on, no Apple ID either.
 
-Stars: 817
+Stars: 824
 URL: https://github.com/Derrors/iphone-control
