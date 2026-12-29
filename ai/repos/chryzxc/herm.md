@@ -4,21 +4,21 @@ title: "herm"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/chryzxc/herm"
-published_at: "2026-12-25T04:26:15Z"
-quality_score: 83.51
+published_at: "2026-12-29T11:50:02Z"
+quality_score: 83.63
 schema_version: 2
-tags: ["agent-development-environment", "agent-orchestration", "ai-agent", "ai-agents", "automation", "chat-ui", "developer-tools", "github", "hermes-agent", "kanban", "macos", "menubar-app", "swift", "swiftui", "voice-assistant"]
+tags: ["agent-development-environment", "agent-orchestration", "ai-agent", "ai-agents", "ai-assistant", "automation", "chat-ui", "desktop-client", "developer-tools", "github", "hermes-agent", "hermes-agent-gui", "kanban", "macos", "macos-app", "menubar-app"]
 ---
 
 # herm
 
 ## Summary
 
-Native macOS workspace for Hermes Agent. Track runs from the notch, split chats, review GitHub changes, share a browser, and schedule work across gateways.
+Native macOS desktop client for Hermes Agent. Chat by voice or text, track approvals from the notch, and manage local and remote agents in a SwiftUI menu bar app.
 
 # chryzxc/herm
 
-Native macOS workspace for Hermes Agent. Track runs from the notch, split chats, review GitHub changes, share a browser, and schedule work across gateways.
+Native macOS desktop client for Hermes Agent. Chat by voice or text, track approvals from the notch, and manage local and remote agents in a SwiftUI menu bar app.
 
-Stars: 70
+Stars: 72
 URL: https://github.com/chryzxc/herm

@@ -4,7 +4,7 @@ title: "MemWhale"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/wuisabel-gif/MemWhale"
-published_at: "2026-12-28T18:28:41Z"
+published_at: "2026-12-29T11:58:12Z"
 quality_score: 88.8
 schema_version: 2
 tags: ["agent-memory", "ai-agents", "claude-code", "cli", "command-line", "debugging", "developer-tools", "jetson", "local-first", "mcp", "mcp-server", "memory", "model-context-protocol", "react", "robotics", "rust"]

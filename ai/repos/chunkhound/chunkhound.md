@@ -4,8 +4,8 @@ title: "chunkhound"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/chunkhound/chunkhound"
-published_at: "2026-12-23T09:05:39Z"
-quality_score: 96.7
+published_at: "2026-12-29T11:58:13Z"
+quality_score: 96.8
 schema_version: 2
 tags: ["agent", "ai", "duckdb", "mcp-server", "rag", "semantic-search", "tree-sitter"]
 ---
@@ -20,5 +20,5 @@ Enterprise-scale engineering research. On your laptop.
 
 Enterprise-scale engineering research. On your laptop.
 
-Stars: 1477
+Stars: 1511
 URL: https://github.com/chunkhound/chunkhound

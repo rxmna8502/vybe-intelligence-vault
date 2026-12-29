@@ -4,7 +4,7 @@ title: "open-walnut"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/EvanZhang008/open-walnut"
-published_at: "2026-12-29T02:43:18Z"
+published_at: "2026-12-29T11:58:55Z"
 quality_score: 86.3
 schema_version: 2
 tags: ["acp", "agent-client-protocol", "ai-agent", "ai-productivity", "claude", "claude-code", "cli", "developer-tools", "knowledge-management", "llm", "local-first", "open-source", "personal-assistant", "productivity", "remote-development", "self-hosted"]

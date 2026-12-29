@@ -4,7 +4,7 @@ title: "awesome-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/abordage/awesome-mcp"
-published_at: "2026-12-28T04:39:21Z"
+published_at: "2026-12-29T11:54:49Z"
 quality_score: 81.02
 schema_version: 2
 tags: ["awesome-list", "mcp", "mcp-client", "mcp-server", "mcp-tools", "model-context-protocol"]

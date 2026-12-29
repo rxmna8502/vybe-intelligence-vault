@@ -4,8 +4,8 @@ title: "Auryn"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/FalkorDB/Auryn"
-published_at: "2026-12-28T18:24:17Z"
-quality_score: 91.87
+published_at: "2026-12-29T11:57:59Z"
+quality_score: 91.88
 schema_version: 2
 tags: ["ai-agents", "claude-code", "code-analysis", "code-graph", "code-intelligence", "codex", "coding-agents", "cursor", "developer-tools", "falkordb", "gemini-cli", "github-copilot", "graph-database", "knowledge-graph", "llm", "mcp"]
 ---
@@ -20,5 +20,5 @@ Auryn turns your codebases into one codegraph in FalkorDB. Your coding agent que
 
 Auryn turns your codebases into one codegraph in FalkorDB. Your coding agent queries it over MCP and traces calls across repos and languages, with file and line citations. 16 languages, runs locally, no server needed to start.
 
-Stars: 485
+Stars: 486
 URL: https://github.com/FalkorDB/Auryn

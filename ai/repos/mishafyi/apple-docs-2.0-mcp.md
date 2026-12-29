@@ -4,21 +4,21 @@ title: "Apple-Docs-2.0-MCP"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/mishafyi/Apple-Docs-2.0-MCP"
-published_at: "2026-12-29T02:32:35Z"
+published_at: "2026-12-29T11:44:19Z"
 quality_score: 80.19
 schema_version: 2
-tags: ["ai", "ai-agents", "apple", "apple-developer", "claude", "claude-code", "cursor", "developer-tools", "documentation", "ios", "llm", "macos", "mcp", "mcp-server", "model-context-protocol", "swift"]
+tags: ["agent-skills", "ai-agents", "apple", "apple-developer", "claude-code", "codex", "cursor", "documentation", "human-interface-guidelines", "ios", "ios-development", "macos", "mcp", "mcp-server", "model-context-protocol", "swift"]
 ---
 
 # Apple-Docs-2.0-MCP
 
 ## Summary
 
-MCP server for Apple Developer Documentation: API reference, Human Interface Guidelines, App Store Connect Help, sample code and 1,700 WWDC sessions with transcripts and code. A fork of Apple Docs MCP.
+🍎 Let your AI agent read Apple's own docs before it writes Swift: API reference, design and review guidelines, sample code and 1,700 WWDC sessions. MCP server.
 
 # mishafyi/Apple-Docs-2.0-MCP
 
-MCP server for Apple Developer Documentation: API reference, Human Interface Guidelines, App Store Connect Help, sample code and 1,700 WWDC sessions with transcripts and code. A fork of Apple Docs MCP.
+🍎 Let your AI agent read Apple's own docs before it writes Swift: API reference, design and review guidelines, sample code and 1,700 WWDC sessions. MCP server.
 
 Stars: 32
 URL: https://github.com/mishafyi/Apple-Docs-2.0-MCP

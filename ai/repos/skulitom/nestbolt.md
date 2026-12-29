@@ -4,7 +4,7 @@ title: "Nestbolt"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/skulitom/Nestbolt"
-published_at: "2026-12-29T02:22:40Z"
+published_at: "2026-12-29T11:49:03Z"
 quality_score: 82.24
 schema_version: 2
 tags: ["2d-nesting", "bin-packing", "cnc", "cutting-optimization", "dxf", "fabrication", "irregular-packing", "laser-cutting", "maker", "mcp", "mcp-server", "nesting", "plasma-cutting", "rust", "sheet-metal", "svg"]

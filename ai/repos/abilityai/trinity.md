@@ -1,10 +1,10 @@
 ---
 resource_id: "ai/repos/abilityai/trinity"
 title: "trinity"
-category: "ai/agents"
+category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Abilityai/trinity"
-published_at: "2026-12-26T14:07:26Z"
+published_at: "2026-12-29T11:53:02Z"
 quality_score: 94.56
 schema_version: 2
 tags: ["agent-orchestration", "agent-runtime", "agentic-ai", "ai-agent", "ai-agents", "ai-governance", "ai-observability", "anthropic", "autonomous-agents", "claude", "claude-code", "llm", "llm-observability", "llmops", "mcp", "mcp-server"]

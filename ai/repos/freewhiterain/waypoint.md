@@ -4,7 +4,7 @@ title: "Waypoint"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/freewhiterain/Waypoint"
-published_at: "2026-12-25T15:27:07Z"
+published_at: "2026-12-29T11:53:09Z"
 quality_score: 78.98
 schema_version: 2
 tags: ["ai-agent", "langgraph", "llm", "multi-agent", "python", "travel-planner", "typescript"]

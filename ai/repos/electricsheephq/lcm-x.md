@@ -4,8 +4,8 @@ title: "lcm-x"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/electricsheephq/lcm-x"
-published_at: "2026-12-27T04:09:12Z"
-quality_score: 94.66
+published_at: "2026-12-29T11:56:16Z"
+quality_score: 94.67
 schema_version: 2
 tags: ["ai-agent", "context-engine", "hermes", "hermes-agent", "hermes-plugin", "llm-memory", "lossless-context"]
 ---
@@ -20,5 +20,5 @@ Lossless memory for Hermes Agent: every turn kept in a local store, not compacte
 
 Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent.
 
-Stars: 924
+Stars: 925
 URL: https://github.com/electricsheephq/lcm-x

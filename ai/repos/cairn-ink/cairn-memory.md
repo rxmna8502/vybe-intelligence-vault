@@ -4,8 +4,8 @@ title: "cairn-memory"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Cairn-ink/cairn-memory"
-published_at: "2026-12-23T15:23:38Z"
-quality_score: 85.57
+published_at: "2026-12-29T11:58:55Z"
+quality_score: 87.36
 schema_version: 2
 tags: ["agent-memory", "ai-agents", "cairn-ink", "claude-code", "local-first", "mcp", "mcp-server", "memory", "provenance", "sqlite"]
 ---
@@ -20,5 +20,5 @@ Cairn.ink Memory: lightweight cross-session memory for AI agents, with receipts.
 
 Cairn.ink Memory: lightweight cross-session memory for AI agents, with receipts.
 
-Stars: 113
+Stars: 171
 URL: https://github.com/Cairn-ink/cairn-memory

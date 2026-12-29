@@ -4,8 +4,8 @@ title: "Hermes-CN-Desktop"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Eynzof/Hermes-CN-Desktop"
-published_at: "2026-12-28T18:25:55Z"
-quality_score: 97.66
+published_at: "2026-12-29T11:55:35Z"
+quality_score: 97.67
 schema_version: 2
 tags: ["ai-agent", "desktop-app", "hermes-agent", "react", "rust", "tauri", "typescript"]
 ---
@@ -20,5 +20,5 @@ Hermes Agent CN desktop app, Windows-First, built with Tauri, Typescript and Rus
 
 Hermes Agent CN desktop app, Windows-First, built with Tauri, Typescript and Rust. Isolated Hermes Agent core insides.
 
-Stars: 1845
+Stars: 1848
 URL: https://github.com/Eynzof/Hermes-CN-Desktop

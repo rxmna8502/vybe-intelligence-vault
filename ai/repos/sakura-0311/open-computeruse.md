@@ -4,7 +4,7 @@ title: "open-computeruse"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Sakura-0311/open-computeruse"
-published_at: "2026-12-25T04:12:06Z"
+published_at: "2026-12-29T11:41:04Z"
 quality_score: 82.16
 schema_version: 2
 tags: ["chrome-extension", "computer-use", "desktop-automation", "edge-extension", "gemini", "mcp", "mcp-server", "streamable-http", "windows", "windows-automation"]
