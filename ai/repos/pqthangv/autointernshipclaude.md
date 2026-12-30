@@ -4,8 +4,8 @@ title: "AutoInternshipClaude"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/pqthangv/AutoInternshipClaude"
-published_at: "2026-12-27T04:10:22Z"
-quality_score: 91.63
+published_at: "2026-12-30T23:00:27Z"
+quality_score: 91.79
 schema_version: 2
 tags: ["agent-skills", "ai-agent", "autofill", "automation", "chatgpt", "chrome-extension", "claude", "claude-code", "claude-skills", "codex", "cover-letter", "internship", "internships", "job-application", "job-search", "job-tracker"]
 ---
@@ -20,5 +20,5 @@ Claude and ChatGPT skills that find internships, tailor your resume, fill applic
 
 Claude and ChatGPT skills that find internships, tailor your resume, fill applications and track them. 400 applications in 4 days.
 
-Stars: 459
+Stars: 476
 URL: https://github.com/pqthangv/AutoInternshipClaude

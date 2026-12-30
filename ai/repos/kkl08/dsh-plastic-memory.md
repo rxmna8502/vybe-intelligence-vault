@@ -4,7 +4,7 @@ title: "dsh-plastic-memory"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/KKL08/dsh-plastic-memory"
-published_at: "2026-12-29T19:47:07Z"
+published_at: "2026-12-30T22:53:15Z"
 quality_score: 80.68
 schema_version: 2
 tags: ["agent", "agent-memory", "ai-agent", "ai-memory", "context-enginnering", "deepseek", "deepseek-harness", "deepseek-harness-plugin", "dsh", "dsh-plugin", "memory", "memory-management"]

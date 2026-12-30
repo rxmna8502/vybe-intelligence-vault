@@ -4,7 +4,7 @@ title: "DashClaw"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ucsandman/DashClaw"
-published_at: "2026-12-30T00:41:52Z"
+published_at: "2026-12-30T23:16:09Z"
 quality_score: 90.08
 schema_version: 2
 tags: ["agent-framework", "agent-governance", "agent-runtime", "ai-agents", "ai-governance", "ai-infrastructure", "ai-ops", "autogen", "claude-code", "crew-ai", "decision-engine", "developer-tools", "hermes", "langchain", "mcp", "mcp-server"]

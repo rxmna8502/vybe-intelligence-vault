@@ -4,7 +4,7 @@ title: "Cataly"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/vntrevx/Cataly"
-published_at: "2026-12-27T04:05:46Z"
+published_at: "2026-12-30T23:07:07Z"
 quality_score: 81.63
 schema_version: 2
 tags: ["ai-agent", "ai-coding", "coding-agent", "developer-tools", "discord-bot", "oh-my-pi", "omp", "rust", "slack-bot", "telegram-bot"]

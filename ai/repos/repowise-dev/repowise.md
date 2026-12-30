@@ -4,7 +4,7 @@ title: "repowise"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/repowise-dev/repowise"
-published_at: "2026-12-26T19:55:09Z"
+published_at: "2026-12-30T23:22:03Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agentic-coding", "claude-code", "code-complexity", "code-health", "code-intelligence", "code-quality", "code-review", "coding-agents", "context-engineering", "cursor", "dead-code", "documentation", "git-analytics", "mcp", "mcp-server", "profiling"]
@@ -14,11 +14,11 @@ tags: ["agentic-coding", "claude-code", "code-complexity", "code-health", "code-
 
 ## Summary
 
-Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
+More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.
 
 # repowise-dev/repowise
 
-Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.
+More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.
 
-Stars: 8694
+Stars: 8722
 URL: https://github.com/repowise-dev/repowise

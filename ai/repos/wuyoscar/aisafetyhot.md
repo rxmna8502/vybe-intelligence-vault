@@ -4,7 +4,7 @@ title: "AISafetyHot"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/wuyoscar/AISafetyHot"
-published_at: "2026-12-30T01:06:42Z"
+published_at: "2026-12-30T23:06:44Z"
 quality_score: 98.1
 schema_version: 2
 tags: ["ai-alignment", "ai-governance", "ai-safety", "arxiv-papers", "daily-papers", "jailbreak", "llm-security", "mcp-server", "news-aggregator", "prompt-injection", "red-teaming", "rss"]

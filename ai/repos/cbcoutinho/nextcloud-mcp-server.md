@@ -4,7 +4,7 @@ title: "nextcloud-mcp-server"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/cbcoutinho/nextcloud-mcp-server"
-published_at: "2026-12-30T01:07:39Z"
+published_at: "2026-12-30T23:15:31Z"
 quality_score: 81.61
 schema_version: 2
 tags: ["mcp-server", "model-context-protocol", "nextcloud", "nextcloud-deck", "nextcloud-notes", "rag"]

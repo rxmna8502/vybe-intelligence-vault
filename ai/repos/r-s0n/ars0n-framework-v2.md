@@ -4,8 +4,8 @@ title: "ars0n-framework-v2"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/R-s0n/ars0n-framework-v2"
-published_at: "2026-12-30T11:23:36Z"
-quality_score: 94.83
+published_at: "2026-12-30T23:04:11Z"
+quality_score: 94.84
 schema_version: 2
 tags: ["ai-security", "application-security", "appsec", "bug-bounty", "cybersecurity", "devsecops", "docker", "go", "mcp", "mcp-server", "offensive-security", "pentesting", "reconnaissance", "security-tools"]
 ---
@@ -20,5 +20,5 @@ AI Native Bug Bounty Hunting Framework Designed to Help Beginners Compete w/ the
 
 AI Native Bug Bounty Hunting Framework Designed to Help Beginners Compete w/ the Pros
 
-Stars: 961
+Stars: 963
 URL: https://github.com/R-s0n/ars0n-framework-v2

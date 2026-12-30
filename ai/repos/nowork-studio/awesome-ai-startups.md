@@ -4,8 +4,8 @@ title: "awesome-ai-startups"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/nowork-studio/awesome-ai-startups"
-published_at: "2026-12-26T23:13:53Z"
-quality_score: 89.31
+published_at: "2026-12-30T23:16:39Z"
+quality_score: 89.59
 schema_version: 2
 tags: ["ai-agents", "ai-tools", "awesome", "awesome-ai", "awesome-list", "geo", "marketing", "marketing-automation", "marketing-tools", "mcp", "mcp-server", "seo"]
 ---
@@ -20,5 +20,5 @@ A curated list of indie-built AI startups — bootstrapped, pre-seed, and angel-
 
 A curated list of indie-built AI startups — bootstrapped, pre-seed, and angel-funded products only.
 
-Stars: 269
+Stars: 287
 URL: https://github.com/nowork-studio/awesome-ai-startups

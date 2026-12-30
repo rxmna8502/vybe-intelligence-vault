@@ -4,7 +4,7 @@ title: "node9-proxy"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/node9-ai/node9-proxy"
-published_at: "2026-12-29T19:06:33Z"
+published_at: "2026-12-30T22:40:12Z"
 quality_score: 88.69
 schema_version: 2
 tags: ["agent-security", "agentic-ai", "ai-agent", "ai-agents", "ai-safety", "ai-security", "claude-code", "cybersecurity", "devsecops", "dlp", "github-actions", "llm-agent", "llm-security", "mcp", "mcp-security", "mcp-servers"]

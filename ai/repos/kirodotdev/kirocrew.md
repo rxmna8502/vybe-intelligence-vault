@@ -4,7 +4,7 @@ title: "KiroCrew"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/kirodotdev/KiroCrew"
-published_at: "2026-12-30T11:21:08Z"
+published_at: "2026-12-30T23:22:07Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent", "agentic-ai", "agents", "ai-agent", "ai-agents", "automation", "devtools", "kiro", "llm"]
@@ -20,5 +20,5 @@ A persistent workspace for development work that self-improves and continues bey
 
 A persistent workspace for development work that self-improves and continues beyond one session.
 
-Stars: 5587
+Stars: 5594
 URL: https://github.com/kirodotdev/KiroCrew

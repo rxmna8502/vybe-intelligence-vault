@@ -4,7 +4,7 @@ title: "hippo-memory"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/kitfunso/hippo-memory"
-published_at: "2026-12-30T01:01:32Z"
+published_at: "2026-12-30T23:21:07Z"
 quality_score: 94.1
 schema_version: 2
 tags: ["agent-memory", "ai-agents", "ai-memory", "claude-code", "claude-code-plugin", "codex", "coding-agent", "cursor", "gemini-cli-extension", "llm", "llm-memory", "local-first", "long-term-memory", "mcp", "mcp-server", "memory"]
@@ -20,5 +20,5 @@ One memory for every agent you'll ever use. Hippo writes what you teach a coding
 
 One memory for every agent you'll ever use. Hippo writes what you teach a coding agent into a store in your repo, and your other agents read that same store.
 
-Stars: 811
+Stars: 812
 URL: https://github.com/kitfunso/hippo-memory

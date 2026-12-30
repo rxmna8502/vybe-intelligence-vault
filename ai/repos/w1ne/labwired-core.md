@@ -4,8 +4,8 @@ title: "labwired-core"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/w1ne/labwired-core"
-published_at: "2026-12-29T19:47:15Z"
-quality_score: 88.54
+published_at: "2026-12-30T23:22:48Z"
+quality_score: 88.56
 schema_version: 2
 tags: ["ai-agents", "arm", "circuit-simulation", "cortex-m", "deterministic", "embedded-systems", "esp32", "firmware", "firmware-simulation", "mcp-server", "mcu-digital-twin", "microcontroller", "nrf52", "risc-v", "rp2040", "rust"]
 ---
@@ -20,5 +20,5 @@ Open-source circuit and MCU firmware simulator for mixed-signal co-simulation, d
 
 Open-source circuit and MCU firmware simulator for mixed-signal co-simulation, deterministic CI, and MCP workflows. STM32, ESP32, RP2040.
 
-Stars: 225
+Stars: 226
 URL: https://github.com/w1ne/labwired-core

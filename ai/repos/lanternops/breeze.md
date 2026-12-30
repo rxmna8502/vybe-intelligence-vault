@@ -4,8 +4,8 @@ title: "breeze"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/LanternOps/breeze"
-published_at: "2026-12-29T02:43:28Z"
-quality_score: 88.46
+published_at: "2026-12-30T23:20:53Z"
+quality_score: 88.56
 schema_version: 2
 tags: ["endpoint-management", "golang", "helpdesk", "it-management", "mcp-server", "monitoring", "msp", "patch-management", "psa", "remote-desktop", "remote-management", "rmm", "self-hosted", "typescript"]
 ---
@@ -20,5 +20,5 @@ Open-source, self-hosted RMM and PSA for MSPs and internal IT teams. Manage Wind
 
 Open-source, self-hosted RMM and PSA for MSPs and internal IT teams. Manage Windows, macOS, and Linux devices, automate patching, and resolve tickets with optional AI.
 
-Stars: 221
+Stars: 226
 URL: https://github.com/LanternOps/breeze

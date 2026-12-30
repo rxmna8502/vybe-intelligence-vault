@@ -4,8 +4,8 @@ title: "harness203"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/mathaix/harness203"
-published_at: "2026-12-25T20:12:42Z"
-quality_score: 78.62
+published_at: "2026-12-30T22:32:52Z"
+quality_score: 78.8
 schema_version: 2
 tags: ["ai-agent", "browser-assistant", "chrome-extension", "llm", "mcp"]
 ---
@@ -20,5 +20,5 @@ Your personal browser assistant. An open-source Chrome extension, built on Pi, t
 
 Your personal browser assistant. An open-source Chrome extension, built on Pi, that lets you research, summarize, extract and save information from any web page through chat, using your own model. Completely customizable with skills and tools.
 
-Stars: 22
+Stars: 23
 URL: https://github.com/mathaix/harness203

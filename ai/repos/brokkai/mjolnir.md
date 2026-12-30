@@ -4,7 +4,7 @@ title: "mjolnir"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/BrokkAi/mjolnir"
-published_at: "2026-12-30T11:13:48Z"
+published_at: "2026-12-30T22:47:41Z"
 quality_score: 86.7
 schema_version: 2
 tags: ["acp", "agent-client-protocol", "ai-agent", "ai-coding", "automation", "claude-code", "code-review", "codex", "coding-agent", "deepseek", "developer-tools", "docker", "grok-build", "headless", "kimi-code", "multi-agent"]
