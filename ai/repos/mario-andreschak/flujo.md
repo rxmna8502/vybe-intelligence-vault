@@ -4,7 +4,7 @@ title: "FLUJO"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/mario-andreschak/FLUJO"
-published_at: "2026-12-29T11:54:48Z"
+published_at: "2026-12-30T11:21:03Z"
 quality_score: 93.32
 schema_version: 2
 tags: ["agentic-ai", "agentic-framework", "agentic-workflow", "ai-chat", "automation", "autonomous-agents", "claude", "claude-code", "gemini", "llm-agents", "mcp", "mcp-client", "mcp-server", "multi-agent", "multi-agent-systems", "ollama"]

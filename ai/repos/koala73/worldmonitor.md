@@ -4,7 +4,7 @@ title: "worldmonitor"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/koala73/worldmonitor"
-published_at: "2026-12-29T11:53:54Z"
+published_at: "2026-12-30T11:31:18Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent", "ai", "dashboard", "gemini-cli-extension", "geopolitics", "mcp", "mcp-server", "monitoring", "news", "opensource", "osint", "palantir", "situation"]
@@ -20,5 +20,5 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server â€
 
 Open-source real-time global intelligence dashboard, REST API, and MCP server â€” live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
-Stars: 96412
+Stars: 96516
 URL: https://github.com/koala73/worldmonitor

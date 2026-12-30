@@ -4,8 +4,8 @@ title: "flutter_agent_harness"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/IstiN/flutter_agent_harness"
-published_at: "2026-12-29T02:41:38Z"
-quality_score: 84.87
+published_at: "2026-12-30T11:28:16Z"
+quality_score: 84.91
 schema_version: 2
 tags: ["ai", "ai-agent", "ai-agents", "ai-coding", "ai-governance", "ai-tools", "dart", "factory", "flutter", "flutter-app", "harness", "harness-ai", "harness-ci", "harness-framework"]
 ---
@@ -20,5 +20,5 @@ Fa - Factory Agent. Cross-platform AI agent harness for Dart and Flutter — str
 
 Fa - Factory Agent. Cross-platform AI agent harness for Dart and Flutter — streaming providers, agent loop with tools, session persistence, compaction; backend agent mode: fa behind product Go backends
 
-Stars: 96
+Stars: 97
 URL: https://github.com/IstiN/flutter_agent_harness

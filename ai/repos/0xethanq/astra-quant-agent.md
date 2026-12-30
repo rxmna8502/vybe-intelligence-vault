@@ -4,7 +4,7 @@ title: "astra-quant-agent"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/0xethanq/astra-quant-agent"
-published_at: "2026-12-30T00:35:06Z"
+published_at: "2026-12-30T11:23:14Z"
 quality_score: 91.4
 schema_version: 2
 tags: ["ai-agent", "algorithmic-trading", "backtesting", "crypto-trading-bot", "docker", "fastapi", "llm", "okx", "perpetual-futures", "quant-terminal", "quantitative-trading", "risk-management", "self-hosted", "trading-bot", "vue3"]

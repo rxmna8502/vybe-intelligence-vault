@@ -4,8 +4,8 @@ title: "zpi"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/syuchua/zpi"
-published_at: "2026-12-30T00:49:48Z"
-quality_score: 83.45
+published_at: "2026-12-30T11:21:12Z"
+quality_score: 83.51
 schema_version: 2
 tags: ["ai-agent", "cli", "coding-agent", "llm", "mcp", "terminal", "tui", "zig"]
 ---
@@ -20,5 +20,5 @@ Native Zig 0.17 terminal coding agent & MCP server — under 3 MB binary, 2.7 ms
 
 Native Zig 0.17 terminal coding agent & MCP server — under 3 MB binary, 2.7 ms startup, OS-sandboxed, pure-Zig plugins
 
-Stars: 69
+Stars: 70
 URL: https://github.com/syuchua/zpi

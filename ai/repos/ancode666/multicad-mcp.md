@@ -4,7 +4,7 @@ title: "multiCAD-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/AnCode666/multiCAD-mcp"
-published_at: "2026-12-29T19:39:48Z"
+published_at: "2026-12-30T11:22:17Z"
 quality_score: 89.0
 schema_version: 2
 tags: ["ai-tools", "autocad", "mcp-server", "python", "zwcad"]

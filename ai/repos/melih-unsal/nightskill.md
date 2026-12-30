@@ -4,8 +4,8 @@ title: "nightskill"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/melih-unsal/nightskill"
-published_at: "2026-12-25T21:01:15Z"
-quality_score: 84.4
+published_at: "2026-12-30T11:25:20Z"
+quality_score: 84.49
 schema_version: 2
 tags: ["accessibility", "agent-skills", "ai-agents", "automation", "claude", "claude-code", "codex", "computer-use", "gemini-cli", "langgraph", "llm", "mcp", "mcp-server", "model-context-protocol", "ollama", "playwright"]
 ---
@@ -20,5 +20,5 @@ Your AI does the job once. After that, it's one command, no model, $0. Turns web
 
 Your AI does the job once. After that, it's one command, no model, $0. Turns web and desktop apps, even ones with no API, into tested MCP tools and skills for Claude Code, Codex, OpenClaw or any MCP client.
 
-Stars: 86
+Stars: 88
 URL: https://github.com/melih-unsal/nightskill

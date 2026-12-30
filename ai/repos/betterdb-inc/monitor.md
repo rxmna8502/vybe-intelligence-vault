@@ -4,7 +4,7 @@ title: "monitor"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/BetterDB-inc/monitor"
-published_at: "2026-12-27T20:09:12Z"
+published_at: "2026-12-30T11:30:00Z"
 quality_score: 98.03
 schema_version: 2
 tags: ["anomaly-detection", "auto-remediation", "helm", "kubernetes", "mcp", "mcp-server", "metrics", "monitoring", "observability", "opentelemetry", "prometheus", "redis", "redis-cluster", "redis-monitoring", "self-hosted", "slowlog"]

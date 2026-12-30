@@ -4,8 +4,8 @@ title: "Girru"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Dpro-at/Girru"
-published_at: "2026-12-26T14:05:38Z"
-quality_score: 99.88
+published_at: "2026-12-30T11:15:55Z"
+quality_score: 99.89
 schema_version: 2
 tags: ["ai-agent", "ai-agents", "ai-assistant", "ai-assistant-offline", "ai-automation", "ai-memory", "ai-memory-system", "cross-platform", "desktop-app", "developer-tools", "encrypted-storage", "memory", "open-source", "productivity", "self-hosted"]
 ---
@@ -20,5 +20,5 @@ Open-source AI Bot — run local or remote LLMs with privacy-first design and ze
 
 Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.
 
-Stars: 3076
+Stars: 3083
 URL: https://github.com/Dpro-at/Girru

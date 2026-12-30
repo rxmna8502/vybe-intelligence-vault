@@ -4,7 +4,7 @@ title: "giulia"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/thatsme/giulia"
-published_at: "2026-12-24T15:18:03Z"
+published_at: "2026-12-30T11:10:29Z"
 quality_score: 83.75
 schema_version: 2
 tags: ["ai-agent", "ast", "beam", "code-analysis", "developer-tools", "elixir", "otp", "property-graph", "runtime-introspection", "static-analysis"]

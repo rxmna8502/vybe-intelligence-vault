@@ -4,7 +4,7 @@ title: "ruflo"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ruvnet/ruflo"
-published_at: "2026-12-29T19:46:32Z"
+published_at: "2026-12-30T11:07:02Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent-memory", "agent-orchestration", "agentic-ai", "agentic-workflow", "ai-agents", "autonomous-agents", "claude", "claude-code", "codex", "hnsw", "mcp", "mcp-server", "multi-agent", "multi-agent-systems", "plugins", "rvf"]
@@ -20,5 +20,5 @@ tags: ["agent-memory", "agent-orchestration", "agentic-ai", "agentic-workflow", 
 
 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated
 
-Stars: 85614
+Stars: 85674
 URL: https://github.com/ruvnet/ruflo

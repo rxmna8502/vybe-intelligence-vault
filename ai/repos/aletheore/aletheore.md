@@ -4,7 +4,7 @@ title: "Aletheore"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Aletheore/Aletheore"
-published_at: "2026-12-28T18:20:05Z"
+published_at: "2026-12-30T11:18:24Z"
 quality_score: 93.85
 schema_version: 2
 tags: ["ai-agents", "ai-code-review", "call-graph", "claude-code", "cli", "code-intelligence", "code-review", "dependency-vulnerabilities", "developer-tools", "github-actions", "impact-analysis", "mcp-server", "model-context-protocol", "pull-request", "python", "sast"]

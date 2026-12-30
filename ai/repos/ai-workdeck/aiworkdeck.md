@@ -4,8 +4,8 @@ title: "aiworkdeck"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/AI-WorkDeck/aiworkdeck"
-published_at: "2026-12-26T14:39:04Z"
-quality_score: 88.16
+published_at: "2026-12-30T11:18:14Z"
+quality_score: 88.2
 schema_version: 2
 tags: ["ai-agents", "ai-workspace", "desktop-app", "document-ai", "document-management", "electron", "law", "legal", "legal-ai", "legaltech", "libreoffice", "llm", "mcp", "mcp-server", "ocr", "plugin-system"]
 ---
@@ -20,5 +20,5 @@ Open-source AI workspace for legal & document work: native Word tracked changes,
 
 Open-source AI workspace for legal & document work: native Word tracked changes, linked sources, Git history, local MCP server & plugin SDK. 开源法律 AI 文档工作台
 
-Stars: 206
+Stars: 208
 URL: https://github.com/AI-WorkDeck/aiworkdeck

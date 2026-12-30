@@ -4,8 +4,8 @@ title: "wenlan"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/wenlan-app/wenlan"
-published_at: "2026-12-29T02:44:41Z"
-quality_score: 91.73
+published_at: "2026-12-30T11:31:54Z"
+quality_score: 91.74
 schema_version: 2
 tags: ["ai-memory", "claude-code", "claude-code-plugin", "codex", "knowledge-base", "llm-wiki", "local-first", "mcp-server", "second-brain", "skills"]
 ---
@@ -20,5 +20,5 @@ One brain for you, your team, and your agents. Like an LLM wiki, it turns notes 
 
 One brain for you, your team, and your agents. Like an LLM wiki, it turns notes and memories into pages that cite their sources, and it syncs rules and skills to your agents.
 
-Stars: 470
+Stars: 471
 URL: https://github.com/wenlan-app/wenlan

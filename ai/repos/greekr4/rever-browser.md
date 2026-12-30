@@ -4,8 +4,8 @@ title: "rever-browser"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/greekr4/rever-browser"
-published_at: "2026-12-24T14:53:20Z"
-quality_score: 84.49
+published_at: "2026-12-30T11:02:11Z"
+quality_score: 84.87
 schema_version: 2
 tags: ["ai", "ai-agent", "api-security", "browser-automation", "chrome-devtools-protocol", "cybersecurity", "deobfuscation", "devtools", "hacking", "mcp", "reverse-engineering", "web-scraping"]
 ---
@@ -20,5 +20,5 @@ AI agent browser for web reverse engineering
 
 AI agent browser for web reverse engineering
 
-Stars: 88
+Stars: 96
 URL: https://github.com/greekr4/rever-browser

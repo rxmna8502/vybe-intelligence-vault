@@ -4,7 +4,7 @@ title: "cindy"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/makecindy/cindy"
-published_at: "2026-12-30T01:09:20Z"
+published_at: "2026-12-30T11:31:41Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent", "ai-agent", "ai-assistant", "android", "claude-code", "codex", "electron", "ios", "llm", "macos", "react-native", "typescript", "windows"]
@@ -20,5 +20,5 @@ Consider it done. The open-source AI agent that works out of the box · 想到�
 
 Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
 
-Stars: 11784
+Stars: 11820
 URL: https://github.com/makecindy/cindy

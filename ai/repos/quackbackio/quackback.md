@@ -4,8 +4,8 @@ title: "quackback"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/QuackbackIO/quackback"
-published_at: "2026-12-24T20:47:27Z"
-quality_score: 91.3
+published_at: "2026-12-30T10:58:01Z"
+quality_score: 91.4
 schema_version: 2
 tags: ["ai-agent", "changelog", "customer-feedback", "customer-support", "feature-requests", "feedback", "feedback-collection", "helpdesk", "knowledge-base", "live-chat", "mcp", "product-management", "roadmaps", "self-hosted", "status-page", "ticketing"]
 ---
@@ -20,5 +20,5 @@ Open-source customer support and feedback. An alternative to Intercom, Zendesk, 
 
 Open-source customer support and feedback. An alternative to Intercom, Zendesk, Canny and UserVoice.
 
-Stars: 426
+Stars: 436
 URL: https://github.com/QuackbackIO/quackback
