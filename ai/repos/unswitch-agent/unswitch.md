@@ -4,8 +4,8 @@ title: "unswitch"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/unswitch-agent/unswitch"
-published_at: "2026-12-29T19:41:17Z"
-quality_score: 82.56
+published_at: "2026-12-30T00:43:58Z"
+quality_score: 82.63
 schema_version: 2
 tags: ["ai-agent", "ai-agents", "desktop-app", "email-assistant", "linux", "llama-cpp", "local-ai", "macos", "mcp-client", "open-source", "personal-ai", "privacy-first", "prompt-injection", "windows"]
 ---
@@ -20,5 +20,5 @@ Private, local-first personal AI assistant for macOS, Windows, and Linux with de
 
 Private, local-first personal AI assistant for macOS, Windows, and Linux with default Ask first approvals and Linux VM sandboxing.
 
-Stars: 56
+Stars: 57
 URL: https://github.com/unswitch-agent/unswitch

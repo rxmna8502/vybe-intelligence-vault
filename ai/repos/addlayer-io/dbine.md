@@ -4,7 +4,7 @@ title: "dbine"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/addlayer-io/dbine"
-published_at: "2026-12-29T02:11:54Z"
+published_at: "2026-12-30T01:04:09Z"
 quality_score: 83.63
 schema_version: 2
 tags: ["cassandra", "clickhouse", "database-client", "database-gui", "database-manager", "databricks", "duckdb", "kdb", "mcp-server", "mongodb", "mysql", "oracle", "postgresql", "redis", "rust", "snowflake"]

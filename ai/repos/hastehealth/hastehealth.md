@@ -4,7 +4,7 @@ title: "HasteHealth"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/HasteHealth/HasteHealth"
-published_at: "2026-12-29T19:40:36Z"
+published_at: "2026-12-30T01:08:25Z"
 quality_score: 84.64
 schema_version: 2
 tags: ["fhir", "fhir-client", "fhir-resources", "fhir-server", "healthcare", "identity-management", "mcp-server", "mcp-tools", "rust"]

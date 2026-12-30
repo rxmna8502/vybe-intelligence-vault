@@ -4,8 +4,8 @@ title: "githits-cli"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/githits-com/githits-cli"
-published_at: "2026-12-23T15:23:46Z"
-quality_score: 87.07
+published_at: "2026-12-30T00:39:39Z"
+quality_score: 87.1
 schema_version: 2
 tags: ["ai-coding-tools", "ai-tools", "cli", "code-graph", "code-search", "context-api", "context-engineering", "context-layer-for-ai", "context7-alternative", "documentation-mcp", "index", "mcp", "mcp-server", "remote-mcp", "skills"]
 ---
@@ -20,5 +20,5 @@ CLI & MCP for GitHits - The Code Context Layer for AI Coding Agents
 
 CLI & MCP for GitHits - The Code Context Layer for AI Coding Agents
 
-Stars: 160
+Stars: 161
 URL: https://github.com/githits-com/githits-cli

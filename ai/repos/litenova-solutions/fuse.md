@@ -4,7 +4,7 @@ title: "Fuse"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Litenova-Solutions/Fuse"
-published_at: "2026-12-29T19:45:13Z"
+published_at: "2026-12-30T00:38:03Z"
 quality_score: 80.91
 schema_version: 2
 tags: ["ai-agents", "claude-code", "cli", "code-analysis", "csharp", "developer-tools", "dotnet", "hooks", "llm", "mcp", "mcp-server", "roslyn"]

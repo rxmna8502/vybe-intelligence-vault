@@ -4,8 +4,8 @@ title: "antigravity-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/PyModel/antigravity-mcp"
-published_at: "2026-12-26T23:16:45Z"
-quality_score: 87.38
+published_at: "2026-12-30T00:50:57Z"
+quality_score: 87.48
 schema_version: 2
 tags: ["agy", "ai-agents", "anthropic", "antigravity", "claude", "claude-code", "cli", "codex", "delegation", "gemini", "llm", "mcp", "mcp-server", "model-context-protocol", "nodejs", "opencode"]
 ---
@@ -20,5 +20,5 @@ Antigravity MCP connects Pi, OpenCode, Codex, and Claude Code to Gemini through 
 
 Antigravity MCP connects Pi, OpenCode, Codex, and Claude Code to Gemini through the Antigravity CLI, with model routing and resumable sessions.
 
-Stars: 172
+Stars: 176
 URL: https://github.com/PyModel/antigravity-mcp

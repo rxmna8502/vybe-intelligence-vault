@@ -4,8 +4,8 @@ title: "rocketmq-rust"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/mxsm/rocketmq-rust"
-published_at: "2026-12-27T14:39:51Z"
-quality_score: 97.05
+published_at: "2026-12-30T00:59:11Z"
+quality_score: 97.07
 schema_version: 2
 tags: ["ai-sre", "cloud-native", "mcp", "mcp-server", "mcp-tools", "messaging", "rocketmq", "rocketmq-rust", "rocketmq-rust-client", "rocketmq-rust-sdk", "rust", "tauri"]
 ---
@@ -20,5 +20,5 @@ tags: ["ai-sre", "cloud-native", "mcp", "mcp-server", "mcp-tools", "messaging", 
 
 🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI Agent, MCP, and AI-SRE capabilities.
 
-Stars: 1604
+Stars: 1609
 URL: https://github.com/mxsm/rocketmq-rust

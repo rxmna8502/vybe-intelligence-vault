@@ -4,7 +4,7 @@ title: "vibeboss"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/AKin-lvyifang/vibeboss"
-published_at: "2026-12-29T19:35:48Z"
+published_at: "2026-12-30T00:52:04Z"
 quality_score: 84.44
 schema_version: 2
 tags: ["agent-orchestration", "ai-agent", "claude-code", "codex", "desktop-app", "electron", "feishu", "gemini", "lark", "mcp", "multi-agent", "product-manager", "productivity"]

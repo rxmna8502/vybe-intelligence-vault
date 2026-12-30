@@ -4,7 +4,7 @@ title: "telepy"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/NatLee/telepy"
-published_at: "2026-12-24T20:48:13Z"
+published_at: "2026-12-30T00:41:07Z"
 quality_score: 78.8
 schema_version: 2
 tags: ["audit-log", "axum", "bastion-host", "cli-tool", "cybersecurity-tools", "jumpserver", "mcp-server", "nat-traversal", "remote-access", "remote-desktop", "reverse-ssh", "reverse-tunnel", "russh", "rust", "rustdesk", "self-hosted"]
