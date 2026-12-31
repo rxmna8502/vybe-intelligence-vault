@@ -4,8 +4,8 @@ title: "pi-rust"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/yannelli/pi-rust"
-published_at: "2026-12-30T11:26:02Z"
-quality_score: 85.93
+published_at: "2026-12-31T00:52:09Z"
+quality_score: 86.07
 schema_version: 2
 tags: ["agent-client-protocol", "ai", "ai-agent", "anthropic", "claude", "cli", "coding-agent", "llm", "mcp", "model-context-protocol", "openai", "pi", "rust", "terminal", "tui"]
 ---
@@ -20,5 +20,5 @@ A drop-in Rust port of the pi agent harness, with extensions, built for 1:1 pari
 
 A drop-in Rust port of the pi agent harness, with extensions, built for 1:1 parity with pi.
 
-Stars: 123
+Stars: 127
 URL: https://github.com/yannelli/pi-rust

@@ -4,7 +4,7 @@ title: "ksail"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/devantler-tech/ksail"
-published_at: "2026-12-30T11:27:45Z"
+published_at: "2026-12-31T00:50:58Z"
 quality_score: 87.3
 schema_version: 2
 tags: ["argocd", "chat", "cli", "cloud-native", "developer-tool", "devops", "docker", "flux", "github-copilot", "gitops", "helm", "k3s", "kind", "kubernetes", "local-development", "mcp-server"]

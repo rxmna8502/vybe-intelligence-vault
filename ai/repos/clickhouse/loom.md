@@ -4,8 +4,8 @@ title: "loom"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ClickHouse/loom"
-published_at: "2026-12-30T01:10:54Z"
-quality_score: 91.14
+published_at: "2026-12-31T00:52:41Z"
+quality_score: 91.16
 schema_version: 2
 tags: ["agent-memory", "agentic-memory", "ai-memory", "claude-code", "claude-code-plugin", "clickhouse", "code-intelligence", "code-search", "codex", "codex-plugin", "coding-agents", "context-engineering", "document-search", "gemini-cli-extension", "knowledge-base", "long-term-memory"]
 ---
@@ -20,5 +20,5 @@ The context plane for coding agents: memory, code and docs linked on one self-ho
 
 The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.
 
-Stars: 410
+Stars: 412
 URL: https://github.com/ClickHouse/loom

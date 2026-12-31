@@ -4,7 +4,7 @@ title: "taskuary"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/ldbumble/taskuary"
-published_at: "2026-12-30T23:22:16Z"
+published_at: "2026-12-31T00:51:59Z"
 quality_score: 87.12
 schema_version: 2
 tags: ["ai-agent", "ai-work-partner", "claude-ai", "codex-cli", "email-triage", "human-in-the-loop", "local-first-ai", "local-first-software", "ollama", "opne-source", "privacy", "productivity-tool", "python3", "self-hosted", "task-management-system", "task-manager"]

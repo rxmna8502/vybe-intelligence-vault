@@ -4,7 +4,7 @@ title: "unswitch"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/unswitch-agent/unswitch"
-published_at: "2026-12-30T23:20:57Z"
+published_at: "2026-12-31T00:41:15Z"
 quality_score: 82.63
 schema_version: 2
 tags: ["ai-agent", "ai-agents", "desktop-app", "email-assistant", "linux", "llama-cpp", "local-ai", "macos", "mcp-client", "open-source", "personal-ai", "privacy-first", "prompt-injection", "windows"]

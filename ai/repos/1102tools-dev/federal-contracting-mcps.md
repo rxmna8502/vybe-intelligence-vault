@@ -4,7 +4,7 @@ title: "federal-contracting-mcps"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/1102tools-dev/federal-contracting-mcps"
-published_at: "2026-12-29T19:42:55Z"
+published_at: "2026-12-31T00:52:19Z"
 quality_score: 81.43
 schema_version: 2
 tags: ["acquisition", "chatgpt", "claude", "ecfr", "federal-acquisition", "federal-contracting", "federal-data", "federal-government", "federal-register", "govcon", "government-contracting", "govtech", "mcp", "mcp-server", "model-context-protocol", "open-source"]

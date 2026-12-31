@@ -4,7 +4,7 @@ title: "frontmcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/agentfront/frontmcp"
-published_at: "2026-12-23T21:01:16Z"
+published_at: "2026-12-31T00:30:40Z"
 quality_score: 86.93
 schema_version: 2
 tags: ["ai", "framework", "javascript", "mcp", "mcp-framework", "mcp-sdk", "mcp-server", "model-context-protocol", "typescript", "typescript-framework"]

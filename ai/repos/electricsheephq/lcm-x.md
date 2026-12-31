@@ -4,7 +4,7 @@ title: "lcm-x"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/electricsheephq/lcm-x"
-published_at: "2026-12-30T23:20:45Z"
+published_at: "2026-12-31T00:42:39Z"
 quality_score: 94.69
 schema_version: 2
 tags: ["ai-agent", "context-engine", "hermes", "hermes-agent", "hermes-plugin", "llm-memory", "lossless-context"]

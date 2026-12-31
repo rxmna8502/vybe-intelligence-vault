@@ -4,7 +4,7 @@ title: "GoSQLX"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ajitpratap0/GoSQLX"
-published_at: "2026-12-30T23:18:56Z"
+published_at: "2026-12-31T00:28:17Z"
 quality_score: 86.14
 schema_version: 2
 tags: ["ast", "cli", "go", "golang", "lsp", "mcp-server", "mysql", "parser", "postgresql", "query-analyzer", "security", "sql", "sql-formatter", "sql-injection", "sql-linter", "sql-parser"]

@@ -4,7 +4,7 @@ title: "agentrq"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/agentrq/agentrq"
-published_at: "2026-12-30T23:18:08Z"
+published_at: "2026-12-31T00:38:28Z"
 quality_score: 95.91
 schema_version: 2
 tags: ["a2ui", "acp-client", "acp-gateway", "agentic-workflow", "agentrq", "agents", "ai-memory", "claude-code", "claude-plugin", "dsh-plugin", "gemini-cli-extension", "mcp", "mcp-memory", "mcp-server", "mesher-remote-connector", "project-management"]

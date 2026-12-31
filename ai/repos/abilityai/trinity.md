@@ -1,11 +1,11 @@
 ---
 resource_id: "ai/repos/abilityai/trinity"
 title: "trinity"
-category: "ai/tools"
+category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Abilityai/trinity"
-published_at: "2026-12-29T11:53:02Z"
-quality_score: 94.56
+published_at: "2026-12-31T00:03:45Z"
+quality_score: 94.57
 schema_version: 2
 tags: ["agent-orchestration", "agent-runtime", "agentic-ai", "ai-agent", "ai-agents", "ai-governance", "ai-observability", "anthropic", "autonomous-agents", "claude", "claude-code", "llm", "llm-observability", "llmops", "mcp", "mcp-server"]
 ---
@@ -20,5 +20,5 @@ Self-hosted AI Agents Platform for AI Native companies. Claude Code, Codex, Gemi
 
 Self-hosted AI Agents Platform for AI Native companies. Claude Code, Codex, Gemini, OpenCode agents. Apache 2.0.
 
-Stars: 903
+Stars: 904
 URL: https://github.com/Abilityai/trinity

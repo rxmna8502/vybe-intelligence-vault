@@ -4,7 +4,7 @@ title: "codara-studio"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Codara-Solutions/codara-studio"
-published_at: "2026-12-30T00:36:57Z"
+published_at: "2026-12-31T00:13:31Z"
 quality_score: 84.96
 schema_version: 2
 tags: ["agent", "ai", "ai-agent", "ai-agents", "claude", "codex", "coding", "coding-agent", "developer-tools", "electron", "terminal"]

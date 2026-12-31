@@ -4,8 +4,8 @@ title: "second-brain"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/henrydaum/second-brain"
-published_at: "2026-12-24T04:19:26Z"
-quality_score: 93.48
+published_at: "2026-12-31T00:11:28Z"
+quality_score: 93.51
 schema_version: 2
 tags: ["agentic-ai", "agentic-workflow", "agents", "ai", "ai-agent", "ai-agents", "ai-assistants", "automation", "browser-automation", "llm", "llms", "local-first", "mcp", "microkernel", "open-source", "personal-assistant"]
 ---
@@ -20,5 +20,5 @@ Second Brain is an AI agent framework that acts as an operating system, using a 
 
 Second Brain is an AI agent framework that acts as an operating system, using a plugin system and microkernel architecture to expand its own capabilities while remaining secure.
 
-Stars: 704
+Stars: 709
 URL: https://github.com/henrydaum/second-brain

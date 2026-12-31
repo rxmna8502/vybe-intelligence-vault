@@ -4,7 +4,7 @@ title: "rokbot"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/hongfaqiu/rokbot"
-published_at: "2026-12-30T23:16:07Z"
+published_at: "2026-12-31T00:01:01Z"
 quality_score: 91.3
 schema_version: 2
 tags: ["ai-agent", "ai-assistant", "android", "automation", "computer-use", "desktop-assistant", "docker", "electron", "grokbot", "ios", "kotlin", "macos", "multi-agent", "rokbot", "self-hosted", "swiftui"]

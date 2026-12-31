@@ -4,8 +4,8 @@ title: "memro"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/memrohq/memro"
-published_at: "2026-12-25T15:25:33Z"
-quality_score: 80.56
+published_at: "2026-12-31T00:28:29Z"
+quality_score: 81.33
 schema_version: 2
 tags: ["agent-coordination", "agent-memory", "agents", "ai-agents", "ai-memory", "claude-code", "codex", "coding-agents", "context-engineering", "cursor", "developer-tools", "gemini-cli", "knowledge-graph", "llm", "long-term-memory", "mcp"]
 ---
@@ -14,11 +14,11 @@ tags: ["agent-coordination", "agent-memory", "agents", "ai-agents", "ai-memory",
 
 ## Summary
 
-Multi-agent coordination infrastructure with shared memory, resource management, conflict prevention and controlled integration.
+One shared memory for Claude Code, Codex, Cursor and Gemini CLI. Agents see who is editing which file before they collide. Works offline, no account.
 
 # memrohq/memro
 
-Multi-agent coordination infrastructure with shared memory, resource management, conflict prevention and controlled integration.
+One shared memory for Claude Code, Codex, Cursor and Gemini CLI. Agents see who is editing which file before they collide. Works offline, no account.
 
-Stars: 35
+Stars: 42
 URL: https://github.com/memrohq/memro

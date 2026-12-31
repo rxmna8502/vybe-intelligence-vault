@@ -4,7 +4,7 @@ title: "hermes-conduit"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/kaishi00/hermes-conduit"
-published_at: "2026-12-30T23:21:04Z"
+published_at: "2026-12-31T00:12:29Z"
 quality_score: 94.83
 schema_version: 2
 tags: ["ai-agent", "hermes-agent", "ios", "self-hosted", "swiftui"]

@@ -4,8 +4,8 @@ title: "norman-mcp-server"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/norman-finance/norman-mcp-server"
-published_at: "2026-12-24T20:53:45Z"
-quality_score: 83.33
+published_at: "2026-12-31T00:38:59Z"
+quality_score: 83.45
 schema_version: 2
 tags: ["accounting", "bookkeeping", "claude", "cursor-plugin", "datev", "elster", "gemini-cli-extension", "german-accounting", "invoicing", "jdg", "jpk", "kpir", "ksef", "mcp", "mcp-server", "model-context-protocol"]
 ---
@@ -14,11 +14,11 @@ tags: ["accounting", "bookkeeping", "claude", "cursor-plugin", "datev", "elster"
 
 ## Summary
 
-Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Invoices, receipts, bookkeeping and taxes in Germany (DATEV, ELSTER), Poland (KSeF, JPK), Austria, Czechia and the Netherlands. Invoices and books in Switzerland.
+Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Invoices, receipts, bookkeeping and taxes in Germany (DATEV, ELSTER), Poland (KSeF, JPK), Austria, Czechia and the Netherlands. Invoices and books in Switzerland, Sweden and the United States.
 
 # norman-finance/norman-mcp-server
 
-Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Invoices, receipts, bookkeeping and taxes in Germany (DATEV, ELSTER), Poland (KSeF, JPK), Austria, Czechia and the Netherlands. Invoices and books in Switzerland.
+Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Invoices, receipts, bookkeeping and taxes in Germany (DATEV, ELSTER), Poland (KSeF, JPK), Austria, Czechia and the Netherlands. Invoices and books in Switzerland, Sweden and the United States.
 
-Stars: 67
+Stars: 69
 URL: https://github.com/norman-finance/norman-mcp-server

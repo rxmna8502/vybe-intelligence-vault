@@ -4,7 +4,7 @@ title: "nightskill"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/melih-unsal/nightskill"
-published_at: "2026-12-30T23:21:29Z"
+published_at: "2026-12-31T00:42:26Z"
 quality_score: 84.54
 schema_version: 2
 tags: ["accessibility", "agent-skills", "ai-agents", "automation", "claude", "claude-code", "codex", "computer-use", "gemini-cli", "langgraph", "llm", "mcp", "mcp-server", "model-context-protocol", "ollama", "playwright"]

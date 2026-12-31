@@ -4,8 +4,8 @@ title: "the-harness"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/EvolvingLMMs-Lab/the-harness"
-published_at: "2026-12-29T19:44:34Z"
-quality_score: 89.17
+published_at: "2026-12-31T00:24:23Z"
+quality_score: 89.18
 schema_version: 2
 tags: ["acp", "agent-harness", "agent-memory", "ai-agent", "ai-agents", "autonomous-agent", "behavior-tree", "browser-automation", "claude", "claude-code", "codex", "coding-agent", "computer-use", "gemini", "ghost-bot", "harness"]
 ---
@@ -20,5 +20,5 @@ An autonomous agent that lives and grows with you.
 
 An autonomous agent that lives and grows with you.
 
-Stars: 260
+Stars: 261
 URL: https://github.com/EvolvingLMMs-Lab/the-harness
