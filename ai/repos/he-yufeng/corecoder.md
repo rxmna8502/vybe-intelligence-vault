@@ -4,7 +4,7 @@ title: "CoreCoder"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/he-yufeng/CoreCoder"
-published_at: "2026-12-26T14:12:28Z"
+published_at: "2026-12-31T11:47:11Z"
 quality_score: 98.04
 schema_version: 2
 tags: ["ai-agent", "claude-code", "cli", "coding-agent", "corecoder", "deepseek", "developer-tools", "llm", "openai", "python"]
@@ -20,5 +20,5 @@ Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works 
 
 Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works with any LLM. Think NanoGPT for coding agents. Formerly NanoCoder.
 
-Stars: 2013
+Stars: 2015
 URL: https://github.com/he-yufeng/CoreCoder

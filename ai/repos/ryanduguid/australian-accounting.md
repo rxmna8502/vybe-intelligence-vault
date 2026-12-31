@@ -4,8 +4,8 @@ title: "australian-accounting"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ryanduguid/australian-accounting"
-published_at: "2026-12-30T01:02:14Z"
-quality_score: 79.47
+published_at: "2026-12-31T11:23:50Z"
+quality_score: 79.62
 schema_version: 2
 tags: ["accounting", "accounting-ai", "agent-skills", "ato", "ato-benchmarks", "australia", "australian-accounting", "australian-tax", "claude-code", "codex", "cursor", "division-7a", "mcp", "mcp-server", "model-context-protocol", "payday-super"]
 ---
@@ -20,5 +20,5 @@ Australian tax, BAS, Division 7A and Payday Super engines with 181 worksheets an
 
 Australian tax, BAS, Division 7A and Payday Super engines with 181 worksheets and 83 rate records. Run the native Rust MCP server locally or try the hosted connector. Synthetic data only.
 
-Stars: 27
+Stars: 28
 URL: https://github.com/ryanduguid/australian-accounting

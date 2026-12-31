@@ -4,7 +4,7 @@ title: "sceneview"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/sceneview/sceneview"
-published_at: "2026-12-30T01:00:34Z"
+published_at: "2026-12-31T11:54:11Z"
 quality_score: 96.52
 schema_version: 2
 tags: ["3d", "3d-viewer", "android", "android-library", "ar", "arcore", "augmented-reality", "compose-multiplatform", "filament", "gaussian-splatting", "glb", "gltf", "gltf-viewer", "jetpack-compose", "kotlin", "mcp-server"]

@@ -4,8 +4,8 @@ title: "Tisty"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/rgment-dev/Tisty"
-published_at: "2026-12-28T04:38:16Z"
-quality_score: 80.44
+published_at: "2026-12-31T11:53:41Z"
+quality_score: 80.56
 schema_version: 2
 tags: ["agent-memory", "ai-agent-memory", "ai-agents", "ai-context", "ai-memory", "context-engineering", "local-first", "markdown", "mcp", "mcp-server", "note-taking", "notion-alternative", "obsidian-alternative", "persistent-memory", "privacy", "productivity"]
 ---
@@ -20,5 +20,5 @@ tags: ["agent-memory", "ai-agent-memory", "ai-agents", "ai-context", "ai-memory"
 
 🦫 Shared working memory for you and your AI agent: Markdown notes, documents and tasks on your disk, for Windows and macOS. It works without an agent too, the traditional way. Local MCP server for GitHub Copilot, Claude Code, Codex and Cursor. Open source, no account.
 
-Stars: 34
+Stars: 35
 URL: https://github.com/rgment-dev/Tisty

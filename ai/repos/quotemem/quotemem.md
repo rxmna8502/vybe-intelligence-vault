@@ -4,7 +4,7 @@ title: "QuoteMem"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/QuoteMem/QuoteMem"
-published_at: "2026-12-31T00:41:19Z"
+published_at: "2026-12-31T11:41:56Z"
 quality_score: 84.59
 schema_version: 2
 tags: ["agent-memory", "ai-agents", "auditability", "claude-code", "codex", "codex-plugin", "cursor", "deepseek-harness", "dsh-plugin", "forgetting", "gemini-cli", "gemini-cli-extension", "llm", "llm-memory", "long-term-memory", "mcp"]

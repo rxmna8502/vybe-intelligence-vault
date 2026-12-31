@@ -4,8 +4,8 @@ title: "mcpproxy-go"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/smart-mcp-proxy/mcpproxy-go"
-published_at: "2026-12-24T20:43:41Z"
-quality_score: 81.73
+published_at: "2026-12-31T11:49:47Z"
+quality_score: 81.81
 schema_version: 2
 tags: ["ai", "ai-agents", "audit-logging", "bm25", "cli", "context-window", "developer-tools", "docker", "golang", "llm", "llm-tools", "local-first", "mcp", "mcp-proxy", "mcp-server", "model-context-protocol"]
 ---
@@ -20,5 +20,5 @@ Supercharge AI Agents, Safely
 
 Supercharge AI Agents, Safely
 
-Stars: 470
+Stars: 479
 URL: https://github.com/smart-mcp-proxy/mcpproxy-go

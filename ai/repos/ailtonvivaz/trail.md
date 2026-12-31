@@ -4,7 +4,7 @@ title: "trail"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ailtonvivaz/trail"
-published_at: "2026-12-29T11:44:54Z"
+published_at: "2026-12-31T11:23:18Z"
 quality_score: 79.47
 schema_version: 2
 tags: ["accessibility", "ai-agents", "android", "android-emulator", "automation", "claude-code", "codex", "developer-tools", "device-mirroring", "ios", "ios-simulator", "macos", "mcp", "mcp-server", "mobile-testing", "model-context-protocol"]

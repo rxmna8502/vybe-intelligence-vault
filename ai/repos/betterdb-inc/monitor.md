@@ -4,8 +4,8 @@ title: "monitor"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/BetterDB-inc/monitor"
-published_at: "2026-12-30T11:30:00Z"
-quality_score: 98.03
+published_at: "2026-12-31T11:22:22Z"
+quality_score: 98.04
 schema_version: 2
 tags: ["anomaly-detection", "auto-remediation", "helm", "kubernetes", "mcp", "mcp-server", "metrics", "monitoring", "observability", "opentelemetry", "prometheus", "redis", "redis-cluster", "redis-monitoring", "self-hosted", "slowlog"]
 ---
@@ -20,5 +20,5 @@ The Valkey and Redis monitor that fixes what it finds. Detects the problem, prop
 
 The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.
 
-Stars: 2010
+Stars: 2011
 URL: https://github.com/BetterDB-inc/monitor

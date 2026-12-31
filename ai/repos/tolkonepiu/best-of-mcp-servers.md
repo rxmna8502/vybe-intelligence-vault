@@ -4,8 +4,8 @@ title: "best-of-mcp-servers"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/tolkonepiu/best-of-mcp-servers"
-published_at: "2026-12-31T00:51:43Z"
-quality_score: 92.12
+published_at: "2026-12-31T11:42:33Z"
+quality_score: 92.16
 schema_version: 2
 tags: ["ai", "awesome", "awesome-list", "collection", "lists", "mcp", "mcp-server"]
 ---
@@ -20,5 +20,5 @@ tags: ["ai", "awesome", "awesome-list", "collection", "lists", "mcp", "mcp-serve
 
 🏆  A ranked list of MCP servers. Updated weekly.
 
-Stars: 514
+Stars: 519
 URL: https://github.com/tolkonepiu/best-of-mcp-servers

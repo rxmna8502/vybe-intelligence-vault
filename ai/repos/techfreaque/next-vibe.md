@@ -4,7 +4,7 @@ title: "next-vibe"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/techfreaque/next-vibe"
-published_at: "2026-12-30T23:16:51Z"
+published_at: "2026-12-31T11:27:20Z"
 quality_score: 78.22
 schema_version: 2
 tags: ["ai-chat", "bun", "drizzle", "llm", "mcp", "mcp-server", "nextjs", "self-hosted", "typescript", "uncensored"]

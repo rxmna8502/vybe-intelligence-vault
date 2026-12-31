@@ -4,7 +4,7 @@ title: "talos"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/apilots/talos"
-published_at: "2026-12-28T18:10:20Z"
+published_at: "2026-12-31T11:29:33Z"
 quality_score: 79.77
 schema_version: 2
 tags: ["agent-framework", "agent-runtime", "ai-agent", "ai-agents", "deepseek", "electron", "llm", "mcp", "rust", "tui"]

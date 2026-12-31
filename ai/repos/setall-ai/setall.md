@@ -4,8 +4,8 @@ title: "setall"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/setall-ai/setall"
-published_at: "2026-12-31T00:35:23Z"
-quality_score: 89.97
+published_at: "2026-12-31T11:53:43Z"
+quality_score: 89.98
 schema_version: 2
 tags: ["ai-agent", "ai-coworker", "grok-bot", "mcp", "nextjs", "self-hosted", "slack-bot", "telegram-bot", "typescript", "vercel", "viktor", "whatsapp-bot"]
 ---
@@ -20,5 +20,5 @@ Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to V
 
 Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
 
-Stars: 313
+Stars: 314
 URL: https://github.com/setall-ai/setall

@@ -4,8 +4,8 @@ title: "mixdog"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/tribgames/mixdog"
-published_at: "2026-12-31T00:48:39Z"
-quality_score: 91.83
+published_at: "2026-12-31T11:30:49Z"
+quality_score: 91.94
 schema_version: 2
 tags: ["ai-agent", "claude", "codex", "coding-agent", "desktop-app", "electron", "llm", "mcp", "terminal-bench"]
 ---
@@ -20,5 +20,5 @@ Open-source desktop coding agent where a lead model plans and cheaper models han
 
 Open-source desktop coding agent where a lead model plans and cheaper models handle search, edits and review.
 
-Stars: 481
+Stars: 493
 URL: https://github.com/tribgames/mixdog

@@ -4,7 +4,7 @@ title: "quackback"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/QuackbackIO/quackback"
-published_at: "2026-12-31T00:33:42Z"
+published_at: "2026-12-31T11:51:30Z"
 quality_score: 91.4
 schema_version: 2
 tags: ["ai-agent", "changelog", "customer-feedback", "customer-support", "feature-requests", "feedback", "feedback-collection", "helpdesk", "knowledge-base", "live-chat", "mcp", "product-management", "roadmaps", "self-hosted", "status-page", "ticketing"]

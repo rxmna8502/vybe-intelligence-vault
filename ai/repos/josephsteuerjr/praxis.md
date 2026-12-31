@@ -4,7 +4,7 @@ title: "praxis"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/josephsteuerjr/praxis"
-published_at: "2026-12-28T17:59:56Z"
+published_at: "2026-12-31T11:50:52Z"
 quality_score: 78.98
 schema_version: 2
 tags: ["agent-tools", "ai-agent", "ai-assistant", "computer-use", "desktop-app", "durable-execution", "forge", "linux", "llm", "macos", "mtproto", "multi-agent", "persistent-memory", "python", "rust", "self-hosted"]

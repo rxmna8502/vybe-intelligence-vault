@@ -4,7 +4,7 @@ title: "aiworkdeck"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/AI-WorkDeck/aiworkdeck"
-published_at: "2026-12-31T00:52:06Z"
+published_at: "2026-12-31T11:49:22Z"
 quality_score: 88.2
 schema_version: 2
 tags: ["ai-agents", "ai-workspace", "desktop-app", "document-ai", "document-management", "electron", "law", "legal", "legal-ai", "legaltech", "libreoffice", "llm", "mcp", "mcp-server", "ocr", "plugin-system"]

@@ -4,7 +4,7 @@ title: "Auryn"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/FalkorDB/Auryn"
-published_at: "2026-12-29T11:57:59Z"
+published_at: "2026-12-31T11:51:37Z"
 quality_score: 91.88
 schema_version: 2
 tags: ["ai-agents", "claude-code", "code-analysis", "code-graph", "code-intelligence", "codex", "coding-agents", "cursor", "developer-tools", "falkordb", "gemini-cli", "github-copilot", "graph-database", "knowledge-graph", "llm", "mcp"]

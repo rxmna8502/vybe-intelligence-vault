@@ -4,7 +4,7 @@ title: "shaft"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/AutomatestHQ/shaft"
-published_at: "2026-12-26T22:54:24Z"
+published_at: "2026-12-31T11:41:25Z"
 quality_score: 91.32
 schema_version: 2
 tags: ["automatest", "automation", "automation-engine", "e2e-testing", "end-to-end-testing", "java", "mcp-server", "shaft", "shaft-engine", "test-automation", "test-automation-framework", "testing-framework", "testing-tools"]
