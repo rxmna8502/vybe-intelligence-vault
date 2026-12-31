@@ -4,7 +4,7 @@ title: "nekko-agent"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/nekko-labs/nekko-agent"
-published_at: "2026-12-31T11:54:45Z"
+published_at: "2026-12-31T19:12:06Z"
 quality_score: 78.8
 schema_version: 2
 tags: ["ai-agent", "ai-coding-assistant", "llama-cpp", "llm", "lm-studio-alternative", "local-ai", "local-llm", "mcp", "model-server", "offline-ai", "ollama-alternative", "open-source-ai", "privacy", "rust"]

@@ -4,7 +4,7 @@ title: "ffmpeg-skill"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/kajisho5/ffmpeg-skill"
-published_at: "2026-12-31T11:46:14Z"
+published_at: "2026-12-31T19:23:07Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent-skills", "ai-agents", "audio-processing", "captions", "claude-code", "codex", "coding-agent", "cursor", "ffmpeg", "gemini-cli-extension", "loudness-normalization", "mcp", "mcp-server", "model-context-protocol", "python", "subtitles"]
@@ -20,5 +20,5 @@ Video editing for AI agents: say what should change, one call makes it with FFmp
 
 Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.
 
-Stars: 19526
+Stars: 19719
 URL: https://github.com/kajisho5/ffmpeg-skill

@@ -4,7 +4,7 @@ title: "qbit-ops"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/LECOQQ/qbit-ops"
-published_at: "2026-12-31T11:46:19Z"
+published_at: "2026-12-31T19:19:37Z"
 quality_score: 78.42
 schema_version: 2
 tags: ["automation", "bittorrent", "cli", "docker", "homelab", "mcp", "mcp-server", "media-server", "p2p", "private-tracker", "python", "qbittorrent", "seedbox", "self-hosted", "selfhosted", "terminal"]

@@ -4,7 +4,7 @@ title: "kjarni"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/kjarni-ai/kjarni"
-published_at: "2026-12-31T11:39:50Z"
+published_at: "2026-12-31T19:12:01Z"
 quality_score: 82.32
 schema_version: 2
 tags: ["classification", "csharp", "dotnet", "embeddings", "inference", "llama", "llm", "local-ai", "machine-learning", "mcp-server", "nlp", "rag", "reranking", "rust", "semantic-search", "speech-to-text"]

@@ -4,7 +4,7 @@ title: "mimi-remote"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/gaixianggeng/mimi-remote"
-published_at: "2026-12-29T19:20:10Z"
+published_at: "2026-12-31T19:27:17Z"
 quality_score: 85.86
 schema_version: 2
 tags: ["agentic-coding", "ai-agent", "ai-coding", "claude-code", "codex", "codex-cli", "developer-tools", "golang", "ios", "ipad", "iphone", "local-first", "openai-codex", "remote-control", "remote-development", "self-hosted"]

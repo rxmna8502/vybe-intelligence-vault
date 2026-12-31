@@ -4,7 +4,7 @@ title: "upload-post-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Upload-Post/upload-post-mcp"
-published_at: "2026-12-25T20:45:33Z"
+published_at: "2026-12-31T19:21:54Z"
 quality_score: 79.15
 schema_version: 2
 tags: ["agents-social-media", "facebook-mcp", "gemini-cli-extension", "instagram-mcp", "linkedin-mcp", "mcp", "mcp-instagram", "mcp-server", "mcp-social-media", "mcp-tiktok", "social-media-agents", "social-media-analysis", "social-media-mcp", "tiktok-mcp", "youtube-mcp", "youtube-uploader"]

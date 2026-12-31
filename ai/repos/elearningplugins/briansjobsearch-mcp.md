@@ -4,7 +4,7 @@ title: "briansjobsearch-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/elearningplugins/briansjobsearch-mcp"
-published_at: "2026-12-30T22:59:02Z"
+published_at: "2026-12-31T19:27:15Z"
 quality_score: 78.22
 schema_version: 2
 tags: ["ai-agents", "ashby", "ats", "career", "career-tools", "cli", "greenhouse", "job-board", "job-discovery", "job-hunting", "job-postings", "job-search", "jobs", "lever", "llm-tools", "mcp"]

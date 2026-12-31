@@ -4,8 +4,8 @@ title: "Chaty"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Fangyuan025/Chaty"
-published_at: "2026-12-27T04:05:17Z"
-quality_score: 83.06
+published_at: "2026-12-31T18:48:44Z"
+quality_score: 83.13
 schema_version: 2
 tags: ["ai-agent", "apple-silicon", "coding-agent", "desktop-app", "gguf", "huggingface", "llama-cpp", "llm", "local-llm", "mcp", "mlx", "offline", "privacy", "qwen", "rag", "rust"]
 ---
@@ -20,5 +20,5 @@ The models on your disk, put to work. A private desktop app for open models — 
 
 The models on your disk, put to work. A private desktop app for open models — chat, a coding agent built for small models, text-to-image, text-to-music, answers from your own documents, and voice. GGUF on llama.cpp, MLX on Apple Silicon. macOS, Windows, Linux. No account, no cloud, no telemetry.
 
-Stars: 63
+Stars: 64
 URL: https://github.com/Fangyuan025/Chaty

@@ -4,7 +4,7 @@ title: "alldayrec"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/suyiiyii/alldayrec"
-published_at: "2026-12-29T11:58:14Z"
+published_at: "2026-12-31T19:28:20Z"
 quality_score: 81.63
 schema_version: 2
 tags: ["ai-recorder", "ai-wearable", "fastapi", "flutter", "lifelog", "lifelogging", "local-first", "mcp-server", "meeting-notes", "nrf52840", "personal-ai", "self-hosted", "speaker-diarization", "transcription", "voice-recorder", "wearable"]

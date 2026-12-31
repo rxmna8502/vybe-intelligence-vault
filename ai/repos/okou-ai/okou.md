@@ -1,24 +1,24 @@
 ---
 resource_id: "ai/repos/okou-ai/okou"
 title: "okou"
-category: "ai/agents"
+category: "ai/tools"
 status: "active"
 source_url: "https://github.com/okou-ai/okou"
-published_at: "2026-12-31T11:53:54Z"
+published_at: "2026-12-31T19:27:59Z"
 quality_score: 95.69
 schema_version: 2
-tags: ["agentic-development-environment", "agentic-workflow", "ai-agent", "ai-runtime", "ai-sandbox", "dev-tools", "sandbox"]
+tags: ["agentic-development-environment", "agentic-workflow", "ai-agent", "ai-runtime", "ai-sandbox", "antigravity", "claude-code", "codex", "dev-tools", "mcp", "mcp-server", "model-context-protocol", "remote-access", "sandbox"]
 ---
 
 # okou
 
 ## Summary
 
-Okou connects to the tools your team already uses and does the work — across marketing, sales, engineering, and operations, under your control.
+Any agent, one MCP — connect Codex, Claude Code, and Antigravity to your machines (E2E encrypted), 6,000+ apps, and free cloud computers.
 
 # okou-ai/okou
 
-Okou connects to the tools your team already uses and does the work — across marketing, sales, engineering, and operations, under your control.
+Any agent, one MCP — connect Codex, Claude Code, and Antigravity to your machines (E2E encrypted), 6,000+ apps, and free cloud computers.
 
 Stars: 1172
 URL: https://github.com/okou-ai/okou

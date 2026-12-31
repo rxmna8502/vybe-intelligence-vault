@@ -4,7 +4,7 @@ title: "setall"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/setall-ai/setall"
-published_at: "2026-12-31T11:53:43Z"
+published_at: "2026-12-31T19:14:59Z"
 quality_score: 89.98
 schema_version: 2
 tags: ["ai-agent", "ai-coworker", "grok-bot", "mcp", "nextjs", "self-hosted", "slack-bot", "telegram-bot", "typescript", "vercel", "viktor", "whatsapp-bot"]

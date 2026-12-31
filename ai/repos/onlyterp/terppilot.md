@@ -4,8 +4,8 @@ title: "TerpPilot"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/OnlyTerp/TerpPilot"
-published_at: "2026-12-30T23:22:30Z"
-quality_score: 93.38
+published_at: "2026-12-31T19:27:37Z"
+quality_score: 93.42
 schema_version: 2
 tags: ["ai-agent", "chatgpt", "claude", "computer-use", "desktop-automation", "llama-cpp", "lm-studio", "local-llm", "mcp", "ollama", "voice-assistant", "windows"]
 ---
@@ -20,5 +20,5 @@ Talk to your PC. It does the rest. Open source voice assistant that uses your Wi
 
 Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.
 
-Stars: 687
+Stars: 694
 URL: https://github.com/OnlyTerp/TerpPilot

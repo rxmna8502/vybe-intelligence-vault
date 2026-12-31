@@ -4,7 +4,7 @@ title: "harness203"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/mathaix/harness203"
-published_at: "2026-12-30T22:32:52Z"
+published_at: "2026-12-31T18:55:50Z"
 quality_score: 78.8
 schema_version: 2
 tags: ["ai-agent", "browser-assistant", "chrome-extension", "llm", "mcp"]

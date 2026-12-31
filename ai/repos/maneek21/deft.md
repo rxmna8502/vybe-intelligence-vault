@@ -4,8 +4,8 @@ title: "Deft"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Maneek21/Deft"
-published_at: "2026-12-30T23:19:36Z"
-quality_score: 92.45
+published_at: "2026-12-31T19:21:37Z"
+quality_score: 92.46
 schema_version: 2
 tags: ["agent-platform", "agpl", "ai-agents", "ai-workspace", "byoa", "chat", "claude", "drizzle-orm", "hono", "human-ai-collaboration", "mcp", "mcp-server", "nextjs", "open-source", "pgvector", "postgres"]
 ---
@@ -20,5 +20,5 @@ Self-hostable AGPL workspace where humans and AI agents share chat, tasks, knowl
 
 Self-hostable AGPL workspace where humans and AI agents share chat, tasks, knowledge, approvals, and MCP context.
 
-Stars: 555
+Stars: 556
 URL: https://github.com/Maneek21/Deft

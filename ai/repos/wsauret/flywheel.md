@@ -4,8 +4,8 @@ title: "flywheel"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/wsauret/flywheel"
-published_at: "2026-12-28T04:39:12Z"
-quality_score: 78.22
+published_at: "2026-12-31T18:49:37Z"
+quality_score: 78.42
 schema_version: 2
 tags: ["ai", "ai-agent", "bun", "coding-agent", "terminal-ui", "tui"]
 ---
@@ -20,5 +20,5 @@ Run a team of coding agents on your subscriptions. Open source, for your termina
 
 Run a team of coding agents on your subscriptions. Open source, for your terminal, browser, phone, and VS Code.
 
-Stars: 20
+Stars: 21
 URL: https://github.com/wsauret/flywheel

@@ -4,7 +4,7 @@ title: "dense-mem"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/markhuangai/dense-mem"
-published_at: "2026-12-30T00:48:21Z"
+published_at: "2026-12-31T19:21:56Z"
 quality_score: 81.33
 schema_version: 2
 tags: ["agent-memory", "ai-memory", "conflict-detection", "docker", "embeddings", "golang", "knowledge-graph", "llm-memory", "mcp", "mcp-server", "model-context-protocol", "postgresql", "provenance", "rag", "self-hosted", "vector-search"]

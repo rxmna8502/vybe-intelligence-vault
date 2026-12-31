@@ -4,8 +4,8 @@ title: "DSH-Portable"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/WSL043/DSH-Portable"
-published_at: "2026-12-23T20:15:00Z"
-quality_score: 86.14
+published_at: "2026-12-31T19:26:34Z"
+quality_score: 86.3
 schema_version: 2
 tags: ["agent-harness", "ai-agent", "appimage", "cross-platform", "deepseek", "deepseek-harness", "desktop", "desktop-app", "dsh", "linux", "macos", "portable", "portable-app", "usb-drive", "windows"]
 ---
@@ -20,5 +20,5 @@ Portable DeepSeek Harness for Windows, macOS and Linux. Keep chats, settings, pl
 
 Portable DeepSeek Harness for Windows, macOS and Linux. Keep chats, settings, plugins and workspace in one folder. 1.x wraps the official Windows desktop. Independent community project. | DeepSeek Harness 便携版，会话、设置、插件和工作区随文件夹迁移。稳定版支持三平台，1.x 基于官方 Windows 桌面端。独立社区项目。
 
-Stars: 129
+Stars: 134
 URL: https://github.com/WSL043/DSH-Portable
