@@ -4,7 +4,7 @@ title: "firmowid"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/Alergeek-Ventures/firmowid"
-published_at: "2026-12-30T01:07:49Z"
+published_at: "2027-01-01T11:59:44Z"
 quality_score: 81.13
 schema_version: 2
 tags: ["e-faktura", "e-faktury", "elixir", "faktura", "fakturowanie", "faktury", "invoicing", "ksef", "mcp", "mcp-server", "open-banking", "phoenix-liveview", "poland", "self-hosted", "time-tracking"]

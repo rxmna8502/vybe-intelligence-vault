@@ -4,7 +4,7 @@ title: "dsmatrix"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/bruc3van/dsmatrix"
-published_at: "2026-12-29T02:32:11Z"
+published_at: "2027-01-01T11:30:24Z"
 quality_score: 86.0
 schema_version: 2
 tags: ["ai-agent", "deepseek", "deepseek-harness", "dingtalk", "electron", "enterprise", "feishu", "llm-gateway", "mcp", "open-source", "self-hosted", "sso", "wecom"]

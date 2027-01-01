@@ -4,7 +4,7 @@ title: "excel-mcp-server"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/haris-musa/excel-mcp-server"
-published_at: "2026-12-29T11:50:48Z"
+published_at: "2027-01-01T12:07:46Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ai", "automation", "charts", "claude", "cursor", "excel", "formulas", "llm", "mcp", "mcp-server", "model-context-protocol", "openpyxl", "pivot-table", "python", "spreadsheet", "stdio"]
@@ -20,5 +20,5 @@ Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files wit
 
 Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required.
 
-Stars: 4449
+Stars: 4459
 URL: https://github.com/haris-musa/excel-mcp-server

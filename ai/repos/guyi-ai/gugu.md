@@ -4,8 +4,8 @@ title: "gugu"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/GUYI-AI/gugu"
-published_at: "2026-12-30T23:21:34Z"
-quality_score: 92.36
+published_at: "2027-01-01T12:01:08Z"
+quality_score: 92.37
 schema_version: 2
 tags: ["ai-agent", "ai-agents", "ai-assistant", "ai-employee", "chat", "claude-code", "codex", "collaboration", "developer-tools", "digital-employee", "electron", "enterprise", "multi-agent", "personal-assistant", "self-hosted", "supabase"]
 ---
@@ -20,5 +20,5 @@ Open-source platform for enterprise AI employees (开源企业级数字员工平
 
 Open-source platform for enterprise AI employees (开源企业级数字员工平台). AI employees powered by Claude Code, Codex and other agents work on your own computers, together with your team in group chats.
 
-Stars: 544
+Stars: 545
 URL: https://github.com/GUYI-AI/gugu

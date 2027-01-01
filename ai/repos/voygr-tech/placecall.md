@@ -1,11 +1,11 @@
 ---
 resource_id: "ai/repos/voygr-tech/placecall"
 title: "placecall"
-category: "ai/tools"
+category: "ai/agents"
 status: "active"
 source_url: "https://github.com/voygr-tech/placecall"
-published_at: "2026-12-27T03:56:51Z"
-quality_score: 86.04
+published_at: "2027-01-01T11:31:39Z"
+quality_score: 86.11
 schema_version: 2
 tags: ["agent-skills", "ai-agent", "ai-skills", "calls", "claude-code", "claude-code-plugins", "claude-code-skills", "claude-plugin", "claude-skill", "claude-skills", "gemini-cli-extension", "mcp", "mcp-server", "phone", "reservations", "telephony"]
 ---
@@ -20,5 +20,5 @@ Give your agent a voice to call businesses
 
 Give your agent a voice to call businesses
 
-Stars: 126
+Stars: 128
 URL: https://github.com/voygr-tech/placecall

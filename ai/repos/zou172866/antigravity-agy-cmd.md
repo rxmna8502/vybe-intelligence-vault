@@ -4,7 +4,7 @@ title: "Antigravity-agy-cmd"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/zou172866/Antigravity-agy-cmd"
-published_at: "2026-12-31T11:42:27Z"
+published_at: "2027-01-01T11:43:34Z"
 quality_score: 85.25
 schema_version: 2
 tags: ["ai-agent", "ai-coding", "antigravity", "antigravity-plugin", "auto-retry", "auto-router", "developer-tools", "google-antigravity", "ide-plugin", "multi-agent", "sidecar", "slash-commands", "subagents", "workflow-automation"]

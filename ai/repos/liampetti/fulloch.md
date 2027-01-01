@@ -4,7 +4,7 @@ title: "fulloch"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/liampetti/fulloch"
-published_at: "2027-01-01T00:51:00Z"
+published_at: "2027-01-01T11:47:30Z"
 quality_score: 87.55
 schema_version: 2
 tags: ["ai-agent", "hacs-integration", "home-assistant", "local-llm", "obsidian-md", "voice-assistant"]

@@ -4,7 +4,7 @@ title: "hyper-blood"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/tunnckoCoreHQ/hyper-blood"
-published_at: "2027-01-01T01:06:28Z"
+published_at: "2027-01-01T12:05:53Z"
 quality_score: 78.98
 schema_version: 2
 tags: ["blood", "blood-lang", "cli", "cli-tool", "mcp", "mcp-client", "mcp-server", "mcp-tools", "oauth2", "openapi"]

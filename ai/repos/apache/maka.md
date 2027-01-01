@@ -4,7 +4,7 @@ title: "maka"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/apache/maka"
-published_at: "2027-01-01T01:09:49Z"
+published_at: "2027-01-01T12:06:12Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent-runtime", "ai", "ai-agent", "apache", "cli", "desktop", "event-sourcing", "incubator", "llm", "local-first", "maka", "rust", "tool-use", "tui"]
@@ -20,5 +20,5 @@ Apache Maka (Incubating) is a high-performance agent workspace that keeps a comp
 
 Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.
 
-Stars: 6183
+Stars: 6184
 URL: https://github.com/apache/maka

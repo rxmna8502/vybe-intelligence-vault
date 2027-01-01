@@ -4,21 +4,21 @@ title: "remote-control"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Peteroooooooo/remote-control"
-published_at: "2026-12-30T11:28:19Z"
-quality_score: 95.2
+published_at: "2027-01-01T11:26:20Z"
+quality_score: 95.43
 schema_version: 2
-tags: ["ai-agent", "android", "gamepad", "ios", "iroh", "linux", "macos", "p2p", "quic", "remote-access", "remote-control", "remote-desktop", "rust", "screen-sharing", "self-hosted", "windows"]
+tags: ["ai-agent", "claude-code", "computer-use", "game-streaming", "gamepad", "harmonyos", "iroh", "low-latency", "p2p", "quic", "rdp", "remote-access", "remote-control", "remote-desktop", "rust", "screen-sharing"]
 ---
 
 # remote-control
 
 ## Summary
 
-Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS).
+Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS, HarmonyOS).
 
 # Peteroooooooo/remote-control
 
-Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS).
+Account-free cross-platform remote desktop, terminal and AI Agent control (Windows, macOS, Linux, Android, iOS, HarmonyOS).
 
-Stars: 1047
+Stars: 1102
 URL: https://github.com/Peteroooooooo/remote-control

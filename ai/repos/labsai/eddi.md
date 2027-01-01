@@ -4,8 +4,8 @@ title: "EDDI"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/labsai/EDDI"
-published_at: "2026-12-30T00:55:57Z"
-quality_score: 91.35
+published_at: "2027-01-01T11:52:38Z"
+quality_score: 91.36
 schema_version: 2
 tags: ["a2a", "ai-agents", "ai-orchestration", "chatbot", "conversation-memory", "conversational-ai", "docker", "enterprise-ai", "java", "langchain4j", "llm", "mcp-client", "mcp-server", "mongodb", "multi-agent", "postgres"]
 ---
@@ -20,5 +20,5 @@ Open-source AI agent management: run agents on your own servers, limit what they
 
 Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.
 
-Stars: 431
+Stars: 432
 URL: https://github.com/labsai/EDDI

@@ -4,7 +4,7 @@ title: "osm"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Limbo0x01/osm"
-published_at: "2026-12-31T11:53:59Z"
+published_at: "2027-01-01T11:48:25Z"
 quality_score: 87.76
 schema_version: 2
 tags: ["agentic-ai", "ai-agent", "ai-agents", "ai-pentesting", "bug-bounty", "bug-bounty-tools", "bug-hunting", "bugbounty", "bugbounty-tool", "ctf", "hacking-tool", "llm-agent", "local-llm", "mcp", "offensive-security", "penetration-testing"]

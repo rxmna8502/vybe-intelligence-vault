@@ -4,7 +4,7 @@ title: "wmux"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/openwong2kim/wmux"
-published_at: "2027-01-01T01:06:04Z"
+published_at: "2027-01-01T11:59:19Z"
 quality_score: 91.96
 schema_version: 2
 tags: ["ade", "agent-development-environment", "agentic-ai", "ai-agents", "automation", "browser-automation", "claude-code", "codex", "coding-agent", "developer-tools", "gemini-cli", "git-worktree", "macos", "mcp-server", "multi-agent", "terminal-multiplexer"]

@@ -4,10 +4,10 @@ title: "FunASR"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/modelscope/FunASR"
-published_at: "2026-12-29T19:42:52Z"
+published_at: "2027-01-01T12:00:23Z"
 quality_score: 100.0
 schema_version: 2
-tags: ["asr", "audio", "chinese", "emotion-recognition", "funasr", "mcp-server", "multilingual-asr", "openai-compatible-api", "paraformer", "punctuation", "pytorch", "real-time-asr", "speaker-diarization", "speech-recognition", "speech-to-text", "streaming-asr"]
+tags: ["asr", "audio", "chinese", "emotion-recognition", "funasr", "markitdown-plugin", "mcp-server", "multilingual-asr", "openai-compatible-api", "paraformer", "punctuation", "pytorch", "speaker-diarization", "speech-recognition", "speech-to-text", "streaming-asr"]
 ---
 
 # FunASR
@@ -20,5 +20,5 @@ Open-source speech recognition toolkit for training, inference, streaming ASR, V
 
 Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.
 
-Stars: 21509
+Stars: 21543
 URL: https://github.com/modelscope/FunASR

@@ -4,8 +4,8 @@ title: "PiG"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Pi-in-Go/PiG"
-published_at: "2026-12-31T11:46:14Z"
-quality_score: 95.06
+published_at: "2027-01-01T11:33:53Z"
+quality_score: 95.07
 schema_version: 2
 tags: ["ai-agent", "ai-coding", "ai-tools", "go", "golang", "pi"]
 ---
@@ -20,5 +20,5 @@ PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase beh
 
 PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.
 
-Stars: 1014
+Stars: 1016
 URL: https://github.com/Pi-in-Go/PiG

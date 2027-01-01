@@ -4,8 +4,8 @@ title: "knolo-core"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/HiveForensics-AI/knolo-core"
-published_at: "2026-12-23T09:12:18Z"
-quality_score: 96.34
+published_at: "2027-01-01T12:00:06Z"
+quality_score: 96.57
 schema_version: 2
 tags: ["agent-skills", "ai-agents", "deterministic-search", "gemini-cli-extension", "knolo", "knowledge-bases", "knowledge-sharing", "llm", "local-first-ai", "mcp", "mcp-server", "model-context-protocol", "multi-agent-systems", "provenance", "rag", "retrieval-engineering"]
 ---
@@ -20,5 +20,5 @@ The open framework AI agents use to share knowledge with one another. Pack knowl
 
 The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
 
-Stars: 1361
+Stars: 1434
 URL: https://github.com/HiveForensics-AI/knolo-core

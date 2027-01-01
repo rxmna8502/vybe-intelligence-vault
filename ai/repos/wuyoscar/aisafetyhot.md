@@ -4,7 +4,7 @@ title: "AISafetyHot"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/wuyoscar/AISafetyHot"
-published_at: "2027-01-01T01:06:52Z"
+published_at: "2027-01-01T12:07:26Z"
 quality_score: 98.1
 schema_version: 2
 tags: ["ai-alignment", "ai-governance", "ai-safety", "arxiv-papers", "daily-papers", "jailbreak", "llm-security", "mcp-server", "news-aggregator", "prompt-injection", "red-teaming", "rss"]
@@ -20,5 +20,5 @@ AI Safety HOT: daily AI safety news, papers and incidents in one place — jailb
 
 AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.
 
-Stars: 2042
+Stars: 2043
 URL: https://github.com/wuyoscar/AISafetyHot

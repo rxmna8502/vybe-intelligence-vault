@@ -4,8 +4,8 @@ title: "hardwire"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/Keven-Crick/hardwire"
-published_at: "2027-01-01T01:03:55Z"
-quality_score: 89.58
+published_at: "2027-01-01T11:23:23Z"
+quality_score: 89.65
 schema_version: 2
 tags: ["agent-client-protocol", "ai-agent", "arduino", "breadboard", "electronics", "embedded", "emulator", "esp32", "firmware", "inventory", "maker", "mcp", "microcontroller", "platformio", "raspberry-pi-pico", "rp2040"]
 ---
@@ -20,5 +20,5 @@ Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans
 
 Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.
 
-Stars: 286
+Stars: 291
 URL: https://github.com/Keven-Crick/hardwire
