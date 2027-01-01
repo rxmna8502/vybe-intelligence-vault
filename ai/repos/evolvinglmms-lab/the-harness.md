@@ -4,7 +4,7 @@ title: "the-harness"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/EvolvingLMMs-Lab/the-harness"
-published_at: "2026-12-31T00:24:23Z"
+published_at: "2027-01-01T00:48:48Z"
 quality_score: 89.18
 schema_version: 2
 tags: ["acp", "agent-harness", "agent-memory", "ai-agent", "ai-agents", "autonomous-agent", "behavior-tree", "browser-automation", "claude", "claude-code", "codex", "coding-agent", "computer-use", "gemini", "ghost-bot", "harness"]

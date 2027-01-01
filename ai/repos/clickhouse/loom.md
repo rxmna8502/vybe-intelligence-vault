@@ -4,21 +4,21 @@ title: "loom"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/ClickHouse/loom"
-published_at: "2026-12-31T00:52:41Z"
-quality_score: 91.16
+published_at: "2027-01-01T01:10:47Z"
+quality_score: 91.18
 schema_version: 2
-tags: ["agent-memory", "agentic-memory", "ai-memory", "claude-code", "claude-code-plugin", "clickhouse", "code-intelligence", "code-search", "codex", "codex-plugin", "coding-agents", "context-engineering", "document-search", "gemini-cli-extension", "knowledge-base", "long-term-memory"]
+tags: ["agent-memory", "agentic-memory", "claude-code", "claude-code-plugin", "clickhouse", "code-graph", "code-intelligence", "code-search", "codex", "coding-agents", "context-engineering", "context-layer", "context-plane", "cursor", "enterprise-ai", "gemini-cli-extension"]
 ---
 
 # loom
 
 ## Summary
 
-The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.
+The context plane for coding agents: shared memory, code graph and docs linked on one self-hosted ClickHouse server, for Claude Code, Codex and Cursor. Lessons follow your code and get flagged when it changes.
 
 # ClickHouse/loom
 
-The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.
+The context plane for coding agents: shared memory, code graph and docs linked on one self-hosted ClickHouse server, for Claude Code, Codex and Cursor. Lessons follow your code and get flagged when it changes.
 
-Stars: 412
+Stars: 414
 URL: https://github.com/ClickHouse/loom

@@ -4,7 +4,7 @@ title: "ashfox"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/sigee-min/ashfox"
-published_at: "2026-12-31T19:26:28Z"
+published_at: "2027-01-01T01:04:30Z"
 quality_score: 80.8
 schema_version: 2
 tags: ["ai-agent", "assets-as-code", "compiler", "game-development", "gltf", "godot", "minecraft", "pbr", "procedural-audio", "threejs", "unity", "voxel"]

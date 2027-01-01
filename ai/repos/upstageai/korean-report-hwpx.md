@@ -4,7 +4,7 @@ title: "korean-report-hwpx"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/UpstageAI/korean-report-hwpx"
-published_at: "2026-12-27T04:09:24Z"
+published_at: "2027-01-01T00:49:27Z"
 quality_score: 79.62
 schema_version: 2
 tags: ["ai-agent", "claude", "document-generation", "government", "hancom", "hangul", "hwpx", "korea", "korean", "korean-government", "mcp", "mcp-server", "model-context-protocol", "official-document", "press-release", "report-generator"]

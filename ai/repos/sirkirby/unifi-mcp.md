@@ -4,8 +4,8 @@ title: "unifi-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/sirkirby/unifi-mcp"
-published_at: "2026-12-31T19:13:43Z"
-quality_score: 96.95
+published_at: "2027-01-01T00:38:55Z"
+quality_score: 96.96
 schema_version: 2
 tags: ["agentic-ai", "home-automation", "mcp-server", "unifi", "unifi-access", "unifi-controller", "unifi-network", "unifi-protect"]
 ---
@@ -14,11 +14,11 @@ tags: ["agentic-ai", "home-automation", "mcp-server", "unifi", "unifi-access", "
 
 ## Summary
 
-MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access
+Automate your UniFi network, cameras, doors and storage from an AI assistant. MCP servers, a REST and GraphQL API, and a relay you host for cloud bots.
 
 # sirkirby/unifi-mcp
 
-MCP servers & Graph API for the UniFi suite of applications, Network, Protect, and Access
+Automate your UniFi network, cameras, doors and storage from an AI assistant. MCP servers, a REST and GraphQL API, and a relay you host for cloud bots.
 
-Stars: 1565
+Stars: 1568
 URL: https://github.com/sirkirby/unifi-mcp

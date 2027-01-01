@@ -4,8 +4,8 @@ title: "beutl"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/b-editor/beutl"
-published_at: "2026-12-31T19:26:57Z"
-quality_score: 96.04
+published_at: "2027-01-01T01:09:51Z"
+quality_score: 96.05
 schema_version: 2
 tags: ["ai-agent", "avalonia", "compositing", "csharp", "dotnet", "ffmpeg", "gpu-accelerated", "mcp", "model-context-protocol", "motion-graphics", "node-based", "node-graph", "shaders", "vfx", "video-compositing", "video-editing"]
 ---
@@ -20,5 +20,5 @@ Motion graphics & video compositing software where humans and AI agents edit the
 
 Motion graphics & video compositing software where humans and AI agents edit the same timeline.
 
-Stars: 1271
+Stars: 1272
 URL: https://github.com/b-editor/beutl

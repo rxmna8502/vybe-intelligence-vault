@@ -4,7 +4,7 @@ title: "cloudfield"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/cloudfield-ai/cloudfield"
-published_at: "2026-12-31T11:49:21Z"
+published_at: "2027-01-01T01:10:34Z"
 quality_score: 78.42
 schema_version: 2
 tags: ["ai-agent", "claude-code", "cli", "cloud-infrastructure", "codex", "coding-agents", "developer-tools", "docker", "golang", "managed-agents", "multiplayer", "oh-my-pi", "opencode", "self-hosted", "server", "tailscale"]

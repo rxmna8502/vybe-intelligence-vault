@@ -4,7 +4,7 @@ title: "tau"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/dpc/tau"
-published_at: "2026-12-29T02:18:28Z"
+published_at: "2027-01-01T00:10:35Z"
 quality_score: 75.25
 schema_version: 2
 tags: ["ai", "ai-agent", "ai-harness", "cli", "unix"]

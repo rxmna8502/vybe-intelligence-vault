@@ -4,7 +4,7 @@ title: "shikigami"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/leeguooooo/shikigami"
-published_at: "2026-12-31T19:28:41Z"
+published_at: "2027-01-01T01:10:04Z"
 quality_score: 80.8
 schema_version: 2
 tags: ["ai-agent", "ai-assistant", "ai-secretary", "auto-reply", "automation", "claude-code", "codex", "dingtalk", "feishu", "lark", "macos", "personal-assistant", "self-hosted", "slack", "telegram", "typescript"]

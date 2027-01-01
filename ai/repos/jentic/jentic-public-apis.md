@@ -4,7 +4,7 @@ title: "jentic-public-apis"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/jentic/jentic-public-apis"
-published_at: "2026-12-31T00:46:41Z"
+published_at: "2027-01-01T00:43:11Z"
 quality_score: 89.5
 schema_version: 2
 tags: ["agent-tools", "ai-agent", "ai-agents", "api", "api-catalog", "api-directory", "api-discovery", "api-documentation", "apis", "arazzo", "machine-readable", "oas", "openapi", "openapi-specification", "openapi3", "openapi31"]

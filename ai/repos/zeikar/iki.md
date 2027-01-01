@@ -4,8 +4,8 @@ title: "iki"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/zeikar/iki"
-published_at: "2026-12-27T03:47:38Z"
-quality_score: 86.55
+published_at: "2027-01-01T01:02:45Z"
+quality_score: 87.9
 schema_version: 2
 tags: ["2d-animation", "ai-avatar", "ai-character", "ai-vtuber", "aituber", "auto-rigging", "character-animation", "character-generation", "claude-code-plugin", "iki", "inochi2d", "lip-sync", "live2d", "live2d-alternative", "live2d-web", "mcp-server"]
 ---
@@ -20,5 +20,5 @@ Open-source Live2D alternative with AI rigging: turn PNG/PSD layers, one image o
 
 Open-source Live2D alternative with AI rigging: turn PNG/PSD layers, one image or AI-drawn parts into a talking 2D VTuber-style model or AI avatar for the web. Auto-rigging, lip sync, WebGL2, MCP server, Claude Code/Codex plugin. MIT.
 
-Stars: 142
+Stars: 194
 URL: https://github.com/zeikar/iki

@@ -4,8 +4,8 @@ title: "fcode"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/ftooling/fcode"
-published_at: "2026-12-29T19:38:17Z"
-quality_score: 90.59
+published_at: "2027-01-01T01:09:50Z"
+quality_score: 90.71
 schema_version: 2
 tags: ["acp", "agent-client-protocol", "ai-agent", "byok", "cli", "coding-agent", "developer-tools", "landlock", "llm", "local-first", "mcp", "model-context-protocol", "multi-agent", "ollama", "ratatui", "rust"]
 ---
@@ -20,5 +20,5 @@ Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, OS sandbox
 
 Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, OS sandboxes, MCP/ACP, and /swarm.
 
-Stars: 361
+Stars: 371
 URL: https://github.com/ftooling/fcode

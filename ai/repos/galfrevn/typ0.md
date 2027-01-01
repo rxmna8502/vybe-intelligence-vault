@@ -4,8 +4,8 @@ title: "typ0"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/galfrevn/typ0"
-published_at: "2026-12-27T04:02:13Z"
-quality_score: 82.24
+published_at: "2027-01-01T01:06:09Z"
+quality_score: 83.86
 schema_version: 2
 tags: ["ai", "ai-agent", "blood", "cli", "coding-agent", "harness", "lightweight"]
 ---
@@ -20,5 +20,5 @@ Built to be #1. The fastest, lightest terminal coding agent. Runs anywhere.
 
 Built to be #1. The fastest, lightest terminal coding agent. Runs anywhere.
 
-Stars: 52
+Stars: 76
 URL: https://github.com/galfrevn/typ0

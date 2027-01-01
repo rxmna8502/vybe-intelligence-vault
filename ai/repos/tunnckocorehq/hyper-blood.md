@@ -4,8 +4,8 @@ title: "hyper-blood"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/tunnckoCoreHQ/hyper-blood"
-published_at: "2026-12-30T11:22:11Z"
-quality_score: 78.8
+published_at: "2027-01-01T01:06:28Z"
+quality_score: 78.98
 schema_version: 2
 tags: ["blood", "blood-lang", "cli", "cli-tool", "mcp", "mcp-client", "mcp-server", "mcp-tools", "oauth2", "openapi"]
 ---
@@ -20,5 +20,5 @@ A web framework for Blood. Write your API once and get the server, OpenAPI, MCP 
 
 A web framework for Blood. Write your API once and get the server, OpenAPI, MCP server and tools, auth stack, a CLI and typed clients in 15 languages
 
-Stars: 23
+Stars: 24
 URL: https://github.com/tunnckoCoreHQ/hyper-blood

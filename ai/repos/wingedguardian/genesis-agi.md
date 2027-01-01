@@ -4,7 +4,7 @@ title: "GENesis-AGI"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/WingedGuardian/GENesis-AGI"
-published_at: "2026-12-31T00:52:38Z"
+published_at: "2027-01-01T00:50:56Z"
 quality_score: 85.33
 schema_version: 2
 tags: ["agentic-ai", "ai-agent", "autonomous-agent", "claude", "claude-code", "cognitive-architecture", "llm", "memory-system", "python", "self-learning"]
