@@ -4,7 +4,7 @@ title: "KiroCrew"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/kirodotdev/KiroCrew"
-published_at: "2027-01-01T12:01:18Z"
+published_at: "2027-01-01T21:55:22Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agent", "agentic-ai", "agents", "ai-agent", "ai-agents", "automation", "devtools", "kiro", "llm"]

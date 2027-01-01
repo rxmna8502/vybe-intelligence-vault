@@ -4,21 +4,21 @@ title: "esp32-iphone-agent"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/onehumanbeing/esp32-iphone-agent"
-published_at: "2026-12-27T19:57:23Z"
+published_at: "2027-01-01T21:31:01Z"
 quality_score: 100.0
 schema_version: 2
-tags: ["ai-agent", "airplay", "claude-code", "computer-use", "esp32", "esp32-s3", "ios", "ios-automation", "iphone", "iphone-automation", "llm", "manina-ai", "mcp", "mcp-server", "mobile-agent", "phone-agent"]
+tags: ["ai-agent", "airplay", "claude-code", "claude-code-iphone", "computer-use", "esp32", "esp32-s3", "ios", "ios-automation", "iphone", "iphone-automation", "iphone-mcp", "llm", "manina-ai", "mcp", "mcp-server"]
 ---
 
 # esp32-iphone-agent
 
 ## Summary
 
-Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.
+Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).
 
 # onehumanbeing/esp32-iphone-agent
 
-Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.
+Let Claude Code, Codex or any AI agent control a real iPhone or Android phone. No Mac, no jailbreak; Manina CLI on Windows or Mac needs no board, or use a $7 ESP32 board (AirPlay eyes, USB/Bluetooth HID hands).
 
-Stars: 6474
+Stars: 6726
 URL: https://github.com/onehumanbeing/esp32-iphone-agent

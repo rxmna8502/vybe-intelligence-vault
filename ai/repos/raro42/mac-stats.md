@@ -4,7 +4,7 @@ title: "mac-stats"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/raro42/mac-stats"
-published_at: "2027-01-01T01:00:04Z"
+published_at: "2027-01-01T21:55:46Z"
 quality_score: 78.22
 schema_version: 2
 tags: ["ai-agent", "apple-silicon", "discord-bot", "llm", "local-ai", "macos", "mcp", "menu-bar", "ollama", "rust", "scheduler", "system-monitor", "tauri"]

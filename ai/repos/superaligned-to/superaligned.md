@@ -4,8 +4,8 @@ title: "superaligned"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/superaligned-to/superaligned"
-published_at: "2026-12-31T11:22:54Z"
-quality_score: 78.22
+published_at: "2027-01-01T21:33:22Z"
+quality_score: 78.62
 schema_version: 2
 tags: ["agent-memory", "ai-agents", "ai-memory", "claude-code", "codex", "cursor", "gemini-cli-extension", "hermes-agent", "knowledge-graph", "llm", "llm-memory", "local-first", "long-term-memory", "mcp", "mcp-server", "memory-layer"]
 ---
@@ -20,5 +20,5 @@ One memory for all your AI tools. Tell Claude Code something once, and Codex and
 
 One memory for all your AI tools. Tell Claude Code something once, and Codex and Cursor know it too. Open source, runs on your own machine.
 
-Stars: 20
+Stars: 22
 URL: https://github.com/superaligned-to/superaligned

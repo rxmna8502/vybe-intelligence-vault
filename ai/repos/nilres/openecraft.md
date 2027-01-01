@@ -4,8 +4,8 @@ title: "OpenECraft"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/nilres/OpenECraft"
-published_at: "2026-12-31T11:46:39Z"
-quality_score: 90.08
+published_at: "2027-01-01T21:55:46Z"
+quality_score: 90.11
 schema_version: 2
 tags: ["3d", "cad", "cae", "control-panel", "ecad", "egui", "electrical-cad", "electrical-engineering", "eplan", "iec-60617", "industrial-automation", "mcp", "mcp-server", "panel-layout", "plc", "rust"]
 ---
@@ -20,5 +20,5 @@ Open source electrical CAE editor in Rust: schematics, reports and panel layout 
 
 Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web
 
-Stars: 321
+Stars: 323
 URL: https://github.com/nilres/OpenECraft
