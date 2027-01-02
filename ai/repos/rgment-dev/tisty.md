@@ -4,7 +4,7 @@ title: "Tisty"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/rgment-dev/Tisty"
-published_at: "2026-12-31T11:53:41Z"
+published_at: "2027-01-02T04:17:58Z"
 quality_score: 80.56
 schema_version: 2
 tags: ["agent-memory", "ai-agent-memory", "ai-agents", "ai-context", "ai-memory", "context-engineering", "local-first", "markdown", "mcp", "mcp-server", "note-taking", "notion-alternative", "obsidian-alternative", "persistent-memory", "privacy", "productivity"]

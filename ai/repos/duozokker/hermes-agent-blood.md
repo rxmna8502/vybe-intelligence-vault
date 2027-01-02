@@ -4,8 +4,8 @@ title: "hermes-agent-blood"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/duozokker/hermes-agent-blood"
-published_at: "2027-01-01T11:52:14Z"
-quality_score: 81.81
+published_at: "2027-01-02T04:24:14Z"
+quality_score: 83.57
 schema_version: 2
 tags: ["ai-agent", "blood", "blood-lang", "cli", "hermes-agent"]
 ---
@@ -20,5 +20,5 @@ Unofficial rewrite of Hermes Agent (Nous Research) in Blood. One native binary. 
 
 Unofficial rewrite of Hermes Agent (Nous Research) in Blood. One native binary. Work in progress.
 
-Stars: 47
+Stars: 71
 URL: https://github.com/duozokker/hermes-agent-blood

@@ -4,7 +4,7 @@ title: "pad"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/PerpetualSoftware/pad"
-published_at: "2027-01-01T11:48:35Z"
+published_at: "2027-01-02T04:40:41Z"
 quality_score: 68.4
 schema_version: 2
 tags: ["agent-era", "agent-tools", "ai-agents", "claude-code", "cli", "codex", "cursor", "developer-tools", "golang", "issue-tracker", "local-first", "markdown", "mcp-server", "open-source", "project-management", "self-hosted"]

@@ -4,8 +4,8 @@ title: "floe-agent"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/JiangNanGenius/floe-agent"
-published_at: "2026-12-26T22:22:47Z"
-quality_score: 92.82
+published_at: "2027-01-02T04:28:26Z"
+quality_score: 93.14
 schema_version: 2
 tags: ["ai-agent", "ai-assistant", "android", "byok", "ios", "ios-ai-agent", "ipad", "ipados", "iphone", "linux", "llm", "on-device", "on-device-ai", "open-source", "productivity", "remote-desktop"]
 ---
@@ -14,11 +14,11 @@ tags: ["ai-agent", "ai-assistant", "android", "byok", "ios", "ios-ai-agent", "ip
 
 ## Summary
 
-Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。
+Floe Agent is an open-source AI workspace for iPad, iPhone, Android, Mac, Windows and Linux. Connect your own model to edit documents, run code and work with project files. Floe 开源 AI 工作台，用自己的模型在手机、平板和电脑上处理文档、代码与项目文件。
 
 # JiangNanGenius/floe-agent
 
-Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。
+Floe Agent is an open-source AI workspace for iPad, iPhone, Android, Mac, Windows and Linux. Connect your own model to edit documents, run code and work with project files. Floe 开源 AI 工作台，用自己的模型在手机、平板和电脑上处理文档、代码与项目文件。
 
-Stars: 605
+Stars: 651
 URL: https://github.com/JiangNanGenius/floe-agent

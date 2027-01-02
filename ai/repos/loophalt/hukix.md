@@ -4,7 +4,7 @@ title: "hukix"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/loophalt/hukix"
-published_at: "2027-01-01T00:26:26Z"
+published_at: "2027-01-02T04:30:17Z"
 quality_score: 79.31
 schema_version: 2
 tags: ["ai-agent", "cli", "coding-assistant", "developer-tools", "llm", "python", "security", "static-analysis"]

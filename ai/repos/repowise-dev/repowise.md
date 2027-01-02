@@ -4,7 +4,7 @@ title: "repowise"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/repowise-dev/repowise"
-published_at: "2027-01-01T21:51:20Z"
+published_at: "2027-01-02T04:36:02Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agentic-coding", "claude-code", "code-complexity", "code-health", "code-intelligence", "code-quality", "code-review", "coding-agents", "context-engineering", "cursor", "dead-code", "documentation", "git-analytics", "mcp", "mcp-server", "profiling"]
@@ -20,5 +20,5 @@ More than a code graph - an open source index that joins your code to its past b
 
 More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.
 
-Stars: 8739
+Stars: 8741
 URL: https://github.com/repowise-dev/repowise

@@ -4,8 +4,8 @@ title: "smooth"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/SmooAI/smooth"
-published_at: "2027-01-01T21:55:06Z"
-quality_score: 80.56
+published_at: "2027-01-02T04:23:00Z"
+quality_score: 80.91
 schema_version: 2
 tags: ["agent-orchestration", "ai-agent", "cli", "developer-tools", "llm", "rust"]
 ---
@@ -20,5 +20,5 @@ Smooth (th) — a security-first AI agent orchestration platform and CLI.
 
 Smooth (th) — a security-first AI agent orchestration platform and CLI.
 
-Stars: 35
+Stars: 38
 URL: https://github.com/SmooAI/smooth

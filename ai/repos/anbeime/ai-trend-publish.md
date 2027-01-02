@@ -4,8 +4,8 @@ title: "ai-trend-publish"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/anbeime/ai-trend-publish"
-published_at: "2026-12-28T04:35:40Z"
-quality_score: 79.47
+published_at: "2027-01-02T04:43:03Z"
+quality_score: 79.62
 schema_version: 2
 tags: ["ai-agent", "ai-content-platform", "auto-publish", "content-creation", "fastapi", "hot-trends", "miyucaicai", "multi-platform-publish", "react", "wechat-miniprogram"]
 ---
@@ -20,5 +20,5 @@ tags: ["ai-agent", "ai-content-platform", "auto-publish", "content-creation", "f
 
 一个集微信小程序 + FastAPI 后端 + React 前端的 AI 内容创作全栈平台，支持热点采集、AI 内容生成（文章/视频/数字人）、多平台自动发布。
 
-Stars: 27
+Stars: 28
 URL: https://github.com/anbeime/ai-trend-publish

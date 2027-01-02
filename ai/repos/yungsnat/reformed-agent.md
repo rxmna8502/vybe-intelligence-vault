@@ -4,8 +4,8 @@ title: "reformed-agent"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/yungSNAT/reformed-agent"
-published_at: "2027-01-01T01:07:24Z"
-quality_score: 98.63
+published_at: "2027-01-02T04:32:57Z"
+quality_score: 98.74
 schema_version: 2
 tags: ["agent-harness", "agent-orchestration", "agents", "ai-agent", "autonomous-agents", "chatgpt", "cli", "codex", "desktop-app", "gemini", "hermes-agent", "llm", "local-first", "mcp", "model-context-protocol", "openai"]
 ---
@@ -20,5 +20,5 @@ Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.
 
 Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.
 
-Stars: 2305
+Stars: 2363
 URL: https://github.com/yungSNAT/reformed-agent

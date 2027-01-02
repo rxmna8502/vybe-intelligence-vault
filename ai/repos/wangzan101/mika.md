@@ -4,7 +4,7 @@ title: "Mika"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/wangzan101/Mika"
-published_at: "2026-12-24T15:03:03Z"
+published_at: "2027-01-02T04:31:26Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["accessibility", "ai-agent", "android", "automation", "jetpack-compose", "kotlin", "llm", "mobile-agent"]
@@ -20,5 +20,5 @@ An on-device AI agent for Android that operates apps and the web to get things d
 
 An on-device AI agent for Android that operates apps and the web to get things done for you.
 
-Stars: 12099
+Stars: 12430
 URL: https://github.com/wangzan101/Mika

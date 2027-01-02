@@ -4,8 +4,8 @@ title: "publisher"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/malloydata/publisher"
-published_at: "2026-12-24T20:54:46Z"
-quality_score: 86.43
+published_at: "2027-01-02T04:30:33Z"
+quality_score: 86.46
 schema_version: 2
 tags: ["ai-agents", "ai-governance", "ai-tools", "analytics", "analytics-dashboard", "analytics-engineering", "business-intelligence", "data", "data-modeling", "data-transformation", "data-visualization", "database", "mcp", "mcp-server", "model-context-protocol", "query-engine"]
 ---
@@ -20,5 +20,5 @@ Publisher is the open-source analytics engine for Malloy. It lets you define dat
 
 Publisher is the open-source analytics engine for Malloy. It lets you define data models once — and use them everywhere.
 
-Stars: 138
+Stars: 139
 URL: https://github.com/malloydata/publisher

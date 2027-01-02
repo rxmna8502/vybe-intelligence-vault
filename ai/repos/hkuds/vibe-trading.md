@@ -4,7 +4,7 @@ title: "Vibe-Trading"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/HKUDS/Vibe-Trading"
-published_at: "2027-01-01T11:32:44Z"
+published_at: "2027-01-02T04:35:43Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["ai-agent", "algorithmic-trading", "backtesting", "fintech", "llm", "mcp", "multi-agent", "python", "quantitative-finance", "trading"]
@@ -20,5 +20,5 @@ tags: ["ai-agent", "algorithmic-trading", "backtesting", "fintech", "llm", "mcp"
 
 "Vibe-Trading: Your Personal Trading Agent"
 
-Stars: 45109
+Stars: 45180
 URL: https://github.com/HKUDS/Vibe-Trading

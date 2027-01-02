@@ -4,8 +4,8 @@ title: "evener"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/prime-radiant-inc/evener"
-published_at: "2027-01-01T21:56:01Z"
-quality_score: 89.12
+published_at: "2027-01-02T04:45:29Z"
+quality_score: 89.13
 schema_version: 2
 tags: ["ai-agent", "cli", "coding-agent", "go", "llm"]
 ---
@@ -20,5 +20,5 @@ A coding agent: give it a prompt and it reads, writes, runs commands, and search
 
 A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.
 
-Stars: 257
+Stars: 258
 URL: https://github.com/prime-radiant-inc/evener

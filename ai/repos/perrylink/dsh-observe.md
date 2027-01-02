@@ -4,7 +4,7 @@ title: "dsh-observe"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/PerryLink/dsh-observe"
-published_at: "2026-12-31T11:36:47Z"
+published_at: "2027-01-02T04:21:48Z"
 quality_score: 78.8
 schema_version: 2
 tags: ["ai-agent", "ai-agents", "cordis", "deepseek", "deepseek-harness", "developer-tools", "dsh", "dsh-plugin", "langfuse", "llm-observability", "metrics", "observability", "opentelemetry", "otel", "otlp", "tracing"]

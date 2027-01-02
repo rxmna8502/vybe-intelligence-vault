@@ -4,7 +4,7 @@ title: "draugr"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/draugr-dev/draugr"
-published_at: "2027-01-01T21:51:04Z"
+published_at: "2027-01-02T04:37:58Z"
 quality_score: 80.44
 schema_version: 2
 tags: ["appsec", "cli", "code-scanning", "container-security", "dast", "devsecops", "github-action", "golang", "iac-security", "mcp-server", "sarif", "sast", "sca", "secrets-detection", "security", "security-scanning"]
