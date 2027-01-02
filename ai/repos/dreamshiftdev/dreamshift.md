@@ -4,8 +4,8 @@ title: "dreamshift"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/dreamshiftdev/dreamshift"
-published_at: "2027-01-01T21:28:10Z"
-quality_score: 92.93
+published_at: "2027-01-02T14:52:36Z"
+quality_score: 93.0
 schema_version: 2
 tags: ["agents", "ai-agent", "ai-agents", "android", "anthropic", "automation", "background-agents", "claude", "claude-code", "codex", "electron", "inbox", "ios", "linux", "llm", "macos"]
 ---
@@ -20,5 +20,5 @@ Background AI agents with your tools, logins and connectors. They work until don
 
 Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.
 
-Stars: 620
+Stars: 630
 URL: https://github.com/dreamshiftdev/dreamshift

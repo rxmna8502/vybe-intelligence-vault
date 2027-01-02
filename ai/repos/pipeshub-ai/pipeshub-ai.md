@@ -4,7 +4,7 @@ title: "pipeshub-ai"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/pipeshub-ai/pipeshub-ai"
-published_at: "2027-01-01T21:47:29Z"
+published_at: "2027-01-02T14:57:18Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["agentic-rag", "ai-agents", "claude-code", "context-engineering", "context-layer", "deep-research", "enterprise-ai-search", "enterprise-rag", "enterprise-search", "glean-alternative", "graphrag", "hybrid-search", "knowledge-graph", "mcp", "mcp-server", "ollama"]
@@ -20,5 +20,5 @@ The open-source context layer for AI agents and enterprise AI search. Permission
 
 The open-source context layer for AI agents and enterprise AI search. Permission-aware search and cited answers across 30+ sources, including Slack, Drive, Jira, GitHub and Microsoft 365, for people and agents through MCP, SDKs and built-in agents. Self-hosted or Cloud.
 
-Stars: 4236
+Stars: 4238
 URL: https://github.com/pipeshub-ai/pipeshub-ai

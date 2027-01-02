@@ -4,8 +4,8 @@ title: "academic-commercialization-agent"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/shuxiachai/academic-commercialization-agent"
-published_at: "2026-12-31T19:20:57Z"
-quality_score: 94.21
+published_at: "2027-01-02T14:51:11Z"
+quality_score: 94.43
 schema_version: 2
 tags: ["academic-research", "ai-agent", "ai-agents", "ai-for-science", "ai-research", "checkpointing", "commercialization", "crewai", "deep-research", "fastapi", "idempotency", "llm-workflow", "multi-agent", "opentelemetry", "patent-analysis", "qwen"]
 ---
@@ -20,5 +20,5 @@ AI multi-agent tool that turns research papers into cited commercialization and 
 
 AI multi-agent tool that turns research papers into cited commercialization and tech-transfer assessments: TRL, patent landscape, market and risks. CrewAI + FastAPI, with a reproducible benchmark.
 
-Stars: 832
+Stars: 877
 URL: https://github.com/shuxiachai/academic-commercialization-agent

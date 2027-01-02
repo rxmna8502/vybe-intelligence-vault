@@ -4,7 +4,7 @@ title: "go-magnetar"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/wmentor/go-magnetar"
-published_at: "2026-12-29T19:32:46Z"
+published_at: "2027-01-02T14:52:02Z"
 quality_score: 80.44
 schema_version: 2
 tags: ["acp", "ai-agent", "ai-assistant", "ai-harness", "ai-tools", "cli", "confluence", "gitlab", "golang", "harness", "jira", "knowledge-base", "llm", "mcp", "qdrant", "rag"]

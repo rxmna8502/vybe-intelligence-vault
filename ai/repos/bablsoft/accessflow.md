@@ -4,8 +4,8 @@ title: "accessflow"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/bablsoft/accessflow"
-published_at: "2026-12-31T11:54:16Z"
-quality_score: 78.42
+published_at: "2027-01-02T14:43:25Z"
+quality_score: 78.62
 schema_version: 2
 tags: ["access-control", "api-governance", "api-security", "approval-workflow", "audit-log", "compliance", "data-governance", "database", "database-security", "deployment-governance", "devops", "just-in-time-access", "mcp-server", "mongodb", "mysql", "pam"]
 ---
@@ -20,5 +20,5 @@ Open-source database, API access & deployment governance platform. A SQL, NoSQL,
 
 Open-source database, API access & deployment governance platform. A SQL, NoSQL, and API proxy that puts review, approval, and audit between your team and production data and services.
 
-Stars: 21
+Stars: 22
 URL: https://github.com/bablsoft/accessflow

@@ -4,7 +4,7 @@ title: "IHUI-AI"
 category: "ai/agents"
 status: "active"
 source_url: "https://github.com/IHUI-INF-AI/IHUI-AI"
-published_at: "2027-01-01T21:51:16Z"
+published_at: "2027-01-02T15:02:11Z"
 quality_score: 80.56
 schema_version: 2
 tags: ["agent-marketplace", "ai-agent", "ai-platform", "chatgpt-alternative", "fastapi", "fastify", "langgraph", "litellm", "llm-gateway", "mcp", "monorepo", "multi-tenant", "nextjs", "open-source", "rag", "react-native"]

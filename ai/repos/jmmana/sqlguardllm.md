@@ -4,7 +4,7 @@ title: "sqlguardllm"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/jmmana/sqlguardllm"
-published_at: "2026-12-28T18:07:35Z"
+published_at: "2027-01-02T15:02:05Z"
 quality_score: 80.05
 schema_version: 2
 tags: ["ai-agents", "ai-safety", "ai-security", "database", "guardrails", "llm", "llm-security", "mcp", "mcp-server", "model-context-protocol", "nl2sql", "prompt-injection", "python", "row-level-security", "security", "sql"]

@@ -4,7 +4,7 @@ title: "davinci-resolve-mcp"
 category: "ai/tools"
 status: "active"
 source_url: "https://github.com/samuelgursky/davinci-resolve-mcp"
-published_at: "2026-12-30T11:28:23Z"
+published_at: "2027-01-02T14:43:37Z"
 quality_score: 100.0
 schema_version: 2
 tags: ["blackmagic", "blackmagic-design", "blackmagicdesign", "davinci-resolve", "davinciresolve", "mcp", "mcp-server"]
@@ -20,5 +20,5 @@ MCP server integration for DaVinci Resolve Studio
 
 MCP server integration for DaVinci Resolve Studio
 
-Stars: 5042
+Stars: 5082
 URL: https://github.com/samuelgursky/davinci-resolve-mcp
